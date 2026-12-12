@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Actualizado el 25 de noviembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
+Actualizado el 12 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
 ## Playlists de Spotify
 
@@ -19,7 +19,10 @@ Actualizado el 25 de noviembre de 2026. Sitio publicado: <https://yoanagonzalezz
 
 - **Cuenta con Google probada contra el Supabase real** (21/11): `npm run probar:cuenta` dio 11 de 11. Sin sesión no se ve nada; con sesión, cada persona lee, guarda, cambia y borra solo su fila; no puede escribir la de otra; y la tabla rechaza datos con otro formato. La prueba usa un usuario de prueba con mail y contraseña (instrucciones al principio de `scripts/probar-cuenta.mjs`), que después se borra junto con el proveedor Email.
 - **Repositorio privado [guia-musica-respaldos](https://github.com/yoanagonzalezz28-a11y/guia-musica-respaldos)**, con tres tareas de GitHub Actions:
-  - *Mantener Supabase activo*: lunes, miércoles y viernes a las 10:23 (Uruguay) lee un `user_id` de la tabla `marcas`. El plan gratis pausa después de 7 días sin uso.
+  - *Mantener Supabase activo*: todos los días a las 10:23 de Uruguay (GitHub suele atrasar las tareas programadas varias horas). Escribe la fecha y una marca única de la corrida en la única fila de la tabla `latido` ([supabase/latido.sql](../supabase/latido.sql)) y la vuelve a leer en otra consulta; si no coincide, falla. El plan gratis pausa después de 7 días sin uso.
+    - Hasta el 12/12/2026 corría tres veces por semana y solo hacía un `SELECT` a `marcas`: llegaba a la base y salía siempre en verde, pero el 11/12 Supabase avisó igual que iba a pausar el proyecto. Por eso ahora escribe, todos los días, en una tabla aparte que no toca las marcas.
+    - `latido` tiene RLS activado y ninguna regla: anon y authenticated no tienen acceso (comprobado: anon recibe 401); solo la clave secreta lee y actualiza. Una restricción impide que tenga más de una fila.
+    - Corrida a mano del 12/12/2026: `ultimo` pasó de 19:17:46 a 19:19:16 UTC y `corrida`, de vacío a `49015355197-1797103156654`. Si Supabase vuelve a avisar, el próximo paso sería revisar en el panel (Reports o logs) qué registra como actividad.
   - *Respaldo semanal*: los domingos a las 06:41 exporta la tabla a `respaldos/marcas-AAAA-MM-DD.json` y conserva las 12 copias más recientes. Si la tabla viene vacía no guarda nada y falla, para no desplazar copias buenas.
   - *Restaurar una copia*: solo a mano; por defecto solo prueba. Los pasos están en el README de ese repositorio.
   - Las tres se corrieron a mano el 21/11 y salieron bien. La primera copia tiene 1 cuenta con 0 marcas.
