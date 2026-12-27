@@ -39,9 +39,34 @@
       "musico": "halsall",
       "nombre": "Matthew Halsall",
       "instrumento": "trompeta, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Matt Cliffe",
+      "instrumento": "vientos"
+    },
+    {
+      "musico": null,
+      "nombre": "Maddie Herbert",
+      "instrumento": "arpa"
+    },
+    {
+      "musico": null,
+      "nombre": "Gavin Barras",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alan Taylor",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Jack McCarthy",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
   "corrientes": [
     "hoy"
   ],
@@ -49,12 +74,18 @@
     "Inspirado en la naturaleza. Halsall toca la trompeta con un grupo con arpa, flauta y percusión, en temas lentos. Es uno de los discos que el banco elige para conocer a Matthew Halsall."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "12dee9b7-fc87-48fc-b362-e4887677ec95",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 3bb54f56-b218-46b1-9003-d80f5ad2d3e1 (2020)."
+    }
+  ],
   "temas": [
     {
       "titulo": "Harmony with Nature",

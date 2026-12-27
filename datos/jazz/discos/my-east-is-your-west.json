@@ -39,9 +39,44 @@
       "musico": "korwar",
       "nombre": "Sarathy Korwar",
       "instrumento": "batería, tabla"
+    },
+    {
+      "musico": null,
+      "nombre": "Tamar Osborn",
+      "instrumento": "vientos"
+    },
+    {
+      "musico": null,
+      "nombre": "Jesse Bannister",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Danalogue",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Al MacSween",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Bex Burch",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Aditya Prakash",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "B C Manjunath",
+      "instrumento": "mridangam, kanjira"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: el grupo es de diez músicos.",
   "corrientes": [
     "mundo"
   ],
@@ -54,7 +89,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "aaj-my-east-is-your-west",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "A Street in Bombay (feat. Upaj Collective) - Live",

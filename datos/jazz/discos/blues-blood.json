@@ -39,9 +39,57 @@
       "musico": "wilkins",
       "nombre": "Immanuel Wilkins",
       "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Micah Thomas",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Rick Rosato",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Kweku Sumbry",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Ganavya",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "June McDoom",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Yaw Agyeman",
+      "instrumento": "voz"
+    },
+    {
+      "musico": "salvant",
+      "nombre": "Cécile McLorin Salvant",
+      "instrumento": "voz",
+      "nota": "invitada"
+    },
+    {
+      "musico": null,
+      "nombre": "Marvin Sewell",
+      "instrumento": "guitarra",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Dave",
+      "instrumento": "batería",
+      "nota": "invitado"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,5 +102,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jazztrail-blues-blood",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

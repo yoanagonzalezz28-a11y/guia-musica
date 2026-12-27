@@ -42,9 +42,35 @@
       "musico": "danielsson",
       "nombre": "Lars Danielsson",
       "instrumento": "contrabajo"
+    },
+    {
+      "musico": "molvaer",
+      "nombre": "Nils Petter Molvær",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "David Liebman",
+      "instrumento": "saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Xavier Desandre-Navarre",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Cæcilie Norby",
+      "instrumento": "voz",
+      "nota": "en \"Newborn Broken\""
+    },
+    {
+      "musico": null,
+      "nombre": "Orquesta de la Radio Danesa",
+      "instrumento": "orquesta"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "ecm"
   ],
@@ -57,7 +83,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "act-libera-me",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Asta",

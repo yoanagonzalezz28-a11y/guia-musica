@@ -40,9 +40,19 @@
       "musico": "klein",
       "nombre": "Guillermo Klein",
       "instrumento": "piano, composición, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill McHenry",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "urcola",
+      "nombre": "Diego Urcola",
+      "instrumento": "trompeta, trombón a pistones"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: Los Guachos son once y solo confirmamos a tres.",
   "corrientes": [
     "rioplat"
   ],
@@ -55,7 +65,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "aaj-filtros",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Va Roman",

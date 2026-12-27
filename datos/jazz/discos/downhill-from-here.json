@@ -44,9 +44,19 @@
       "musico": "hekselman",
       "nombre": "Gilad Hekselman",
       "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Grenadier",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Gilmore",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -59,7 +69,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "jazzwise-downhill-from-here",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Downhill From Here",

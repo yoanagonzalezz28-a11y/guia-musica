@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
@@ -39,9 +38,47 @@
       "musico": "urcola",
       "nombre": "Diego Urcola",
       "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Edward Simon",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "avishai",
+      "nombre": "Avishai Cohen",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Antonio Sánchez",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Pernell Saturnino",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": "paquito",
+      "nombre": "Paquito D'Rivera",
+      "instrumento": "saxo alto, clarinete",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Heath",
+      "instrumento": "saxo tenor",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Samuels",
+      "instrumento": "vibráfono, marimba",
+      "nota": "temas 3, 8"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy",
     "latino"
@@ -60,6 +97,11 @@
       "fuente": "newvelle-urcola",
       "acceso": "extracto",
       "aporta": "Cam Jazz, 2006; nominado al Grammy 2007."
+    },
+    {
+      "fuente": "npr-viva-urcola",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

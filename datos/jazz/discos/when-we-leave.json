@@ -39,9 +39,39 @@
       "musico": "eick",
       "nombre": "Mathias Eick",
       "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Håkon Aase",
+      "instrumento": "violín, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Andreas Ulvo",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Audun Erlien",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Torstein Lofthus",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Helge Norbakken",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Stian Carstensen",
+      "instrumento": "pedal steel"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "ecm"
   ],
@@ -54,5 +84,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "ecm-when-we-leave",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

@@ -44,9 +44,19 @@
       "musico": "mikkelborg",
       "nombre": "Palle Mikkelborg",
       "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Thomas Morgan",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "jon-christensen",
+      "nombre": "Jon Christensen",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "ecm"
   ],
@@ -59,7 +69,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "ecm-returnings",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Oktober",

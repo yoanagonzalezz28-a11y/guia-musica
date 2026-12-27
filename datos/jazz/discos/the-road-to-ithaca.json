@@ -39,9 +39,19 @@
       "musico": "maestro",
       "nombre": "Shai Maestro",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Jorge Roeder",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ziv Ravitz",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,7 +64,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "laborie-road-to-ithaca",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Gal",

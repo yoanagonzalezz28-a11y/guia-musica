@@ -40,7 +40,7 @@
       "instrumento": "piano"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -53,5 +53,12 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-open-book",
+      "acceso": "extracto",
+      "aporta": "Es un disco solista."
+    }
+  ],
+  "solista": true
 }

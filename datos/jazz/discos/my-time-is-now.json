@@ -40,9 +40,60 @@
       "musico": "bauza",
       "nombre": "Mario Bauzá",
       "instrumento": "trompeta, saxo, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Victor Paz",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Philip Mossman",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Daniel Colette",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Manuel Duran",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Gerald Chamberlain",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Noah Bless",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Doug Purviance",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "paquito",
+      "nombre": "Paquito D'Rivera",
+      "instrumento": "clarinete, saxo alto",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Graciela",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Rudy Calzado",
+      "instrumento": "voz"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: faltan los saxos y la base rítmica.",
   "corrientes": [
     "latino"
   ],
@@ -55,5 +106,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "ecu-my-time-is-now",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

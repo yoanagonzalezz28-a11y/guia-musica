@@ -39,9 +39,40 @@
       "musico": "dafnis-prieto",
       "nombre": "Dafnis Prieto",
       "instrumento": "batería, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Avishai Cohen (trompetista)",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Peter Apfelbaum",
+      "instrumento": "saxo soprano, saxo tenor, melódica"
+    },
+    {
+      "musico": null,
+      "nombre": "Yosvany Terry",
+      "instrumento": "saxo soprano, saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Manuel Valera",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Yunior Terry",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Itai Kriss",
+      "instrumento": "flauta",
+      "nota": "tema 10"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino"
   ],
@@ -54,5 +85,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "dafnison-taking-the-soul",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

@@ -38,9 +38,50 @@
       "musico": "joel-ross",
       "nombre": "Joel Ross",
       "instrumento": "vibráfono"
+    },
+    {
+      "musico": "wilkins",
+      "nombre": "Immanuel Wilkins",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Maria Grand",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "marquis-hill",
+      "nombre": "Marquis Hill",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Kalia Vandever",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Sean Mason",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Rick Rosato",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Craig Weinrib",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Gabrielle Garo",
+      "instrumento": "flauta",
+      "nota": "tema 2"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -53,5 +94,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "bluenote-parable-of-the-poet",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

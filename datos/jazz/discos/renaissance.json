@@ -40,22 +40,40 @@
       "instrumento": "saxo"
     },
     {
-      "musico": "tain-watts",
-      "nombre": "Jeff \"Tain\" Watts",
-      "instrumento": "batería"
-    },
-    {
       "musico": "kirkland",
       "nombre": "Kenny Kirkland",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Robert Hurst",
+      "instrumento": "contrabajo",
+      "nota": "no toca en el tema 3"
+    },
+    {
+      "musico": "tonyw",
+      "nombre": "Tony Williams",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano",
+      "nota": "tema 3"
+    },
+    {
+      "musico": null,
+      "nombre": "Buster Williams",
+      "instrumento": "contrabajo",
+      "nota": "tema 3"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "neotrad"
   ],
   "comentario": [
-    "Saxo tenor en la tradición de Coltrane y Rollins, en temas propios y estándares. Lo grabó con Kenny Kirkland y Jeff \"Tain\" Watts, con quienes también tocaba en la banda de Sting en esos años. Está entre los discos esenciales de Branford Marsalis."
+    "Saxo tenor en la tradición de Coltrane y Rollins, en temas propios y estándares. Lo grabó con Kenny Kirkland, que tocaba con él en la banda de Sting en esos años, y con Tony Williams en la batería. En un tema los acompaña Herbie Hancock. Está entre los discos esenciales de Branford Marsalis."
   ],
   "ids": {
     "musicbrainz": null,
@@ -63,5 +81,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jma-renaissance-branford",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

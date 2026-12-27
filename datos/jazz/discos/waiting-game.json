@@ -38,9 +38,51 @@
       "musico": "carrington",
       "nombre": "Terri Lyne Carrington",
       "instrumento": "batería, composición"
+    },
+    {
+      "musico": "parks",
+      "nombre": "Aaron Parks",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Matthew Stevens",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Kassa Overall",
+      "instrumento": "voz, bandejas"
+    },
+    {
+      "musico": null,
+      "nombre": "Debo Ray",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Morgan Guerin",
+      "instrumento": "saxo, EWI, bajo"
+    },
+    {
+      "musico": "esperanza",
+      "nombre": "Esperanza Spalding",
+      "instrumento": "contrabajo, voz"
+    },
+    {
+      "musico": "payton",
+      "nombre": "Nicholas Payton",
+      "instrumento": "trompeta",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Meshell Ndegeocello",
+      "instrumento": "voz",
+      "nota": "invitada"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: faltan otras voces invitadas.",
   "corrientes": [
     "hoy"
   ],
@@ -53,5 +95,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "motema-waiting-game",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

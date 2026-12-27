@@ -39,9 +39,44 @@
       "musico": "eddie-harris",
       "nombre": "Eddie Harris",
       "instrumento": "saxo tenor, saxo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Gil Goldstein",
+      "instrumento": "piano, dirección"
+    },
+    {
+      "musico": null,
+      "nombre": "Nils Landgren",
+      "instrumento": "trombón, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Haywood J. Gregory",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Dean Brown",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave King",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Bernard Purdie",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "WDR Big Band",
+      "instrumento": "orquesta"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "souljazz"
   ],
@@ -54,7 +89,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "act-the-last-concert",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Sidewinder",

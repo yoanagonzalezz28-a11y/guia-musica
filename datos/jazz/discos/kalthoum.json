@@ -38,9 +38,29 @@
       "musico": "maalouf",
       "nombre": "Ibrahim Maalouf",
       "instrumento": "trompeta"
+    },
+    {
+      "musico": "mark-turner",
+      "nombre": "Mark Turner",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Woeste",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Grenadier",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Clarence Penn",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -53,5 +73,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "archive-kalthoum",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

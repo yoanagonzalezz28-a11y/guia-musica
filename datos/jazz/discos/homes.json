@@ -39,9 +39,25 @@
       "musico": "hekselman",
       "nombre": "Gilad Hekselman",
       "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Martin",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Gilmore",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Jeff Ballard",
+      "instrumento": "batería",
+      "nota": "invitado en dos temas"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,7 +70,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "birdistheworm-homes",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Homes",

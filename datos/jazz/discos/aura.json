@@ -43,9 +43,154 @@
       "musico": "mikkelborg",
       "nombre": "Palle Mikkelborg",
       "instrumento": "trompeta, composición, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Benny Rosenfeld",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Idrees Sulieman",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Jens Winther",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Palle Bolvig",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Perry Knudsen",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Jens Engel",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Ture Larsen",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Vincent Nilsson",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Ole Kurt Jensen",
+      "instrumento": "trombón bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Axel Windfeld",
+      "instrumento": "trombón bajo, tuba"
+    },
+    {
+      "musico": null,
+      "nombre": "Bent Jædig",
+      "instrumento": "saxos, maderas"
+    },
+    {
+      "musico": null,
+      "nombre": "Flemming Madsen",
+      "instrumento": "saxos, maderas"
+    },
+    {
+      "musico": null,
+      "nombre": "Jesper Thilo",
+      "instrumento": "saxos, maderas"
+    },
+    {
+      "musico": null,
+      "nombre": "Per Carsten",
+      "instrumento": "saxos, maderas"
+    },
+    {
+      "musico": null,
+      "nombre": "Uffe Karskov",
+      "instrumento": "saxos, maderas"
+    },
+    {
+      "musico": null,
+      "nombre": "Niels Eje",
+      "instrumento": "oboe, corno inglés"
+    },
+    {
+      "musico": null,
+      "nombre": "Kenneth Knudsen",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Ole Kock Hansen",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Thomas Clausen",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Bjarne Roupé",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "mclaughlin",
+      "nombre": "John McLaughlin",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Niels‐Henning Ørsted Pedersen",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Bo Stief",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Lennart Gruvstedt",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Vincent Wilburn Jr.",
+      "instrumento": "batería electrónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Ethan Weisgaard",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Marilyn Mazur",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Lillian Thornquist",
+      "instrumento": "arpa"
+    },
+    {
+      "musico": null,
+      "nombre": "Eva Hess-Thaysen",
+      "instrumento": "voz"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "fusion"
   ],
@@ -56,7 +201,13 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Aura_(Miles_Davis_album)"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Aura (Miles Davis album)\"."
+    }
+  ]
 }

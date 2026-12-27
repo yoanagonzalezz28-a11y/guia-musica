@@ -38,9 +38,29 @@
       "musico": "herskedal",
       "nombre": "Daniel Herskedal",
       "instrumento": "tuba, trompeta baja"
+    },
+    {
+      "musico": null,
+      "nombre": "Bergmund Waal Skaslien",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Svante Henryson",
+      "instrumento": "chelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Eyolf Dale",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Helge Norbakken",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "ecm"
   ],
@@ -53,5 +73,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-the-roc",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

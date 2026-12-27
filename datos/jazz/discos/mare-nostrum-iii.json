@@ -37,9 +37,19 @@
       "musico": "fresu",
       "nombre": "Paolo Fresu",
       "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Galliano",
+      "instrumento": "acordeón, bandoneón, accordina"
+    },
+    {
+      "musico": null,
+      "nombre": "Jan Lundgren",
+      "instrumento": "piano"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "ecm"
   ],
@@ -52,7 +62,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "act-mare-nostrum-iii",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Blues sur Seine",

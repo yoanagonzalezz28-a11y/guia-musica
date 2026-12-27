@@ -37,9 +37,19 @@
       "musico": "muthspiel",
       "nombre": "Wolfgang Muthspiel",
       "instrumento": "guitarra, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Scott Colley",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "blade",
+      "nombre": "Brian Blade",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "ecm"
   ],
@@ -52,7 +62,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "ecm-dance-of-the-elders",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Invocation",

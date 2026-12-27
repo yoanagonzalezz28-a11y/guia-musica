@@ -39,9 +39,49 @@
       "musico": "tony-allen",
       "nombre": "Tony Allen",
       "instrumento": "batería"
+    },
+    {
+      "musico": "masekela",
+      "nombre": "Hugh Masekela",
+      "instrumento": "fliscorno, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Williamson",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Armon-Jones",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Elliot Galvin",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Tom Herbert",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Mutale Chashi",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Lewis Wright",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Lekan Babalola",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -54,7 +94,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "jazzjournal-rejoice",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Robbers, Thugs and Muggers (O'Galajani)",

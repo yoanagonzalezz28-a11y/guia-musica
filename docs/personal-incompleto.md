@@ -1,10 +1,14 @@
 # Discos con el personal incompleto
 
-Actualizado el 2026-12-27. Son 308 discos (73 de importancia alta, 229 media y 6 baja) en los que falta cargar el grupo; 24 ya tienen a una parte de los músicos. En el sitio no se muestra ningún aviso. Importancia alta quiere decir que es el disco clave de una etapa de un músico o un esencial de una corriente.
+Actualizado el 2026-12-27. Son 240 discos (73 de importancia alta, 162 media y 5 baja) en los que falta cargar el grupo; 8 ya tienen a una parte de los músicos. En el sitio no se muestra ningún aviso. Importancia alta quiere decir que es el disco clave de una etapa de un músico o un esencial de una corriente.
 
 El 27/12 se volvió a buscar en Wikipedia (inglés, castellano y portugués) y se empezó con MusicBrainz: se completaron 32 grupos y se marcaron 34 discos como solistas (`solista: true`), que ya no figuran acá. Se descartaron las páginas de otro disco con el mismo nombre (*Mongo*, *Sing, Sing, Sing* y *Toshiko Akiyoshi Trio*, entre otras).
 
 En la segunda vuelta se sumaron la Wikipedia en italiano, MusicBrainz y búsquedas en la web: salieron 79 discos más de la lista.
+
+En la tercera, con los de importancia media, salieron 68 más. Se corrigió además a quién se nombraba en *This Moment*, *Renaissance* y *African Flashback*.
+
+Para revisar: *Black Hope* figura a nombre de Terence Blanchard (Columbia, 1993), pero las fuentes solo conocen el de Kenny Garrett (Warner, 1992).
 
 Algunos de la lista también son discos solistas, pero todavía no hay una fuente que lo confirme.
 
@@ -119,21 +123,16 @@ Algunos de la lista también son discos solistas, pero todavía no hay una fuent
 | Los Ritmos Calientes | Cal Tjader | 1957 | Media |
 | Dinah Washington Sings Bessie Smith | Dinah Washington | 1958 | Media |
 | El Manisero | Bebo Valdés | 1960 | Media |
-| Gillespiana | Dizzy Gillespie | 1960 | Media |
-| Kansas City Suite | Count Basie | 1960 | Media |
 | O Amor, o Sorriso e a Flor | João Gilberto | 1960 | Media |
 | 8 bitar Johansson | Jan Johansson | 1961 | Media |
-| Alhambra | Ahmad Jamal | 1961 | Media |
 | Undercurrent | Bill Evans | 1962 | Media |
 | Ballet Etudes / The Music of Komeda | Krzysztof Komeda | 1963 | Media |
 | Le Monde musical de Baden Powell | Baden Powell | 1964 | Media |
 | Lola | Zbigniew Namysłowski | 1964 | Media |
-| Oscar Peterson Trio Plus One | Oscar Peterson | 1964 | Media |
 | The Individualism of Gil Evans | Gil Evans | 1964 | Media |
 | Azúcar Pa' Ti | Eddie Palmieri | 1965 | Media |
 | Hi-Nology | Terumasa Hino | 1965 | Media |
 | New York – Addis – London: The Story of Ethio Jazz 1965–1975 | Mulatu Astatke | 1965 | Media |
-| The Night of the Cookers, Vol. 1 | Freddie Hubbard | 1965 | Media |
 | Tempo feliz | Baden Powell | 1966 | Media |
 | Rada | Rubén Rada | 1969 | Media |
 | Hermeto | Hermeto Pascoal | 1970 | Media |
@@ -144,22 +143,16 @@ Algunos de la lista también son discos solistas, pero todavía no hay una fuent
 | Afro Roots | Mongo Santamaría | 1972 | Media |
 | Elis | Elis Regina | 1972 | Media |
 | A Música Livre de Hermeto Pascoal | Hermeto Pascoal | 1973 | Media |
-| Light as a Feather | Chick Corea | 1973 | Media |
 | Milagre dos Peixes | Milton Nascimento | 1973 | Media |
 | Taro's Mood | Terumasa Hino | 1973 | Media |
 | Academia de Danças | Egberto Gismonti | 1974 | Media |
 | Atma | Michał Urbaniak | 1974 | Media |
-| Witchi-Tai-To | Jan Garbarek | 1974 | Media |
-| Gateway | John Abercrombie | 1975 | Media |
 | Identity | Airto Moreira | 1975 | Media |
-| Mary Lou's Mass | Mary Lou Williams | 1975 | Media |
 | Minas | Milton Nascimento | 1975 | Media |
 | Developing an American Orchestra 1923–1937 | Fletcher Henderson | 1977 | Media |
 | May Dance | Terumasa Hino | 1977 | Media |
 | Opposite People | Fela Kuti | 1977 | Media |
-| The Great Jazz Trio at the Village Vanguard | Hank Jones | 1977 | Media |
 | Ben Webster Plays Ballads | Ben Webster | 1978 | Media |
-| Waves | Terje Rypdal | 1978 | Media |
 | En Finlandia | Paquito D'Rivera | 1979 | Media |
 | Daydream | Terumasa Hino | 1980 | Media |
 | Outubro | Azymuth | 1980 | Media |
@@ -170,25 +163,18 @@ Algunos de la lista también son discos solistas, pero todavía no hay una fuent
 | Mambo Diablo | Tito Puente | 1985 | Media |
 | Bush Dance | Naná Vasconcelos | 1986 | Media |
 | Live in Montreux 1987 | Billy Cobham | 1987 | Media |
-| Renaissance | Branford Marsalis | 1987 | Media |
-| Standard Time, Vol. 1 | Wynton Marsalis | 1987 | Media |
 | The Rough Dancer and the Cyclical Night (Tango apasionado) | Astor Piazzolla | 1987 | Media |
 | Diamond Land | Toninho Horta | 1988 | Media |
-| Aura | Miles Davis | 1989 | Media |
 | Moonstone | Toninho Horta | 1989 | Media |
 | Acoustic Moments | Biréli Lagrène | 1991 | Media |
 | A Joyful Noise unto the Creator | Galliano | 1992 | Media |
 | Celebration | Bheki Mseleku | 1992 | Media |
-| People Time | Stan Getz | 1992 | Media |
 | Black Hope | Terence Blanchard | 1993 | Media |
-| My Time Is Now | Mario Bauzá | 1993 | Media |
 | The Quiet Revolution | Ronny Jordan | 1993 | Media |
 | Spinnin' the Webb | Chick Webb | 1994 | Media |
 | Swing Guitars | Fapy Lafertin | 1994 | Media |
 | The Plot Thickens | Galliano | 1994 | Media |
 | Hecho a mano | Chano Domínguez | 1996 | Media |
-| The Last Concert | Eddie Harris | 1996 | Media |
-| War Orphans | Bobo Stenson | 1998 | Media |
 | Briyumba Palo Congo | Chucho Valdés | 1999 | Media |
 | Malak | Dhafer Youssef | 1999 | Media |
 | At the Point, Vol. 2 | Papo Vázquez | 2000 | Media |
@@ -199,44 +185,28 @@ Algunos de la lista también son discos solistas, pero todavía no hay una fuent
 | Gipsy Project & Friends | Biréli Lagrène | 2002 | Media |
 | Bebo de Cuba | Bebo Valdés | 2004 | Media |
 | FilmIng | Bugge Wesseltoft | 2004 | Media |
-| Libera Me | Lars Danielsson | 2004 | Media |
-| African Flashback | Henri Texier | 2005 | Media |
 | Choros & Alegria | Moacir Santos | 2005 | Media |
 | Clásicos | Leo Maslíah | 2005 | Media |
-| Viva | Diego Urcola | 2006 | Media |
 | El silenciero | Andrés Hayes | 2008 | Media |
-| Filtros | Guillermo Klein | 2008 | Media |
 | Las horas sonoras | Pedro Restuccia | 2008 | Media |
 | Many Things | Seun Kuti | 2008 | Media |
 | Miri Familia | Tchavolo Schmitt | 2008 | Media |
-| Taking the Soul for a Walk | Dafnis Prieto | 2008 | Media |
-| Aurora | Avishai Cohen | 2009 | Media |
 | Fotografía silenciosa | Juan Pablo Chapital | 2010 | Media |
 | Mulatu Steps Ahead | Mulatu Astatke | 2010 | Media |
-| Providencia | Danilo Pérez | 2010 | Media |
 | Lua | Hernán Jacinto | 2011 | Media |
 | Piazzolla Plays Piazzolla | Escalandrum | 2011 | Media |
 | Ashur | Tarek Yamani | 2012 | Media |
-| Carrera | Guillermo Klein | 2012 | Media |
 | Claroscuro | Alejandro Falcón | 2012 | Media |
-| Birds Requiem | Dhafer Youssef | 2013 | Media |
 | Illusions | Ibrahim Maalouf | 2013 | Media |
-| The Road to Ithaca | Shai Maestro | 2013 | Media |
 | Envés | Javier Malosetti | 2014 | Media |
 | Gonzalo Levin Octeto | Gonzalo Levin | 2014 | Media |
 | Lisãn Al Tarab | Tarek Yamani | 2014 | Media |
-| The Invasion Parade | Alfredo Rodríguez | 2014 | Media |
 | The Offering | Thandi Ntuli | 2014 | Media |
-| Family First | Mark Guiliana | 2015 | Media |
-| Homes | Gilad Hekselman | 2015 | Media |
 | In the Moment | Makaya McCraven | 2015 | Media |
 | Into Forever | Matthew Halsall | 2015 | Media |
-| Kalthoum | Ibrahim Maalouf | 2015 | Media |
 | Tres de tres | Trío Ibarburu | 2015 | Media |
 | A Saga da Travessia | Letieres Leite & Orkestra Rumpilezz | 2016 | Media |
-| El Viaje | Harold López-Nussa | 2016 | Media |
 | Sangue Negro | Amaro Freitas | 2016 | Media |
-| The Stone Skipper | Shai Maestro | 2016 | Media |
 | Ultramarino | Trío Ibarburu | 2016 | Media |
 | A Tribute to Art Blakey and the Jazz Messengers | Tony Allen | 2017 | Media |
 | Absolute Zero | Moses Boyd | 2017 | Media |
@@ -244,66 +214,33 @@ Algunos de la lista también son discos solistas, pero todavía no hay una fuent
 | Art of Song | Aaron Parks | 2017 | Media |
 | Casa rodante | Nicolás Ibarburu | 2017 | Media |
 | Gnosis | David Virelles | 2017 | Media |
-| Open Book | Fred Hersch | 2017 | Media |
-| The Roc | Daniel Herskedal | 2017 | Media |
-| Típico | Miguel Zenón | 2017 | Media |
 | Turista | Pedro Restuccia | 2017 | Media |
 | Alive in the East? | Binker and Moses | 2018 | Media |
-| Ask for Chaos | Gilad Hekselman | 2018 | Media |
-| For Gyumri | Tigran Hamasyan | 2018 | Media |
 | Igbó Alákọrin (The Singer’s Grove) Vol. I and II | David Virelles | 2018 | Media |
 | Lentes | Juan Cruz de Urquiza Septeto | 2018 | Media |
-| My East Is Your West | Sarathy Korwar | 2018 | Media |
 | Puerto Sur | Manuel Contrera | 2018 | Media |
-| Returnings | Jakob Bro | 2018 | Media |
 | Studio 2 | Escalandrum | 2018 | Media |
-| Summerwind | Lars Danielsson | 2018 | Media |
-| Un Día Cualquiera | Harold López-Nussa | 2018 | Media |
 | Fuck Yo Feelings | Robert Glasper | 2019 | Media |
 | La cocina magnética | Alan Plachta | 2019 | Media |
 | La mirada detenida | Ernesto Jodos | 2019 | Media |
 | Listening to the Ground | Nduduzo Makhathini | 2019 | Media |
-| Mare Nostrum III | Paolo Fresu | 2019 | Media |
 | Sondor | Nair Mirabrat | 2019 | Media |
-| Trust in the Lifeforce of the Deep Mystery | Shabaka Hutchings | 2019 | Media |
-| Waiting Game | Terri Lyne Carrington | 2019 | Media |
 | 40 Melodies | Ibrahim Maalouf | 2020 | Media |
-| Arctic Riff | Marcin Wasilewski | 2020 | Media |
-| El Duelo | Diego Urcola y Paquito D'Rivera | 2020 | Media |
 | Introducin' | Fumika Asari | 2020 | Media |
-| Jackets XL | Yellowjackets | 2020 | Media |
 | Los sueños de los otros | Mariano Gallardo Pahlen | 2020 | Media |
 | Pursuance: The Coltranes | Lakecia Benjamin | 2020 | Media |
-| Rejoice | Tony Allen | 2020 | Media |
-| Salute to the Sun | Matthew Halsall | 2020 | Media |
-| Songs from Home | Fred Hersch | 2020 | Media |
 | We're New Again | Makaya McCraven | 2020 | Media |
-| Deciphering the Message | Makaya McCraven | 2021 | Media |
 | Drones | Terrace Martin | 2021 | Media |
 | Hazuki | Satoko Fujii | 2021 | Media |
 | Recorriendo Uruguay | Hugo Fattoruso | 2021 | Media |
-| Source + We Move | Nubya Garcia | 2021 | Media |
 | Stop the Hate | Femi Kuti | 2021 | Media |
-| When We Leave | Mathias Eick | 2021 | Media |
 | Arco | Juan Ibarra | 2022 | Media |
-| Dance of the Elders | Wolfgang Muthspiel | 2022 | Media |
-| Isabela | Oded Tzur | 2022 | Media |
 | Moacir de Todos os Santos | Letieres Leite & Orkestra Rumpilezz | 2022 | Media |
-| The Parable of the Poet | Joel Ross | 2022 | Media |
 | Unánime | Roxana Amed | 2022 | Media |
 | Black Classical Music | Yussef Dayes | 2023 | Media |
-| Brand New Life | Brandee Younger | 2023 | Media |
-| Kings Highway | Brian Blade | 2023 | Media |
-| The Glass Hours | Linda May Han Oh | 2023 | Media |
-| This Moment | Shakti | 2023 | Media |
 | Becoming Human | Roxana Amed | 2024 | Media |
-| Blues Blood | Immanuel Wilkins | 2024 | Media |
-| Compassion | Vijay Iyer | 2024 | Media |
-| Echoes of the Inner Prophet | Melissa Aldana | 2024 | Media |
 | Heavier Yet (Lays the Crownless Head) | Seun Kuti | 2024 | Media |
 | Y'Y | Amaro Freitas | 2024 | Media |
-| Downhill from Here | Gilad Hekselman | 2025 | Media |
-| Lullaby | Mathias Eick | 2025 | Media |
 | New York Sessions, Vol. 1 | Leo Genovese y Mariano Otero | 2025 | Media |
 | Surin | Juan Ibarra | 2025 | Media |
 | After the Storm | Satoko Fujii | 2026 | Media |
@@ -313,7 +250,6 @@ Algunos de la lista también son discos solistas, pero todavía no hay una fuent
 | Falcón in Blue | Alejandro Falcón | 2026 | Media |
 | Kappa Ondo | Satoko Fujii | 2026 | Media |
 | Charles Mingus and the Newport Rebels | Charles Mingus | 1961 | Baja |
-| Jazz Batá 2 | Chucho Valdés | 2018 | Baja |
 | Bolsa de naylon en la rama de un árbol | Bolsa de naylon en la rama de un árbol | 2019 | Baja |
 | Escalectric | Escalandrum | 2023 | Baja |
 | Gardel | Hernán Jacinto | 2024 | Baja |
@@ -331,14 +267,18 @@ Ya tienen a buena parte de los músicos, pero no a todos. No cuentan en el total
 - *Ascension* (John Coltrane, 1966): Lista parcial.
 - *Astigmatic* (Krzysztof Komeda Quintet, 1965): Lista parcial.
 - *The Atomic Mr. Basie* (Count Basie and His Orchestra, 1958): Lista parcial.
+- *Aurora* (Avishai Cohen, 2009): puede haber más invitados.
 - *The Complete Decca Recordings* (Count Basie, 1992): Lista parcial.
+- *Birds Requiem* (Dhafer Youssef, 2013): puede haber más músicos.
 - *Birth of the Cool* (Miles Davis, 1957): faltan los contrabajistas.
 - *Bitches Brew* (Miles Davis, 1970): Lista parcial.
 - *Bix Beiderbecke, Vol. 1: Singin' the Blues* (Bix Beiderbecke, 1990): Lista parcial.
 - *Black Byrd* (Donald Byrd, 1973): Lista parcial.
 - *Black Radio* (Robert Glasper Experiment, 2012): Lista parcial.
 - *Blood on the Fields* (Wynton Marsalis, 1997): es la orquesta de Jazz at Lincoln Center.
+- *Brand New Life* (Brandee Younger, 2023): faltan otros invitados.
 - *The Famous 1938 Carnegie Hall Jazz Concert* (Benny Goodman, 1950): Lista parcial.
+- *Carrera* (Guillermo Klein, 2012): Los Guachos son once y solo confirmamos a cuatro.
 - *Chapter One: Latin America* (Gato Barbieri, 1973): Lista parcial.
 - *Chega de Saudade* (João Gilberto, 1959): Lista parcial, según los créditos del disco en Wikipedia: no nombran a los músicos de la orquesta.
 - *Chet Baker Sings* (Chet Baker, 1954): Lista parcial.
@@ -348,16 +288,19 @@ Ya tienen a buena parte de los músicos, pero no a todos. No cuentan en el total
 - *Cookin'* (Miles Davis, 1957): Lista parcial.
 - *King Oliver's Creole Jazz Band* (King Oliver's Creole Jazz Band, 1923): faltan la base rítmica y las variantes de cada sesión.
 - *Data Lords* (Maria Schneider Orchestra, 2020): es una orquesta completa.
+- *Deciphering the Message* (Makaya McCraven, 2021): figuran los que grabaron partes nuevas. El disco también usa grabaciones del archivo de Blue Note.
 - *Despertar* (Nair Mirabrat, 2021): sale de los créditos de Spotify.
 - *Displaced Diaspora* (Moses Boyd, 2018): también participa el Grupo Elegguá.
 - *Dreams and Daggers* (Cécile McLorin Salvant, 2017): incluye un cuarteto de cuerdas.
 - *El imperio de las luces* (Andrés Hayes, 2013): sale de los créditos de Spotify.
+- *El Viaje* (Harold López-Nussa, 2016): las fuentes no coinciden en los invitados de los temas 6 y 7.
 - *Élégance* (Stochelo Rosenberg y Romane, 2000): Lista parcial.
 - *Ellington at Newport* (Duke Ellington and His Orchestra, 1956): Lista parcial.
 - *Embalo* (Tenório Jr., 1964): no pudimos confirmar el resto del grupo en fuentes abiertas.
 - *En trío con Tato Bolognini y Marco Messina* (Leo Maslíah, 2020): sale de los créditos de Spotify.
 - *Entre amis* (Angelo Debarre y Ludovic Beier, 2005): Lista parcial.
 - *The Essential Bessie Smith* (Bessie Smith, 1997): la acompañan distintos músicos en cada sesión.
+- *Filtros* (Guillermo Klein, 2008): Los Guachos son once y solo confirmamos a tres.
 - *Further Chaos* (Gilad Hekselman, 2019): falta confirmar quién toca la batería.
 - *Fusion* (Michał Urbaniak, 1974): en el tema "Fusion" tocan músicos de Estados Unidos que no están identificados.
 - *Gipsy Summer* (The Rosenberg Trio, 1991): Lista parcial.
@@ -377,21 +320,26 @@ Ya tienen a buena parte de los músicos, pero no a todos. No cuentan en el total
 - *Live at the North Sea Jazz Festival '92* (The Rosenberg Trio, 1993): Lista parcial.
 - *Los Guachos V* (Guillermo Klein y Los Guachos, 2016): Los Guachos son once músicos.
 - *Marea alta* (Andrés Hayes, 2019): sale de los créditos de Spotify.
+- *Mary Lou's Mass* (Mary Lou Williams, 1975): faltan las voces del coro.
 - *Mateo solo bien se lame por Nair Mirabrat* (Nair Mirabrat, 2025): Lista parcial.
 - *Meditations* (John Coltrane, 1966): Lista parcial.
 - *Mémoires* (Angelo Debarre y Tchavolo Schmitt, 2004): Lista parcial.
 - *Midnight Rain* (Urszula Dudziak, 1977): faltan el bajo y la batería.
 - *Miles Ahead* (Miles Davis, 1957): Lista parcial.
 - *Miles Smiles* (Miles Davis, 1967): Lista parcial.
+- *My East Is Your West* (Sarathy Korwar, 2018): el grupo es de diez músicos.
+- *My Time Is Now* (Mario Bauzá, 1993): faltan los saxos y la base rítmica.
 - *Native Dancer* (Wayne Shorter con Milton Nascimento, 1975): Lista parcial.
 - *Nefertiti* (Miles Davis, 1968): Lista parcial.
 - *Never No Lament: The Blanton–Webster Band* (Duke Ellington, 1986): Lista parcial.
 - *Phoenix* (Lakecia Benjamin, 2023): faltan las invitadas de voz y piano.
+- *Providencia* (Danilo Pérez, 2010): faltan otros invitados.
 - *Rainbow Revisited* (Thandi Ntuli y Carlos Niño, 2023): Lista parcial.
 - *'Round About Midnight* (Miles Davis, 1957): Lista parcial.
 - *Slaves Mass* (Hermeto Pascoal, 1977): Lista parcial.
 - *Somewhere Different* (Brandee Younger, 2021): Lista parcial. Entre los invitados están Ron Carter y la cantante Tarriona "Tank" Ball.
 - *Soultrane* (John Coltrane, 1958): Lista parcial.
+- *Source + We Move* (Nubya Garcia, 2021): son remezclas de *Source* y faltan otras voces invitadas.
 - *Strange Fruit* (Ligia Piro y Juan Cruz de Urquiza, 2010): Lista parcial.
 - *The Sun of Latin Music* (Eddie Palmieri, 1974): no pudimos confirmar el resto de la orquesta en fuentes abiertas.
 - *The Epic* (Kamasi Washington, 2015): incluye orquesta y coro.
@@ -400,6 +348,7 @@ Ya tienen a buena parte de los músicos, pero no a todos. No cuentan en el total
 - *Todo* (Bolsa de naylon en la rama de un árbol, 2023): sale de los créditos de Spotify.
 - *Traces* (Camila Meza, 2016): sale de los créditos de Spotify.
 - *Uruguayan Jazz* (Gustavo Casenave, 2024): sale de los créditos de Spotify.
+- *Waiting Game* (Terri Lyne Carrington, 2019): faltan otras voces invitadas.
 - *We Are Sent Here by History* (Shabaka and the Ancestors, 2020): solo figuran los músicos que pudimos confirmar en las fuentes abiertas consultadas.
 - *Yene Mircha* (Hailu Mergia, 2020): hay más invitados.
 - *You Have Been Watching* (Mother Earth, 1995): Lista parcial.

@@ -39,9 +39,29 @@
       "musico": "williams",
       "nombre": "Mary Lou Williams",
       "instrumento": "piano, composición, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonny Henry",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris White",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "David Parker",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Abdul Rahman",
+      "instrumento": "congas"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: faltan las voces del coro.",
   "corrientes": [
     "free"
   ],
@@ -54,7 +74,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "pointculture-mary-lous-mass",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Willis",

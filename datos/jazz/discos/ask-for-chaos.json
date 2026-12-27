@@ -39,9 +39,33 @@
       "musico": "hekselman",
       "nombre": "Gilad Hekselman",
       "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Rick Rosato",
+      "instrumento": "contrabajo",
+      "nota": "con el gHex Trio"
+    },
+    {
+      "musico": null,
+      "nombre": "Jonathan Pinson",
+      "instrumento": "batería",
+      "nota": "con el gHex Trio"
+    },
+    {
+      "musico": "parks",
+      "nombre": "Aaron Parks",
+      "instrumento": "piano, teclados",
+      "nota": "con ZuperOctave"
+    },
+    {
+      "musico": null,
+      "nombre": "Kush Abadey",
+      "instrumento": "batería",
+      "nota": "con ZuperOctave"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,7 +78,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "aaj-ask-for-chaos",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Prologu00001101",

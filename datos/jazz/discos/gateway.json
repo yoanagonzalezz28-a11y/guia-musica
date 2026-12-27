@@ -41,9 +41,14 @@
       "musico": "abercrombie",
       "nombre": "John Abercrombie",
       "instrumento": "guitarra"
+    },
+    {
+      "musico": "holland",
+      "nombre": "Dave Holland",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "ecm"
   ],
@@ -56,5 +61,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "ecm-gateway",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

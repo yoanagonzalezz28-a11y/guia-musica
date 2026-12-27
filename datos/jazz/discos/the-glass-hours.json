@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "estados-unidos"
@@ -39,9 +38,29 @@
       "musico": "linda-may-han-oh",
       "nombre": "Linda May Han Oh",
       "instrumento": "contrabajo, composición"
+    },
+    {
+      "musico": "mark-turner",
+      "nombre": "Mark Turner",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Sara Serpa",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Fabian Almazan",
+      "instrumento": "piano, electrónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Obed Calvaire",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -59,6 +78,11 @@
       "fuente": "wp-linda-oh-pend",
       "acceso": "extracto",
       "aporta": "Discografía."
+    },
+    {
+      "fuente": "textura-the-glass-hours",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

@@ -37,14 +37,24 @@
       "musico": "texier",
       "nombre": "Henri Texier",
       "instrumento": "contrabajo, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Sclavis",
+      "instrumento": "clarinetes, saxos"
+    },
+    {
+      "musico": null,
+      "nombre": "Aldo Romano",
+      "instrumento": "batería, guitarra"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
   "comentario": [
-    "La continuación africana, con mucho groove. El contrabajista francés toca con músicos europeos y africanos, en temas de ritmo circular y melodías simples. Está entre los discos esenciales de Henri Texier."
+    "Texier toca en trío con Louis Sclavis en clarinetes y saxos y Aldo Romano en batería. Es el tercer disco del grupo inspirado en sus viajes por África con el fotógrafo Guy Le Querrec, después de *Carnet de routes* y *Suite africaine*. Está entre los discos esenciales de Henri Texier."
   ],
   "ids": {
     "musicbrainz": null,
@@ -52,7 +62,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "exclaim-african-flashback",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Berbère",

@@ -39,9 +39,44 @@
       "musico": "alfredo-rodriguez",
       "nombre": "Alfredo Rodríguez",
       "instrumento": "piano"
+    },
+    {
+      "musico": "esperanza",
+      "nombre": "Esperanza Spalding",
+      "instrumento": "voz, contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Peter Slavov",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Cole",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Pedrito Martínez",
+      "instrumento": "percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Román Filiú",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Carrion",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Javier Porta",
+      "instrumento": "flauta, saxo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino"
   ],
@@ -54,5 +89,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "ecu-invasion-parade",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

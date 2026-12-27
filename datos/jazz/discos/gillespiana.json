@@ -45,9 +45,118 @@
       "musico": "schifrin",
       "nombre": "Lalo Schifrin",
       "instrumento": "piano, composición, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "John Frosk",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Ernie Royal",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Clark Terry",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Wilder",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Urbie Green",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Rehak",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Britt Woodman",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Faulise",
+      "instrumento": "trombón bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jim Buffington",
+      "instrumento": "corno",
+      "nota": "temas 1-3"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Richman",
+      "instrumento": "corno",
+      "nota": "temas 1-3"
+    },
+    {
+      "musico": null,
+      "nombre": "William Lister",
+      "instrumento": "corno",
+      "nota": "temas 4, 5"
+    },
+    {
+      "musico": null,
+      "nombre": "Gunther Schuller",
+      "instrumento": "corno"
+    },
+    {
+      "musico": null,
+      "nombre": "Morris Secon",
+      "instrumento": "corno",
+      "nota": "temas 4, 5"
+    },
+    {
+      "musico": null,
+      "nombre": "Julius Watkins",
+      "instrumento": "corno"
+    },
+    {
+      "musico": null,
+      "nombre": "Don Butterfield",
+      "instrumento": "tuba"
+    },
+    {
+      "musico": null,
+      "nombre": "Leo Wright",
+      "instrumento": "saxo alto, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Davis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Lampkin",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Rodriguez",
+      "instrumento": "timbal de orquesta"
+    },
+    {
+      "musico": null,
+      "nombre": "Jack Del Rio",
+      "instrumento": "bongó"
+    },
+    {
+      "musico": null,
+      "nombre": "Candido",
+      "instrumento": "congas"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "latino"
   ],
@@ -58,7 +167,13 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Gillespiana"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Gillespiana\"."
+    }
+  ]
 }

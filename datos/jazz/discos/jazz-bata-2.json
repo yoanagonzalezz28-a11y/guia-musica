@@ -39,9 +39,30 @@
       "musico": "chucho",
       "nombre": "Chucho Valdés",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Yelsy Heredia",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Dreiser Durruthy",
+      "instrumento": "batá, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Yaroldy Abreu",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Regina Carter",
+      "instrumento": "violín",
+      "nota": "temas 4, 6"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino"
   ],
@@ -54,5 +75,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-jazz-bata-2",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

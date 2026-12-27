@@ -40,9 +40,24 @@
       "musico": "klein",
       "nombre": "Guillermo Klein",
       "instrumento": "piano, composición, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill McHenry",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "urcola",
+      "nombre": "Diego Urcola",
+      "instrumento": "trompeta, trombón"
+    },
+    {
+      "musico": "zenon",
+      "nombre": "Miguel Zenón",
+      "instrumento": "saxo alto, voz"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: Los Guachos son once y solo confirmamos a cuatro.",
   "corrientes": [
     "rioplat"
   ],
@@ -55,7 +70,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "sunnyside-carrera",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Burrito Hill",

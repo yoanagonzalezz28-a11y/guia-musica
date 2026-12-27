@@ -39,9 +39,43 @@
       "musico": "maestro",
       "nombre": "Shai Maestro",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Jorge Roeder",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ziv Ravitz",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "parlato",
+      "nombre": "Gretchen Parlato",
+      "instrumento": "voz",
+      "nota": "invitada"
+    },
+    {
+      "musico": null,
+      "nombre": "Theo Bleckmann",
+      "instrumento": "voz",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Neli Andreeva",
+      "instrumento": "voz",
+      "nota": "invitada"
+    },
+    {
+      "musico": null,
+      "nombre": "Kalina Andreeva",
+      "instrumento": "voz",
+      "nota": "invitada"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,7 +88,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "jma-the-stone-skipper",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "A Man, Morning, Street, Rain",

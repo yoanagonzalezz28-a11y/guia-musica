@@ -39,9 +39,34 @@
       "musico": "blade",
       "nombre": "Brian Blade",
       "instrumento": "batería, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Myron Walden",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Melvin Butler",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": "rosenwinkel",
+      "nombre": "Kurt Rosenwinkel",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Jon Cowherd",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Christopher Thomas",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,7 +79,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "npr-kings-highway",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Until We Meet Again",

@@ -39,9 +39,19 @@
       "musico": "jamal",
       "nombre": "Ahmad Jamal",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Israel Crosby",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Vernel Fournier",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "modal"
   ],
@@ -54,7 +64,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "jazzjournal-alhambra",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "We Kiss in a Shadow",

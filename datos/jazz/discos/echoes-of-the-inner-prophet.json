@@ -39,9 +39,29 @@
       "musico": "aldana",
       "nombre": "Melissa Aldana",
       "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Lage Lund",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Fabian Almazan",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Pablo Menares",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Kush Abadey",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,5 +74,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jazztrail-echoes-inner-prophet",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

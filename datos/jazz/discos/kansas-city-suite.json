@@ -42,9 +42,84 @@
       "musico": "benny-carter",
       "nombre": "Benny Carter",
       "instrumento": "saxo alto, trompeta, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonny Cohn",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Thad Jones",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Newman",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Snooky Young",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Coker",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Grey",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Benny Powell",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Marshall Royal",
+      "instrumento": "saxo alto, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Wess",
+      "instrumento": "saxo alto, saxo tenor, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Foster",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Mitchell",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Fowlkes",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Freddie Green",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Jones",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonny Payne",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "swing"
   ],
@@ -55,7 +130,13 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Kansas_City_Suite"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Kansas City Suite\"."
+    }
+  ]
 }

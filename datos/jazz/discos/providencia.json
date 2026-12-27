@@ -39,9 +39,39 @@
       "musico": "danilo-perez",
       "nombre": "Danilo Pérez",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Ben Street",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Adam Cruz",
+      "instrumento": "batería, steelpan"
+    },
+    {
+      "musico": null,
+      "nombre": "Jamey Haddad",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Ernesto Diaz",
+      "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Rudresh Mahanthappa",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Sara Serpa",
+      "instrumento": "voz"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: faltan otros invitados.",
   "corrientes": [
     "latino"
   ],
@@ -54,7 +84,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "ecu-providencia",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Daniela's Chronicles",

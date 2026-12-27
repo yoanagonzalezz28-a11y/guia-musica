@@ -38,9 +38,39 @@
       "musico": "mccraven",
       "nombre": "Makaya McCraven",
       "instrumento": "batería"
+    },
+    {
+      "musico": "joel-ross",
+      "nombre": "Joel Ross",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": "marquis-hill",
+      "nombre": "Marquis Hill",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Greg Ward",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Matt Gold",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "jeff-parker",
+      "nombre": "Jeff Parker",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Junius Paul",
+      "instrumento": "bajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: figuran los que grabaron partes nuevas. El disco también usa grabaciones del archivo de Blue Note.",
   "corrientes": [
     "hoy"
   ],
@@ -53,5 +83,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "bluenote-deciphering",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

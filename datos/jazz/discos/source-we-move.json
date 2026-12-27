@@ -39,9 +39,34 @@
       "musico": "nubya",
       "nombre": "Nubya Garcia",
       "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Sheila Maurice‐Grey",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Cassie Kinoshi",
+      "instrumento": "saxo, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Armon-Jones",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Daniel Casimir",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Jones",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: son remezclas de *Source* y faltan otras voces invitadas.",
   "corrientes": [
     "hoy"
   ],
@@ -54,5 +79,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "downbeat-source-we-move",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

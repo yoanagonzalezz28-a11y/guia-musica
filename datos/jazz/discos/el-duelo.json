@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
@@ -39,9 +38,24 @@
       "musico": "urcola",
       "nombre": "Diego Urcola",
       "instrumento": "trompeta"
+    },
+    {
+      "musico": "paquito",
+      "nombre": "Paquito D'Rivera",
+      "instrumento": "saxo alto, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Hamish Smith",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Eric Doob",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino",
     "hoy"
@@ -60,6 +74,11 @@
       "fuente": "newvelle-urcola",
       "acceso": "extracto",
       "aporta": "El Duelo, 2020, con D'Rivera."
+    },
+    {
+      "fuente": "npr-el-duelo",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

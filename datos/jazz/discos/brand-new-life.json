@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "estados-unidos"
@@ -39,9 +38,41 @@
       "musico": "brandee-younger",
       "nombre": "Brandee Younger",
       "instrumento": "arpa, composición"
+    },
+    {
+      "musico": "mccraven",
+      "nombre": "Makaya McCraven",
+      "instrumento": "batería, producción"
+    },
+    {
+      "musico": null,
+      "nombre": "Rashaan Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "joel-ross",
+      "nombre": "Joel Ross",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "De'Sean Jones",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Meshell Ndegeocello",
+      "instrumento": "voz",
+      "nota": "en \"Dust\""
+    },
+    {
+      "musico": null,
+      "nombre": "Mumu Fresh",
+      "instrumento": "voz",
+      "nota": "en \"Brand New Life\""
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: faltan otros invitados.",
   "corrientes": [
     "hoy",
     "souljazz"
@@ -60,6 +91,11 @@
       "fuente": "wp-brandee-younger",
       "acceso": "extracto",
       "aporta": "Homenaje a Dorothy Ashby."
+    },
+    {
+      "fuente": "aaj-brand-new-life",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

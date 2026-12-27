@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "cuba"
@@ -38,9 +37,19 @@
       "musico": "lopez-nussa",
       "nombre": "Harold López-Nussa",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Gastón Joya",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ruy Adrián López-Nussa",
+      "instrumento": "batería, percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino",
     "hoy"
@@ -59,6 +68,11 @@
       "fuente": "mb-harold-lopez-nussa",
       "acceso": "extracto",
       "aporta": "Sello y fecha (15 de junio de 2018)."
+    },
+    {
+      "fuente": "hollywoodbowl-lopez-nussa",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

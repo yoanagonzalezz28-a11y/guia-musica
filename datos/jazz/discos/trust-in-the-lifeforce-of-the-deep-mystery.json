@@ -37,9 +37,25 @@
       "musico": "hutchings",
       "nombre": "Shabaka Hutchings",
       "instrumento": "saxo tenor, clarinete, flautas"
+    },
+    {
+      "musico": null,
+      "nombre": "Danalogue",
+      "instrumento": "teclados, sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "Betamax",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Kate Tempest",
+      "instrumento": "voz",
+      "nota": "en \"Blood of the Past\""
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -52,5 +68,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "fjb-trust-in-the-lifeforce",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

@@ -39,9 +39,24 @@
       "musico": "guiliana",
       "nombre": "Mark Guiliana",
       "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Jason Rigby",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "maestro",
+      "nombre": "Shai Maestro",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Morrissey",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,7 +69,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "aaj-family-first",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "One Month",

@@ -39,9 +39,34 @@
       "musico": "yellowjackets",
       "nombre": "Yellowjackets",
       "instrumento": "grupo"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Mintzer",
+      "instrumento": "saxo tenor, EWI"
+    },
+    {
+      "musico": null,
+      "nombre": "Russell Ferrante",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Dane Alderson",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Will Kennedy",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "WDR Big Band",
+      "instrumento": "orquesta"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "fusion"
   ],
@@ -54,7 +79,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "downbeat-jackets-xl",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Downtown",

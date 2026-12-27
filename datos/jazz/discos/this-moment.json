@@ -38,17 +38,32 @@
       "instrumento": "tabla"
     },
     {
-      "musico": "shankar",
-      "nombre": "L. Shankar",
+      "musico": "mclaughlin",
+      "nombre": "John McLaughlin",
+      "instrumento": "guitarra, guitarra sintetizada"
+    },
+    {
+      "musico": null,
+      "nombre": "Shankar Mahadevan",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Ganesh Rajagopalan",
       "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "V. Selvaganesh",
+      "instrumento": "percusión, kanjira"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
   "comentario": [
-    "El regreso de Shakti, que ganó un Grammy. McLaughlin, Hussain, Shankar Mahadevan, Ganesh Rajagopalan y Selvaganesh tocan guitarra, tabla, voz, violín y kanjira. Es uno de los discos que el banco elige para conocer a L. Shankar."
+    "El regreso de Shakti, que ganó un Grammy. McLaughlin, Hussain, Shankar Mahadevan, Ganesh Rajagopalan y Selvaganesh tocan guitarra, tabla, voz, violín y kanjira. Es el primer disco de estudio del grupo en 46 años."
   ],
   "ids": {
     "musicbrainz": null,
@@ -56,5 +71,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-this-moment",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }
