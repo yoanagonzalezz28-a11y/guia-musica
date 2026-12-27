@@ -1,0 +1,174 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "personal",
+      "texto": "MusicBrainz agrega a René McLean en saxo en los temas 1 a 3; Wikipedia no lo menciona."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "JC 35309",
+  "lugar": "Columbia 30th Street, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4Yps8KpeR0FUBkyGXGtmT3",
+    "tituloEnSpotify": "Rosewood",
+    "via": "api-spotify"
+  },
+  "id": "rosewood",
+  "titulo": "Rosewood",
+  "credito": "Woody Shaw",
+  "lideres": [
+    "woody-shaw"
+  ],
+  "grabacion": {
+    "desde": 1977,
+    "hasta": 1977,
+    "detalle": "15 a 19 de diciembre de 1977"
+  },
+  "edicion": {
+    "anio": 1978,
+    "detalle": null
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "woody-shaw",
+      "nombre": "Woody Shaw",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Carter Jefferson",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "henderson",
+      "nombre": "Joe Henderson",
+      "instrumento": "saxo tenor",
+      "nota": "no toca en todos los temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Wess",
+      "instrumento": "flauta, flautín",
+      "nota": "no toca en todos los temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Artie Webb",
+      "instrumento": "flauta",
+      "nota": "no toca en todos los temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Vass",
+      "instrumento": "saxo soprano, saxo alto",
+      "nota": "no toca en todos los temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Turre",
+      "instrumento": "trombón, trombón bajo",
+      "nota": "no toca en todos los temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Janice Robinson",
+      "instrumento": "trombón",
+      "nota": "no toca en todos los temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Onaje Allan Gumbs",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Clint Houston",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Victor Lewis",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Sammy Figueroa",
+      "instrumento": "congas",
+      "nota": "en \"Rosewood\" y \"The Legend of the Cheops\""
+    },
+    {
+      "musico": null,
+      "nombre": "Armen Halburian",
+      "instrumento": "percusión",
+      "nota": "no toca en todos los temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Lois Colin",
+      "instrumento": "arpa",
+      "nota": "en \"Rosewood\" y \"The Legend of the Cheops\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Hard bop de fines de los 70 con ropa de gala: vientos, flautas y arpa alrededor de una trompeta precisa y ardiente. Shaw alterna un grupo chico con otro más grande, donde también toca Joe Henderson. Es una buena prueba de que, en plena época de la fusión, el jazz acústico seguía teniendo mucho para decir."
+  ],
+  "ids": {
+    "musicbrainz": "05352f92-f4a1-324e-91b7-671fcfb165f1",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Rosewood_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Rosewood (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición fa7ec6c3-945c-4924-87cb-d383811935be (1978)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Rosewood",
+      "duracion": 432
+    },
+    {
+      "titulo": "Every Time I See You",
+      "duracion": 434
+    },
+    {
+      "titulo": "The Legend of the Cheops",
+      "duracion": 363
+    },
+    {
+      "titulo": "Rahsaan's Run",
+      "duracion": 311
+    },
+    {
+      "titulo": "Sunshowers",
+      "duracion": 469
+    },
+    {
+      "titulo": "Theme for Maxine",
+      "duracion": 436
+    }
+  ],
+  "temasFuente": "Spotify"
+}

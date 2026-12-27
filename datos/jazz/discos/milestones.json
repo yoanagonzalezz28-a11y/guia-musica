@@ -1,0 +1,134 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Columbia 30th Street, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/56I4vUYWQ4aXLiyfo8XuZv",
+    "tituloEnSpotify": "Milestones",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "milestones",
+  "titulo": "Milestones",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "4 de febrero y 4 de marzo de 1958"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": "Septiembre de 1958"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta, fliscorno",
+      "nota": "también toca el piano en \"Sid's Ahead\""
+    },
+    {
+      "musico": "adderley",
+      "nombre": "Cannonball Adderley",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "garland",
+      "nombre": "Red Garland",
+      "instrumento": "piano",
+      "nota": "no toca en \"Sid's Ahead\""
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Hard bop a toda máquina, con Coltrane y Cannonball Adderley empujándose en los solos. El tema que le da nombre va por otro lado: se apoya en escalas y no en una cadena de acordes, y la música respira distinto. Es el puente entre el quinteto de los 50 y *Kind of Blue*, que llegó un año después."
+  ],
+  "ids": {
+    "musicbrainz": "89896a3e-e309-3ed3-a1a9-36be29ae76b0",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Milestones_(Miles_Davis_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Milestones (Miles Davis album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0c21218a-04cc-4135-a445-1d0dbef08ddb (1958)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Dr. Jackle",
+      "duracion": 346
+    },
+    {
+      "titulo": "Sid's Ahead",
+      "duracion": 779
+    },
+    {
+      "titulo": "Two Bass Hit",
+      "duracion": 311
+    },
+    {
+      "titulo": "Milestones",
+      "duracion": 342
+    },
+    {
+      "titulo": "Billy Boy",
+      "duracion": 430
+    },
+    {
+      "titulo": "Straight, No Chaser",
+      "duracion": 635
+    },
+    {
+      "titulo": "Two Bass Hit - Alternate Take",
+      "duracion": 270
+    },
+    {
+      "titulo": "Milestones - Alternate Take",
+      "duracion": 359
+    },
+    {
+      "titulo": "Straight, No Chaser - Alternate Take",
+      "duracion": 629
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,106 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "A-50",
+  "lugar": "Birdland, Nueva York, y Van Gelder, Englewood Cliffs",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3bFxBCBwFQ8WGRghgoUxaU",
+    "tituloEnSpotify": "Live At Birdland",
+    "via": "api-spotify"
+  },
+  "id": "live-at-birdland",
+  "titulo": "Live at Birdland",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1963,
+    "hasta": 1963,
+    "detalle": "8 de octubre y 18 de noviembre de 1963"
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": "9 de enero de 1964"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Medio disco es puro fuego en vivo, con \"Afro Blue\" y una versión de \"I Want to Talk About You\" que termina con el saxo solo. La otra mitad es de estudio, y ahí está \"Alabama\", una elegía por las víctimas del atentado racista contra una iglesia de Birmingham. Pocas veces cuatro músicos dijeron tanto en cinco minutos."
+  ],
+  "ids": {
+    "musicbrainz": "74cd52d0-d51e-3915-991b-56ea216ca79c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Live_at_Birdland_(John_Coltrane_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Live at Birdland (John Coltrane album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 03bcc776-4cea-48ce-8faf-379ef1cfd80c (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Afro-Blue",
+      "duracion": 649
+    },
+    {
+      "titulo": "I Want To Talk About You",
+      "duracion": 491
+    },
+    {
+      "titulo": "The Promise",
+      "duracion": 488
+    },
+    {
+      "titulo": "Alabama",
+      "duracion": 309
+    },
+    {
+      "titulo": "Your Lady",
+      "duracion": 398
+    }
+  ],
+  "temasFuente": "Spotify"
+}

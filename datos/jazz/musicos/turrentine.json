@@ -1,0 +1,59 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "turrentine",
+  "nombre": "Stanley Turrentine",
+  "nacimiento": {
+    "anio": 1934,
+    "lugar": "Pittsburgh"
+  },
+  "muerte": {
+    "anio": 2000
+  },
+  "instrumentos": [
+    "saxo tenor"
+  ],
+  "corrientes": [
+    "souljazz"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/2dRsXWVnkku2cMDtV1h6NP",
+  "resumen": "Saxofonista de sonido grueso y cálido, con el blues siempre a mano. En los 60 fue figura de Blue Note, muchas veces junto a la organista Shirley Scott, y en los 70 tuvo sus mayores éxitos en CTI.",
+  "epocas": [
+    {
+      "titulo": "De Blue Note a CTI",
+      "desde": 1959,
+      "hasta": 1971,
+      "texto": "",
+      "discoClave": {
+        "disco": "sugar",
+        "explicacion": "Un blues lento e inolvidable, y el sonido del sello CTI."
+      },
+      "discos": [
+        "abbey-is-blue",
+        "hip-soul",
+        "hip-twist",
+        "back-at-the-chicken-shack",
+        "midnight-blue",
+        "blue-flames",
+        "queen-of-the-organ"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-stanley-turrentine"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "sugar",
+    "abbey-is-blue",
+    "hip-soul",
+    "hip-twist",
+    "back-at-the-chicken-shack"
+  ]
+}

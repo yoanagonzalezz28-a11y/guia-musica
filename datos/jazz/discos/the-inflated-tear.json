@@ -1,0 +1,132 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Webster Hall, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5xduKf7XKIvw4JV3fHcItg",
+    "tituloEnSpotify": "The Inflated Tear",
+    "via": "api-spotify"
+  },
+  "id": "the-inflated-tear",
+  "titulo": "The Inflated Tear",
+  "credito": "Roland Kirk",
+  "lideres": [
+    "roland-kirk"
+  ],
+  "grabacion": {
+    "desde": 1967,
+    "hasta": 1967,
+    "detalle": "27 a 30 de noviembre de 1967"
+  },
+  "edicion": {
+    "anio": 1968,
+    "detalle": "14 de junio de 1968"
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "roland-kirk",
+      "nombre": "Rahsaan Roland Kirk",
+      "instrumento": "saxo tenor, manzello, stritch, clarinete, flauta, silbato, corno inglés, flexatone"
+    },
+    {
+      "musico": null,
+      "nombre": "Rahn Burton",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Novosel",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Hopps",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Dick Griffin",
+      "instrumento": "trombón",
+      "nota": "solo en \"Fly by Night\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "souljazz"
+  ],
+  "comentario": [
+    "Un solo músico que suena como una sección entera: Kirk tocaba varios saxos a la vez, y acá lo usa para emocionar, no para asombrar. El tema que da nombre al disco es un lamento a varias voces, y hay blues, ternura y una visita a \"Creole Love Call\", de Ellington. Es la mejor entrada a un mundo muy propio."
+  ],
+  "ids": {
+    "musicbrainz": "c71d13cd-f1c7-3317-8f2a-47c515ea6b2b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Inflated_Tear"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Inflated Tear\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 9cecf19a-6341-4fb0-a47c-66e9a52197c3 (1968)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Black and Crazy Blues",
+      "duracion": 368
+    },
+    {
+      "titulo": "A Laugh for Rory",
+      "duracion": 174
+    },
+    {
+      "titulo": "Many Blessings",
+      "duracion": 286
+    },
+    {
+      "titulo": "Fingers in the Wind",
+      "duracion": 258
+    },
+    {
+      "titulo": "The Inflated Tear",
+      "duracion": 299
+    },
+    {
+      "titulo": "The Creole Love Call",
+      "duracion": 234
+    },
+    {
+      "titulo": "A Handful of Fives",
+      "duracion": 163
+    },
+    {
+      "titulo": "Fly by Night",
+      "duracion": 259
+    },
+    {
+      "titulo": "Lovellevelliloqui",
+      "duracion": 257
+    },
+    {
+      "titulo": "I'm Glad There Is You",
+      "duracion": 133
+    }
+  ],
+  "temasFuente": "Spotify"
+}

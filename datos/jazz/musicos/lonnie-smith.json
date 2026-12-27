@@ -1,0 +1,50 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "lonnie-smith",
+  "nombre": "Dr. Lonnie Smith",
+  "nacimiento": {
+    "anio": 1942,
+    "lugar": "Lackawanna, Nueva York"
+  },
+  "muerte": {
+    "anio": 2021
+  },
+  "instrumentos": [
+    "órgano"
+  ],
+  "corrientes": [
+    "souljazz"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/1ZpPJRe9erwiWi548SKVyn",
+  "resumen": "Organista de groove profundo, siempre con turbante. Empezó en el cuarteto de George Benson, tocó con Lou Donaldson y grabó más de 30 discos propios. No confundir con el tecladista Lonnie Liston Smith.",
+  "epocas": [
+    {
+      "titulo": "Con Benson y Donaldson",
+      "desde": 1966,
+      "hasta": 1970,
+      "texto": "",
+      "discoClave": {
+        "disco": "think-lonnie-smith",
+        "explicacion": "Aretha Franklin y Hugh Masekela pasados por el órgano."
+      },
+      "discos": [
+        "alligator-bogaloo"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-dr-lonnie-smith"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "think-lonnie-smith",
+    "alligator-bogaloo"
+  ]
+}

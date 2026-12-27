@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7g5uGrswxrTP6gfiLxIxaj",
+    "tituloEnSpotify": "The Complete Prestige Recordings",
+    "via": "api-spotify",
+    "dentroDe": true
+  },
+  "id": "tenor-madness",
+  "titulo": "Tenor Madness",
+  "credito": "Sonny Rollins Quartet",
+  "lideres": [
+    "rollins"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "24 de mayo de 1956"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": "Octubre de 1956"
+  },
+  "sello": "Prestige",
+  "musicos": [
+    {
+      "musico": "rollins",
+      "nombre": "Sonny Rollins",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor",
+      "nota": "solo en \"Tenor Madness\""
+    },
+    {
+      "musico": "garland",
+      "nombre": "Red Garland",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Doce minutos de blues con dos saxos tenores que se pasan la posta: Rollins, redondo y con humor, y Coltrane, más filoso y apurado. Es la única grabación conocida de los dos juntos, con la base del quinteto de Miles. El resto es de Rollins en cuarteto, a sus anchas entre baladas y standards."
+  ],
+  "ids": {
+    "musicbrainz": "ed32cd49-5a77-449f-abdb-2170fb1938de",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Tenor_Madness"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Tenor Madness\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 5fc8fe03-e5aa-4b93-a273-194cdf5b0c1e (1956)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Tenor Madness",
+      "duracion": 736
+    },
+    {
+      "titulo": "When Your Lover Has Gone",
+      "duracion": 371
+    },
+    {
+      "titulo": "Paul's Pal",
+      "duracion": 312
+    },
+    {
+      "titulo": "My Reverie",
+      "duracion": 368
+    },
+    {
+      "titulo": "The Most Beautiful Girl in the World",
+      "duracion": 337
+    }
+  ],
+  "temasFuente": "Wikipedia"
+}

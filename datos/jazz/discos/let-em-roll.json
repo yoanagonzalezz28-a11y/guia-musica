@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1965; acá se usa 1966."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84239",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6GikhGod1ea9wJLMdX7Fk7",
+    "tituloEnSpotify": "Let 'Em Roll",
+    "via": "api-spotify"
+  },
+  "id": "let-em-roll",
+  "titulo": "Let 'em Roll",
+  "credito": "Big John Patton",
+  "lideres": [
+    "john-patton"
+  ],
+  "grabacion": {
+    "desde": 1965,
+    "hasta": 1965,
+    "detalle": "11 de diciembre de 1965"
+  },
+  "edicion": {
+    "anio": 1966,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "john-patton",
+      "nombre": "Big John Patton",
+      "instrumento": "órgano"
+    },
+    {
+      "musico": "hutcherson",
+      "nombre": "Bobby Hutcherson",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": "green",
+      "nombre": "Grant Green",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Otis Finch",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "souljazz"
+  ],
+  "comentario": [
+    "Órgano, guitarra y un invitado poco común en el soul jazz: el vibráfono de Bobby Hutcherson, que enfría el groove y lo vuelve elegante. Patton no apura nada; Grant Green contesta con frases cortas y limpias. Se escucha con el pie marcando el ritmo, del primer tema al último."
+  ],
+  "ids": {
+    "musicbrainz": "6ecd2721-4059-3175-9484-ca0321a1f347",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Let_'Em_Roll_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Let 'Em Roll (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 4203eebb-1dfd-44c9-8611-588be553d988 (1965)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Let 'Em Roll",
+      "duracion": 408
+    },
+    {
+      "titulo": "Latona",
+      "duracion": 444
+    },
+    {
+      "titulo": "The Shadow Of Your Smile",
+      "duracion": 416
+    },
+    {
+      "titulo": "The Turnaround",
+      "duracion": 410
+    },
+    {
+      "titulo": "Jakey",
+      "duracion": 337
+    },
+    {
+      "titulo": "One Step Ahead",
+      "duracion": 387
+    }
+  ],
+  "temasFuente": "Spotify"
+}

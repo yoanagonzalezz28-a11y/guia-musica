@@ -1,0 +1,127 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/61bXefFZqGbVkmb7qzIIOl",
+    "tituloEnSpotify": "Takin' Off (Expanded Edition)",
+    "via": "api-spotify"
+  },
+  "id": "takin-off",
+  "titulo": "Takin' Off",
+  "credito": "Herbie Hancock",
+  "lideres": [
+    "hancock"
+  ],
+  "grabacion": {
+    "desde": 1962,
+    "hasta": 1962,
+    "detalle": "28 de mayo de 1962"
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": "Octubre de 1962"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": "dexter",
+      "nombre": "Dexter Gordon",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Butch Warren",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Higgins",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Hard bop alegre y con mucho blues, de un pianista de 22 años que debuta con seis temas propios. El primero es \"Watermelon Man\", que se volvió un clásico y que él mismo transformó en funk once años después, en *Head Hunters*. Tener a Dexter Gordon y Freddie Hubbard en los vientos ayuda, pero las ideas son suyas."
+  ],
+  "ids": {
+    "musicbrainz": "b481d115-5b42-316b-a525-c669c762c73b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Takin'_Off"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Takin' Off\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición a4de06d8-ec13-3d7e-abf0-42509a1c31f6 (1962)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Watermelon Man",
+      "duracion": 429
+    },
+    {
+      "titulo": "Three Bags Full",
+      "duracion": 327
+    },
+    {
+      "titulo": "Empty Pockets",
+      "duracion": 372
+    },
+    {
+      "titulo": "The Maze",
+      "duracion": 408
+    },
+    {
+      "titulo": "Driftin'",
+      "duracion": 418
+    },
+    {
+      "titulo": "Alone And I",
+      "duracion": 390
+    },
+    {
+      "titulo": "Watermelon Man - Alternate Take",
+      "duracion": 395
+    },
+    {
+      "titulo": "Three Bags Full - Alternate Take",
+      "duracion": 332
+    },
+    {
+      "titulo": "Empty Pockets - Alternate Take",
+      "duracion": 388
+    }
+  ],
+  "temasFuente": "Spotify"
+}

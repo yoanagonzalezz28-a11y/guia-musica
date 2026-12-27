@@ -150,6 +150,8 @@ Se guardan en el `localStorage` de cada navegador, con la clave `banco-musica:ma
 
 El prefijo indica el tipo: `disco:` para lo escuchado, `musico:` para lo visto y `corriente:` para una época estudiada.
 
+**Prefijos por género.** El jazz usa los prefijos sin nada adelante y no cambia nunca, porque ya hay marcas guardadas así. Cada género nuevo suma dos letras propias al principio: post-rock usa `prdisco:`, `prmusico:` y `prcorriente:`. Así, dos fichas con el mismo id en géneros distintos no mezclan sus marcas. El prefijo va en minúsculas, sin guiones ni números (lo exige el validador de `sitio/marcas.js`), y las dos letras de un género no se reutilizan en otro.
+
 ### Regla de conflictos
 
 Vale para importar un archivo, recibir un link y mudar un id renombrado:

@@ -1,0 +1,104 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1966; acá se usa 1967."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6VFSJ5bKlJaZBbJaMPYTXQ",
+    "tituloEnSpotify": "East Broadway Run Down",
+    "via": "api-spotify"
+  },
+  "id": "east-broadway-run-down",
+  "titulo": "East Broadway Run Down",
+  "credito": "Sonny Rollins",
+  "lideres": [
+    "rollins"
+  ],
+  "grabacion": {
+    "desde": 1966,
+    "hasta": 1966,
+    "detalle": "9 de mayo de 1966"
+  },
+  "edicion": {
+    "anio": 1967,
+    "detalle": "Enero de 1967"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "rollins",
+      "nombre": "Sonny Rollins",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta",
+      "nota": "solo en \"East Broadway Run Down\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El tema que da nombre al disco dura veinte minutos y va del swing al ruido, con soplidos y chillidos que rozan el free jazz. Rollins toca sin piano, con Jimmy Garrison y Elvin Jones, la base de Coltrane, y Freddie Hubbard de invitado. Es su lado más arriesgado, y lo último que grabó antes de una pausa de seis años."
+  ],
+  "ids": {
+    "musicbrainz": "33cedddc-0bf3-3ac9-9221-9ad1c7dfdbc0",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "East_Broadway_Run_Down"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"East Broadway Run Down\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición ed1fd9bc-33b0-4cfb-b8c6-f386d09b46b6 (1966)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "East Broadway Run Down",
+      "duracion": 1225
+    },
+    {
+      "titulo": "Blessing In Disguise",
+      "duracion": 743
+    },
+    {
+      "titulo": "We Kiss In A Shadow",
+      "duracion": 337
+    }
+  ],
+  "temasFuente": "Spotify"
+}

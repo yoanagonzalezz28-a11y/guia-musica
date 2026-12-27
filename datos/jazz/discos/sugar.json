@@ -1,0 +1,130 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Wikipedia da el 22 de noviembre de 1970; MusicBrainz y Spotify dan 1971."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "CTI 6005",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/501A8Dtg4ryRJOj2aF93gU",
+    "tituloEnSpotify": "Sugar",
+    "via": "api-spotify"
+  },
+  "id": "sugar",
+  "titulo": "Sugar",
+  "credito": "Stanley Turrentine",
+  "lideres": [
+    "turrentine"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "Noviembre de 1970"
+  },
+  "edicion": {
+    "anio": 1971,
+    "detalle": null
+  },
+  "sello": "CTI",
+  "musicos": [
+    {
+      "musico": "turrentine",
+      "nombre": "Stanley Turrentine",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "benson",
+      "nombre": "George Benson",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "lonnie-liston-smith",
+      "nombre": "Lonnie Liston Smith",
+      "instrumento": "piano eléctrico",
+      "nota": "en \"Sugar\""
+    },
+    {
+      "musico": null,
+      "nombre": "Butch Cornell",
+      "instrumento": "órgano",
+      "nota": "en \"Sunshine Alley\" e \"Impressions\""
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Kaye",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Landrum",
+      "instrumento": "congas",
+      "nota": "en \"Sunshine Alley\" e \"Impressions\""
+    }
+  ],
+  "personalNota": "Personal del disco original según Wikipedia. La versión en vivo de \"Sugar\" que agregan las reediciones es de 1971, con otro grupo.",
+  "corrientes": [
+    "souljazz"
+  ],
+  "comentario": [
+    "Un tema con alma de blues que camina despacio y con todo el sabor del mundo: \"Sugar\" es de esos temas que se quedan pegados. Turrentine toca con sonido ancho, junto a Freddie Hubbard y George Benson. Con tres temas largos, incluida una \"Impressions\" de Coltrane llevada al groove, es uno de los discos que definieron el sonido del sello CTI."
+  ],
+  "ids": {
+    "musicbrainz": "e3d3987f-a55c-3db4-b1fb-2aeea0d2950b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sugar_(Stanley_Turrentine_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sugar (Stanley Turrentine album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición fa671d53-2b05-4978-a56b-06dad6b70033 (1971)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Sugar",
+      "duracion": 605
+    },
+    {
+      "titulo": "Sunshine Alley",
+      "duracion": 646
+    },
+    {
+      "titulo": "Impressions",
+      "duracion": 851
+    },
+    {
+      "titulo": "Sugar - Live",
+      "duracion": 870
+    }
+  ],
+  "temasFuente": "Spotify"
+}

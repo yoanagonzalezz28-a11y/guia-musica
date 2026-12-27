@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "PRLP 7129",
+  "lugar": "Van Gelder, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0dyIXPKoUBt1vFJHX57dqt",
+    "tituloEnSpotify": "Relaxin' With The Miles Davis Quintet",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "relaxin-with-the-miles-davis-quintet",
+  "titulo": "Relaxin' with the Miles Davis Quintet",
+  "credito": "Miles Davis Quintet",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "11 de mayo y 26 de octubre de 1956"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": "Marzo de 1958"
+  },
+  "sello": "Prestige",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "garland",
+      "nombre": "Red Garland",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El primer gran quinteto en versión distendida: standards a medio tiempo, sordina en la trompeta y una base que camina con elegancia. Sale de las mismas dos sesiones que *Cookin'*, *Workin'* y *Steamin'*. \"If I Were a Bell\" y \"Oleo\" muestran bien el contraste entre lo poco que toca Miles y lo mucho que toca Coltrane."
+  ],
+  "ids": {
+    "musicbrainz": "afb1433e-c8b6-3924-8798-c494a3040346",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Relaxin'_with_the_Miles_Davis_Quintet"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Relaxin' with the Miles Davis Quintet\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7975cfc2-47f0-4926-846b-319290c83f79 (1958)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "If I Were A Bell",
+      "duracion": 495
+    },
+    {
+      "titulo": "You're My Everything",
+      "duracion": 317
+    },
+    {
+      "titulo": "I Could Write A Book",
+      "duracion": 308
+    },
+    {
+      "titulo": "Oleo",
+      "duracion": 378
+    },
+    {
+      "titulo": "It Could Happen To You",
+      "duracion": 397
+    },
+    {
+      "titulo": "Woody'N You",
+      "duracion": 303
+    }
+  ],
+  "temasFuente": "Spotify"
+}

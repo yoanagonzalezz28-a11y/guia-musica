@@ -1,0 +1,129 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Casa de los Coltrane, Dix Hills, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2zZ8GEFfH3HrIRC5UPyJRy",
+    "tituloEnSpotify": "A Monastic Trio",
+    "via": "api-spotify"
+  },
+  "id": "a-monastic-trio",
+  "titulo": "A Monastic Trio",
+  "credito": "Alice Coltrane",
+  "lideres": [
+    "alice"
+  ],
+  "grabacion": {
+    "desde": 1968,
+    "hasta": 1968,
+    "detalle": "29 de enero y 6 de junio de 1968"
+  },
+  "edicion": {
+    "anio": 1968,
+    "detalle": "Diciembre de 1968"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "alice",
+      "nombre": "Alice Coltrane",
+      "instrumento": "piano, arpa"
+    },
+    {
+      "musico": "sanders",
+      "nombre": "Pharoah Sanders",
+      "instrumento": "saxo tenor, flauta, clarinete bajo",
+      "nota": "en \"Lord, Help Me to Be\", \"The Sun\" y \"Ohnedaruth\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Rashied Ali",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Ben Riley",
+      "instrumento": "batería",
+      "nota": "en \"Lord, Help Me to Be\", \"The Sun\" y \"Ohnedaruth\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Un piano que rueda como agua y un arpa que casi no pisa el suelo: así empieza la carrera solista de Alice Coltrane. Lo grabó en su casa, un año después de la muerte de John, como homenaje, y con músicos de su último grupo. Es más íntimo que lo que vino después, y ya está ahí su mundo espiritual."
+  ],
+  "ids": {
+    "musicbrainz": "ecea99b6-d301-3b2f-9312-ef9754e1477f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "A_Monastic_Trio"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"A Monastic Trio\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición bbc39f40-3c81-4af3-bbdb-c662925e69eb (1968)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Lord Help Me To Be",
+      "duracion": 454
+    },
+    {
+      "titulo": "The Sun",
+      "duracion": 245
+    },
+    {
+      "titulo": "Ohnedaruth",
+      "duracion": 473
+    },
+    {
+      "titulo": "Gospel Trane",
+      "duracion": 408
+    },
+    {
+      "titulo": "I Want To See You",
+      "duracion": 406
+    },
+    {
+      "titulo": "Lovely Sky Boat",
+      "duracion": 415
+    },
+    {
+      "titulo": "Oceanic Beloved",
+      "duracion": 262
+    },
+    {
+      "titulo": "Atomic Peace",
+      "duracion": 356
+    },
+    {
+      "titulo": "Altruvista",
+      "duracion": 416
+    }
+  ],
+  "temasFuente": "Spotify"
+}

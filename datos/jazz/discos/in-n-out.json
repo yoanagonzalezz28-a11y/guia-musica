@@ -1,0 +1,120 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1964; acá se usa 1965."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84166",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4KI0kC5rANmc5YeXyNshDr",
+    "tituloEnSpotify": "In 'n Out (The Rudy Van Gelder Edition)",
+    "via": "api-spotify"
+  },
+  "id": "in-n-out",
+  "titulo": "In 'n Out",
+  "credito": "Joe Henderson",
+  "lideres": [
+    "henderson"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "10 de abril de 1964"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": "Enero de 1965"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "henderson",
+      "nombre": "Joe Henderson",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "dorham",
+      "nombre": "Kenny Dorham",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Davis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Henderson arranca a toda velocidad, con un solo lleno de vueltas y filo que no pierde nunca el hilo. Lo empujan McCoy Tyner y Elvin Jones, que por esos años tocaban con Coltrane, y lo equilibra la trompeta cálida de Kenny Dorham, su compañero de esos años. \"Punjab\" y \"Serenity\" muestran su mano como compositor."
+  ],
+  "ids": {
+    "musicbrainz": "57a34c76-bf98-38ee-95ac-63e9fe607433",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "In_'n_Out"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"In 'n Out\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 58dd7902-b3f1-4925-88e9-322adf6b859c (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "In 'N Out",
+      "duracion": 624
+    },
+    {
+      "titulo": "Punjab",
+      "duracion": 548
+    },
+    {
+      "titulo": "Serenity",
+      "duracion": 376
+    },
+    {
+      "titulo": "Short Story",
+      "duracion": 431
+    },
+    {
+      "titulo": "Brown's Town",
+      "duracion": 383
+    },
+    {
+      "titulo": "In 'N Out - Alternate Take",
+      "duracion": 556
+    }
+  ],
+  "temasFuente": "Spotify"
+}

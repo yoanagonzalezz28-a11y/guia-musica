@@ -1,0 +1,112 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/61ZMZem0tvxv63NqN8mesY",
+    "tituloEnSpotify": "Newk's Time",
+    "via": "api-spotify"
+  },
+  "id": "newk-s-time",
+  "titulo": "Newk's Time",
+  "credito": "Sonny Rollins",
+  "lideres": [
+    "rollins"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "22 de septiembre de 1957"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "rollins",
+      "nombre": "Sonny Rollins",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "wynton-kelly",
+      "nombre": "Wynton Kelly",
+      "instrumento": "piano",
+      "nota": "no toca en \"The Surrey with the Fringe on Top\""
+    },
+    {
+      "musico": null,
+      "nombre": "Doug Watkins",
+      "instrumento": "contrabajo",
+      "nota": "no toca en \"The Surrey with the Fringe on Top\""
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Rollins en plena forma, con un sonido enorme y un cuarteto que empuja sin parar. En \"The Surrey with the Fringe on Top\" se quedan solos el saxo y la batería de Philly Joe Jones, y no hace falta nadie más. El título viene de su apodo, Newk, por su parecido con el beisbolista Don Newcombe."
+  ],
+  "ids": {
+    "musicbrainz": "9ca22d32-f74c-3725-8936-352bcec72073",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Newk's_Time"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Newk's Time\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición f574d1c1-25fa-423e-92fb-231ca9db968a (1959)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Tune Up",
+      "duracion": 345
+    },
+    {
+      "titulo": "Asiatic Raes",
+      "duracion": 357
+    },
+    {
+      "titulo": "Wonderful! Wonderful!",
+      "duracion": 360
+    },
+    {
+      "titulo": "The Surrey With The Fringe On Top",
+      "duracion": 392
+    },
+    {
+      "titulo": "Blues For Philly Joe",
+      "duracion": 404
+    },
+    {
+      "titulo": "Namely You",
+      "duracion": 198
+    }
+  ],
+  "temasFuente": "Spotify"
+}

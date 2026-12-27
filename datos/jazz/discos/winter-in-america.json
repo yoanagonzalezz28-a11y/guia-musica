@@ -1,0 +1,122 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "D&B Sound, Silver Spring, Maryland",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2wg5odL4oUsDISjIuNApyK",
+    "tituloEnSpotify": "Winter in America",
+    "via": "api-spotify"
+  },
+  "id": "winter-in-america",
+  "titulo": "Winter in America",
+  "credito": "Gil Scott-Heron y Brian Jackson",
+  "lideres": [
+    "gil-scott-heron"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": "4 y 5 de septiembre y 15 de octubre de 1973"
+  },
+  "edicion": {
+    "anio": 1974,
+    "detalle": "Mayo de 1974"
+  },
+  "sello": "Strata-East",
+  "musicos": [
+    {
+      "musico": "gil-scott-heron",
+      "nombre": "Gil Scott-Heron",
+      "instrumento": "voz, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Brian Jackson",
+      "instrumento": "piano, piano eléctrico, flauta, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Danny Bowens",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Adams",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "souljazz"
+  ],
+  "comentario": [
+    "Piano eléctrico, flauta y una voz grave que cuenta la vida en los barrios negros de Estados Unidos en los 70. Casi todo es íntimo y despojado, salvo \"The Bottle\", un tema bailable sobre el alcoholismo que hizo conocido al disco. En \"H2Ogate Blues\" Scott-Heron habla más de lo que canta, y ahí se escucha venir el rap."
+  ],
+  "ids": {
+    "musicbrainz": "63b98f81-cdf4-3d6f-a062-7a435fd8b81c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Winter_in_America"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Winter in America\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición d3dd2059-6422-46e1-8d9e-217eaa0aa80a (1974)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Peace Go with You, Brother (As-Salaam-Alaikum)",
+      "duracion": 332
+    },
+    {
+      "titulo": "Rivers of My Fathers",
+      "duracion": 513
+    },
+    {
+      "titulo": "A Very Precious Time",
+      "duracion": 316
+    },
+    {
+      "titulo": "Back Home",
+      "duracion": 174
+    },
+    {
+      "titulo": "The Bottle",
+      "duracion": 318
+    },
+    {
+      "titulo": "Song for Bobby Smith",
+      "duracion": 287
+    },
+    {
+      "titulo": "Your Daddy Loves You",
+      "duracion": 181
+    },
+    {
+      "titulo": "H2Ogate Blues",
+      "duracion": 506
+    },
+    {
+      "titulo": "Peace Go with You, Brother (Wa-Alaikum-Salaam)",
+      "duracion": 74
+    }
+  ],
+  "temasFuente": "Spotify"
+}

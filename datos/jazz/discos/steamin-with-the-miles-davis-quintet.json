@@ -1,0 +1,116 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "PRLP 7200",
+  "lugar": "Van Gelder, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0Q0bftWuBSwZAHBKZr0lxB",
+    "tituloEnSpotify": "Steamin' With The Miles Davis Quintet",
+    "via": "api-spotify"
+  },
+  "id": "steamin-with-the-miles-davis-quintet",
+  "titulo": "Steamin' with the Miles Davis Quintet",
+  "credito": "Miles Davis Quintet",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "11 de mayo y 26 de octubre de 1956"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": null
+  },
+  "sello": "Prestige",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor",
+      "nota": "no toca en \"Something I Dreamed Last Night\" ni en \"When I Fall in Love\""
+    },
+    {
+      "musico": "garland",
+      "nombre": "Red Garland",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Baladas con sordina que parecen dichas al oído y, al lado, un \"Salt Peanuts\" a toda velocidad para que se luzca Philly Joe Jones. Es el último en publicarse de los cuatro discos que salieron de dos sesiones de 1956. \"When I Fall in Love\", sin saxo, es una de las baladas más delicadas del grupo."
+  ],
+  "ids": {
+    "musicbrainz": "f0b72e4b-e2af-32e5-aa4a-5005deb2db17",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Steamin'_with_the_Miles_Davis_Quintet"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Steamin' with the Miles Davis Quintet\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0c266559-4ccd-4713-ba0e-6b8a08d330bc (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Surrey With The Fringe On Top",
+      "duracion": 544
+    },
+    {
+      "titulo": "Salt Peanuts",
+      "duracion": 367
+    },
+    {
+      "titulo": "Something I Dreamed Last Night",
+      "duracion": 373
+    },
+    {
+      "titulo": "Diane",
+      "duracion": 469
+    },
+    {
+      "titulo": "Well You Needn't",
+      "duracion": 380
+    },
+    {
+      "titulo": "When I Fall In Love",
+      "duracion": 264
+    }
+  ],
+  "temasFuente": "Spotify"
+}

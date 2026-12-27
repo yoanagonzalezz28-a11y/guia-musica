@@ -1,0 +1,106 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "A-66",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1G3jdGqZNUrC8ZDesZB8xp",
+    "tituloEnSpotify": "Crescent",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "crescent",
+  "titulo": "Crescent",
+  "credito": "John Coltrane Quartet",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "27 de abril y 1 de junio de 1964"
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": "Julio de 1964"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "El Coltrane más sereno y hondo, a meses de *A Love Supreme*. \"Wise One\" y \"Lonnie's Lament\" son baladas graves, casi rezos, y en la segunda el solo largo es del contrabajo de Jimmy Garrison. Son cinco temas propios, sin una nota de más. Si *A Love Supreme* te abrió la puerta, seguí por acá."
+  ],
+  "ids": {
+    "musicbrainz": "eab35e92-f601-37b6-a94b-a31e6dfc1185",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Crescent_(John_Coltrane_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Crescent (John Coltrane album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición af4bd748-9941-47bb-a1fe-eb7225be27bc (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Crescent",
+      "duracion": 524
+    },
+    {
+      "titulo": "Wise One",
+      "duracion": 544
+    },
+    {
+      "titulo": "Bessie's Blues",
+      "duracion": 215
+    },
+    {
+      "titulo": "Lonnie's Lament",
+      "duracion": 708
+    },
+    {
+      "titulo": "The Drum Thing",
+      "duracion": 443
+    }
+  ],
+  "temasFuente": "Spotify"
+}

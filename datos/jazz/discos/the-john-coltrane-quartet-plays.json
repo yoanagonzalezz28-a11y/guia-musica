@@ -1,0 +1,120 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "A-85",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1xC8X9UKK4zc3GN2ZzRL8B",
+    "tituloEnSpotify": "The John Coltrane Quartet Plays (Expanded Edition)",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "the-john-coltrane-quartet-plays",
+  "titulo": "The John Coltrane Quartet Plays",
+  "credito": "John Coltrane Quartet",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1965,
+    "hasta": 1965,
+    "detalle": "17 y 18 de febrero y 17 de mayo de 1965"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": "Agosto de 1965"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Davis",
+      "instrumento": "contrabajo",
+      "nota": "en \"Nature Boy\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Un cuarteto que empieza a romper sus propias costuras, justo después de *A Love Supreme*. Coltrane agarra \"Chim Chim Cheree\", de *Mary Poppins*, y la lleva muy lejos de la película; \"Nature Boy\" flota sobre dos contrabajos. Es un disco de transición, con un pie en la melodía y otro en la tormenta que venía."
+  ],
+  "ids": {
+    "musicbrainz": "5240747a-5bce-32e0-bfef-8c98bf4b71cd",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_John_Coltrane_Quartet_Plays"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The John Coltrane Quartet Plays\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición b5ef1e12-fffa-35ea-b12f-63b6b8502256 (1965)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Chim Chim Cheree",
+      "duracion": 419
+    },
+    {
+      "titulo": "Brazilia",
+      "duracion": 777
+    },
+    {
+      "titulo": "Nature Boy",
+      "duracion": 484
+    },
+    {
+      "titulo": "Song Of Praise",
+      "duracion": 591
+    },
+    {
+      "titulo": "Feelin' Good",
+      "duracion": 389
+    },
+    {
+      "titulo": "Nature Boy - First Version",
+      "duracion": 427
+    },
+    {
+      "titulo": "Nature Boy",
+      "duracion": 484
+    }
+  ],
+  "temasFuente": "Spotify"
+}

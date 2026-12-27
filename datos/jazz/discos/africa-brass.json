@@ -1,0 +1,198 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "personal",
+      "texto": "En \"Greensleeves\", Wikipedia pone a Paul Chambers como segundo contrabajo y MusicBrainz a Jimmy Garrison."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/54B5DULjLw5NjLOhn8kXXB",
+    "tituloEnSpotify": "Africa/Brass",
+    "via": "api-spotify"
+  },
+  "id": "africa-brass",
+  "titulo": "Africa/Brass",
+  "credito": "John Coltrane Quartet",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "23 de mayo y 7 de junio de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "1 de septiembre de 1961"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "dolphy",
+      "nombre": "Eric Dolphy",
+      "instrumento": "saxo alto, clarinete bajo, flauta, orquestación"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano, orquestación"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "booker-little",
+      "nombre": "Booker Little",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta",
+      "nota": "en \"Greensleeves\""
+    },
+    {
+      "musico": null,
+      "nombre": "Julius Watkins",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Northern",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Robert Swisshelm",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Jim Buffington",
+      "instrumento": "corno francés",
+      "nota": "en \"Greensleeves\""
+    },
+    {
+      "musico": null,
+      "nombre": "Don Corrado",
+      "instrumento": "corno francés",
+      "nota": "en \"Africa\" y \"Blues Minor\""
+    },
+    {
+      "musico": null,
+      "nombre": "Britt Woodman",
+      "instrumento": "trombón",
+      "nota": "en \"Africa\" y \"Blues Minor\""
+    },
+    {
+      "musico": null,
+      "nombre": "Julian Priester",
+      "instrumento": "bombardino",
+      "nota": "en \"Greensleeves\""
+    },
+    {
+      "musico": null,
+      "nombre": "Charles Greenlee",
+      "instrumento": "bombardino",
+      "nota": "en \"Greensleeves\""
+    },
+    {
+      "musico": null,
+      "nombre": "Carl Bowman",
+      "instrumento": "bombardino",
+      "nota": "en \"Africa\" y \"Blues Minor\""
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Barber",
+      "instrumento": "tuba"
+    },
+    {
+      "musico": null,
+      "nombre": "Pat Patrick",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Garvin Bushell",
+      "instrumento": "flautín, maderas",
+      "nota": "en \"Greensleeves\""
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo",
+      "nota": "en \"Greensleeves\""
+    },
+    {
+      "musico": null,
+      "nombre": "Art Davis",
+      "instrumento": "contrabajo",
+      "nota": "en \"Africa\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "El cuarteto de Coltrane rodeado de cornos, bombardinos y tuba, que suenan como un bosque en movimiento. \"Africa\" se apoya en dos contrabajos y un ritmo hipnótico, y \"Greensleeves\" repite la receta de \"My Favorite Things\" con una canción inglesa tradicional. Es su debut en Impulse!, con 21 músicos en total entre las dos sesiones."
+  ],
+  "ids": {
+    "musicbrainz": "0da774d3-40be-3971-bb40-68361009a3b4",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Africa/Brass"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Africa/Brass\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 9a08c3d4-57ca-44d4-80d4-782bbfcb80f9 (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Africa",
+      "duracion": 988
+    },
+    {
+      "titulo": "Greensleeves",
+      "duracion": 601
+    },
+    {
+      "titulo": "Blues Minor",
+      "duracion": 440
+    }
+  ],
+  "temasFuente": "Spotify"
+}

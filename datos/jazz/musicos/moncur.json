@@ -1,0 +1,53 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "moncur",
+  "nombre": "Grachan Moncur III",
+  "nacimiento": {
+    "anio": 1937,
+    "lugar": "Nueva York"
+  },
+  "muerte": {
+    "anio": 2022
+  },
+  "instrumentos": [
+    "trombón",
+    "composición"
+  ],
+  "corrientes": [
+    "modal"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/5NrnFpBCv4Z43MgMVXfrrY",
+  "resumen": "Trombonista y compositor de temas misteriosos y con mucho espacio. Fue clave en los discos más aventureros de Jackie McLean y después se acercó al free jazz con Archie Shepp.",
+  "epocas": [
+    {
+      "titulo": "Con Jackie McLean en Blue Note",
+      "desde": 1963,
+      "hasta": 1964,
+      "texto": "",
+      "discoClave": {
+        "disco": "evolution",
+        "explicacion": "Su debut, entre el hard bop y la vanguardia."
+      },
+      "discos": [
+        "one-step-beyond",
+        "destination-out"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-grachan-moncur-iii"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "evolution",
+    "one-step-beyond",
+    "destination-out"
+  ]
+}

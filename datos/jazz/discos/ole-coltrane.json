@@ -1,0 +1,119 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "SD 1373",
+  "lugar": "A&R, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5BGkenbuo3xY3CRblRPj8K",
+    "tituloEnSpotify": "Olé Coltrane (Deluxe Edition)",
+    "via": "api-spotify"
+  },
+  "id": "ole-coltrane",
+  "titulo": "Olé Coltrane",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "25 de mayo de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "Noviembre de 1961"
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo soprano, saxo tenor"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "dolphy",
+      "nombre": "Eric Dolphy",
+      "instrumento": "flauta, saxo alto",
+      "nota": "figuraba con el seudónimo George Lane"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Davis",
+      "instrumento": "contrabajo",
+      "nota": "en \"Olé\" y \"Dahomey Dance\""
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Dieciocho minutos de trance español: dos contrabajos, un ritmo que gira y un saxo soprano que no se cansa. \"Olé\" toma la melodía de la canción popular \"El Vito\" y la estira hasta el límite. Del otro lado están el blues \"Dahomey Dance\" y \"Aisha\", una balada hermosa de McCoy Tyner. Fue uno de sus últimos trabajos para Atlantic."
+  ],
+  "ids": {
+    "musicbrainz": "9ba035a7-3f7c-3d96-9e07-0e0d45af41af",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Olé_Coltrane"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Olé Coltrane\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 9821f5cf-c371-4c04-95bf-d6bd135f0803 (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Ole",
+      "duracion": 1099
+    },
+    {
+      "titulo": "Dahomey Dance",
+      "duracion": 650
+    },
+    {
+      "titulo": "Aisha",
+      "duracion": 465
+    },
+    {
+      "titulo": "To Her Ladyship",
+      "duracion": 540
+    }
+  ],
+  "temasFuente": "Spotify"
+}

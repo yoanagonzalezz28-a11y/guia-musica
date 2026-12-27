@@ -1,0 +1,136 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Columbia 30th Street, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/68A4o4tkirJRFYbO9Ag0YZ",
+    "tituloEnSpotify": "Someday My Prince Will Come",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "someday-my-prince-will-come",
+  "titulo": "Someday My Prince Will Come",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "7, 20 y 21 de marzo de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "11 de diciembre de 1961"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "mobley",
+      "nombre": "Hank Mobley",
+      "instrumento": "saxo tenor",
+      "nota": "no toca en \"Teo\""
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Someday My Prince Will Come\" y \"Teo\""
+    },
+    {
+      "musico": "wynton-kelly",
+      "nombre": "Wynton Kelly",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Cobb",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería",
+      "nota": "solo en \"Blues No. 2\", tema agregado en la reedición"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Un vals de Disney convertido en jazz sin una gota de azúcar. El grupo suena relajado y brillante, con Wynton Kelly en el piano y Hank Mobley en el saxo; Coltrane, que ya se había ido, vuelve en dos temas. Es un disco amable y fácil de querer, mitad standards y mitad temas de Miles."
+  ],
+  "ids": {
+    "musicbrainz": "7f5e9a98-d9db-3310-ad31-12e5593f3c9b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Someday_My_Prince_Will_Come_(Miles_Davis_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Someday My Prince Will Come (Miles Davis album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición da0586b2-bb27-484b-a607-056e6f7feabf (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Someday My Prince Will Come",
+      "duracion": 542
+    },
+    {
+      "titulo": "Old Folks",
+      "duracion": 314
+    },
+    {
+      "titulo": "Pfrancing",
+      "duracion": 510
+    },
+    {
+      "titulo": "Drad Dog",
+      "duracion": 289
+    },
+    {
+      "titulo": "Teo",
+      "duracion": 573
+    },
+    {
+      "titulo": "I Thought About You",
+      "duracion": 292
+    },
+    {
+      "titulo": "Blues No. 2",
+      "duracion": 425
+    },
+    {
+      "titulo": "Someday My Prince Will Come - Alternate Take",
+      "duracion": 334
+    }
+  ],
+  "temasFuente": "Spotify"
+}

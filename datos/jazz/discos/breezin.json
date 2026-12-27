@@ -1,0 +1,147 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Capitol, Hollywood",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1ei5QjnfB7PHINJOH8Gft5",
+    "tituloEnSpotify": "Breezin' (Expanded)",
+    "via": "api-spotify"
+  },
+  "id": "breezin",
+  "titulo": "Breezin'",
+  "credito": "George Benson",
+  "lideres": [
+    "benson"
+  ],
+  "grabacion": {
+    "desde": 1976,
+    "hasta": 1976,
+    "detalle": "6 a 8 de enero de 1976"
+  },
+  "edicion": {
+    "anio": 1976,
+    "detalle": "19 de marzo de 1976"
+  },
+  "sello": "Warner Bros.",
+  "musicos": [
+    {
+      "musico": "benson",
+      "nombre": "George Benson",
+      "instrumento": "guitarra, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Jorge Dalto",
+      "instrumento": "piano, clavinet"
+    },
+    {
+      "musico": null,
+      "nombre": "Ronnie Foster",
+      "instrumento": "piano eléctrico, Minimoog"
+    },
+    {
+      "musico": null,
+      "nombre": "Phil Upchurch",
+      "instrumento": "guitarra, bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Stanley Banks",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Harvey Mason",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Ralph MacDonald",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Bennie Maupin",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Claus Ogerman",
+      "instrumento": "arreglos y dirección"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "souljazz"
+  ],
+  "comentario": [
+    "Guitarra de seda, cuerdas y un groove liviano como una brisa, que es lo que promete el título. Benson canta en un solo tema, \"This Masquerade\", con un piano memorable del argentino Jorge Dalto, y ganó con él un Grammy. Llegó al número uno en Estados Unidos y es uno de los discos de jazz más vendidos de la historia."
+  ],
+  "ids": {
+    "musicbrainz": "1f5694c1-300e-3b48-84df-fd862272f06d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Breezin'"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Breezin'\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 468a6545-f551-4382-a75c-50fe66ae6fcf (1976)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Breezin'",
+      "duracion": 342
+    },
+    {
+      "titulo": "This Masquerade",
+      "duracion": 483
+    },
+    {
+      "titulo": "Six to Four",
+      "duracion": 312
+    },
+    {
+      "titulo": "Affirmation",
+      "duracion": 419
+    },
+    {
+      "titulo": "So This Is Love?",
+      "duracion": 424
+    },
+    {
+      "titulo": "Lady",
+      "duracion": 361
+    },
+    {
+      "titulo": "Shark Bite",
+      "duracion": 372
+    },
+    {
+      "titulo": "Down Here on the Ground",
+      "duracion": 550
+    },
+    {
+      "titulo": "This Masquerade - Edit",
+      "duracion": 197
+    }
+  ],
+  "temasFuente": "Spotify"
+}

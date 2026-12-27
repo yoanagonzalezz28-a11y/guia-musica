@@ -1,0 +1,156 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Columbia 30th Street, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4ONkvBCQrd2A8qJ5Cw6FYo",
+    "tituloEnSpotify": "Sorcerer (feat. Wayne Shorter, Herbie Hancock, Ron Carter & Tony Williams)",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "sorcerer",
+  "titulo": "Sorcerer",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1967,
+    "hasta": 1967,
+    "detalle": "16 a 24 de mayo de 1967; \"Nothing Like You\", 21 de agosto de 1962"
+  },
+  "edicion": {
+    "anio": 1967,
+    "detalle": "23 de octubre de 1967"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta",
+      "nota": "no toca en \"Pee Wee\""
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "tonyw",
+      "nombre": "Tony Williams",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Dorough",
+      "instrumento": "voz",
+      "nota": "solo en \"Nothing Like You\""
+    },
+    {
+      "musico": "gilevans",
+      "nombre": "Gil Evans",
+      "instrumento": "arreglos",
+      "nota": "solo en \"Nothing Like You\""
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Rehak",
+      "instrumento": "trombón",
+      "nota": "solo en \"Nothing Like You\""
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo",
+      "nota": "solo en \"Nothing Like You\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Cobb",
+      "instrumento": "batería",
+      "nota": "solo en \"Nothing Like You\""
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Bobo",
+      "instrumento": "bongós",
+      "nota": "solo en \"Nothing Like You\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Melodías que parecen flotar mientras por debajo la batería de Tony Williams no se queda quieta. Es el tercero de los discos de estudio del segundo quinteto, hecho con temas del grupo: \"Masqualero\", \"Prince of Darkness\", \"The Sorcerer\". El cierre, con la voz de Bob Dorough, es de 1962 y parece de otro disco."
+  ],
+  "ids": {
+    "musicbrainz": "3c17dc33-ff39-3ac0-a190-847f42e4d03c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sorcerer_(Miles_Davis_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sorcerer (Miles Davis album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0ecf47b4-a5f2-4765-ba31-d5bdeb41a475 (1967)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Prince of Darkness",
+      "duracion": 393
+    },
+    {
+      "titulo": "Pee Wee",
+      "duracion": 292
+    },
+    {
+      "titulo": "Masqualero",
+      "duracion": 538
+    },
+    {
+      "titulo": "The Sorcerer",
+      "duracion": 314
+    },
+    {
+      "titulo": "Limbo",
+      "duracion": 442
+    },
+    {
+      "titulo": "Vonetta",
+      "duracion": 342
+    },
+    {
+      "titulo": "Nothing Like You",
+      "duracion": 117
+    }
+  ],
+  "temasFuente": "Spotify"
+}

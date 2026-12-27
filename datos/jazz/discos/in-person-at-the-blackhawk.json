@@ -1,0 +1,212 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 2003; acá se usa 1961."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Black Hawk, San Francisco",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5PQYdCNagyzTfZeAn6MLXn",
+    "tituloEnSpotify": "Miles Davis - In Person Friday And Saturday Nights At The Blackhawk, Complete",
+    "via": "api-spotify"
+  },
+  "id": "in-person-at-the-blackhawk",
+  "titulo": "In Person Friday and Saturday Nights at the Blackhawk",
+  "credito": "Miles Davis Quintet",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "21 y 22 de abril de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "Dos LP en septiembre de 1961; edición completa en 2003"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "mobley",
+      "nombre": "Hank Mobley",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "wynton-kelly",
+      "nombre": "Wynton Kelly",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Cobb",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Dos noches de club con un grupo que tiene ganas de tocar: más rápido, más suelto y más blusero que en el estudio. Fue la primera vez que grabaron a Miles en vivo en un club con su propia banda. Wynton Kelly se lleva buena parte del disco, y la edición completa conserva los sets enteros."
+  ],
+  "ids": {
+    "musicbrainz": "87cb52f6-647f-36d2-8dd1-05232420c8cc",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "In_Person_Friday_and_Saturday_Nights_at_the_Blackhawk,_Complete"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"In Person Friday and Saturday Nights at the Blackhawk, Complete\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 155ddea1-4352-4d00-9ef3-9e8ac4e6a8f2 (2003)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Oleo",
+      "duracion": 416
+    },
+    {
+      "titulo": "No Blues",
+      "duracion": 1034
+    },
+    {
+      "titulo": "Bye Bye (Theme)",
+      "duracion": 171
+    },
+    {
+      "titulo": "If I Were A Bell",
+      "duracion": 764
+    },
+    {
+      "titulo": "Fran Dance",
+      "duracion": 458
+    },
+    {
+      "titulo": "On Green Dolphin Street",
+      "duracion": 732
+    },
+    {
+      "titulo": "The Theme",
+      "duracion": 45
+    },
+    {
+      "titulo": "All Of You",
+      "duracion": 948
+    },
+    {
+      "titulo": "Neo",
+      "duracion": 619
+    },
+    {
+      "titulo": "I Thought About You",
+      "duracion": 304
+    },
+    {
+      "titulo": "Bye Bye Blackbird",
+      "duracion": 586
+    },
+    {
+      "titulo": "Walkin'",
+      "duracion": 857
+    },
+    {
+      "titulo": "Love, I've Found You",
+      "duracion": 114
+    },
+    {
+      "titulo": "If I Were A Bell",
+      "duracion": 764
+    },
+    {
+      "titulo": "So What",
+      "duracion": 735
+    },
+    {
+      "titulo": "No Blues",
+      "duracion": 27
+    },
+    {
+      "titulo": "On Green Dolphin Street",
+      "duracion": 725
+    },
+    {
+      "titulo": "Walkin'",
+      "duracion": 744
+    },
+    {
+      "titulo": "'Round Midnight",
+      "duracion": 449
+    },
+    {
+      "titulo": "Well You Needn't",
+      "duracion": 482
+    },
+    {
+      "titulo": "The Theme",
+      "duracion": 18
+    },
+    {
+      "titulo": "Autumn Leaves",
+      "duracion": 705
+    },
+    {
+      "titulo": "Neo",
+      "duracion": 749
+    },
+    {
+      "titulo": "Two Bass Hit",
+      "duracion": 276
+    },
+    {
+      "titulo": "Bye Bye (Theme)",
+      "duracion": 207
+    },
+    {
+      "titulo": "Love, I've Found You",
+      "duracion": 115
+    },
+    {
+      "titulo": "I Thought About You",
+      "duracion": 332
+    },
+    {
+      "titulo": "Someday My Prince Will Come",
+      "duracion": 579
+    },
+    {
+      "titulo": "Softly as in a Morning Sunrise",
+      "duracion": 521
+    }
+  ],
+  "temasFuente": "Spotify"
+}

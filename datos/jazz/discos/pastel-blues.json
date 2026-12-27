@@ -1,0 +1,127 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/31pd81sWDaK2pP3ok5892z",
+    "tituloEnSpotify": "Pastel Blues",
+    "via": "api-spotify"
+  },
+  "id": "pastel-blues",
+  "titulo": "Pastel Blues",
+  "credito": "Nina Simone",
+  "lideres": [
+    "nina"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1965,
+    "detalle": "1964 y 1965"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": "1 de octubre de 1965"
+  },
+  "sello": "Philips",
+  "musicos": [
+    {
+      "musico": "nina",
+      "nombre": "Nina Simone",
+      "instrumento": "voz, piano, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Schackman",
+      "instrumento": "guitarra, armónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Rudy Stevenson",
+      "instrumento": "guitarra, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Lisle Atkinson",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Bobby Hamilton",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "souljazz"
+  ],
+  "comentario": [
+    "Blues de todos los colores, desde \"Be My Husband\", casi a pura voz y golpes, hasta una \"Strange Fruit\" que hiela la sangre. El cierre es \"Sinnerman\", diez minutos de piano y palmas que no paran de crecer. Es Nina Simone en su versión más cruda, en plena lucha por los derechos civiles."
+  ],
+  "ids": {
+    "musicbrainz": "1b3233e2-15ed-344e-bc8e-6630455db87f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Pastel_Blues"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Pastel Blues\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 8631005a-2d76-43bd-9002-e077f01ca23f (1965)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Be My Husband",
+      "duracion": 201
+    },
+    {
+      "titulo": "Nobody Knows You When You're Down And Out",
+      "duracion": 158
+    },
+    {
+      "titulo": "End Of The Line",
+      "duracion": 175
+    },
+    {
+      "titulo": "Trouble In Mind",
+      "duracion": 161
+    },
+    {
+      "titulo": "Tell Me More And More And Then Some",
+      "duracion": 188
+    },
+    {
+      "titulo": "Chilly Winds Don't Blow",
+      "duracion": 241
+    },
+    {
+      "titulo": "Ain't No Use",
+      "duracion": 181
+    },
+    {
+      "titulo": "Strange Fruit",
+      "duracion": 209
+    },
+    {
+      "titulo": "Sinnerman",
+      "duracion": 622
+    }
+  ],
+  "temasFuente": "Spotify"
+}

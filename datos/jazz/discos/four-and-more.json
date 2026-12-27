@@ -1,0 +1,123 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Philharmonic Hall, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1oIZBAdJ2QojYwnNCzGDNW",
+    "tituloEnSpotify": "\"Four\" & More (2022 Remaster)",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "four-and-more",
+  "titulo": "\"Four\" & More",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "12 de febrero de 1964"
+  },
+  "edicion": {
+    "anio": 1966,
+    "detalle": "17 de enero de 1966"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "George Coleman",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "tonyw",
+      "nombre": "Tony Williams",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Todo rápido, todo al límite: es la mitad veloz del mismo concierto que dio *My Funny Valentine*. \"So What\" va muchísimo más rápido que en *Kind of Blue*, empujada por Tony Williams, que tenía 18 años. Sirve para sentir la electricidad de este grupo antes de que llegara Wayne Shorter."
+  ],
+  "ids": {
+    "musicbrainz": "1872d9c4-627d-3960-8bba-bea59ec6adc4",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Four_&_More"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Four & More\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición fc4c7684-3527-4e2c-b90d-8e29e421b7b2 (1966)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "So What",
+      "duracion": 550
+    },
+    {
+      "titulo": "Walkin'",
+      "duracion": 489
+    },
+    {
+      "titulo": "Joshua",
+      "duracion": 569
+    },
+    {
+      "titulo": "Go-Go (Theme and Announcement)",
+      "duracion": 103
+    },
+    {
+      "titulo": "Four",
+      "duracion": 380
+    },
+    {
+      "titulo": "Seven Steps To Heaven",
+      "duracion": 468
+    },
+    {
+      "titulo": "There Is No Greater Love",
+      "duracion": 607
+    },
+    {
+      "titulo": "Go-Go (Theme and Announcement) - Version 2",
+      "duracion": 82
+    }
+  ],
+  "temasFuente": "Spotify"
+}

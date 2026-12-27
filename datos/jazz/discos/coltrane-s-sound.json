@@ -1,0 +1,119 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "SD 1419",
+  "lugar": "Atlantic, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2h8x8HL7N3grURq1OM77ja",
+    "tituloEnSpotify": "Coltrane's Sound",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "coltrane-s-sound",
+  "titulo": "Coltrane's Sound",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1960,
+    "hasta": 1960,
+    "detalle": "24 y 26 de octubre de 1960"
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": "Mediados de 1964"
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano",
+      "nota": "no toca en \"Satellite\""
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Davis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "De las mismas sesiones que *My Favorite Things*, y casi igual de bueno, aunque el sello lo guardó cuatro años. Tiene dos de sus temas más queridos: \"Equinox\", un blues oscuro y lento, y \"Central Park West\", una balada breve en saxo soprano. Atlantic lo armó sin consultarlo, cuando Coltrane ya grababa para Impulse!."
+  ],
+  "ids": {
+    "musicbrainz": "e140c5c0-08fb-3229-8f45-eb7209e3ae62",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Coltrane's_Sound"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Coltrane's Sound\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición bfe2eacf-114d-4161-b1b5-251ac780d2cc (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Night Has a Thousand Eyes",
+      "duracion": 409
+    },
+    {
+      "titulo": "Central Park West",
+      "duracion": 251
+    },
+    {
+      "titulo": "Liberia",
+      "duracion": 409
+    },
+    {
+      "titulo": "Body and Soul",
+      "duracion": 338
+    },
+    {
+      "titulo": "Equinox",
+      "duracion": 487
+    },
+    {
+      "titulo": "Satellite",
+      "duracion": 351
+    },
+    {
+      "titulo": "26-2",
+      "duracion": 372
+    },
+    {
+      "titulo": "Body and Soul - Alternate Take",
+      "duracion": 358
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Columbia 52nd Street, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2lmGOFtczCsoZCzmWORyWt",
+    "tituloEnSpotify": "Miles in the Sky",
+    "via": "api-spotify"
+  },
+  "id": "miles-in-the-sky",
+  "titulo": "Miles in the Sky",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1968,
+    "hasta": 1968,
+    "detalle": "16 de enero y 15 a 17 de mayo de 1968"
+  },
+  "edicion": {
+    "anio": 1968,
+    "detalle": "22 de julio de 1968"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta, corneta"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo, bajo eléctrico"
+    },
+    {
+      "musico": "tonyw",
+      "nombre": "Tony Williams",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "benson",
+      "nombre": "George Benson",
+      "instrumento": "guitarra eléctrica",
+      "nota": "solo en \"Paraphernalia\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "El quinteto enchufa los primeros cables. \"Stuff\" son diecisiete minutos con piano y bajo eléctricos y un ritmo cercano al soul, y en \"Paraphernalia\" se suma la guitarra de George Benson. Los otros dos temas siguen en lo acústico. Es el primer paso de Miles hacia la fusión, un año antes de *In a Silent Way*."
+  ],
+  "ids": {
+    "musicbrainz": "5be21119-1842-38bd-8f43-23333e7ee182",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Miles_in_the_Sky"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Miles in the Sky\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0883ead0-94b8-44cd-a85d-b3c0897d16d6 (1968)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Stuff",
+      "duracion": 1022
+    },
+    {
+      "titulo": "Paraphernalia",
+      "duracion": 761
+    },
+    {
+      "titulo": "Black Comedy",
+      "duracion": 451
+    },
+    {
+      "titulo": "Country Son",
+      "duracion": 831
+    }
+  ],
+  "temasFuente": "Spotify"
+}

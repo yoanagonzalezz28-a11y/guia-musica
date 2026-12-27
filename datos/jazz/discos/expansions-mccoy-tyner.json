@@ -1,0 +1,126 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Wikipedia da junio de 1970; MusicBrainz y Spotify dan 1969."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84338",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3404M6AYZg8trSX9jWEVhZ",
+    "tituloEnSpotify": "Expansions",
+    "via": "api-spotify"
+  },
+  "id": "expansions-mccoy-tyner",
+  "titulo": "Expansions",
+  "credito": "McCoy Tyner",
+  "lideres": [
+    "tyner"
+  ],
+  "grabacion": {
+    "desde": 1968,
+    "hasta": 1968,
+    "detalle": "23 de agosto de 1968"
+  },
+  "edicion": {
+    "anio": 1969,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "woody-shaw",
+      "nombre": "Woody Shaw",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Gary Bartz",
+      "instrumento": "saxo alto, flauta de madera"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor, clarinete"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Herbie Lewis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Freddie Waits",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Tyner arma una banda de siete con un color especial: Ron Carter deja el contrabajo y toca el violonchelo. \"Vision\" arranca como un torbellino y \"Song of Happiness\" crece de a poco sobre un ritmo que se repite. Con Woody Shaw y Wayne Shorter al frente, muestra al pianista de Coltrane encontrando su propio camino."
+  ],
+  "ids": {
+    "musicbrainz": "8e4fff49-b6fb-30c3-9ef8-643eaf26303e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Expansions_(McCoy_Tyner_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Expansions (McCoy Tyner album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición ee02cfc1-7cf0-4bca-a420-286f2237680a (1969)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Vision",
+      "duracion": 740
+    },
+    {
+      "titulo": "Song Of Happiness",
+      "duracion": 721
+    },
+    {
+      "titulo": "Smitty's Place",
+      "duracion": 323
+    },
+    {
+      "titulo": "Peresina",
+      "duracion": 622
+    },
+    {
+      "titulo": "I Thought I'd Let You Know",
+      "duracion": 387
+    }
+  ],
+  "temasFuente": "Spotify"
+}

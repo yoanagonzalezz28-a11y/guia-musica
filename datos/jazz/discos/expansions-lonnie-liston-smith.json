@@ -1,0 +1,134 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BDL1-0934",
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7p96a8I3q2MRN5Ely3WiVm",
+    "tituloEnSpotify": "Expansions",
+    "via": "api-spotify"
+  },
+  "id": "expansions-lonnie-liston-smith",
+  "titulo": "Expansions",
+  "credito": "Lonnie Liston Smith and the Cosmic Echoes",
+  "lideres": [
+    "lonnie-liston-smith"
+  ],
+  "grabacion": {
+    "desde": 1974,
+    "hasta": 1974,
+    "detalle": "25 y 26 de noviembre de 1974"
+  },
+  "edicion": {
+    "anio": 1975,
+    "detalle": null
+  },
+  "sello": "Flying Dutchman",
+  "musicos": [
+    {
+      "musico": "lonnie-liston-smith",
+      "nombre": "Lonnie Liston Smith",
+      "instrumento": "piano, piano eléctrico, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Donald Smith",
+      "instrumento": "flauta, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Hubbard",
+      "instrumento": "saxo soprano, saxo tenor, flauta en sol",
+      "nota": "no toca en \"Expansions\" ni en \"Peace\""
+    },
+    {
+      "musico": null,
+      "nombre": "Cecil McBee",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Gore",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Carvin",
+      "instrumento": "percusión, clavinet, batería",
+      "nota": "no toca en todos los temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Leopoldo Fleming",
+      "instrumento": "bongós, percusión",
+      "nota": "no toca en \"Peace\""
+    },
+    {
+      "musico": null,
+      "nombre": "Lawrence Killian",
+      "instrumento": "congas, percusión",
+      "nota": "no toca en \"Peace\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Una línea de contrabajo que no se olvida, teclados que flotan y un mensaje de paz cantado con suavidad. \"Expansions\" es a la vez jazz espiritual y música para bailar, y con los años se volvió un clásico del jazz-funk. Smith venía de tocar con Pharoah Sanders y Gato Barbieri, y se nota en la percusión y en el clima."
+  ],
+  "ids": {
+    "musicbrainz": "a5869ac3-5606-300b-9d9c-677bb4b560dc",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Expansions_(Lonnie_Liston_Smith_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Expansions (Lonnie Liston Smith album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Expansions",
+      "duracion": 367
+    },
+    {
+      "titulo": "Desert Nights",
+      "duracion": 404
+    },
+    {
+      "titulo": "Summer Days",
+      "duracion": 351
+    },
+    {
+      "titulo": "Voodoo Woman",
+      "duracion": 263
+    },
+    {
+      "titulo": "Peace",
+      "duracion": 258
+    },
+    {
+      "titulo": "Shadows",
+      "duracion": 371
+    },
+    {
+      "titulo": "My Love",
+      "duracion": 341
+    }
+  ],
+  "temasFuente": "Spotify"
+}

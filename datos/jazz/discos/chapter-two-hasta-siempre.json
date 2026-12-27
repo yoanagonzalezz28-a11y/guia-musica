@@ -1,0 +1,177 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "rio-de-la-plata",
+    "brasil"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Music Hall, Buenos Aires; Odeon, Río de Janeiro; The Village Recorder, Los Ángeles",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1f6SOOCSl6h3DMLjH9YlRK",
+    "tituloEnSpotify": "Chapter Two: Hasta Siempre",
+    "via": "api-spotify"
+  },
+  "id": "chapter-two-hasta-siempre",
+  "titulo": "Chapter Two: Hasta Siempre",
+  "credito": "Gato Barbieri",
+  "lideres": [
+    "barbieri"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": "17 y 28 de abril y 16 y 17 de octubre de 1973"
+  },
+  "edicion": {
+    "anio": 1974,
+    "detalle": null
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "barbieri",
+      "nombre": "Gato Barbieri",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Raúl Mercado",
+      "instrumento": "quena"
+    },
+    {
+      "musico": null,
+      "nombre": "Antonio Pantoja",
+      "instrumento": "anapa, erke, siku, quena, erkencho"
+    },
+    {
+      "musico": null,
+      "nombre": "Amadeo Monges",
+      "instrumento": "arpa india"
+    },
+    {
+      "musico": null,
+      "nombre": "Isoca Fumero",
+      "instrumento": "charango"
+    },
+    {
+      "musico": null,
+      "nombre": "Quelo Palacios",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Hélio Delmiro",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Ricardo Lew",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Daudeth de Azevedo",
+      "instrumento": "cavaquinho"
+    },
+    {
+      "musico": null,
+      "nombre": "Adalberto Cevasco",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Jim Hughart",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Novelli",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Pocho Lapouble",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Paulinho Braga",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Domingo Cura",
+      "instrumento": "bombo legüero"
+    },
+    {
+      "musico": null,
+      "nombre": "Jorge Padín",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "El Zurdo Roizner",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Mayuto Correa",
+      "instrumento": "congas, triángulo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia. Son tres grupos distintos, según la ciudad; hay percusionistas sin identificar.",
+  "corrientes": [
+    "rioplat"
+  ],
+  "comentario": [
+    "El saxo de Barbieri, ronco y desbordado, sobre quenas, charango y bombo legüero, y también sobre percusión brasileña. Sigue la idea de *Chapter One*, con grabaciones hechas en Buenos Aires, Río de Janeiro y Los Ángeles. El cierre es una versión de once minutos de \"Juana Azurduy\", de Ariel Ramírez y Félix Luna."
+  ],
+  "ids": {
+    "musicbrainz": "02b75e72-e813-4e4b-8680-9935c9a84389",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Chapter_Two:_Hasta_Siempre"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Chapter Two: Hasta Siempre\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Encontros (Part One)",
+      "duracion": 134
+    },
+    {
+      "titulo": "Encontros (Part Three)",
+      "duracion": 257
+    },
+    {
+      "titulo": "Latino America",
+      "duracion": 327
+    },
+    {
+      "titulo": "Marissea",
+      "duracion": 458
+    },
+    {
+      "titulo": "Para Nosotros",
+      "duracion": 479
+    },
+    {
+      "titulo": "Juana Azurduy",
+      "duracion": 674
+    }
+  ],
+  "temasFuente": "Spotify"
+}

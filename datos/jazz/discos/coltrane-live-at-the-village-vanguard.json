@@ -1,0 +1,112 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "A-10",
+  "lugar": "Village Vanguard, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4EXNLdBIHvX40boSdW7dc5",
+    "tituloEnSpotify": "Live At The Village Vanguard",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "coltrane-live-at-the-village-vanguard",
+  "titulo": "Coltrane \"Live\" at the Village Vanguard",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "Noviembre de 1961"
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": "Febrero de 1962"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "dolphy",
+      "nombre": "Eric Dolphy",
+      "instrumento": "clarinete bajo",
+      "nota": "en \"Spiritual\""
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano",
+      "nota": "no toca en \"Chasin' the Trane\""
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo",
+      "nota": "en \"Spiritual\" y \"Softly, as in a Morning Sunrise\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo",
+      "nota": "en \"Chasin' the Trane\""
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Empieza como una plegaria, con el clarinete bajo de Eric Dolphy en \"Spiritual\", y termina en un incendio. \"Chasin' the Trane\" es un blues de más de quince minutos, sin piano, en el que Coltrane toca como si no existiera el final. En su momento hubo críticos que lo llamaron \"antijazz\"; hoy es un punto de partida de la vanguardia de los 60."
+  ],
+  "ids": {
+    "musicbrainz": "d68d17f9-78cf-3629-abbd-d721301dc812",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Coltrane_\"Live\"_at_the_Village_Vanguard"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Coltrane \"Live\" at the Village Vanguard\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 3b195ef8-dd02-39b1-a403-87a884673958 (1962)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Spiritual",
+      "duracion": 830
+    },
+    {
+      "titulo": "Softly As In A Morning Sunrise",
+      "duracion": 400
+    },
+    {
+      "titulo": "Chasin' The Trane",
+      "duracion": 971
+    }
+  ],
+  "temasFuente": "Spotify"
+}

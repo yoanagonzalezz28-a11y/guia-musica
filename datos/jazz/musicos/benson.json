@@ -1,0 +1,56 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "benson",
+  "nombre": "George Benson",
+  "nacimiento": {
+    "anio": 1943,
+    "lugar": "Pittsburgh"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "guitarra",
+    "voz"
+  ],
+  "corrientes": [
+    "souljazz"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/4N8BwYTEC6XqykGvXXlmfv",
+  "resumen": "Guitarrista y cantante que empezó en el soul jazz con el organista Jack McDuff y llegó al número uno con *Breezin'*. Es uno de los pocos músicos de jazz que también fueron estrellas del pop.",
+  "epocas": [
+    {
+      "titulo": "Del soul jazz al número uno",
+      "desde": 1963,
+      "hasta": 1976,
+      "texto": "",
+      "discoClave": {
+        "disco": "breezin",
+        "explicacion": "El disco que lo hizo famoso, con \"This Masquerade\"."
+      },
+      "discos": [
+        "live",
+        "alligator-bogaloo",
+        "miles-in-the-sky",
+        "sugar",
+        "free"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-george-benson"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "breezin",
+    "live",
+    "alligator-bogaloo",
+    "miles-in-the-sky",
+    "sugar"
+  ]
+}

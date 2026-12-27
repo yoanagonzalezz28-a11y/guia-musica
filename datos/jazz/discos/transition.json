@@ -1,0 +1,109 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/43m52YBJ08y7XAuSsVRpvL",
+    "tituloEnSpotify": "Transition",
+    "via": "api-spotify"
+  },
+  "id": "transition",
+  "titulo": "Transition",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1965,
+    "hasta": 1965,
+    "detalle": "26 de mayo y 10 de junio de 1965"
+  },
+  "edicion": {
+    "anio": 1970,
+    "detalle": "Julio de 1970"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería",
+      "nota": "no toca en \"Dear Lord\""
+    },
+    {
+      "musico": "haynes",
+      "nombre": "Roy Haynes",
+      "instrumento": "batería",
+      "nota": "en \"Dear Lord\", solo en el LP original"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "El título lo dice todo: el cuarteto clásico todavía suena entero, pero Coltrane ya empuja hacia el free jazz. El tema que abre es un blues de quince minutos que sube sin descanso, y la \"Suite\" recorre todos los estados de ánimo. Se publicó recién en 1970, tres años después de su muerte."
+  ],
+  "ids": {
+    "musicbrainz": "11d5b547-502d-3431-8671-6777b65e7cc3",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Transition_(John_Coltrane_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Transition (John Coltrane album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición d5076d7c-5425-439a-82de-df9c7a0f6f9b (1970)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Transition",
+      "duracion": 931
+    },
+    {
+      "titulo": "Welcome",
+      "duracion": 325
+    },
+    {
+      "titulo": "Suite",
+      "duracion": 1282
+    },
+    {
+      "titulo": "Vigil - Bonus Track",
+      "duracion": 582
+    }
+  ],
+  "temasFuente": "Spotify"
+}
