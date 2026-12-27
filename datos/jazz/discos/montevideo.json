@@ -37,9 +37,122 @@
       "musico": "rada",
       "nombre": "Rubén Rada",
       "instrumento": "voz, percusión, composición"
+    },
+    {
+      "musico": "fattoruso",
+      "nombre": "Hugo Fattoruso",
+      "instrumento": "teclados, piano, acordeón, percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "José Pedro Beledo",
+      "instrumento": "guitarra",
+      "nota": "temas 5, 7, 12"
+    },
+    {
+      "musico": null,
+      "nombre": "Hiram Bullock",
+      "instrumento": "guitarra eléctrica",
+      "nota": "temas 1, 4, 8"
+    },
+    {
+      "musico": null,
+      "nombre": "Neil Weiss",
+      "instrumento": "guitarra eléctrica",
+      "nota": "tema 11"
+    },
+    {
+      "musico": null,
+      "nombre": "Bakithi Kumalo",
+      "instrumento": "bajo",
+      "nota": "temas 1, 4, 5, 8, 12"
+    },
+    {
+      "musico": null,
+      "nombre": "Ringo Thielmann",
+      "instrumento": "bajo",
+      "nota": "tema 7"
+    },
+    {
+      "musico": null,
+      "nombre": "Anton Fig",
+      "instrumento": "batería",
+      "nota": "temas 1, 4, 5"
+    },
+    {
+      "musico": null,
+      "nombre": "Héctor Prendez",
+      "instrumento": "batería",
+      "nota": "tema 7"
+    },
+    {
+      "musico": null,
+      "nombre": "Ramón Echegaray",
+      "instrumento": "tambor chico",
+      "nota": "tema 10"
+    },
+    {
+      "musico": null,
+      "nombre": "Arturo Prendez",
+      "instrumento": "tambor piano",
+      "nota": "temas 10, 14"
+    },
+    {
+      "musico": null,
+      "nombre": "Alex Sipiagin",
+      "instrumento": "trompeta, fliscorno",
+      "nota": "temas 1, 5, 10, 11"
+    },
+    {
+      "musico": null,
+      "nombre": "Tom “Bones” Malone",
+      "instrumento": "saxo, trombón",
+      "nota": "tema 1"
+    },
+    {
+      "musico": null,
+      "nombre": "Alex Foster",
+      "instrumento": "saxo",
+      "nota": "tema 10"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Hopkins",
+      "instrumento": "clarinete",
+      "nota": "tema 7"
+    },
+    {
+      "musico": null,
+      "nombre": "William Galison",
+      "instrumento": "armónica",
+      "nota": "tema 8"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Feldman",
+      "instrumento": "violín",
+      "nota": "tema 11"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Fox",
+      "instrumento": "gaita",
+      "nota": "tema 11"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Leak",
+      "instrumento": "tabla",
+      "nota": "tema 11"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Lutnes",
+      "instrumento": "tambora, sitar",
+      "nota": "tema 11"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "rioplat"
   ],
@@ -52,5 +165,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Montevideo (álbum)\" (Wikipedia en castellano)."
+    }
+  ]
 }

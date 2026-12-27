@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "estados-unidos"
@@ -39,6 +38,41 @@
       "musico": "benny-carter",
       "nombre": "Benny Carter",
       "instrumento": "saxo alto, trompeta, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Phil Woods",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "hawkins",
+      "nombre": "Coleman Hawkins",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Rouse",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "John Collins",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Dick Katz",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "jo-jones",
+      "nombre": "Jo Jones",
+      "instrumento": "batería"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -49,7 +83,7 @@
     "Cuatro saxos en arreglos de una elegancia enorme, con el sonido grande de Coleman Hawkins. Carter y Hawkins habían grabado juntos en París en 1937, y acá vuelven a dos temas de aquella sesión. En la ficha de Benny Carter es el disco que representa la etapa \"Swing\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "645b1fd1-3fc7-351e-b3bd-1b83eed2cd6c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Further_Definitions"
@@ -59,6 +93,11 @@
       "fuente": "wp-personal",
       "acceso": "completa",
       "aporta": "Personal de la página \"Further Definitions\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición b4310b43-f13b-4e43-8d77-17e54af092a8 (1962)."
     }
   ]
 }

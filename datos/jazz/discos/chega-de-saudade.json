@@ -38,9 +38,19 @@
       "musico": "joao",
       "nombre": "João Gilberto",
       "instrumento": "guitarra, voz"
+    },
+    {
+      "musico": "jobim",
+      "nombre": "Antônio Carlos Jobim",
+      "instrumento": "arreglos, dirección"
+    },
+    {
+      "musico": null,
+      "nombre": "Milton Banana",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial, según los créditos del disco en Wikipedia: no nombran a los músicos de la orquesta.",
   "corrientes": [
     "brasil"
   ],
@@ -53,5 +63,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Chega de Saudade (álbum)\" (Wikipedia en portugués)."
+    }
+  ]
 }

@@ -27,6 +27,8 @@ const { errores, avisos } = validar(g, fuentes);
 const ids = revisarIds(g);
 errores.push(...ids.errores);
 if (avisos.length) console.log(`${avisos.length} aviso(s) que no bloquean. Detalle: npm run auditar.`);
+// Los posibles repetidos se nombran siempre: entre cientos de avisos pasarían de largo.
+avisos.filter(a => a.includes('posible repetido')).forEach(a => console.log(`ATENCIÓN, ${a}`));
 if (errores.length) {
   console.error(`No se construyó el sitio. ${errores.length} error(es) en los datos:\n- ${errores.join('\n- ')}`);
   process.exit(1);

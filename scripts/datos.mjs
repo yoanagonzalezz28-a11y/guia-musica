@@ -99,6 +99,32 @@ export function fuentesDe(x) {
   if (x.ids?.wikipedia) ids.add(`wikipedia:${x.ids.wikipedia}`);
   return ids;
 }
+const claveTitulo = s => claveTema(String(s).replace(/&/g, ' and ').replace(/\([^)]*\)/g, ' '));
+
+// Pares de discos que pueden ser el mismo cargado dos veces: comparten el link para escuchar, o el título y un líder.
+// Los casos correctos se declaran en `noEsRepetidoDe` (por ejemplo, dos LP que Spotify junta en un solo álbum).
+export function discosRepetidos(discos) {
+  const grupos = new Map();
+  const sumar = (clave, motivo, x) => {
+    if (!grupos.has(clave)) grupos.set(clave, { motivo, discos: [] });
+    grupos.get(clave).discos.push(x);
+  };
+  for (const x of discos) {
+    // Varios temas sueltos pueden escucharse dentro de una misma recopilación (dentroDe).
+    if (x.spotify.url && !x.spotify.dentroDe) sumar(`link ${x.spotify.url.split('?')[0]}`, 'comparten el link de Spotify', x);
+    new Set(x.lideres).forEach(l => sumar(`título ${claveTitulo(x.titulo)} ${l}`, 'tienen el mismo título y líder', x));
+  }
+  const pares = new Map();
+  for (const { motivo, discos: d } of grupos.values()) {
+    d.forEach((a, i) => d.slice(i + 1).forEach(b => {
+      if (a.noEsRepetidoDe?.includes(b.id) || b.noEsRepetidoDe?.includes(a.id)) return;
+      const clave = [a.id, b.id].sort().join(' ');
+      if (!pares.has(clave)) pares.set(clave, { ids: [a.id, b.id], motivos: new Set() });
+      pares.get(clave).motivos.add(motivo);
+    }));
+  }
+  return [...pares.values()].map(p => ({ ids: p.ids, motivo: [...p.motivos].join(' y ') }));
+}
 const REV = new Set(['borrador', 'revisado']);
 
 export function validar(g, fuentes) {
@@ -193,6 +219,9 @@ export function validar(g, fuentes) {
       if (!x.spotify.motivo || !(x.spotify.alternativas || []).length || x.spotify.alternativas.some(l => !/^https:\/\/\S+$/.test(l.url))) err(d, 'un disco fuera de Spotify necesita motivo y links alternativos válidos');
     } else aviso(d, 'spotify.estado debe ser "verificado", "busqueda" o "fuera"');
   }
+
+  g.discos.forEach(x => (x.noEsRepetidoDe || []).forEach(id => existe(`disco ${x.id}`, g.por.disco, id, 'disco')));
+  discosRepetidos(g.discos).forEach(r => aviso(`discos ${r.ids.join(' y ')}`, `posible repetido: ${r.motivo}`));
 
   for (const m of g.musicos) {
     const d = `músico ${m.id}`;

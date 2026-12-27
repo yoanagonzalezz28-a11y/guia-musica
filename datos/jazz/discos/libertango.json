@@ -39,9 +39,64 @@
       "musico": "piazzolla",
       "nombre": "Astor Piazzolla",
       "instrumento": "bandoneón, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Pino Presti",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Tullio De Piscopo",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Andrea Poggi",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Felice Da Vià",
+      "instrumento": "piano, órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Gianni Zilioli",
+      "instrumento": "órgano, marimba"
+    },
+    {
+      "musico": null,
+      "nombre": "Filippo Daccò",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Hugo Heredia",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Marlaena Kessick",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Umberto Benedetti Michelangeli",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Elsa Parravicini",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Paolo Salvi",
+      "instrumento": "violonchelo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según Wikipedia. Hay un tercer flautista: las dos páginas consultadas dan apellidos distintos (Bedori y Baiocco).",
   "corrientes": [
     "rioplat"
   ],
@@ -54,5 +109,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Libertango (álbum)\" (Wikipedia en castellano)."
+    }
+  ]
 }

@@ -39,9 +39,19 @@
       "musico": "iyer",
       "nombre": "Vijay Iyer",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Stephan Crump",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Gilmore",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "hoy"
   ],
@@ -52,9 +62,15 @@
     "musicbrainz": "ec3a3152-fe8b-487c-b76f-9ead716dbac3",
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Historicity_(album)"
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Historicity (album)\"."
+    }
+  ],
   "temas": [
     {
       "titulo": "Historicity",

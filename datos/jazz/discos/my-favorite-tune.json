@@ -9,9 +9,9 @@
     "japon"
   ],
   "compilacion": false,
-  "tipo": "estudio",
+  "tipo": "vivo",
   "catalogo": null,
-  "lugar": null,
+  "lugar": "Lutheran Hall, Sapporo, Japón",
   "spotify": {
     "estado": "verificado",
     "url": "https://open.spotify.com/album/7vQEWRQZ2ZpJlZZRqZFEF9",
@@ -41,18 +41,25 @@
       "instrumento": "piano"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según la página del disco en Wikipedia.",
   "corrientes": [
     "mundo"
   ],
   "comentario": [
-    "Estándares en trío, con un toque bluesero. Se grabó en Slowboat, el club de jazz que Fukui tenía en Sapporo. Es el disco clave de Ryo Fukui en la etapa \"Jazz del mundo\"."
+    "Fukui solo al piano, en vivo en el Lutheran Hall de Sapporo. Es el único disco en vivo que grabó sin grupo. Es el disco clave de Ryo Fukui en la etapa \"Jazz del mundo\"."
   ],
   "ids": {
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "My_Favorite_Tune"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"My Favorite Tune\"."
+    }
+  ],
+  "solista": true
 }

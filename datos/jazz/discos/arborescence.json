@@ -40,7 +40,7 @@
       "instrumento": "piano"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según los créditos de MusicBrainz.",
   "corrientes": [
     "ecm"
   ],
@@ -48,10 +48,17 @@
     "Piano solo improvisado. Parks improvisa solo, sin temas previos, y deja que cada pieza crezca a partir de una idea pequeña. Es el disco clave de Aaron Parks en la etapa \"ECM y jazz europeo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1708d66b-6587-4408-863f-9161723dd861",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7970ce68-b980-45c1-b8f7-bedec8cc9fd0 (2013)."
+    }
+  ],
+  "solista": true
 }

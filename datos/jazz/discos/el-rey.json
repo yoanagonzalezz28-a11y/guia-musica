@@ -39,9 +39,49 @@
       "musico": "puente",
       "nombre": "Tito Puente",
       "instrumento": "timbales, vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Gonzales",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Mario Rivera",
+      "instrumento": "flauta, saxo soprano, saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Frisaura",
+      "instrumento": "trombón a válvulas"
+    },
+    {
+      "musico": null,
+      "nombre": "Jorge Dalto",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Bobby Rodríguez",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Johnny Rodriguez",
+      "instrumento": "bongós, congas, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "José Madera",
+      "instrumento": "congas, timbales"
+    },
+    {
+      "musico": null,
+      "nombre": "Francisco Aguabella",
+      "instrumento": "congas"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "latino"
   ],
@@ -52,7 +92,13 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "El_Rey_(Tito_Puente_album)"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"El Rey (Tito Puente album)\"."
+    }
+  ]
 }

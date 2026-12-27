@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
@@ -39,9 +38,29 @@
       "musico": "piazzolla",
       "nombre": "Astor Piazzolla",
       "instrumento": "bandoneón, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Antonio Agri",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Dante Amicarelli",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Oscar López Ruiz",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Kicho Díaz",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "rioplat"
   ],
@@ -49,10 +68,21 @@
     "El tema dedicado a su padre, en una de sus grandes versiones. El quinteto de Piazzolla toca con bandoneón, violín, piano, guitarra eléctrica y contrabajo, y el tema pasa de la tristeza a la furia. Es el disco clave de Astor Piazzolla en la etapa \"Nonino y Libertango\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "da56c2fc-7d8f-3c6b-9439-774ab9db43a5",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Adiós Nonino (álbum)\" (Wikipedia en castellano)."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 17132c2d-ca57-4734-aee4-5d0672aa71e6 (1969)."
+    }
+  ]
 }

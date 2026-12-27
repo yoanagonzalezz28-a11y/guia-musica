@@ -41,7 +41,7 @@
       "instrumento": "guitarra"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según los créditos de MusicBrainz.",
   "corrientes": [
     "ecm"
   ],
@@ -49,10 +49,17 @@
     "Él solo con guitarra y piano: el sonido de Oregon en otra escala. Towner toca guitarra y piano grabados uno sobre otro, en piezas de clima íntimo. Es uno de los discos que el banco elige para conocer a Ralph Towner."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "ec0ebff0-2373-3352-a7a7-ba5b83370ef8",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición c920b8bc-3492-41a2-a06a-840d71391be0 (1973-04-04)."
+    }
+  ],
+  "solista": true
 }

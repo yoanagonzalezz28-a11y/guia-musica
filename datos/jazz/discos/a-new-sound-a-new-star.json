@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "estados-unidos"
@@ -37,9 +36,19 @@
       "musico": "jimmysmith",
       "nombre": "Jimmy Smith",
       "instrumento": "órgano Hammond"
+    },
+    {
+      "musico": null,
+      "nombre": "Thornel Schwartz",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Bay Perry",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "souljazz"
   ],
@@ -47,10 +56,21 @@
     "Su debut: el órgano Hammond como nuevo instrumento del jazz. Smith usa el órgano Hammond con la soltura de un pianista de bebop, con la mano izquierda y los pedales haciendo de contrabajo. Está entre los discos esenciales de Jimmy Smith."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5db89c09-f196-41f4-bb4b-e66aacdd1ba9",
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "A_New_Sound..._A_New_Star...,_Vol._1"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"A New Sound... A New Star..., Vol. 1\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 09959fef-20ef-4e86-9e2e-b72010659f60 (1956)."
+    }
+  ]
 }

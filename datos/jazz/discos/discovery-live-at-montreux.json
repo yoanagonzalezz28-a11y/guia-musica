@@ -39,9 +39,21 @@
       "musico": "rubalcaba",
       "nombre": "Gonzalo Rubalcaba",
       "instrumento": "piano"
+    },
+    {
+      "musico": "haden",
+      "nombre": "Charlie Haden",
+      "instrumento": "contrabajo",
+      "nota": "temas 1, 2, 4-7"
+    },
+    {
+      "musico": "motian",
+      "nombre": "Paul Motian",
+      "instrumento": "batería",
+      "nota": "temas 1, 2, 4-7"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
   "corrientes": [
     "latino"
   ],
@@ -49,10 +61,16 @@
     "Piano con una técnica deslumbrante, en un trío con Charlie Haden y Paul Motian. Se grabó en el Festival de Montreux de 1990 y presentó a Rubalcaba fuera de Cuba. Es el disco clave de Gonzalo Rubalcaba en la etapa \"Jazz latino\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "a76ae932-d62d-3b94-8532-947a02959d3d",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición e2b1b521-ed34-4628-92ac-945dd124997f (1990-07-15)."
+    }
+  ]
 }

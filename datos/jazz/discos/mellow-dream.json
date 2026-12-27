@@ -37,9 +37,19 @@
       "musico": "fukui",
       "nombre": "Ryo Fukui",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Satoshi Denpo",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Yoshinori Fukui",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la página del disco en Wikipedia.",
   "corrientes": [
     "mundo"
   ],
@@ -50,7 +60,13 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Mellow_Dream"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Mellow Dream\"."
+    }
+  ]
 }

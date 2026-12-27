@@ -39,9 +39,14 @@
       "musico": "chucho",
       "nombre": "Chucho Valdés",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": "bebo",
+      "nombre": "Bebo Valdés",
+      "instrumento": "piano"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Son dos pianos, según la página del disco en Wikipedia: Chucho suena por el canal izquierdo y Bebo por el derecho.",
   "corrientes": [
     "latino"
   ],
@@ -54,5 +59,11 @@
     "wikidata": null,
     "wikipedia": "Chucho_Vald%C3%A9s"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Juntos Para Siempre (Bebo Valdés and Chucho Valdés album)\"."
+    }
+  ]
 }

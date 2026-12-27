@@ -38,9 +38,34 @@
       "musico": "elis",
       "nombre": "Elis Regina",
       "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "César Camargo Mariano",
+      "instrumento": "teclados, guitarra, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Natan Marques",
+      "instrumento": "guitarra, viola, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Crispim Del Cistia",
+      "instrumento": "guitarra, teclado, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Wilson Gomes",
+      "instrumento": "contrabajo, bajo eléctrico, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Nenê (Realcino Lima Filho)",
+      "instrumento": "batería, guitarra; piano eléctrico en \"Tatuagem\""
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "brasil"
   ],
@@ -53,5 +78,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Falso Brilhante\" (Wikipedia en portugués)."
+    }
+  ]
 }

@@ -37,9 +37,55 @@
       "musico": "azimuth",
       "nombre": "Azymuth",
       "instrumento": "grupo"
+    },
+    {
+      "musico": null,
+      "nombre": "José Roberto Bertrami",
+      "instrumento": "teclados, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Alex Malheiros",
+      "instrumento": "bajo, guitarra, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Ivan Conti",
+      "instrumento": "batería, percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Ariovaldo Contesini",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Neném da Cuíca",
+      "instrumento": "cuica"
+    },
+    {
+      "musico": null,
+      "nombre": "Jorge José da Silva",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Márcio Lott",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Paraná",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Paulo Moura",
+      "instrumento": "saxo soprano",
+      "nota": "tema 2"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
   "corrientes": [
     "brasil"
   ],
@@ -47,10 +93,16 @@
     "Sintetizadores luminosos, bajo funk y percusión brasileña, en temas instrumentales. Azymuth es un trío de Río que fue de los primeros en cruzar la samba con el jazz funk de los 70. Es uno de los discos que el banco elige para conocer a Azymuth."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "7acc6f95-1e76-35fe-830b-a8b81ce4f728",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 777592ea-f510-4e8e-b4a0-947adc9f652e (1977)."
+    }
+  ]
 }

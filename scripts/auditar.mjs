@@ -1,5 +1,5 @@
 // Informe de calidad: muestra qué tan sólido es el respaldo de cada ficha. No modifica nada.
-import { cargarGenero, cargarFuentes, fuentesDe } from './datos.mjs';
+import { cargarGenero, cargarFuentes, fuentesDe, discosRepetidos } from './datos.mjs';
 
 const g = cargarGenero('jazz');
 const fuentes = cargarFuentes();
@@ -23,6 +23,10 @@ console.log(`Con opinión de músicos: ${conMusico} de ${fichas.length}.`);
 console.log(`Respaldos: ${conteo.completa} leídos, ${conteo.extracto} solo extracto, ${conteo.indirecta} citados por terceros.`);
 console.log(`Redescubrimientos: ${g.discos.filter(x => x.redescubrimiento).map(x => x.id).join(', ')}.`);
 console.log(`Spotify: ${g.discos.filter(x => x.spotify.estado === 'verificado').length} directos, ${g.discos.filter(x => x.spotify.estado === 'busqueda').length} por búsqueda.`);
+const repetidos = discosRepetidos(g.discos);
+console.log(`\nPosibles repetidos (${repetidos.length}):\n  ${repetidos.map(r => `${r.ids.join(' y ')}: ${r.motivo}`).join('\n  ') || 'ninguno'}`);
+const solos = g.discos.filter(x => !x.solista && (x.musicos.length < 2 || /falta cargar/i.test(x.personalNota || '')));
+console.log(`\nDiscos de grupo con el personal incompleto: ${solos.length}. Lista: docs/personal-incompleto.md.`);
 console.log(`\nSin músico, guía crítica ni especialista (${sinAlto.length}):\n  ${sinAlto.join('\n  ') || 'ninguna'}`);
 console.log(`\nSin ninguna fuente leída completa (${sinLeido.length}):\n  ${sinLeido.join('\n  ') || 'ninguna'}`);
 console.log('\nEscena actual:');

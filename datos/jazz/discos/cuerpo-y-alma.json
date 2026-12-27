@@ -39,9 +39,46 @@
       "musico": "mateo",
       "nombre": "Eduardo Mateo",
       "instrumento": "guitarra, voz, composición"
+    },
+    {
+      "musico": "fattoruso",
+      "nombre": "Hugo Fattoruso",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "ofattoruso",
+      "nombre": "Osvaldo Fattoruso",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Walter \"Negro\" Haedo",
+      "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Eduardo Márquez",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Urbano Moraes",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Pippo Spera",
+      "instrumento": "voz, guitarra",
+      "nota": "en \"El airero\""
+    },
+    {
+      "musico": null,
+      "nombre": "Susana Bosch",
+      "instrumento": "voz",
+      "nota": "en \"El airero\""
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "rioplat"
   ],
@@ -54,5 +91,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Cuerpo y alma (álbum de Eduardo Mateo)\" (Wikipedia en castellano)."
+    }
+  ]
 }

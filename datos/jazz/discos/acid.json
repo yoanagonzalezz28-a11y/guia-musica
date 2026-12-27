@@ -40,9 +40,34 @@
       "musico": "barretto",
       "nombre": "Ray Barretto",
       "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "René López",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Cruz",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Orestes Vilató",
+      "instrumento": "timbales"
+    },
+    {
+      "musico": null,
+      "nombre": "Adalberto Santiago",
+      "instrumento": "voz, campana"
+    },
+    {
+      "musico": null,
+      "nombre": "Pete Bonet",
+      "instrumento": "voz, güiro"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial, según MusicBrainz: falta el bajista.",
   "corrientes": [
     "latino"
   ],
@@ -50,10 +75,16 @@
     "Boogaloo, salsa y jazz: un disco clave del sonido latino de Nueva York. Barretto, conguero, lleva a su grupo del boogaloo a descargas más largas, con trompetas y piano de raíz cubana. En la ficha de Ray Barretto es el disco que representa la etapa \"Jazz latino\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "82210a1f-badf-3477-a6b1-bc8efcddd610",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 4269cab6-2952-43cf-8813-3eb7059ec6c3 (1968)."
+    }
+  ]
 }

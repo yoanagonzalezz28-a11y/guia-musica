@@ -4,7 +4,12 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [],
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "La página del disco en Wikipedia en castellano da 1970 como año de lanzamiento."
+    }
+  ],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -39,9 +44,49 @@
       "musico": "lopez-ruiz",
       "nombre": "Jorge López Ruiz",
       "instrumento": "contrabajo, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "José Tcherkaski",
+      "instrumento": "recitado, letras"
+    },
+    {
+      "musico": null,
+      "nombre": "Horacio \"Chivo\" Borraro",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Fernando Gelbard",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Pocho Lapouble",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Santiago Giacobbe",
+      "instrumento": "teclado"
+    },
+    {
+      "musico": null,
+      "nombre": "Alfredo Remus",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "El Zurdo Roizner",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Donna Caroll",
+      "instrumento": "voz"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "rioplat"
   ],
@@ -54,7 +99,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Bronca Buenos Aires\" (Wikipedia en castellano)."
+    }
+  ],
   "temas": [
     {
       "titulo": "La Ciudad Vacia (Primer movimiento)",

@@ -40,9 +40,39 @@
       "musico": "young",
       "nombre": "Lester Young",
       "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Buck Clayton",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Dicky Wells",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "basie",
+      "nombre": "Count Basie",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Freddie Green",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Walter Page",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "jo-jones",
+      "nombre": "Jo Jones",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "swing"
   ],
@@ -53,7 +83,13 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Lester_Leaps_In"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Lester Leaps In\"."
+    }
+  ]
 }

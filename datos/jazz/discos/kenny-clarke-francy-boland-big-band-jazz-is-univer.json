@@ -37,9 +37,69 @@
       "musico": "clarke",
       "nombre": "Kenny Clarke",
       "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Francy Boland",
+      "instrumento": "piano, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Benny Bailey",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Deuchar",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Maffy Falay",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Roger Guérin",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Nat Peck",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Åke Persson",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Derek Humble",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Karl Drewo",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Zoot Sims",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Sahib Shihab",
+      "instrumento": "saxo barítono, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Woode",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "bebop"
   ],
@@ -50,7 +110,13 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Jazz_Is_Universal"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Jazz Is Universal\"."
+    }
+  ]
 }

@@ -40,7 +40,7 @@
       "instrumento": "guitarra"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según la página del disco en Wikipedia.",
   "corrientes": [
     "bebop"
   ],
@@ -53,5 +53,12 @@
     "wikidata": null,
     "wikipedia": "Virtuoso_(Joe_Pass_album)"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Virtuoso (Joe Pass album)\"."
+    }
+  ],
+  "solista": true
 }

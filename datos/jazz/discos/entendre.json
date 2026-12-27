@@ -38,7 +38,7 @@
       "instrumento": "piano, composición"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según los créditos de MusicBrainz.",
   "corrientes": [
     "ecm"
   ],
@@ -46,10 +46,17 @@
     "Piano solo con patrones repetidos y precisos, como en su música para grupo. Bärtsch llama \"módulos\" a sus piezas, y acá los toca sin su grupo Ronin. Es uno de los discos que el banco elige para conocer a Nik Bärtsch."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1c8a4d5a-323a-4eb4-9ec7-f6ca603de6f2",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 6c0c1b79-fa16-44c5-8a79-65747ad70e1f (2021-03-19)."
+    }
+  ],
+  "solista": true
 }

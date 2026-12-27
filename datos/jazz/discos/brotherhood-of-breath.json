@@ -40,9 +40,69 @@
       "musico": "mcgregor",
       "nombre": "Chris McGregor",
       "instrumento": "piano, dirección"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Beckett",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Marc Charig",
+      "instrumento": "corneta"
+    },
+    {
+      "musico": null,
+      "nombre": "Mongezi Feza",
+      "instrumento": "trompeta, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Malcolm Griffiths",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Nick Evans",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "pukwana",
+      "nombre": "Dudu Pukwana",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Mike Osborne",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alan Skidmore",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "John Surman",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ronnie Beer",
+      "instrumento": "vientos de madera"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Miller",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Moholo",
+      "instrumento": "batería, percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
   "corrientes": [
     "free"
   ],
@@ -50,10 +110,16 @@
     "Su big band: free jazz con raíces sudafricanas. McGregor junta a músicos sudafricanos exiliados con británicos en una big band donde conviven caos, himnos y kwela. En la ficha de Chris McGregor es el disco que representa la etapa \"Brotherhood of Breath\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "95fd45a3-25db-3a6f-b55e-b03e51f191e0",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 4637d391-3445-381c-9505-8b905aff1644 (1971)."
+    }
+  ]
 }

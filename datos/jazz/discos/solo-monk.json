@@ -41,7 +41,7 @@
       "instrumento": "piano, composición"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según la página del disco en Wikipedia.",
   "corrientes": [
     "bebop"
   ],
@@ -54,7 +54,13 @@
     "wikidata": null,
     "wikipedia": "Solo_Monk"
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Solo Monk\"."
+    }
+  ],
   "temas": [
     {
       "titulo": "Dinah (Take 2)",
@@ -141,5 +147,6 @@
       "duracion": 224
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "Spotify",
+  "solista": true
 }

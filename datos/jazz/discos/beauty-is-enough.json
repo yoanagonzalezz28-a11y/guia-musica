@@ -41,7 +41,7 @@
       "instrumento": "trompeta, composición"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según la página del disco en Wikipedia.",
   "corrientes": [
     "hoy"
   ],
@@ -52,7 +52,14 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Beauty_Is_Enough"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Beauty Is Enough\"."
+    }
+  ],
+  "solista": true
 }

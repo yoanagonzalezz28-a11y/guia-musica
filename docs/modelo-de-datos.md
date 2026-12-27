@@ -51,6 +51,8 @@ Lo que se escribe a mano va en un solo sentido. El resto se calcula al construir
 | `recopilacion` | `desde`, `hasta` (o `anios` como texto) y `original` | La ficha dice "Recopilación de grabaciones de 1945 a 1948" y, si se sabe, dónde salieron primero |
 | `musicos` | `musico` (id o `null`), `nombre`, `instrumento`, `nota` | Se puede listar a alguien antes de que tenga ficha |
 | `personalNota` | Aclaración sobre la lista de músicos | Hay sesiones con personal dudoso, como la de "Ko-Ko" |
+| `solista` | `true` si una sola persona toca todo el disco | Distingue un disco solista de uno de grupo al que le falta cargar el personal |
+| `noEsRepetidoDe` | Ids de discos parecidos que no son el mismo | La construcción avisa si dos discos comparten link de Spotify, o título y líder; esto declara los casos correctos, como dos LP que Spotify junta en un álbum |
 | `corrientes`, `corrienteNota`, `regiones` | Clasificación y por qué | Algunas ubicaciones son provisorias y conviene decirlo |
 | `comentario` | Reseña propia de dos o tres frases: cómo suena, qué tiene de particular y por qué está en el banco | |
 | `spotify` | `verificado` con link, `busqueda` con consulta, o `fuera` con `motivo` y `alternativas` | Nunca se inventa un link. `dentroDe: true` marca un tema que se escucha dentro de una recopilación oficial (la ficha lo aclara). `fuera` con `via: "youtube-music"` es un disco que no está en Spotify y va a su álbum en el canal oficial "Topic" de YouTube Music; el botón dice "YouTube" |

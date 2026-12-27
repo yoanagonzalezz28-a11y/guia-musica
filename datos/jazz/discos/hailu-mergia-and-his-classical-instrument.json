@@ -42,7 +42,7 @@
       "instrumento": "teclados, acordeón"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según la página del disco en Wikipedia.",
   "corrientes": [
     "mundo"
   ],
@@ -53,7 +53,14 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Hailu_Mergia_%26_His_Classical_Instrument"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Hailu Mergia & His Classical Instrument\"."
+    }
+  ],
+  "solista": true
 }

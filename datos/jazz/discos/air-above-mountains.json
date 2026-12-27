@@ -39,7 +39,7 @@
       "instrumento": "piano"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según los créditos de MusicBrainz.",
   "corrientes": [
     "free"
   ],
@@ -47,10 +47,17 @@
     "Piano solo, más concentrado. Taylor toca un piano percusivo y muy denso, en una improvisación larga que va y vuelve sobre algunas ideas. Es uno de los discos que el banco elige para conocer a Cecil Taylor."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5c9d8a7d-bc94-4a0f-854d-f57564967aee",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 2c1cabe9-4634-4b44-b5cc-eb74e9b3dfd0 (1977)."
+    }
+  ],
+  "solista": true
 }

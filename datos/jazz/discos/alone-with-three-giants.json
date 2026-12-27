@@ -41,7 +41,7 @@
       "instrumento": "piano"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según los créditos de MusicBrainz.",
   "corrientes": [
     "neotrad"
   ],
@@ -49,10 +49,17 @@
     "Temas de Jelly Roll Morton, Ellington y Monk. Roberts toca solo, con un piano que recorre el stride, el swing y la armonía de Monk sin perder su propio sonido. Es el disco clave de Marcus Roberts en la etapa \"Neotradicionalismo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "09b5aa71-bbd7-3527-a2f4-2da39d402f53",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 2370edb3-7053-4e47-8466-a3d1b2630c36 (1991)."
+    }
+  ],
+  "solista": true
 }

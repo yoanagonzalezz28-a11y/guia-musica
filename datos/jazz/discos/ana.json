@@ -41,7 +41,7 @@
       "instrumento": "guitarra"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según la página del disco en Wikipedia.",
   "corrientes": [
     "ecm"
   ],
@@ -52,9 +52,15 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Ana_(Ralph_Towner_album)"
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Ana (Ralph Towner album)\"."
+    }
+  ],
   "temas": [
     {
       "titulo": "The Reluctant Bride",
@@ -113,5 +119,6 @@
       "duracion": 244
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "Spotify",
+  "solista": true
 }

@@ -44,9 +44,51 @@
       "musico": "maslia",
       "nombre": "Leo Maslíah",
       "instrumento": "piano y voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Carlos Morales",
+      "instrumento": "guitarras, voz",
+      "nota": "en siete temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Fernando Cabrera",
+      "instrumento": "guitarra, voz, coro",
+      "nota": "en tres temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Daniel Magnone",
+      "instrumento": "guitarra, voz, coro",
+      "nota": "en tres temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Gustavo Martínez",
+      "instrumento": "guitarra, voz, coro",
+      "nota": "en cuatro temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Hugo Jasa",
+      "instrumento": "batería",
+      "nota": "en un tema"
+    },
+    {
+      "musico": null,
+      "nombre": "Estela Magnone",
+      "instrumento": "coro",
+      "nota": "en un tema"
+    },
+    {
+      "musico": null,
+      "nombre": "Mayra Hugo",
+      "instrumento": "coro",
+      "nota": "en un tema"
     }
   ],
-  "personalNota": "Lista parcial: sale de los créditos de Spotify.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "rioplat"
   ],
@@ -59,7 +101,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Falta un vidrio\" (Wikipedia en castellano)."
+    }
+  ],
   "fuentes": [
     "wpes-leo-maslia"
   ],
