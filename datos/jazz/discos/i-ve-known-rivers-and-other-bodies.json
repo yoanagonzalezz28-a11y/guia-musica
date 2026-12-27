@@ -1,0 +1,130 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Festival de Montreux, Suiza",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6J8Bxm48ObYKpyjgD1Y4xT",
+    "tituloEnSpotify": "I've Known Rivers And Other Bodies (Remastered 2026 / Live At The Montreux Jazz Festival, Montreux, CHE / July 7, 1973)",
+    "via": "api-spotify"
+  },
+  "id": "i-ve-known-rivers-and-other-bodies",
+  "titulo": "I've Known Rivers and Other Bodies",
+  "credito": "Gary Bartz NTU Troop",
+  "lideres": [
+    "bartz"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": "7 de julio de 1973"
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": "Disco doble"
+  },
+  "sello": "Prestige",
+  "musicos": [
+    {
+      "musico": "bartz",
+      "nombre": "Gary Bartz",
+      "instrumento": "saxo alto, saxo soprano, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Hubert Eaves",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Stafford James",
+      "instrumento": "contrabajo, bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Howard King",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Jazz espiritual con los pies en el funk, grabado en vivo en Montreux. Bartz toca el saxo como quien reza y también canta: el tema del título parte de un poema de Langston Hughes sobre los ríos y la memoria de un pueblo. La banda pasa del groove al trance sin avisar, y dan ganas de seguirla."
+  ],
+  "ids": {
+    "musicbrainz": "3b9106df-3fc9-3453-b0c3-98870b12965b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "craft-bartz",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición c653ce46-79f9-47cf-aee7-51683183aa99 (1973)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Nommo - The Majick Song",
+      "duracion": 257
+    },
+    {
+      "titulo": "Sifa Zote",
+      "duracion": 529
+    },
+    {
+      "titulo": "Jujuman",
+      "duracion": 639
+    },
+    {
+      "titulo": "Bertha Baptist",
+      "duracion": 427
+    },
+    {
+      "titulo": "Don't Fight That Feeling",
+      "duracion": 410
+    },
+    {
+      "titulo": "Mama's Soul",
+      "duracion": 456
+    },
+    {
+      "titulo": "I've Known Rivers",
+      "duracion": 510
+    },
+    {
+      "titulo": "The Warrior's Song",
+      "duracion": 399
+    },
+    {
+      "titulo": "Uhuru Sasa",
+      "duracion": 140
+    },
+    {
+      "titulo": "Dr. Follow's Dance",
+      "duracion": 638
+    },
+    {
+      "titulo": "Peace And Love",
+      "duracion": 454
+    }
+  ],
+  "temasFuente": "Spotify"
+}

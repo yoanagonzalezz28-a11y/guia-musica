@@ -1,0 +1,72 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "brasil"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "busqueda",
+    "consulta": "Tamba Trio 1962 Batida Diferente"
+  },
+  "id": "tamba-trio",
+  "titulo": "Tamba Trio",
+  "credito": "Tamba Trio",
+  "lideres": [
+    "tamba-trio"
+  ],
+  "grabacion": {
+    "desde": 1962,
+    "hasta": 1962,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": null
+  },
+  "sello": "Philips",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Luiz Eça",
+      "instrumento": "piano, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Bebeto Castilho",
+      "instrumento": "contrabajo, flauta, saxo, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Hélcio Milito",
+      "instrumento": "batería, percusión, voz"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "brasil"
+  ],
+  "comentario": [
+    "Nacieron en el Beco das Garrafas, el callejón de Copacabana donde la bossa nova se mezcló con el jazz. Son apenas tres, pero cantan, cambian de instrumento y arreglan cada tema como si fueran una orquesta chica. \"Batida Diferente\" y \"Influência do Jazz\" cuentan desde el título de qué se trata."
+  ],
+  "ids": {
+    "musicbrainz": "19f2a3b9-51d4-317d-9466-069476fa84a3",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "sul21-tamba-trio",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
+}

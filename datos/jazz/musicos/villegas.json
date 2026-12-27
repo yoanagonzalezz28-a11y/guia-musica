@@ -1,0 +1,51 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "villegas",
+  "nombre": "Enrique Villegas",
+  "nacimiento": {
+    "anio": 1913,
+    "lugar": "Buenos Aires"
+  },
+  "muerte": {
+    "anio": 1986
+  },
+  "instrumentos": [
+    "piano",
+    "composición"
+  ],
+  "corrientes": [
+    "rioplat"
+  ],
+  "regiones": [
+    "rio-de-la-plata"
+  ],
+  "spotify": "https://open.spotify.com/artist/3FvMyRDv2aVa3m5cthKZY2",
+  "resumen": "El \"Mono\" Villegas, el pianista más original del jazz argentino. De formación clásica, estrenó en Buenos Aires el concierto de Ravel, grabó para Columbia en Nueva York y volvió cuando quisieron elegirle el repertorio.",
+  "epocas": [
+    {
+      "titulo": "Los años de Trova",
+      "desde": 1967,
+      "hasta": 1968,
+      "texto": "",
+      "discoClave": {
+        "disco": "tributo-a-monk",
+        "explicacion": "Un inclasificable homenajea a otro."
+      },
+      "discos": [
+        "encuentro-villegas"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-enrique-villegas"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "tributo-a-monk",
+    "encuentro-villegas"
+  ]
+}

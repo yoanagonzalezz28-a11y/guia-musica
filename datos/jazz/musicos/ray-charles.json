@@ -1,0 +1,49 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "ray-charles",
+  "nombre": "Ray Charles",
+  "nacimiento": {
+    "anio": 1930,
+    "lugar": "Albany, Georgia"
+  },
+  "muerte": {
+    "anio": 2004
+  },
+  "instrumentos": [
+    "voz",
+    "piano",
+    "órgano"
+  ],
+  "corrientes": [
+    "souljazz"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/1eYhYunlNJlDoQhtYBvPsi",
+  "resumen": "Le decían \"The Genius\". Perdió la vista de chico, y en los años 50 mezcló blues, jazz y gospel hasta darle forma al soul. Fue uno de los músicos más influyentes del siglo XX.",
+  "epocas": [
+    {
+      "titulo": "El genio y la big band",
+      "desde": 1960,
+      "hasta": 1960,
+      "texto": "",
+      "discoClave": {
+        "disco": "genius-soul-jazz",
+        "explicacion": "Al órgano, con los músicos de Count Basie."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-ray-charles"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "genius-soul-jazz"
+  ]
+}

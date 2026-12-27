@@ -1,0 +1,124 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "LT 988",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1ADe5AyVKt7jMBSo58SjyR",
+    "tituloEnSpotify": "The Soothsayer (Remastered)",
+    "via": "api-spotify"
+  },
+  "id": "the-soothsayer",
+  "titulo": "The Soothsayer",
+  "credito": "Wayne Shorter",
+  "lideres": [
+    "shorter"
+  ],
+  "grabacion": {
+    "desde": 1965,
+    "hasta": 1965,
+    "detalle": "4 de marzo de 1965"
+  },
+  "edicion": {
+    "anio": 1979,
+    "detalle": "Quedó guardado catorce años"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "James Spaulding",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "tonyw",
+      "nombre": "Tony Williams",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Parece mentira que Blue Note lo haya tenido guardado catorce años. Shorter escribe para tres vientos con esas melodías suyas que parecen preguntas, y abajo se cruzan McCoy Tyner y Tony Williams, el pianista de Coltrane y el baterista de Miles. \"Lady Day\" recuerda a Billie Holiday, y el cierre es un vals de Sibelius."
+  ],
+  "ids": {
+    "musicbrainz": "8af221a9-650b-4a77-9aa7-8802be8cabad",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Soothsayer"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Soothsayer\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición f6675cd3-6edf-428e-9bbc-692c804761b4 (1979)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Lost",
+      "duracion": 436
+    },
+    {
+      "titulo": "Angola",
+      "duracion": 291
+    },
+    {
+      "titulo": "The Big Push",
+      "duracion": 501
+    },
+    {
+      "titulo": "The Soothsayer",
+      "duracion": 577
+    },
+    {
+      "titulo": "Lady Day",
+      "duracion": 333
+    },
+    {
+      "titulo": "Valse Triste",
+      "duracion": 463
+    },
+    {
+      "titulo": "Angola - Alternate Take",
+      "duracion": 401
+    }
+  ],
+  "temasFuente": "Spotify"
+}

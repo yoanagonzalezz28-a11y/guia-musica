@@ -1,0 +1,119 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84063",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7dHPKWU9VSx7rQIUa5C4iO",
+    "tituloEnSpotify": "Whistle Stop (Remastered 2014)",
+    "via": "api-spotify"
+  },
+  "id": "whistle-stop",
+  "titulo": "Whistle Stop",
+  "credito": "Kenny Dorham",
+  "lideres": [
+    "dorham"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "15 de enero de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "Junio de 1961"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "dorham",
+      "nombre": "Kenny Dorham",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "mobley",
+      "nombre": "Hank Mobley",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "kenny-drew",
+      "nombre": "Kenny Drew",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Dorham fue uno de los grandes subestimados de la trompeta, y este disco es un buen argumento para defenderlo. Los siete temas son suyos, y se nota al compositor: melodías con carácter y climas distintos, como \"Sunrise in Mexico\". Termina con \"Dorham's Epitaph\", una despedida de apenas un minuto."
+  ],
+  "ids": {
+    "musicbrainz": "938c1f3b-520b-3003-9cd8-09e62c91b49b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Whistle_Stop_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Whistle Stop (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 9b1bd852-fcb7-4ea2-ab29-fa0a7b21840d (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Philly Twist",
+      "duracion": 338
+    },
+    {
+      "titulo": "Buffalo",
+      "duracion": 459
+    },
+    {
+      "titulo": "Sunset",
+      "duracion": 379
+    },
+    {
+      "titulo": "Whistle Stop",
+      "duracion": 355
+    },
+    {
+      "titulo": "Sunrise In Mexico",
+      "duracion": 338
+    },
+    {
+      "titulo": "Windmill",
+      "duracion": 376
+    },
+    {
+      "titulo": "Dorham's Epitaph",
+      "duracion": 69
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,95 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "india",
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "MPS 15455",
+  "lugar": "Tonstudio Bauer, Ludwigsburg, Alemania",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3ossLyD1tOmcKka4Wr0l6d",
+    "tituloEnSpotify": "Karuna Supreme",
+    "via": "api-spotify"
+  },
+  "id": "karuna-supreme",
+  "titulo": "Karuna Supreme",
+  "credito": "John Handy & Ali Akbar Khan",
+  "lideres": [
+    "john-handy"
+  ],
+  "grabacion": {
+    "desde": 1975,
+    "hasta": 1975,
+    "detalle": "1 de noviembre de 1975"
+  },
+  "edicion": {
+    "anio": 1976,
+    "detalle": null
+  },
+  "sello": "MPS",
+  "musicos": [
+    {
+      "musico": "john-handy",
+      "nombre": "John Handy",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Ali Akbar Khan",
+      "instrumento": "sarod"
+    },
+    {
+      "musico": "zakir",
+      "nombre": "Zakir Hussain",
+      "instrumento": "tabla"
+    },
+    {
+      "musico": null,
+      "nombre": "Yogish S. Sahota",
+      "instrumento": "tanpura"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "Un saxofonista que había tocado con Mingus se sienta a conversar con un maestro indio del sarod. No es jazz con decorado oriental: los dos improvisan, se escuchan y se contestan, y Zakir Hussain los empuja con la tabla. Son tres piezas largas que empiezan en calma y terminan muy arriba."
+  ],
+  "ids": {
+    "musicbrainz": "395d6555-2983-4611-af9c-e46ea9c59307",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Karuna_Supreme"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Karuna Supreme\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Ganesha's Jubilee Dance",
+      "duracion": 1245
+    },
+    {
+      "titulo": "Karuna Supreme",
+      "duracion": 556
+    },
+    {
+      "titulo": "The Soul and the Atma",
+      "duracion": 662
+    }
+  ],
+  "temasFuente": "Spotify"
+}

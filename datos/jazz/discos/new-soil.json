@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 4013",
+  "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2jutpmWgWgnoYm6wgy1I2Z",
+    "tituloEnSpotify": "New Soil",
+    "via": "api-spotify"
+  },
+  "id": "new-soil",
+  "titulo": "New Soil",
+  "credito": "Jackie McLean",
+  "lideres": [
+    "mclean"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "2 de mayo de 1959"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": "Agosto de 1959"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "mclean",
+      "nombre": "Jackie McLean",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "byrd",
+      "nombre": "Donald Byrd",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Walter Davis Jr.",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Pete La Roca",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El título, \"suelo nuevo\", le va justo: McLean pisa todavía el hard bop, pero ya mira más lejos. \"Hip Strut\" camina despacio y con mala cara; \"Minor Apprehension\" va a toda velocidad y le deja a Pete La Roca un solo de batería sin ritmo fijo. Su saxo ácido, apenas desafinado a propósito, no se confunde con ningún otro."
+  ],
+  "ids": {
+    "musicbrainz": "fbc41311-04ad-3e18-9477-3cfc72b8a9c6",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "New_Soil"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"New Soil\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7b9ebeb3-e800-447b-8110-8694db6971cf (1959)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Hip Strut",
+      "duracion": 680
+    },
+    {
+      "titulo": "Minor Apprehension",
+      "duracion": 454
+    },
+    {
+      "titulo": "Greasy",
+      "duracion": 445
+    },
+    {
+      "titulo": "Sweet Cakes",
+      "duracion": 406
+    },
+    {
+      "titulo": "Davis Cup",
+      "duracion": 329
+    },
+    {
+      "titulo": "Formidable",
+      "duracion": 373
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,123 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "RLP 12-280",
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0a81WtPyViBpY159DiXZXI",
+    "tituloEnSpotify": "Deeds, Not Words (Mono Mix)",
+    "via": "api-spotify"
+  },
+  "id": "deeds-not-words",
+  "titulo": "Deeds, Not Words",
+  "credito": "Max Roach",
+  "lideres": [
+    "roach"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "4 de septiembre de 1958"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": null
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "booker-little",
+      "nombre": "Booker Little",
+      "instrumento": "trompeta",
+      "nota": "no toca en \"Conversation\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Draper",
+      "instrumento": "tuba",
+      "nota": "no toca en \"Conversation\""
+    },
+    {
+      "musico": null,
+      "nombre": "George Coleman",
+      "instrumento": "saxo tenor",
+      "nota": "no toca en \"Conversation\""
+    },
+    {
+      "musico": null,
+      "nombre": "Art Davis",
+      "instrumento": "contrabajo",
+      "nota": "no toca en \"Conversation\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Dos años después de la muerte de Clifford Brown, Roach encontró otro trompetista especial: Booker Little, de 20 años. El grupo no tiene piano y suma una tuba, que le da un color oscuro y distinto. El cierre, \"Conversation\", es Roach solo con su batería, diciendo todo sin palabras."
+  ],
+  "ids": {
+    "musicbrainz": "3019d9aa-d8b1-3e62-8283-e20f58dfd4a1",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Deeds,_Not_Words"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Deeds, Not Words\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 4e429cf7-bfe9-31c3-8320-24f52bcf3095 (1958)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "You Stepped Out Of A Dream",
+      "duracion": 469
+    },
+    {
+      "titulo": "Filidé",
+      "duracion": 430
+    },
+    {
+      "titulo": "It's You Or No One",
+      "duracion": 258
+    },
+    {
+      "titulo": "Jodie's Cha-Cha",
+      "duracion": 300
+    },
+    {
+      "titulo": "Deeds, Not Words",
+      "duracion": 278
+    },
+    {
+      "titulo": "Larry-Larue",
+      "duracion": 315
+    },
+    {
+      "titulo": "Conversation",
+      "duracion": 230
+    }
+  ],
+  "temasFuente": "Spotify"
+}

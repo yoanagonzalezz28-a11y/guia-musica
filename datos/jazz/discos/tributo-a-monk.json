@@ -1,0 +1,97 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "rio-de-la-plata"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "TL-12",
+  "lugar": "Buenos Aires",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6fOkHtDAKjsj3sthSFu66L",
+    "tituloEnSpotify": "Tributo a Monk",
+    "via": "api-spotify"
+  },
+  "id": "tributo-a-monk",
+  "titulo": "Tributo a Monk",
+  "credito": "Enrique Villegas",
+  "lideres": [
+    "villegas"
+  ],
+  "grabacion": {
+    "desde": 1967,
+    "hasta": 1967,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1967,
+    "detalle": null
+  },
+  "sello": "Trova",
+  "musicos": [
+    {
+      "musico": "villegas",
+      "nombre": "Enrique Villegas",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "lopez-ruiz",
+      "nombre": "Jorge López Ruiz",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Eduardo Casalla",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "rioplat"
+  ],
+  "comentario": [
+    "El Mono Villegas le rinde homenaje a otro pianista que no se parecía a nadie. La primera pieza enlaza temas de Thelonious Monk, y después el trío se mete con canciones como \"It's Only a Paper Moon\". No imita a Monk: comparte con él las ganas de sorprender y de no tocar dos veces lo mismo."
+  ],
+  "ids": {
+    "musicbrainz": "168f02b3-e30d-4e29-b2f7-8c0a376438f7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "cronica-villegas",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Tributo a Monk: Bemsha Swing / Round 'Bout Midnight / Blue Monk",
+      "duracion": 1179
+    },
+    {
+      "titulo": "It Is Only a Paper Moon",
+      "duracion": 221
+    },
+    {
+      "titulo": "Charmaine",
+      "duracion": 254
+    },
+    {
+      "titulo": "It Might As Well Be Spring",
+      "duracion": 348
+    },
+    {
+      "titulo": "Saint Thomas",
+      "duracion": 251
+    }
+  ],
+  "temasFuente": "Spotify"
+}

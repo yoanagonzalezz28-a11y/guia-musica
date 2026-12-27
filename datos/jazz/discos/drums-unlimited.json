@@ -1,0 +1,125 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "LP 1467",
+  "lugar": "Atlantic Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/08FQ2h1S79RpVBj2eP13wp",
+    "tituloEnSpotify": "Drums Unlimited",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "drums-unlimited",
+  "titulo": "Drums Unlimited",
+  "credito": "Max Roach",
+  "lideres": [
+    "roach"
+  ],
+  "grabacion": {
+    "desde": 1965,
+    "hasta": 1966,
+    "detalle": "14 y 20 de octubre de 1965 y 25 de abril de 1966"
+  },
+  "edicion": {
+    "anio": 1966,
+    "detalle": null
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta",
+      "nota": "en \"Nommo\", \"St. Louis Blues\" y \"In the Red\""
+    },
+    {
+      "musico": null,
+      "nombre": "Roland Alexander",
+      "instrumento": "saxo soprano",
+      "nota": "en \"St. Louis Blues\""
+    },
+    {
+      "musico": null,
+      "nombre": "James Spaulding",
+      "instrumento": "saxo alto",
+      "nota": "en \"Nommo\", \"St. Louis Blues\" y \"In the Red\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ronnie Mathews",
+      "instrumento": "piano",
+      "nota": "en \"Nommo\", \"St. Louis Blues\" y \"In the Red\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jymie Merritt",
+      "instrumento": "contrabajo",
+      "nota": "en \"Nommo\", \"St. Louis Blues\" y \"In the Red\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "¿Una batería puede sostener un tema sin ayuda? Roach contesta tres veces que sí: \"The Drum Also Waltzes\", \"Drums Unlimited\" y \"For Big Sid\" son piezas para él solo, con forma, melodía y hasta estribillo. En las otras tres se suma un grupo con Freddie Hubbard, y el contraste hace que todo brille más."
+  ],
+  "ids": {
+    "musicbrainz": "84cd00ad-e50d-3885-a865-868476463877",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Drums_Unlimited"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Drums Unlimited\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 5a30a988-4d77-4dc2-bfa0-b5217d557cd6 (1966)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Drum Also Waltzes",
+      "duracion": 212
+    },
+    {
+      "titulo": "Nommo",
+      "duracion": 761
+    },
+    {
+      "titulo": "Drums Unlimited",
+      "duracion": 261
+    },
+    {
+      "titulo": "St. Louis Blues",
+      "duracion": 320
+    },
+    {
+      "titulo": "For Big Sid",
+      "duracion": 182
+    },
+    {
+      "titulo": "In the Red (A Xmas Carol)",
+      "duracion": 741
+    }
+  ],
+  "temasFuente": "Spotify"
+}

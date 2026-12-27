@@ -1,0 +1,156 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Las fuentes no coinciden: unas dan 1963 y otras dicen que se grabó en 1963 y salió en 1964."
+    }
+  ],
+  "regiones": [
+    "brasil"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "P 632.701 L",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0LWiGs4zEAOtJXV8UCeTdY",
+    "tituloEnSpotify": "Você Ainda Não Ouviu Nada!",
+    "via": "api-spotify"
+  },
+  "id": "voce-ainda-nao-ouviu-nada",
+  "titulo": "Você Ainda Não Ouviu Nada!",
+  "credito": "Sérgio Mendes & Bossa Rio",
+  "lideres": [
+    "sergio-mendes"
+  ],
+  "grabacion": {
+    "desde": 1963,
+    "hasta": 1963,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": null
+  },
+  "sello": "Philips",
+  "musicos": [
+    {
+      "musico": "sergio-mendes",
+      "nombre": "Sérgio Mendes",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Raul de Souza",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Edson Maciel",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Hector Costita",
+      "instrumento": "clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Aurino Ferreira",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Sebastião Neto",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Edison Machado",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "jobim",
+      "nombre": "Antônio Carlos Jobim",
+      "instrumento": "arreglos"
+    },
+    {
+      "musico": "moacir",
+      "nombre": "Moacir Santos",
+      "instrumento": "arreglos"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "brasil"
+  ],
+  "comentario": [
+    "\"Todavía no escuchaste nada\", desafía el título, y tiene con qué. Mucho antes de los éxitos de Brasil '66, Mendes lideraba un grupo con dos trombones que tocaba samba con la fuerza del hard bop. Tom Jobim y Moacir Santos firman arreglos, y Edison Machado hace volar los platillos: una joya del samba-jazz."
+  ],
+  "ids": {
+    "musicbrainz": "5709bc3a-9aec-3b57-80b0-d59631c1ebca",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "jazzofilo-mendes",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 4d8423ab-33c9-428a-8fc9-e7b506b0aead (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Ela É Carioca",
+      "duracion": 145
+    },
+    {
+      "titulo": "O Amor Em Paz",
+      "duracion": 174
+    },
+    {
+      "titulo": "Coisa N° 2",
+      "duracion": 165
+    },
+    {
+      "titulo": "Desafinado",
+      "duracion": 199
+    },
+    {
+      "titulo": "Primitivo",
+      "duracion": 236
+    },
+    {
+      "titulo": "Nanã",
+      "duracion": 141
+    },
+    {
+      "titulo": "Corcovado",
+      "duracion": 248
+    },
+    {
+      "titulo": "Nôa... Nôa...",
+      "duracion": 139
+    },
+    {
+      "titulo": "Garota De Ipanema",
+      "duracion": 195
+    },
+    {
+      "titulo": "Neurótico",
+      "duracion": 140
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,45 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "john-handy",
+  "nombre": "John Handy",
+  "nacimiento": {
+    "anio": 1933,
+    "lugar": "Dallas"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "saxo alto"
+  ],
+  "corrientes": [
+    "mundo"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/3Hl3dCaBcrnvBAOMAW4nJR",
+  "resumen": "Saxofonista que se dio a conocer con Charles Mingus a fines de los 50. En 1965 grabó en vivo en el festival de Monterey con un quinteto con violín y guitarra, y en los 70 grabó con el maestro indio Ali Akbar Khan.",
+  "epocas": [
+    {
+      "titulo": "El encuentro con la India",
+      "desde": 1975,
+      "hasta": 1975,
+      "texto": "",
+      "discoClave": {
+        "disco": "karuna-supreme",
+        "explicacion": "Saxo y sarod, de igual a igual."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-john-handy"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "karuna-supreme"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "brasil"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Río de Janeiro",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4wfmncWQNUgblCu0XV4xKp",
+    "tituloEnSpotify": "Tristeza on Guitar",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "tristeza-on-guitar",
+  "titulo": "Tristeza on Guitar",
+  "credito": "Baden Powell",
+  "lideres": [
+    "baden"
+  ],
+  "grabacion": {
+    "desde": 1966,
+    "hasta": 1966,
+    "detalle": "1 y 2 de junio de 1966"
+  },
+  "edicion": {
+    "anio": 1966,
+    "detalle": null
+  },
+  "sello": "Saba / MPS",
+  "musicos": [
+    {
+      "musico": "baden",
+      "nombre": "Baden Powell",
+      "instrumento": "guitarra, agogó, surdo"
+    },
+    {
+      "musico": null,
+      "nombre": "Copinha",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Sergio Barroso",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Milton Banana",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Alfredo Bessa",
+      "instrumento": "cuica"
+    },
+    {
+      "musico": null,
+      "nombre": "Amauri Coelho",
+      "instrumento": "pandeiro"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "brasil"
+  ],
+  "comentario": [
+    "Un productor alemán viajó a Río para grabar a Baden Powell con músicos de allá, y volvió con un tesoro. En \"Canto de Ossanha\" y \"Canto de Xangô\" la guitarra golpea como un tambor; en \"Round About Midnight\" se queda pensando a media luz. Samba, jazz y raíz africana, todo en seis cuerdas."
+  ],
+  "ids": {
+    "musicbrainz": "bf8355b6-bea7-37d1-a894-4af848587426",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "highresaudio-tristeza",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 10e5fa65-93e5-4ae7-822e-ae99a807ed74 (1966)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Tristeza",
+      "duracion": 202
+    },
+    {
+      "titulo": "Canto de Xangô",
+      "duracion": 287
+    },
+    {
+      "titulo": "Round About Midnight",
+      "duracion": 336
+    },
+    {
+      "titulo": "Saravá",
+      "duracion": 216
+    },
+    {
+      "titulo": "Canto de Ossanha",
+      "duracion": 220
+    },
+    {
+      "titulo": "Manhã de Carnaval",
+      "duracion": 196
+    },
+    {
+      "titulo": "Invenção em 7 1/2",
+      "duracion": 314
+    },
+    {
+      "titulo": "Das Rosas",
+      "duracion": 333
+    },
+    {
+      "titulo": "Som do Carnaval",
+      "duracion": 199
+    },
+    {
+      "titulo": "O Astronauta",
+      "duracion": 145
+    }
+  ],
+  "temasFuente": "Spotify"
+}

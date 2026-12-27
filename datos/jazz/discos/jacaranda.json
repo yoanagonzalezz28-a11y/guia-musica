@@ -1,0 +1,356 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "La fecha de grabación no figura en la fuente; se usa el año de edición. El link y el orden de los temas son los de la reedición de 1998."
+    }
+  ],
+  "regiones": [
+    "brasil",
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "R-8112",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/574GqifDRYz5907qCC7TgU",
+    "tituloEnSpotify": "Jacaranda",
+    "via": "api-spotify"
+  },
+  "id": "jacaranda",
+  "titulo": "Jacarandá",
+  "credito": "Luiz Bonfá",
+  "lideres": [
+    "bonfa"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": "Septiembre de 1973"
+  },
+  "sello": "Ranwood",
+  "musicos": [
+    {
+      "musico": "bonfa",
+      "nombre": "Luiz Bonfá",
+      "instrumento": "guitarra, arreglos, dirección"
+    },
+    {
+      "musico": "deodato",
+      "nombre": "Eumir Deodato",
+      "instrumento": "piano, piano eléctrico, sintetizador, arreglos, dirección"
+    },
+    {
+      "musico": null,
+      "nombre": "Maria Helena Toledo",
+      "instrumento": "coro"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonia Burnier",
+      "instrumento": "coro"
+    },
+    {
+      "musico": null,
+      "nombre": "Phil Bodner",
+      "instrumento": "flauta, clarinete, oboe, corno inglés"
+    },
+    {
+      "musico": null,
+      "nombre": "Jerry Dodgion",
+      "instrumento": "flauta, saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Romeo Penque",
+      "instrumento": "flauta, clarinete bajo, saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonny Boyer",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Jim Buffington",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Peter Gordon",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Burt Collins",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "John Frosk",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Irvin “Marky” Markowitz",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Randy Brecker",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Marvin Stamm",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Wayne Andre",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Garnett Brown",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Watrous",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Tony Studd",
+      "instrumento": "trombón bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Lookofsky",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Cykman",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Max Ellen",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Gershman",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Emanuel Green",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Katzman",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Harold Kohon",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Malin",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "David Nadien",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Orloff",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Elliot Rosoff",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Irving Spice",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Alfred Brown",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Selwart Clarke",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Harold Coletta",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Emanuel Vardi",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Gloria Lanzarone",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Charles McCracken",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "George Ricci",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alan Shulman",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alvin Brehm",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Russ Savakus",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "John Tropea",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "John Wood",
+      "instrumento": "piano eléctrico",
+      "nota": "en \"The Gentle Rain\" y \"Jacarandá\""
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Drury",
+      "instrumento": "contrabajo",
+      "nota": "en \"Apache Talk\", \"Don Quixote\" y \"Jacarandá\""
+    },
+    {
+      "musico": "sclarke",
+      "nombre": "Stanley Clarke",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": "barretto",
+      "nombre": "Ray Barretto",
+      "instrumento": "congas"
+    },
+    {
+      "musico": "airto",
+      "nombre": "Airto Moreira",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Idris Muhammad",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard O'Connell",
+      "instrumento": "batería",
+      "nota": "en \"Jacarandá\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "brasil"
+  ],
+  "comentario": [
+    "El guitarrista de *Orfeo negro* se encuentra con Eumir Deodato y sale un disco que parece una película. Hay cuerdas, vientos, un bajo eléctrico que camina con ganas y, en el medio, la guitarra acústica de Bonfá, siempre delicada. Pasa de la bossa al funk y de ahí a una danza de Granados sin que se note la costura."
+  ],
+  "ids": {
+    "musicbrainz": "00d9cf5a-21fb-32f9-85dc-2d8cbdc3177d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Jacarandá_(Luiz_Bonfá_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Jacarandá (Luiz Bonfá album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Apache Talk",
+      "duracion": 321
+    },
+    {
+      "titulo": "Empty Room",
+      "duracion": 415
+    },
+    {
+      "titulo": "The Gentle Rain",
+      "duracion": 335
+    },
+    {
+      "titulo": "Danse V",
+      "duracion": 407
+    },
+    {
+      "titulo": "Song Thoughts",
+      "duracion": 206
+    },
+    {
+      "titulo": "You or Not to Be",
+      "duracion": 151
+    },
+    {
+      "titulo": "Don Quixote",
+      "duracion": 210
+    },
+    {
+      "titulo": "Strange Message",
+      "duracion": 208
+    },
+    {
+      "titulo": "Jacarandá",
+      "duracion": 249
+    },
+    {
+      "titulo": "Sun Flower",
+      "duracion": 321
+    }
+  ],
+  "temasFuente": "Spotify"
+}

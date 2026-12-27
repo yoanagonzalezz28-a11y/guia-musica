@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Plaza Sound Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2YgfyXCWDPhCQH3VmBk9dH",
+    "tituloEnSpotify": "Boss Guitar (Remastered 2025)",
+    "via": "api-spotify"
+  },
+  "id": "boss-guitar",
+  "titulo": "Boss Guitar",
+  "credito": "Wes Montgomery",
+  "lideres": [
+    "wes"
+  ],
+  "grabacion": {
+    "desde": 1963,
+    "hasta": 1963,
+    "detalle": "22 de abril de 1963"
+  },
+  "edicion": {
+    "anio": 1963,
+    "detalle": "Julio de 1963"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "wes",
+      "nombre": "Wes Montgomery",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Melvin Rhyne",
+      "instrumento": "órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Cobb",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Guitarra, órgano y batería: el formato en el que Wes se sentía en casa. Toca con el pulgar en lugar de la púa, y por eso cada nota suena redonda y tibia. \"Besame Mucho\" se convierte en un vals con swing, y \"Fried Pies\" es un blues para subir el volumen."
+  ],
+  "ids": {
+    "musicbrainz": "07345014-30fe-4109-94d1-1e1c778f9ccf",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Boss_Guitar"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Boss Guitar\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 3d792799-64a3-4241-84a4-54d20135850c (1963)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Besame Mucho",
+      "duracion": 392
+    },
+    {
+      "titulo": "Dearly Beloved",
+      "duracion": 292
+    },
+    {
+      "titulo": "Days Of Wine And Roses",
+      "duracion": 229
+    },
+    {
+      "titulo": "The Trick Bag",
+      "duracion": 267
+    },
+    {
+      "titulo": "Canadian Sunset",
+      "duracion": 308
+    },
+    {
+      "titulo": "Fried Pies",
+      "duracion": 407
+    },
+    {
+      "titulo": "The Breeze And I",
+      "duracion": 251
+    },
+    {
+      "titulo": "For Heaven's Sake",
+      "duracion": 280
+    }
+  ],
+  "temasFuente": "Spotify"
+}

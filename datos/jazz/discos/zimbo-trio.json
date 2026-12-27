@@ -1,0 +1,134 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1964; Wikipedia y Spotify dan 1965. La fecha exacta de grabación no está confirmada."
+    }
+  ],
+  "regiones": [
+    "brasil"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6wmYLADSIyNTBW351cytPX",
+    "tituloEnSpotify": "Zimbo Trio",
+    "via": "api-spotify"
+  },
+  "id": "zimbo-trio",
+  "titulo": "Zimbo Trio",
+  "credito": "Zimbo Trio",
+  "lideres": [
+    "zimbo-trio"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": null
+  },
+  "sello": "RGE",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Amilton Godoy",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Luiz Chaves",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Rubinho Barsotti",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "brasil"
+  ],
+  "comentario": [
+    "San Pablo también tuvo su samba-jazz, y sonaba así: piano, contrabajo y batería con mucha pegada. Amilton Godoy toca con técnica clásica y corazón de samba, y el trío convierte \"Garota de Ipanema\" y \"Berimbau\" en piezas con sorpresas a cada vuelta. Poco después acompañaban a Elis Regina en la televisión."
+  ],
+  "ids": {
+    "musicbrainz": "18284ba1-e682-3ccb-8619-f1138f96d44e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-zimbo-trio",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición e88f55aa-33ee-4793-b47b-62fec99ce75e (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Zimbo Samba",
+      "duracion": 125
+    },
+    {
+      "titulo": "Menina-Flor",
+      "duracion": 153
+    },
+    {
+      "titulo": "Garota de Ipanema",
+      "duracion": 277
+    },
+    {
+      "titulo": "Inútil Paisagem",
+      "duracion": 152
+    },
+    {
+      "titulo": "Barquinho Diferente",
+      "duracion": 140
+    },
+    {
+      "titulo": "Berimbau",
+      "duracion": 190
+    },
+    {
+      "titulo": "Consolação",
+      "duracion": 176
+    },
+    {
+      "titulo": "Diz Que Fui Por Aí",
+      "duracion": 129
+    },
+    {
+      "titulo": "Sou Sem Paz",
+      "duracion": 246
+    },
+    {
+      "titulo": "Vivo Sonhando",
+      "duracion": 124
+    },
+    {
+      "titulo": "Só Por Amor",
+      "duracion": 165
+    },
+    {
+      "titulo": "O Norte",
+      "duracion": 229
+    }
+  ],
+  "temasFuente": "Spotify"
+}

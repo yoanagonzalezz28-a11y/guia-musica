@@ -1,0 +1,120 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1969; acá se usa 1968."
+    }
+  ],
+  "regiones": [
+    "rio-de-la-plata"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "TL-22",
+  "lugar": "Buenos Aires",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5CZqt7XlBFmugQOCKA77Mv",
+    "tituloEnSpotify": "Encuentro",
+    "via": "api-spotify"
+  },
+  "id": "encuentro-villegas",
+  "titulo": "Encuentro",
+  "credito": "Enrique Villegas, Paul Gonsalves & Willie Cook",
+  "lideres": [
+    "villegas"
+  ],
+  "grabacion": {
+    "desde": 1968,
+    "hasta": 1968,
+    "detalle": "Septiembre de 1968"
+  },
+  "edicion": {
+    "anio": 1968,
+    "detalle": null
+  },
+  "sello": "Trova",
+  "musicos": [
+    {
+      "musico": "villegas",
+      "nombre": "Enrique Villegas",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Gonsalves",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Cook",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Alfredo Remus",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Eduardo Casalla",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "rioplat"
+  ],
+  "comentario": [
+    "Duke Ellington pasó de gira por Buenos Aires, y dos de sus músicos se metieron a grabar con un trío local. Paul Gonsalves, el del solo larguísimo de Newport, toca con un sonido lleno de aire, y Villegas lo trata de igual a igual. \"Perdido\" y \"Blues for B.A.\" suenan a noche entre amigos."
+  ],
+  "ids": {
+    "musicbrainz": "75c80b89-07b0-48d2-b52a-61ff0efd6987",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Encuentro_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Encuentro (album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Perdido",
+      "duracion": 594
+    },
+    {
+      "titulo": "I Cover the Waterfront",
+      "duracion": 311
+    },
+    {
+      "titulo": "Blues For B. A.",
+      "duracion": 306
+    },
+    {
+      "titulo": "St. Louis Blues",
+      "duracion": 282
+    },
+    {
+      "titulo": "Gone With the Wind / Tenderly / Ramona",
+      "duracion": 364
+    },
+    {
+      "titulo": "Just Friends",
+      "duracion": 288
+    },
+    {
+      "titulo": "I Can't Get Started",
+      "duracion": 293
+    }
+  ],
+  "temasFuente": "Spotify"
+}

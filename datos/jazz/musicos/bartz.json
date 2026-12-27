@@ -1,0 +1,52 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "bartz",
+  "nombre": "Gary Bartz",
+  "nacimiento": {
+    "anio": 1940,
+    "lugar": "Baltimore"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "saxo alto",
+    "saxo soprano",
+    "voz"
+  ],
+  "corrientes": [
+    "modal"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/5ArqvMflDEhxdqW8sBBQUQ",
+  "resumen": "Saxofonista que creció en el club de jazz de sus padres. Tocó con Max Roach, Art Blakey, McCoy Tyner y el Miles Davis eléctrico, y con su grupo NTU Troop unió el jazz con el funk y el soul.",
+  "epocas": [
+    {
+      "titulo": "NTU Troop",
+      "desde": 1970,
+      "hasta": 1973,
+      "texto": "",
+      "discoClave": {
+        "disco": "i-ve-known-rivers-and-other-bodies",
+        "explicacion": "Espiritual, funky y en vivo en Montreux."
+      },
+      "discos": [
+        "live-evil",
+        "extensions"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-gary-bartz"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "i-ve-known-rivers-and-other-bodies",
+    "live-evil",
+    "extensions"
+  ]
+}

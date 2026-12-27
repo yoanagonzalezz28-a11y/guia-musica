@@ -1,0 +1,158 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "rio-de-la-plata"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/186WD7asPEHmL9JtYmw8mA",
+    "tituloEnSpotify": "El Grito - Suite para Orquesta de Jazz",
+    "via": "api-spotify"
+  },
+  "id": "el-grito",
+  "titulo": "El Grito",
+  "credito": "Jorge López Ruiz",
+  "lideres": [
+    "lopez-ruiz"
+  ],
+  "grabacion": {
+    "desde": 1967,
+    "hasta": 1967,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1967,
+    "detalle": "Subtitulado \"Suite para orquesta de jazz\""
+  },
+  "sello": "CBS",
+  "musicos": [
+    {
+      "musico": "lopez-ruiz",
+      "nombre": "Jorge López Ruiz",
+      "instrumento": "composición, arreglos, dirección, contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Gustavo Bergalli",
+      "instrumento": "fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Domingo Mariconda",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "José Granata",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Tomás Lepere",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Luis M. Casalla",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Christian Kellens",
+      "instrumento": "trombón bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcos Mola",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Mario Cosentino",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Arturo Schneider",
+      "instrumento": "saxo tenor, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Julio Darré",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": "lopez-furst",
+      "nombre": "Baby López Furst",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Oscar López Ruiz",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Guillermo Facal",
+      "instrumento": "contrabajo",
+      "nota": "en \"El Grito\", \"M.A.B. = Amor\" y \"Hasta el Cielo, Sin Nubes, Con Todas las Estrellas\""
+    },
+    {
+      "musico": null,
+      "nombre": "Osvaldo “Pichi” Mazzei",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "rioplat"
+  ],
+  "comentario": [
+    "Arturo Jauretche oyó a López Ruiz hablar contra Onganía y le dijo que lo escribiera en música. Así nació esta suite para orquesta de jazz, tensa y llena de contrastes, que terminó prohibida por dos dictaduras. Es uno de los grandes discos del jazz argentino, y décadas después sigue sonando urgente."
+  ],
+  "ids": {
+    "musicbrainz": "f526d29f-ad5f-494d-a613-c8bf472057c8",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "soundohm-el-grito",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "El Grito",
+      "duracion": 377
+    },
+    {
+      "titulo": "M.A.B. = Amor",
+      "duracion": 471
+    },
+    {
+      "titulo": "Hasta el Cielo, Sin Nubes, Con Todas las Estrellas",
+      "duracion": 236
+    },
+    {
+      "titulo": "Tendré el Mundo",
+      "duracion": 253
+    },
+    {
+      "titulo": "De Nuevo el Grito",
+      "duracion": 463
+    }
+  ],
+  "temasFuente": "Spotify"
+}

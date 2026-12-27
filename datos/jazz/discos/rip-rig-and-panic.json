@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5caj6cRQcJeboBrmxrNYhV",
+    "tituloEnSpotify": "Rip, Rig And Panic",
+    "via": "api-spotify"
+  },
+  "id": "rip-rig-and-panic",
+  "titulo": "Rip, Rig and Panic",
+  "credito": "Roland Kirk",
+  "lideres": [
+    "roland-kirk"
+  ],
+  "grabacion": {
+    "desde": 1965,
+    "hasta": 1965,
+    "detalle": "13 de enero de 1965"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": null
+  },
+  "sello": "Limelight",
+  "musicos": [
+    {
+      "musico": "roland-kirk",
+      "nombre": "Rahsaan Roland Kirk",
+      "instrumento": "saxo tenor, stritch, manzello, flauta, oboe, castañuelas, sirena"
+    },
+    {
+      "musico": null,
+      "nombre": "Jaki Byard",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Davis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "souljazz"
+  ],
+  "comentario": [
+    "Kirk toca varios saxos a la vez, hace sonar una sirena y no hay nada de circo en eso: es música de verdad. Homenajea a Lester Young y a Sidney Bechet y al rato se acerca a Edgard Varèse, con un trío capaz de seguirlo a cualquier lado. Salvaje, divertido y con todo el pasado del jazz adentro."
+  ],
+  "ids": {
+    "musicbrainz": "49f4c81f-761f-451b-979b-a6bd940d38e1",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Rip,_Rig_and_Panic_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Rip, Rig and Panic (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición bf163b3e-0d0e-4f0a-a4dc-f2f8d2895f6e (1965)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "No Tonic Press",
+      "duracion": 271
+    },
+    {
+      "titulo": "Once In A While",
+      "duracion": 238
+    },
+    {
+      "titulo": "From Bechet, Byas, And Fats",
+      "duracion": 388
+    },
+    {
+      "titulo": "Mystical Dream",
+      "duracion": 156
+    },
+    {
+      "titulo": "Rip, Rig And Panic",
+      "duracion": 416
+    },
+    {
+      "titulo": "Black Diamond",
+      "duracion": 320
+    },
+    {
+      "titulo": "Slippery Hippery Flippery",
+      "duracion": 295
+    }
+  ],
+  "temasFuente": "Spotify"
+}

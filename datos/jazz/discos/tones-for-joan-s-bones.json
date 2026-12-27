@@ -1,0 +1,109 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Atlantic Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6YsQhArvFyauQhh7A0Qvc4",
+    "tituloEnSpotify": "Tones For Joan's Bones",
+    "via": "api-spotify"
+  },
+  "id": "tones-for-joan-s-bones",
+  "titulo": "Tones for Joan's Bones",
+  "credito": "Chick Corea",
+  "lideres": [
+    "corea"
+  ],
+  "grabacion": {
+    "desde": 1966,
+    "hasta": 1966,
+    "detalle": "30 de noviembre y 1 de diciembre de 1966"
+  },
+  "edicion": {
+    "anio": 1968,
+    "detalle": "Abril de 1968"
+  },
+  "sello": "Vortex",
+  "musicos": [
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "woody-shaw",
+      "nombre": "Woody Shaw",
+      "instrumento": "trompeta",
+      "nota": "en \"Litha\", \"This Is New\" y \"Straight Up and Down\""
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Farrell",
+      "instrumento": "saxo tenor, flauta",
+      "nota": "en \"Litha\", \"This Is New\" y \"Straight Up and Down\""
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Swallow",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Chambers",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "El primer disco de Chick Corea, a los 25 años, y ya con temas que otros iban a tocar: Stan Getz grabó \"Litha\" al año siguiente. Woody Shaw y Joe Farrell entran con hambre, y el piano salta de un lado al otro sin perder el hilo. En el tema del título se queda solo con el trío, y es una delicia."
+  ],
+  "ids": {
+    "musicbrainz": "ccb4bf21-40ef-3e6e-a923-2c9267076bd5",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Tones_for_Joan's_Bones"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Tones for Joan's Bones\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición a0d206f5-6852-487f-a5c2-46462c74233f (1968)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Litha",
+      "duracion": 811
+    },
+    {
+      "titulo": "This Is New",
+      "duracion": 460
+    },
+    {
+      "titulo": "Tones for Joan's Bones",
+      "duracion": 369
+    },
+    {
+      "titulo": "Straight Up and Down",
+      "duracion": 755
+    }
+  ],
+  "temasFuente": "Spotify"
+}

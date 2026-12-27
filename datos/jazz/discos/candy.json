@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 1590",
+  "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4GfUYw8hn5RPQHkRCcU2aL",
+    "tituloEnSpotify": "Candy (Remastered)",
+    "via": "api-spotify"
+  },
+  "id": "candy",
+  "titulo": "Candy",
+  "credito": "Lee Morgan",
+  "lideres": [
+    "morgan"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1958,
+    "detalle": "18 de noviembre de 1957 y 2 de febrero de 1958"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": "Noviembre de 1958"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "morgan",
+      "nombre": "Lee Morgan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "sonny-clark",
+      "nombre": "Sonny Clark",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Doug Watkins",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Taylor",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Lee Morgan tenía 19 años y se animó a lo más difícil: un disco sin otro viento al lado. Con su trompeta sola al frente y el piano de Sonny Clark, toca canciones conocidas con una frescura que da envidia. En \"C.T.A.\" corre; en \"Since I Fell for You\" parece que hubiera vivido el triple."
+  ],
+  "ids": {
+    "musicbrainz": "ab9006a5-c505-3c00-bf84-ada1ce0bbd21",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Candy_(Lee_Morgan_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Candy (Lee Morgan album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 62226da6-4c8d-4d1f-8ff3-842cea6adf65 (1987)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Candy",
+      "duracion": 427
+    },
+    {
+      "titulo": "Since I Fell For You",
+      "duracion": 339
+    },
+    {
+      "titulo": "C.T.A.",
+      "duracion": 307
+    },
+    {
+      "titulo": "All The Way",
+      "duracion": 447
+    },
+    {
+      "titulo": "Who Do You Love, I Hope",
+      "duracion": 302
+    },
+    {
+      "titulo": "Personality",
+      "duracion": 376
+    },
+    {
+      "titulo": "All At Once You Love Her",
+      "duracion": 327
+    }
+  ],
+  "temasFuente": "Spotify"
+}

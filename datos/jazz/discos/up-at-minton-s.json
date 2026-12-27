@@ -1,0 +1,123 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "BLP 4069 / BLP 4070",
+  "lugar": "Minton's Playhouse, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1G8ODQXuTjHPc0JXNHnT0m",
+    "tituloEnSpotify": "Up At Minton's",
+    "via": "api-spotify"
+  },
+  "id": "up-at-minton-s",
+  "titulo": "Up at Minton's",
+  "credito": "Stanley Turrentine",
+  "lideres": [
+    "turrentine"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "23 de febrero de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "Salió en dos volúmenes"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "turrentine",
+      "nombre": "Stanley Turrentine",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "green",
+      "nombre": "Grant Green",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Horace Parlan",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "George Tucker",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Harewood",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "souljazz"
+  ],
+  "comentario": [
+    "Una noche en el Minton's, el club de Harlem donde había nacido el bebop, con un grupo que tocaba como en el patio de su casa. Turrentine llena la sala con su tenor grande y lleno de blues, y Grant Green le responde con líneas claras y filosas. Temas largos, sin apuro, con la gente al lado."
+  ],
+  "ids": {
+    "musicbrainz": "024541d9-f86e-3098-bf98-1601ce19b2cc",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Up_at_\"Minton's\""
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Up at \"Minton's\"\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 99d61c8c-29ad-472e-9d69-8c6e4d212f6d (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "But Not For Me",
+      "duracion": 689
+    },
+    {
+      "titulo": "Stanley's Time",
+      "duracion": 664
+    },
+    {
+      "titulo": "Broadway",
+      "duracion": 638
+    },
+    {
+      "titulo": "Yesterdays",
+      "duracion": 700
+    },
+    {
+      "titulo": "Later At Minton's",
+      "duracion": 836
+    },
+    {
+      "titulo": "Come Rain Or Come Shine",
+      "duracion": 514
+    },
+    {
+      "titulo": "Love For Sale",
+      "duracion": 911
+    },
+    {
+      "titulo": "Summertime",
+      "duracion": 434
+    }
+  ],
+  "temasFuente": "Spotify"
+}

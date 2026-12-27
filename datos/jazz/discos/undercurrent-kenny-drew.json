@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3dLsZ0Gv8OjgUyES2imXIK",
+    "tituloEnSpotify": "Undercurrent (Rudy Van Gelder Edition/2007 Remaster)",
+    "via": "api-spotify"
+  },
+  "id": "undercurrent-kenny-drew",
+  "titulo": "Undercurrent",
+  "credito": "Kenny Drew",
+  "lideres": [
+    "kenny-drew"
+  ],
+  "grabacion": {
+    "desde": 1960,
+    "hasta": 1960,
+    "detalle": "11 de diciembre de 1960"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "Junio de 1961"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "kenny-drew",
+      "nombre": "Kenny Drew",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "mobley",
+      "nombre": "Hank Mobley",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Jones",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Hayes",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Lo último que Kenny Drew grabó en Estados Unidos antes de irse a vivir a Europa, y una despedida a lo grande. Los seis temas son suyos, y el que abre avanza como una corriente de agua que no para. Hubbard y Mobley están encendidos, y \"Ballade\" cierra con una calma preciosa."
+  ],
+  "ids": {
+    "musicbrainz": "0458abd3-bc65-3b2c-bd1d-d8b7ca44add4",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Undercurrent_(Kenny_Drew_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Undercurrent (Kenny Drew album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 3456fc88-a3ff-4646-9ed4-c3f84dac0248 (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Undercurrent",
+      "duracion": 438
+    },
+    {
+      "titulo": "Funk-Cosity",
+      "duracion": 506
+    },
+    {
+      "titulo": "Lion's Den",
+      "duracion": 293
+    },
+    {
+      "titulo": "The Pot's On",
+      "duracion": 365
+    },
+    {
+      "titulo": "Groovin' The Blues",
+      "duracion": 380
+    },
+    {
+      "titulo": "Ballade",
+      "duracion": 332
+    }
+  ],
+  "temasFuente": "Spotify"
+}

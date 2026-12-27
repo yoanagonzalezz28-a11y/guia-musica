@@ -1,0 +1,118 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Slugs' Saloon, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6H5KyzdCPSIBKjD7smLf3D",
+    "tituloEnSpotify": "Live at Slugs', Volume I & II",
+    "via": "api-spotify"
+  },
+  "id": "live-at-slugs",
+  "titulo": "Live at Slugs'",
+  "credito": "Charles Tolliver's Music Inc.",
+  "lideres": [
+    "tolliver"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "1 de mayo de 1970"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": "Salió en dos volúmenes"
+  },
+  "sello": "Strata-East",
+  "musicos": [
+    {
+      "musico": "tolliver",
+      "nombre": "Charles Tolliver",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Stanley Cowell",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Cecil McBee",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Hopps",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Cuatro músicos, un club chico y una intensidad que no baja nunca. Tolliver sostiene solo el frente con su trompeta, sin un saxo donde descansar, y Stanley Cowell lo desafía desde el piano. Lo editaron ellos mismos en Strata-East, el sello que fundaron juntos, y \"Our Second Father\" está dedicado a Coltrane."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Live_at_Slugs'"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Live at Slugs'\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Drought",
+      "duracion": 564
+    },
+    {
+      "titulo": "Felicite",
+      "duracion": 506
+    },
+    {
+      "titulo": "Orientale",
+      "duracion": 1058
+    },
+    {
+      "titulo": "Spanning",
+      "duracion": 513
+    },
+    {
+      "titulo": "Wilpan's",
+      "duracion": 640
+    },
+    {
+      "titulo": "Our Second Father",
+      "duracion": 809
+    },
+    {
+      "titulo": "On the Nile",
+      "duracion": 816
+    },
+    {
+      "titulo": "Ruthie's Heart",
+      "duracion": 1132
+    },
+    {
+      "titulo": "Repetition",
+      "duracion": 531
+    }
+  ],
+  "temasFuente": "Spotify"
+}

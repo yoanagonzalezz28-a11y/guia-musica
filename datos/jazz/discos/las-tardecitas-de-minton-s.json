@@ -1,0 +1,172 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "La fecha de grabación no figura en la fuente; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "rio-de-la-plata"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7ysKk1iTwReKHqWGuioiZo",
+    "tituloEnSpotify": "LAS TARDECITAS DE MINTON´S",
+    "via": "api-spotify"
+  },
+  "id": "las-tardecitas-de-minton-s",
+  "titulo": "Las Tardecitas de Minton's",
+  "credito": "Adrián Iaies Trio",
+  "lideres": [
+    "iaies"
+  ],
+  "grabacion": {
+    "desde": 1999,
+    "hasta": 1999,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1999,
+    "detalle": "Disco doble"
+  },
+  "sello": "Acqua Records",
+  "musicos": [
+    {
+      "musico": "iaies",
+      "nombre": "Adrián Iaies",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Paco Weht",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Oscar Giunta",
+      "instrumento": "batería, bombo legüero, clave"
+    },
+    {
+      "musico": null,
+      "nombre": "Gabriel Rivano",
+      "instrumento": "bandoneón",
+      "nota": "invitado en algunos temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Quintino Cinalli",
+      "instrumento": "percusión",
+      "nota": "invitado en algunos temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Guillermo Delgado",
+      "instrumento": "contrabajo",
+      "nota": "invitado en algunos temas"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "rioplat"
+  ],
+  "comentario": [
+    "El título imagina el Minton's, la cuna neoyorquina del bebop, con una tarde porteña adentro. Iaies toca \"Sur\" o \"Naranjo en flor\" como si fueran estándares de jazz, y a \"Round Midnight\" le encuentra el tango escondido. Gabriel Rivano suma el bandoneón, y Clarín lo eligió mejor disco de jazz del año."
+  ],
+  "ids": {
+    "musicbrainz": "3fc7ca1f-3d08-4972-b7fc-8f3769ee17b4",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "concertzender-iaies",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Chiquilín de Bachín",
+      "duracion": 422
+    },
+    {
+      "titulo": "El patrón de la vereda",
+      "duracion": 393
+    },
+    {
+      "titulo": "Vida mía",
+      "duracion": 272
+    },
+    {
+      "titulo": "Amores de estudiante",
+      "duracion": 279
+    },
+    {
+      "titulo": "You and the Night and the Music",
+      "duracion": 403
+    },
+    {
+      "titulo": "Round Midnight",
+      "duracion": 204
+    },
+    {
+      "titulo": "Sur",
+      "duracion": 321
+    },
+    {
+      "titulo": "De tal palo, tal astilla",
+      "duracion": 414
+    },
+    {
+      "titulo": "Adiós muchachos",
+      "duracion": 482
+    },
+    {
+      "titulo": "Vals de la 81th y Columbus",
+      "duracion": 358
+    },
+    {
+      "titulo": "Cafetín de Buenos Aires",
+      "duracion": 371
+    },
+    {
+      "titulo": "Naranjo en flor",
+      "duracion": 547
+    },
+    {
+      "titulo": "Las tardecitas de Minton's",
+      "duracion": 135
+    },
+    {
+      "titulo": "Juárez el casamentero",
+      "duracion": 460
+    },
+    {
+      "titulo": "Nunca tuvo novio",
+      "duracion": 305
+    },
+    {
+      "titulo": "Valsecito para una rubia tremenda",
+      "duracion": 263
+    },
+    {
+      "titulo": "El día que me quieras",
+      "duracion": 308
+    },
+    {
+      "titulo": "Volver",
+      "duracion": 198
+    }
+  ],
+  "temasFuente": "Spotify"
+}

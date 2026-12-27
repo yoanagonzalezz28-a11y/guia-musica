@@ -1,0 +1,125 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 4008",
+  "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3buPlC7VvOytPdHoobl8on",
+    "tituloEnSpotify": "Finger Poppin' (The Rudy Van Gelder Edition)",
+    "via": "api-spotify"
+  },
+  "id": "finger-poppin",
+  "titulo": "Finger Poppin'",
+  "credito": "Horace Silver Quintet",
+  "lideres": [
+    "silver"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "31 de enero de 1959"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": "Abril de 1959"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "silver",
+      "nombre": "Horace Silver",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "blue-mitchell",
+      "nombre": "Blue Mitchell",
+      "instrumento": "trompeta",
+      "nota": "no toca en \"Sweet Stuff\""
+    },
+    {
+      "musico": null,
+      "nombre": "Junior Cook",
+      "instrumento": "saxo tenor",
+      "nota": "no toca en \"Sweet Stuff\""
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Taylor",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Hayes",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El primer disco con Blue Mitchell y Junior Cook, la pareja de vientos más recordada de Silver. Los ocho temas son del pianista, y van del blues al samba sin perder nunca las ganas de mover los pies. \"Juicy Lucy\" es un buen lugar para empezar: simple, pícara y con mucho swing."
+  ],
+  "ids": {
+    "musicbrainz": "f429223f-48b5-4cf1-b395-2b85786abb1c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Finger_Poppin'_with_the_Horace_Silver_Quintet"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Finger Poppin' with the Horace Silver Quintet\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 2d5dc301-64b7-4ed0-86d2-383d6ffd78a5 (1959)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Finger Poppin'",
+      "duracion": 288
+    },
+    {
+      "titulo": "Juicy Lucy",
+      "duracion": 346
+    },
+    {
+      "titulo": "Swingin' The Samba",
+      "duracion": 318
+    },
+    {
+      "titulo": "Sweet Stuff",
+      "duracion": 333
+    },
+    {
+      "titulo": "Cookin' At The Continental",
+      "duracion": 294
+    },
+    {
+      "titulo": "Come On Home",
+      "duracion": 331
+    },
+    {
+      "titulo": "You Happened My Way",
+      "duracion": 329
+    },
+    {
+      "titulo": "Mellow D",
+      "duracion": 337
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Festival de Montreux, Suiza",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1eN8Ogfikd5371WLvEBrks",
+    "tituloEnSpotify": "Enlightenment",
+    "via": "api-spotify"
+  },
+  "id": "enlightenment",
+  "titulo": "Enlightenment",
+  "credito": "McCoy Tyner",
+  "lideres": [
+    "tyner"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": "7 de julio de 1973"
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": null
+  },
+  "sello": "Milestone",
+  "musicos": [
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Azar Lawrence",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Juini Booth",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alphonse Mouzon",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Tyner en Montreux, con el piano convertido en una tormenta. La \"Enlightenment Suite\" ocupa la primera parte con acordes que retumban, y Azar Lawrence recoge el fuego de Coltrane sin copiarlo. \"Walk Spirit, Talk Spirit\" cierra con más de veinte minutos de un groove que no afloja: hay que escucharlo fuerte."
+  ],
+  "ids": {
+    "musicbrainz": "8b1b4e53-1eac-3592-8932-515e8cb68701",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Enlightenment_(McCoy_Tyner_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Enlightenment (McCoy Tyner album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 01977d5f-b2ce-487b-a94d-bb0dfa369815 (1973)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Presenting The McCoy Tyner Quartet",
+      "duracion": 79
+    },
+    {
+      "titulo": "Enlightenment Suite, Part 1: Genesis",
+      "duracion": 602
+    },
+    {
+      "titulo": "Enlightenment Suite, Part 2: The Offering",
+      "duracion": 239
+    },
+    {
+      "titulo": "Enlightenment Suite, Part 3: Inner Glimpse",
+      "duracion": 601
+    },
+    {
+      "titulo": "Presence",
+      "duracion": 633
+    },
+    {
+      "titulo": "Nebula",
+      "duracion": 580
+    },
+    {
+      "titulo": "Walk Spirit, Talk Spirit",
+      "duracion": 1445
+    }
+  ],
+  "temasFuente": "Spotify"
+}

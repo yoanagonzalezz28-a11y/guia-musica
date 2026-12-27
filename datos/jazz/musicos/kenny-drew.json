@@ -1,0 +1,50 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "kenny-drew",
+  "nombre": "Kenny Drew",
+  "nacimiento": {
+    "anio": 1928,
+    "lugar": "Nueva York"
+  },
+  "muerte": {
+    "anio": 1993
+  },
+  "instrumentos": [
+    "piano"
+  ],
+  "corrientes": [
+    "hard-bop"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/65uKPt40QH8dMBLuoJHPVY",
+  "resumen": "Pianista neoyorquino que tocó con Charlie Parker y Lester Young y grabó *Blue Train* con John Coltrane. En 1961 se mudó a París y después a Copenhague, donde fue una figura central de la escena.",
+  "epocas": [
+    {
+      "titulo": "Antes de Europa",
+      "desde": 1960,
+      "hasta": 1961,
+      "texto": "",
+      "discoClave": {
+        "disco": "undercurrent-kenny-drew",
+        "explicacion": "Su despedida de Estados Unidos, con temas propios."
+      },
+      "discos": [
+        "whistle-stop"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-kenny-drew"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "undercurrent-kenny-drew",
+    "whistle-stop"
+  ]
+}

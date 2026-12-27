@@ -1,0 +1,53 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "quincy-jones",
+  "nombre": "Quincy Jones",
+  "nacimiento": {
+    "anio": 1933,
+    "lugar": "Chicago"
+  },
+  "muerte": {
+    "anio": 2024
+  },
+  "instrumentos": [
+    "arreglos",
+    "dirección",
+    "trompeta",
+    "producción"
+  ],
+  "corrientes": [
+    "souljazz"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/3rxIQc9kWT6Ueg4BhnOwRK",
+  "resumen": "Arreglador, director y productor con una carrera de siete décadas y 28 premios Grammy. Se hizo conocido en el jazz de los 50, trabajó con Frank Sinatra y Count Basie, y produjo los discos más famosos de Michael Jackson.",
+  "epocas": [
+    {
+      "titulo": "De las big bands al soul",
+      "desde": 1960,
+      "hasta": 1969,
+      "texto": "",
+      "discoClave": {
+        "disco": "walking-in-space",
+        "explicacion": "Una banda enorme con mucha onda."
+      },
+      "discos": [
+        "genius-soul-jazz"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-quincy-jones"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "walking-in-space",
+    "genius-soul-jazz"
+  ]
+}

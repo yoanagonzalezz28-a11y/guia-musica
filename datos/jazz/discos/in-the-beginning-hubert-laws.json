@@ -1,0 +1,141 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "personal",
+      "texto": "MusicBrainz suma a Rodgers Grant en el piano en \"In the Beginning\" y \"Mean Lene\"; Wikipedia no lo nombra."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "fuera",
+    "motivo": "En Spotify no está con este título: se reeditó completo en dos volúmenes, \"Then There Was Light\".",
+    "alternativas": [
+      {
+        "texto": "Escuchar el volumen 1 en Spotify",
+        "url": "https://open.spotify.com/album/5KoCa3zJoLhHvTW9wacMm4"
+      },
+      {
+        "texto": "Escuchar el volumen 2",
+        "url": "https://open.spotify.com/album/5PlapXIqyYKZR2unKRvmtE"
+      }
+    ]
+  },
+  "id": "in-the-beginning-hubert-laws",
+  "titulo": "In the Beginning",
+  "credito": "Hubert Laws",
+  "lideres": [
+    "hubert-laws"
+  ],
+  "grabacion": {
+    "desde": 1974,
+    "hasta": 1974,
+    "detalle": "6, 7, 8 y 11 de febrero de 1974"
+  },
+  "edicion": {
+    "anio": 1974,
+    "detalle": "Disco doble"
+  },
+  "sello": "CTI",
+  "musicos": [
+    {
+      "musico": "hubert-laws",
+      "nombre": "Hubert Laws",
+      "instrumento": "flauta, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Ronnie Laws",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob James",
+      "instrumento": "teclados, arreglos, dirección"
+    },
+    {
+      "musico": null,
+      "nombre": "Clare Fischer",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Tee",
+      "instrumento": "órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Bertoncini",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Gadd",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Friedman",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": "airto",
+      "nombre": "Airto Moreira",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "David Nadien",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Emanuel Vardi",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "George Ricci",
+      "instrumento": "violonchelo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "souljazz"
+  ],
+  "comentario": [
+    "Laws estudió flauta clásica en Juilliard y nunca vio una frontera entre los géneros. En este disco doble conviven Erik Satie, un himno religioso, John Coltrane y Sonny Rollins, y todo suena a la misma persona. Steve Gadd y Ron Carter le ponen el piso, y él vuela por encima con un sonido limpio como el agua."
+  ],
+  "ids": {
+    "musicbrainz": "faf8e2c8-4382-34c1-9a3c-1e0f905ed280",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "In_the_Beginning_(Hubert_Laws_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"In the Beginning (Hubert Laws album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición af86a6a7-eca1-42a3-b085-0a8b255277fd (1974)."
+    }
+  ]
+}

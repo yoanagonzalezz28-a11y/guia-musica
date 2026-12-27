@@ -1,0 +1,148 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 1539",
+  "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2p4ipY0YJS0JSDuc1uamxE",
+    "tituloEnSpotify": "Six Pieces Of Silver (Remastered 1998/Rudy Van Gelder Edition)",
+    "via": "api-spotify"
+  },
+  "id": "six-pieces-of-silver",
+  "titulo": "Six Pieces of Silver",
+  "credito": "Horace Silver Quintet",
+  "lideres": [
+    "silver"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1958,
+    "detalle": "10 de noviembre de 1956; dos de los temas agregados son del 15 de junio de 1958"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": "Fines de 1956"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "silver",
+      "nombre": "Horace Silver",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "byrd",
+      "nombre": "Donald Byrd",
+      "instrumento": "trompeta",
+      "nota": "no toca en \"Shirl\" ni en \"For Heaven's Sake\""
+    },
+    {
+      "musico": "mobley",
+      "nombre": "Hank Mobley",
+      "instrumento": "saxo tenor",
+      "nota": "en la sesión de 1956, salvo \"Shirl\" y \"For Heaven's Sake\""
+    },
+    {
+      "musico": null,
+      "nombre": "Doug Watkins",
+      "instrumento": "contrabajo",
+      "nota": "en la sesión de 1956"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Hayes",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Junior Cook",
+      "instrumento": "saxo tenor",
+      "nota": "en la sesión de 1958"
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Taylor",
+      "instrumento": "contrabajo",
+      "nota": "en la sesión de 1958"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Henderson",
+      "instrumento": "voz",
+      "nota": "en la versión cantada de \"Señor Blues\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Silver ya había dejado los Jazz Messengers y arranca con quinteto propio. La estrella es \"Señor Blues\", con un ritmo de aire latino y una melodía que se queda dando vueltas todo el día. Entre tanto empuje hay lugar para dos momentos de calma, \"Shirl\" y \"For Heaven's Sake\", solo con piano, bajo y batería."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "6_Pieces_of_Silver"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"6 Pieces of Silver\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Cool Eyes",
+      "duracion": 356
+    },
+    {
+      "titulo": "Shirl",
+      "duracion": 257
+    },
+    {
+      "titulo": "Camouflage",
+      "duracion": 266
+    },
+    {
+      "titulo": "Enchantment",
+      "duracion": 382
+    },
+    {
+      "titulo": "Señor Blues",
+      "duracion": 422
+    },
+    {
+      "titulo": "Virgo",
+      "duracion": 349
+    },
+    {
+      "titulo": "For Heaven's Sake",
+      "duracion": 309
+    },
+    {
+      "titulo": "Señor Blues - Alternate Take",
+      "duracion": 398
+    },
+    {
+      "titulo": "Tippin'",
+      "duracion": 372
+    },
+    {
+      "titulo": "Señor Blues (versión cantada)",
+      "duracion": 374
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,128 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0Sp25QcfNyU57bHOxrFkUc",
+    "tituloEnSpotify": "Beyond The Blue Horizon",
+    "via": "api-spotify"
+  },
+  "id": "beyond-the-blue-horizon",
+  "titulo": "Beyond the Blue Horizon",
+  "credito": "George Benson",
+  "lideres": [
+    "benson"
+  ],
+  "grabacion": {
+    "desde": 1971,
+    "hasta": 1971,
+    "detalle": "2 y 3 de febrero de 1971"
+  },
+  "edicion": {
+    "anio": 1971,
+    "detalle": "Mayo de 1971"
+  },
+  "sello": "CTI",
+  "musicos": [
+    {
+      "musico": "benson",
+      "nombre": "George Benson",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Clarence Palmer",
+      "instrumento": "órgano"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo, violonchelo eléctrico"
+    },
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Cameron",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Albert Nicholson",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "souljazz"
+  ],
+  "comentario": [
+    "Antes de ser una estrella del pop, Benson era esto: uno de los guitarristas más ágiles del jazz. En CTI no había plata para orquesta, así que grabó con un grupo chico y ganó todo el mundo. \"So What\", de Miles Davis, se vuelve puro groove, y \"The Gentle Rain\" flota sobre el órgano."
+  ],
+  "ids": {
+    "musicbrainz": "e7c8ef46-c451-3978-b1c3-811e8547be8e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Beyond_the_Blue_Horizon_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Beyond the Blue Horizon (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 6b687216-085c-4587-a74e-b1dcaead899f (1971)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "So What",
+      "duracion": 558
+    },
+    {
+      "titulo": "The Gentle Rain",
+      "duracion": 552
+    },
+    {
+      "titulo": "All Clear",
+      "duracion": 327
+    },
+    {
+      "titulo": "Ode to a Kudu",
+      "duracion": 225
+    },
+    {
+      "titulo": "Somewhere In the East",
+      "duracion": 369
+    },
+    {
+      "titulo": "All Clear - Alternate Take",
+      "duracion": 345
+    },
+    {
+      "titulo": "Ode to a Kudu - Alternate Take",
+      "duracion": 279
+    },
+    {
+      "titulo": "Somewhere In the East - Alternate Take",
+      "duracion": 586
+    }
+  ],
+  "temasFuente": "Spotify"
+}

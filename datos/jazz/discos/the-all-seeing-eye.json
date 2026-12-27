@@ -1,0 +1,127 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84219",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4N4dY3g7Sm4mMNKwXC3ieT",
+    "tituloEnSpotify": "The All Seeing Eye (The Rudy Van Gelder Edition)",
+    "via": "api-spotify"
+  },
+  "id": "the-all-seeing-eye",
+  "titulo": "The All Seeing Eye",
+  "credito": "Wayne Shorter",
+  "lideres": [
+    "shorter"
+  ],
+  "grabacion": {
+    "desde": 1965,
+    "hasta": 1965,
+    "detalle": "15 de octubre de 1965"
+  },
+  "edicion": {
+    "anio": 1966,
+    "detalle": "Abril de 1966"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": "moncur",
+      "nombre": "Grachan Moncur III",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "James Spaulding",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Alan Shorter",
+      "instrumento": "fliscorno",
+      "nota": "en \"Mephistopheles\""
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Chambers",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Nada menos que la creación del universo, contada en cinco partes. Es el Shorter más oscuro y ambicioso de los años de Blue Note: cuatro vientos, climas tensos y un ritmo que a veces desaparece. El último tema, \"Mephistopheles\", es de su hermano Alan, que se suma con el fliscorno. No es fácil, pero atrapa."
+  ],
+  "ids": {
+    "musicbrainz": "d6e427ce-86ae-3241-ab34-c71f76cabf64",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_All_Seeing_Eye"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The All Seeing Eye\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0ffa5f83-ce4d-4f80-987c-fefa6f574988 (1966)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The All Seeing Eye",
+      "duracion": 633
+    },
+    {
+      "titulo": "Genesis",
+      "duracion": 705
+    },
+    {
+      "titulo": "Chaos",
+      "duracion": 415
+    },
+    {
+      "titulo": "Face Of The Deep",
+      "duracion": 330
+    },
+    {
+      "titulo": "Mephistopheles",
+      "duracion": 582
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,103 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "japon"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "TBM-1",
+  "lugar": "Aoi Studio, Tokio",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1Q3FJEZYSI4buotOtguvGN",
+    "tituloEnSpotify": "峰",
+    "via": "api-spotify"
+  },
+  "id": "mine-kosuke-mine",
+  "titulo": "Mine",
+  "credito": "Kosuke Mine Quintet",
+  "lideres": [
+    "kosuke-mine"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "4 y 5 de agosto de 1970"
+  },
+  "edicion": {
+    "anio": 1970,
+    "detalle": null
+  },
+  "sello": "Three Blind Mice",
+  "musicos": [
+    {
+      "musico": "kosuke-mine",
+      "nombre": "Kosuke Mine",
+      "instrumento": "saxo alto, saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Takashi Imai",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Hideo Ichikawa",
+      "instrumento": "piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Takashi Mizuhashi",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Hiroshi Murakami",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "El primer disco de Three Blind Mice, el sello que mejor retrató al jazz japonés de los 70. Mine toca el alto y el soprano con una urgencia que viene de Coltrane, y el piano eléctrico de Hideo Ichikawa le pone una niebla muy de época. Cuatro temas largos, densos, y una versión de \"Isotope\", de Joe Henderson."
+  ],
+  "ids": {
+    "musicbrainz": "04dfc616-692a-4913-8b0f-448581a7fc5c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "birdland-mine",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Morning Tide",
+      "duracion": 794
+    },
+    {
+      "titulo": "Isotope",
+      "duracion": 743
+    },
+    {
+      "titulo": "Dream Eyes",
+      "duracion": 840
+    },
+    {
+      "titulo": "Work 1",
+      "duracion": 552
+    }
+  ],
+  "temasFuente": "Spotify"
+}

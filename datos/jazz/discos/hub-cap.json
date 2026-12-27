@@ -1,0 +1,129 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "personal",
+      "texto": "MusicBrainz nombra a Paul Chambers en el contrabajo de \"Hub Cap\"; Wikipedia da a Larry Ridley en todo el disco."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84073",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0VVkpIr057thY4lfRG827X",
+    "tituloEnSpotify": "Hub Cap",
+    "via": "api-spotify"
+  },
+  "id": "hub-cap",
+  "titulo": "Hub Cap",
+  "credito": "Freddie Hubbard",
+  "lideres": [
+    "hubbard"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "9 de abril de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "Octubre de 1961"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Julian Priester",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Heath",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "walton",
+      "nombre": "Cedar Walton",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Ridley",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Hubbard todavía no había cumplido los 24 y ya sonaba como un líder. Arma un sexteto con trombón, y Philly Joe Jones lo empuja desde la batería sin darle respiro. En el medio aparece \"Cry Me Not\", una balada de Randy Weston con arreglo de Melba Liston, que muestra su lado más delicado."
+  ],
+  "ids": {
+    "musicbrainz": "952cd2d7-53bc-34e4-9002-56ac659fbf34",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Hub_Cap_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Hub Cap (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición cc1af0f7-134d-4500-9e93-00e0a5b20e5f (1988)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Hub Cap",
+      "duracion": 317
+    },
+    {
+      "titulo": "Cry Me Not",
+      "duracion": 289
+    },
+    {
+      "titulo": "Luana",
+      "duracion": 605
+    },
+    {
+      "titulo": "Osie Mae",
+      "duracion": 414
+    },
+    {
+      "titulo": "Plexus",
+      "duracion": 542
+    },
+    {
+      "titulo": "Earmon Jr.",
+      "duracion": 377
+    },
+    {
+      "titulo": "Plexus - Alternate Take",
+      "duracion": 550
+    }
+  ],
+  "temasFuente": "Spotify"
+}

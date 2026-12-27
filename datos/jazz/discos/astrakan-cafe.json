@@ -1,0 +1,137 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "medio-oriente"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1718",
+  "lugar": "Propstei Sankt Gerold, Austria",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/11AANoNamBHA1GwL2naAQb",
+    "tituloEnSpotify": "Astrakan Café",
+    "via": "api-spotify"
+  },
+  "id": "astrakan-cafe",
+  "titulo": "Astrakan Café",
+  "credito": "Anouar Brahem Trio",
+  "lideres": [
+    "brahem"
+  ],
+  "grabacion": {
+    "desde": 1999,
+    "hasta": 1999,
+    "detalle": "Junio de 1999"
+  },
+  "edicion": {
+    "anio": 2000,
+    "detalle": "18 de septiembre de 2000"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "brahem",
+      "nombre": "Anouar Brahem",
+      "instrumento": "oud"
+    },
+    {
+      "musico": null,
+      "nombre": "Barbaros Erköse",
+      "instrumento": "clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Lassad Hosni",
+      "instrumento": "bendir, darbuka"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "Un café imaginario en algún punto entre Túnez, Turquía y el mar Caspio. El oud de Brahem y el clarinete de Barbaros Erköse hablan en voz baja, y la percusión apenas marca los pasos. Grabado en un monasterio austríaco, tiene un silencio alrededor que también es parte de la música. Ideal para la noche."
+  ],
+  "ids": {
+    "musicbrainz": "373ebb6d-a29e-3e93-b119-793d6faae4c7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Astrakan_café"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Astrakan café\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 752b26af-1288-3e9e-bfd0-8bb3e5e7fa9f (2000)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Aube rouge à grozny",
+      "duracion": 259
+    },
+    {
+      "titulo": "Astrakan Café - 1",
+      "duracion": 196
+    },
+    {
+      "titulo": "The Mozdok's Train",
+      "duracion": 284
+    },
+    {
+      "titulo": "Blue Jewels",
+      "duracion": 508
+    },
+    {
+      "titulo": "Nihawend lunga",
+      "duracion": 210
+    },
+    {
+      "titulo": "Ashkabad",
+      "duracion": 335
+    },
+    {
+      "titulo": "Halfaouine",
+      "duracion": 354
+    },
+    {
+      "titulo": "Parfum de gitane",
+      "duracion": 422
+    },
+    {
+      "titulo": "Khotan",
+      "duracion": 210
+    },
+    {
+      "titulo": "Karakoum",
+      "duracion": 304
+    },
+    {
+      "titulo": "Astara",
+      "duracion": 642
+    },
+    {
+      "titulo": "Dar es salaam",
+      "duracion": 223
+    },
+    {
+      "titulo": "Hijaz pechref",
+      "duracion": 381
+    },
+    {
+      "titulo": "Astrakan Café - 2",
+      "duracion": 289
+    }
+  ],
+  "temasFuente": "Spotify"
+}
