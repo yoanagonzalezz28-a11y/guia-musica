@@ -1,0 +1,143 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "PI54",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7tgIC8ZYmclBVEMWwfgdAS",
+    "tituloEnSpotify": "Mise en Abîme",
+    "via": "api-spotify"
+  },
+  "id": "mise-en-abime",
+  "titulo": "Mise en Abîme",
+  "credito": "Steve Lehman Octet",
+  "lideres": [
+    "lehman"
+  ],
+  "grabacion": {
+    "desde": 2014,
+    "hasta": 2014,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2014,
+    "detalle": "Junio de 2014"
+  },
+  "sello": "Pi",
+  "musicos": [
+    {
+      "musico": "lehman",
+      "nombre": "Steve Lehman",
+      "instrumento": "saxo alto, electrónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Shim",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Jonathan Finlayson",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Tim Albright",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Dingman",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Jose Davila",
+      "instrumento": "tuba"
+    },
+    {
+      "musico": null,
+      "nombre": "Drew Gress",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "sorey",
+      "nombre": "Tyshawn Sorey",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Lehman estudió composición contemporánea y la mete en un octeto que además tiene swing. Los acordes brillan raro, como si el vibráfono estuviera un poquito corrido del mundo, y la batería de Tyshawn Sorey corre por debajo. Dos títulos remiten a Bud Powell, pero hay que buscarlo con lupa."
+  ],
+  "ids": {
+    "musicbrainz": "ff1d67e7-9bf4-44bc-9562-a36b1a407e5f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "brooklynrail-lehman",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición f80c8d13-e689-4ccc-96e7-a6f2368fd81c (2014)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Segregated and Sequential",
+      "duracion": 243
+    },
+    {
+      "titulo": "Colors",
+      "duracion": 245
+    },
+    {
+      "titulo": "Glass Enclosure Transcription",
+      "duracion": 308
+    },
+    {
+      "titulo": "Codes: Brice Wassy",
+      "duracion": 466
+    },
+    {
+      "titulo": "Autumn Interlude",
+      "duracion": 263
+    },
+    {
+      "titulo": "Beyond All Limits",
+      "duracion": 287
+    },
+    {
+      "titulo": "Chimera/Luchini",
+      "duracion": 422
+    },
+    {
+      "titulo": "Parisian Thoroughfare Transcription",
+      "duracion": 153
+    }
+  ],
+  "temasFuente": "Spotify"
+}

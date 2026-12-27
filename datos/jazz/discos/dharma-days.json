@@ -1,0 +1,122 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "9 47998-2",
+  "lugar": "Sear Sound, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1HWox0Tk3uO62Cmudh5Y8w",
+    "tituloEnSpotify": "Dharma Days",
+    "via": "api-spotify"
+  },
+  "id": "dharma-days",
+  "titulo": "Dharma Days",
+  "credito": "Mark Turner",
+  "lideres": [
+    "mark-turner"
+  ],
+  "grabacion": {
+    "desde": 2001,
+    "hasta": 2001,
+    "detalle": "29 de enero a 1 de febrero de 2001"
+  },
+  "edicion": {
+    "anio": 2001,
+    "detalle": "Mayo de 2001"
+  },
+  "sello": "Warner Bros.",
+  "musicos": [
+    {
+      "musico": "mark-turner",
+      "nombre": "Mark Turner",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "rosenwinkel",
+      "nombre": "Kurt Rosenwinkel",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Reid Anderson",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Nasheet Waits",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Sin piano, el saxo de Turner y la guitarra de Rosenwinkel quedan frente a frente y se enredan como dos hilos del mismo color. Los temas tienen vueltas difíciles, pero nunca suenan a ejercicio. Pide una escucha tranquila: la segunda vuelta siempre muestra algo que se había escapado."
+  ],
+  "ids": {
+    "musicbrainz": "cfcc94de-de85-3a21-bf7a-c24470b72405",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Dharma_Days"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Dharma Days\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 870c7665-11ac-4974-be52-89180dc8b3d1 (2001)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Iverson's Odyssey",
+      "duracion": 452
+    },
+    {
+      "titulo": "Deserted Floor",
+      "duracion": 364
+    },
+    {
+      "titulo": "Myron's World",
+      "duracion": 650
+    },
+    {
+      "titulo": "We Three",
+      "duracion": 341
+    },
+    {
+      "titulo": "Jacky's Place",
+      "duracion": 363
+    },
+    {
+      "titulo": "Casa Oscurra",
+      "duracion": 589
+    },
+    {
+      "titulo": "Zurich",
+      "duracion": 183
+    },
+    {
+      "titulo": "Dharma Days",
+      "duracion": 522
+    },
+    {
+      "titulo": "Seven Points",
+      "duracion": 389
+    }
+  ],
+  "temasFuente": "Spotify"
+}

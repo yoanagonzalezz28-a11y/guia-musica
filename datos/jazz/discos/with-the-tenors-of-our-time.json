@@ -1,0 +1,170 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "314 523 019-2",
+  "lugar": "Dos temas, en el Teatro Mancinelli, Orvieto, Italia",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3YGQ8eavqMUrAmMk72utlB",
+    "tituloEnSpotify": "With The Tenors Of Our Time",
+    "via": "api-spotify"
+  },
+  "id": "with-the-tenors-of-our-time",
+  "titulo": "With the Tenors of Our Time",
+  "credito": "Roy Hargrove Quintet",
+  "lideres": [
+    "hargrove"
+  ],
+  "grabacion": {
+    "desde": 1993,
+    "hasta": 1994,
+    "detalle": "28 de diciembre de 1993 (dos temas) y 16 y 17 de enero de 1994"
+  },
+  "edicion": {
+    "anio": 1994,
+    "detalle": "Mayo de 1994"
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "hargrove",
+      "nombre": "Roy Hargrove",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Ron Blake",
+      "instrumento": "saxo soprano, saxo tenor",
+      "nota": "en \"Soppin' The Biscuit\", \"Valse Hot\", \"Once Forgotten\", \"Shade Of Jade\", \"Greens At The Chicken Shack\" y \"Mental Phrasing\""
+    },
+    {
+      "musico": null,
+      "nombre": "Cyrus Chestnut",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Rodney Whitaker",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Gregory Hutchinson",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "turrentine",
+      "nombre": "Stanley Turrentine",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Soppin' The Biscuit\" y \"Wild Is Love\""
+    },
+    {
+      "musico": "griffin",
+      "nombre": "Johnny Griffin",
+      "instrumento": "saxo tenor",
+      "nota": "en \"When We Were One\" y \"Greens At The Chicken Shack\""
+    },
+    {
+      "musico": "branford",
+      "nombre": "Branford Marsalis",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Valse Hot\""
+    },
+    {
+      "musico": "henderson",
+      "nombre": "Joe Henderson",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Shade Of Jade\" y \"Serenity\""
+    },
+    {
+      "musico": "redman",
+      "nombre": "Joshua Redman",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Across The Pond\" y \"Mental Phrasing\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Hargrove tenía veinticuatro años y armó la fiesta soñada: invitó a cinco saxos tenores, de veteranos como Turrentine y Griffin a Joshua Redman, que era de su edad. Cada uno trae su voz y el quinteto se acomoda. Es una clase de saxo tenor sin pizarrón, para jugar a adivinar quién toca."
+  ],
+  "ids": {
+    "musicbrainz": "ffb0c90a-d196-3065-b98f-3530a00d1381",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "With_the_Tenors_of_Our_Time"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"With the Tenors of Our Time\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 60dbe1e5-cea5-4954-a01f-e1f7995e920c (1994)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Soppin' The Biscuit",
+      "duracion": 478
+    },
+    {
+      "titulo": "When We Were One",
+      "duracion": 354
+    },
+    {
+      "titulo": "Valse Hot",
+      "duracion": 417
+    },
+    {
+      "titulo": "Once Forgotten",
+      "duracion": 345
+    },
+    {
+      "titulo": "Shade Of Jade",
+      "duracion": 323
+    },
+    {
+      "titulo": "Greens At The Chicken Shack",
+      "duracion": 344
+    },
+    {
+      "titulo": "Never Let Me Go",
+      "duracion": 335
+    },
+    {
+      "titulo": "Serenity",
+      "duracion": 335
+    },
+    {
+      "titulo": "Across The Pond",
+      "duracion": 407
+    },
+    {
+      "titulo": "Wild Is Love",
+      "duracion": 409
+    },
+    {
+      "titulo": "Mental Phrasing",
+      "duracion": 385
+    },
+    {
+      "titulo": "April's Fool",
+      "duracion": 235
+    }
+  ],
+  "temasFuente": "Spotify"
+}

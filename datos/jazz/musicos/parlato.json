@@ -1,0 +1,55 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "parlato",
+  "nombre": "Gretchen Parlato",
+  "nacimiento": {
+    "anio": 1976,
+    "lugar": "Los Ángeles"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "voz"
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/76Gi1qoWLrIerL5FcL0TZb",
+  "resumen": "Cantante de voz íntima y oído rítmico finísimo. Cantó con Wayne Shorter, Herbie Hancock y Esperanza Spalding.",
+  "epocas": [
+    {
+      "titulo": "La voz de los 2000",
+      "desde": 2008,
+      "hasta": 2012,
+      "texto": "",
+      "discoClave": {
+        "disco": "the-lost-and-found",
+        "explicacion": "Cantar casi en susurros."
+      },
+      "discos": [
+        "esperanza",
+        "chamber-music-society",
+        "graylen-epicenter",
+        "the-mosaic-project",
+        "radio-music-society"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-gretchen-parlato"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "the-lost-and-found",
+    "esperanza",
+    "chamber-music-society",
+    "graylen-epicenter",
+    "the-mosaic-project"
+  ]
+}

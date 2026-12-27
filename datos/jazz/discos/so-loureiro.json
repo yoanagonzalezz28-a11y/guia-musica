@@ -1,0 +1,190 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 2018; acá se usa 2012."
+    },
+    {
+      "campo": "edición",
+      "texto": "La edición que figura en Spotify y MusicBrainz es de 2018."
+    }
+  ],
+  "regiones": [
+    "brasil"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0dbhCsNpLtq4RVvqma6Rq9",
+    "tituloEnSpotify": "Só",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "so-loureiro",
+  "titulo": "Só",
+  "credito": "Antonio Loureiro",
+  "lideres": [
+    "loureiro"
+  ],
+  "grabacion": {
+    "desde": 2012,
+    "hasta": 2012,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2012,
+    "detalle": "Septiembre de 2012"
+  },
+  "sello": "Borandá",
+  "musicos": [
+    {
+      "musico": "loureiro",
+      "nombre": "Antonio Loureiro",
+      "instrumento": "piano, vibráfono, batería, percusión, guitarra, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Alexandre Andrés",
+      "instrumento": "flauta",
+      "nota": "en \"Reza\""
+    },
+    {
+      "musico": null,
+      "nombre": "Sérgio Krakowski",
+      "instrumento": "pandeiro",
+      "nota": "en \"Reza\""
+    },
+    {
+      "musico": null,
+      "nombre": "Daniel Santiago",
+      "instrumento": "guitarra",
+      "nota": "en \"Reza\""
+    },
+    {
+      "musico": null,
+      "nombre": "Rafael Martini",
+      "instrumento": "acordeón, voz",
+      "nota": "en \"Reza\", \"Só\" y \"Luz da Terra\""
+    },
+    {
+      "musico": null,
+      "nombre": "Thiago França",
+      "instrumento": "saxo",
+      "nota": "en \"Cabe na Minha Ciranda\""
+    },
+    {
+      "musico": null,
+      "nombre": "Siba",
+      "instrumento": "voz",
+      "nota": "en \"Cabe na Minha Ciranda\""
+    },
+    {
+      "musico": null,
+      "nombre": "Frederico Heliodoro",
+      "instrumento": "bajo eléctrico",
+      "nota": "en \"Lindeza\""
+    },
+    {
+      "musico": null,
+      "nombre": "Santiago Segret",
+      "instrumento": "bandoneón",
+      "nota": "en \"Lindeza\""
+    },
+    {
+      "musico": null,
+      "nombre": "Trigo Santana",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Pedro Durães",
+      "instrumento": "programación"
+    },
+    {
+      "musico": null,
+      "nombre": "Andrés Beeuwsaert",
+      "instrumento": "piano",
+      "nota": "en \"Luz da Terra\""
+    },
+    {
+      "musico": null,
+      "nombre": "Tatiana Parra",
+      "instrumento": "voz",
+      "nota": "en \"Luz da Terra\""
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "\"Só\" quiere decir solo, y Loureiro toca casi todo, pero la casa se le llena de amigos. Hay canción brasileña, jazz y rock progresivo, mezclados con tanta naturalidad que no se ven las costuras. Oído rioplatense: el bandoneón es de Santiago Segret, y en \"Luz da Terra\" toca el piano Andrés Beeuwsaert, los dos argentinos."
+  ],
+  "ids": {
+    "musicbrainz": "a0d7ac45-4176-4133-ab97-0f14e4f5e068",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "boranda-so",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición aa60c8c7-2488-422b-a2bb-935d067cdb4c (2018)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Pelas Águas",
+      "duracion": 519
+    },
+    {
+      "titulo": "Reza",
+      "duracion": 485
+    },
+    {
+      "titulo": "Cabe na Minha Ciranda",
+      "duracion": 415
+    },
+    {
+      "titulo": "Lindeza",
+      "duracion": 326
+    },
+    {
+      "titulo": "Só",
+      "duracion": 489
+    },
+    {
+      "titulo": "Parto",
+      "duracion": 206
+    },
+    {
+      "titulo": "Passagem",
+      "duracion": 246
+    },
+    {
+      "titulo": "Antidotodesejo",
+      "duracion": 200
+    },
+    {
+      "titulo": "Boi",
+      "duracion": 326
+    },
+    {
+      "titulo": "Luz da Terra",
+      "duracion": 337
+    }
+  ],
+  "temasFuente": "Spotify"
+}

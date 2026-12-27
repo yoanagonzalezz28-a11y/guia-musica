@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Systems Two, Brooklyn",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7rPdZr6OPrShZWy3aob80V",
+    "tituloEnSpotify": "Modernistic",
+    "via": "api-spotify"
+  },
+  "id": "modernistic",
+  "titulo": "Modernistic",
+  "credito": "Jason Moran",
+  "lideres": [
+    "moran"
+  ],
+  "grabacion": {
+    "desde": 2002,
+    "hasta": 2002,
+    "detalle": "12 de abril de 2002"
+  },
+  "edicion": {
+    "anio": 2002,
+    "detalle": "Septiembre de 2002"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "moran",
+      "nombre": "Jason Moran",
+      "instrumento": "piano, mini piano"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Un hombre, un piano y casi cien años de música. Moran abre con el stride de James P. Johnson, pasa por Schumann y llega a \"Planet Rock\", el himno del hip hop, sin que nada parezca un chiste. Si querés entender qué es ser moderno sin olvidarse del pasado, es este."
+  ],
+  "ids": {
+    "musicbrainz": "e8e3836e-c49d-3d2d-963f-22c683467175",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Modernistic_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Modernistic (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 1a6aa4a7-b270-4afb-85fa-cadd0fe060aa (2002)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "You've Got To Be Modernistic",
+      "duracion": 348
+    },
+    {
+      "titulo": "Body And Soul",
+      "duracion": 226
+    },
+    {
+      "titulo": "Planet Rock",
+      "duracion": 347
+    },
+    {
+      "titulo": "Planet Rock Postscript",
+      "duracion": 121
+    },
+    {
+      "titulo": "Time Into Space Into Time",
+      "duracion": 201
+    },
+    {
+      "titulo": "Gangsterism On Irons",
+      "duracion": 214
+    },
+    {
+      "titulo": "Moran Tonk Circa 1936",
+      "duracion": 255
+    },
+    {
+      "titulo": "Passion",
+      "duracion": 210
+    },
+    {
+      "titulo": "Gangsterism On A Lunchtable",
+      "duracion": 167
+    },
+    {
+      "titulo": "Auf Einer Burg/In A Fortress",
+      "duracion": 259
+    },
+    {
+      "titulo": "Gentle Shifts South",
+      "duracion": 211
+    }
+  ],
+  "temasFuente": "Spotify"
+}

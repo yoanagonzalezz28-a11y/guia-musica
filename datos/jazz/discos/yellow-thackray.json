@@ -1,0 +1,176 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "reino-unido"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "MVMTT04LP",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0JJaoV5WzQZVp71C6CkAJ5",
+    "tituloEnSpotify": "Yellow",
+    "via": "api-spotify"
+  },
+  "id": "yellow-thackray",
+  "titulo": "Yellow",
+  "credito": "Emma-Jean Thackray",
+  "lideres": [
+    "thackray"
+  ],
+  "grabacion": {
+    "desde": 2021,
+    "hasta": 2021,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2021,
+    "detalle": "Julio de 2021"
+  },
+  "sello": "Movementt",
+  "musicos": [
+    {
+      "musico": "thackray",
+      "nombre": "Emma-Jean Thackray",
+      "instrumento": "trompeta, voz, sintetizador, vibráfono, bajo eléctrico, guitarra, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Lyle Barton",
+      "instrumento": "piano eléctrico, órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Ben Kelly",
+      "instrumento": "sousafón"
+    },
+    {
+      "musico": null,
+      "nombre": "Dougal Taylor",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Elliot Galvin",
+      "instrumento": "sintetizador",
+      "nota": "en \"Mercury\""
+    },
+    {
+      "musico": null,
+      "nombre": "Tamar Osborn",
+      "instrumento": "saxo barítono, clarinete bajo, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Chelsea Carmichael",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Say Something\", \"Green Funk\", \"Third Eye\", \"Sun\" y \"Spectre\""
+    },
+    {
+      "musico": null,
+      "nombre": "Rosie Turton",
+      "instrumento": "trombón",
+      "nota": "en \"Say Something\", \"Green Funk\", \"Third Eye\", \"Sun\" y \"Spectre\""
+    },
+    {
+      "musico": null,
+      "nombre": "Sara Lima",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Love Ssega",
+      "instrumento": "voz"
+    }
+  ],
+  "personalNota": "Personal según MusicBrainz.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Thackray grabó a su banda, después cortó y pegó, y tocó encima todo lo que tenía a mano. El resultado es un viaje luminoso: jazz espiritual de los 70, funk a lo George Clinton y coros que invitan a sumarse. El sousafón hace de bajo y le da a todo un aire de banda de plaza en otro planeta."
+  ],
+  "ids": {
+    "musicbrainz": "2cbe1324-865c-4709-a81a-2c0ab951538b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición ebfa0529-6cac-4624-b57b-9c6d3bc9bcf3 (2021)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Mercury",
+      "duracion": 344
+    },
+    {
+      "titulo": "Say Something",
+      "duracion": 229
+    },
+    {
+      "titulo": "About That",
+      "duracion": 136
+    },
+    {
+      "titulo": "Venus",
+      "duracion": 394
+    },
+    {
+      "titulo": "Green Funk",
+      "duracion": 121
+    },
+    {
+      "titulo": "Third Eye",
+      "duracion": 169
+    },
+    {
+      "titulo": "May There Be Peace",
+      "duracion": 84
+    },
+    {
+      "titulo": "Sun",
+      "duracion": 187
+    },
+    {
+      "titulo": "Golden Green",
+      "duracion": 245
+    },
+    {
+      "titulo": "Spectre",
+      "duracion": 268
+    },
+    {
+      "titulo": "Rahu & Ketu",
+      "duracion": 253
+    },
+    {
+      "titulo": "Yellow",
+      "duracion": 122
+    },
+    {
+      "titulo": "Our People",
+      "duracion": 286
+    },
+    {
+      "titulo": "Mercury (In Retrograde)",
+      "duracion": 117
+    }
+  ],
+  "temasFuente": "Spotify"
+}

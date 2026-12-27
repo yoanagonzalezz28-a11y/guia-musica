@@ -1,0 +1,192 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "reino-unido"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1OdH3hpXv0x8knorEF0Y8u",
+    "tituloEnSpotify": "Flint",
+    "via": "api-spotify"
+  },
+  "id": "flint",
+  "titulo": "Flint",
+  "credito": "Bill Laurance",
+  "lideres": [
+    "bill-laurance"
+  ],
+  "grabacion": {
+    "desde": 2014,
+    "hasta": 2014,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2014,
+    "detalle": "Mayo de 2014"
+  },
+  "sello": "GroundUP",
+  "musicos": [
+    {
+      "musico": "bill-laurance",
+      "nombre": "Bill Laurance",
+      "instrumento": "piano, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael League",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Robert Searight",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Magda Giannikou",
+      "instrumento": "percusión de placas"
+    },
+    {
+      "musico": null,
+      "nombre": "Zach Brock",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Maria Im",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Curtis Stewart",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Flory",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Eylem Basaldi",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Lev \"Ljova\" Zhurbin",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Maria Jeffers",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "JY Lee",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Mike Maher",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Scott Flynn",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Matt McLaughlin",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Brian Donohoe",
+      "instrumento": "saxo alto, clarinetes, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Bullock",
+      "instrumento": "saxo tenor, flauta"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "El tecladista de Snarky Puppy sale de la banda, pero se lleva a varios compañeros. Con cuerdas y vientos arma temas que parecen música de una película en movimiento: autos, ciudades, desierto. Melodías claras, mucho groove y un piano que siempre sabe adónde va."
+  ],
+  "ids": {
+    "musicbrainz": "e205e4d0-9cbf-4469-ba7a-2f48a4a3d608",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "jazzwise-flint",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Never-Ending City",
+      "duracion": 269
+    },
+    {
+      "titulo": "Money in the Desert",
+      "duracion": 357
+    },
+    {
+      "titulo": "Flint",
+      "duracion": 243
+    },
+    {
+      "titulo": "Swag Times",
+      "duracion": 351
+    },
+    {
+      "titulo": "The Good Things",
+      "duracion": 414
+    },
+    {
+      "titulo": "Chia",
+      "duracion": 265
+    },
+    {
+      "titulo": "Smokers Castle",
+      "duracion": 318
+    },
+    {
+      "titulo": "Gold Coast",
+      "duracion": 298
+    },
+    {
+      "titulo": "Ready Wednesday",
+      "duracion": 579
+    },
+    {
+      "titulo": "Audrey",
+      "duracion": 179
+    }
+  ],
+  "temasFuente": "Spotify"
+}

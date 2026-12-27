@@ -1,0 +1,127 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3JCJqIKkJa2BxyHfjK0JkY",
+    "tituloEnSpotify": "Yesterday You Said Tomorrow",
+    "via": "api-spotify"
+  },
+  "id": "yesterday-you-said-tomorrow",
+  "titulo": "Yesterday You Said Tomorrow",
+  "credito": "Christian Scott",
+  "lideres": [
+    "christian-scott"
+  ],
+  "grabacion": {
+    "desde": 2009,
+    "hasta": 2009,
+    "detalle": "22 al 25 de abril de 2009"
+  },
+  "edicion": {
+    "anio": 2010,
+    "detalle": "Febrero de 2010 en el Reino Unido y marzo en Estados Unidos"
+  },
+  "sello": "Concord Jazz",
+  "musicos": [
+    {
+      "musico": "christian-scott",
+      "nombre": "Christian Scott",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Matthew Stevens",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Milton Fletcher Jr.",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Kris Funn",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jamire Williams",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Grabado en el estudio de Rudy Van Gelder, donde se hicieron tantos clásicos, pero con la cabeza en el presente. Los títulos hablan de racismo, de cárceles y de derechos, y la música tiene esa tensión: batería nerviosa, guitarra de rock y una trompeta que parece susurrar. \"The Eraser\", de Thom Yorke, le calza justo."
+  ],
+  "ids": {
+    "musicbrainz": "d8040f5d-13cd-4797-bde6-6b8bdf2a4f56",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Yesterday_You_Said_Tomorrow"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Yesterday You Said Tomorrow\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "K.K.P.D.",
+      "duracion": 427
+    },
+    {
+      "titulo": "The Eraser",
+      "duracion": 328
+    },
+    {
+      "titulo": "After All",
+      "duracion": 475
+    },
+    {
+      "titulo": "Isadora",
+      "duracion": 374
+    },
+    {
+      "titulo": "Angola, LA & The 13th Amendment",
+      "duracion": 520
+    },
+    {
+      "titulo": "The Last Broken Heart (Prop 8)",
+      "duracion": 347
+    },
+    {
+      "titulo": "Jenacide (The Inevitable Rise and Fall Of The Bloodless Revolution)",
+      "duracion": 411
+    },
+    {
+      "titulo": "American't",
+      "duracion": 427
+    },
+    {
+      "titulo": "An Unending Repentance",
+      "duracion": 580
+    },
+    {
+      "titulo": "The Roe Effect (Refrain In F# Minor)",
+      "duracion": 205
+    }
+  ],
+  "temasFuente": "Spotify"
+}

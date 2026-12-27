@@ -1,0 +1,122 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "reino-unido"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "GONDCD021",
+  "lugar": "80 Hertz Studios, Mánchester",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/62rUr720cpe9cWhfnC3gBc",
+    "tituloEnSpotify": "Shadow Work",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "shadow-work",
+  "titulo": "Shadow Work",
+  "credito": "Mammal Hands",
+  "lideres": [
+    "mammal-hands"
+  ],
+  "grabacion": {
+    "desde": 2017,
+    "hasta": 2017,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2017,
+    "detalle": "Noviembre de 2017"
+  },
+  "sello": "Gondwana",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Jordan Smart",
+      "instrumento": "saxos"
+    },
+    {
+      "musico": null,
+      "nombre": "Nick Smart",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jesse Barrett",
+      "instrumento": "batería, percusión"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "El tercer disco del trío y el primero que produjeron ellos mismos. Suena más oscuro y más trabajado, con piano preparado, sonidos grabados al aire libre y toques electrónicos muy discretos. \"Boreal Forest\" es un buen lugar para perderse."
+  ],
+  "ids": {
+    "musicbrainz": "8c8091aa-1e01-4815-9ed9-c5b162729ced",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "jazzmann-shadow-work",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Black Sails",
+      "duracion": 286
+    },
+    {
+      "titulo": "Wringer",
+      "duracion": 192
+    },
+    {
+      "titulo": "Boreal Forest",
+      "duracion": 308
+    },
+    {
+      "titulo": "Solitary Bee",
+      "duracion": 289
+    },
+    {
+      "titulo": "Three Good Things",
+      "duracion": 351
+    },
+    {
+      "titulo": "Living Frost",
+      "duracion": 388
+    },
+    {
+      "titulo": "Near/Far",
+      "duracion": 104
+    },
+    {
+      "titulo": "Straight up Raining",
+      "duracion": 333
+    },
+    {
+      "titulo": "Transfixed",
+      "duracion": 463
+    },
+    {
+      "titulo": "Being Here",
+      "duracion": 87
+    }
+  ],
+  "temasFuente": "Spotify"
+}

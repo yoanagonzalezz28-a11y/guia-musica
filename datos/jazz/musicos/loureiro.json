@@ -1,0 +1,51 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "loureiro",
+  "nombre": "Antonio Loureiro",
+  "nacimiento": {
+    "anio": 1986,
+    "lugar": "São Paulo"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "piano",
+    "vibráfono",
+    "batería",
+    "voz"
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "regiones": [
+    "brasil"
+  ],
+  "spotify": "https://open.spotify.com/artist/68GFLV3RsMCGeWc3JFbijD",
+  "resumen": "Compositor y multiinstrumentista paulista formado en la escena de Belo Horizonte. Une canción brasileña, jazz e improvisación.",
+  "epocas": [
+    {
+      "titulo": "Canción y jazz",
+      "desde": 2012,
+      "hasta": 2021,
+      "texto": "",
+      "discoClave": {
+        "disco": "so-loureiro",
+        "explicacion": "Casi todo tocado por él."
+      },
+      "discos": [
+        "juntos-ahora"
+      ]
+    }
+  ],
+  "fuentes": [
+    "cravo-albin-loureiro"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "so-loureiro",
+    "juntos-ahora"
+  ]
+}

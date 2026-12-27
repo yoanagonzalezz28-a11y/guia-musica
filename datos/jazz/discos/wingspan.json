@@ -1,0 +1,129 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "LLP-1515",
+  "lugar": "ERAS Studio, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0MTWLlDyvdEfarDEcIQkNN",
+    "tituloEnSpotify": "Wingspan",
+    "via": "api-spotify"
+  },
+  "id": "wingspan",
+  "titulo": "Wingspan",
+  "credito": "Mulgrew Miller",
+  "lideres": [
+    "mulgrew-miller"
+  ],
+  "grabacion": {
+    "desde": 1987,
+    "hasta": 1987,
+    "detalle": "11 de mayo de 1987"
+  },
+  "edicion": {
+    "anio": 1987,
+    "detalle": null
+  },
+  "sello": "Landmark",
+  "musicos": [
+    {
+      "musico": "mulgrew-miller",
+      "nombre": "Mulgrew Miller",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "kenny-garrett",
+      "nombre": "Kenny Garrett",
+      "instrumento": "saxo, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Nelson",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Charnett Moffett",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Tony Reedus",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Rudy Bird",
+      "instrumento": "percusión",
+      "nota": "en \"One's Own Room\", \"Soul-Leo\" y \"Sonhos Do Brasil\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Hard bop con las ventanas abiertas. Miller venía de tocar con los Jazz Messengers, y acá arma un grupo donde el vibráfono de Steve Nelson hace brillar todo. Un joven Kenny Garrett va y viene entre el saxo y la flauta, y \"Sonhos do Brasil\" trae un poco de sol."
+  ],
+  "ids": {
+    "musicbrainz": "7bbe5eb0-0cb1-320d-b428-c0cafc6a9d9d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Wingspan_(Mulgrew_Miller_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Wingspan (Mulgrew Miller album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 9d2e7a12-a0a3-4717-ae93-5d07376afe07 (1987)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Wingspan",
+      "duracion": 338
+    },
+    {
+      "titulo": "One's Own Room",
+      "duracion": 408
+    },
+    {
+      "titulo": "The Eleventh Hour - Early Take",
+      "duracion": 369
+    },
+    {
+      "titulo": "I Remember You",
+      "duracion": 326
+    },
+    {
+      "titulo": "Soul-Leo",
+      "duracion": 475
+    },
+    {
+      "titulo": "You're That Dream",
+      "duracion": 452
+    },
+    {
+      "titulo": "Sonhos Do Brasil (Dreams Of Brazil)",
+      "duracion": 435
+    },
+    {
+      "titulo": "The Eleventh Hour - Later Take",
+      "duracion": 454
+    }
+  ],
+  "temasFuente": "Spotify"
+}

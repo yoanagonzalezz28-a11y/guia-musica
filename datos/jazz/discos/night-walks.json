@@ -1,0 +1,160 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "reino-unido"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "TRUCD222",
+  "lugar": "Edimburgo y Londres",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4DwxRXDRcAhWpmrTxVlvZ8",
+    "tituloEnSpotify": "Night Walks",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "night-walks",
+  "titulo": "Night Walks",
+  "credito": "Hidden Orchestra",
+  "lideres": [
+    "hidden-orchestra"
+  ],
+  "grabacion": {
+    "desde": 2010,
+    "hasta": 2010,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2010,
+    "detalle": "Septiembre de 2010"
+  },
+  "sello": "Tru Thoughts",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Joe Acheson",
+      "instrumento": "contrabajo, bajo, guitarra, piano, fagot, cítara, producción"
+    },
+    {
+      "musico": null,
+      "nombre": "Poppy Ackroyd",
+      "instrumento": "piano, piano eléctrico, violín, viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Tim Lane",
+      "instrumento": "batería, trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Jamie Graham",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Su-a Lee",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Fraser Fifield",
+      "instrumento": "saxo soprano, kaval, flauta irlandesa"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Britton",
+      "instrumento": "corneta, corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Phil Cardwell",
+      "instrumento": "trompeta",
+      "nota": "en \"Footsteps\""
+    },
+    {
+      "musico": null,
+      "nombre": "Nick Roth",
+      "instrumento": "saxo alto",
+      "nota": "en \"Footsteps\""
+    },
+    {
+      "musico": null,
+      "nombre": "Julia Biel",
+      "instrumento": "voz",
+      "nota": "en \"Footsteps\""
+    }
+  ],
+  "personalNota": "Personal según MusicBrainz.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Empieza con lluvia y no para de caminar. Joe Acheson junta contrabajo, cuerdas y dos baterías y los ordena como un productor de música electrónica, con instrumentos de verdad. Ideal para auriculares, de noche y sin rumbo."
+  ],
+  "ids": {
+    "musicbrainz": "b894c26b-ef20-4aa9-9fab-75e813b56e89",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 5957ee49-5bc2-4c08-838a-18dc4a18f6bb (2010)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Antiphon",
+      "duracion": 368
+    },
+    {
+      "titulo": "Footsteps",
+      "duracion": 228
+    },
+    {
+      "titulo": "Dust",
+      "duracion": 424
+    },
+    {
+      "titulo": "Tired and Awake",
+      "duracion": 331
+    },
+    {
+      "titulo": "The Windfall",
+      "duracion": 302
+    },
+    {
+      "titulo": "Out of Nowhere",
+      "duracion": 309
+    },
+    {
+      "titulo": "Wandering",
+      "duracion": 273
+    },
+    {
+      "titulo": "Stammer",
+      "duracion": 388
+    },
+    {
+      "titulo": "Strange",
+      "duracion": 386
+    },
+    {
+      "titulo": "Undergrowth",
+      "duracion": 367
+    }
+  ],
+  "temasFuente": "Spotify"
+}

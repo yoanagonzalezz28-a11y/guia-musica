@@ -1,0 +1,121 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ACT 9524",
+  "lugar": "Sear Sound, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2FaaNlVFsJ74lmrOazjZFF",
+    "tituloEnSpotify": "Accelerando",
+    "via": "api-spotify"
+  },
+  "id": "accelerando",
+  "titulo": "Accelerando",
+  "credito": "Vijay Iyer Trio",
+  "lideres": [
+    "iyer"
+  ],
+  "grabacion": {
+    "desde": 2011,
+    "hasta": 2011,
+    "detalle": "8 y 9 de agosto de 2011"
+  },
+  "edicion": {
+    "anio": 2012,
+    "detalle": "Marzo de 2012"
+  },
+  "sello": "ACT",
+  "musicos": [
+    {
+      "musico": "iyer",
+      "nombre": "Vijay Iyer",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Stephan Crump",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Gilmore",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Para Iyer el ritmo es cosa del cuerpo, y este trío lo demuestra: aceleran y frenan juntos como un solo animal. Van de Duke Ellington a \"Human Nature\", el tema que cantaba Michael Jackson, estirado hasta volverse hipnótico. De lo más accesible y contagioso que hizo."
+  ],
+  "ids": {
+    "musicbrainz": "2e1af921-d605-4de9-a963-742cc6468b03",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Accelerando_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Accelerando (album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Bode",
+      "duracion": 140
+    },
+    {
+      "titulo": "Optimism",
+      "duracion": 443
+    },
+    {
+      "titulo": "The Star of a Story",
+      "duracion": 346
+    },
+    {
+      "titulo": "Human Nature (Trio Extension)",
+      "duracion": 579
+    },
+    {
+      "titulo": "Wildflower",
+      "duracion": 250
+    },
+    {
+      "titulo": "Mmmhmm",
+      "duracion": 273
+    },
+    {
+      "titulo": "Little Pocket Size Demons",
+      "duracion": 434
+    },
+    {
+      "titulo": "Lude",
+      "duracion": 297
+    },
+    {
+      "titulo": "Accelerando",
+      "duracion": 173
+    },
+    {
+      "titulo": "Actions Speak",
+      "duracion": 339
+    },
+    {
+      "titulo": "The Village of the Virgins",
+      "duracion": 320
+    }
+  ],
+  "temasFuente": "Spotify"
+}

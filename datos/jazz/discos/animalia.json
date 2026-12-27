@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "reino-unido"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "GOND012",
+  "lugar": "Mánchester",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5yelbd379vJVsYZH2A9yYF",
+    "tituloEnSpotify": "Animalia",
+    "via": "api-spotify"
+  },
+  "id": "animalia",
+  "titulo": "Animalia",
+  "credito": "Mammal Hands",
+  "lideres": [
+    "mammal-hands"
+  ],
+  "grabacion": {
+    "desde": 2013,
+    "hasta": 2013,
+    "detalle": "Diciembre de 2013"
+  },
+  "edicion": {
+    "anio": 2014,
+    "detalle": "Septiembre de 2014"
+  },
+  "sello": "Gondwana",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Jordan Smart",
+      "instrumento": "saxo soprano, saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Nick Smart",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jesse Barrett",
+      "instrumento": "batería, tabla"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Dos hermanos y un amigo de Norwich, sin contrabajo y sin que se note. El piano repite figuras a la manera de Steve Reich, la batería trae ideas de la música india y el saxo canta por arriba. El debut ya tiene la receta completa: melodías simples que van creciendo hasta ponerte la piel de gallina."
+  ],
+  "ids": {
+    "musicbrainz": "c645359f-77ef-48a2-b43e-26692b4e5b9f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "jazzmann-animalia",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0d1f5f0e-a46b-455c-b518-1e9b79aab3db (2014)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Mansions of Millions of Years",
+      "duracion": 368
+    },
+    {
+      "titulo": "Snow Bough",
+      "duracion": 158
+    },
+    {
+      "titulo": "Kandaiki",
+      "duracion": 316
+    },
+    {
+      "titulo": "Spinning the Wheel",
+      "duracion": 277
+    },
+    {
+      "titulo": "Bustle",
+      "duracion": 269
+    },
+    {
+      "titulo": "Inuit Party",
+      "duracion": 353
+    },
+    {
+      "titulo": "Street Sweeper",
+      "duracion": 195
+    },
+    {
+      "titulo": "Tiny Crumb",
+      "duracion": 467
+    }
+  ],
+  "temasFuente": "Spotify"
+}

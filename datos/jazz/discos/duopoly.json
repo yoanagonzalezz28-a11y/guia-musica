@@ -1,0 +1,179 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2kb0jsrficSd135HBigA4N",
+    "tituloEnSpotify": "Duopoly",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "duopoly",
+  "titulo": "Duopoly",
+  "credito": "Kris Davis",
+  "lideres": [
+    "kris-davis"
+  ],
+  "grabacion": {
+    "desde": 2015,
+    "hasta": 2015,
+    "detalle": "21 al 31 de mayo de 2015"
+  },
+  "edicion": {
+    "anio": 2016,
+    "detalle": "Septiembre de 2016"
+  },
+  "sello": "Pyroclastic",
+  "musicos": [
+    {
+      "musico": "kris-davis",
+      "nombre": "Kris Davis",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "frisell",
+      "nombre": "Bill Frisell",
+      "instrumento": "guitarra",
+      "nota": "en \"Prairie Eyes\" y \"Bill Frisell\""
+    },
+    {
+      "musico": "lage",
+      "nombre": "Julian Lage",
+      "instrumento": "guitarra",
+      "nota": "en \"Surf Curl\" y \"Julian Lage\""
+    },
+    {
+      "musico": "taborn",
+      "nombre": "Craig Taborn",
+      "instrumento": "piano",
+      "nota": "en \"Fox Fire\" y \"Craig Taborn\""
+    },
+    {
+      "musico": null,
+      "nombre": "Angelica Sanchez",
+      "instrumento": "piano",
+      "nota": "en \"Beneath The Leaves\" y \"Angelica Sanchez\""
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Drummond",
+      "instrumento": "batería",
+      "nota": "en \"Eronel\" y \"Billy Drummond\""
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Gilmore",
+      "instrumento": "batería",
+      "nota": "en \"Dig & Dump\" y \"Marcus Gilmore\""
+    },
+    {
+      "musico": "tim-berne",
+      "nombre": "Tim Berne",
+      "instrumento": "saxo alto",
+      "nota": "en \"Trip Dance for Tim\" y \"Tim Berne\""
+    },
+    {
+      "musico": "don-byron",
+      "nombre": "Don Byron",
+      "instrumento": "clarinete",
+      "nota": "en \"Prelude to a Kiss\" y \"Don Byron\""
+    }
+  ],
+  "personalNota": "Personal según MusicBrainz.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Ocho invitados, dos dúos con cada uno: primero un tema escrito y después una improvisación libre que lleva su nombre. Los invitados pasan en un orden y vuelven en el orden contrario, como en un espejo. Es la mejor manera de conocer a Davis, que cambia de piel según quién tiene enfrente."
+  ],
+  "ids": {
+    "musicbrainz": "cc305387-56d0-4193-a95f-81acad45be92",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 87c3b77d-532b-4033-b7bd-825ae6f1d063 (2016)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Prairie Eyes",
+      "duracion": 364
+    },
+    {
+      "titulo": "Surf Curl",
+      "duracion": 256
+    },
+    {
+      "titulo": "Fox Fire",
+      "duracion": 538
+    },
+    {
+      "titulo": "Beneath The Leaves",
+      "duracion": 358
+    },
+    {
+      "titulo": "Eronel",
+      "duracion": 330
+    },
+    {
+      "titulo": "Dig & Dump",
+      "duracion": 364
+    },
+    {
+      "titulo": "Trip Dance for Tim",
+      "duracion": 395
+    },
+    {
+      "titulo": "Prelude to a Kiss",
+      "duracion": 261
+    },
+    {
+      "titulo": "Don Byron",
+      "duracion": 244
+    },
+    {
+      "titulo": "Tim Berne",
+      "duracion": 245
+    },
+    {
+      "titulo": "Marcus Gilmore",
+      "duracion": 214
+    },
+    {
+      "titulo": "Billy Drummond",
+      "duracion": 256
+    },
+    {
+      "titulo": "Angelica Sanchez",
+      "duracion": 253
+    },
+    {
+      "titulo": "Craig Taborn",
+      "duracion": 267
+    },
+    {
+      "titulo": "Julian Lage",
+      "duracion": 205
+    },
+    {
+      "titulo": "Bill Frisell",
+      "duracion": 189
+    }
+  ],
+  "temasFuente": "Spotify"
+}

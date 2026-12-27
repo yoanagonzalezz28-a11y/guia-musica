@@ -1,0 +1,45 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "soulive",
+  "nombre": "Soulive",
+  "nacimiento": {
+    "anio": null,
+    "lugar": "Woodstock, Nueva York"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "grupo"
+  ],
+  "corrientes": [
+    "acid"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/6mWEaOFdcN3s30GuFWruGO",
+  "resumen": "Trío de los hermanos Alan y Neal Evans con el guitarrista Eric Krasno, nacido de una zapada casera en 1999. Órgano, guitarra y batería al servicio del baile.",
+  "epocas": [
+    {
+      "titulo": "La llegada a Blue Note",
+      "desde": 2000,
+      "hasta": 2001,
+      "texto": "",
+      "discoClave": {
+        "disco": "doin-something",
+        "explicacion": "Trío de órgano con vientos invitados."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-soulive"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "doin-something"
+  ]
+}

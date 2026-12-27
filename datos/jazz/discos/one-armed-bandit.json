@@ -1,0 +1,165 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "nordicos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6Gk0nFXMulJtAle3W4vXF1",
+    "tituloEnSpotify": "One-Armed Bandit",
+    "via": "api-spotify"
+  },
+  "id": "one-armed-bandit",
+  "titulo": "One-Armed Bandit",
+  "credito": "Jaga Jazzist",
+  "lideres": [
+    "jaga-jazzist"
+  ],
+  "grabacion": {
+    "desde": 2008,
+    "hasta": 2008,
+    "detalle": "Diciembre de 2008"
+  },
+  "edicion": {
+    "anio": 2010,
+    "detalle": "Enero de 2010"
+  },
+  "sello": "Ninja Tune",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Lars Horntveth",
+      "instrumento": "saxos, clarinetes, flauta, guitarra, teclados, programación"
+    },
+    {
+      "musico": null,
+      "nombre": "Martin Horntveth",
+      "instrumento": "batería, percusión, programación"
+    },
+    {
+      "musico": "eick",
+      "nombre": "Mathias Eick",
+      "instrumento": "trompeta, corno francés, contrabajo, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Line Horntveth",
+      "instrumento": "tuba, flauta, percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Erik Johannessen",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Andreas Mjøs",
+      "instrumento": "vibráfono, marimba, guitarra, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Øystein Moen",
+      "instrumento": "sintetizador, órgano, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Even Ormestad",
+      "instrumento": "bajo eléctrico, teclados, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Stian Westerhus",
+      "instrumento": "guitarra, efectos"
+    },
+    {
+      "musico": null,
+      "nombre": "Mats Gustafsson",
+      "instrumento": "saxo barítono",
+      "nota": "en \"The Thing introduces…\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ingebrigt Håker Flaten",
+      "instrumento": "contrabajo",
+      "nota": "en \"The Thing introduces…\""
+    },
+    {
+      "musico": null,
+      "nombre": "Paal Nilssen-Love",
+      "instrumento": "batería",
+      "nota": "en \"The Thing introduces…\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "El título es el apodo inglés de las máquinas tragamonedas, y la música gira igual: luces, ruido y premio. Son nueve noruegos que cruzan jazz, rock progresivo y electrónica con una precisión de relojeros. \"Toccata\" crece dando vueltas sobre lo mismo hasta que te das cuenta de que estás flotando."
+  ],
+  "ids": {
+    "musicbrainz": "d0761460-04bb-43ba-aa0e-1d9eaf38c9f7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "One-Armed_Bandit_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"One-Armed Bandit (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición c9ea83c5-38e6-4903-ae89-7e62f75dd583 (2010)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Thing introduces…",
+      "duracion": 23
+    },
+    {
+      "titulo": "One-Armed Bandit",
+      "duracion": 428
+    },
+    {
+      "titulo": "Bananfluer Overalt",
+      "duracion": 377
+    },
+    {
+      "titulo": "220 V / Spektral",
+      "duracion": 423
+    },
+    {
+      "titulo": "Toccata",
+      "duracion": 551
+    },
+    {
+      "titulo": "Prognissekongen",
+      "duracion": 274
+    },
+    {
+      "titulo": "Book Of Glass",
+      "duracion": 409
+    },
+    {
+      "titulo": "Music! Dance! Drama!",
+      "duracion": 332
+    },
+    {
+      "titulo": "Touch Of Evil",
+      "duracion": 400
+    }
+  ],
+  "temasFuente": "Spotify"
+}

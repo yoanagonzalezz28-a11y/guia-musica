@@ -1,0 +1,45 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "jazzanova",
+  "nombre": "Jazzanova",
+  "nacimiento": {
+    "anio": null,
+    "lugar": "Berlín"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "grupo"
+  ],
+  "corrientes": [
+    "acid"
+  ],
+  "regiones": [
+    "europa-occidental"
+  ],
+  "spotify": "https://open.spotify.com/artist/0nTErwSOllrcUWt3knOG2T",
+  "resumen": "Colectivo de DJs y productores berlineses formado en 1995. Fundaron el sello Sonar Kollektiv y mezclan jazz, soul y electrónica.",
+  "epocas": [
+    {
+      "titulo": "El primer disco",
+      "desde": 2002,
+      "hasta": 2002,
+      "texto": "",
+      "discoClave": {
+        "disco": "in-between",
+        "explicacion": "Jazz armado en la computadora."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-jazzanova"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "in-between"
+  ]
+}

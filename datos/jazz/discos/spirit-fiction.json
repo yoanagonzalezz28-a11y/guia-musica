@@ -1,0 +1,168 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1BMOMhs3hpzW6PblKlGZcU",
+    "tituloEnSpotify": "Spirit Fiction",
+    "via": "api-spotify"
+  },
+  "id": "spirit-fiction",
+  "titulo": "Spirit Fiction",
+  "credito": "Ravi Coltrane",
+  "lideres": [
+    "ravi-coltrane"
+  ],
+  "grabacion": {
+    "desde": 2012,
+    "hasta": 2012,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2012,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "ravi-coltrane",
+      "nombre": "Ravi Coltrane",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "lovano",
+      "nombre": "Joe Lovano",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Check Out Time\" y \"Fantasm\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ralph Alessi",
+      "instrumento": "trompeta",
+      "nota": "en \"Klepto\", \"Who Wants Ice Cream\", \"Yellow Cat\" y \"Check Out Time\""
+    },
+    {
+      "musico": "geri-allen",
+      "nombre": "Geri Allen",
+      "instrumento": "piano",
+      "nota": "en \"Klepto\", \"Who Wants Ice Cream\", \"Yellow Cat\", \"Check Out Time\" y \"Fantasm\""
+    },
+    {
+      "musico": null,
+      "nombre": "Luis Perdomo",
+      "instrumento": "piano",
+      "nota": "en \"Roads Cross\", \"Spirit Fiction\", \"The Change, My Girl\", \"Cross Roads\" y \"Marilyn & Tammy\""
+    },
+    {
+      "musico": null,
+      "nombre": "James Genus",
+      "instrumento": "contrabajo",
+      "nota": "en \"Klepto\", \"Who Wants Ice Cream\", \"Yellow Cat\" y \"Check Out Time\""
+    },
+    {
+      "musico": null,
+      "nombre": "Drew Gress",
+      "instrumento": "contrabajo",
+      "nota": "en \"Roads Cross\", \"Spirit Fiction\", \"The Change, My Girl\", \"Cross Roads\" y \"Marilyn & Tammy\""
+    },
+    {
+      "musico": null,
+      "nombre": "Eric Harland",
+      "instrumento": "batería",
+      "nota": "en \"Klepto\", \"Who Wants Ice Cream\", \"Yellow Cat\" y \"Check Out Time\""
+    },
+    {
+      "musico": null,
+      "nombre": "E. J. Strickland",
+      "instrumento": "batería",
+      "nota": "en \"Roads Cross\", \"Spirit Fiction\", \"The Change, My Girl\", \"Spring & Hudson\", \"Cross Roads\" y \"Marilyn & Tammy\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Llevar ese apellido y tocar el tenor no debe ser fácil. Ravi Coltrane lo resuelve sin imitar a nadie: alterna dos grupos distintos, improvisa con paciencia y prefiere la sugerencia al sermón. Joe Lovano, que produjo el disco con él, se suma en dos temas."
+  ],
+  "ids": {
+    "musicbrainz": "5bd6ffb0-f432-48d3-bb18-eccdfc9cff06",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Spirit_Fiction"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Spirit Fiction\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición e9a22d4e-a3bd-449c-837a-14055b21da66 (2012)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Roads Cross",
+      "duracion": 304
+    },
+    {
+      "titulo": "Klepto",
+      "duracion": 450
+    },
+    {
+      "titulo": "Spirit Fiction",
+      "duracion": 148
+    },
+    {
+      "titulo": "The Change, My Girl",
+      "duracion": 407
+    },
+    {
+      "titulo": "Who Wants Ice Cream",
+      "duracion": 393
+    },
+    {
+      "titulo": "Spring & Hudson",
+      "duracion": 141
+    },
+    {
+      "titulo": "Cross Roads",
+      "duracion": 243
+    },
+    {
+      "titulo": "Yellow Cat",
+      "duracion": 410
+    },
+    {
+      "titulo": "Check Out Time",
+      "duracion": 446
+    },
+    {
+      "titulo": "Fantasm",
+      "duracion": 248
+    },
+    {
+      "titulo": "Marilyn & Tammy",
+      "duracion": 343
+    }
+  ],
+  "temasFuente": "Spotify"
+}

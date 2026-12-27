@@ -1,0 +1,195 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/08CH8BUTCnuJD9kKIptkDh",
+    "tituloEnSpotify": "Nihil Novi",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "nihil-novi",
+  "titulo": "Nihil Novi",
+  "credito": "Marcus Strickland's Twi-Life",
+  "lideres": [
+    "strickland"
+  ],
+  "grabacion": {
+    "desde": 2016,
+    "hasta": 2016,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2016,
+    "detalle": "Abril de 2016"
+  },
+  "sello": "Blue Note / Revive",
+  "musicos": [
+    {
+      "musico": "strickland",
+      "nombre": "Marcus Strickland",
+      "instrumento": "saxos, clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Keyon Harrold",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Mitch Henry",
+      "instrumento": "órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Masayuki Hirano",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Kyle Miles",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Charles Haynes",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Jean Baylor",
+      "instrumento": "voz",
+      "nota": "invitada"
+    },
+    {
+      "musico": null,
+      "nombre": "Meshell Ndegeocello",
+      "instrumento": "bajo eléctrico, producción",
+      "nota": "invitada"
+    },
+    {
+      "musico": null,
+      "nombre": "Pino Palladino",
+      "instrumento": "bajo eléctrico",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "James Francies",
+      "instrumento": "teclados",
+      "nota": "invitado"
+    },
+    {
+      "musico": "glasper",
+      "nombre": "Robert Glasper",
+      "instrumento": "piano",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Bruce",
+      "instrumento": "guitarra",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Dave",
+      "instrumento": "batería",
+      "nota": "invitado"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "\"Nada nuevo\", dice el título en latín, y es una ironía. Strickland arma los temas como un productor de hip hop, capa sobre capa, con Meshell Ndegeocello ordenando desde la consola. Los vientos pasean sobre ritmos que se tambalean a propósito, y la voz de Jean Baylor pone la dulzura."
+  ],
+  "ids": {
+    "musicbrainz": "6dec65d5-d97c-4ee8-a922-57877ce3f061",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "bluenote-nihil-novi",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Tic Toc",
+      "duracion": 225
+    },
+    {
+      "titulo": "The Chant",
+      "duracion": 165
+    },
+    {
+      "titulo": "Talking Loud",
+      "duracion": 272
+    },
+    {
+      "titulo": "Alive",
+      "duracion": 339
+    },
+    {
+      "titulo": "Sissoko's Voyage",
+      "duracion": 279
+    },
+    {
+      "titulo": "Mantra",
+      "duracion": 79
+    },
+    {
+      "titulo": "Cycle",
+      "duracion": 256
+    },
+    {
+      "titulo": "Inevitable",
+      "duracion": 297
+    },
+    {
+      "titulo": "Drive",
+      "duracion": 225
+    },
+    {
+      "titulo": "Cherish Family",
+      "duracion": 42
+    },
+    {
+      "titulo": "Celestelude",
+      "duracion": 274
+    },
+    {
+      "titulo": "Mingus",
+      "duracion": 91
+    },
+    {
+      "titulo": "Truth",
+      "duracion": 276
+    },
+    {
+      "titulo": "Mirrors",
+      "duracion": 368
+    }
+  ],
+  "temasFuente": "Spotify"
+}

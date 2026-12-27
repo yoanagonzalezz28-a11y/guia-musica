@@ -1,0 +1,139 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "MTM0288",
+  "lugar": "The Bunker Studio, Brooklyn",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/31zmjJnFMx6FpByEZdj2mu",
+    "tituloEnSpotify": "The Seasons",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "the-seasons-ben-wendel",
+  "titulo": "The Seasons",
+  "credito": "Ben Wendel",
+  "lideres": [
+    "ben-wendel"
+  ],
+  "grabacion": {
+    "desde": 2018,
+    "hasta": 2018,
+    "detalle": "5 al 7 de marzo de 2018"
+  },
+  "edicion": {
+    "anio": 2018,
+    "detalle": "Octubre de 2018"
+  },
+  "sello": "Motéma",
+  "musicos": [
+    {
+      "musico": "ben-wendel",
+      "nombre": "Ben Wendel",
+      "instrumento": "saxo tenor, fagot, efectos"
+    },
+    {
+      "musico": "parks",
+      "nombre": "Aaron Parks",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "hekselman",
+      "nombre": "Gilad Hekselman",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Matt Brewer",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Eric Harland",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Chaikovski escribió una pieza de piano para cada mes del año, y Wendel tomó la idea. Primero hizo doce dúos en video, cada uno pensado para un músico que admiraba, y después los rearmó con este quinteto. Podés escucharlo de enero a diciembre o ir directo al mes de tu cumpleaños."
+  ],
+  "ids": {
+    "musicbrainz": "5a0bc896-70a5-44d5-ace5-894b70eaa638",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Seasons_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Seasons (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 6aea4fd1-82cc-4ed7-b3d2-1cd1c8c77b2f (2018)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "January",
+      "duracion": 408
+    },
+    {
+      "titulo": "February",
+      "duracion": 408
+    },
+    {
+      "titulo": "March",
+      "duracion": 376
+    },
+    {
+      "titulo": "April",
+      "duracion": 399
+    },
+    {
+      "titulo": "May",
+      "duracion": 397
+    },
+    {
+      "titulo": "June",
+      "duracion": 301
+    },
+    {
+      "titulo": "July",
+      "duracion": 368
+    },
+    {
+      "titulo": "August",
+      "duracion": 412
+    },
+    {
+      "titulo": "September",
+      "duracion": 240
+    },
+    {
+      "titulo": "October",
+      "duracion": 376
+    },
+    {
+      "titulo": "November",
+      "duracion": 394
+    },
+    {
+      "titulo": "December",
+      "duracion": 648
+    }
+  ],
+  "temasFuente": "Spotify"
+}

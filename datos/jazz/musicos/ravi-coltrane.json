@@ -1,0 +1,56 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "ravi-coltrane",
+  "nombre": "Ravi Coltrane",
+  "nacimiento": {
+    "anio": 1965,
+    "lugar": "Long Island, Nueva York"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "saxo tenor",
+    "saxo soprano"
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/7acdJJMSkYQly2X92K3u7u",
+  "resumen": "Saxofonista, hijo de John y Alice Coltrane. Se formó en California, tocó mucho con Steve Coleman y encontró una voz propia, serena y curiosa.",
+  "epocas": [
+    {
+      "titulo": "De los 90 a Blue Note",
+      "desde": 1994,
+      "hasta": 2016,
+      "texto": "",
+      "discoClave": {
+        "disco": "spirit-fiction",
+        "explicacion": "Dos grupos y un invitado, Joe Lovano."
+      },
+      "discos": [
+        "def-trance-beat",
+        "misterios",
+        "the-sonic-language-of-myth",
+        "silver-pony",
+        "in-movement"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-ravi-coltrane"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "spirit-fiction",
+    "def-trance-beat",
+    "misterios",
+    "the-sonic-language-of-myth",
+    "silver-pony"
+  ]
+}

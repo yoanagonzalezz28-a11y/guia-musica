@@ -1,0 +1,118 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "The Bunker Studio, Brooklyn",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2P1rH4p36uo10nJbxE2ajR",
+    "tituloEnSpotify": "Jersey",
+    "via": "api-spotify"
+  },
+  "id": "jersey-guiliana",
+  "titulo": "Jersey",
+  "credito": "Mark Guiliana Jazz Quartet",
+  "lideres": [
+    "guiliana"
+  ],
+  "grabacion": {
+    "desde": 2016,
+    "hasta": 2016,
+    "detalle": "Octubre de 2016"
+  },
+  "edicion": {
+    "anio": 2017,
+    "detalle": "Septiembre de 2017"
+  },
+  "sello": "Motéma",
+  "musicos": [
+    {
+      "musico": "guiliana",
+      "nombre": "Mark Guiliana",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Jason Rigby",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Fabian Almazan",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Morrissey",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Guiliana tocó en \"Blackstar\", de David Bowie, y despide al músico con \"Where Are We Now?\", donde el grupo termina cantando. El resto es un cuarteto acústico que respira junto, con el baterista más interesado en los colores que en lucirse. Lleva el nombre de Nueva Jersey, donde nació."
+  ],
+  "ids": {
+    "musicbrainz": "8911ac41-a309-43d2-adc6-b79163a9c57f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "aaj-jersey",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Inter-Are",
+      "duracion": 275
+    },
+    {
+      "titulo": "Jersey",
+      "duracion": 378
+    },
+    {
+      "titulo": "Our Lady",
+      "duracion": 381
+    },
+    {
+      "titulo": "BP",
+      "duracion": 187
+    },
+    {
+      "titulo": "Rate",
+      "duracion": 53
+    },
+    {
+      "titulo": "September",
+      "duracion": 255
+    },
+    {
+      "titulo": "Big Rig Jones",
+      "duracion": 367
+    },
+    {
+      "titulo": "The Mayor of Rotterdam",
+      "duracion": 409
+    },
+    {
+      "titulo": "Where Are We Now?",
+      "duracion": 510
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,82 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "PI70",
+  "lugar": "Oktaven Audio, Mount Vernon, Nueva York",
+  "spotify": {
+    "estado": "fuera",
+    "motivo": "No está en Spotify.",
+    "alternativas": [
+      {
+        "texto": "Escuchar en Bandcamp",
+        "url": "https://tyshawn-sorey.bandcamp.com/album/verisimilitude"
+      }
+    ]
+  },
+  "id": "verisimilitude",
+  "titulo": "Verisimilitude",
+  "credito": "Tyshawn Sorey",
+  "lideres": [
+    "sorey"
+  ],
+  "grabacion": {
+    "desde": 2016,
+    "hasta": 2016,
+    "detalle": "15 de septiembre de 2016"
+  },
+  "edicion": {
+    "anio": 2017,
+    "detalle": "Julio de 2017"
+  },
+  "sello": "Pi",
+  "musicos": [
+    {
+      "musico": "sorey",
+      "nombre": "Tyshawn Sorey",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Cory Smythe",
+      "instrumento": "piano, piano de juguete, electrónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Christopher Tordini",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Un trío de piano que casi no usa las reglas de un trío de piano. Las notas quedan suspendidas, los silencios pesan y nunca sabés si lo que oís está escrito o se inventó en el momento. Es exigente: elegí un rato sin interrupciones y dejá que el tiempo se estire."
+  ],
+  "ids": {
+    "musicbrainz": "af495bd3-ffa0-4999-a685-f3a62a6135c6",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "pi-verisimilitude",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 8c29b0fe-11aa-4106-bf9e-78a574f989ee (2017)."
+    }
+  ]
+}

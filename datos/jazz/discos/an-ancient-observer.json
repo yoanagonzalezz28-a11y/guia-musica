@@ -1,0 +1,112 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "medio-oriente"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4BEcvKnTOi20mm1foxleMQ",
+    "tituloEnSpotify": "An Ancient Observer",
+    "via": "api-spotify"
+  },
+  "id": "an-ancient-observer",
+  "titulo": "An Ancient Observer",
+  "credito": "Tigran Hamasyan",
+  "lideres": [
+    "tigran"
+  ],
+  "grabacion": {
+    "desde": 2017,
+    "hasta": 2017,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2017,
+    "detalle": "Marzo de 2017"
+  },
+  "sello": "Nonesuch",
+  "musicos": [
+    {
+      "musico": "tigran",
+      "nombre": "Tigran Hamasyan",
+      "instrumento": "piano, voz, electrónica"
+    }
+  ],
+  "personalNota": "Según la página del disco en Wikipedia, es casi todo piano solo, con algo de voz y electrónica.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Tigran a solas, mirando el monte Ararat. Hay guiños barrocos, melodías armenias y ritmos que golpean, todo con un piano y unos pocos agregados de voz y electrónica. Es su costado más íntimo, y \"The Cave of Rebirth\" lo resume bien."
+  ],
+  "ids": {
+    "musicbrainz": "06c3f4ef-c895-4bf3-8e2c-9ee492cf2c4d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "An_Ancient_Observer"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"An Ancient Observer\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Markos and Markos",
+      "duracion": 338
+    },
+    {
+      "titulo": "The Cave of Rebirth",
+      "duracion": 339
+    },
+    {
+      "titulo": "New Baroque 1",
+      "duracion": 110
+    },
+    {
+      "titulo": "Nairian Odyssey",
+      "duracion": 660
+    },
+    {
+      "titulo": "New Baroque 2",
+      "duracion": 96
+    },
+    {
+      "titulo": "Etude No. 1",
+      "duracion": 128
+    },
+    {
+      "titulo": "Egyptian Poet",
+      "duracion": 141
+    },
+    {
+      "titulo": "Fides Tua",
+      "duracion": 291
+    },
+    {
+      "titulo": "Leninagone",
+      "duracion": 236
+    },
+    {
+      "titulo": "Ancient Observer",
+      "duracion": 358
+    }
+  ],
+  "temasFuente": "Spotify"
+}

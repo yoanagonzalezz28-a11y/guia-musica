@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "reino-unido"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "GOND049",
+  "lugar": "Iglesia en Stamford Hill, Londres",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/32pAFO5XYKEOVcodlL4uY7",
+    "tituloEnSpotify": "Tremors in the Static",
+    "via": "api-spotify"
+  },
+  "id": "tremors-in-the-static",
+  "titulo": "Tremors in the Static",
+  "credito": "Vega Trails",
+  "lideres": [
+    "vega-trails"
+  ],
+  "grabacion": {
+    "desde": 2022,
+    "hasta": 2022,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2022,
+    "detalle": "Mayo de 2022"
+  },
+  "sello": "Gondwana",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Milo Fitzpatrick",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jordan Smart",
+      "instrumento": "saxos"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Un contrabajo, un saxo y el eco de una iglesia de Londres: no hace falta más. Fitzpatrick, de Portico Quartet, buscaba la intimidad de los dúos de Charlie Haden, y Jordan Smart, de Mammal Hands, responde con melodías que parecen folclore de un país inventado."
+  ],
+  "ids": {
+    "musicbrainz": "c8ccd118-e52c-4756-a32f-c2937dda6cb5",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "gondwana-vega-trails",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Love Your Grace",
+      "duracion": 153
+    },
+    {
+      "titulo": "Train to Kyoto",
+      "duracion": 182
+    },
+    {
+      "titulo": "Spiral Slow",
+      "duracion": 369
+    },
+    {
+      "titulo": "Thoughts Shifting",
+      "duracion": 118
+    },
+    {
+      "titulo": "Closer",
+      "duracion": 238
+    },
+    {
+      "titulo": "New Planet",
+      "duracion": 203
+    },
+    {
+      "titulo": "Red Moon Rising",
+      "duracion": 219
+    },
+    {
+      "titulo": "Epic Dream",
+      "duracion": 378
+    },
+    {
+      "titulo": "Tremors in the Static",
+      "duracion": 319
+    }
+  ],
+  "temasFuente": "Spotify"
+}

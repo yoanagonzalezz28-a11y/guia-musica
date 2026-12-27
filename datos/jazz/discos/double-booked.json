@@ -1,0 +1,177 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Systems Two y Brooklyn Recording, Brooklyn",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4VWTfhCRysym3Ge7fE0i7F",
+    "tituloEnSpotify": "Double Booked",
+    "via": "api-spotify"
+  },
+  "id": "double-booked",
+  "titulo": "Double-Booked",
+  "credito": "Robert Glasper",
+  "lideres": [
+    "glasper"
+  ],
+  "grabacion": {
+    "desde": 2009,
+    "hasta": 2009,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2009,
+    "detalle": "Agosto de 2009"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "glasper",
+      "nombre": "Robert Glasper",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Dave",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Vicente Archer",
+      "instrumento": "contrabajo",
+      "nota": "en \"Intro\", \"No Worries\", \"Yes I'm Country\", \"Downtime\", \"South\" y \"Think Of One\""
+    },
+    {
+      "musico": null,
+      "nombre": "Derrick Hodge",
+      "instrumento": "bajo eléctrico",
+      "nota": "en \"4eva\", \"Butterfly\", \"Festival\", \"For You\", \"All Matter\" y \"Open Mind\""
+    },
+    {
+      "musico": null,
+      "nombre": "Casey Benjamin",
+      "instrumento": "saxo alto, vocoder",
+      "nota": "en \"4eva\", \"Butterfly\", \"Festival\", \"For You\", \"All Matter\" y \"Open Mind\""
+    },
+    {
+      "musico": "terence",
+      "nombre": "Terence Blanchard",
+      "instrumento": "voz",
+      "nota": "en \"Intro\""
+    },
+    {
+      "musico": null,
+      "nombre": "Mos Def",
+      "instrumento": "voz",
+      "nota": "en \"4eva\""
+    },
+    {
+      "musico": null,
+      "nombre": "Questlove",
+      "instrumento": "voz",
+      "nota": "en \"4eva\""
+    },
+    {
+      "musico": null,
+      "nombre": "Bilal",
+      "instrumento": "voz",
+      "nota": "en \"All Matter\" y \"Open Mind\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jahi Sundance",
+      "instrumento": "scratch",
+      "nota": "en \"Open Mind\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "La broma está en el título: Glasper se comprometió a tocar en dos lugares la misma noche. La primera mitad es su trío acústico y la segunda, el Experiment, eléctrico y con olor a hip hop. Es el momento justo en que se ve la bisagra, antes de \"Black Radio\"."
+  ],
+  "ids": {
+    "musicbrainz": "de7f5823-a2d1-490b-9f38-6cb9468aa6f4",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Double-Booked"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Double-Booked\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición a898aa0f-c949-4945-9eec-c6bfdae0c43a (2009)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Intro",
+      "duracion": 30
+    },
+    {
+      "titulo": "No Worries",
+      "duracion": 426
+    },
+    {
+      "titulo": "Yes I'm Country (And That's OK)",
+      "duracion": 486
+    },
+    {
+      "titulo": "Downtime",
+      "duracion": 322
+    },
+    {
+      "titulo": "South",
+      "duracion": 371
+    },
+    {
+      "titulo": "Think Of One",
+      "duracion": 552
+    },
+    {
+      "titulo": "4eva",
+      "duracion": 136
+    },
+    {
+      "titulo": "Butterfly",
+      "duracion": 360
+    },
+    {
+      "titulo": "Festival",
+      "duracion": 602
+    },
+    {
+      "titulo": "For You",
+      "duracion": 130
+    },
+    {
+      "titulo": "All Matter",
+      "duracion": 394
+    },
+    {
+      "titulo": "Open Mind",
+      "duracion": 515
+    }
+  ],
+  "temasFuente": "Spotify"
+}

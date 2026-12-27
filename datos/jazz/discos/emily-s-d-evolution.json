@@ -1,0 +1,182 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "CRE-38281-01",
+  "lugar": "North Hollywood y Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1aGm5Dz2FocgtXxKfrK0gn",
+    "tituloEnSpotify": "Emily’s D+Evolution",
+    "via": "api-spotify"
+  },
+  "id": "emily-s-d-evolution",
+  "titulo": "Emily's D+Evolution",
+  "credito": "Esperanza Spalding",
+  "lideres": [
+    "esperanza"
+  ],
+  "grabacion": {
+    "desde": 2016,
+    "hasta": 2016,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2016,
+    "detalle": "Marzo de 2016"
+  },
+  "sello": "Concord",
+  "musicos": [
+    {
+      "musico": "esperanza",
+      "nombre": "Esperanza Spalding",
+      "instrumento": "voz, bajo eléctrico, piano, bajo sintetizado"
+    },
+    {
+      "musico": null,
+      "nombre": "Matthew Stevens",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Karriem Riggins",
+      "instrumento": "batería, percusión",
+      "nota": "en \"Unconditional Love\", \"Judas\", \"Earth To Heaven\", \"One\", \"Ebony And Ivy\", \"Noble Nobles\", \"Farewell Dolly\" y \"Elevate Or Operate\""
+    },
+    {
+      "musico": null,
+      "nombre": "Justin Tyson",
+      "instrumento": "batería",
+      "nota": "en \"Good Lava\", \"Rest In Pleasure\", \"Funk The Fear\" y \"I Want It Now\""
+    },
+    {
+      "musico": null,
+      "nombre": "Corey King",
+      "instrumento": "voz, sintetizador, trombón, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Emily Elbert",
+      "instrumento": "voz",
+      "nota": "en \"Good Lava\", \"Rest In Pleasure\", \"Funk The Fear\" y \"I Want It Now\""
+    },
+    {
+      "musico": null,
+      "nombre": "Nadia Washington",
+      "instrumento": "voz",
+      "nota": "en \"Unconditional Love\", \"One\" y \"Ebony And Ivy\""
+    },
+    {
+      "musico": null,
+      "nombre": "Celeste Butler",
+      "instrumento": "voz",
+      "nota": "en \"Funk The Fear\""
+    },
+    {
+      "musico": null,
+      "nombre": "Fred Martin",
+      "instrumento": "voz",
+      "nota": "en \"Funk The Fear\""
+    },
+    {
+      "musico": null,
+      "nombre": "Katriz Trinidad",
+      "instrumento": "voz",
+      "nota": "en \"Funk The Fear\""
+    },
+    {
+      "musico": null,
+      "nombre": "Kimberly L. Cook-Ratliff",
+      "instrumento": "voz",
+      "nota": "en \"Funk The Fear\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Spalding dejó el contrabajo en el estuche, se colgó el bajo eléctrico y se inventó un personaje: Emily, que es su segundo nombre. Las canciones tienen guitarras de rock y melodías que doblan donde nadie espera. Es teatral, enérgico y muy cantable cuando le agarrás la mano."
+  ],
+  "ids": {
+    "musicbrainz": "68b352ae-a374-4535-834a-96e920782e8f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Emily's_D+Evolution"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Emily's D+Evolution\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 20ba2210-5863-451f-a373-41511b969bba (2016)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Good Lava",
+      "duracion": 218
+    },
+    {
+      "titulo": "Unconditional Love",
+      "duracion": 226
+    },
+    {
+      "titulo": "Judas",
+      "duracion": 250
+    },
+    {
+      "titulo": "Earth To Heaven",
+      "duracion": 230
+    },
+    {
+      "titulo": "One",
+      "duracion": 195
+    },
+    {
+      "titulo": "Rest In Pleasure",
+      "duracion": 297
+    },
+    {
+      "titulo": "Ebony And Ivy",
+      "duracion": 260
+    },
+    {
+      "titulo": "Noble Nobles",
+      "duracion": 212
+    },
+    {
+      "titulo": "Farewell Dolly",
+      "duracion": 128
+    },
+    {
+      "titulo": "Elevate Or Operate",
+      "duracion": 244
+    },
+    {
+      "titulo": "Funk The Fear",
+      "duracion": 304
+    },
+    {
+      "titulo": "I Want It Now",
+      "duracion": 171
+    }
+  ],
+  "temasFuente": "Spotify"
+}

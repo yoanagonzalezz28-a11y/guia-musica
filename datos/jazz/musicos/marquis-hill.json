@@ -1,0 +1,49 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "marquis-hill",
+  "nombre": "Marquis Hill",
+  "nacimiento": {
+    "anio": 1987,
+    "lugar": "Chicago"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "trompeta",
+    "fliscorno"
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/5QI54xb4Ovm8DwDkmmHbez",
+  "resumen": "Trompetista del sur de Chicago, ganador del concurso Thelonious Monk en 2014. En su música conviven el jazz, el hip hop y el house.",
+  "epocas": [
+    {
+      "titulo": "El Blacktet",
+      "desde": 2016,
+      "hasta": 2018,
+      "texto": "",
+      "discoClave": {
+        "disco": "the-way-we-play",
+        "explicacion": "Standards con pulso de Chicago."
+      },
+      "discos": [
+        "laid-black"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-marquis-hill"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "the-way-we-play",
+    "laid-black"
+  ]
+}

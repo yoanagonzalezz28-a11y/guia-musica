@@ -1,0 +1,170 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3pFKxM3wR5SetOqbWxpAvF",
+    "tituloEnSpotify": "The Way We Play",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "the-way-we-play",
+  "titulo": "The Way We Play",
+  "credito": "Marquis Hill Blacktet",
+  "lideres": [
+    "marquis-hill"
+  ],
+  "grabacion": {
+    "desde": 2016,
+    "hasta": 2016,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2016,
+    "detalle": "Junio de 2016"
+  },
+  "sello": "Concord Jazz",
+  "musicos": [
+    {
+      "musico": "marquis-hill",
+      "nombre": "Marquis Hill",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Christopher McBride",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Justin Thomas",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Joshua Ramos",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "mccraven",
+      "nombre": "Makaya McCraven",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Meagan McNeal",
+      "instrumento": "voz",
+      "nota": "en \"Welcome / Sirius\""
+    },
+    {
+      "musico": null,
+      "nombre": "Christie Dashiell",
+      "instrumento": "voz",
+      "nota": "invitada"
+    },
+    {
+      "musico": null,
+      "nombre": "Vincent Gardner",
+      "instrumento": "trombón",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Juan Pastor",
+      "instrumento": "percusión",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Harold Green III",
+      "instrumento": "recitado",
+      "nota": "invitado"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Hill presenta a su banda con la música que usaban los Chicago Bulls para salir a la cancha. Después toca standards, los mismos que se aprenden en cualquier jam, con el pulso de Chicago y la batería inquieta de Makaya McCraven. Clásicos de siempre con ropa de hoy, y les queda bárbaro."
+  ],
+  "ids": {
+    "musicbrainz": "823f2559-3538-4d6c-b94e-85cd1e685c0d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "highresaudio-way-we-play",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Welcome / Sirius (Bull's Theme)",
+      "duracion": 106
+    },
+    {
+      "titulo": "The Way We Play / Minority",
+      "duracion": 373
+    },
+    {
+      "titulo": "Prelude",
+      "duracion": 37
+    },
+    {
+      "titulo": "Moon Rays",
+      "duracion": 331
+    },
+    {
+      "titulo": "My Foolish Heart",
+      "duracion": 270
+    },
+    {
+      "titulo": "Polka Dots And Moonbeams",
+      "duracion": 125
+    },
+    {
+      "titulo": "Fly Little Bird Fly",
+      "duracion": 351
+    },
+    {
+      "titulo": "Maiden Voyage",
+      "duracion": 210
+    },
+    {
+      "titulo": "Straight, No Chaser",
+      "duracion": 228
+    },
+    {
+      "titulo": "Beep Durple",
+      "duracion": 356
+    },
+    {
+      "titulo": "Juan's Interlude",
+      "duracion": 36
+    },
+    {
+      "titulo": "Smile",
+      "duracion": 322
+    }
+  ],
+  "temasFuente": "Spotify"
+}

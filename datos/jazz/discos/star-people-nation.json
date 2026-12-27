@@ -1,0 +1,156 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4oxXzA5rNIBilAsmoK88Yg",
+    "tituloEnSpotify": "Star People Nation",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "star-people-nation",
+  "titulo": "Star People Nation",
+  "credito": "Theo Croker",
+  "lideres": [
+    "croker"
+  ],
+  "grabacion": {
+    "desde": 2019,
+    "hasta": 2019,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2019,
+    "detalle": "Mayo de 2019"
+  },
+  "sello": "Sony Masterworks",
+  "musicos": [
+    {
+      "musico": "croker",
+      "nombre": "Theo Croker",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Irwin Hall",
+      "instrumento": "saxo alto, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael King",
+      "instrumento": "piano, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Eric Wheeler",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Kassa Overall",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Rose Gold",
+      "instrumento": "voz",
+      "nota": "en \"Getaway Gold\""
+    },
+    {
+      "musico": null,
+      "nombre": "ELEW",
+      "instrumento": "piano",
+      "nota": "en \"The Messenger\""
+    },
+    {
+      "musico": null,
+      "nombre": "Eric Harland",
+      "instrumento": "batería",
+      "nota": "en \"Alkebulan\""
+    },
+    {
+      "musico": null,
+      "nombre": "Chronixx",
+      "instrumento": "voz",
+      "nota": "en \"Understand Yourself\""
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Croker es nieto del trompetista Doc Cheatham, pero su mapa incluye hip hop, soul, África y reggae. Pasa de un tema a otro como quien cambia de barrio, con la trompeta siempre cálida y sin apuro. Cierra con dub, en compañía del jamaiquino Chronixx."
+  ],
+  "ids": {
+    "musicbrainz": "26407b26-fbe6-4fa3-ad79-01b665608497",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "amazon-star-people-nation",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Have You Come to Stay",
+      "duracion": 285
+    },
+    {
+      "titulo": "Getaway Gold",
+      "duracion": 228
+    },
+    {
+      "titulo": "Subconscious Flirtations and Titillations",
+      "duracion": 281
+    },
+    {
+      "titulo": "Wide Open",
+      "duracion": 226
+    },
+    {
+      "titulo": "Portrait of William",
+      "duracion": 196
+    },
+    {
+      "titulo": "Just Let It Ride",
+      "duracion": 337
+    },
+    {
+      "titulo": "Crestfallen",
+      "duracion": 263
+    },
+    {
+      "titulo": "The Messenger",
+      "duracion": 308
+    },
+    {
+      "titulo": "Alkebulan",
+      "duracion": 172
+    },
+    {
+      "titulo": "Understand Yourself",
+      "duracion": 307
+    }
+  ],
+  "temasFuente": "Spotify"
+}

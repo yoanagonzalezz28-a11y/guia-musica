@@ -1,0 +1,151 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "El texto de Wikipedia dice 1987 y su ficha dice 1988; MusicBrainz confirma 1988."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Blues Alley, Washington",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1LPznJ8gbsnXp3kWdMm9wd",
+    "tituloEnSpotify": "The Wynton Marsalis Quartet Live At Blues Alley",
+    "via": "api-spotify"
+  },
+  "id": "live-at-blues-alley",
+  "titulo": "Live at Blues Alley",
+  "credito": "Wynton Marsalis",
+  "lideres": [
+    "marsalis"
+  ],
+  "grabacion": {
+    "desde": 1986,
+    "hasta": 1986,
+    "detalle": "19 y 20 de diciembre de 1986"
+  },
+  "edicion": {
+    "anio": 1988,
+    "detalle": "Junio de 1988. Disco doble"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "marsalis",
+      "nombre": "Wynton Marsalis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "mroberts",
+      "nombre": "Marcus Roberts",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Robert Hurst",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "tain-watts",
+      "nombre": "Jeff \"Tain\" Watts",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Dos noches en un club de Washington y un cuarteto que toca como si se jugara el puesto. Marsalis tira frases imposibles, y Watts le contesta desde la batería sin aflojar nunca. Si pensabas que era un músico prolijo y formal, empezá por \"Knozz-Moe-King\"."
+  ],
+  "ids": {
+    "musicbrainz": "522fb4c4-ead4-36e0-9b6e-666a3863ff58",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Live_at_Blues_Alley_(Wynton_Marsalis_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Live at Blues Alley (Wynton Marsalis album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Knozz-Moe-King",
+      "duracion": 364
+    },
+    {
+      "titulo": "Just Friends",
+      "duracion": 502
+    },
+    {
+      "titulo": "Knozz-Moe-King - Interlude 1",
+      "duracion": 233
+    },
+    {
+      "titulo": "Juan",
+      "duracion": 453
+    },
+    {
+      "titulo": "Cherokee",
+      "duracion": 171
+    },
+    {
+      "titulo": "Delfeayo's Dilemma",
+      "duracion": 561
+    },
+    {
+      "titulo": "Chambers of Tain",
+      "duracion": 912
+    },
+    {
+      "titulo": "Juan (E Mustaad)",
+      "duracion": 177
+    },
+    {
+      "titulo": "Au Privave",
+      "duracion": 876
+    },
+    {
+      "titulo": "Knozz-Moe-King - Interlude 2",
+      "duracion": 158
+    },
+    {
+      "titulo": "Do You Know What It Means to Miss New Orleans?",
+      "duracion": 691
+    },
+    {
+      "titulo": "Juan (Skip Mustaad)",
+      "duracion": 195
+    },
+    {
+      "titulo": "Autumn Leaves",
+      "duracion": 582
+    },
+    {
+      "titulo": "Knozz-Moe-King - Interlude 3",
+      "duracion": 228
+    },
+    {
+      "titulo": "Skain's Domain",
+      "duracion": 580
+    },
+    {
+      "titulo": "Much Later",
+      "duracion": 376
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,163 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "La fecha exacta de grabación no se pudo confirmar. Un catálogo brasileño lo anota en 2003; las reseñas de su salida y Spotify, en 2004."
+    }
+  ],
+  "regiones": [
+    "brasil"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "SACD-002",
+  "lugar": "São Paulo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/57UrtugALY3el4rq8N8jSP",
+    "tituloEnSpotify": "Lachrimae",
+    "via": "api-spotify"
+  },
+  "id": "lachrimae",
+  "titulo": "Lachrimae",
+  "credito": "André Mehmari",
+  "lideres": [
+    "mehmari"
+  ],
+  "grabacion": {
+    "desde": 2003,
+    "hasta": 2003,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2004,
+    "detalle": null
+  },
+  "sello": "Cavi",
+  "musicos": [
+    {
+      "musico": "mehmari",
+      "nombre": "André Mehmari",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Mônica Salmaso",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Célio Barros",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Zé Alexandre Carvalho",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sérgio Reze",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Rogério Boccato",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Luca Raele",
+      "instrumento": "clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Dimos Goudaroulis",
+      "instrumento": "violonchelo"
+    }
+  ],
+  "personalNota": "Personal según los créditos de la reedición de 2009.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Un pianista brasileño de veintipico que toca Jobim, Caymmi y Pixinguinha con la delicadeza de la música clásica. El vals \"Eternamente\" aparece tres veces, cada vez con otra luz. Es un disco de lágrimas tranquilas, para la última hora de la tarde."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "discogs-lachrimae",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Eternamente No. 1",
+      "duracion": 131
+    },
+    {
+      "titulo": "Dindi",
+      "duracion": 363
+    },
+    {
+      "titulo": "Só Louco",
+      "duracion": 506
+    },
+    {
+      "titulo": "Francisco",
+      "duracion": 290
+    },
+    {
+      "titulo": "Amor Perfeito",
+      "duracion": 293
+    },
+    {
+      "titulo": "Eternamente No. 2",
+      "duracion": 113
+    },
+    {
+      "titulo": "Canto Primeiro",
+      "duracion": 197
+    },
+    {
+      "titulo": "Uma Valsa em Forma de Árvore",
+      "duracion": 343
+    },
+    {
+      "titulo": "Lachrimae",
+      "duracion": 667
+    },
+    {
+      "titulo": "Eternamente No. 3",
+      "duracion": 178
+    },
+    {
+      "titulo": "Passarinhadeira",
+      "duracion": 315
+    },
+    {
+      "titulo": "Pra Dizer Adeus",
+      "duracion": 370
+    },
+    {
+      "titulo": "Segundo Tema",
+      "duracion": 252
+    },
+    {
+      "titulo": "Carinhoso",
+      "duracion": 181
+    }
+  ],
+  "temasFuente": "Spotify"
+}

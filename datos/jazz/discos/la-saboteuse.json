@@ -1,0 +1,180 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Según Jazzwise se grabó en 2016; la artista cuenta que el trabajo empezó años antes."
+    }
+  ],
+  "regiones": [
+    "reino-unido"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7wnkO3e8Hj7ECrSliO6qQs",
+    "tituloEnSpotify": "La Saboteuse",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "la-saboteuse",
+  "titulo": "La Saboteuse",
+  "credito": "Yazz Ahmed",
+  "lideres": [
+    "yazz-ahmed"
+  ],
+  "grabacion": {
+    "desde": 2016,
+    "hasta": 2016,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2017,
+    "detalle": "Mayo de 2017"
+  },
+  "sello": "Naim",
+  "musicos": [
+    {
+      "musico": "yazz-ahmed",
+      "nombre": "Yazz Ahmed",
+      "instrumento": "trompeta, fliscorno, fliscorno de cuartos de tono"
+    },
+    {
+      "musico": null,
+      "nombre": "Lewis Wright",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": "hutchings",
+      "nombre": "Shabaka Hutchings",
+      "instrumento": "clarinete bajo",
+      "nota": "en \"Jamil Jamal\", \"La Saboteuse\", \"Bloom\", \"Beleille\" y \"Organ Eternal\""
+    },
+    {
+      "musico": null,
+      "nombre": "Naadia Sheriff",
+      "instrumento": "piano eléctrico",
+      "nota": "en \"Jamil Jamal\", \"Bloom\", \"Beleille\" y \"Organ Eternal\""
+    },
+    {
+      "musico": null,
+      "nombre": "Samuel Hällkvist",
+      "instrumento": "guitarra",
+      "nota": "en \"Jamil Jamal\", \"Al Emadi\" y \"Beleille\""
+    },
+    {
+      "musico": null,
+      "nombre": "Noel Langley",
+      "instrumento": "trompeta",
+      "nota": "en \"Al Emadi\""
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Manington",
+      "instrumento": "bajo eléctrico",
+      "nota": "en \"The Space Between the Fish and the Moon\", \"La Saboteuse\", \"The Lost Pearl\" y \"Bloom\""
+    },
+    {
+      "musico": null,
+      "nombre": "Dudley Phillips",
+      "instrumento": "bajo eléctrico",
+      "nota": "en \"Jamil Jamal\", \"Bloom\", \"Beleille\" y \"Organ Eternal\""
+    },
+    {
+      "musico": null,
+      "nombre": "Martin France",
+      "instrumento": "batería",
+      "nota": "en \"Jamil Jamal\", \"Bloom\", \"Beleille\" y \"Organ Eternal\""
+    },
+    {
+      "musico": null,
+      "nombre": "Corrina Silvester",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "La saboteadora es esa voz interna que te dice que no vas a poder, y Ahmed la enfrentó con un disco. Creció entre Baréin y Londres, y toca un fliscorno especial que alcanza las notas intermedias de la música árabe. Vibráfono, clarinete bajo y percusión arman un desierto de noche, fresco y lleno de misterio."
+  ],
+  "ids": {
+    "musicbrainz": "8d84ceb3-9b07-435d-8706-2fe0de741bec",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "aaj-la-saboteuse",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 3c30118e-8630-4ec0-96e6-a210e97d5cc5 (2017)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Inhale",
+      "duracion": 81
+    },
+    {
+      "titulo": "Jamil Jamal",
+      "duracion": 492
+    },
+    {
+      "titulo": "Misophonia",
+      "duracion": 74
+    },
+    {
+      "titulo": "The Space Between the Fish and the Moon",
+      "duracion": 302
+    },
+    {
+      "titulo": "La Saboteuse",
+      "duracion": 272
+    },
+    {
+      "titulo": "Al Emadi",
+      "duracion": 376
+    },
+    {
+      "titulo": "Inspiration Expiration",
+      "duracion": 62
+    },
+    {
+      "titulo": "The Lost Pearl",
+      "duracion": 439
+    },
+    {
+      "titulo": "Bloom",
+      "duracion": 308
+    },
+    {
+      "titulo": "Beleille",
+      "duracion": 443
+    },
+    {
+      "titulo": "Whirling",
+      "duracion": 43
+    },
+    {
+      "titulo": "Organ Eternal",
+      "duracion": 442
+    },
+    {
+      "titulo": "Exhale",
+      "duracion": 86
+    }
+  ],
+  "temasFuente": "Spotify"
+}

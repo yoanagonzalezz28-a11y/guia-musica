@@ -1,0 +1,219 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Larrabee Sound Studios, North Hollywood, y estudio propio",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6cXQ0dxd2pWCTFhZ8RIg2j",
+    "tituloEnSpotify": "NOT TiGHT",
+    "via": "api-spotify"
+  },
+  "id": "not-tight",
+  "titulo": "Not Tight",
+  "credito": "Domi & JD Beck",
+  "lideres": [
+    "domi-jd-beck"
+  ],
+  "grabacion": {
+    "desde": 2022,
+    "hasta": 2022,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2022,
+    "detalle": "Julio de 2022"
+  },
+  "sello": "Apeshit / Blue Note",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Domi Louna",
+      "instrumento": "teclados, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "JD Beck",
+      "instrumento": "batería, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Thundercat",
+      "instrumento": "bajo eléctrico, voz",
+      "nota": "en \"BOWLiNG\" y \"NOT TiGHT\""
+    },
+    {
+      "musico": null,
+      "nombre": "Mac DeMarco",
+      "instrumento": "voz",
+      "nota": "en \"TWO SHRiMPS\""
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano, vocoder",
+      "nota": "en \"MOON\""
+    },
+    {
+      "musico": null,
+      "nombre": "Anderson .Paak",
+      "instrumento": "voz",
+      "nota": "en \"TAKE A CHANCE\" y \"PiLOT\""
+    },
+    {
+      "musico": null,
+      "nombre": "Snoop Dogg",
+      "instrumento": "voz",
+      "nota": "en \"PiLOT\""
+    },
+    {
+      "musico": null,
+      "nombre": "Busta Rhymes",
+      "instrumento": "voz",
+      "nota": "en \"PiLOT\""
+    },
+    {
+      "musico": "rosenwinkel",
+      "nombre": "Kurt Rosenwinkel",
+      "instrumento": "guitarra",
+      "nota": "en \"WHOA\""
+    },
+    {
+      "musico": null,
+      "nombre": "Lara Somogyi",
+      "instrumento": "arpa",
+      "nota": "en \"LOUNA'S iNTRO\" y \"THANK U\""
+    },
+    {
+      "musico": null,
+      "nombre": "Leah Zeger",
+      "instrumento": "violín, viola",
+      "nota": "en \"LOUNA'S iNTRO\" y \"THANK U\""
+    },
+    {
+      "musico": null,
+      "nombre": "Isaiah Gage",
+      "instrumento": "violonchelo",
+      "nota": "en \"LOUNA'S iNTRO\" y \"THANK U\""
+    },
+    {
+      "musico": null,
+      "nombre": "Chloe Tallet",
+      "instrumento": "flauta, flautín",
+      "nota": "en \"LOUNA'S iNTRO\" y \"THANK U\""
+    },
+    {
+      "musico": null,
+      "nombre": "Stephen Pfeifer",
+      "instrumento": "contrabajo",
+      "nota": "en \"LOUNA'S iNTRO\" y \"THANK U\""
+    },
+    {
+      "musico": null,
+      "nombre": "Miguel Atwood-Ferguson",
+      "instrumento": "cuerdas",
+      "nota": "en \"NOT TiGHT\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Una tecladista francesa y un baterista estadounidense, muy jóvenes, que tocan a una velocidad ridícula y se lo toman en broma. En el debut los visitan Thundercat, Snoop Dogg y nada menos que Herbie Hancock. Lo mejor es cuando quedan solos: parece un videojuego que aprendió armonía."
+  ],
+  "ids": {
+    "musicbrainz": "11219c32-5deb-4cfa-bfc0-4669858721df",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Not_Tight"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Not Tight\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 12c75888-1977-415f-b9be-5f6e6d530e69 (2022)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "LOUNA'S iNTRO",
+      "duracion": 61
+    },
+    {
+      "titulo": "WHATUP",
+      "duracion": 148
+    },
+    {
+      "titulo": "SMiLE",
+      "duracion": 191
+    },
+    {
+      "titulo": "BOWLiNG",
+      "duracion": 120
+    },
+    {
+      "titulo": "NOT TiGHT",
+      "duracion": 249
+    },
+    {
+      "titulo": "TWO SHRiMPS",
+      "duracion": 186
+    },
+    {
+      "titulo": "U DON'T HAVE TO ROB ME",
+      "duracion": 162
+    },
+    {
+      "titulo": "MOON",
+      "duracion": 271
+    },
+    {
+      "titulo": "DUKE",
+      "duracion": 142
+    },
+    {
+      "titulo": "TAKE A CHANCE",
+      "duracion": 264
+    },
+    {
+      "titulo": "SPACE MOUNTAiN",
+      "duracion": 147
+    },
+    {
+      "titulo": "PiLOT",
+      "duracion": 202
+    },
+    {
+      "titulo": "WHOA",
+      "duracion": 243
+    },
+    {
+      "titulo": "SNiFF",
+      "duracion": 216
+    },
+    {
+      "titulo": "THANK U",
+      "duracion": 45
+    }
+  ],
+  "temasFuente": "Spotify"
+}

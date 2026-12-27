@@ -1,0 +1,169 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha de grabación; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "OS 113",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0zf7XCW761Gswh5sxQBduz",
+    "tituloEnSpotify": "The Lost and Found",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "the-lost-and-found",
+  "titulo": "The Lost and Found",
+  "credito": "Gretchen Parlato",
+  "lideres": [
+    "parlato"
+  ],
+  "grabacion": {
+    "desde": 2011,
+    "hasta": 2011,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2011,
+    "detalle": "Abril de 2011"
+  },
+  "sello": "ObliqSound",
+  "musicos": [
+    {
+      "musico": "parlato",
+      "nombre": "Gretchen Parlato",
+      "instrumento": "voz, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Taylor Eigsti",
+      "instrumento": "piano, piano eléctrico, órgano Hammond"
+    },
+    {
+      "musico": null,
+      "nombre": "Derrick Hodge",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Kendrick Scott",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Dayna Stephens",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Juju\" y \"The Lost and Found\""
+    },
+    {
+      "musico": null,
+      "nombre": "Alan Hampton",
+      "instrumento": "voz, guitarra",
+      "nota": "en \"Still\""
+    },
+    {
+      "musico": "glasper",
+      "nombre": "Robert Glasper",
+      "instrumento": "piano eléctrico, producción",
+      "nota": "en \"In A Dream Remix\", \"All That I Can Say\" y \"Blue In Green\""
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Parlato canta bajito y casi sin adornos, y por eso hay que acercarse. La respiración y los silencios forman parte del ritmo. Va de Simply Red a \"Juju\", de Wayne Shorter, y a \"Blue in Green\", y todo termina sonando a ella."
+  ],
+  "ids": {
+    "musicbrainz": "c47d93a9-ef55-43f2-b7aa-a4d2358f3ced",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "parlato-lost-and-found",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 1acef7b2-e717-4cad-bdb1-abdf02048547 (2011)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Holding Back The Years",
+      "duracion": 227
+    },
+    {
+      "titulo": "Winter Wind",
+      "duracion": 330
+    },
+    {
+      "titulo": "How We Love",
+      "duracion": 325
+    },
+    {
+      "titulo": "Juju",
+      "duracion": 362
+    },
+    {
+      "titulo": "Still",
+      "duracion": 184
+    },
+    {
+      "titulo": "Better Than",
+      "duracion": 374
+    },
+    {
+      "titulo": "Alô, Alô",
+      "duracion": 114
+    },
+    {
+      "titulo": "Circling",
+      "duracion": 300
+    },
+    {
+      "titulo": "Henya",
+      "duracion": 297
+    },
+    {
+      "titulo": "In A Dream Remix",
+      "duracion": 105
+    },
+    {
+      "titulo": "All That I Can Say",
+      "duracion": 197
+    },
+    {
+      "titulo": "Me and You",
+      "duracion": 203
+    },
+    {
+      "titulo": "Blue In Green",
+      "duracion": 252
+    },
+    {
+      "titulo": "The Lost and Found",
+      "duracion": 280
+    },
+    {
+      "titulo": "Without A Sound",
+      "duracion": 200
+    }
+  ],
+  "temasFuente": "Spotify"
+}

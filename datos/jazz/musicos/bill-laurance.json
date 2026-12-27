@@ -1,0 +1,55 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "bill-laurance",
+  "nombre": "Bill Laurance",
+  "nacimiento": {
+    "anio": 1981,
+    "lugar": "Londres"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "piano",
+    "teclados"
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "regiones": [
+    "reino-unido"
+  ],
+  "spotify": "https://open.spotify.com/artist/2QjVv1gkLn8XkQxVndgLHF",
+  "resumen": "Pianista londinense, integrante de Snarky Puppy. De chico tocaba ragtime y swing, y después estudió música clásica en Leeds.",
+  "epocas": [
+    {
+      "titulo": "Solo y con Snarky Puppy",
+      "desde": 2014,
+      "hasta": 2022,
+      "texto": "",
+      "discoClave": {
+        "disco": "flint",
+        "explicacion": "Piano, cuerdas y groove."
+      },
+      "discos": [
+        "we-like-it-here",
+        "culcha-vulcha",
+        "immigrance",
+        "empire-central"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-bill-laurance"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "flint",
+    "we-like-it-here",
+    "culcha-vulcha",
+    "immigrance",
+    "empire-central"
+  ]
+}
