@@ -39,9 +39,25 @@
       "musico": "ibrahim",
       "nombre": "Abdullah Ibrahim",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus McLaurine",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "George Gray",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Feya Faku",
+      "instrumento": "trompeta",
+      "nota": "temas 7, 11, 12"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -54,7 +70,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "jma-cape-town-revisited",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Damara Blue",

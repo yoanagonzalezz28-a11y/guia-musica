@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "estados-unidos"
@@ -39,9 +38,96 @@
       "musico": "lakecia-benjamin",
       "nombre": "Lakecia Benjamin",
       "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Sharp Radway",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Lonnie Plaxico",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Darrell Green",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Jazzmeia Horn",
+      "instrumento": "voz",
+      "nota": "en \"Central Park West\""
+    },
+    {
+      "musico": null,
+      "nombre": "Regina Carter",
+      "instrumento": "violín",
+      "nota": "en \"Walk with Me\""
+    },
+    {
+      "musico": "brandee-younger",
+      "nombre": "Brandee Younger",
+      "instrumento": "arpa",
+      "nota": "en \"Going Home\""
+    },
+    {
+      "musico": "strickland",
+      "nombre": "Marcus Strickland",
+      "instrumento": "saxo",
+      "nota": "en \"Going Home\""
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo",
+      "nota": "en \"Syeeda's Song Flute\""
+    },
+    {
+      "musico": null,
+      "nombre": "Keyon Harrold",
+      "instrumento": "trompeta",
+      "nota": "en \"Syeeda's Song Flute\""
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Wilson",
+      "instrumento": "saxo",
+      "nota": "en \"Spiral\""
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Gilmore",
+      "instrumento": "batería",
+      "nota": "en \"Spiral\""
+    },
+    {
+      "musico": null,
+      "nombre": "Dee Dee Bridgewater",
+      "instrumento": "voz",
+      "nota": "en \"Acknowledgement\""
+    },
+    {
+      "musico": null,
+      "nombre": "Marc Cary",
+      "instrumento": "piano",
+      "nota": "en \"Pursuance\""
+    },
+    {
+      "musico": "greg-osby",
+      "nombre": "Greg Osby",
+      "instrumento": "saxo",
+      "nota": "en \"Affinity\""
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo",
+      "nota": "en \"Affinity\""
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: tocan más de cuarenta músicos.",
   "corrientes": [
     "hoy",
     "free"
@@ -60,6 +146,11 @@
       "fuente": "wp-lakecia-benjamin-pend",
       "acceso": "extracto",
       "aporta": "Discografía."
+    },
+    {
+      "fuente": "soulbrother-pursuance",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

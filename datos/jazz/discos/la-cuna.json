@@ -39,9 +39,54 @@
       "musico": "barretto",
       "nombre": "Ray Barretto",
       "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Farrell",
+      "instrumento": "saxos, flauta"
+    },
+    {
+      "musico": "puente",
+      "nombre": "Tito Puente",
+      "instrumento": "timbales"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Palmieri",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Carlos Franzetti",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jeremy Wall",
+      "instrumento": "sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "John Tropea",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Gadd",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Craney",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Willy Torres",
+      "instrumento": "voz"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: puede haber más músicos.",
   "corrientes": [
     "latino"
   ],
@@ -54,5 +99,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "presto-la-cuna",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

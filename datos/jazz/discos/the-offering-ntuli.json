@@ -39,9 +39,45 @@
       "musico": "ntuli",
       "nombre": "Thandi Ntuli",
       "instrumento": "piano, voz, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Wyatt",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Mthunzi Mvubu",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Sisonke Xonti",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Keenan Ahrends",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Benjamin Jephta",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sphelelo Mazibuko",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Spha Mdlalose",
+      "instrumento": "voz",
+      "nota": "invitada"
     }
   ],
-  "personalNota": "Lista parcial.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -54,7 +90,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "birdistheworm-ntuli",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "fuentes": [
     "mb-thandi-ntuli"
   ]

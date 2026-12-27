@@ -39,9 +39,31 @@
       "musico": "freitas",
       "nombre": "Amaro Freitas",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jean Elton",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Hugo Medeiros",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Eliudo Souza",
+      "instrumento": "saxo",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Fabinho Costa",
+      "instrumento": "trompeta",
+      "nota": "invitado"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "brasil"
   ],
@@ -54,5 +76,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "correio-sangue-negro",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

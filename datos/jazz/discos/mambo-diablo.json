@@ -39,9 +39,25 @@
       "musico": "puente",
       "nombre": "Tito Puente",
       "instrumento": "timbales, vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "George Shearing",
+      "instrumento": "piano",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Bobby Rodríguez",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Johnny \"Dandy\" Rodriguez",
+      "instrumento": "bongó, percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: falta el resto del conjunto de Puente.",
   "corrientes": [
     "latino"
   ],
@@ -54,5 +70,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "pointculture-mambo-diablo",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [
     {
       "campo": "edición",
@@ -44,7 +43,7 @@
       "instrumento": "piano, composición"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según la fuente citada en la ficha.",
   "corrientes": [
     "free",
     "hoy"
@@ -64,5 +63,7 @@
       "acceso": "extracto",
       "aporta": "Salió el 19 de marzo de 2021; grabado en su sala de práctica."
     }
-  ]
+  ],
+  "solista": true,
+  "verificacion": "sin-verificar"
 }

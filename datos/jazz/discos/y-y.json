@@ -39,9 +39,39 @@
       "musico": "freitas",
       "nombre": "Amaro Freitas",
       "instrumento": "piano"
+    },
+    {
+      "musico": "hutchings",
+      "nombre": "Shabaka Hutchings",
+      "instrumento": "flauta",
+      "nota": "en \"Y'Y\" y \"Encantados\""
+    },
+    {
+      "musico": "jeff-parker",
+      "nombre": "Jeff Parker",
+      "instrumento": "guitarra",
+      "nota": "en \"Mar de Cirandeiras\""
+    },
+    {
+      "musico": "brandee-younger",
+      "nombre": "Brandee Younger",
+      "instrumento": "arpa",
+      "nota": "en \"Gloriosa\""
+    },
+    {
+      "musico": null,
+      "nombre": "Hamid Drake",
+      "instrumento": "batería",
+      "nota": "en \"Encantados\""
+    },
+    {
+      "musico": null,
+      "nombre": "Aniel Someillan",
+      "instrumento": "contrabajo",
+      "nota": "en \"Encantados\""
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "brasil"
   ],
@@ -54,5 +84,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "psychichotline-yy",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

@@ -37,14 +37,34 @@
       "musico": "hino",
       "nombre": "Terumasa Hino",
       "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Mikio Masuda",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Yoshio Ikeda",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Motohiko Hino",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Yuji Imamura",
+      "instrumento": "congas, percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
   "comentario": [
-    "Trompeta modal en vivo con un grupo japonés, en temas largos. Se grabó en Tokio para el sello alemán Enja, poco antes de que Hino se mudara a Nueva York. Está entre los discos esenciales de Terumasa Hino."
+    "Trompeta modal en vivo con un grupo japonés, en temas largos. Se grabó en el club Domicile de Múnich para el sello alemán Enja, poco antes de que Hino se mudara a Nueva York. Está entre los discos esenciales de Terumasa Hino."
   ],
   "ids": {
     "musicbrainz": null,
@@ -52,5 +72,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jma-taros-mood",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

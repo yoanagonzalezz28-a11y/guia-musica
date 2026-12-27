@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "cuba"
@@ -38,9 +37,59 @@
       "musico": "virelles",
       "nombre": "David Virelles",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Alejandro Almenares",
+      "instrumento": "voz, requinto"
+    },
+    {
+      "musico": null,
+      "nombre": "Emilio Despaigne Robert",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Rafael Ábalos",
+      "instrumento": "timbal, güiro"
+    },
+    {
+      "musico": null,
+      "nombre": "José Ángel Martínez",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Lázaro Bandera",
+      "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Román Filiú",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "René \"La Flor\" Domínguez",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Baudelis Rodríguez",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Abel Virelles",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Gabriel Montero",
+      "instrumento": "pailitas"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: las fuentes no coinciden del todo.",
   "corrientes": [
     "latino",
     "hoy"
@@ -59,6 +108,11 @@
       "fuente": "mb-david-virelles",
       "acceso": "extracto",
       "aporta": "Pi Recordings, 26 de octubre de 2018."
+    },
+    {
+      "fuente": "downbeat-igbo-alakorin",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

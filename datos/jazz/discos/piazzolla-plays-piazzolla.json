@@ -39,9 +39,34 @@
       "musico": "pipi-piazzolla",
       "nombre": "Pipi Piazzolla",
       "instrumento": "batería, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Gustavo Musso",
+      "instrumento": "saxo soprano, saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Damián Fogiel",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Martín Pantyrer",
+      "instrumento": "clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Nicolás Guerschberg",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Mariano Sívori",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "rioplat"
   ],
@@ -54,5 +79,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "bimhuis-escalandrum",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

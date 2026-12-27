@@ -38,9 +38,65 @@
       "musico": "yussef-dayes",
       "nombre": "Yussef Dayes",
       "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Rocco Palladino",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Stacey",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Venna",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alexander Bourt",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Tom Misch",
+      "instrumento": "guitarra",
+      "nota": "en \"Rust\""
+    },
+    {
+      "musico": null,
+      "nombre": "Leon Thomas",
+      "instrumento": "voz",
+      "nota": "en \"Cowrie Charms\""
+    },
+    {
+      "musico": null,
+      "nombre": "Barbara Hicks",
+      "instrumento": "voz",
+      "nota": "en \"Cowrie Charms\""
+    },
+    {
+      "musico": null,
+      "nombre": "Chronixx",
+      "instrumento": "voz",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Masego",
+      "instrumento": "voz",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Jamilah Barry",
+      "instrumento": "voz",
+      "nota": "invitada"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: hay más músicos invitados.",
   "corrientes": [
     "hoy"
   ],
@@ -53,5 +109,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "nonesuch-black-classical-music",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

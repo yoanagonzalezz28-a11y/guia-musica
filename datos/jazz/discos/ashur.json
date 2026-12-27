@@ -39,9 +39,19 @@
       "musico": "yamani",
       "nombre": "Tarek Yamani",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Goran Krmac",
+      "instrumento": "tuba"
+    },
+    {
+      "musico": null,
+      "nombre": "Kristijan Krajncan",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Lista parcial.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -54,7 +64,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "aaj-ashur",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "fuentes": [
     "mb-tarek-yamani"
   ]

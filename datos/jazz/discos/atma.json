@@ -37,9 +37,34 @@
       "musico": "urbaniak",
       "nombre": "Michał Urbaniak",
       "instrumento": "violín, saxo"
+    },
+    {
+      "musico": "dudziak",
+      "nombre": "Urszula Dudziak",
+      "instrumento": "voz, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Wojciech Karolak",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Paweł Jarzębski",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Czesław Bartkowski",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Mantilla",
+      "instrumento": "congas, batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "fusion"
   ],
@@ -52,5 +77,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mmp-atma",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

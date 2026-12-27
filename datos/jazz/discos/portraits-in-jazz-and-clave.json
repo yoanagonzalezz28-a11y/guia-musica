@@ -40,9 +40,32 @@
       "musico": "barretto",
       "nombre": "Ray Barretto",
       "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Vince Cherico",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Gomez",
+      "instrumento": "contrabajo",
+      "nota": "invitado"
+    },
+    {
+      "musico": "burrell",
+      "nombre": "Kenny Burrell",
+      "instrumento": "guitarra",
+      "nota": "invitado"
+    },
+    {
+      "musico": "lovano",
+      "nombre": "Joe Lovano",
+      "instrumento": "saxo tenor",
+      "nota": "invitado"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: falta el resto del grupo de Barretto.",
   "corrientes": [
     "latino"
   ],
@@ -55,5 +78,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jrfg-portraits-in-jazz-and-clave",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

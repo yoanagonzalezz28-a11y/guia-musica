@@ -37,9 +37,30 @@
       "musico": "komeda",
       "nombre": "Krzysztof Komeda",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Allan Botschinsky",
+      "instrumento": "trompeta",
+      "nota": "en \"Ballet Etudes\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jan Ptaszyn Wróblewski",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Roman Dylag",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Rune Carlsson",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -52,5 +73,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jma-ballet-etudes",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

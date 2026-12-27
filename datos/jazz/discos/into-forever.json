@@ -39,9 +39,40 @@
       "musico": "halsall",
       "nombre": "Matthew Halsall",
       "instrumento": "trompeta, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Josephine Oniyama",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Bryony Jarman-Pinto",
+      "instrumento": "voz",
+      "nota": "tema 11"
+    },
+    {
+      "musico": null,
+      "nombre": "Lisa Mallett",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Rachael Gladwin",
+      "instrumento": "arpa"
+    },
+    {
+      "musico": null,
+      "nombre": "Keiko Kitamura",
+      "instrumento": "koto"
+    },
+    {
+      "musico": null,
+      "nombre": "Gavin Barras",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: puede haber más músicos.",
   "corrientes": [
     "hoy"
   ],
@@ -54,7 +85,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "aaj-into-forever",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Only a Woman",

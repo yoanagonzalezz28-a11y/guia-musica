@@ -37,9 +37,24 @@
       "musico": "hino",
       "nombre": "Terumasa Hino",
       "instrumento": "trompeta"
+    },
+    {
+      "musico": "scofield",
+      "nombre": "John Scofield",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "tonyw",
+      "nombre": "Tony Williams",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -52,5 +67,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "vinylfuture-may-dance",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

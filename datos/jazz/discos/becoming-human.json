@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
@@ -39,9 +38,34 @@
       "musico": "roxana-amed",
       "nombre": "Roxana Amed",
       "instrumento": "voz, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Martin Bejerano",
+      "instrumento": "piano, sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Small",
+      "instrumento": "saxos, clarinetes, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Kendall Moore",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Edward Pérez",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ludwig Afonso",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -59,6 +83,11 @@
       "fuente": "ln-gardel-2025",
       "acceso": "extracto",
       "aporta": "Nominado al Gardel 2025."
+    },
+    {
+      "fuente": "jma-becoming-human",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

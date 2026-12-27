@@ -37,9 +37,24 @@
       "musico": "namyslowski",
       "nombre": "Zbigniew Namysłowski",
       "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Włodzimierz Gulgowski",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Tadeusz Wójcik",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Czesław Bartkowski",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -52,5 +67,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jazzjournal-lola",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

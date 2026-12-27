@@ -37,9 +37,33 @@
       "musico": "nana",
       "nombre": "Naná Vasconcelos",
       "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Peter Scherer",
+      "instrumento": "teclados",
+      "nota": "temas 4, 5, 7, 8"
+    },
+    {
+      "musico": null,
+      "nombre": "Clive Stevens",
+      "instrumento": "teclados",
+      "nota": "tema 3"
+    },
+    {
+      "musico": null,
+      "nombre": "Arto Lindsay",
+      "instrumento": "guitarra",
+      "nota": "tema 4"
+    },
+    {
+      "musico": null,
+      "nombre": "Mário Toledo",
+      "instrumento": "guitarra acústica",
+      "nota": "tema 6"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "brasil"
   ],
@@ -52,5 +76,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jma-bush-dance",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

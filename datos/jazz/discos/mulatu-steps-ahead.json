@@ -39,14 +39,24 @@
       "musico": "mulatu",
       "nombre": "Mulatu Astatke",
       "instrumento": "vibráfono, percusión, teclados, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Either/Orchestra",
+      "instrumento": "grupo"
+    },
+    {
+      "musico": null,
+      "nombre": "Byron Wallen",
+      "instrumento": "trompeta"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: también tocan integrantes de The Heliocentrics y músicos de Adís Abeba.",
   "corrientes": [
     "mundo"
   ],
   "comentario": [
-    "Con los Heliocentrics: el etiojazz actualizado. Astatke toca vibráfono con los Heliocentrics, una banda de Londres, en temas nuevos y viejos. Está entre los discos esenciales de Mulatu Astatke."
+    "El etiojazz actualizado. Astatke toca el vibráfono con músicos de la Either/Orchestra de Boston, de los Heliocentrics de Londres y de Adís Abeba, en temas nuevos y viejos. Está entre los discos esenciales de Mulatu Astatke."
   ],
   "ids": {
     "musicbrainz": null,
@@ -54,5 +64,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "dis-mulatu-steps-ahead",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

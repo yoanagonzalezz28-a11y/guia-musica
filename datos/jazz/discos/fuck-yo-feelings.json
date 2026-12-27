@@ -39,9 +39,60 @@
       "musico": "glasper",
       "nombre": "Robert Glasper",
       "instrumento": "piano, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Derrick Hodge",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Dave",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Jahi Sundance",
+      "instrumento": "bandejas"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "teclados",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Yasiin Bey",
+      "instrumento": "voz",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Rapsody",
+      "instrumento": "voz",
+      "nota": "invitada"
+    },
+    {
+      "musico": null,
+      "nombre": "Denzel Curry",
+      "instrumento": "voz",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Mick Jenkins",
+      "instrumento": "voz",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "YBN Cordae",
+      "instrumento": "voz",
+      "nota": "invitado"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: hay más voces invitadas.",
   "corrientes": [
     "hoy"
   ],
@@ -54,7 +105,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-fuck-yo-feelings",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Intro [Feat. Affion Crockett]",

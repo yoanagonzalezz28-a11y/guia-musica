@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "cuba"
@@ -39,9 +38,69 @@
       "musico": "virelles",
       "nombre": "David Virelles",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Román Díaz",
+      "instrumento": "voz, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Allison Loggins-Hull",
+      "instrumento": "flauta, piccolo"
+    },
+    {
+      "musico": null,
+      "nombre": "Rane Moore",
+      "instrumento": "clarinetes"
+    },
+    {
+      "musico": null,
+      "nombre": "Adam Cruz",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Alex Lipowski",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Matthew Gold",
+      "instrumento": "marimba, xilofón"
+    },
+    {
+      "musico": null,
+      "nombre": "Mauricio Herrera",
+      "instrumento": "percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Melvis Santa",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Yunior Lopez",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Christine Chen",
+      "instrumento": "chelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Samuel DeCaprio",
+      "instrumento": "chelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Thomas Morgan",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "ecm",
     "hoy"
@@ -60,6 +119,11 @@
       "fuente": "mb-david-virelles",
       "acceso": "extracto",
       "aporta": "ECM, 15 de septiembre de 2017."
+    },
+    {
+      "fuente": "vimeo-gnosis",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

@@ -37,9 +37,34 @@
       "musico": "wesseltoft",
       "nombre": "Bugge Wesseltoft",
       "instrumento": "piano, teclados, electrónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Ingebrigt Håker Flaten",
+      "instrumento": "contrabajo, bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Marius Reksjø",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Anders Engen",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Jonas Lönnå",
+      "instrumento": "programación, bandejas"
+    },
+    {
+      "musico": null,
+      "nombre": "Paolo Vinaccia",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: puede haber más músicos.",
   "corrientes": [
     "hoy"
   ],
@@ -52,5 +77,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "fe-wesseltoft",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

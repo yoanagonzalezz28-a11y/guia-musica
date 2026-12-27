@@ -39,9 +39,24 @@
       "musico": "piazzolla",
       "nombre": "Astor Piazzolla",
       "instrumento": "bandoneón, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Fernando Suárez Paz",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Pablo Zinger",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "paquito",
+      "nombre": "Paquito D'Rivera",
+      "instrumento": "saxo alto"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: faltan otros músicos del conjunto.",
   "corrientes": [
     "rioplat"
   ],
@@ -54,5 +69,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "nonesuch-rough-dancer",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

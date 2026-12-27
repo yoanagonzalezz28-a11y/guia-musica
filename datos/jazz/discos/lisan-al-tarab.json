@@ -40,9 +40,19 @@
       "musico": "yamani",
       "nombre": "Tarek Yamani",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Petros Klampanis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "John Davis",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Lista parcial.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -55,7 +65,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "yamani-discografia",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "fuentes": [
     "mb-tarek-yamani"
   ]

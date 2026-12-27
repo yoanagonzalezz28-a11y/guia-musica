@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
@@ -39,9 +38,65 @@
       "musico": "roxana-amed",
       "nombre": "Roxana Amed",
       "instrumento": "voz, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Martin Bejerano",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Edward Pérez",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ludwig Afonso",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "chucho",
+      "nombre": "Chucho Valdés",
+      "instrumento": "piano",
+      "nota": "en \"Los tres golpes\" y \"Adiós a Cuba\""
+    },
+    {
+      "musico": null,
+      "nombre": "Linda Briceño",
+      "instrumento": "invitada",
+      "nota": "en \"Nostalgia andina\""
+    },
+    {
+      "musico": null,
+      "nombre": "Julio Reyes Copello",
+      "instrumento": "invitado",
+      "nota": "en \"Duo concertante\""
+    },
+    {
+      "musico": null,
+      "nombre": "Niño Josele",
+      "instrumento": "guitarra",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Pedro Aznar",
+      "instrumento": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Chico Pinheiro",
+      "instrumento": "guitarra",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Tony Succar",
+      "instrumento": "percusión",
+      "nota": "invitado"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -59,6 +114,11 @@
       "fuente": "wp-gardel-2023",
       "acceso": "extracto",
       "aporta": "Nominado al Gardel 2023."
+    },
+    {
+      "fuente": "jma-unanime",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }
