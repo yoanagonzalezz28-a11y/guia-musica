@@ -1,0 +1,78 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Carnegie Hall, Nueva York",
+  "spotify": {
+    "estado": "busqueda",
+    "consulta": "Thelonious Monk Quartet with John Coltrane at Carnegie Hall Thelonious Monk Quartet y John Coltrane"
+  },
+  "id": "monk-coltrane-at-carnegie-hall",
+  "titulo": "Thelonious Monk Quartet with John Coltrane at Carnegie Hall",
+  "credito": "Thelonious Monk Quartet y John Coltrane",
+  "lideres": [
+    "monk",
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "29 de noviembre de 1957"
+  },
+  "edicion": {
+    "anio": 2005,
+    "detalle": "27 de septiembre de 2005"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "abdul-malik",
+      "nombre": "Ahmed Abdul-Malik",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Shadow Wilson",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "El cuarteto suena seguro y luminoso, con Coltrane largando cascadas de notas sobre un Monk de muy buen humor. El concierto es de noviembre de 1957 y el disco salió recién en 2005, casi medio siglo después. Con mejor sonido que las otras grabaciones del grupo, muestra hasta dónde habían llegado después de meses de tocar juntos."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Thelonious_Monk_Quartet_with_John_Coltrane_at_Carnegie_Hall"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Thelonious Monk Quartet with John Coltrane at Carnegie Hall\"."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Atlantic, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4tj38XID2vHZmlYxOVR9v4",
+    "tituloEnSpotify": "Oh Yeah (Deluxe)",
+    "via": "api-spotify"
+  },
+  "id": "oh-yeah",
+  "titulo": "Oh Yeah",
+  "credito": "Charles Mingus",
+  "lideres": [
+    "mingus"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "6 de noviembre de 1961"
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": "Abril de 1962"
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "mingus",
+      "nombre": "Charles Mingus",
+      "instrumento": "piano, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Rahsaan Roland Kirk",
+      "instrumento": "flauta, sirena, saxo tenor, manzello y stritch"
+    },
+    {
+      "musico": "ervin",
+      "nombre": "Booker Ervin",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Knepper",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Doug Watkins",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Dannie Richmond",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Mingus deja el contrabajo, se sienta al piano y canta blues a los gritos, entre la risa y la furia. Lo acompaña Roland Kirk, con varios saxos y hasta una sirena, y Doug Watkins se ocupa del contrabajo. Es su disco más salvaje y divertido, con las raíces del blues a la vista."
+  ],
+  "ids": {
+    "musicbrainz": "c31a5e2b-0bf8-32e0-8aeb-ef4ba9973932",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Oh_Yeah_(Charles_Mingus_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Oh Yeah (Charles Mingus album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 51258fa4-29c5-4b86-bfda-b630573ec222 (1962)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Hog Calling Blues",
+      "duracion": 443
+    },
+    {
+      "titulo": "Devil Woman",
+      "duracion": 586
+    },
+    {
+      "titulo": "Wham Bam Thank You Ma'am",
+      "duracion": 282
+    },
+    {
+      "titulo": "Ecclusiastics",
+      "duracion": 419
+    },
+    {
+      "titulo": "Oh Lord Don't Let Them Drop That Atomic Bomb on Me - Alternate Version",
+      "duracion": 346
+    },
+    {
+      "titulo": "Eat That Chicken",
+      "duracion": 280
+    },
+    {
+      "titulo": "Passions of a Man",
+      "duracion": 292
+    },
+    {
+      "titulo": "Old Blues for Walt's Torin",
+      "duracion": 476
+    },
+    {
+      "titulo": "Peggy's Blue Skylight",
+      "duracion": 587
+    },
+    {
+      "titulo": "Invisible Lady",
+      "duracion": 290
+    }
+  ],
+  "temasFuente": "Spotify"
+}

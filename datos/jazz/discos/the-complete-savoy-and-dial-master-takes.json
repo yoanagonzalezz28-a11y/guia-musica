@@ -1,0 +1,261 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": true,
+  "recopilacion": {
+    "desde": 1944,
+    "hasta": 1948,
+    "original": "Salieron primero en discos de 78 rpm de los sellos Savoy y Dial."
+  },
+  "tipo": "estudio",
+  "catalogo": "SVY 17149",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2c6BUJGIxa4SA94iYX4JkT",
+    "tituloEnSpotify": "The Complete Savoy & Dial Master Takes",
+    "via": "api-spotify"
+  },
+  "id": "the-complete-savoy-and-dial-master-takes",
+  "titulo": "The Complete Savoy & Dial Master Takes",
+  "credito": "Charlie Parker",
+  "lideres": [
+    "parker"
+  ],
+  "grabacion": {
+    "desde": 1944,
+    "hasta": 1948,
+    "detalle": "15 de septiembre de 1944 a 24 de septiembre de 1948"
+  },
+  "edicion": {
+    "anio": 2002,
+    "detalle": "10 de septiembre de 2002, 3 CD"
+  },
+  "sello": "Savoy Jazz",
+  "musicos": [
+    {
+      "musico": "parker",
+      "nombre": "Charlie Parker",
+      "instrumento": "saxo alto, saxo tenor"
+    },
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta",
+      "nota": "temas 5 a 8, 10, 12 a 15, 28 a 65"
+    },
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería",
+      "nota": "temas 5 a 10, 28 a 65"
+    },
+    {
+      "musico": null,
+      "nombre": "Tommy Potter",
+      "instrumento": "contrabajo",
+      "nota": "temas 28 a 31, 36 a 57"
+    },
+    {
+      "musico": null,
+      "nombre": "Duke Jordan",
+      "instrumento": "piano",
+      "nota": "temas 36 a 57"
+    },
+    {
+      "musico": null,
+      "nombre": "Curley Russell",
+      "instrumento": "contrabajo",
+      "nota": "temas 5 a 10, 58 a 65"
+    },
+    {
+      "musico": null,
+      "nombre": "John Lewis",
+      "instrumento": "piano",
+      "nota": "temas 32 a 35, 58 a 65"
+    },
+    {
+      "musico": null,
+      "nombre": "Doc West",
+      "instrumento": "batería",
+      "nota": "temas 1 a 4, 20 a 23"
+    },
+    {
+      "musico": null,
+      "nombre": "Dodo Marmarosa",
+      "instrumento": "piano",
+      "nota": "temas 12 a 15, 24 a 27"
+    },
+    {
+      "musico": null,
+      "nombre": "Roy Porter",
+      "instrumento": "batería",
+      "nota": "temas 12 a 19"
+    },
+    {
+      "musico": null,
+      "nombre": "Howard McGhee",
+      "instrumento": "trompeta",
+      "nota": "temas 16 a 19, 24 a 27"
+    },
+    {
+      "musico": null,
+      "nombre": "Red Callender",
+      "instrumento": "contrabajo",
+      "nota": "temas 20 a 27"
+    },
+    {
+      "musico": "gillespie",
+      "nombre": "Dizzy Gillespie",
+      "instrumento": "piano, trompeta",
+      "nota": "temas 5 a 7, 9 a 11"
+    },
+    {
+      "musico": null,
+      "nombre": "J. J. Johnson",
+      "instrumento": "trombón",
+      "nota": "temas 48 a 53"
+    },
+    {
+      "musico": null,
+      "nombre": "Arvin Garrison",
+      "instrumento": "guitarra eléctrica",
+      "nota": "temas 11 a 15"
+    },
+    {
+      "musico": null,
+      "nombre": "Lucky Thompson",
+      "instrumento": "saxo tenor",
+      "nota": "temas 11 a 15"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Butts",
+      "instrumento": "contrabajo, voz",
+      "nota": "temas 1 a 4"
+    },
+    {
+      "musico": null,
+      "nombre": "Tiny Grimes",
+      "instrumento": "guitarra",
+      "nota": "temas 1 a 4"
+    },
+    {
+      "musico": null,
+      "nombre": "Clyde Hart",
+      "instrumento": "piano",
+      "nota": "temas 1 a 4"
+    },
+    {
+      "musico": null,
+      "nombre": "Vic McMillan",
+      "instrumento": "contrabajo",
+      "nota": "temas 12 a 15"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Bunn",
+      "instrumento": "piano",
+      "nota": "temas 16 a 19"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Kesterson",
+      "instrumento": "contrabajo",
+      "nota": "temas 16 a 19"
+    },
+    {
+      "musico": "garner",
+      "nombre": "Erroll Garner",
+      "instrumento": "piano",
+      "nota": "temas 20 a 23"
+    },
+    {
+      "musico": null,
+      "nombre": "Wardell Gray",
+      "instrumento": "saxo tenor",
+      "nota": "temas 24 a 27"
+    },
+    {
+      "musico": null,
+      "nombre": "Barney Kessel",
+      "instrumento": "guitarra",
+      "nota": "temas 24 a 27"
+    },
+    {
+      "musico": null,
+      "nombre": "Don Lamond",
+      "instrumento": "batería",
+      "nota": "temas 24 a 27"
+    },
+    {
+      "musico": "powell",
+      "nombre": "Bud Powell",
+      "instrumento": "piano",
+      "nota": "temas 28 a 31"
+    },
+    {
+      "musico": null,
+      "nombre": "Nelson Boyd",
+      "instrumento": "contrabajo",
+      "nota": "temas 32 a 35"
+    },
+    {
+      "musico": null,
+      "nombre": "Sadik Hakim",
+      "instrumento": "piano",
+      "nota": "temas 8, 10"
+    },
+    {
+      "musico": null,
+      "nombre": "Earl Coleman",
+      "instrumento": "voz",
+      "nota": "temas 20, 21"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Brown",
+      "instrumento": "contrabajo",
+      "nota": "tema 11"
+    },
+    {
+      "musico": null,
+      "nombre": "George Handy",
+      "instrumento": "piano",
+      "nota": "tema 11"
+    },
+    {
+      "musico": null,
+      "nombre": "Stan Levey",
+      "instrumento": "batería",
+      "nota": "tema 11"
+    }
+  ],
+  "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Temas de tres minutos a toda velocidad, con el saxo alto de Parker inventando melodías nuevas sobre armonías conocidas. Junta las tomas definitivas de Savoy y de Dial, con Miles Davis, Dizzy Gillespie, Max Roach y Bud Powell entre los músicos. En una sola caja están \"Ko-Ko\", \"Ornithology\" y \"Embraceable You\": el corazón del bebop."
+  ],
+  "ids": {
+    "musicbrainz": "4fa9c671-93e7-391e-aa7c-8f9df536bcf7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 390e1342-2483-44a4-8605-a7006df618e0 (2002)."
+    }
+  ]
+}

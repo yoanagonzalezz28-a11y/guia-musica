@@ -1,0 +1,125 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "RLP 12-315",
+  "lugar": "Reeves, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/093nLQ4H81HusNsFdGS4Or",
+    "tituloEnSpotify": "Portrait In Jazz",
+    "via": "api-spotify"
+  },
+  "id": "portrait-in-jazz",
+  "titulo": "Portrait in Jazz",
+  "credito": "Bill Evans Trio",
+  "lideres": [
+    "evans"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "28 de diciembre de 1959"
+  },
+  "edicion": {
+    "anio": 1960,
+    "detalle": null
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "evans",
+      "nombre": "Bill Evans",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Scott LaFaro",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "motian",
+      "nombre": "Paul Motian",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Un trío que conversa: el contrabajo de LaFaro no marca el paso, opina, y Motian completa las frases desde la batería. Es el primero de los dos discos de estudio de este grupo, con versiones de \"Autumn Leaves\" y \"Someday My Prince Will Come\". Acá empieza la idea moderna del trío de piano, en la que los tres pesan lo mismo."
+  ],
+  "ids": {
+    "musicbrainz": "dc3d3207-9505-45ba-bd06-879806c6e0fd",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Portrait_in_Jazz"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Portrait in Jazz\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 2540a282-7cad-402d-9e92-ae50aa316671 (1960)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Come Rain Or Come Shine",
+      "duracion": 200
+    },
+    {
+      "titulo": "Autumn Leaves - Album Version - (Take 1)",
+      "duracion": 357
+    },
+    {
+      "titulo": "Autumn Leaves - Album Version - (take 2 bonus track)",
+      "duracion": 322
+    },
+    {
+      "titulo": "Witchcraft",
+      "duracion": 272
+    },
+    {
+      "titulo": "When I Fall In Love",
+      "duracion": 293
+    },
+    {
+      "titulo": "Peri's Scope",
+      "duracion": 193
+    },
+    {
+      "titulo": "What Is This Thing Called Love?",
+      "duracion": 274
+    },
+    {
+      "titulo": "Spring Is Here",
+      "duracion": 305
+    },
+    {
+      "titulo": "Someday My Prince Will Come",
+      "duracion": 292
+    },
+    {
+      "titulo": "Blue In Green - Album Version - (take 3)",
+      "duracion": 323
+    },
+    {
+      "titulo": "Blue In Green - Album Version - (take 2 bonus track)",
+      "duracion": 267
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,104 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1969; acá se usa 1970."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "V6-8792",
+  "lugar": "Webster Hall, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2zb18USoZqTMgyGQkoHhv2",
+    "tituloEnSpotify": "Alone",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "alone-evans",
+  "titulo": "Alone",
+  "credito": "Bill Evans",
+  "lideres": [
+    "evans"
+  ],
+  "grabacion": {
+    "desde": 1968,
+    "hasta": 1968,
+    "detalle": "Septiembre y octubre de 1968"
+  },
+  "edicion": {
+    "anio": 1970,
+    "detalle": "Abril de 1970"
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "evans",
+      "nombre": "Bill Evans",
+      "instrumento": "piano"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Piano solo, sin trucos de estudio: Evans deja que cada canción se abra a su ritmo y las armonías cambien de color. La pieza central es una versión de \"Never Let Me Go\" de más de catorce minutos. Él mismo contó en las notas del disco que sus mayores momentos de placer eran tocando a solas, y se nota."
+  ],
+  "ids": {
+    "musicbrainz": "11bc3876-ee35-3dd3-9427-0a8f451180b9",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Alone_(Bill_Evans_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Alone (Bill Evans album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 869ca18c-597b-4d94-9005-848d6ee64bcd (1969)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Here's That Rainy Day",
+      "duracion": 321
+    },
+    {
+      "titulo": "A Time For Love",
+      "duracion": 306
+    },
+    {
+      "titulo": "Midnight Mood",
+      "duracion": 320
+    },
+    {
+      "titulo": "On A Clear Day (You Can See Forever)",
+      "duracion": 289
+    },
+    {
+      "titulo": "Never Let Me Go",
+      "duracion": 872
+    },
+    {
+      "titulo": "Medley: All The Things You Are / Midnight Mood",
+      "duracion": 252
+    },
+    {
+      "titulo": "A Time For Love - Live At Webster Hall/1968 / Alternate Take",
+      "duracion": 416
+    }
+  ],
+  "temasFuente": "Spotify"
+}

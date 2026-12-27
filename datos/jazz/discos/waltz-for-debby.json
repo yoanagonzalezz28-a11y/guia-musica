@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "estados-unidos"
@@ -11,7 +10,7 @@
   "compilacion": false,
   "tipo": "vivo",
   "catalogo": null,
-  "lugar": null,
+  "lugar": "Village Vanguard, Nueva York",
   "spotify": {
     "estado": "verificado",
     "url": "https://open.spotify.com/album/3FDOSApjGJ9lcFZv21mbnN",
@@ -25,9 +24,9 @@
     "evans"
   ],
   "grabacion": {
-    "desde": 1962,
-    "hasta": 1962,
-    "detalle": null
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "25 de junio de 1961"
   },
   "edicion": {
     "anio": 1962,
@@ -39,9 +38,19 @@
       "musico": "evans",
       "nombre": "Bill Evans",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Scott LaFaro",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "motian",
+      "nombre": "Paul Motian",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "cool"
   ],
@@ -49,10 +58,48 @@
     "El otro disco del Village Vanguard de 1961: trío conversado, casi de cámara. Evans toca con Scott LaFaro y Paul Motian, y el contrabajo dialoga con el piano en lugar de solo acompañarlo. Es uno de los discos que el banco elige para conocer a Bill Evans."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "392e7fcf-5ae9-37f6-b8c9-57901cfbee1f",
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": "Waltz_for_Debby_(album)"
+    "wikipedia": "Waltz_for_Debby_(1962_album)"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Waltz for Debby (1962 album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición b866e6df-abc3-48cd-9ecd-62acf6da47de."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "My Foolish Heart - Live At The Village Vanguard / 1961",
+      "duracion": 299
+    },
+    {
+      "titulo": "Waltz For Debby - Take 2 / Live At The Village Vanguard / 1961",
+      "duracion": 418
+    },
+    {
+      "titulo": "Detour Ahead - Take 2 / Live At The Village Vanguard / 1961",
+      "duracion": 459
+    },
+    {
+      "titulo": "My Romance - Take 1 / Live At The Village Vanguard / 1961",
+      "duracion": 434
+    },
+    {
+      "titulo": "Some Other Time - Live At The Village Vanguard / 1961",
+      "duracion": 309
+    },
+    {
+      "titulo": "Milestones - Live At The Village Vanguard / 1961",
+      "duracion": 392
+    }
+  ],
+  "temasFuente": "Spotify"
 }

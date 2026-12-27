@@ -8,16 +8,15 @@
   "regiones": [
     "estados-unidos"
   ],
-  "compilacion": false,
+  "compilacion": true,
   "tipo": "estudio",
   "catalogo": null,
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4aEFtKgSKCYlG9DzE58sue",
-    "tituloEnSpotify": "Singin' The Blues",
-    "via": "api-spotify",
-    "porSimilitud": true
+    "url": "https://open.spotify.com/album/4jjcve33dysP9gsA7Qb5Qc",
+    "tituloEnSpotify": "Bix Beiderbecke, Volume I: Singin' The Blues",
+    "via": "api-spotify"
   },
   "id": "bix-beiderbecke-vol-1-singin-the-blues",
   "titulo": "Bix Beiderbecke, Vol. 1: Singin' the Blues",
@@ -26,13 +25,13 @@
     "beiderbecke"
   ],
   "grabacion": {
-    "desde": 1990,
-    "hasta": 1990,
-    "detalle": null
+    "desde": 1927,
+    "hasta": 1927,
+    "detalle": "1927"
   },
   "edicion": {
     "anio": 1990,
-    "detalle": null
+    "detalle": "CD de 1990"
   },
   "sello": "Columbia",
   "musicos": [
@@ -40,9 +39,20 @@
       "musico": "beiderbecke",
       "nombre": "Bix Beiderbecke",
       "instrumento": "corneta, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Frankie Trumbauer",
+      "instrumento": "saxo en do"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Lang",
+      "instrumento": "guitarra",
+      "nota": "en varios temas"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial.",
   "corrientes": [
     "origenes"
   ],
@@ -55,5 +65,93 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [],
+  "temas": [
+    {
+      "titulo": "Trumbology (feat. Bix Beiderbecke & Eddie Lang)",
+      "duracion": 179
+    },
+    {
+      "titulo": "Clarinet Marmalade",
+      "duracion": 193
+    },
+    {
+      "titulo": "Singin' The Blues",
+      "duracion": 180
+    },
+    {
+      "titulo": "Ostrich Walk (feat. Bix Beiderbecke)",
+      "duracion": 185
+    },
+    {
+      "titulo": "Riverboat Shuffle (feat. Bix Beiderbecke)",
+      "duracion": 187
+    },
+    {
+      "titulo": "I'm Coming Virginia",
+      "duracion": 190
+    },
+    {
+      "titulo": "Way Down Yonder In New Orleans (feat. Bix Beiderbecke)",
+      "duracion": 170
+    },
+    {
+      "titulo": "For No Reason at All In C",
+      "duracion": 182
+    },
+    {
+      "titulo": "Three Blind Mice (Rhythmic Theme In Advanced Harmony)",
+      "duracion": 181
+    },
+    {
+      "titulo": "Blue River (feat. Bix Beiderbecke)",
+      "duracion": 196
+    },
+    {
+      "titulo": "There's A Cradle In Caroline! (feat. Bix Beiderbecke & Eddie Lang)",
+      "duracion": 181
+    },
+    {
+      "titulo": "In a Mist",
+      "duracion": 164
+    },
+    {
+      "titulo": "Wringin' And Twistin'",
+      "duracion": 173
+    },
+    {
+      "titulo": "Humpty Dumpty (feat. Bix Beiderbecke & Eddie Lang)",
+      "duracion": 181
+    },
+    {
+      "titulo": "Krazy Kat (feat. Bix Beiderbecke & Eddie Lang)",
+      "duracion": 180
+    },
+    {
+      "titulo": "(The) Baltimore (feat. Bix Beiderbecke & Eddie Lang)",
+      "duracion": 179
+    },
+    {
+      "titulo": "There Ain't No Land Like Dixieland to Me (feat. Bix Beiderbecke & Frank Trumbauer)",
+      "duracion": 182
+    },
+    {
+      "titulo": "There's a Cradle In Caroline! (feat. Bix Beiderbecke & Frank Trumbauer)",
+      "duracion": 174
+    },
+    {
+      "titulo": "Just An Hour Of Love",
+      "duracion": 171
+    },
+    {
+      "titulo": "I'm Wonderin' Who",
+      "duracion": 169
+    }
+  ],
+  "temasFuente": "Spotify",
+  "recopilacion": {
+    "desde": 1927,
+    "hasta": 1927,
+    "original": "Salieron primero en discos de 78 rpm."
+  }
 }

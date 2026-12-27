@@ -1,0 +1,111 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1963; acá se usa 1964."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "PRLP 7295",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7c8zJcvT3E8aYwsvdznRIr",
+    "tituloEnSpotify": "The Freedom Book",
+    "via": "api-spotify"
+  },
+  "id": "the-freedom-book",
+  "titulo": "The Freedom Book",
+  "credito": "Booker Ervin",
+  "lideres": [
+    "ervin"
+  ],
+  "grabacion": {
+    "desde": 1963,
+    "hasta": 1963,
+    "detalle": "3 de diciembre de 1963"
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": "Marzo de 1964"
+  },
+  "sello": "Prestige",
+  "musicos": [
+    {
+      "musico": "ervin",
+      "nombre": "Booker Ervin",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Jaki Byard",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Davis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alan Dawson",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Un saxo tenor enorme, con el blues de Texas metido adentro, sobre una base que tira de los bordes del hard bop. Jaki Byard, Richard Davis y Alan Dawson no acompañan: discuten con él. Los cinco temas se grabaron en un solo día. Es la mejor entrada a un músico que muchos conocen solo por sus discos con Mingus."
+  ],
+  "ids": {
+    "musicbrainz": "4d4f1f22-0d8e-3247-8c8a-43345a4a7efc",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Freedom_Book"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Freedom Book\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición d0d68fff-7555-4352-9147-1f23dd9dd480 (1963)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "A Lunar Tune",
+      "duracion": 465
+    },
+    {
+      "titulo": "Cry Me Not",
+      "duracion": 290
+    },
+    {
+      "titulo": "Grants Stand",
+      "duracion": 477
+    },
+    {
+      "titulo": "A Day To Mourn",
+      "duracion": 568
+    },
+    {
+      "titulo": "Al's In",
+      "duracion": 587
+    }
+  ],
+  "temasFuente": "Spotify"
+}

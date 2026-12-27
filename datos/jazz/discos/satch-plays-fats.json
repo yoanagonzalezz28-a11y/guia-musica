@@ -1,0 +1,138 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "CL 708",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1CQAiDPmHs7reitQkz4P7E",
+    "tituloEnSpotify": "Satch Plays Fats",
+    "via": "api-spotify"
+  },
+  "id": "satch-plays-fats",
+  "titulo": "Satch Plays Fats",
+  "credito": "Louis Armstrong",
+  "lideres": [
+    "armstrong"
+  ],
+  "grabacion": {
+    "desde": 1955,
+    "hasta": 1955,
+    "detalle": "26 y 27 de abril y 3 de mayo de 1955"
+  },
+  "edicion": {
+    "anio": 1955,
+    "detalle": null
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "armstrong",
+      "nombre": "Louis Armstrong",
+      "instrumento": "trompeta y voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Trummy Young",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Barney Bigard",
+      "instrumento": "clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Kyle",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Arvell Shaw",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Barrett Deems",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Velma Middleton",
+      "instrumento": "voz",
+      "nota": "temas 1, 4 y 6"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "origenes"
+  ],
+  "comentario": [
+    "Armstrong canta y toca nueve temas de Fats Waller con humor, calidez y un swing relajado. Lo acompañan los All Stars, con Trummy Young en trombón y Barney Bigard en clarinete, y Velma Middleton se suma en algunas voces. Junto con el disco dedicado a W. C. Handy, es de lo mejor de su etapa de los 50."
+  ],
+  "ids": {
+    "musicbrainz": "e67a8008-e2a1-3df0-95d5-81c30c319175",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Satch_Plays_Fats"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Satch Plays Fats\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 3719c8b4-43cb-486c-92fd-858bca2d475b (1955)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Honeysuckle Rose",
+      "duracion": 181
+    },
+    {
+      "titulo": "Blue Turning Grey Over You",
+      "duracion": 299
+    },
+    {
+      "titulo": "I'm Crazy 'Bout My Baby",
+      "duracion": 272
+    },
+    {
+      "titulo": "Squeeze Me",
+      "duracion": 310
+    },
+    {
+      "titulo": "Keepin' Out of Mischief Now",
+      "duracion": 205
+    },
+    {
+      "titulo": "All That Meat And No Potatoes",
+      "duracion": 319
+    },
+    {
+      "titulo": "I've Got a Feeling I'm Falling",
+      "duracion": 195
+    },
+    {
+      "titulo": "(What Did I Do To Be So) Black And Blue - Shorter Version",
+      "duracion": 282
+    },
+    {
+      "titulo": "Ain't Misbehavin'",
+      "duracion": 239
+    }
+  ],
+  "temasFuente": "Spotify"
+}

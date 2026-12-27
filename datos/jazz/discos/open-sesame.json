@@ -1,0 +1,123 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 4040",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4WF3FMkvyd8Ogh2Hz76C9v",
+    "tituloEnSpotify": "Open Sesame (The Rudy Van Gelder Edition)",
+    "via": "api-spotify"
+  },
+  "id": "open-sesame",
+  "titulo": "Open Sesame",
+  "credito": "Freddie Hubbard",
+  "lideres": [
+    "hubbard"
+  ],
+  "grabacion": {
+    "desde": 1960,
+    "hasta": 1960,
+    "detalle": "19 de junio de 1960"
+  },
+  "edicion": {
+    "anio": 1960,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Tina Brooks",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Jones",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Clifford Jarvis",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El debut de un trompetista de 22 años que ya tocaba con brillo, velocidad y mucho aplomo. El saxofonista Tina Brooks escribió el tema del título y \"Gypsy Blue\", y el piano es de un McCoy Tyner muy joven. Fresco y directo, presenta de una a una de las grandes voces de los 60."
+  ],
+  "ids": {
+    "musicbrainz": "4953ba3d-e831-32d4-990d-fc01bc89f4a3",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Open_Sesame_(Freddie_Hubbard_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Open Sesame (Freddie Hubbard album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición d7dac9e8-769b-478e-8924-d9d5355aeb9a (1988)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Open Sesame - Remastered 2002/Rudy Van Gelder Edition",
+      "duracion": 432
+    },
+    {
+      "titulo": "But Beautiful - Remastered 2002/Rudy Van Gelder Edition",
+      "duracion": 387
+    },
+    {
+      "titulo": "Gypsy Blue - Remastered 2002/Rudy Van Gelder Edition",
+      "duracion": 388
+    },
+    {
+      "titulo": "All Or Nothing At All - Remastered 2002/Rudy Van Gelder Edition",
+      "duracion": 336
+    },
+    {
+      "titulo": "One Mint Julep - Remastered 2002/Rudy Van Gelder Edition",
+      "duracion": 364
+    },
+    {
+      "titulo": "Hub's Nub - Remastered 2002/Rudy Van Gelder Edition",
+      "duracion": 412
+    },
+    {
+      "titulo": "Open Sesame - Alternate Take/The Rudy Van Gelder Edition/2002 Digital Remaster",
+      "duracion": 436
+    },
+    {
+      "titulo": "Gypsy Blue - Alternate Take/The Rudy Van Gelder Edition/2002 Digital Remaster",
+      "duracion": 455
+    }
+  ],
+  "temasFuente": "Spotify"
+}

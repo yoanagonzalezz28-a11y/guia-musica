@@ -1,0 +1,143 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "A-8",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6MIK88yegzaV7eT2yr1IaR",
+    "tituloEnSpotify": "Percussion Bitter Sweet",
+    "via": "api-spotify"
+  },
+  "id": "percussion-bitter-sweet",
+  "titulo": "Percussion Bitter Sweet",
+  "credito": "Max Roach",
+  "lideres": [
+    "roach"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "1, 3, 8 y 9 de agosto de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": null
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": "booker-little",
+      "nombre": "Booker Little",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Julian Priester",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "dolphy",
+      "nombre": "Eric Dolphy",
+      "instrumento": "saxo alto, flauta, clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Clifford Jordan",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Mal Waldron",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Davis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Carlos \"Patato\" Valdés",
+      "instrumento": "congas",
+      "nota": "temas 1, 3 y 6"
+    },
+    {
+      "musico": null,
+      "nombre": "Eugenio \"Totico\" Arango",
+      "instrumento": "cencerro",
+      "nota": "temas 1, 3 y 6"
+    },
+    {
+      "musico": "abbey",
+      "nombre": "Abbey Lincoln",
+      "instrumento": "voz",
+      "nota": "temas 1 y 5"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Una banda grande de vientos ásperos y tambores al frente, con la voz de Abbey Lincoln en dos temas. Roach continúa la línea política de *We Insist!*: los títulos, como \"Garvey's Ghost\" o \"Mendacity\" (mentira), ya lo dicen. También es una de las últimas grabaciones del trompetista Booker Little."
+  ],
+  "ids": {
+    "musicbrainz": "0a449ea9-dc5a-3c3a-89ca-830235bf3e87",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Percussion_Bitter_Sweet"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Percussion Bitter Sweet\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 03afaaa8-600d-37de-a43a-b2beb8acfbce (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Garvey's Ghost",
+      "duracion": 472
+    },
+    {
+      "titulo": "Mama",
+      "duracion": 289
+    },
+    {
+      "titulo": "Tender Warriors",
+      "duracion": 412
+    },
+    {
+      "titulo": "Praise For A Martyr",
+      "duracion": 429
+    },
+    {
+      "titulo": "Mendacity",
+      "duracion": 533
+    },
+    {
+      "titulo": "Man From South Africa",
+      "duracion": 313
+    }
+  ],
+  "temasFuente": "Spotify"
+}

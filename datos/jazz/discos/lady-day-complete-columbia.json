@@ -1,0 +1,124 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": true,
+  "recopilacion": {
+    "desde": 1933,
+    "hasta": 1944,
+    "original": "Salieron primero en discos de 78 rpm."
+  },
+  "tipo": "estudio",
+  "catalogo": "CXK 85470",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7pBwUBRsdgtIyX7tGOmaoy",
+    "tituloEnSpotify": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+    "via": "api-spotify"
+  },
+  "id": "lady-day-complete-columbia",
+  "titulo": "Lady Day: The Complete Billie Holiday on Columbia 1933–1944",
+  "credito": "Billie Holiday",
+  "lideres": [
+    "holiday"
+  ],
+  "grabacion": {
+    "desde": 1933,
+    "hasta": 1944,
+    "detalle": "Noviembre de 1933 a enero de 1944"
+  },
+  "edicion": {
+    "anio": 2001,
+    "detalle": "2 de octubre de 2001, caja de 10 CD"
+  },
+  "sello": "Columbia / Legacy",
+  "musicos": [
+    {
+      "musico": "holiday",
+      "nombre": "Billie Holiday",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Teddy Wilson",
+      "instrumento": "piano, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Cozy Cole",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "John Kirby",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "young",
+      "nombre": "Lester Young",
+      "instrumento": "saxo tenor, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Freddie Green",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Walter Page",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "webster",
+      "nombre": "Ben Webster",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Roy Eldridge",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Buck Clayton",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Allan Reuss",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "jo-jones",
+      "nombre": "Jo Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Son decenas de sesiones: figuran los músicos que tocan en más pistas, según MusicBrainz.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "La voz joven de Holiday, liviana y un poco atrasada respecto del pulso, convierte canciones de moda en jazz. La caja reúne 230 pistas grabadas entre 1933 y 1944, muchas con grupos chicos dirigidos por el pianista Teddy Wilson. No hace falta escucharla entera: con los primeros discos ya se entiende por qué cambió la manera de cantar."
+  ],
+  "ids": {
+    "musicbrainz": "92d33d8d-2c60-3e77-b9de-ab0a4b1c6ffb",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Lady_Day:_The_Complete_Billie_Holiday_on_Columbia_1933–1944"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 2a84cdd2-f792-4824-a2bf-9eb5798057a6 (2001)."
+    }
+  ]
+}

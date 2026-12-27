@@ -1,0 +1,120 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1959; acá se usa 1960."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "MG 12141",
+  "lugar": "Van Gelder, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2bgctvt26Q7muaHhaIIiWT",
+    "tituloEnSpotify": "Blues-ette",
+    "via": "api-spotify"
+  },
+  "id": "blues-ette",
+  "titulo": "Blues-ette",
+  "credito": "Curtis Fuller's Quintet",
+  "lideres": [
+    "curtis-fuller"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "21 de mayo de 1959"
+  },
+  "edicion": {
+    "anio": 1960,
+    "detalle": "Febrero de 1960"
+  },
+  "sello": "Savoy",
+  "musicos": [
+    {
+      "musico": "curtis-fuller",
+      "nombre": "Curtis Fuller",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "golson",
+      "nombre": "Benny Golson",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "flanagan",
+      "nombre": "Tommy Flanagan",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Harewood",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Hard bop elegante y sin apuro: trombón y saxo tenor tocan las melodías pegados, con un sonido redondo y cálido. \"Five Spot After Dark\" y \"Minor Vamp\" son de Benny Golson, y Jimmy Garrison toca acá antes de sumarse al cuarteto de Coltrane. Es el disco más conocido de Fuller y uno de los más amables del género."
+  ],
+  "ids": {
+    "musicbrainz": "2e298054-4642-3756-bc43-7ecac41da8e7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Blues-ette"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Blues-ette\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 587f5c62-621c-4189-9e1a-0bfb77752270 (1959)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "ファイヴ・スポット・アフター・ダーク",
+      "duracion": 320
+    },
+    {
+      "titulo": "Undecided",
+      "duracion": 432
+    },
+    {
+      "titulo": "Blues-Ette",
+      "duracion": 334
+    },
+    {
+      "titulo": "Minor Vamp",
+      "duracion": 314
+    },
+    {
+      "titulo": "Love, Your Spell Is Everywhere",
+      "duracion": 430
+    },
+    {
+      "titulo": "Twelve-Inch",
+      "duracion": 388
+    }
+  ],
+  "temasFuente": "Spotify"
+}

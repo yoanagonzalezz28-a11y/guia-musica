@@ -1,0 +1,120 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5rA4Fhdeq0an7JZR2JRSDn",
+    "tituloEnSpotify": "Underground",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "underground-monk",
+  "titulo": "Underground",
+  "credito": "Thelonious Monk",
+  "lideres": [
+    "monk"
+  ],
+  "grabacion": {
+    "desde": 1967,
+    "hasta": 1968,
+    "detalle": "Diciembre de 1967 y febrero de 1968"
+  },
+  "edicion": {
+    "anio": 1968,
+    "detalle": "Mayo de 1968"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Rouse",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Gales",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ben Riley",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Jon Hendricks",
+      "instrumento": "voz",
+      "nota": "solo en \"In Walked Bud\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "El cuarteto con Charlie Rouse suena aceitado y juguetón, con varios temas nuevos en lugar del repertorio de siempre. Incluye \"Ugly Beauty\", un vals, y a Jon Hendricks cantando \"In Walked Bud\"; en la tapa, Monk posa como miembro de la Resistencia francesa. Es el último disco del cuarteto y un buen cierre para sus años en Columbia."
+  ],
+  "ids": {
+    "musicbrainz": "5b83a45b-3bcd-35e2-a462-fc98260df180",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Underground_(Thelonious_Monk_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Underground (Thelonious Monk album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición cb9ffc3f-70ad-4094-b4e2-06509239ff77 (1968)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Thelonious",
+      "duracion": 198
+    },
+    {
+      "titulo": "Ugly Beauty",
+      "duracion": 443
+    },
+    {
+      "titulo": "Raise Four",
+      "duracion": 277
+    },
+    {
+      "titulo": "Boo Boo's Birthday",
+      "duracion": 357
+    },
+    {
+      "titulo": "Easy Street",
+      "duracion": 356
+    },
+    {
+      "titulo": "Green Chimney's",
+      "duracion": 541
+    },
+    {
+      "titulo": "In Walked Bud",
+      "duracion": 256
+    }
+  ],
+  "temasFuente": "Spotify"
+}

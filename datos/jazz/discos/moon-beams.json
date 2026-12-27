@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Sound Makers, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1qls3z8DYxSbFlJzvL8GFa",
+    "tituloEnSpotify": "Moon Beams (Remastered 2025)",
+    "via": "api-spotify"
+  },
+  "id": "moon-beams",
+  "titulo": "Moon Beams",
+  "credito": "Bill Evans Trio",
+  "lideres": [
+    "evans"
+  ],
+  "grabacion": {
+    "desde": 1962,
+    "hasta": 1962,
+    "detalle": "Mayo y junio de 1962"
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": "Diciembre de 1962"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "evans",
+      "nombre": "Bill Evans",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Israels",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "motian",
+      "nombre": "Paul Motian",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Un disco casi entero de baladas, tocadas en voz baja y con mucho aire entre las notas. Es el primero que grabó en trío después de la muerte de Scott LaFaro, con Chuck Israels en contrabajo, y abre con \"Re: Person I Knew\", un anagrama del nombre de su productor, Orrin Keepnews. Ideal para conocer su lado más nocturno."
+  ],
+  "ids": {
+    "musicbrainz": "b05b5c18-2edb-3fb9-a7d7-aaaa4ffce7c7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Moon_Beams"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Moon Beams\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición eac876d6-e637-43a3-858c-a8048069988c (1962)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Re: Person I Knew - Remastered 2025",
+      "duracion": 346
+    },
+    {
+      "titulo": "Polka Dots And Moonbeams - Remastered 2025",
+      "duracion": 301
+    },
+    {
+      "titulo": "I Fall In Love Too Easily - Remastered 2025",
+      "duracion": 163
+    },
+    {
+      "titulo": "Stairway To The Stars - Remastered 2025",
+      "duracion": 292
+    },
+    {
+      "titulo": "If You Could See Me Now - Remastered 2025",
+      "duracion": 270
+    },
+    {
+      "titulo": "It Might As Well Be Spring - Remastered 2025",
+      "duracion": 365
+    },
+    {
+      "titulo": "In Love In Vain - Remastered 2025",
+      "duracion": 301
+    },
+    {
+      "titulo": "Very Early - Remastered 2025",
+      "duracion": 303
+    }
+  ],
+  "temasFuente": "Spotify"
+}

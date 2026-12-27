@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 4029",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3xTvTulNR8Ba1uk0oDaQbs",
+    "tituloEnSpotify": "The Big Beat (The Rudy Van Gelder Edition)",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "the-big-beat",
+  "titulo": "The Big Beat",
+  "credito": "Art Blakey & the Jazz Messengers",
+  "lideres": [
+    "blakey"
+  ],
+  "grabacion": {
+    "desde": 1960,
+    "hasta": 1960,
+    "detalle": "6 de marzo de 1960"
+  },
+  "edicion": {
+    "anio": 1960,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "morgan",
+      "nombre": "Lee Morgan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "timmons",
+      "nombre": "Bobby Timmons",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jymie Merritt",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Hard bop con sabor a iglesia y a blues, empujado por los redobles de Blakey. Bobby Timmons trae \"Dat Dere\" y Wayne Shorter, \"Lester Left Town\", su homenaje a Lester Young. Es el quinteto de Morgan y Shorter en pleno arranque, uno de los mejores que tuvieron los Messengers."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Big_Beat_(Art_Blakey_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Big Beat (Art Blakey album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Chess Players - Remastered 2005",
+      "duracion": 572
+    },
+    {
+      "titulo": "Sakeena's Vision - Remastered 2005",
+      "duracion": 364
+    },
+    {
+      "titulo": "Politely - Remastered 2005",
+      "duracion": 365
+    },
+    {
+      "titulo": "Dat Dere - Remastered 2005",
+      "duracion": 527
+    },
+    {
+      "titulo": "Lester Left Town - Remastered 2005",
+      "duracion": 386
+    },
+    {
+      "titulo": "It's Only A Paper Moon - Remastered 2005",
+      "duracion": 398
+    },
+    {
+      "titulo": "It's Only A Paper Moon (Alternate Take) - Remastered",
+      "duracion": 379
+    }
+  ],
+  "temasFuente": "Spotify"
+}

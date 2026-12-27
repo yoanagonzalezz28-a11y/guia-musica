@@ -1,0 +1,47 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "charlie-christian",
+  "nombre": "Charlie Christian",
+  "nacimiento": {
+    "anio": 1916,
+    "lugar": "Bonham, Texas"
+  },
+  "muerte": {
+    "anio": 1942
+  },
+  "instrumentos": [
+    "guitarra"
+  ],
+  "corrientes": [
+    "swing"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/0WdDpEeDIDmtYh5sqRrdI6",
+  "resumen": "Uno de los primeros guitarristas eléctricos del jazz. Con Benny Goodman, entre 1939 y 1941, sacó a la guitarra del acompañamiento y la puso a hacer solos. Murió a los 25 años.",
+  "epocas": [
+    {
+      "titulo": "Con Benny Goodman",
+      "desde": 1939,
+      "hasta": 1941,
+      "texto": "",
+      "discoClave": {
+        "disco": "the-genius-of-the-electric-guitar",
+        "explicacion": "Sus solos con el sexteto de Goodman, la base de la guitarra eléctrica en el jazz."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-charlie-christian"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "the-genius-of-the-electric-guitar"
+  ]
+}

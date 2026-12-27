@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "MusicBrainz da 1973; acá se usa 1979."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "brasil"
   ],
@@ -19,13 +14,13 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2wkmxijYToqAr0ATgcNSsn",
-    "tituloEnSpotify": "Light As A Feather (Deluxe Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4Bc3Vi6eMdJKEGN3haOTGF",
+    "tituloEnSpotify": "Light As A Feather",
+    "via": "api-spotify"
   },
   "id": "light-as-a-feather-azimuth",
   "titulo": "Light as a Feather",
-  "credito": "Azimuth",
+  "credito": "Azymuth",
   "lideres": [
     "azimuth"
   ],
@@ -42,19 +37,34 @@
   "musicos": [
     {
       "musico": "azimuth",
-      "nombre": "Azimuth",
+      "nombre": "Azymuth",
       "instrumento": "grupo"
+    },
+    {
+      "musico": null,
+      "nombre": "José Roberto Bertrami",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Alex Malheiros",
+      "instrumento": "bajo, guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Ivan Conti",
+      "instrumento": "batería, percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Es la formación del grupo en esos años.",
   "corrientes": [
     "brasil"
   ],
   "comentario": [
-    "Sintetizadores y bajo funk en temas instrumentales luminosos. \"Jazz Carnival\" se volvió un éxito en las pistas de baile de Inglaterra, lejos de Brasil. Está entre los discos esenciales de Azimuth."
+    "Sintetizadores y bajo funk en temas instrumentales luminosos. \"Jazz Carnival\" se volvió un éxito en las pistas de baile de Inglaterra, lejos de Brasil. Está entre los discos esenciales de Azymuth."
   ],
   "ids": {
-    "musicbrainz": "bd0ad2df-0cb0-33e5-8619-fcee0dc0502a",
+    "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -62,69 +72,48 @@
   "respaldo": [],
   "temas": [
     {
-      "titulo": "You're Everything",
-      "duracion": 311
+      "titulo": "Jazz Carnival",
+      "duracion": 574
+    },
+    {
+      "titulo": "Partido Alto",
+      "duracion": 251
+    },
+    {
+      "titulo": "Avenida Das Mangueiras",
+      "duracion": 264
     },
     {
       "titulo": "Light As A Feather",
-      "duracion": 655
+      "duracion": 409
     },
     {
-      "titulo": "Captain Marvel",
-      "duracion": 292
+      "titulo": "Fly Over The Horizon (Voo Sobre O Horizonte)",
+      "duracion": 356
     },
     {
-      "titulo": "500 Miles High",
-      "duracion": 545
+      "titulo": "Amazonia",
+      "duracion": 47
     },
     {
-      "titulo": "Children's Song",
-      "duracion": 168
+      "titulo": "Young Embrace (Um Abraco Da Mocidade)",
+      "duracion": 203
     },
     {
-      "titulo": "Spain",
-      "duracion": 589
+      "titulo": "Dona Olimpia",
+      "duracion": 166
     },
     {
-      "titulo": "Matrix",
-      "duracion": 490
+      "titulo": "This Exists (Existe Isto)",
+      "duracion": 275
     },
     {
-      "titulo": "Light As A Feather - Alternative Take",
-      "duracion": 646
-    },
-    {
-      "titulo": "500 Miles High - Alternative Take",
-      "duracion": 632
-    },
-    {
-      "titulo": "Children's Song - Alternative Take",
-      "duracion": 238
-    },
-    {
-      "titulo": "Spain - Composite Alternative Take",
-      "duracion": 334
-    },
-    {
-      "titulo": "Spain - Alternative Take",
-      "duracion": 542
-    },
-    {
-      "titulo": "What Games Shall We Play Today?",
-      "duracion": 232
-    },
-    {
-      "titulo": "What Game Shall We Play Today? - Alternative Take 1",
-      "duracion": 246
-    },
-    {
-      "titulo": "What Game Shall We Play Today? - Alternative Take 2",
-      "duracion": 227
-    },
-    {
-      "titulo": "What Game Shall We Play Today? - Alternative Take 3",
-      "duracion": 229
+      "titulo": "Montreux",
+      "duracion": 220
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "Spotify",
+  "fuentes": [
+    "wp-azimuth-band"
+  ]
 }

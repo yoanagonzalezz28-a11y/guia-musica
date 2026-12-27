@@ -1,0 +1,180 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "cuba"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Estudios Panart, La Habana",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0vUB7fQUeD9SC83urgknEn",
+    "tituloEnSpotify": "Cuban Jam Sessions In Miniature \"Descargas\"",
+    "via": "api-spotify"
+  },
+  "id": "cuban-jam-sessions-in-miniature",
+  "titulo": "Cuban Jam Sessions in Miniature: Descargas",
+  "credito": "Cachao y su Ritmo Caliente",
+  "lideres": [
+    "cachao"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "1957"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": null
+  },
+  "sello": "Panart",
+  "musicos": [
+    {
+      "musico": "cachao",
+      "nombre": "Cachao",
+      "instrumento": "contrabajo y dirección; piano en un tema"
+    },
+    {
+      "musico": null,
+      "nombre": "Orestes López",
+      "instrumento": "piano",
+      "nota": "en cuatro temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Alejandro \"El Negro\" Vivar",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Generoso \"Tojo\" Jiménez",
+      "instrumento": "trombón",
+      "nota": "en dos temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Virgilio Lisama",
+      "instrumento": "saxo barítono",
+      "nota": "en un tema"
+    },
+    {
+      "musico": null,
+      "nombre": "Emilio Peñalver",
+      "instrumento": "saxo tenor",
+      "nota": "en un tema"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Egües",
+      "instrumento": "flauta",
+      "nota": "en un tema"
+    },
+    {
+      "musico": null,
+      "nombre": "Niño Rivera",
+      "instrumento": "tres",
+      "nota": "en un tema"
+    },
+    {
+      "musico": null,
+      "nombre": "Guillermo Barreto",
+      "instrumento": "timbales"
+    },
+    {
+      "musico": null,
+      "nombre": "Tata Güines",
+      "instrumento": "tumbadora; contrabajo en un tema"
+    },
+    {
+      "musico": null,
+      "nombre": "Rogelio \"Yeyo\" Iglesias",
+      "instrumento": "bongós"
+    },
+    {
+      "musico": null,
+      "nombre": "Gustavo Tamayo",
+      "instrumento": "güiro"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "latino"
+  ],
+  "comentario": [
+    "Doce improvisaciones de dos o tres minutos, montadas sobre un ritmo que no afloja, donde cada instrumento tiene su turno para lucirse. Cachao reunió en La Habana a músicos como Tata Güines, Guillermo Barreto y el Negro Vivar, y en lugar de jams largas eligió piezas cortas. Es el disco que fijó la descarga cubana como forma, y una base de todo el jazz latino que vino después."
+  ],
+  "ids": {
+    "musicbrainz": "21bb3417-8e0c-407f-a88f-bc7286b722f2",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Cuban_Jam_Sessions_in_Miniature"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Cuban Jam Sessions in Miniature\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición a20bb741-03da-49bc-ac76-e02e520c0cd7 (2004)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Trombon Criollo",
+      "duracion": 188
+    },
+    {
+      "titulo": "Controversia De Metales",
+      "duracion": 193
+    },
+    {
+      "titulo": "Estudio En Trompeta",
+      "duracion": 139
+    },
+    {
+      "titulo": "Guajeo De Saxos",
+      "duracion": 140
+    },
+    {
+      "titulo": "Oye Mi Tres Montuno",
+      "duracion": 161
+    },
+    {
+      "titulo": "Malanga Amarilla",
+      "duracion": 199
+    },
+    {
+      "titulo": "Cogele El Golpe",
+      "duracion": 161
+    },
+    {
+      "titulo": "Pamparana",
+      "duracion": 157
+    },
+    {
+      "titulo": "Descarga Cuban",
+      "duracion": 184
+    },
+    {
+      "titulo": "Goza Mi Trompeta",
+      "duracion": 177
+    },
+    {
+      "titulo": "A Gozar Timbero",
+      "duracion": 179
+    },
+    {
+      "titulo": "Sorpresa De Flauta",
+      "duracion": 171
+    }
+  ],
+  "temasFuente": "Spotify"
+}

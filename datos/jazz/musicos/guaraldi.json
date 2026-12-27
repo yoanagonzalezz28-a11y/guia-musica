@@ -1,0 +1,47 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "guaraldi",
+  "nombre": "Vince Guaraldi",
+  "nacimiento": {
+    "anio": 1928,
+    "lugar": "San Francisco"
+  },
+  "muerte": {
+    "anio": 1976
+  },
+  "instrumentos": [
+    "piano"
+  ],
+  "corrientes": [
+    "cool"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/7gXUrN8vgmVhKVCkw9pavV",
+  "resumen": "Pianista de San Francisco que tocó con Cal Tjader y tuvo un éxito con \"Cast Your Fate to the Wind\". Compuso la música de los especiales de Charlie Brown y Snoopy.",
+  "epocas": [
+    {
+      "titulo": "La música de Snoopy",
+      "desde": 1964,
+      "hasta": 1965,
+      "texto": "",
+      "discoClave": {
+        "disco": "a-charlie-brown-christmas",
+        "explicacion": "Jazz de trío para un especial de Navidad que se volvió un clásico."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-vince-guaraldi"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "a-charlie-brown-christmas"
+  ]
+}

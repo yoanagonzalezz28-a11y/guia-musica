@@ -1,0 +1,58 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "griffin",
+  "nombre": "Johnny Griffin",
+  "apodo": "The Little Giant",
+  "nacimiento": {
+    "anio": 1928,
+    "lugar": "Chicago"
+  },
+  "muerte": {
+    "anio": 2008
+  },
+  "instrumentos": [
+    "saxo tenor"
+  ],
+  "corrientes": [
+    "hard-bop"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/52cM6vrM4MJ8g4H7Ibo5fZ",
+  "resumen": "Saxofonista de Chicago, bajito y arrollador, famoso por su velocidad. Tocó con Art Blakey y Thelonious Monk, formó dupla con Eddie \"Lockjaw\" Davis y en los 60 se instaló en Europa.",
+  "epocas": [
+    {
+      "titulo": "Hard bop",
+      "desde": 1957,
+      "hasta": 1961,
+      "texto": "",
+      "discoClave": {
+        "disco": "a-blowin-session",
+        "explicacion": "Tres tenores mano a mano: Griffin, Coltrane y Mobley."
+      },
+      "discos": [
+        "blues-for-dracula",
+        "jazz-sahara",
+        "misterioso",
+        "east-meets-west",
+        "tough-tenors"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-johnny-griffin"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "a-blowin-session",
+    "blues-for-dracula",
+    "jazz-sahara",
+    "misterioso",
+    "east-meets-west"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "RLP 12-291",
+  "lugar": "Reeves, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2zSAVheEFBPMuUozd6C9gt",
+    "tituloEnSpotify": "Everybody Digs Bill Evans",
+    "via": "api-spotify"
+  },
+  "id": "everybody-digs-bill-evans",
+  "titulo": "Everybody Digs Bill Evans",
+  "credito": "Bill Evans",
+  "lideres": [
+    "evans"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "15 de diciembre de 1958"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": "Marzo de 1959"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "evans",
+      "nombre": "Bill Evans",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Jones",
+      "instrumento": "contrabajo",
+      "nota": "no toca en los solos de piano"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería",
+      "nota": "no toca en los solos de piano"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Alterna temas de trío con mucho swing y momentos a solas en los que el tiempo parece detenerse. El centro es \"Peace Piece\", una improvisación sobre dos acordes que se repiten, cercana a lo que Evans haría meses después en *Kind of Blue*. Con este disco aparece el pianista introspectivo que tantos iban a imitar."
+  ],
+  "ids": {
+    "musicbrainz": "32830984-751a-4308-91dc-94771f882ab7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Everybody_Digs_Bill_Evans"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Everybody Digs Bill Evans\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 15843598-07ba-4551-a9d4-7cdb18cc203c (1959)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Minority",
+      "duracion": 324
+    },
+    {
+      "titulo": "Young And Foolish",
+      "duracion": 355
+    },
+    {
+      "titulo": "Lucky To Be Me",
+      "duracion": 221
+    },
+    {
+      "titulo": "Night And Day",
+      "duracion": 456
+    },
+    {
+      "titulo": "Tenderly",
+      "duracion": 214
+    },
+    {
+      "titulo": "Peace Piece",
+      "duracion": 404
+    },
+    {
+      "titulo": "What Is There To Say?",
+      "duracion": 295
+    },
+    {
+      "titulo": "Oleo",
+      "duracion": 249
+    },
+    {
+      "titulo": "Epilogue",
+      "duracion": 42
+    },
+    {
+      "titulo": "Some Other Time",
+      "duracion": 370
+    }
+  ],
+  "temasFuente": "Spotify"
+}

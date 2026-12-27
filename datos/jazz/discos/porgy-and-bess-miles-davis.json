@@ -1,0 +1,240 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "CL 1274",
+  "lugar": "Estudio de la calle 30 de Columbia, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5TZUz4IkdUZY8i1cnbaAHz",
+    "tituloEnSpotify": "Porgy And Bess",
+    "via": "api-spotify"
+  },
+  "id": "porgy-and-bess-miles-davis",
+  "titulo": "Porgy and Bess",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "22 y 29 de julio, 4 y 18 de agosto de 1958"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": "9 de marzo de 1959"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": "gilevans",
+      "nombre": "Gil Evans",
+      "instrumento": "arreglos, dirección"
+    },
+    {
+      "musico": null,
+      "nombre": "Ernie Royal",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Bernie Glow",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Johnny Coles",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Mucci",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Dick Hixson",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Rehak",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Cleveland",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Bennett",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Ruff",
+      "instrumento": "corno"
+    },
+    {
+      "musico": null,
+      "nombre": "Julius Watkins",
+      "instrumento": "corno"
+    },
+    {
+      "musico": null,
+      "nombre": "Gunther Schuller",
+      "instrumento": "corno"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Barber",
+      "instrumento": "tuba"
+    },
+    {
+      "musico": null,
+      "nombre": "Jerome Richardson",
+      "instrumento": "flauta, clarinete",
+      "nota": "en algunos temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Phil Bodner",
+      "instrumento": "flauta, clarinete",
+      "nota": "en algunos temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Romeo Penque",
+      "instrumento": "flauta, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Danny Bank",
+      "instrumento": "flauta, clarinete bajo"
+    },
+    {
+      "musico": "adderley",
+      "nombre": "Cannonball Adderley",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería",
+      "nota": "en la mayoría de los temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Cobb",
+      "instrumento": "batería",
+      "nota": "en algunos temas"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "La ópera de Gershwin sin cantantes: la trompeta de Miles hace de voz y la orquesta de Gil Evans pinta el fondo con cornos, flautas y tuba. \"Summertime\" y \"Prayer\" están entre sus momentos más intensos. Es el disco del medio entre *Miles Ahead* y *Sketches of Spain*, y para muchos el mejor de los tres."
+  ],
+  "ids": {
+    "musicbrainz": "f5f476ad-daf1-40ba-9866-1ef4cc0b622e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Porgy_and_Bess_(Miles_Davis_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Porgy and Bess (Miles Davis album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 96a06241-be1f-4ec4-8199-f915f3c365b5 (1959)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Buzzard Song",
+      "duracion": 247
+    },
+    {
+      "titulo": "Bess, You Is My Woman Now",
+      "duracion": 310
+    },
+    {
+      "titulo": "Gone",
+      "duracion": 217
+    },
+    {
+      "titulo": "Gone, Gone, Gone",
+      "duracion": 123
+    },
+    {
+      "titulo": "Summertime",
+      "duracion": 197
+    },
+    {
+      "titulo": "Oh Bess, Oh Where's my Bess",
+      "duracion": 268
+    },
+    {
+      "titulo": "Prayer (Oh Doctor Jesus)",
+      "duracion": 279
+    },
+    {
+      "titulo": "Fishermen, Strawberry and Devil Crab",
+      "duracion": 246
+    },
+    {
+      "titulo": "My Man's Gone Now",
+      "duracion": 374
+    },
+    {
+      "titulo": "It Ain't Necessarily So",
+      "duracion": 263
+    },
+    {
+      "titulo": "Here Come De Honey Man",
+      "duracion": 78
+    },
+    {
+      "titulo": "I Wants to Stay Here (aka I Loves You Porgy)",
+      "duracion": 219
+    },
+    {
+      "titulo": "There's a Boat That's Leaving Soon for New York",
+      "duracion": 203
+    },
+    {
+      "titulo": "I Loves You, Porgy (From \"Porgy & Bess\")",
+      "duracion": 254
+    },
+    {
+      "titulo": "Gone - take 4",
+      "duracion": 220
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,124 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 4085",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1WW55eOxlZCvPWJDYmhZXD",
+    "tituloEnSpotify": "Ready For Freddie (Rudy Van Gelder Remaster Edition)",
+    "via": "api-spotify"
+  },
+  "id": "ready-for-freddie",
+  "titulo": "Ready for Freddie",
+  "credito": "Freddie Hubbard",
+  "lideres": [
+    "hubbard"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "21 de agosto de 1961"
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": "Abril de 1962"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Bernard McKinney",
+      "instrumento": "bombardino"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Davis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Hubbard toca con una seguridad que asusta, sobre una base que ya anuncia el cuarteto de Coltrane: McCoy Tyner y Elvin Jones. Un bombardino le da al trío de vientos un color raro y oscuro. Con \"Birdlike\" y \"Crisis\", dos temas propios, es de sus mejores discos en Blue Note."
+  ],
+  "ids": {
+    "musicbrainz": "0131b475-3788-328d-95cf-41759481fcb9",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Ready_for_Freddie"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Ready for Freddie\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición f6e8e4d7-5043-4feb-b784-39c73e580abd (1962)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Arietis - Remastered 2003/Rudy Van Gelder Edition",
+      "duracion": 402
+    },
+    {
+      "titulo": "Weaver Of Dreams - Remastered 2003/Rudy Van Gelder Edition",
+      "duracion": 396
+    },
+    {
+      "titulo": "Marie Antoinette - Remastered 2003/Rudy Van Gelder Edition",
+      "duracion": 399
+    },
+    {
+      "titulo": "Birdlike - Remastered 2004/Rudy Van Gelder Edition",
+      "duracion": 615
+    },
+    {
+      "titulo": "Crisis - Remastered",
+      "duracion": 694
+    },
+    {
+      "titulo": "Arietis - Alternate Take/Remastered",
+      "duracion": 351
+    },
+    {
+      "titulo": "Marie Antoinette - Alternate Take / Remastered 2004/Rudy Van Gelder Edition",
+      "duracion": 374
+    }
+  ],
+  "temasFuente": "Spotify"
+}

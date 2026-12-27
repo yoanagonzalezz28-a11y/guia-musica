@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "RLP 12-235",
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3NdDvZ47hsduOiAS8rXPM3",
+    "tituloEnSpotify": "Thelonious Himself (Remastered 2025)",
+    "via": "api-spotify"
+  },
+  "id": "thelonious-himself",
+  "titulo": "Thelonious Himself",
+  "credito": "Thelonious Monk",
+  "lideres": [
+    "monk"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "5 y 16 de abril de 1957"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": null
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor",
+      "nota": "solo en \"Monk's Mood\""
+    },
+    {
+      "musico": null,
+      "nombre": "Wilbur Ware",
+      "instrumento": "contrabajo",
+      "nota": "solo en \"Monk's Mood\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Monk a solas con el piano: silencios largos, acordes que parecen equivocados y no lo son, y baladas tocadas como si las fuera descubriendo. Recién en el último tema, \"Monk's Mood\", aparecen John Coltrane y Wilbur Ware. Es la mejor manera de entender su toque sin nada alrededor."
+  ],
+  "ids": {
+    "musicbrainz": "07dfbfba-dc70-4e4b-9791-9eaf61a0aaba",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Thelonious_Himself"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Thelonious Himself\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 60e3ae01-7304-4528-9d30-c03cb1fb5de8 (1957)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "April In Paris - Remastered 2025",
+      "duracion": 234
+    },
+    {
+      "titulo": "(I Don’t Stand) A Ghost Of A Chance - Remastered 2025",
+      "duracion": 264
+    },
+    {
+      "titulo": "Functional - Remastered 2025",
+      "duracion": 562
+    },
+    {
+      "titulo": "I’m Getting Sentimental Over You - Remastered 2025",
+      "duracion": 246
+    },
+    {
+      "titulo": "I Should Care - Remastered 2025",
+      "duracion": 195
+    },
+    {
+      "titulo": "Round Midnight - Remastered 2025",
+      "duracion": 404
+    },
+    {
+      "titulo": "All Alone - Remastered 2025",
+      "duracion": 293
+    },
+    {
+      "titulo": "Monk’s Mood - Remastered 2025",
+      "duracion": 469
+    }
+  ],
+  "temasFuente": "Spotify"
+}

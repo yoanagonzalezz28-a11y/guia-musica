@@ -1,0 +1,124 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1960; acá se usa 1961."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0oGkNKWrFghBenF0j16VVW",
+    "tituloEnSpotify": "A Night In Tunisia (Remaster)",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "a-night-in-tunisia-blakey",
+  "titulo": "A Night in Tunisia",
+  "credito": "Art Blakey & the Jazz Messengers",
+  "lideres": [
+    "blakey"
+  ],
+  "grabacion": {
+    "desde": 1960,
+    "hasta": 1960,
+    "detalle": "7 y 14 de agosto de 1960"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "Mayo de 1961"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "morgan",
+      "nombre": "Lee Morgan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "timmons",
+      "nombre": "Bobby Timmons",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jymie Merritt",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El tema del título es una tormenta de percusión de once minutos, con todo el grupo sumándose al ritmo. El resto lo escribieron los propios músicos: \"So Tired\" es de Timmons y \"Yama\" y \"Kozo's Waltz\", de Morgan. Es el Blakey más explosivo en estudio, con una de sus formaciones clásicas."
+  ],
+  "ids": {
+    "musicbrainz": "86ee6a37-c44d-372d-b9d0-a03e07e2db06",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "A_Night_in_Tunisia_(1961_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"A Night in Tunisia (1961 album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 2f6d1888-a9c7-3891-aeec-b0bf78eee086 (1960)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "A Night In Tunisia - Remastered 2005",
+      "duracion": 676
+    },
+    {
+      "titulo": "Sincerely Diana",
+      "duracion": 411
+    },
+    {
+      "titulo": "So Tired - Remastered 2005",
+      "duracion": 399
+    },
+    {
+      "titulo": "Yama - Remastered 2004",
+      "duracion": 385
+    },
+    {
+      "titulo": "Kozo's Waltz",
+      "duracion": 409
+    },
+    {
+      "titulo": "When Your Lover Has Gone",
+      "duracion": 405
+    },
+    {
+      "titulo": "Sincerely Diana - Alternate Take",
+      "duracion": 418
+    }
+  ],
+  "temasFuente": "Spotify"
+}

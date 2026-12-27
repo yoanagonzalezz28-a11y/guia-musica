@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Bell Sound, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5GAlJcapheEZDKdlCUGOFq",
+    "tituloEnSpotify": "Haunted Heart: The Legendary Riverside Studio Recordings (Remastered 2025)",
+    "via": "api-spotify",
+    "dentroDe": true
+  },
+  "id": "explorations",
+  "titulo": "Explorations",
+  "credito": "Bill Evans Trio",
+  "lideres": [
+    "evans"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "2 de febrero de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "Marzo de 1961"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "evans",
+      "nombre": "Bill Evans",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Scott LaFaro",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "motian",
+      "nombre": "Paul Motian",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Más íntimo y concentrado que el anterior, con baladas que avanzan sin apuro y un contrabajo que canta. Incluye \"Nardis\", un tema que Evans siguió tocando toda la vida, y \"Haunted Heart\". Es el segundo y último disco de estudio con LaFaro, grabado meses antes de las noches del Village Vanguard."
+  ],
+  "ids": {
+    "musicbrainz": "f1405811-162d-3c75-b3ca-c9992cf1b39b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Explorations_(Bill_Evans_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Explorations (Bill Evans album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 03a16344-efb3-48f8-baa6-2ec53cb53782 (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Israel - Remastered Stereo 2025",
+      "duracion": 372
+    },
+    {
+      "titulo": "Haunted Heart - Remastered Stereo 2025",
+      "duracion": 208
+    },
+    {
+      "titulo": "Beautiful Love - Remastered Stereo 2025",
+      "duracion": 307
+    },
+    {
+      "titulo": "Elsa - Remastered Stereo 2025",
+      "duracion": 312
+    },
+    {
+      "titulo": "Nardis - Remastered Stereo 2025",
+      "duracion": 351
+    },
+    {
+      "titulo": "How Deep Is The Ocean? - Remastered Stereo 2025",
+      "duracion": 214
+    },
+    {
+      "titulo": "I Wish I Knew - Remastered Stereo 2025",
+      "duracion": 281
+    },
+    {
+      "titulo": "Sweet And Lovely - Remastered Stereo 2025",
+      "duracion": 357
+    }
+  ],
+  "temasFuente": "Spotify"
+}

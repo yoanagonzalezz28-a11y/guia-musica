@@ -1,0 +1,91 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1960; acá se usa 1959."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "RLP 12-311",
+  "lugar": "Jazz Workshop, San Francisco",
+  "spotify": {
+    "estado": "busqueda",
+    "consulta": "The Cannonball Adderley Quintet in San Francisco Cannonball Adderley Quintet"
+  },
+  "id": "the-cannonball-adderley-quintet-in-san-francisco",
+  "titulo": "The Cannonball Adderley Quintet in San Francisco",
+  "credito": "Cannonball Adderley Quintet",
+  "lideres": [
+    "adderley"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "18 y 20 de octubre de 1959"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": null
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "adderley",
+      "nombre": "Cannonball Adderley",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Nat Adderley",
+      "instrumento": "corneta"
+    },
+    {
+      "musico": "timmons",
+      "nombre": "Bobby Timmons",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Jones",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Hayes",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Jazz de club con el público prendido, mucho blues y aire de iglesia. \"This Here\", de Bobby Timmons, fue el gancho, y Cannonball presenta los temas con la gracia de un buen conversador. Suele señalarse como uno de los discos que pusieron en marcha el soul jazz."
+  ],
+  "ids": {
+    "musicbrainz": "47cd7769-8275-313b-b6d7-238574a41274",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Cannonball_Adderley_Quintet_in_San_Francisco"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Cannonball Adderley Quintet in San Francisco\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición cb4fef8e-c194-4b5d-aa1e-1ba444e68a77 (1960)."
+    }
+  ]
+}

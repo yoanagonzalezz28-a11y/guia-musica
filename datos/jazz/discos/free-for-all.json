@@ -1,0 +1,117 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1964; acá se usa 1965."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84170",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1iYuqmkhvfNCTpo94ZjVuY",
+    "tituloEnSpotify": "Free For All (Remastered / Rudy Van Gelder Edition)",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "free-for-all",
+  "titulo": "Free for All",
+  "credito": "Art Blakey & the Jazz Messengers",
+  "lideres": [
+    "blakey"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "10 de febrero de 1964"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": "Julio de 1965"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "curtis-fuller",
+      "nombre": "Curtis Fuller",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "walton",
+      "nombre": "Cedar Walton",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Cuatro temas al borde del desborde, con tres vientos a pleno y Blakey tocando como si se terminara el mundo. \"Free for All\" y \"Hammer Head\" son de Wayne Shorter, y \"The Core\", de Freddie Hubbard. Es el sexteto más potente de los Messengers en su punto más alto de energía."
+  ],
+  "ids": {
+    "musicbrainz": "605de14e-dcca-3328-b16d-64cc62cecfe0",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Free_for_All_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Free for All (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 54bddea7-4ecc-4cad-a2e8-215c66edb010 (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Free For All - 2004 Remaster/Rudy Van Gelder Edition",
+      "duracion": 669
+    },
+    {
+      "titulo": "Hammer Head - Rudy Van Gelder Edition / 2004 Remaster",
+      "duracion": 471
+    },
+    {
+      "titulo": "The Core",
+      "duracion": 565
+    },
+    {
+      "titulo": "Pensativa - Rudy Van Gelder Edition / 2004 Remaster",
+      "duracion": 503
+    }
+  ],
+  "temasFuente": "Spotify"
+}

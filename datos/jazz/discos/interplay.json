@@ -1,0 +1,124 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1962; acá se usa 1963."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "RLP 445",
+  "lugar": "Sound Makers, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6xk63n2xaTRNOvY3xuUeTz",
+    "tituloEnSpotify": "Interplay",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "interplay",
+  "titulo": "Interplay",
+  "credito": "Bill Evans",
+  "lideres": [
+    "evans"
+  ],
+  "grabacion": {
+    "desde": 1962,
+    "hasta": 1962,
+    "detalle": "16 y 17 de julio de 1962"
+  },
+  "edicion": {
+    "anio": 1963,
+    "detalle": "Junio de 1963"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "evans",
+      "nombre": "Bill Evans",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "jim-hall",
+      "nombre": "Jim Hall",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Percy Heath",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Evans en plan extrovertido: quinteto con trompeta y guitarra, canciones casi todas de los años 30 y un swing bien marcado. Freddie Hubbard toca contenido y Jim Hall se mueve con la misma delicadeza que en los dúos con el pianista. Muestra que Evans también sabía empujar un grupo de hard bop."
+  ],
+  "ids": {
+    "musicbrainz": "49bd78ff-7920-3819-80be-d42cf606eb85",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Interplay_(Bill_Evans_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Interplay (Bill Evans album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 149567db-e0f4-4197-a83e-301ca3c12544 (1987)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "When You Wish Upon a Star",
+      "duracion": 345
+    },
+    {
+      "titulo": "You and the Night and the Music",
+      "duracion": 425
+    },
+    {
+      "titulo": "Wrap Your Troubles in Dreams",
+      "duracion": 385
+    },
+    {
+      "titulo": "You Go to My Head",
+      "duracion": 306
+    },
+    {
+      "titulo": "Interplay",
+      "duracion": 494
+    },
+    {
+      "titulo": "I'll Never Smile Again",
+      "duracion": 398
+    },
+    {
+      "titulo": "I'll Never Smile Again (Alternate Version)",
+      "duracion": 393
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,133 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "PRLP 7188",
+  "lugar": "Van Gelder, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/63vpVRMhMQQZj4c7SRfP4y",
+    "tituloEnSpotify": "Lush Life",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "lush-life",
+  "titulo": "Lush Life",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1958,
+    "detalle": "31 de mayo y 16 de agosto de 1957, 10 de enero de 1958"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": null
+  },
+  "sello": "Prestige",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Earl May",
+      "instrumento": "contrabajo",
+      "nota": "temas 1 a 3"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Taylor",
+      "instrumento": "batería",
+      "nota": "temas 1 a 3"
+    },
+    {
+      "musico": "byrd",
+      "nombre": "Donald Byrd",
+      "instrumento": "trompeta",
+      "nota": "tema 4"
+    },
+    {
+      "musico": "garland",
+      "nombre": "Red Garland",
+      "instrumento": "piano",
+      "nota": "temas 4 y 5"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo",
+      "nota": "temas 4 y 5"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Hayes",
+      "instrumento": "batería",
+      "nota": "tema 4"
+    },
+    {
+      "musico": null,
+      "nombre": "Albert Heath",
+      "instrumento": "batería",
+      "nota": "tema 5"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "La primera cara es solo saxo, contrabajo y batería, sin piano, y deja oír a Coltrane buscando su camino con mucho espacio. La versión de \"Lush Life\", de catorce minutos, tiene a Donald Byrd en trompeta y a Red Garland en piano. El sello lo armó años después con sesiones guardadas, pero funciona como retrato de su crecimiento."
+  ],
+  "ids": {
+    "musicbrainz": "711ef782-d201-345e-916c-1d1b15f06e24",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Lush_Life_(John_Coltrane_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Lush Life (John Coltrane album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición febbc1b7-bf5f-4845-a159-21068a2bd99b (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Like Someone In Love",
+      "duracion": 298
+    },
+    {
+      "titulo": "I Love You - Rudy Van Gelder Remaster",
+      "duracion": 331
+    },
+    {
+      "titulo": "Trane's Slo Blues",
+      "duracion": 363
+    },
+    {
+      "titulo": "Lush Life - Rudy Van Gelder Remaster 1958",
+      "duracion": 838
+    },
+    {
+      "titulo": "I Hear A Rhapsody",
+      "duracion": 362
+    }
+  ],
+  "temasFuente": "Spotify"
+}

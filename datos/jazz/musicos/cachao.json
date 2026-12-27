@@ -1,0 +1,50 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "cachao",
+  "nombre": "Cachao",
+  "apodo": "Israel López",
+  "nacimiento": {
+    "anio": 1918,
+    "lugar": "La Habana"
+  },
+  "muerte": {
+    "anio": 2008
+  },
+  "instrumentos": [
+    "contrabajo",
+    "piano",
+    "composición"
+  ],
+  "corrientes": [
+    "latino"
+  ],
+  "regiones": [
+    "cuba"
+  ],
+  "spotify": "https://open.spotify.com/artist/1Qa5p9ajnRIvq7bfsdtzqQ",
+  "resumen": "Contrabajista y compositor cubano. Con su hermano Orestes creó el danzón-mambo en la orquesta de Arcaño, y en los 50 dio forma a la descarga, la jam session cubana.",
+  "epocas": [
+    {
+      "titulo": "Las descargas",
+      "desde": 1957,
+      "hasta": 1957,
+      "texto": "",
+      "discoClave": {
+        "disco": "cuban-jam-sessions-in-miniature",
+        "explicacion": "Improvisaciones breves con los mejores músicos de La Habana."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-cachao"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "cuban-jam-sessions-in-miniature"
+  ]
+}

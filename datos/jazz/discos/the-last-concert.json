@@ -11,12 +11,12 @@
   "compilacion": false,
   "tipo": "vivo",
   "catalogo": null,
-  "lugar": null,
+  "lugar": "Avery Fisher Hall, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7f56FsWhFwXchIQgxGYZNz",
-    "tituloEnSpotify": "The Last Concert (with WDR Big Band)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4SQ03iwnOPvzgClDLWS5oZ",
+    "tituloEnSpotify": "The Complete Last Concert",
+    "via": "api-spotify"
   },
   "id": "the-last-concert",
   "titulo": "The Last Concert",
@@ -27,21 +27,41 @@
   "grabacion": {
     "desde": 1974,
     "hasta": 1974,
-    "detalle": null
+    "detalle": "25 de noviembre de 1974"
   },
   "edicion": {
-    "anio": 1974,
-    "detalle": null
+    "anio": 1975,
+    "detalle": "LP doble de 1975; el concierto completo salió en 1988"
   },
   "sello": "Atlantic",
   "musicos": [
     {
       "musico": "mjq",
       "nombre": "Modern Jazz Quartet",
-      "instrumento": "piano, vibráfono, contrabajo, batería"
+      "instrumento": "grupo"
+    },
+    {
+      "musico": null,
+      "nombre": "John Lewis",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "milt-jackson",
+      "nombre": "Milt Jackson",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Percy Heath",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Connie Kay",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "El link lleva al concierto completo, que incluye el disco original.",
   "corrientes": [
     "cool"
   ],
@@ -52,41 +72,103 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "The_Complete_Last_Concert"
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Complete Last Concert\"."
+    }
+  ],
   "temas": [
     {
-      "titulo": "Sidewinder",
-      "duracion": 507
+      "titulo": "Softly as in a Morning Sunrise - Live at Lincoln Center",
+      "duracion": 386
     },
     {
-      "titulo": "Moanin'",
-      "duracion": 470
+      "titulo": "The Cylinder - Live at Lincoln Center",
+      "duracion": 330
     },
     {
-      "titulo": "Wade in the Water",
-      "duracion": 366
+      "titulo": "Summertime - Live at Lincoln Center",
+      "duracion": 358
     },
     {
-      "titulo": "Freedom Jazz Dance",
-      "duracion": 316
+      "titulo": "Really True Blues - Live at Lincoln Center",
+      "duracion": 329
     },
     {
-      "titulo": "Work Song",
-      "duracion": 370
+      "titulo": "What's New? - Live at Lincoln Center",
+      "duracion": 434
     },
     {
-      "titulo": "When a Man Loves a Woman",
-      "duracion": 350
+      "titulo": "Blues in a Minor - Live at Lincoln Center",
+      "duracion": 469
     },
     {
-      "titulo": "Gimme Some Lovin",
-      "duracion": 670
+      "titulo": "Confirmation - Live at Lincoln Center",
+      "duracion": 295
     },
     {
-      "titulo": "You Stole My Heart",
-      "duracion": 846
+      "titulo": "'Round Midnight - Live at Lincoln Center",
+      "duracion": 456
+    },
+    {
+      "titulo": "Night in Tunisia - Live at Lincoln Center",
+      "duracion": 322
+    },
+    {
+      "titulo": "Tears from the Children - Live at Lincoln Center",
+      "duracion": 303
+    },
+    {
+      "titulo": "Blues in H (B) - Live at Lincoln Center",
+      "duracion": 330
+    },
+    {
+      "titulo": "England's Carol - Live at Lincoln Center",
+      "duracion": 342
+    },
+    {
+      "titulo": "The Golden Striker - Live at Lincoln Center",
+      "duracion": 328
+    },
+    {
+      "titulo": "One Never Knows - Live at Lincoln Center",
+      "duracion": 445
+    },
+    {
+      "titulo": "Trav'lin' - Live at Lincoln Center",
+      "duracion": 340
+    },
+    {
+      "titulo": "Skating in Central Park - Live at Lincoln Center",
+      "duracion": 386
+    },
+    {
+      "titulo": "The Legendary Profile",
+      "duracion": 272
+    },
+    {
+      "titulo": "Concierto De Aranjuez",
+      "duracion": 652
+    },
+    {
+      "titulo": "The Jasmine Tree - Live at Lincoln Center",
+      "duracion": 248
+    },
+    {
+      "titulo": "In Memoriam - Live at Lincoln Center",
+      "duracion": 1009
+    },
+    {
+      "titulo": "Django - Live at Lincoln Center",
+      "duracion": 363
+    },
+    {
+      "titulo": "Bags' Groove - Live at Lincoln Center",
+      "duracion": 400
     }
   ],
   "temasFuente": "Spotify"

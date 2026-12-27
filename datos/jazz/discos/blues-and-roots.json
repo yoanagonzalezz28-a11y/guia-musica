@@ -1,0 +1,158 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Atlantic, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7EOQggjtK8JCqeRz9IG33e",
+    "tituloEnSpotify": "Blues & Roots",
+    "via": "api-spotify"
+  },
+  "id": "blues-and-roots",
+  "titulo": "Blues & Roots",
+  "credito": "Charles Mingus",
+  "lideres": [
+    "mingus"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "4 de febrero de 1959"
+  },
+  "edicion": {
+    "anio": 1960,
+    "detalle": "Marzo de 1960"
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "mingus",
+      "nombre": "Charles Mingus",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "John Handy",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "mclean",
+      "nombre": "Jackie McLean",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "ervin",
+      "nombre": "Booker Ervin",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Pepper Adams",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Knepper",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Dennis",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Horace Parlan",
+      "instrumento": "piano",
+      "nota": "salvo en \"E's Flat Ah's Flat Too\""
+    },
+    {
+      "musico": null,
+      "nombre": "Mal Waldron",
+      "instrumento": "piano",
+      "nota": "solo en \"E's Flat Ah's Flat Too\""
+    },
+    {
+      "musico": null,
+      "nombre": "Dannie Richmond",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Una banda de nueve que suena como una misa evangélica: gritos, riffs que se enciman y un contrabajo que manda. Mingus dedicó el disco entero al blues, con \"Moanin'\" y \"Wednesday Night Prayer Meeting\". Es su lado más terrenal y contagioso, ideal para empezar por él."
+  ],
+  "ids": {
+    "musicbrainz": "58a66044-fe3b-3b04-98b0-b955c24a2f62",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Blues_%26_Roots"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Blues & Roots\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7494fd2d-0f4c-4012-bd8d-f44dde2ad3e7 (1960)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Wednesday Night Prayer Meeting",
+      "duracion": 342
+    },
+    {
+      "titulo": "Cryin' Blues",
+      "duracion": 303
+    },
+    {
+      "titulo": "Moanin'",
+      "duracion": 483
+    },
+    {
+      "titulo": "Tensions",
+      "duracion": 392
+    },
+    {
+      "titulo": "My Jelly Roll Soul",
+      "duracion": 408
+    },
+    {
+      "titulo": "E's Flat Ah's Flat Too",
+      "duracion": 402
+    },
+    {
+      "titulo": "Wednesday Night Prayer Meeting - Alternative Take",
+      "duracion": 339
+    },
+    {
+      "titulo": "Tensions - Alternative; Version",
+      "duracion": 320
+    },
+    {
+      "titulo": "My Jelly Roll Soul - Alternative; Version",
+      "duracion": 687
+    },
+    {
+      "titulo": "E's Flat Ah's Flat Too - Alternative; Take",
+      "duracion": 414
+    }
+  ],
+  "temasFuente": "Spotify"
+}

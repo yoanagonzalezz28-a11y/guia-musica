@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "brasil"
@@ -20,8 +19,9 @@
   },
   "id": "elis-and-tom",
   "titulo": "Elis & Tom",
-  "credito": "Antônio Carlos Jobim",
+  "credito": "Elis Regina y Antônio Carlos Jobim",
   "lideres": [
+    "elis",
     "jobim"
   ],
   "grabacion": {
@@ -43,67 +43,67 @@
     {
       "musico": "jobim",
       "nombre": "Antônio Carlos Jobim",
-      "instrumento": "voz, piano, arrangement, guitarra",
-      "nota": "temas 1, 6, 12, 14, 4, 6–8, 11–14"
+      "instrumento": "piano, guitarra, voz",
+      "nota": "en ocho temas"
     },
     {
       "musico": null,
       "nombre": "César Camargo Mariano",
-      "instrumento": "piano, piano eléctrico, arreglos",
-      "nota": "temas 1, 2, 5, 3, 9, 11, 13, except 4"
+      "instrumento": "piano, piano eléctrico, arreglos"
     },
     {
       "musico": null,
       "nombre": "Hélio Delmiro",
-      "instrumento": "guitarra, guitarra eléctrica",
-      "nota": "temas 1, 3, 9, 2, 5, 11"
+      "instrumento": "guitarra"
     },
     {
       "musico": null,
       "nombre": "Oscar Castro-Neves",
-      "instrumento": "guitarra",
-      "nota": "temas 1–3, 5, 9, 13"
+      "instrumento": "guitarra"
     },
     {
       "musico": null,
       "nombre": "Luizão Maia",
-      "instrumento": "bajo",
-      "nota": "temas 1–3, 5, 9, 11, 13"
+      "instrumento": "bajo"
     },
     {
       "musico": null,
-      "nombre": "Paulo Braga",
-      "instrumento": "batería",
-      "nota": "temas 1–3, 5, 9, 11, 13"
-    },
-    {
-      "musico": null,
-      "nombre": "Bill Hitchcock",
-      "instrumento": "dirección of string section",
-      "nota": "temas 1, 6, 8, 10, 12"
-    },
-    {
-      "musico": null,
-      "nombre": "Hubert Laws and Jerome Richardson",
-      "instrumento": "flauta",
-      "nota": "temas 1, 5, 6, 13; uncredited"
+      "nombre": "Paulinho Braga",
+      "instrumento": "batería"
     },
     {
       "musico": null,
       "nombre": "Chico Batera",
       "instrumento": "percusión",
-      "nota": "temas 11"
+      "nota": "tema 11"
+    },
+    {
+      "musico": null,
+      "nombre": "Hubert Laws",
+      "instrumento": "flauta",
+      "nota": "sin acreditar"
+    },
+    {
+      "musico": null,
+      "nombre": "Jerome Richardson",
+      "instrumento": "flauta",
+      "nota": "sin acreditar"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Hitchcock",
+      "instrumento": "dirección de las cuerdas"
     }
   ],
-  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "personalNota": "Personal según los créditos de MusicBrainz y la página del disco en Wikipedia.",
   "corrientes": [
     "brasil"
   ],
   "comentario": [
-    "Con Elis Regina: la versión de \"Águas de Março\" que todos conocen. Elis canta y Jobim toca el piano y canta, con arreglos de César Camargo Mariano. Está entre los discos esenciales de Antônio Carlos Jobim."
+    "La voz clara de Elis y el piano de Jobim, en un repertorio de canciones de él: suena íntimo, juguetón y muy preciso. Lo grabaron en Los Ángeles, con arreglos de César Camargo Mariano. Acá está la versión de \"Águas de Março\" que todos conocen, un ida y vuelta entre los dos."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "f9520003-6075-310e-b650-bbaa8aaeab4d",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Elis_&_Tom"
@@ -113,6 +113,11 @@
       "fuente": "wp-personal",
       "acceso": "completa",
       "aporta": "Personal de la página \"Elis & Tom\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 9745771d-537b-423a-b294-4172b96cb15e (1974)."
     }
   ]
 }

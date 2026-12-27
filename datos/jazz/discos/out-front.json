@@ -1,0 +1,131 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2ZgkswAuDNA4VEj6HgV5jl",
+    "tituloEnSpotify": "Out Front",
+    "via": "api-spotify"
+  },
+  "id": "out-front",
+  "titulo": "Out Front",
+  "credito": "Booker Little",
+  "lideres": [
+    "booker-little"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "17 de marzo y 4 de abril de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "Octubre de 1961"
+  },
+  "sello": "Candid",
+  "musicos": [
+    {
+      "musico": "booker-little",
+      "nombre": "Booker Little",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Julian Priester",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "dolphy",
+      "nombre": "Eric Dolphy",
+      "instrumento": "saxo alto, clarinete bajo, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Don Friedman",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Davis",
+      "instrumento": "contrabajo",
+      "nota": "temas 1, 3 y 7"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo",
+      "nota": "temas 2, 4, 5 y 6"
+    },
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería, timbales de orquesta, vibráfono"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Melodías tristes y armonías ásperas: hard bop que ya está mirando para otro lado. Little escribió piezas que cambian de compás y de clima, y las toca con Eric Dolphy y Max Roach. Murió en octubre de ese mismo año, a los 23, y este disco deja ver al compositor que se perdió."
+  ],
+  "ids": {
+    "musicbrainz": "3792550a-3484-36b0-9cf2-16c0b134b975",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Out_Front_(Booker_Little_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Out Front (Booker Little album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 2267e593-8439-4902-9201-fa587f6855ca (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "We Speak",
+      "duracion": 406
+    },
+    {
+      "titulo": "Strength and Sanity",
+      "duracion": 377
+    },
+    {
+      "titulo": "Quiet Please",
+      "duracion": 491
+    },
+    {
+      "titulo": "Moods in Free Time",
+      "duracion": 344
+    },
+    {
+      "titulo": "Man of Words",
+      "duracion": 291
+    },
+    {
+      "titulo": "Hazy Blues",
+      "duracion": 402
+    },
+    {
+      "titulo": "A New Day",
+      "duracion": 331
+    }
+  ],
+  "temasFuente": "Spotify"
+}

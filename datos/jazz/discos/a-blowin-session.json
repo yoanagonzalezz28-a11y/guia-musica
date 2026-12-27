@@ -1,0 +1,126 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "grabación",
+      "texto": "La sesión figura el 6 de abril de 1957 en MusicBrainz y el 8 en Wikipedia."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 1559",
+  "lugar": "Van Gelder, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0G0HYSDx02OthwWPCDU7xR",
+    "tituloEnSpotify": "A Blowing Session (Remastered 2009)",
+    "via": "api-spotify"
+  },
+  "id": "a-blowin-session",
+  "titulo": "A Blowin' Session",
+  "credito": "Johnny Griffin",
+  "lideres": [
+    "griffin"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "Abril de 1957"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "griffin",
+      "nombre": "Johnny Griffin",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "mobley",
+      "nombre": "Hank Mobley",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "morgan",
+      "nombre": "Lee Morgan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "wynton-kelly",
+      "nombre": "Wynton Kelly",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Tres saxos tenores se persiguen a toda velocidad, con Blakey echando leña desde la batería. Griffin, Coltrane y Hank Mobley tienen sonidos tan distintos que es un buen ejercicio reconocer quién toca. \"The Way You Look Tonight\" muestra la velocidad que hizo famoso a Griffin."
+  ],
+  "ids": {
+    "musicbrainz": "f3993795-e56a-3cf8-9c54-f2dae1a13c06",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Johnny_Griffin,_Vol._2"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Johnny Griffin, Vol. 2\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 105fca40-1874-4148-b8f4-207650477b58 (1957)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Way You Look Tonight - Remastered 2009",
+      "duracion": 581
+    },
+    {
+      "titulo": "Ball Bearing - Remastered 2009",
+      "duracion": 491
+    },
+    {
+      "titulo": "All The Things You Are - Remastered 2009",
+      "duracion": 615
+    },
+    {
+      "titulo": "Smoke Stack - Remastered 2009",
+      "duracion": 614
+    },
+    {
+      "titulo": "Smoke Stack - Alternate Take / Remastered 2009",
+      "duracion": 660
+    }
+  ],
+  "temasFuente": "Spotify"
+}

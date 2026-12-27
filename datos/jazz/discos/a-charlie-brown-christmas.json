@@ -1,0 +1,145 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Fantasy, San Francisco",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2XnNY3GEkbWHor5kyvXLu4",
+    "tituloEnSpotify": "A Charlie Brown Christmas [2012 Remastered & Expanded Edition]",
+    "via": "api-spotify"
+  },
+  "id": "a-charlie-brown-christmas",
+  "titulo": "A Charlie Brown Christmas",
+  "credito": "Vince Guaraldi Trio",
+  "lideres": [
+    "guaraldi"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1965,
+    "detalle": "Octubre de 1964 y septiembre a octubre de 1965"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": "Diciembre de 1965"
+  },
+  "sello": "Fantasy",
+  "musicos": [
+    {
+      "musico": "guaraldi",
+      "nombre": "Vince Guaraldi",
+      "instrumento": "piano, órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Fred Marshall",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jerry Granelli",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Monty Budwig",
+      "instrumento": "contrabajo",
+      "nota": "en \"Linus and Lucy\" y \"Greensleeves\""
+    },
+    {
+      "musico": null,
+      "nombre": "Colin Bailey",
+      "instrumento": "batería",
+      "nota": "en \"Linus and Lucy\" y \"Greensleeves\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Trío de piano suave y juguetón, con villancicos convertidos en jazz y una melancolía leve de fondo. Es la música del especial de televisión de Snoopy, con \"Linus and Lucy\" y \"Christmas Time Is Here\". Es uno de los discos de jazz más vendidos, y se disfruta en cualquier época del año."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "A_Charlie_Brown_Christmas_(soundtrack)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"A Charlie Brown Christmas (soundtrack)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "O Tannenbaum - Remastered 2012",
+      "duracion": 309
+    },
+    {
+      "titulo": "What Child Is This - Remastered 2012",
+      "duracion": 145
+    },
+    {
+      "titulo": "My Little Drum - Remastered 2012",
+      "duracion": 192
+    },
+    {
+      "titulo": "Linus And Lucy - Remastered 2012",
+      "duracion": 185
+    },
+    {
+      "titulo": "Christmas Time Is Here - Instrumental",
+      "duracion": 366
+    },
+    {
+      "titulo": "Christmas Time Is Here - Vocal",
+      "duracion": 166
+    },
+    {
+      "titulo": "Skating - Remastered 2012",
+      "duracion": 146
+    },
+    {
+      "titulo": "Hark, The Herald Angels Sing - Remastered 2012",
+      "duracion": 115
+    },
+    {
+      "titulo": "Christmas Is Coming - Remastered 2012",
+      "duracion": 205
+    },
+    {
+      "titulo": "Fur Elise - Remastered 2012",
+      "duracion": 66
+    },
+    {
+      "titulo": "The Christmas Song - Remastered 2012",
+      "duracion": 197
+    },
+    {
+      "titulo": "Greensleeves",
+      "duracion": 329
+    },
+    {
+      "titulo": "Great Pumpkin Waltz",
+      "duracion": 149
+    },
+    {
+      "titulo": "Thanksgiving Theme",
+      "duracion": 120
+    }
+  ],
+  "temasFuente": "Spotify"
+}

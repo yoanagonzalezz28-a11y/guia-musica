@@ -1,0 +1,142 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Reeves, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5WqkiRiXHyiML0QkLjqooy",
+    "tituloEnSpotify": "Thelonious Monk with John Coltrane (OJC Remaster)",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "thelonious-monk-with-john-coltrane",
+  "titulo": "Thelonious Monk with John Coltrane",
+  "credito": "Thelonious Monk y John Coltrane",
+  "lideres": [
+    "monk",
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "Abril, junio y julio de 1957"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": null
+  },
+  "sello": "Jazzland",
+  "musicos": [
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor",
+      "nota": "temas 1 a 5 y 7"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Copeland",
+      "instrumento": "trompeta",
+      "nota": "temas 3 y 5"
+    },
+    {
+      "musico": null,
+      "nombre": "Gigi Gryce",
+      "instrumento": "saxo alto",
+      "nota": "temas 3 y 5"
+    },
+    {
+      "musico": "hawkins",
+      "nombre": "Coleman Hawkins",
+      "instrumento": "saxo tenor",
+      "nota": "temas 3 y 5"
+    },
+    {
+      "musico": null,
+      "nombre": "Wilbur Ware",
+      "instrumento": "contrabajo",
+      "nota": "temas 1 a 5 y 7"
+    },
+    {
+      "musico": null,
+      "nombre": "Shadow Wilson",
+      "instrumento": "batería",
+      "nota": "temas 1, 2 y 4"
+    },
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería",
+      "nota": "temas 3 y 5"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Coltrane llena de notas los espacios que Monk deja abiertos, y los dos se entienden igual. Son grabaciones de 1957, cuando tocaban juntos, que el sello publicó recién en 1961, con Coltrane ya famoso; en dos temas se suma Coleman Hawkins. Es el registro de estudio de un encuentro que duró apenas unos meses."
+  ],
+  "ids": {
+    "musicbrainz": "20052b09-e445-3bca-b8b5-110c0efd559f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Thelonious_Monk_with_John_Coltrane"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Thelonious Monk with John Coltrane\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 4f1b80df-2f09-47ef-828a-e609332653ca (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Ruby, My Dear",
+      "duracion": 382
+    },
+    {
+      "titulo": "Trinkle, Tinkle",
+      "duracion": 400
+    },
+    {
+      "titulo": "Off Minor - Take 4",
+      "duracion": 316
+    },
+    {
+      "titulo": "Nutty",
+      "duracion": 398
+    },
+    {
+      "titulo": "Epistrophy - Alternate Take",
+      "duracion": 190
+    },
+    {
+      "titulo": "Functional - Alternate Take 1",
+      "duracion": 586
+    },
+    {
+      "titulo": "Monk's Mood",
+      "duracion": 471
+    }
+  ],
+  "temasFuente": "Spotify"
+}

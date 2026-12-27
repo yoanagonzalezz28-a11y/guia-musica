@@ -1,0 +1,220 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2atnsiXP0oFjUE7SGFdzNA",
+    "tituloEnSpotify": "Such Sweet Thunder (Expanded Edition)",
+    "via": "api-spotify"
+  },
+  "id": "such-sweet-thunder",
+  "titulo": "Such Sweet Thunder",
+  "credito": "Duke Ellington",
+  "lideres": [
+    "ellington"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1957,
+    "detalle": "Agosto de 1956 a mayo de 1957"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": null
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "ellington",
+      "nombre": "Duke Ellington",
+      "instrumento": "piano, composición, dirección"
+    },
+    {
+      "musico": null,
+      "nombre": "Cat Anderson",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Cook",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Nance",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Clark Terry",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Quentin Jackson",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "John Sanders",
+      "instrumento": "trombón a válvulas"
+    },
+    {
+      "musico": null,
+      "nombre": "Britt Woodman",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "hodges",
+      "nombre": "Johnny Hodges",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Russell Procope",
+      "instrumento": "saxo alto y clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Hamilton",
+      "instrumento": "clarinete y saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Carney",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Woode",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Woodyard",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según los créditos de MusicBrainz. Puede faltar algún integrante de la orquesta.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "Una suite de doce piezas breves inspiradas en Shakespeare, con la orquesta pasando del blues pesado a la balada en un par de minutos. Ellington y Billy Strayhorn reparten los personajes entre sus solistas: el saxo alto de Johnny Hodges es la voz de \"The Star-Crossed Lovers\". Muestra a la orquesta contando historias sin necesidad de palabras."
+  ],
+  "ids": {
+    "musicbrainz": "a4302a71-d3e0-36b8-b218-c632623f3000",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Such_Sweet_Thunder"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 15ed8fdd-6429-4381-b7ab-7361d95eef2e (1957)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Such Sweet Thunder (Cleo)",
+      "duracion": 199
+    },
+    {
+      "titulo": "Sonnet for Caesar",
+      "duracion": 176
+    },
+    {
+      "titulo": "Sonnet to Hank Cinq",
+      "duracion": 78
+    },
+    {
+      "titulo": "Lady Mac",
+      "duracion": 216
+    },
+    {
+      "titulo": "Sonnet In Search of a Moor",
+      "duracion": 139
+    },
+    {
+      "titulo": "The Telecasters",
+      "duracion": 181
+    },
+    {
+      "titulo": "Up and Down, Up and Down (I Will Lead Them Up and Down) [Puck]",
+      "duracion": 182
+    },
+    {
+      "titulo": "Sonnet for Sister Kate",
+      "duracion": 139
+    },
+    {
+      "titulo": "The Star-Crossed Lovers (aka Pretty Girl)",
+      "duracion": 240
+    },
+    {
+      "titulo": "Madness In Great Ones (Hamlet)",
+      "duracion": 200
+    },
+    {
+      "titulo": "Half the Fun (aka Lately)",
+      "duracion": 256
+    },
+    {
+      "titulo": "Circle of Fourths",
+      "duracion": 104
+    },
+    {
+      "titulo": "The Star-Crossed Lovers (aka Pretty Girl)",
+      "duracion": 255
+    },
+    {
+      "titulo": "Circle of Fourths - Alternate Take",
+      "duracion": 107
+    },
+    {
+      "titulo": "Suburban Beauty",
+      "duracion": 176
+    },
+    {
+      "titulo": "A Flat Minor",
+      "duracion": 153
+    },
+    {
+      "titulo": "Cafe Au Lait",
+      "duracion": 164
+    },
+    {
+      "titulo": "Half the Fun (aka Lately) - Alternate Take",
+      "duracion": 247
+    },
+    {
+      "titulo": "Suburban Beauty - Alternate Take",
+      "duracion": 176
+    },
+    {
+      "titulo": "A Flat Minor - Outtakes",
+      "duracion": 229
+    },
+    {
+      "titulo": "Cafe Au Lait - (Outtakes) [Mono]",
+      "duracion": 381
+    },
+    {
+      "titulo": "Pretty Girl (aka The Star-Crossed Lovers)",
+      "duracion": 535
+    }
+  ],
+  "temasFuente": "Spotify"
+}
