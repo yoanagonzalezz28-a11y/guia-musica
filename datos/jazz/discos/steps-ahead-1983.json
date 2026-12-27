@@ -1,0 +1,119 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Power Station, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2sXF6LPALMxqCjvcJOzJay",
+    "tituloEnSpotify": "Steps Ahead",
+    "via": "api-spotify"
+  },
+  "id": "steps-ahead-1983",
+  "titulo": "Steps Ahead",
+  "credito": "Steps Ahead",
+  "lideres": [
+    "steps-ahead"
+  ],
+  "grabacion": {
+    "desde": 1982,
+    "hasta": 1983,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1983,
+    "detalle": "Febrero de 1983"
+  },
+  "sello": "Elektra/Musician",
+  "musicos": [
+    {
+      "musico": "brecker",
+      "nombre": "Michael Brecker",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Mike Mainieri",
+      "instrumento": "vibráfono, marimba, sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "Eliane Elias",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Gomez",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Peter Erskine",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Cinco virtuosos que podrían aplastarte y eligen seducirte. Aunque se lo guarda en el cajón de la fusión, casi todo es acústico: piano, contrabajo, vibráfono y el saxo de Michael Brecker en un momento glorioso. \"Pools\" tiene una de esas melodías que uno termina tarareando sin saber de dónde la sacó."
+  ],
+  "ids": {
+    "musicbrainz": "4387c51a-bffe-3433-903c-1fba2be3bf98",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Steps_Ahead_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Steps Ahead (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 84867e26-b255-4a5e-82b3-a569ee354f81 (1983)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Pools",
+      "duracion": 676
+    },
+    {
+      "titulo": "Islands",
+      "duracion": 385
+    },
+    {
+      "titulo": "Loxodrome",
+      "duracion": 326
+    },
+    {
+      "titulo": "Both Sides of the Coin",
+      "duracion": 370
+    },
+    {
+      "titulo": "Skyward Bound",
+      "duracion": 244
+    },
+    {
+      "titulo": "Northern Cross",
+      "duracion": 349
+    },
+    {
+      "titulo": "Trio (An Improvisation)",
+      "duracion": 452
+    }
+  ],
+  "temasFuente": "Spotify"
+}

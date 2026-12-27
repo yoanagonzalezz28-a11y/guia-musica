@@ -1,0 +1,50 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "randy-weston",
+  "nombre": "Randy Weston",
+  "nacimiento": {
+    "anio": 1926,
+    "lugar": "Nueva York"
+  },
+  "muerte": {
+    "anio": 2018
+  },
+  "instrumentos": [
+    "piano"
+  ],
+  "corrientes": [
+    "mundo"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/6Cx6WhEWHJWPeiFspDCwDR",
+  "resumen": "Pianista de Brooklyn que dedicó su vida a unir el jazz con África. Vivió en Marruecos, donde tuvo un club propio, y sonaba grave y percusivo, en la línea de Ellington y Monk.",
+  "epocas": [
+    {
+      "titulo": "De Brooklyn a Tánger",
+      "desde": 1964,
+      "hasta": 1972,
+      "texto": "",
+      "discoClave": {
+        "disco": "african-cookbook",
+        "explicacion": "El recetario africano que resume su música."
+      },
+      "discos": [
+        "blue-moses"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-randy-weston"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "african-cookbook",
+    "blue-moses"
+  ]
+}

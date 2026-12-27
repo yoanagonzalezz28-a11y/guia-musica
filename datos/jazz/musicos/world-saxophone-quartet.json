@@ -1,0 +1,45 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "world-saxophone-quartet",
+  "nombre": "World Saxophone Quartet",
+  "nacimiento": {
+    "anio": null,
+    "lugar": "Estados Unidos"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "grupo"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/2NI7w3QS6IRP4P5GCP3vPQ",
+  "resumen": "Cuarteto de saxos fundado en 1977 por Hamiet Bluiett, Julius Hemphill, Oliver Lake y David Murray. Sin batería ni bajo, mezclaron free jazz, funk y rhythm and blues.",
+  "epocas": [
+    {
+      "titulo": "El cuarteto original",
+      "desde": 1978,
+      "hasta": 1978,
+      "texto": "",
+      "discoClave": {
+        "disco": "steppin",
+        "explicacion": "Cuatro saxos y nada más."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-world-saxophone-quartet"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "steppin"
+  ]
+}

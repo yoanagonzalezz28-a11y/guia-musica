@@ -1,0 +1,46 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "don-byron",
+  "nombre": "Don Byron",
+  "nacimiento": {
+    "anio": 1958,
+    "lugar": "Nueva York"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "clarinete",
+    "clarinete bajo"
+  ],
+  "corrientes": [
+    "neotrad"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/2xJ2HMpwwLY36bkjT6sJkD",
+  "resumen": "Clarinetista del Bronx que devolvió su instrumento al jazz moderno. Toca klezmer, free jazz y música clásica con la misma soltura.",
+  "epocas": [
+    {
+      "titulo": "El debut",
+      "desde": 1990,
+      "hasta": 1991,
+      "texto": "",
+      "discoClave": {
+        "disco": "tuskegee-experiments",
+        "explicacion": "El clarinete vuelve al centro."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-don-byron"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "tuskegee-experiments"
+  ]
+}

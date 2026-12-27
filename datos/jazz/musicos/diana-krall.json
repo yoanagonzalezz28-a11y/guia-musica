@@ -1,0 +1,46 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "diana-krall",
+  "nombre": "Diana Krall",
+  "nacimiento": {
+    "anio": 1964,
+    "lugar": "Nanaimo, Canadá"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "voz",
+    "piano"
+  ],
+  "corrientes": [
+    "neotrad"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/5z1VAFwT35EVvCp1XlZZuL",
+  "resumen": "Pianista y cantante canadiense, una de las artistas más vendidas del jazz. Estudió en Boston y se hizo conocida con un trío sin batería, a la manera de Nat King Cole.",
+  "epocas": [
+    {
+      "titulo": "El trío",
+      "desde": 1995,
+      "hasta": 1995,
+      "texto": "",
+      "discoClave": {
+        "disco": "all-for-you",
+        "explicacion": "El homenaje a Nat King Cole."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-diana-krall"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "all-for-you"
+  ]
+}

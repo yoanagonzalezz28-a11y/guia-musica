@@ -1,0 +1,184 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Wikipedia da una sola fecha de grabación, el 14 de agosto de 1972; no se pudo confirmar para todo el disco."
+    }
+  ],
+  "regiones": [
+    "nordicos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0HqPIE7ibxMmUwyihFGZsK",
+    "tituloEnSpotify": "Organic Music Society",
+    "via": "api-spotify"
+  },
+  "id": "organic-music-society",
+  "titulo": "Organic Music Society",
+  "credito": "Don Cherry",
+  "lideres": [
+    "cherry"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": "Disco doble"
+  },
+  "sello": "Caprice",
+  "musicos": [
+    {
+      "musico": "cherry",
+      "nombre": "Don Cherry",
+      "instrumento": "trompeta, piano, armonio, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Tommy Goldman",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Tommy Koverhult",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Maffy Falay",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "H'suan",
+      "instrumento": "trompeta, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Hans Isgren",
+      "instrumento": "sarangi"
+    },
+    {
+      "musico": "nana",
+      "nombre": "Naná Vasconcelos",
+      "instrumento": "berimbau, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Helen Eggert",
+      "instrumento": "tanpura, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Moki Cherry",
+      "instrumento": "tanpura, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Christer Bothén",
+      "instrumento": "donso ngoni"
+    },
+    {
+      "musico": null,
+      "nombre": "Tage Sivén",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "okay-temiz",
+      "nombre": "Okay Temiz",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Bengt Berger",
+      "instrumento": "batería, percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Más que un disco, una casa con la puerta abierta. Cherry vivía en Suecia y junta ahí cantos de Brasil, ragas de la India, un tema de Pharoah Sanders y otro de Dollar Brand, tocados con amigos de medio mundo. Todo suena casero y sin apuro, como si te hubieran invitado a sentarte en la ronda."
+  ],
+  "ids": {
+    "musicbrainz": "7ee6bf71-ee42-4bdd-90a7-3a235f4d8f74",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Organic_Music_Society"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Organic Music Society\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "North Brazilian Ceremonial Hymn",
+      "duracion": 745
+    },
+    {
+      "titulo": "Elixir",
+      "duracion": 369
+    },
+    {
+      "titulo": "Manusha Raga Kamboji",
+      "duracion": 139
+    },
+    {
+      "titulo": "Relativity Suite: Pt. I",
+      "duracion": 412
+    },
+    {
+      "titulo": "Relativity Suite: Pt. II",
+      "duracion": 719
+    },
+    {
+      "titulo": "Terry's Tune",
+      "duracion": 116
+    },
+    {
+      "titulo": "Hope",
+      "duracion": 608
+    },
+    {
+      "titulo": "The Creator Has a Master Plan",
+      "duracion": 388
+    },
+    {
+      "titulo": "Sidhartha",
+      "duracion": 119
+    },
+    {
+      "titulo": "Utopia and Visions",
+      "duracion": 393
+    },
+    {
+      "titulo": "Bra Joe from Kilimanjaro",
+      "duracion": 153
+    },
+    {
+      "titulo": "Terry's Tune",
+      "duracion": 310
+    },
+    {
+      "titulo": "Resa",
+      "duracion": 341
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,52 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "steve-lacy",
+  "nombre": "Steve Lacy",
+  "nacimiento": {
+    "anio": 1934,
+    "lugar": "Nueva York"
+  },
+  "muerte": {
+    "anio": 2004
+  },
+  "instrumentos": [
+    "saxo soprano"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/1BEsuwAkTQMG50TeHB5qny",
+  "resumen": "Referente del saxo soprano y gran intérprete de Monk. Pasó del dixieland a la vanguardia y vivió muchos años en París. No confundir con el cantante del mismo nombre.",
+  "epocas": [
+    {
+      "titulo": "Los primeros discos",
+      "desde": 1956,
+      "hasta": 1960,
+      "texto": "",
+      "discoClave": {
+        "disco": "the-straight-horn-of-steve-lacy",
+        "explicacion": "Monk y Cecil Taylor sin piano."
+      },
+      "discos": [
+        "jazz-advance",
+        "gil-evans-and-ten"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-steve-lacy-saxophonist"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "the-straight-horn-of-steve-lacy",
+    "jazz-advance",
+    "gil-evans-and-ten"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "RCA Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7laBCZIJjIhFFJIGFF1AiR",
+    "tituloEnSpotify": "Crazy People Music",
+    "via": "api-spotify"
+  },
+  "id": "crazy-people-music",
+  "titulo": "Crazy People Music",
+  "credito": "Branford Marsalis Quartet",
+  "lideres": [
+    "branford"
+  ],
+  "grabacion": {
+    "desde": 1990,
+    "hasta": 1990,
+    "detalle": "10 de enero, 18 de febrero y 1 de marzo de 1990"
+  },
+  "edicion": {
+    "anio": 1990,
+    "detalle": "Julio de 1990"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "branford",
+      "nombre": "Branford Marsalis",
+      "instrumento": "saxos"
+    },
+    {
+      "musico": "kirkland",
+      "nombre": "Kenny Kirkland",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Robert Hurst",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "tain-watts",
+      "nombre": "Jeff \"Tain\" Watts",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "\"Música de gente loca\": algo de eso hay en cómo se entienden estos cuatro. Watts y Kirkland no paran de tirarle desafíos a Branford, que los ataja todos. \"Spartacus\" abre a las corridas, \"Rose Petals\" baja las luces y el cierre es puro humor. Un cuarteto acústico con la fuerza de una banda de rock."
+  ],
+  "ids": {
+    "musicbrainz": "0cb62428-f67b-3fc5-9a98-1764638f31dc",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Crazy_People_Music"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Crazy People Music\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 8f453a2d-092b-4756-a427-fb9e0c66d616 (1990)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Spartacus",
+      "duracion": 516
+    },
+    {
+      "titulo": "The Dark Knight",
+      "duracion": 768
+    },
+    {
+      "titulo": "Wolverine",
+      "duracion": 639
+    },
+    {
+      "titulo": "Mr. Steepe",
+      "duracion": 379
+    },
+    {
+      "titulo": "Rose Petals",
+      "duracion": 670
+    },
+    {
+      "titulo": "Random Abstract(Diddle-It)",
+      "duracion": 559
+    },
+    {
+      "titulo": "The Ballad Of Chet Kincaid",
+      "duracion": 341
+    }
+  ],
+  "temasFuente": "Spotify"
+}

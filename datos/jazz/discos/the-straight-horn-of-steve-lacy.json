@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1960; acá se usa 1961."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "8007",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/58NZ6KYoYmPn7nL11F3XuT",
+    "tituloEnSpotify": "The Straight Horn Of Steve Lacy (Remastered)",
+    "via": "api-spotify"
+  },
+  "id": "the-straight-horn-of-steve-lacy",
+  "titulo": "The Straight Horn of Steve Lacy",
+  "credito": "Steve Lacy",
+  "lideres": [
+    "steve-lacy"
+  ],
+  "grabacion": {
+    "desde": 1960,
+    "hasta": 1960,
+    "detalle": "19 de noviembre de 1960"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": null
+  },
+  "sello": "Candid",
+  "musicos": [
+    {
+      "musico": "steve-lacy",
+      "nombre": "Steve Lacy",
+      "instrumento": "saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Charles Davis",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "John Ore",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "haynes",
+      "nombre": "Roy Haynes",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Los dos extremos de la familia, el saxo soprano y el barítono, charlando sin un piano en el medio. Lacy elige tres temas de Monk, dos de Cecil Taylor y \"Donna Lee\", y los toca limpios y sin adornos. Es una manera clarísima de entender cómo se pasa del bebop a algo más libre."
+  ],
+  "ids": {
+    "musicbrainz": "ab237344-18bb-3785-bc3a-89579892bb71",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Straight_Horn_of_Steve_Lacy"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Straight Horn of Steve Lacy\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición e058b9da-aaa5-4611-9c82-0c2795caa341 (1960)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Louise",
+      "duracion": 324
+    },
+    {
+      "titulo": "Introspection",
+      "duracion": 332
+    },
+    {
+      "titulo": "Donna Lee",
+      "duracion": 470
+    },
+    {
+      "titulo": "Played Twice",
+      "duracion": 353
+    },
+    {
+      "titulo": "Air",
+      "duracion": 398
+    },
+    {
+      "titulo": "Criss Cross",
+      "duracion": 342
+    }
+  ],
+  "temasFuente": "Spotify"
+}

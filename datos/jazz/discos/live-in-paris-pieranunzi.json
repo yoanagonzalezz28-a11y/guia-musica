@@ -1,0 +1,137 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "europa-occidental"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "CHR 70126",
+  "lugar": "Le Duc des Lombards, París",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1xJJQ0VLc6rvtjBRLh93ec",
+    "tituloEnSpotify": "Live in Paris",
+    "via": "api-spotify"
+  },
+  "id": "live-in-paris-pieranunzi",
+  "titulo": "Live in Paris",
+  "credito": "Enrico Pieranunzi",
+  "lideres": [
+    "pieranunzi"
+  ],
+  "grabacion": {
+    "desde": 2001,
+    "hasta": 2001,
+    "detalle": "22 a 24 de abril de 2001, en vivo"
+  },
+  "edicion": {
+    "anio": 2005,
+    "detalle": "Disco doble"
+  },
+  "sello": "Challenge",
+  "musicos": [
+    {
+      "musico": "pieranunzi",
+      "nombre": "Enrico Pieranunzi",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Hein van de Geyn",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "André Ceccarelli",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Tres noches en un club de París y casi dos horas de trío en estado de gracia. Pieranunzi toma canciones que tocó todo el mundo, como \"Autumn Leaves\" o \"Body and Soul\", y les encuentra vueltas nuevas sin perder nunca la melodía. Entre los temas propios, \"Una piccola chiave dorata\" es una belleza."
+  ],
+  "ids": {
+    "musicbrainz": "7c090c4d-f709-3de5-b665-e9c59c9d3335",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "pieranunzi-live-in-paris",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición cde27a3a-3299-46e1-b77d-4ffc62e851b4 (2005)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Introduction",
+      "duracion": 35
+    },
+    {
+      "titulo": "Ouverthree",
+      "duracion": 547
+    },
+    {
+      "titulo": "Body and Soul",
+      "duracion": 463
+    },
+    {
+      "titulo": "I Hear a Rhapsody",
+      "duracion": 388
+    },
+    {
+      "titulo": "Footprints",
+      "duracion": 528
+    },
+    {
+      "titulo": "I Fall in Love Too Easily",
+      "duracion": 733
+    },
+    {
+      "titulo": "But Not For Me",
+      "duracion": 342
+    },
+    {
+      "titulo": "Hindsight",
+      "duracion": 676
+    },
+    {
+      "titulo": "Someday My Prince Will Come",
+      "duracion": 372
+    },
+    {
+      "titulo": "What Is This Thing Called Love?",
+      "duracion": 274
+    },
+    {
+      "titulo": "Jitterbug Waltz",
+      "duracion": 564
+    },
+    {
+      "titulo": "One Lone Star",
+      "duracion": 648
+    },
+    {
+      "titulo": "Una Piccola Chiave Dorata",
+      "duracion": 500
+    },
+    {
+      "titulo": "Autumn Leaves",
+      "duracion": 711
+    }
+  ],
+  "temasFuente": "Spotify"
+}

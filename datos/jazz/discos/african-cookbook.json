@@ -1,0 +1,137 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1972; acá se usa 1964."
+    },
+    {
+      "campo": "edición",
+      "texto": "Hay otro disco con el mismo título, grabado en París y editado en 1969, con otros músicos."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0TTM9gGyuYjoa8APAgDXYG",
+    "tituloEnSpotify": "African Cookbook",
+    "via": "api-spotify"
+  },
+  "id": "african-cookbook",
+  "titulo": "African Cookbook",
+  "credito": "Randy Weston",
+  "lideres": [
+    "randy-weston"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "Octubre de 1964"
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": "Salió como \"Randy\" en el sello Bakton; Atlantic lo reeditó en 1972 como \"African Cookbook\""
+  },
+  "sello": "Bakton",
+  "musicos": [
+    {
+      "musico": "randy-weston",
+      "nombre": "Randy Weston",
+      "instrumento": "piano, celesta"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Copeland",
+      "instrumento": "trompeta, fliscorno, arreglos"
+    },
+    {
+      "musico": "ervin",
+      "nombre": "Booker Ervin",
+      "instrumento": "saxo tenor",
+      "nota": "no toca en \"Blues for Five Reasons\""
+    },
+    {
+      "musico": null,
+      "nombre": "Vishnu Wood",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Lenny McBrowne",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Big Black",
+      "instrumento": "congas, voz",
+      "nota": "en \"Niger Mambo\", \"African Cookbook\" y \"Congolese Children\""
+    },
+    {
+      "musico": null,
+      "nombre": "Harold Murray",
+      "instrumento": "percusión",
+      "nota": "en \"Niger Mambo\", \"African Cookbook\" y \"Congolese Children\""
+    }
+  ],
+  "personalNota": "Personal según MusicBrainz.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "Weston miraba a África desde Brooklyn y le salió este recetario. El tema que da título al disco se arma de a poco, con percusión y un saxo tenor que da vueltas como en trance: está pensado a la medida de Booker Ervin, a quien le decían \"Book\". \"Berkshire Blues\" y \"Portrait of Vivian\" muestran su costado más tierno."
+  ],
+  "ids": {
+    "musicbrainz": "056ee57d-2868-38cc-a6a4-f47883cdd8eb",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 55369087-f036-4044-9169-0173d1d91baa (1972)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Berkshire Blues",
+      "duracion": 294
+    },
+    {
+      "titulo": "Portrait of Vivian",
+      "duracion": 221
+    },
+    {
+      "titulo": "Willie's Tune",
+      "duracion": 245
+    },
+    {
+      "titulo": "Niger Mambo",
+      "duracion": 320
+    },
+    {
+      "titulo": "African Cookbook",
+      "duracion": 731
+    },
+    {
+      "titulo": "Congolese Children",
+      "duracion": 126
+    },
+    {
+      "titulo": "Blues for Five Reasons",
+      "duracion": 187
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,132 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1004",
+  "lugar": "Sound Ideas Studio, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7EGz7v8SAhX2bo857Np3oJ",
+    "tituloEnSpotify": "Afternoon Of A Georgia Faun",
+    "via": "api-spotify"
+  },
+  "id": "afternoon-of-a-georgia-faun",
+  "titulo": "Afternoon of a Georgia Faun",
+  "credito": "Marion Brown",
+  "lideres": [
+    "marion-brown"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "10 de agosto de 1970"
+  },
+  "edicion": {
+    "anio": 1970,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "marion-brown",
+      "nombre": "Marion Brown",
+      "instrumento": "saxo alto, zomari, percusión"
+    },
+    {
+      "musico": "braxton",
+      "nombre": "Anthony Braxton",
+      "instrumento": "saxos, clarinetes, flauta, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Bennie Maupin",
+      "instrumento": "saxo tenor, flauta, clarinete bajo, percusión"
+    },
+    {
+      "musico": "jeanne-lee",
+      "nombre": "Jeanne Lee",
+      "instrumento": "voz, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Gayle Palmore",
+      "instrumento": "voz, piano, percusión"
+    },
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Jack Gregg",
+      "instrumento": "contrabajo, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Andrew Cyrille",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Curtis",
+      "instrumento": "percusión",
+      "nota": "en \"Djinji's Corner\""
+    },
+    {
+      "musico": null,
+      "nombre": "William Green",
+      "instrumento": "percusión",
+      "nota": "en \"Djinji's Corner\""
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Malone",
+      "instrumento": "percusión",
+      "nota": "en \"Djinji's Corner\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Brown quiso pintar una tarde en el campo de Georgia, su tierra, y casi no usó melodías: usó gotas, ramas, insectos, soplidos. El primer tema es un paisaje que se arma solo, y el segundo se llena de voces y ritmo. Un disco para poner bajito y dejar la ventana abierta."
+  ],
+  "ids": {
+    "musicbrainz": "d0e308dc-b0bc-3572-baa4-0f488c976d55",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Afternoon_of_a_Georgia_Faun"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Afternoon of a Georgia Faun\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7c14a68c-550b-43ac-b10e-c7e9b57c423b (1970)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Afternoon Of A Georgia Faun",
+      "duracion": 1021
+    },
+    {
+      "titulo": "Djinji's Corner",
+      "duracion": 1083
+    }
+  ],
+  "temasFuente": "Spotify"
+}

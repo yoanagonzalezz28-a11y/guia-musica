@@ -1,0 +1,77 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "La discografía de Wikipedia lo anota en 1974, que es el año de la grabación."
+    }
+  ],
+  "regiones": [
+    "medio-oriente"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "SNTF 668",
+  "lugar": "Estocolmo",
+  "spotify": {
+    "estado": "busqueda",
+    "consulta": "Okay Temiz Turkish Folk Jazz"
+  },
+  "id": "turkish-folk-jazz",
+  "titulo": "Turkish Folk Jazz",
+  "credito": "Okay Temiz Trio",
+  "lideres": [
+    "okay-temiz"
+  ],
+  "grabacion": {
+    "desde": 1974,
+    "hasta": 1974,
+    "detalle": "6 y 25 de marzo de 1974"
+  },
+  "edicion": {
+    "anio": 1975,
+    "detalle": null
+  },
+  "sello": "Sonet",
+  "musicos": [
+    {
+      "musico": "okay-temiz",
+      "nombre": "Okay Temiz",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Saffet Gündeğer",
+      "instrumento": "clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Björn Alke",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "Un trío de clarinete, contrabajo y percusión, grabado en Suecia, donde Temiz se había instalado. El título no engaña: son melodías populares turcas tocadas con la libertad del jazz. El clarinete canta como en una fiesta de pueblo y la percusión lleva esos ritmos que parecen rengos hasta que el cuerpo los entiende."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "jma-turkish-folk-jazz",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
+}

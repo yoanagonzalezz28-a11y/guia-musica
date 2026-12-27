@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1241",
+  "lugar": "Talent Studio, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2HZgLz4SQRfrA79eTQo9lE",
+    "tituloEnSpotify": "In Line",
+    "via": "api-spotify"
+  },
+  "id": "in-line",
+  "titulo": "In Line",
+  "credito": "Bill Frisell",
+  "lideres": [
+    "frisell"
+  ],
+  "grabacion": {
+    "desde": 1982,
+    "hasta": 1982,
+    "detalle": "Agosto de 1982"
+  },
+  "edicion": {
+    "anio": 1983,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "frisell",
+      "nombre": "Bill Frisell",
+      "instrumento": "guitarra eléctrica, guitarra acústica"
+    },
+    {
+      "musico": "arild-andersen",
+      "nombre": "Arild Andersen",
+      "instrumento": "contrabajo",
+      "nota": "en \"Start\", \"Shorts\", \"The Beach\", \"Three\" y \"Godson Song\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "El primer disco de Frisell, y su mundo ya está entero: notas que se inflan y se apagan como si la guitarra respirara. En cuatro temas está solo, y en cinco lo acompaña el contrabajo de Arild Andersen. \"Throughout\" es de una dulzura tan simple que parece una canción de cuna que siempre conociste."
+  ],
+  "ids": {
+    "musicbrainz": "aff6c20f-b6ba-3482-979d-0a6176fc18d2",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "In_Line_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"In Line (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 105a6912-f9aa-3d22-a8da-08d44798c020 (1983)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Start",
+      "duracion": 354
+    },
+    {
+      "titulo": "Throughout",
+      "duracion": 413
+    },
+    {
+      "titulo": "Two Arms",
+      "duracion": 240
+    },
+    {
+      "titulo": "Shorts",
+      "duracion": 189
+    },
+    {
+      "titulo": "Smile On You",
+      "duracion": 247
+    },
+    {
+      "titulo": "The Beach",
+      "duracion": 365
+    },
+    {
+      "titulo": "In Line",
+      "duracion": 279
+    },
+    {
+      "titulo": "Three",
+      "duracion": 257
+    },
+    {
+      "titulo": "Godson Song",
+      "duracion": 243
+    }
+  ],
+  "temasFuente": "Spotify"
+}

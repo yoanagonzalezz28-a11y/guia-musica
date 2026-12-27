@@ -1,0 +1,52 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "marion-brown",
+  "nombre": "Marion Brown",
+  "nacimiento": {
+    "anio": 1931,
+    "lugar": "Atlanta"
+  },
+  "muerte": {
+    "anio": 2010
+  },
+  "instrumentos": [
+    "saxo alto"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/5OKhN5AURco1pBqba3CbnS",
+  "resumen": "Saxofonista de Atlanta, una de las voces más líricas del free jazz. Tocó en Ascension, de Coltrane, y después le puso música a los recuerdos de su Georgia.",
+  "epocas": [
+    {
+      "titulo": "El paisaje de Georgia",
+      "desde": 1965,
+      "hasta": 1970,
+      "texto": "",
+      "discoClave": {
+        "disco": "afternoon-of-a-georgia-faun",
+        "explicacion": "Una tarde de campo hecha con sonidos."
+      },
+      "discos": [
+        "ascension",
+        "fire-music"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-marion-brown"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "afternoon-of-a-georgia-faun",
+    "ascension",
+    "fire-music"
+  ]
+}

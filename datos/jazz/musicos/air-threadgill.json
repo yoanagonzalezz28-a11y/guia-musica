@@ -1,0 +1,45 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "air-threadgill",
+  "nombre": "Air",
+  "nacimiento": {
+    "anio": null,
+    "lugar": "Chicago"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "grupo"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/1c0wlIJWID8ghPnKsqJDSu",
+  "resumen": "Trío de Henry Threadgill, Fred Hopkins y Steve McCall, formado en Chicago en 1971. Empezaron tocando rags de Scott Joplin sin piano y terminaron en el free jazz más conversado.",
+  "epocas": [
+    {
+      "titulo": "El trío original",
+      "desde": 1977,
+      "hasta": 1977,
+      "texto": "",
+      "discoClave": {
+        "disco": "air-time",
+        "explicacion": "Tres voces en partes iguales."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-air-free-jazz-trio"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "air-time"
+  ]
+}

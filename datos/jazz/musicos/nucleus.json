@@ -1,0 +1,45 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "nucleus",
+  "nombre": "Nucleus",
+  "nacimiento": {
+    "anio": null,
+    "lugar": "Reino Unido"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "grupo"
+  ],
+  "corrientes": [
+    "fusion"
+  ],
+  "regiones": [
+    "reino-unido"
+  ],
+  "spotify": "https://open.spotify.com/artist/3SwIVQwDvadSKIlIq8biB6",
+  "resumen": "Grupo británico del trompetista Ian Carr, pionero en cruzar jazz y rock. En 1970 ganó el primer premio del festival de Montreux.",
+  "epocas": [
+    {
+      "titulo": "El debut",
+      "desde": 1970,
+      "hasta": 1970,
+      "texto": "",
+      "discoClave": {
+        "disco": "elastic-rock",
+        "explicacion": "Jazz y rock a la inglesa."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-nucleus-band"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "elastic-rock"
+  ]
+}

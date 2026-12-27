@@ -1,0 +1,138 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/66cHTiZMR1LVvv0fa3uf0z",
+    "tituloEnSpotify": "Charms of the Night Sky",
+    "via": "api-spotify"
+  },
+  "id": "charms-of-the-night-sky",
+  "titulo": "Charms of the Night Sky",
+  "credito": "Dave Douglas",
+  "lideres": [
+    "dave-douglas"
+  ],
+  "grabacion": {
+    "desde": 1997,
+    "hasta": 1997,
+    "detalle": "18 y 19 de septiembre de 1997"
+  },
+  "edicion": {
+    "anio": 1998,
+    "detalle": null
+  },
+  "sello": "Winter & Winter",
+  "musicos": [
+    {
+      "musico": "dave-douglas",
+      "nombre": "Dave Douglas",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Feldman",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Guy Klucevsek",
+      "instrumento": "acordeón"
+    },
+    {
+      "musico": null,
+      "nombre": "Greg Cohen",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Trompeta, violín, acordeón y contrabajo: parece la orquesta de un café europeo que cierra tarde. Douglas deja la vanguardia más áspera y escribe melodías nocturnas, con un poco de gitano, un poco de vals y un poco de cine mudo. No hay batería, y no se la extraña ni un minuto."
+  ],
+  "ids": {
+    "musicbrainz": "5e43f79b-dbf8-3c72-b3bd-2511f8f32a4b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Charms_of_the_Night_Sky"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Charms of the Night Sky\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición f3ad474c-83b1-4f96-93d0-678dc09dbbc0 (1998)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Charms of the Night Sky",
+      "duracion": 455
+    },
+    {
+      "titulo": "Bal Masqué",
+      "duracion": 232
+    },
+    {
+      "titulo": "Sea Change",
+      "duracion": 319
+    },
+    {
+      "titulo": "Facing West",
+      "duracion": 266
+    },
+    {
+      "titulo": "Dance in Thy Soul",
+      "duracion": 489
+    },
+    {
+      "titulo": "Little One",
+      "duracion": 256
+    },
+    {
+      "titulo": "Wild Coffee",
+      "duracion": 75
+    },
+    {
+      "titulo": "The Girl with the Rose Hips",
+      "duracion": 172
+    },
+    {
+      "titulo": "Decafinata",
+      "duracion": 152
+    },
+    {
+      "titulo": "Poveri Fiori",
+      "duracion": 165
+    },
+    {
+      "titulo": "Odyssey",
+      "duracion": 391
+    },
+    {
+      "titulo": "Twisted",
+      "duracion": 221
+    },
+    {
+      "titulo": "Codetta",
+      "duracion": 174
+    }
+  ],
+  "temasFuente": "Spotify"
+}

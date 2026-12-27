@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "nordicos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1031",
+  "lugar": "Arne Bendiksen Studio, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0jH3hTgFooAIJ1FRFeRLhY",
+    "tituloEnSpotify": "What Comes After",
+    "via": "api-spotify"
+  },
+  "id": "what-comes-after",
+  "titulo": "What Comes After",
+  "credito": "Terje Rypdal",
+  "lideres": [
+    "rypdal"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": "7 y 8 de agosto de 1973"
+  },
+  "edicion": {
+    "anio": 1974,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "rypdal",
+      "nombre": "Terje Rypdal",
+      "instrumento": "guitarra eléctrica, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Erik Niord Larsen",
+      "instrumento": "oboe, corno inglés"
+    },
+    {
+      "musico": null,
+      "nombre": "Barre Phillips",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sveinung Hovensjø",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": "jon-christensen",
+      "nombre": "Jon Christensen",
+      "instrumento": "percusión, órgano"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Una guitarra eléctrica que llora largo, un oboe, dos bajos y mucha niebla. \"Bend It\" se apoya en un ritmo casi de rock, y sobre eso Rypdal estira cada nota todo lo que da. Después el disco se vuelve cada vez más quieto. Si te gusta la guitarra con ambiente, acá hay una punta de donde tirar."
+  ],
+  "ids": {
+    "musicbrainz": "ca4496de-1dd5-442a-a5df-5acad0eaee0f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "What_Comes_After_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"What Comes After (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición befedca5-62f9-45b2-8f46-d787d687f99d (1974)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Bend It",
+      "duracion": 596
+    },
+    {
+      "titulo": "Yearning",
+      "duracion": 203
+    },
+    {
+      "titulo": "Icing",
+      "duracion": 471
+    },
+    {
+      "titulo": "What Comes After",
+      "duracion": 659
+    },
+    {
+      "titulo": "Séjours",
+      "duracion": 231
+    },
+    {
+      "titulo": "Back Of J.",
+      "duracion": 258
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,118 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1081",
+  "lugar": "Talent Studio, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6aeA5S3Q1QzfeGqRDhubKF",
+    "tituloEnSpotify": "Rubisa Patrol",
+    "via": "api-spotify"
+  },
+  "id": "rubisa-patrol",
+  "titulo": "Rubisa Patrol",
+  "credito": "Art Lande",
+  "lideres": [
+    "art-lande"
+  ],
+  "grabacion": {
+    "desde": 1976,
+    "hasta": 1976,
+    "detalle": "Mayo de 1976"
+  },
+  "edicion": {
+    "anio": 1976,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "art-lande",
+      "nombre": "Art Lande",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Isham",
+      "instrumento": "trompeta, fliscorno, saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Douglass",
+      "instrumento": "contrabajo, flautas"
+    },
+    {
+      "musico": null,
+      "nombre": "Glenn Cronkhite",
+      "instrumento": "batería, percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Un cuarteto de California que recorría Europa en camioneta y sonaba a cuento. Abre con una flauta de aire chino, pasa por una melodía popular búlgara y se queda en baladas luminosas. El trompetista es Mark Isham, que después haría carrera componiendo para el cine, y ya se le nota el gusto por las imágenes."
+  ],
+  "ids": {
+    "musicbrainz": "d9ccf9c0-219c-489c-9737-0e0f620c862d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Rubisa_Patrol"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Rubisa Patrol\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 27807cd6-4b39-45a9-90b8-51a35dcaba21 (1976)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Celestial Guests / Many Chinas",
+      "duracion": 596
+    },
+    {
+      "titulo": "Jaimi's Birthday Song",
+      "duracion": 218
+    },
+    {
+      "titulo": "Romany",
+      "duracion": 521
+    },
+    {
+      "titulo": "Bulgarian Folk Tune",
+      "duracion": 58
+    },
+    {
+      "titulo": "Corinthian Melodies",
+      "duracion": 516
+    },
+    {
+      "titulo": "For Nancy",
+      "duracion": 364
+    },
+    {
+      "titulo": "Jaimi's Birthday Song",
+      "duracion": 167
+    },
+    {
+      "titulo": "A Monk in His Simple Room",
+      "duracion": 316
+    }
+  ],
+  "temasFuente": "Spotify"
+}

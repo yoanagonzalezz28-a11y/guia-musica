@@ -1,0 +1,167 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "personal",
+      "texto": "Wikipedia suma a Dewey Redman, Charlie Haden y Ed Blackwell en la lista de músicos, pero la misma página aclara que Coleman es el único músico de jazz que toca."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Abbey Road Studios, Londres",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/71ZTPSnaNizoaYB6JaISqg",
+    "tituloEnSpotify": "Skies Of America",
+    "via": "api-spotify"
+  },
+  "id": "skies-of-america",
+  "titulo": "Skies of America",
+  "credito": "Ornette Coleman",
+  "lideres": [
+    "ornette"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": "17 a 20 de abril de 1972"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": null
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "ornette",
+      "nombre": "Ornette Coleman",
+      "instrumento": "saxo alto, composición",
+      "nota": "solo en algunas partes, desde \"The Artist in America\""
+    },
+    {
+      "musico": null,
+      "nombre": "London Symphony Orchestra",
+      "instrumento": "orquesta"
+    },
+    {
+      "musico": null,
+      "nombre": "David Measham",
+      "instrumento": "dirección"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Ornette escribe para una orquesta sinfónica entera y la graba en los estudios de Abbey Road. Es una sola obra larga cortada en 21 escenas, con cuerdas y metales que avanzan en bloque, como nubes. Hacia la mitad entra su saxo, chiquito y humano, y todo ese cielo de pronto tiene a alguien abajo."
+  ],
+  "ids": {
+    "musicbrainz": "2b6bc6aa-5305-36a8-b063-a6bd5049ca6f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Skies_of_America"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Skies of America\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Skies Of America",
+      "duracion": 169
+    },
+    {
+      "titulo": "Native Americans",
+      "duracion": 70
+    },
+    {
+      "titulo": "The Good Life",
+      "duracion": 94
+    },
+    {
+      "titulo": "Birthdays And Funerals",
+      "duracion": 193
+    },
+    {
+      "titulo": "Dreams",
+      "duracion": 52
+    },
+    {
+      "titulo": "Sounds Of Sculpture",
+      "duracion": 80
+    },
+    {
+      "titulo": "Holiday For Heroes",
+      "duracion": 70
+    },
+    {
+      "titulo": "All Of My Life",
+      "duracion": 189
+    },
+    {
+      "titulo": "Dancers",
+      "duracion": 78
+    },
+    {
+      "titulo": "The Soul Within Woman",
+      "duracion": 48
+    },
+    {
+      "titulo": "The Artist In America",
+      "duracion": 234
+    },
+    {
+      "titulo": "The New Anthem",
+      "duracion": 31
+    },
+    {
+      "titulo": "Place In Space",
+      "duracion": 164
+    },
+    {
+      "titulo": "Foreigner In A Free Land",
+      "duracion": 79
+    },
+    {
+      "titulo": "Silver Screen",
+      "duracion": 71
+    },
+    {
+      "titulo": "Poetry",
+      "duracion": 76
+    },
+    {
+      "titulo": "The Men Who Live In The White House",
+      "duracion": 168
+    },
+    {
+      "titulo": "Love Life",
+      "duracion": 275
+    },
+    {
+      "titulo": "The Military",
+      "duracion": 33
+    },
+    {
+      "titulo": "Jam Session",
+      "duracion": 40
+    },
+    {
+      "titulo": "Sunday In America (with The London Symphonic Rock Orchestra)",
+      "duracion": 270
+    }
+  ],
+  "temasFuente": "Spotify"
+}

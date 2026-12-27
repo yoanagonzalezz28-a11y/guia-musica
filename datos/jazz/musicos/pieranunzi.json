@@ -1,0 +1,45 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "pieranunzi",
+  "nombre": "Enrico Pieranunzi",
+  "nacimiento": {
+    "anio": 1949,
+    "lugar": "Roma"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "piano"
+  ],
+  "corrientes": [
+    "ecm"
+  ],
+  "regiones": [
+    "europa-occidental"
+  ],
+  "spotify": "https://open.spotify.com/artist/5vACdMa2kY7jHnlJwqYRKP",
+  "resumen": "Pianista romano que une la formación clásica con el jazz más lírico. Acompañó a Chet Baker y grabó más de sesenta discos.",
+  "epocas": [
+    {
+      "titulo": "El trío en vivo",
+      "desde": 2001,
+      "hasta": 2001,
+      "texto": "",
+      "discoClave": {
+        "disco": "live-in-paris-pieranunzi",
+        "explicacion": "Tres noches en un club de París."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-enrico-pieranunzi"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "live-in-paris-pieranunzi"
+  ]
+}

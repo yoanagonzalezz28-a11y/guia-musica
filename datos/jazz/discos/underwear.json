@@ -1,0 +1,105 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "nordicos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1012",
+  "lugar": "Arne Bendiksen Studio, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/11sigvTbeMSzA1VZWNvgva",
+    "tituloEnSpotify": "Underwear",
+    "via": "api-spotify"
+  },
+  "id": "underwear",
+  "titulo": "Underwear",
+  "credito": "Bobo Stenson",
+  "lideres": [
+    "stenson"
+  ],
+  "grabacion": {
+    "desde": 1971,
+    "hasta": 1971,
+    "detalle": "18 y 19 de mayo de 1971"
+  },
+  "edicion": {
+    "anio": 1971,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "stenson",
+      "nombre": "Bobo Stenson",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "arild-andersen",
+      "nombre": "Arild Andersen",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "jon-christensen",
+      "nombre": "Jon Christensen",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "El debut de Stenson no tiene nada del hielo que se le suele colgar al jazz nórdico. Es un trío joven y con hambre, que arranca a toda velocidad y se da permiso para romper la forma. Christensen y Andersen no acompañan: empujan, frenan y discuten. Cuando baja la calma, aparece el pianista lírico que vendría después."
+  ],
+  "ids": {
+    "musicbrainz": "5f8072bd-7f6f-4566-9e25-2697588c0c2e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Underwear_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Underwear (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición e1df7812-538e-4d64-ae9e-b035dfee3838 (1971)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Underwear",
+      "duracion": 458
+    },
+    {
+      "titulo": "Luberon",
+      "duracion": 556
+    },
+    {
+      "titulo": "Test",
+      "duracion": 215
+    },
+    {
+      "titulo": "Tant W.",
+      "duracion": 532
+    },
+    {
+      "titulo": "Untitled",
+      "duracion": 234
+    },
+    {
+      "titulo": "Rudolf",
+      "duracion": 373
+    }
+  ],
+  "temasFuente": "Spotify"
+}

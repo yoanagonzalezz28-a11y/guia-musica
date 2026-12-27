@@ -1,0 +1,45 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "art-lande",
+  "nombre": "Art Lande",
+  "nacimiento": {
+    "anio": 1947,
+    "lugar": "Nueva York"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "piano"
+  ],
+  "corrientes": [
+    "ecm"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/5GNVKLmrTOv0aWF6ZCyvPU",
+  "resumen": "Pianista neoyorquino instalado en California. Grabó a dúo con Jan Garbarek y armó el cuarteto Rubisa Patrol, con melodías que parecen cuentos.",
+  "epocas": [
+    {
+      "titulo": "Rubisa Patrol",
+      "desde": 1973,
+      "hasta": 1976,
+      "texto": "",
+      "discoClave": {
+        "disco": "rubisa-patrol",
+        "explicacion": "El cuarteto con Mark Isham."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-art-lande"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "rubisa-patrol"
+  ]
+}

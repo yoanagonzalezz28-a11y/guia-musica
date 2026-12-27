@@ -1,0 +1,106 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1128",
+  "lugar": "Talent Studio, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/35dCqaXt9CiiRnLW5ypKG9",
+    "tituloEnSpotify": "New Directions",
+    "via": "api-spotify"
+  },
+  "id": "new-directions",
+  "titulo": "New Directions",
+  "credito": "Jack DeJohnette",
+  "lideres": [
+    "dejohnette"
+  ],
+  "grabacion": {
+    "desde": 1978,
+    "hasta": 1978,
+    "detalle": "Junio de 1978"
+  },
+  "edicion": {
+    "anio": 1978,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería, piano"
+    },
+    {
+      "musico": "abercrombie",
+      "nombre": "John Abercrombie",
+      "instrumento": "guitarra eléctrica, mandolina eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Lester Bowie",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Gomez",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "La trompeta burlona de Lester Bowie, la guitarra nublada de Abercrombie, el contrabajo de Eddie Gómez y DeJohnette moviendo los hilos. En los papeles no pega nada con nada, y ahí está la gracia. \"Bayou Fever\" avanza como una lancha en un pantano, y \"Silver Hollow\", con DeJohnette al piano, cierra con ternura."
+  ],
+  "ids": {
+    "musicbrainz": "f138d127-e545-3d9e-9a5f-4c05efb501f1",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "New_Directions_(Jack_DeJohnette_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"New Directions (Jack DeJohnette album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 670a1fe8-33a5-4361-bad1-f1a14ef79f15 (1978)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Bayou Fever",
+      "duracion": 520
+    },
+    {
+      "titulo": "Where Or Wayne",
+      "duracion": 746
+    },
+    {
+      "titulo": "Dream Stalker",
+      "duracion": 356
+    },
+    {
+      "titulo": "One Handed Woman",
+      "duracion": 650
+    },
+    {
+      "titulo": "Silver Hollow",
+      "duracion": 507
+    }
+  ],
+  "temasFuente": "Spotify"
+}

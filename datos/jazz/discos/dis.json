@@ -1,0 +1,106 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "nordicos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1093",
+  "lugar": "Talent Studio, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4kAj6eOBDXqJEmB3vv0TCC",
+    "tituloEnSpotify": "Dis",
+    "via": "api-spotify"
+  },
+  "id": "dis",
+  "titulo": "Dis",
+  "credito": "Jan Garbarek",
+  "lideres": [
+    "garbarek"
+  ],
+  "grabacion": {
+    "desde": 1976,
+    "hasta": 1976,
+    "detalle": "Diciembre de 1976"
+  },
+  "edicion": {
+    "anio": 1977,
+    "detalle": "Mayo de 1977"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "garbarek",
+      "nombre": "Jan Garbarek",
+      "instrumento": "saxo tenor, saxo soprano, flauta de madera"
+    },
+    {
+      "musico": "towner",
+      "nombre": "Ralph Towner",
+      "instrumento": "guitarra de doce cuerdas, guitarra clásica"
+    },
+    {
+      "musico": null,
+      "nombre": "Den Norske Messingsekstett",
+      "instrumento": "vientos de metal",
+      "nota": "en \"Skygger\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Acá toca el viento, y no es una forma de decir: en tres temas se escucha un arpa eólica, un instrumento que suena solo con el aire. Encima, el saxo de Garbarek llama como desde lo alto de un fiordo y Towner le contesta con doce cuerdas. Quizás el disco que mejor explica qué se entiende por \"sonido ECM\"."
+  ],
+  "ids": {
+    "musicbrainz": "c01a251e-a981-3916-bc74-73773a74e8ac",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Dis_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Dis (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 8f556c81-c1e5-4b7f-9209-509f8121d94a (1977)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Vandrere",
+      "duracion": 820
+    },
+    {
+      "titulo": "Krusning",
+      "duracion": 340
+    },
+    {
+      "titulo": "Viddene",
+      "duracion": 341
+    },
+    {
+      "titulo": "Skygger",
+      "duracion": 615
+    },
+    {
+      "titulo": "Yr",
+      "duracion": 359
+    },
+    {
+      "titulo": "Dis",
+      "duracion": 477
+    }
+  ],
+  "temasFuente": "Spotify"
+}

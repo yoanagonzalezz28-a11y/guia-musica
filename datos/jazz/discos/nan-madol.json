@@ -1,0 +1,155 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "nordicos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Alppi Studio, Helsinki",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0N7Ru7YZ5wyfGfwEWT7KHX",
+    "tituloEnSpotify": "Nan Madol",
+    "via": "api-spotify"
+  },
+  "id": "nan-madol",
+  "titulo": "Nan Madol",
+  "credito": "Edward Vesala",
+  "lideres": [
+    "edward-vesala"
+  ],
+  "grabacion": {
+    "desde": 1974,
+    "hasta": 1974,
+    "detalle": "25 y 26 de abril de 1974"
+  },
+  "edicion": {
+    "anio": 1974,
+    "detalle": "En JAPO; ECM lo reeditó en 1976"
+  },
+  "sello": "JAPO",
+  "musicos": [
+    {
+      "musico": "edward-vesala",
+      "nombre": "Edward Vesala",
+      "instrumento": "batería, percusión, flauta, arpa"
+    },
+    {
+      "musico": null,
+      "nombre": "Teppo Hauta-aho",
+      "instrumento": "contrabajo, voz",
+      "nota": "en \"Nan Madol\", \"The Way Of....\", \"Areous Vlor Ta\" y \"The Wind\""
+    },
+    {
+      "musico": null,
+      "nombre": "Sakari Kukko",
+      "instrumento": "flauta",
+      "nota": "en \"Nan Madol\""
+    },
+    {
+      "musico": null,
+      "nombre": "Elisabeth Leistola",
+      "instrumento": "arpa",
+      "nota": "en \"The Way Of....\""
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Mariano",
+      "instrumento": "saxo alto, flauta",
+      "nota": "en \"Areous Vlor Ta\" y \"The Wind\""
+    },
+    {
+      "musico": null,
+      "nombre": "Pentti Lahti",
+      "instrumento": "saxo soprano, clarinete bajo",
+      "nota": "en \"Areous Vlor Ta\" y \"The Wind\""
+    },
+    {
+      "musico": null,
+      "nombre": "Seppo Paakkunainen",
+      "instrumento": "saxo soprano, flauta",
+      "nota": "en \"Areous Vlor Ta\" y \"The Wind\""
+    },
+    {
+      "musico": null,
+      "nombre": "Juhani Aaltonen",
+      "instrumento": "saxo tenor, saxo soprano, flauta, voz",
+      "nota": "no toca en \"Call From The See\""
+    },
+    {
+      "musico": null,
+      "nombre": "Mircea Stan",
+      "instrumento": "trombón",
+      "nota": "en \"Areous Vlor Ta\""
+    },
+    {
+      "musico": null,
+      "nombre": "Kaj Backlund",
+      "instrumento": "trompeta",
+      "nota": "en \"Nan Madol\", \"The Way Of....\" y \"Areous Vlor Ta\""
+    },
+    {
+      "musico": null,
+      "nombre": "Juhani Poutanen",
+      "instrumento": "violín, viola, voz",
+      "nota": "en \"Nan Madol\", \"The Way Of....\", \"Areous Vlor Ta\" y \"The Wind\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Nan Madol es una ciudad en ruinas construida sobre el mar, en el Pacífico, y este disco tiene algo de esa imagen. El finlandés Vesala compone como quien arma un ritual: campanas, flautas, voces, y de golpe un grupo grande que estalla. Es misterioso sin ser frío, y no se parece a casi nada."
+  ],
+  "ids": {
+    "musicbrainz": "0388c2bc-ee19-4fcb-b75b-bfb2b3d39d06",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Nan_Madol_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Nan Madol (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición e61f3a89-7bfc-33ee-b410-0d20ec1bbea3 (1974)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Nan Madol",
+      "duracion": 362
+    },
+    {
+      "titulo": "Love For Living",
+      "duracion": 228
+    },
+    {
+      "titulo": "Call From The See",
+      "duracion": 119
+    },
+    {
+      "titulo": "The Way Of....",
+      "duracion": 729
+    },
+    {
+      "titulo": "Areous Vlor Ta",
+      "duracion": 759
+    },
+    {
+      "titulo": "The Wind",
+      "duracion": 563
+    }
+  ],
+  "temasFuente": "Spotify"
+}

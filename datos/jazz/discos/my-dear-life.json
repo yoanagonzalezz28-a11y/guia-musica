@@ -1,0 +1,129 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "japon"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "VIJ-6001",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7dn9EVB0Joi88kXKeFR1qD",
+    "tituloEnSpotify": "マイ・ディア・ライフ",
+    "via": "api-spotify"
+  },
+  "id": "my-dear-life",
+  "titulo": "My Dear Life",
+  "credito": "Sadao Watanabe",
+  "lideres": [
+    "sadao-watanabe"
+  ],
+  "grabacion": {
+    "desde": 1977,
+    "hasta": 1977,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1977,
+    "detalle": null
+  },
+  "sello": "Flying Disk",
+  "musicos": [
+    {
+      "musico": "sadao-watanabe",
+      "nombre": "Sadao Watanabe",
+      "instrumento": "vientos de madera"
+    },
+    {
+      "musico": null,
+      "nombre": "Hiroshi Fukumura",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Grusin",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Lee Ritenour",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Rainey",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Harvey Mason",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Forman",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según MusicBrainz.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "Watanabe se juntó con los músicos de sesión más finos de Los Ángeles y salió un disco soleado. Hay safaris, sambas y atardeceres desde los títulos mismos, y una versión de la canción africana \"Malaika\" que derrite. \"My Dear Life\" era también el nombre de su programa de radio, que duró veinte años."
+  ],
+  "ids": {
+    "musicbrainz": "d71e9d1c-8678-4e42-bf0c-38d2e5ad97d9",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 06498bc1-963a-40d6-beb1-1f87be02d14a (1977)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Massai Talk",
+      "duracion": 434
+    },
+    {
+      "titulo": "Safari",
+      "duracion": 427
+    },
+    {
+      "titulo": "Hunting World",
+      "duracion": 257
+    },
+    {
+      "titulo": "L.A. Sunset",
+      "duracion": 163
+    },
+    {
+      "titulo": "Samba em Praia",
+      "duracion": 353
+    },
+    {
+      "titulo": "Music Break",
+      "duracion": 230
+    },
+    {
+      "titulo": "Malaika",
+      "duracion": 232
+    },
+    {
+      "titulo": "My Dear Life",
+      "duracion": 353
+    }
+  ],
+  "temasFuente": "Spotify"
+}

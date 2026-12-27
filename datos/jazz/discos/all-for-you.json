@@ -1,0 +1,141 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Power Station, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2LYiJRZef5U6fmTH7hfsAg",
+    "tituloEnSpotify": "All For You (A Dedication To The Nat King Cole Trio)",
+    "via": "api-spotify"
+  },
+  "id": "all-for-you",
+  "titulo": "All for You: A Dedication to the Nat King Cole Trio",
+  "credito": "Diana Krall",
+  "lideres": [
+    "diana-krall"
+  ],
+  "grabacion": {
+    "desde": 1995,
+    "hasta": 1995,
+    "detalle": "3 a 8 de octubre de 1995"
+  },
+  "edicion": {
+    "anio": 1996,
+    "detalle": "Marzo de 1996"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "diana-krall",
+      "nombre": "Diana Krall",
+      "instrumento": "piano, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Russell Malone",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Keller",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Benny Green",
+      "instrumento": "piano",
+      "nota": "en \"If I Had You\""
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Kroon",
+      "instrumento": "percusión",
+      "nota": "en \"Boulevard Of Broken Dreams\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Krall toma el formato del trío de Nat King Cole, piano, guitarra y contrabajo, y lo hace propio con esa voz ronca que nunca se apura. \"Frim Fram Sauce\" es puro juego y \"Boulevard of Broken Dreams\" es puro humo. Russell Malone, en guitarra, merece tanta atención como ella."
+  ],
+  "ids": {
+    "musicbrainz": "31b0b13b-2348-3b41-9431-7b08a73231bc",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "All_for_You:_A_Dedication_to_the_Nat_King_Cole_Trio"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"All for You: A Dedication to the Nat King Cole Trio\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 3aaa4ab4-a880-4e1d-93ac-7d110a0e5458 (1996)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "I'm An Errand Girl For Rhythm",
+      "duracion": 176
+    },
+    {
+      "titulo": "Gee Baby, Ain't I Good To You",
+      "duracion": 247
+    },
+    {
+      "titulo": "You Call It Madness",
+      "duracion": 277
+    },
+    {
+      "titulo": "Frim Fram Sauce",
+      "duracion": 301
+    },
+    {
+      "titulo": "Boulevard Of Broken Dreams",
+      "duracion": 387
+    },
+    {
+      "titulo": "Baby Baby All The Time",
+      "duracion": 216
+    },
+    {
+      "titulo": "Hit That Jive Jack",
+      "duracion": 257
+    },
+    {
+      "titulo": "You're Looking At Me",
+      "duracion": 333
+    },
+    {
+      "titulo": "I'm Thru With Love",
+      "duracion": 266
+    },
+    {
+      "titulo": "Deed I Do",
+      "duracion": 212
+    },
+    {
+      "titulo": "A Blossom Fell",
+      "duracion": 313
+    },
+    {
+      "titulo": "If I Had You",
+      "duracion": 297
+    }
+  ],
+  "temasFuente": "Spotify"
+}

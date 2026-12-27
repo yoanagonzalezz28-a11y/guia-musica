@@ -1,0 +1,110 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3pXS2PajJ2HXkgTMhTZlh9",
+    "tituloEnSpotify": "Steppin' With",
+    "via": "api-spotify"
+  },
+  "id": "steppin",
+  "titulo": "Steppin' with the World Saxophone Quartet",
+  "credito": "World Saxophone Quartet",
+  "lideres": [
+    "world-saxophone-quartet"
+  ],
+  "grabacion": {
+    "desde": 1978,
+    "hasta": 1978,
+    "detalle": "Diciembre de 1978"
+  },
+  "edicion": {
+    "anio": 1979,
+    "detalle": null
+  },
+  "sello": "Black Saint",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Hamiet Bluiett",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": "hemphill",
+      "nombre": "Julius Hemphill",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Oliver Lake",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "david-murray",
+      "nombre": "David Murray",
+      "instrumento": "saxo tenor"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Cuatro saxos y nada más: ni batería, ni bajo, ni piano. No hacen falta, porque Bluiett marca el piso con el barítono y los otros tres corren por arriba. \"Steppin'\" arranca con un paso tan contagioso que dan ganas de seguirlo por la calle, y \"R & B\" cumple lo que promete el nombre."
+  ],
+  "ids": {
+    "musicbrainz": "2db0b559-5c75-4ccd-9d8f-5ce34b3e2ae3",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Steppin'_with_the_World_Saxophone_Quartet"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Steppin' with the World Saxophone Quartet\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 52ec9600-be4a-4bf4-95b4-65533075aee7 (1979)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Steppin'",
+      "duracion": 548
+    },
+    {
+      "titulo": "Ra-ta-ta",
+      "duracion": 327
+    },
+    {
+      "titulo": "Dream Scheme",
+      "duracion": 439
+    },
+    {
+      "titulo": "P. O. In Cairo",
+      "duracion": 648
+    },
+    {
+      "titulo": "Hearts",
+      "duracion": 181
+    },
+    {
+      "titulo": "R & B",
+      "duracion": 521
+    }
+  ],
+  "temasFuente": "Spotify"
+}

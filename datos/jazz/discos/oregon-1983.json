@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1258",
+  "lugar": "Tonstudio Bauer, Ludwigsburg",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6rLKhqk3zLtbanKUBo2kPT",
+    "tituloEnSpotify": "Oregon",
+    "via": "api-spotify"
+  },
+  "id": "oregon-1983",
+  "titulo": "Oregon",
+  "credito": "Oregon",
+  "lideres": [
+    "oregon"
+  ],
+  "grabacion": {
+    "desde": 1983,
+    "hasta": 1983,
+    "detalle": "Febrero de 1983"
+  },
+  "edicion": {
+    "anio": 1983,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "towner",
+      "nombre": "Ralph Towner",
+      "instrumento": "guitarra clásica, guitarra de doce cuerdas, piano, sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul McCandless",
+      "instrumento": "saxo soprano, oboe, corno inglés, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Glen Moore",
+      "instrumento": "contrabajo, violín, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Collin Walcott",
+      "instrumento": "sitar, percusión, voz"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Los cuatro de siempre, con un juguete nuevo: Towner suma un sintetizador a las guitarras, y el grupo más acústico del mundo se anima a las nubes electrónicas. \"The Rapids\" corre como el río del título. Hay improvisaciones colectivas y también melodías de cámara, como \"Beside a Brook\", con el oboe adelante."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Oregon_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Oregon (album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Rapids",
+      "duracion": 505
+    },
+    {
+      "titulo": "Beacon",
+      "duracion": 172
+    },
+    {
+      "titulo": "Taos",
+      "duracion": 371
+    },
+    {
+      "titulo": "Beside A Brook",
+      "duracion": 259
+    },
+    {
+      "titulo": "Arianna",
+      "duracion": 386
+    },
+    {
+      "titulo": "There Was No Moon That Night",
+      "duracion": 438
+    },
+    {
+      "titulo": "Skyline",
+      "duracion": 78
+    },
+    {
+      "titulo": "Impending Bloom",
+      "duracion": 472
+    }
+  ],
+  "temasFuente": "Spotify"
+}

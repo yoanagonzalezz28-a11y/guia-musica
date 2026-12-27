@@ -1,0 +1,127 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Studio Marcadet, La Plaine Saint-Denis, y Clinton Recording Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2DGmySyHoazP3A6oYdPUvL",
+    "tituloEnSpotify": "The Essence, Pt. 1",
+    "via": "api-spotify"
+  },
+  "id": "the-essence-part-one",
+  "titulo": "The Essence, Part One",
+  "credito": "Ahmad Jamal",
+  "lideres": [
+    "jamal"
+  ],
+  "grabacion": {
+    "desde": 1994,
+    "hasta": 1995,
+    "detalle": "30 y 31 de octubre de 1994, y 6 y 7 de febrero de 1995"
+  },
+  "edicion": {
+    "anio": 1995,
+    "detalle": null
+  },
+  "sello": "Birdology",
+  "musicos": [
+    {
+      "musico": "jamal",
+      "nombre": "Ahmad Jamal",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "James Cammack",
+      "instrumento": "contrabajo",
+      "nota": "no toca en \"The Essence\" ni en \"Autumn Leaves\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jamil Nasser",
+      "instrumento": "contrabajo",
+      "nota": "en \"The Essence\" y \"Autumn Leaves\""
+    },
+    {
+      "musico": null,
+      "nombre": "Idris Muhammad",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Manolo Badrena",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "George Coleman",
+      "instrumento": "saxo tenor",
+      "nota": "en \"The Essence\" y \"Autumn Leaves\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Jamal ya había pasado los 60 y toca con un hambre de veinteañero. Sigue siendo el maestro del silencio: deja un hueco, espera, y cuando vuelve te sacude con las dos manos. En \"The Essence\" y en \"Autumn Leaves\" se suma el saxo de George Coleman, y la banda se pone a hervir."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Essence_Part_One"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Essence Part One\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Flight",
+      "duracion": 392
+    },
+    {
+      "titulo": "Toulouse",
+      "duracion": 416
+    },
+    {
+      "titulo": "The Essence",
+      "duracion": 614
+    },
+    {
+      "titulo": "Lover Man",
+      "duracion": 349
+    },
+    {
+      "titulo": "Catalina",
+      "duracion": 404
+    },
+    {
+      "titulo": "Autumn Leaves",
+      "duracion": 418
+    },
+    {
+      "titulo": "Street of Dreams",
+      "duracion": 333
+    },
+    {
+      "titulo": "Bahia",
+      "duracion": 395
+    }
+  ],
+  "temasFuente": "Spotify"
+}

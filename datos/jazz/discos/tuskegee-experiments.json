@@ -1,0 +1,163 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6wXtsn2h8lfvfbH2EXSNCI",
+    "tituloEnSpotify": "Tuskegee Experiments",
+    "via": "api-spotify"
+  },
+  "id": "tuskegee-experiments",
+  "titulo": "Tuskegee Experiments",
+  "credito": "Don Byron",
+  "lideres": [
+    "don-byron"
+  ],
+  "grabacion": {
+    "desde": 1990,
+    "hasta": 1991,
+    "detalle": "Noviembre de 1990 y julio de 1991"
+  },
+  "edicion": {
+    "anio": 1992,
+    "detalle": null
+  },
+  "sello": "Elektra Nonesuch",
+  "musicos": [
+    {
+      "musico": "don-byron",
+      "nombre": "Don Byron",
+      "instrumento": "clarinete, clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Greta Buck",
+      "instrumento": "violín"
+    },
+    {
+      "musico": "frisell",
+      "nombre": "Bill Frisell",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Berkovitz",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Edsel Gomez",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Richie Schwarz",
+      "instrumento": "marimba"
+    },
+    {
+      "musico": null,
+      "nombre": "Kenny Davis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Lonnie Plaxico",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Pheeroan akLaff",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Ralph Peterson Jr.",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Sadiq",
+      "instrumento": "recitado",
+      "nota": "en \"Tuskegee Experiment\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "El título nombra una vergüenza real: durante cuarenta años, en Alabama, se estudió la sífilis en cientos de hombres negros sin decirles qué tenían. Byron convierte esa bronca en un debut enorme y devuelve el clarinete al centro del jazz. Cabe de todo, de Duke Ellington a una canción de Schumann."
+  ],
+  "ids": {
+    "musicbrainz": "4db2649e-1647-3f27-9825-927c0fb13a8c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Tuskegee_Experiments_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Tuskegee Experiments (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición cb39fc1c-d96a-4b7a-8bc4-080f822b28f6 (1992)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Waltz for Ellen",
+      "duracion": 190
+    },
+    {
+      "titulo": "Tuskegee Strutter's Ball",
+      "duracion": 496
+    },
+    {
+      "titulo": "In Memoriam: Uncle Dan",
+      "duracion": 327
+    },
+    {
+      "titulo": "Next Love",
+      "duracion": 597
+    },
+    {
+      "titulo": "Tears",
+      "duracion": 498
+    },
+    {
+      "titulo": "Main Stem",
+      "duracion": 453
+    },
+    {
+      "titulo": "Diego Rivera",
+      "duracion": 567
+    },
+    {
+      "titulo": "Tuskegee Experiment",
+      "duracion": 391
+    },
+    {
+      "titulo": "Auf einer Burg",
+      "duracion": 210
+    }
+  ],
+  "temasFuente": "Spotify"
+}

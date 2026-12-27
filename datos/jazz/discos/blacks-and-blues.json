@@ -1,0 +1,160 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "personal",
+      "texto": "John Rowin, Ron Brown y King Errisson figuran en MusicBrainz y no en Wikipedia."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "The Sound Factory, Hollywood",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1zCeavwN7ZhPIGR5phKxJv",
+    "tituloEnSpotify": "Blacks And Blues",
+    "via": "api-spotify"
+  },
+  "id": "blacks-and-blues",
+  "titulo": "Blacks and Blues",
+  "credito": "Bobbi Humphrey",
+  "lideres": [
+    "bobbi-humphrey"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": "6 a 8 de junio de 1973"
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "bobbi-humphrey",
+      "nombre": "Bobbi Humphrey",
+      "instrumento": "flauta, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Mizell",
+      "instrumento": "arreglos, dirección, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Fonce Mizell",
+      "instrumento": "clavinet, trompeta, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Jerry Peters",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Freddie Perren",
+      "instrumento": "sintetizador, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "David T. Walker",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "John Rowin",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Rainey",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Ron Brown",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Harvey Mason",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "King Errisson",
+      "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Stephanie Spruill",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Davis",
+      "instrumento": "voz"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Flauta, groove y un sol que entra por todos lados. Los hermanos Mizell, los mismos que trabajaban con Donald Byrd, le arman a Humphrey una base de funk suave en la que ella flota sin esfuerzo. \"Harlem River Drive\" es para manejar de noche con la ventanilla baja; \"Chicago, Damn\" tiene un poco más de calle."
+  ],
+  "ids": {
+    "musicbrainz": "0f7026b9-cd84-3ba0-9111-41ad762f97b7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Blacks_and_Blues"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Blacks and Blues\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición e649a86b-a0b7-3811-a415-fc7b50c4d383 (1973)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Chicago, Damn",
+      "duracion": 393
+    },
+    {
+      "titulo": "Harlem River Drive",
+      "duracion": 471
+    },
+    {
+      "titulo": "Just A Love Child",
+      "duracion": 395
+    },
+    {
+      "titulo": "Blacks And Blues",
+      "duracion": 279
+    },
+    {
+      "titulo": "Jasper Country Man",
+      "duracion": 316
+    },
+    {
+      "titulo": "Baby's Gone",
+      "duracion": 529
+    }
+  ],
+  "temasFuente": "Spotify"
+}

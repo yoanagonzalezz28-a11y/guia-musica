@@ -1,0 +1,108 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "A-9120",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3EeViYdRAbHKKmIub6qqCm",
+    "tituloEnSpotify": "Expression",
+    "via": "api-spotify"
+  },
+  "id": "expression",
+  "titulo": "Expression",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1967,
+    "hasta": 1967,
+    "detalle": "15 de febrero y 7 de marzo de 1967"
+  },
+  "edicion": {
+    "anio": 1967,
+    "detalle": "Septiembre de 1967"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor, flauta"
+    },
+    {
+      "musico": "sanders",
+      "nombre": "Pharoah Sanders",
+      "instrumento": "flauta, flautín, pandereta",
+      "nota": "en \"To Be\""
+    },
+    {
+      "musico": "alice",
+      "nombre": "Alice Coltrane",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Rashied Ali",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Coltrane murió en julio de 1967 y este disco salió dos meses después. \"Ogunde\" es breve y serena, y en \"To Be\" deja el saxo y toca la flauta junto a la de Pharoah Sanders, algo rarísimo en él. El resto quema. Es una despedida sin tristeza, de alguien que seguía buscando."
+  ],
+  "ids": {
+    "musicbrainz": "d3853000-fd91-3b3d-a8bf-9659298be1e4",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Expression_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Expression (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 1feabe55-a77c-38c1-ad96-7072882140a8 (1967)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Ogunde",
+      "duracion": 218
+    },
+    {
+      "titulo": "To Be",
+      "duracion": 982
+    },
+    {
+      "titulo": "Offering",
+      "duracion": 507
+    },
+    {
+      "titulo": "Expression",
+      "duracion": 652
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,234 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "No se encontró la fecha exacta de la grabación; se pone el año de la edición."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "79612",
+  "lugar": "Ambient Recording Company, Stamford, Connecticut",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2nhSdJZ66jfyR21dXVujX2",
+    "tituloEnSpotify": "Songs Without Words",
+    "via": "api-spotify"
+  },
+  "id": "songs-without-words",
+  "titulo": "Songs Without Words",
+  "credito": "Fred Hersch",
+  "lideres": [
+    "hersch"
+  ],
+  "grabacion": {
+    "desde": 2001,
+    "hasta": 2001,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2001,
+    "detalle": "20 de marzo de 2001; caja de tres discos"
+  },
+  "sello": "Nonesuch",
+  "musicos": [
+    {
+      "musico": "hersch",
+      "nombre": "Fred Hersch",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jamey Haddad",
+      "instrumento": "percusión",
+      "nota": "en \"Child's Song\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ralph Alessi",
+      "instrumento": "trompeta, fliscorno",
+      "nota": "en \"Up in the Air\", \"Fall\" y \"Everytime We Say Goodbye\""
+    },
+    {
+      "musico": null,
+      "nombre": "Rich Perry",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Fall\" y \"Everytime We Say Goodbye\""
+    },
+    {
+      "musico": null,
+      "nombre": "Reid Anderson",
+      "instrumento": "contrabajo",
+      "nota": "en \"Fall\" y \"Everytime We Say Goodbye\""
+    },
+    {
+      "musico": null,
+      "nombre": "Nasheet Waits",
+      "instrumento": "batería",
+      "nota": "en \"Fall\" y \"Everytime We Say Goodbye\""
+    },
+    {
+      "musico": null,
+      "nombre": "Drew Gress",
+      "instrumento": "contrabajo",
+      "nota": "en \"Easy to Love\""
+    },
+    {
+      "musico": null,
+      "nombre": "Tom Rainey",
+      "instrumento": "batería",
+      "nota": "en \"Easy to Love\" y \"Let's Do It\""
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Tres discos en uno, casi todo a piano solo: el primero con temas propios, el segundo con clásicos del jazz y el tercero con canciones de Cole Porter. Hersch toca pensando en la letra aunque nadie la cante, y se nota. No hace falta escucharlo de un tirón: elegí un disco por noche."
+  ],
+  "ids": {
+    "musicbrainz": "fca2c6c9-8bca-4c88-93b2-dff3ae8da787",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "nonesuch-songs-without-words",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Song Without Words #1: Aria",
+      "duracion": 418
+    },
+    {
+      "titulo": "Song Without Words #2: Ballad",
+      "duracion": 354
+    },
+    {
+      "titulo": "Song Without Words #3: Tango",
+      "duracion": 336
+    },
+    {
+      "titulo": "Song Without Words #4: Duet",
+      "duracion": 353
+    },
+    {
+      "titulo": "Song Without Words #5: The Moon's Lullaby",
+      "duracion": 398
+    },
+    {
+      "titulo": "Song Without Words #6: Waltz",
+      "duracion": 193
+    },
+    {
+      "titulo": "Child's Song",
+      "duracion": 612
+    },
+    {
+      "titulo": "Up in the Air",
+      "duracion": 348
+    },
+    {
+      "titulo": "Heartsong",
+      "duracion": 336
+    },
+    {
+      "titulo": "Sarabande",
+      "duracion": 394
+    },
+    {
+      "titulo": "Work",
+      "duracion": 316
+    },
+    {
+      "titulo": "Caravan",
+      "duracion": 415
+    },
+    {
+      "titulo": "The Wind",
+      "duracion": 433
+    },
+    {
+      "titulo": "Con Alma",
+      "duracion": 313
+    },
+    {
+      "titulo": "Fall",
+      "duracion": 389
+    },
+    {
+      "titulo": "Winter Sweet",
+      "duracion": 318
+    },
+    {
+      "titulo": "Whisper Not",
+      "duracion": 404
+    },
+    {
+      "titulo": "Miyako",
+      "duracion": 467
+    },
+    {
+      "titulo": "Duke Ellington's Sound of Love / Jump Monk",
+      "duracion": 357
+    },
+    {
+      "titulo": "Mood Indigo",
+      "duracion": 353
+    },
+    {
+      "titulo": "Get Out of Town",
+      "duracion": 328
+    },
+    {
+      "titulo": "So in Love",
+      "duracion": 470
+    },
+    {
+      "titulo": "From This Moment On",
+      "duracion": 368
+    },
+    {
+      "titulo": "Don't Fence Me In",
+      "duracion": 309
+    },
+    {
+      "titulo": "Everytime We Say Goodbye",
+      "duracion": 359
+    },
+    {
+      "titulo": "All of You",
+      "duracion": 349
+    },
+    {
+      "titulo": "Easy to Love",
+      "duracion": 317
+    },
+    {
+      "titulo": "I Concentrate on You",
+      "duracion": 452
+    },
+    {
+      "titulo": "You're the Top",
+      "duracion": 404
+    },
+    {
+      "titulo": "Let's Do It",
+      "duracion": 174
+    }
+  ],
+  "temasFuente": "Spotify"
+}

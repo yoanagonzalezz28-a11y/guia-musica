@@ -1,0 +1,137 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "511 110-2",
+  "lugar": "BMG Recording Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/46Nud1h9wn7KUqRKGtI0MP",
+    "tituloEnSpotify": "You Gotta Pay The Band",
+    "via": "api-spotify"
+  },
+  "id": "you-gotta-pay-the-band",
+  "titulo": "You Gotta Pay the Band",
+  "credito": "Abbey Lincoln",
+  "lideres": [
+    "abbey"
+  ],
+  "grabacion": {
+    "desde": 1991,
+    "hasta": 1991,
+    "detalle": "25 y 26 de febrero de 1991"
+  },
+  "edicion": {
+    "anio": 1991,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "abbey",
+      "nombre": "Abbey Lincoln",
+      "instrumento": "voz"
+    },
+    {
+      "musico": "getz",
+      "nombre": "Stan Getz",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hank-jones",
+      "nombre": "Hank Jones",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "haden",
+      "nombre": "Charlie Haden",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Johnson",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Maxine Roach",
+      "instrumento": "viola",
+      "nota": "en \"Bird Alone\" y \"A Time For Love\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Abbey Lincoln canta como quien cuenta la verdad, sin adornar nada. Al lado tiene a Stan Getz en una de sus últimas grabaciones, y cada vez que entra el saxo se te hace un nudo. \"Bird Alone\" abre con una soledad enorme, y el tema del título recuerda con una sonrisa que la fiesta siempre se paga."
+  ],
+  "ids": {
+    "musicbrainz": "dec66af9-762b-37a6-a075-1242d4b999a7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "You_Gotta_Pay_the_Band"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"You Gotta Pay the Band\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición d9071bc4-19d5-4016-9cb1-1431b7f706d5 (1991)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Bird Alone",
+      "duracion": 513
+    },
+    {
+      "titulo": "I'm In Love",
+      "duracion": 371
+    },
+    {
+      "titulo": "You Gotta Pay The Band",
+      "duracion": 287
+    },
+    {
+      "titulo": "Brother? Can You Spare A Dime?",
+      "duracion": 405
+    },
+    {
+      "titulo": "You Made Me Funny",
+      "duracion": 183
+    },
+    {
+      "titulo": "And How I Hoped For Your Love",
+      "duracion": 216
+    },
+    {
+      "titulo": "When I'm Called Home",
+      "duracion": 324
+    },
+    {
+      "titulo": "Summer Wishes, Winter Dreams",
+      "duracion": 386
+    },
+    {
+      "titulo": "Up Jumped Spring",
+      "duracion": 276
+    },
+    {
+      "titulo": "A Time For Love",
+      "duracion": 520
+    }
+  ],
+  "temasFuente": "Spotify"
+}

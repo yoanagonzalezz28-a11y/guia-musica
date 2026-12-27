@@ -1,0 +1,162 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "nigeria"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "COMET 020",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5yzzvJinNh6q3305O3RuTQ",
+    "tituloEnSpotify": "HomeCooking",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "homecooking",
+  "titulo": "HomeCooking",
+  "credito": "Tony Allen",
+  "lideres": [
+    "tony-allen"
+  ],
+  "grabacion": {
+    "desde": 2002,
+    "hasta": 2002,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2002,
+    "detalle": "Septiembre de 2002"
+  },
+  "sello": "Comet",
+  "musicos": [
+    {
+      "musico": "tony-allen",
+      "nombre": "Tony Allen",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "César Anot",
+      "instrumento": "bajo, contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jeff Kellner",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Fixi",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "JP Dary",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Show Boy",
+      "instrumento": "saxo tenor, saxo barítono",
+      "nota": "en \"Home Cooking\""
+    },
+    {
+      "musico": null,
+      "nombre": "Sharpp Mike",
+      "instrumento": "trompeta, saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Roger Beaujolais",
+      "instrumento": "vibráfono",
+      "nota": "en \"Eparapo\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ty",
+      "instrumento": "voz",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Damon Albarn",
+      "instrumento": "voz",
+      "nota": "en \"Every Season\""
+    },
+    {
+      "musico": null,
+      "nombre": "Eska",
+      "instrumento": "voz",
+      "nota": "en \"What's Your Fashion\""
+    }
+  ],
+  "personalNota": "Personal reunido de extractos de Discogs y de la página de la reedición; puede faltar alguien.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "El baterista que inventó el afrobeat junto a Fela Kuti cocina en casa, y a la mesa se sienta gente de todos lados. Pasan el rapero Ty, la cantante Eska y Damon Albarn, de Blur, que canta en \"Every Season\". Los invitados cambian de tema en tema; lo que no cambia es esa batería elástica que hace bailar sin levantar la voz."
+  ],
+  "ids": {
+    "musicbrainz": "9919f10f-58f0-4542-a6e7-a4e93be6e739",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "discogs-homecooking",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Every Season",
+      "duracion": 247
+    },
+    {
+      "titulo": "Home Cooking",
+      "duracion": 284
+    },
+    {
+      "titulo": "Woman To Man",
+      "duracion": 288
+    },
+    {
+      "titulo": "Calling",
+      "duracion": 269
+    },
+    {
+      "titulo": "Don't Fight",
+      "duracion": 547
+    },
+    {
+      "titulo": "Kindness",
+      "duracion": 320
+    },
+    {
+      "titulo": "Jakelewah",
+      "duracion": 297
+    },
+    {
+      "titulo": "What's Your Fashion",
+      "duracion": 309
+    },
+    {
+      "titulo": "Crazy Afrobeat",
+      "duracion": 294
+    },
+    {
+      "titulo": "Eparapo",
+      "duracion": 432
+    }
+  ],
+  "temasFuente": "Spotify"
+}

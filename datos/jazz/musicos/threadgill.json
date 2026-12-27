@@ -1,0 +1,51 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "threadgill",
+  "nombre": "Henry Threadgill",
+  "nacimiento": {
+    "anio": 1944,
+    "lugar": "Chicago"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "saxo alto",
+    "flauta"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/0bSP8obSwEpc8XEOE7qc63",
+  "resumen": "Saxofonista, flautista y compositor de Chicago, famoso por armar grupos con instrumentos que nadie más junta. Ganó el premio Pulitzer de música en 2016.",
+  "epocas": [
+    {
+      "titulo": "De Air al Sextet",
+      "desde": 1977,
+      "hasta": 1983,
+      "texto": "",
+      "discoClave": {
+        "disco": "just-the-facts-and-pass-the-bucket",
+        "explicacion": "Un sexteto de siete con dos percusionistas."
+      },
+      "discos": [
+        "air-time",
+        "ming"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-henry-threadgill"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "just-the-facts-and-pass-the-bucket",
+    "air-time",
+    "ming"
+  ]
+}

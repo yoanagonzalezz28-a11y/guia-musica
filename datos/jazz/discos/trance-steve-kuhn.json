@@ -1,0 +1,118 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1052",
+  "lugar": "Generation Sound, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/67NWUIljAITfKFsdpI3Bsl",
+    "tituloEnSpotify": "Trance",
+    "via": "api-spotify"
+  },
+  "id": "trance-steve-kuhn",
+  "titulo": "Trance",
+  "credito": "Steve Kuhn",
+  "lideres": [
+    "steve-kuhn"
+  ],
+  "grabacion": {
+    "desde": 1974,
+    "hasta": 1974,
+    "detalle": "11 y 12 de noviembre de 1974"
+  },
+  "edicion": {
+    "anio": 1975,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "steve-kuhn",
+      "nombre": "Steve Kuhn",
+      "instrumento": "piano, piano eléctrico, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Swallow",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Sue Evans",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "El título está bien puesto: el primer tema da vueltas sobre sí mismo hasta que uno pierde la noción del tiempo. Kuhn pasa del piano al eléctrico, y Swallow y DeJohnette lo sostienen con un pulso que no descansa. Por momentos también pone la voz, y ahí el disco se vuelve casi una confesión."
+  ],
+  "ids": {
+    "musicbrainz": "d32d1ae9-4aa1-49d1-8ee8-0269cbc34d25",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Trance_(Steve_Kuhn_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Trance (Steve Kuhn album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 81300fe0-b709-43b9-9aaf-6454a872f168 (1975)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Trance",
+      "duracion": 360
+    },
+    {
+      "titulo": "A Change Of Face",
+      "duracion": 299
+    },
+    {
+      "titulo": "Squirt",
+      "duracion": 180
+    },
+    {
+      "titulo": "The Sandhouse",
+      "duracion": 227
+    },
+    {
+      "titulo": "Something Everywhere",
+      "duracion": 469
+    },
+    {
+      "titulo": "Silver",
+      "duracion": 174
+    },
+    {
+      "titulo": "The Young Blade",
+      "duracion": 377
+    },
+    {
+      "titulo": "Life's Backward Glance",
+      "duracion": 190
+    }
+  ],
+  "temasFuente": "Spotify"
+}

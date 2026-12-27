@@ -1,0 +1,146 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Nueva York; dos temas grabados en vivo en Montreal",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6TnYoLaDsyGqf987l4bLb1",
+    "tituloEnSpotify": "Decoy (2022 Remaster)",
+    "via": "api-spotify"
+  },
+  "id": "decoy",
+  "titulo": "Decoy",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1983,
+    "hasta": 1983,
+    "detalle": "30 de junio, 7 de julio y 5, 10 y 11 de septiembre de 1983"
+  },
+  "edicion": {
+    "anio": 1984,
+    "detalle": "Junio de 1984"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta, sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "Robert Irving III",
+      "instrumento": "sintetizador, programación, arreglos",
+      "nota": "en \"Decoy\", \"Robot 415\", \"Code M.D.\" y \"That's Right\""
+    },
+    {
+      "musico": "scofield",
+      "nombre": "John Scofield",
+      "instrumento": "guitarra eléctrica",
+      "nota": "no toca en \"Robot 415\" ni en \"Freaky Deaky\""
+    },
+    {
+      "musico": null,
+      "nombre": "Darryl Jones",
+      "instrumento": "bajo eléctrico",
+      "nota": "no toca en \"Robot 415\""
+    },
+    {
+      "musico": null,
+      "nombre": "Al Foster",
+      "instrumento": "batería",
+      "nota": "no toca en \"Robot 415\""
+    },
+    {
+      "musico": null,
+      "nombre": "Mino Cinelu",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": "branford",
+      "nombre": "Branford Marsalis",
+      "instrumento": "saxo soprano",
+      "nota": "en \"Decoy\", \"Code M.D.\" y \"That's Right\""
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Evans (saxofonista)",
+      "instrumento": "saxo soprano",
+      "nota": "en \"What It Is\" y \"That's What Happened\""
+    },
+    {
+      "musico": "gilevans",
+      "nombre": "Gil Evans",
+      "instrumento": "arreglos",
+      "nota": "en \"That's Right\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Miles en los 80: sintetizadores, bajo que muerde y máquinas de ritmo. \"Decoy\" y \"Code M.D.\" son funk frío y elegante, con Branford Marsalis en saxo soprano. La gran sorpresa es \"That's Right\", un blues lento en el que Scofield y Miles se hablan casi en secreto."
+  ],
+  "ids": {
+    "musicbrainz": "860d07a9-c4b2-399a-9243-555d6a446f8b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Decoy_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Decoy (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 817af37e-65f3-4957-84d3-9736ecdeb6bd (1984)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Decoy",
+      "duracion": 513
+    },
+    {
+      "titulo": "Robot 415",
+      "duracion": 70
+    },
+    {
+      "titulo": "Code M.D.",
+      "duracion": 358
+    },
+    {
+      "titulo": "Freaky Deaky",
+      "duracion": 270
+    },
+    {
+      "titulo": "What It Is",
+      "duracion": 272
+    },
+    {
+      "titulo": "That's Right",
+      "duracion": 670
+    },
+    {
+      "titulo": "That's What Happened",
+      "duracion": 211
+    }
+  ],
+  "temasFuente": "Spotify"
+}

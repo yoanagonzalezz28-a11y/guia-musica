@@ -1,0 +1,202 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "CTI 6016",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4MsO3wVrnKJcLTniobYVsI",
+    "tituloEnSpotify": "Blue Moses (CTI Records 40th Anniversary Edition)",
+    "via": "api-spotify"
+  },
+  "id": "blue-moses",
+  "titulo": "Blue Moses",
+  "credito": "Randy Weston",
+  "lideres": [
+    "randy-weston"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": "Marzo y abril de 1972"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": "Junio de 1972"
+  },
+  "sello": "CTI",
+  "musicos": [
+    {
+      "musico": "randy-weston",
+      "nombre": "Randy Weston",
+      "instrumento": "piano eléctrico"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "John Frosk",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Rubin",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Marvin Stamm",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Garnett Brown",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Warren Covington",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Wayne Andre",
+      "instrumento": "trombón, bombardino"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Faulise",
+      "instrumento": "trombón bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jim Buffington",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Brooks Tillotson",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Grover Washington Jr.",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hubert-laws",
+      "nombre": "Hubert Laws",
+      "instrumento": "flauta, flautín"
+    },
+    {
+      "musico": null,
+      "nombre": "Romeo Penque",
+      "instrumento": "vientos de madera"
+    },
+    {
+      "musico": null,
+      "nombre": "George Marge",
+      "instrumento": "vientos de madera"
+    },
+    {
+      "musico": null,
+      "nombre": "David Horowitz",
+      "instrumento": "sintetizador"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Vishnu Wood",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "cobham",
+      "nombre": "Billy Cobham",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Phil Kraus",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": "airto",
+      "nombre": "Airto Moreira",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Azzedin Weston",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Madame Meddah",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Don Sebesky",
+      "instrumento": "arreglos, dirección"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "Weston vivía en Tánger y viajó para grabar con el sello de moda, que le pidió piano eléctrico y lo rodeó de una orquesta lujosa. No quedó conforme, pero fue su único disco de éxito, y se entiende por qué. Los cuatro temas tienen aire marroquí, y \"Ganawa\" es puro hipnotismo, con Hubbard y Grover Washington Jr. en llamas."
+  ],
+  "ids": {
+    "musicbrainz": "f1e40085-a774-307a-a68a-76557b33a067",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Blue_Moses_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Blue Moses (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 4574c14e-5570-4d16-8250-18a7f8f7de1a (1972)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Ifrane",
+      "duracion": 316
+    },
+    {
+      "titulo": "Ganawa (Blue Moses)",
+      "duracion": 754
+    },
+    {
+      "titulo": "Night in Medina",
+      "duracion": 410
+    },
+    {
+      "titulo": "Marrakesh Blues",
+      "duracion": 739
+    }
+  ],
+  "temasFuente": "Spotify"
+}
