@@ -39,9 +39,49 @@
       "musico": "marsalis",
       "nombre": "Wynton Marsalis",
       "instrumento": "trompeta, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Wessell Anderson",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Walter Blanding",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Victor Goines",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Wycliffe Gordon",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Eric Reed",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Reginald Veal",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ben Wolfe",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Herlin Riley",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "neotrad"
   ],
@@ -52,9 +92,15 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Standard_Time,_Vol._4:_Marsalis_Plays_Monk"
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Standard Time, Vol. 4: Marsalis Plays Monk\"."
+    }
+  ],
   "temas": [
     {
       "titulo": "Thelonious",

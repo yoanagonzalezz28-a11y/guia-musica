@@ -43,9 +43,14 @@
       "musico": "moses-boyd",
       "nombre": "Moses Boyd",
       "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Binker Golding",
+      "instrumento": "saxo tenor"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -58,5 +63,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "bleep-dem-ones",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

@@ -39,9 +39,45 @@
       "musico": "tain-watts",
       "nombre": "Jeff \"Tain\" Watts",
       "instrumento": "batería"
+    },
+    {
+      "musico": "branford",
+      "nombre": "Branford Marsalis",
+      "instrumento": "saxo soprano, saxo tenor"
+    },
+    {
+      "musico": "marsalis",
+      "nombre": "Wynton Marsalis",
+      "instrumento": "trompeta",
+      "nota": "temas 1, 11"
+    },
+    {
+      "musico": "kenny-garrett",
+      "nombre": "Kenny Garrett",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Delfeayo Marsalis",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "kirkland",
+      "nombre": "Kenny Kirkland",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Reginald Veal",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Eric Revis",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "neotrad"
   ],
@@ -54,5 +90,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-citizen-tain",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

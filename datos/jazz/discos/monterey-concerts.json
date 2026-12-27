@@ -39,9 +39,34 @@
       "musico": "tjader",
       "nombre": "Cal Tjader",
       "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Horn",
+      "instrumento": "flauta, saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Lonnie Hewitt",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Al McKibbon",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Bobo",
+      "instrumento": "batería, timbales"
+    },
+    {
+      "musico": "mongo",
+      "nombre": "Mongo Santamaría",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
   "corrientes": [
     "latino"
   ],
@@ -49,10 +74,16 @@
     "Vibráfono con percusión latina, en un jazz suave y bailable. Se grabó en vivo en el Festival de Monterey de 1959, en California, con Mongo Santamaría y Willie Bobo en la percusión. Es uno de los discos que el banco elige para conocer a Cal Tjader."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "3595b446-101d-32c5-8a25-1f8230be2408",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición eeff4e97-dbbb-4e44-929d-391c8237a8ce (1989)."
+    }
+  ]
 }

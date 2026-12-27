@@ -46,9 +46,29 @@
       "musico": "urbaniak",
       "nombre": "Michał Urbaniak",
       "instrumento": "violín, saxo"
+    },
+    {
+      "musico": "dudziak",
+      "nombre": "Urszula Dudziak",
+      "instrumento": "voz, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Adam Makowicz",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Wojciech Karolak",
+      "instrumento": "órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Czesław Bartkowski",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: en el tema \"Fusion\" tocan músicos de Estados Unidos que no están identificados.",
   "corrientes": [
     "fusion"
   ],
@@ -61,5 +81,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jma-fusion-urbaniak",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

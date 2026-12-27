@@ -37,14 +37,49 @@
       "musico": "moholo",
       "nombre": "Louis Moholo-Moholo",
       "instrumento": "batería"
+    },
+    {
+      "musico": "wheeler",
+      "nombre": "Kenny Wheeler",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Nick Evans",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Radu Malfatti",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Evan Parker",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Keith Tippett",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "dyani",
+      "nombre": "Johnny Dyani",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Miller",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "free"
   ],
   "comentario": [
-    "Free jazz con himnos sudafricanos, entre el lamento y la celebración. Moholo, baterista de los Blue Notes exiliado en Londres, suma a Evan Parker, Kenny Wheeler y Harry Beckett. Es el disco clave de Louis Moholo-Moholo en la etapa \"Free jazz\"."
+    "Free jazz con himnos sudafricanos, entre el lamento y la celebración. Moholo, baterista de los Blue Notes exiliado en Londres, suma a Evan Parker, Kenny Wheeler y Keith Tippett. Es el disco clave de Louis Moholo-Moholo en la etapa \"Free jazz\"."
   ],
   "ids": {
     "musicbrainz": null,
@@ -52,5 +87,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "ogun-bra-louis-spirits",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

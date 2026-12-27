@@ -39,9 +39,43 @@
       "musico": "binker-moses",
       "nombre": "Binker and Moses",
       "instrumento": "grupo"
+    },
+    {
+      "musico": null,
+      "nombre": "Binker Golding",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "moses-boyd",
+      "nombre": "Moses Boyd",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Evan Parker",
+      "instrumento": "saxo",
+      "nota": "invitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Byron Wallen",
+      "instrumento": "trompeta",
+      "nota": "invitado"
+    },
+    {
+      "musico": "yussef-dayes",
+      "nombre": "Yussef Dayes",
+      "instrumento": "percusión",
+      "nota": "invitado"
+    },
+    {
+      "musico": "korwar",
+      "nombre": "Sarathy Korwar",
+      "instrumento": "percusión",
+      "nota": "invitado"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: puede faltar algún invitado del segundo disco.",
   "corrientes": [
     "free"
   ],
@@ -54,5 +88,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "artsdesk-mountain-of-forever",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

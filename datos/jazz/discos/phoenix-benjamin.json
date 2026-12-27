@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "estados-unidos"
@@ -39,9 +38,54 @@
       "musico": "lakecia-benjamin",
       "nombre": "Lakecia Benjamin",
       "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Victor Gould",
+      "instrumento": "piano, órgano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Ivan Taylor",
+      "instrumento": "contrabajo, bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "E. J. Strickland",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Josh Evans",
+      "instrumento": "trompeta",
+      "nota": "temas 1-3, 8, 12, 13"
+    },
+    {
+      "musico": null,
+      "nombre": "Wallace Roney Jr.",
+      "instrumento": "trompeta",
+      "nota": "tema 7"
+    },
+    {
+      "musico": null,
+      "nombre": "Anastassiya Petrova",
+      "instrumento": "piano eléctrico, órgano",
+      "nota": "tema 5"
+    },
+    {
+      "musico": null,
+      "nombre": "Orange Rodriguez",
+      "instrumento": "sintetizador",
+      "nota": "temas 1, 3"
+    },
+    {
+      "musico": null,
+      "nombre": "Nêgah Santos",
+      "instrumento": "percusión",
+      "nota": "tema 5"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: faltan las invitadas de voz y piano.",
   "corrientes": [
     "hoy"
   ],
@@ -59,6 +103,11 @@
       "fuente": "wp-lakecia-benjamin-pend",
       "acceso": "extracto",
       "aporta": "Discografía."
+    },
+    {
+      "fuente": "bc-phoenix-benjamin",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

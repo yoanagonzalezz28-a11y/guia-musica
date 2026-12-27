@@ -39,9 +39,34 @@
       "musico": "yamani",
       "nombre": "Tarek Yamani",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Elie Afif",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Khaled Yassine",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Wahid Mubarak",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Ahmad Abdel Rahim",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Adil Abdallah",
+      "instrumento": "voz"
     }
   ],
-  "personalNota": "Lista parcial.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -54,7 +79,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "aaj-peninsular",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "fuentes": [
     "mb-tarek-yamani"
   ]

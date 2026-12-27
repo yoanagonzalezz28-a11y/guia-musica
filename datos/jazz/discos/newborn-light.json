@@ -37,9 +37,14 @@
       "musico": "dudziak",
       "nombre": "Urszula Dudziak",
       "instrumento": "voz, electrónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Adam Makowicz",
+      "instrumento": "piano eléctrico"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "fusion"
   ],
@@ -52,5 +57,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jma-newborn-light",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

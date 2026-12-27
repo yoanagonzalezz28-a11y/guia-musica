@@ -39,9 +39,25 @@
       "musico": "genovese",
       "nombre": "Leo Genovese",
       "instrumento": "piano, teclados, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Demian Cabaud",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jeff Williams",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Nadia Larcher",
+      "instrumento": "voz",
+      "nota": "en cuatro temas"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy",
     "rioplat"
@@ -60,6 +76,11 @@
       "fuente": "jazzwise-ritual",
       "acceso": "extracto",
       "aporta": "Reseña con personal y fechas."
+    },
+    {
+      "fuente": "jazzwise-ritual",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

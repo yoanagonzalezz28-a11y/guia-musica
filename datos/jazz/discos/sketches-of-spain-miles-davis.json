@@ -44,9 +44,141 @@
       "musico": "gilevans",
       "nombre": "Gil Evans",
       "instrumento": "arreglos, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Johnny Coles",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Bernie Glow",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Taft Jordan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Mucci",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Ernie Royal",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "John Barrows",
+      "instrumento": "corno"
+    },
+    {
+      "musico": null,
+      "nombre": "Jim Buffington",
+      "instrumento": "corno"
+    },
+    {
+      "musico": null,
+      "nombre": "Earl Chapin",
+      "instrumento": "corno"
+    },
+    {
+      "musico": null,
+      "nombre": "Tony Miranda",
+      "instrumento": "corno"
+    },
+    {
+      "musico": null,
+      "nombre": "Joseph Singer",
+      "instrumento": "corno"
+    },
+    {
+      "musico": null,
+      "nombre": "Dick Hixon",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Rehak",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Barber",
+      "instrumento": "tuba"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy McAllister",
+      "instrumento": "tuba"
+    },
+    {
+      "musico": null,
+      "nombre": "Danny Bank",
+      "instrumento": "clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Albert Block",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Caine",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Harold Feldman",
+      "instrumento": "clarinete, flauta, oboe"
+    },
+    {
+      "musico": null,
+      "nombre": "Romeo Penque",
+      "instrumento": "oboe"
+    },
+    {
+      "musico": null,
+      "nombre": "Jack Knitzer",
+      "instrumento": "fagot"
+    },
+    {
+      "musico": null,
+      "nombre": "Janet Putnam",
+      "instrumento": "arpa"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Cobb",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "José Mangual Sr.",
+      "instrumento": "castañuelas",
+      "nota": "temas 1-2"
+    },
+    {
+      "musico": null,
+      "nombre": "Elden \"Buster\" Bailey",
+      "instrumento": "percusión",
+      "nota": "temas 3-5"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "cool"
   ],
@@ -57,7 +189,13 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Sketches_of_Spain"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sketches of Spain\"."
+    }
+  ]
 }

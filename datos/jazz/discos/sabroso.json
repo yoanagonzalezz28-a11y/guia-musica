@@ -39,9 +39,64 @@
       "musico": "mongo",
       "nombre": "Mongo Santamaría",
       "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Bobo",
+      "instrumento": "timbales"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Cabuto",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Valizan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Rolando Lozano",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "José \"Chombo\" Silva",
+      "instrumento": "saxo tenor, violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Félix \"Pupi\" Legarreta",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "René Hernández",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Victor Venegas",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Pete Escovedo",
+      "instrumento": "percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Bayardo Velardi",
+      "instrumento": "percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Rudy Calzado",
+      "instrumento": "voz"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino"
   ],
@@ -54,5 +109,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-it-sabroso",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

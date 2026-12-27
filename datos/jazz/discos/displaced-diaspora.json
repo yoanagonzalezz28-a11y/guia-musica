@@ -39,9 +39,49 @@
       "musico": "moses-boyd",
       "nombre": "Moses Boyd",
       "instrumento": "batería"
+    },
+    {
+      "musico": "nubya",
+      "nombre": "Nubya Garcia",
+      "instrumento": "saxo tenor, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Kevin Haynes",
+      "instrumento": "saxo, batá"
+    },
+    {
+      "musico": null,
+      "nombre": "Nathaniel Cross",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Theon Cross",
+      "instrumento": "tuba"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Armon-Jones",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Zara McFarlane",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Terri Walker",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis VI",
+      "instrumento": "rap"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: también participa el Grupo Elegguá.",
   "corrientes": [
     "hoy"
   ],
@@ -54,5 +94,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-displaced-diaspora",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

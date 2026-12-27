@@ -30,28 +30,34 @@
     "hekselman"
   ],
   "grabacion": {
-    "desde": 2021,
-    "hasta": 2021,
-    "detalle": null
+    "desde": 2018,
+    "hasta": 2018,
+    "detalle": "En las sesiones de Ask for Chaos, editado en 2018"
   },
   "edicion": {
-    "anio": 2021,
+    "anio": 2019,
     "detalle": null
   },
-  "sello": "Hexophonic",
+  "sello": "Motéma",
   "musicos": [
     {
       "musico": "hekselman",
       "nombre": "Gilad Hekselman",
       "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Rick Rosato",
+      "instrumento": "contrabajo",
+      "nota": "temas 2, 4, 5"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: falta confirmar quién toca la batería.",
   "corrientes": [
     "hoy"
   ],
   "comentario": [
-    "La continuación de *Ask for Chaos*. Hekselman vuelve a cruzar su guitarra con electrónica y bases de groove, en temas más cortos y directos. En la ficha de Gilad Hekselman es el disco que representa la etapa \"Jazz de hoy\"."
+    "Seis temas que quedaron afuera de *Ask for Chaos*, de las mismas sesiones. Hekselman vuelve a cruzar su guitarra con electrónica y bases de groove, en temas más cortos y directos. En la ficha de Gilad Hekselman es el disco que representa la etapa \"Jazz de hoy\"."
   ],
   "ids": {
     "musicbrainz": "e69b34e8-5390-4794-a28e-d7fc31f9cdb5",
@@ -59,7 +65,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "hra-further-chaos",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Seoul Crushing",

@@ -44,9 +44,61 @@
       "musico": "marcus-miller",
       "nombre": "Marcus Miller",
       "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Jason Miles",
+      "instrumento": "programación de sintetizadores"
+    },
+    {
+      "musico": null,
+      "nombre": "Paulinho da Costa",
+      "instrumento": "percusión",
+      "nota": "en \"Tutu\", \"Portia\", \"Splatch\" y \"Backyard Ritual\""
+    },
+    {
+      "musico": null,
+      "nombre": "Adam Holzman",
+      "instrumento": "sintetizador",
+      "nota": "en \"Splatch\""
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Reid",
+      "instrumento": "percusión",
+      "nota": "en \"Splatch\""
+    },
+    {
+      "musico": null,
+      "nombre": "George Duke",
+      "instrumento": "teclados y otros instrumentos",
+      "nota": "en \"Backyard Ritual\""
+    },
+    {
+      "musico": null,
+      "nombre": "Omar Hakim",
+      "instrumento": "batería, percusión",
+      "nota": "en \"Tomaas\""
+    },
+    {
+      "musico": null,
+      "nombre": "Bernard Wright",
+      "instrumento": "sintetizador",
+      "nota": "en \"Tomaas\" y \"Don't Lose Your Mind\""
+    },
+    {
+      "musico": "urbaniak",
+      "nombre": "Michał Urbaniak",
+      "instrumento": "violín eléctrico",
+      "nota": "en \"Don't Lose Your Mind\""
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Hart",
+      "instrumento": "batería, bongó"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "fusion"
   ],
@@ -59,7 +111,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-it-tutu",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Tutu",

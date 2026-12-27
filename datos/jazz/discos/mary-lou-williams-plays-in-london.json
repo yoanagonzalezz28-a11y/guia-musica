@@ -39,9 +39,19 @@
       "musico": "williams",
       "nombre": "Mary Lou Williams",
       "instrumento": "piano, composición, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Kenny Napper",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Allan Ganley",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
   "corrientes": [
     "swing"
   ],
@@ -49,10 +59,16 @@
     "Piano en trío, con un swing elegante y bluesero. Williams vivió en Europa a comienzos de los 50; antes había escrito arreglos para las orquestas de Benny Goodman y Duke Ellington. Es el disco clave de Mary Lou Williams en la etapa \"Europa\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "eb237601-7b11-4d02-b78c-dadb9bd70eef",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición ab1869fb-17ec-4c91-9299-59a447045f3d (1953)."
+    }
+  ]
 }

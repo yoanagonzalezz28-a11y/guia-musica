@@ -39,9 +39,30 @@
       "musico": "mikkelborg",
       "nombre": "Palle Mikkelborg",
       "instrumento": "trompeta, composición, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Helen Davies",
+      "instrumento": "arpa",
+      "nota": "temas 1-3, 6"
+    },
+    {
+      "musico": null,
+      "nombre": "Gunnar Andreas Berg",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Safri Duo",
+      "instrumento": "marimba, palmas"
+    },
+    {
+      "musico": null,
+      "nombre": "Mehmet Ozan",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "ecm"
   ],
@@ -54,5 +75,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jma-anything-but-grey",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

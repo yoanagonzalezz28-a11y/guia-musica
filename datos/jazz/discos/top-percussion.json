@@ -39,9 +39,54 @@
       "musico": "puente",
       "nombre": "Tito Puente",
       "instrumento": "timbales, vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Macucho",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcelino Guerra",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Merceditas Valdés",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Evaristo Baró",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Enrique Martí",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Francisco Urrutia",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Julito Collazo",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": "mongo",
+      "nombre": "Mongo Santamaría",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Bobo",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino"
   ],
@@ -54,5 +99,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-it-top-percussion",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

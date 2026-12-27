@@ -44,9 +44,37 @@
       "musico": "milt-jackson",
       "nombre": "Milt Jackson",
       "instrumento": "vibráfono"
+    },
+    {
+      "musico": "rollins",
+      "nombre": "Sonny Rollins",
+      "instrumento": "saxo tenor",
+      "nota": "sesión del 29 de junio de 1954"
+    },
+    {
+      "musico": "silver",
+      "nombre": "Horace Silver",
+      "instrumento": "piano",
+      "nota": "sesión del 29 de junio de 1954"
+    },
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano",
+      "nota": "sesión del 24 de diciembre de 1954"
+    },
+    {
+      "musico": null,
+      "nombre": "Percy Heath",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "clarke",
+      "nombre": "Kenny Clarke",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hard-bop"
   ],
@@ -59,7 +87,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-it-bags-groove",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Bags' Groove - Take 1 / RVG Remastered 2008",

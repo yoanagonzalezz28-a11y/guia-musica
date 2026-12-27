@@ -37,9 +37,29 @@
       "musico": "mclaughlin",
       "nombre": "John McLaughlin",
       "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Jerry Goodman",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Jan Hammer",
+      "instrumento": "teclados, sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "Rick Laird",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": "cobham",
+      "nombre": "Billy Cobham",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "fusion"
   ],
@@ -52,5 +72,11 @@
     "wikidata": null,
     "wikipedia": "Birds_of_Fire"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-it-birds-of-fire",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

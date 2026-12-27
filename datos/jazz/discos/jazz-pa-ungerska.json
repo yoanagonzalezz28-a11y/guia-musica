@@ -39,14 +39,34 @@
       "musico": "johansson",
       "nombre": "Jan Johansson",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Svend Asmussen",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Rune Gustafsson",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Palle Danielsson",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Egil Johansen",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
   "comentario": [
-    "Melodías del folclore húngaro con un swing suave, en un trío de piano, contrabajo y batería. Johansson era sueco, y antes había hecho lo mismo con el folclore de su país en *Jazz på svenska*. Es el disco clave de Jan Johansson en la etapa \"Jazz del mundo\"."
+    "Melodías del folclore húngaro con un swing suave, en un quinteto con el violín de Svend Asmussen. Johansson era sueco, y antes había hecho lo mismo con el folclore de su país en *Jazz på svenska*. Es el disco clave de Jan Johansson en la etapa \"Jazz del mundo\"."
   ],
   "ids": {
     "musicbrainz": null,
@@ -54,5 +74,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jma-jazz-pa-ungerska",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

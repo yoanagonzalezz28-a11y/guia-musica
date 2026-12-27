@@ -37,9 +37,39 @@
       "musico": "moholo",
       "nombre": "Louis Moholo-Moholo",
       "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Claude Deppa",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Jason Yarde",
+      "instrumento": "saxo alto, saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Toby Delius",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Pule Pheto",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Roberto Bellatalla",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Francine Luce",
+      "instrumento": "voz"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "free"
   ],
@@ -52,5 +82,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-bra-louis",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

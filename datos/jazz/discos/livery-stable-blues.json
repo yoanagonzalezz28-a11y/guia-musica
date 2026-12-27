@@ -46,9 +46,34 @@
       "musico": "odjb",
       "nombre": "Original Dixieland Jass Band",
       "instrumento": "quinteto"
+    },
+    {
+      "musico": null,
+      "nombre": "Nick LaRocca",
+      "instrumento": "corneta"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Edwards",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Shields",
+      "instrumento": "clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Ragas",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Tony Sbarbaro",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
   "corrientes": [
     "origenes"
   ],
@@ -59,7 +84,13 @@
     "musicbrainz": null,
     "discogsMaster": null,
     "wikidata": null,
-    "wikipedia": null
+    "wikipedia": "Livery_Stable_Blues"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Livery Stable Blues\"."
+    }
+  ]
 }

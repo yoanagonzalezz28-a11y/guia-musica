@@ -39,9 +39,31 @@
       "musico": "hailu",
       "nombre": "Hailu Mergia",
       "instrumento": "teclados, acordeón"
+    },
+    {
+      "musico": null,
+      "nombre": "Alemseged Kebede",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Ken Joseph",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Setegn Atenaw",
+      "instrumento": "masenqo",
+      "nota": "tema 1"
+    },
+    {
+      "musico": null,
+      "nombre": "Mogès Habté",
+      "instrumento": "saxo",
+      "nota": "tema 2"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: hay más invitados.",
   "corrientes": [
     "mundo"
   ],
@@ -54,5 +76,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-yene-mircha",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

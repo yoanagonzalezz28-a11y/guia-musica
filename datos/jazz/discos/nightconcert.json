@@ -39,9 +39,19 @@
       "musico": "garner",
       "nombre": "Erroll Garner",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Calhoun",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Kelly Martin",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
   "corrientes": [
     "swing"
   ],
@@ -54,7 +64,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 78305f3c-7c0e-4f74-bdc6-83028549a91d (2018-07-13)."
+    }
+  ],
   "temas": [
     {
       "titulo": "Where or When",

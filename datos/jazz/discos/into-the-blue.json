@@ -39,9 +39,29 @@
       "musico": "payton",
       "nombre": "Nicholas Payton",
       "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Kevin Hays",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Vicente Archer",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Gilmore",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Daniel Sadownick",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "neotrad"
   ],
@@ -54,5 +74,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-into-the-blue",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

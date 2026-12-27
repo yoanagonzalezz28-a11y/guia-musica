@@ -39,9 +39,24 @@
       "musico": "parks",
       "nombre": "Aaron Parks",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Greg Tuohey",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "David Ginyard",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Tommy Crane",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,7 +69,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "jazztrail-little-big-ii",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Attention, Earthlings",

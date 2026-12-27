@@ -41,7 +41,7 @@
       "instrumento": "piano"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Disco solista, según los créditos de MusicBrainz.",
   "corrientes": [
     "swing"
   ],
@@ -54,7 +54,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 8e60f7fa-86ca-4906-ba4b-9c157f2e5bac (1968)."
+    }
+  ],
   "temas": [
     {
       "titulo": "Tea for Two",
@@ -109,5 +115,6 @@
       "duracion": 128
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "Spotify",
+  "solista": true
 }

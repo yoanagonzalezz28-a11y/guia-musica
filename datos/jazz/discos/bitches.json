@@ -37,10 +37,40 @@
     {
       "musico": "payton",
       "nombre": "Nicholas Payton",
-      "instrumento": "trompeta"
+      "instrumento": "trompeta, voz y todos los instrumentos"
+    },
+    {
+      "musico": "esperanza",
+      "nombre": "Esperanza Spalding",
+      "instrumento": "voz",
+      "nota": "en \"Freesia\""
+    },
+    {
+      "musico": null,
+      "nombre": "N'Dambi",
+      "instrumento": "voz",
+      "nota": "en \"Togetherness Foreverness\""
+    },
+    {
+      "musico": null,
+      "nombre": "Saunders Sermons",
+      "instrumento": "voz",
+      "nota": "en \"Flip the Script\""
+    },
+    {
+      "musico": "cassandra",
+      "nombre": "Cassandra Wilson",
+      "instrumento": "voz",
+      "nota": "en \"You Take Me Places I've Never Been Before\""
+    },
+    {
+      "musico": null,
+      "nombre": "Chinah Blac",
+      "instrumento": "voz",
+      "nota": "en \"Bitches\""
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -53,5 +83,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "bc-bitches-payton",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "cuba"
@@ -39,9 +38,34 @@
       "musico": "lopez-nussa",
       "nombre": "Harold López-Nussa",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Grégoire Maret",
+      "instrumento": "armónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Luques Curtis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ruy Adrián López-Nussa",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Bárbaro \"Machito\" Crespo",
+      "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael League",
+      "instrumento": "sintetizador, producción"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino",
     "hoy"
@@ -60,6 +84,11 @@
       "fuente": "mb-harold-lopez-nussa",
       "acceso": "extracto",
       "aporta": "Blue Note, 25 de agosto de 2023."
+    },
+    {
+      "fuente": "bluenote-timba",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

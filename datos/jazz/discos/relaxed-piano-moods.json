@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "estados-unidos"
@@ -39,9 +38,19 @@
       "musico": "hazel-scott",
       "nombre": "Hazel Scott",
       "instrumento": "piano, voz"
+    },
+    {
+      "musico": "mingus",
+      "nombre": "Charles Mingus",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "bebop"
   ],
@@ -59,6 +68,11 @@
       "fuente": "wp-hazel-scott",
       "acceso": "extracto",
       "aporta": "Pianista de jazz y clásica; trío con Mingus y Roach."
+    },
+    {
+      "fuente": "npr-relaxed-piano-moods",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

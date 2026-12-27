@@ -39,9 +39,25 @@
       "musico": "hekselman",
       "nombre": "Gilad Hekselman",
       "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Martin",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcus Gilmore",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "mark-turner",
+      "nombre": "Mark Turner",
+      "instrumento": "saxo tenor",
+      "nota": "temas 3, 9, 13"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,7 +70,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "aaj-this-just-in",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Above",

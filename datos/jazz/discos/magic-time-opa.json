@@ -47,9 +47,24 @@
       "musico": "rada",
       "nombre": "Rubén Rada",
       "instrumento": "voz, percusión, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Ringo Thielmann",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Barry Finnerty",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "airto",
+      "nombre": "Airto Moreira",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "fusion"
   ],
@@ -62,5 +77,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jma-magic-time",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

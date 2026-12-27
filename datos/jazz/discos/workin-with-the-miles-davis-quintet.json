@@ -44,9 +44,24 @@
       "musico": "philly-joe-jones",
       "nombre": "Philly Joe Jones",
       "instrumento": "batería"
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "garland",
+      "nombre": "Red Garland",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hard-bop"
   ],
@@ -59,7 +74,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-it-workin-with-the-miles-davis-quintet",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "It Never Entered My Mind",

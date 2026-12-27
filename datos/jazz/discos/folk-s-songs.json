@@ -37,9 +37,42 @@
       "musico": "tain-watts",
       "nombre": "Jeff \"Tain\" Watts",
       "instrumento": "batería"
+    },
+    {
+      "musico": "strickland",
+      "nombre": "Marcus Strickland",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "David Kikoski",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "mcbride",
+      "nombre": "Christian McBride",
+      "instrumento": "contrabajo, bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Hey",
+      "instrumento": "teclados",
+      "nota": "temas 6, 7, 10"
+    },
+    {
+      "musico": null,
+      "nombre": "David Gilmore",
+      "instrumento": "guitarra",
+      "nota": "temas 7, 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Samuel Torres",
+      "instrumento": "percusión",
+      "nota": "tema 10"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -52,5 +85,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-folks-songs",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

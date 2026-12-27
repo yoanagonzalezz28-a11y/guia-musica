@@ -3,7 +3,6 @@
     "estado": "borrador",
     "gioia": "pendiente"
   },
-  "verificacion": "sin-verificar",
   "discrepancias": [],
   "regiones": [
     "estados-unidos"
@@ -39,9 +38,30 @@
       "musico": "brandee-younger",
       "nombre": "Brandee Younger",
       "instrumento": "arpa, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Anne Drummond",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Chelsea Baratz",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Maurice Brown",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Rashaan Carter",
+      "instrumento": "contrabajo",
+      "nota": "en \"Love & Struggle\" y \"Tickled Pink\""
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial. Entre los invitados están Ron Carter y la cantante Tarriona \"Tank\" Ball.",
   "corrientes": [
     "hoy"
   ],
@@ -59,6 +79,11 @@
       "fuente": "wp-brandee-younger",
       "acceso": "extracto",
       "aporta": "Arpista y compositora."
+    },
+    {
+      "fuente": "textura-somewhere-different",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
     }
   ]
 }

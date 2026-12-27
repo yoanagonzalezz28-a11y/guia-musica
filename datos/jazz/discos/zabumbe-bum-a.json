@@ -39,9 +39,61 @@
       "musico": "hermeto",
       "nombre": "Hermeto Pascoal",
       "instrumento": "teclados, flautas, saxo, percusión, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Jovino Santos Neto",
+      "instrumento": "teclados, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Antônio Celso",
+      "instrumento": "guitarra, mandolina"
+    },
+    {
+      "musico": null,
+      "nombre": "Itiberê Zwarg",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Nenê (Realcino Lima Filho)",
+      "instrumento": "batería, percusión, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Cacau",
+      "instrumento": "flauta, saxos"
+    },
+    {
+      "musico": null,
+      "nombre": "Mauro Senise",
+      "instrumento": "flauta, saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Pernambuco",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Zabelê",
+      "instrumento": "voz, percusión, guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Seu Pascoal",
+      "instrumento": "voz",
+      "nota": "temas 1, 5"
+    },
+    {
+      "musico": null,
+      "nombre": "Dona Divina",
+      "instrumento": "voz",
+      "nota": "temas 1, 5"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "brasil"
   ],
@@ -54,5 +106,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "prog-zabumbe",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

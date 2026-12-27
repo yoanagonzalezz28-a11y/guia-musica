@@ -39,9 +39,43 @@
       "musico": "wesseltoft",
       "nombre": "Bugge Wesseltoft",
       "instrumento": "piano, teclados, electrónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Ingebrigt Håker Flaten",
+      "instrumento": "contrabajo",
+      "nota": "temas 2-6"
+    },
+    {
+      "musico": null,
+      "nombre": "Marius Reksjø",
+      "instrumento": "contrabajo",
+      "nota": "tema 1"
+    },
+    {
+      "musico": null,
+      "nombre": "Anders Engen",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Paolo Vinaccia",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Jonas Lönnå",
+      "instrumento": "bandejas, caja de ritmos",
+      "nota": "temas 2-6"
+    },
+    {
+      "musico": null,
+      "nombre": "Håkon Kornstad",
+      "instrumento": "saxo tenor",
+      "nota": "tema 3"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
   "corrientes": [
     "hoy"
   ],
@@ -49,10 +83,16 @@
     "Piano y electrónica con un groove suave y repetitivo. Es parte de su serie New Conception of Jazz, que cruzaba el jazz con la música electrónica de club. Está entre los discos esenciales de Bugge Wesseltoft."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "c2c59d19-feaa-36c5-bf69-5eccc5df430e",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 82f89584-b7bc-46a5-80d8-641adad5c926 (2001)."
+    }
+  ]
 }

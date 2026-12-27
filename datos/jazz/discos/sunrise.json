@@ -39,9 +39,19 @@
       "musico": "kikuchi",
       "nombre": "Masabumi Kikuchi",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Thomas Morgan",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "motian",
+      "nombre": "Paul Motian",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "ecm"
   ],
@@ -54,5 +64,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "ecm-sunrise-kikuchi",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

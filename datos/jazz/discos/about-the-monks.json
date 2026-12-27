@@ -39,9 +39,35 @@
       "musico": "dafnis-prieto",
       "nombre": "Dafnis Prieto",
       "instrumento": "batería, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Brian Lynch",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Yosvany Terry",
+      "instrumento": "saxo alto, saxo soprano, saxo tenor, shekere"
+    },
+    {
+      "musico": null,
+      "nombre": "Luis Perdomo",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Hans Glawischnig",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ilmar Gavilán",
+      "instrumento": "violín",
+      "nota": "en un tema"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino"
   ],
@@ -54,7 +80,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "dafnison-about-the-monks",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "About the Monks",

@@ -39,9 +39,64 @@
       "musico": "mongo",
       "nombre": "Mongo Santamaría",
       "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Armando Peraza",
+      "instrumento": "congas, bongó"
+    },
+    {
+      "musico": null,
+      "nombre": "Francisco Aguabella",
+      "instrumento": "congas, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Modesto Durán",
+      "instrumento": "congas, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Carlos Vidal",
+      "instrumento": "congas, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Bobo",
+      "instrumento": "timbales"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Horn",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Emil Richards",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Al McKibbon",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Juan Cheda",
+      "instrumento": "percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Jerry Rivera",
+      "instrumento": "percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "José Gamboa",
+      "instrumento": "tres, percusión, voz"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino"
   ],
@@ -54,5 +109,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-it-mongo",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

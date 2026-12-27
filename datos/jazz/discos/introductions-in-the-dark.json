@@ -37,9 +37,24 @@
       "musico": "sheppard",
       "nombre": "Andy Sheppard",
       "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Buxton",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Pete Maxfield",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Simon Gore",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: según Wikipedia también tocan Steve Lodder, Orphy Robinson, Mamadi Kamara, David Adams y Chris Watson.",
   "corrientes": [
     "ecm"
   ],
@@ -52,5 +67,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "pointculture-introductions",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

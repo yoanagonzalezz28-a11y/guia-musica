@@ -37,9 +37,19 @@
       "musico": "chucho",
       "nombre": "Chucho Valdés",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": null,
+      "nombre": "Carlos del Puerto",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Oscar Valdés",
+      "instrumento": "batá, percusión, voz"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "latino"
   ],
@@ -52,5 +62,11 @@
     "wikidata": null,
     "wikipedia": "Chucho_Vald%C3%A9s"
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "amoeba-chucho",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

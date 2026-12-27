@@ -39,9 +39,129 @@
       "musico": "mongo",
       "nombre": "Mongo Santamaría",
       "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Marty Sheller",
+      "instrumento": "trompeta",
+      "nota": "no toca en el tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Pat Patrick",
+      "instrumento": "saxo alto, flauta",
+      "nota": "no toca en el tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Bobby Capers",
+      "instrumento": "saxo tenor, flauta",
+      "nota": "no toca en el tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Mauricio Smith",
+      "instrumento": "flauta",
+      "nota": "no toca en los temas 1 y 6"
+    },
+    {
+      "musico": null,
+      "nombre": "Rodgers Grant",
+      "instrumento": "piano",
+      "nota": "no toca en el tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Victor Venegas",
+      "instrumento": "contrabajo",
+      "nota": "no toca en el tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Hernández",
+      "instrumento": "batería",
+      "nota": "temas 1, 6"
+    },
+    {
+      "musico": null,
+      "nombre": "Kalil Madi",
+      "instrumento": "batería",
+      "nota": "temas 1, 6"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Lucas",
+      "instrumento": "batería",
+      "nota": "no toca en los temas 1 y 6"
+    },
+    {
+      "musico": null,
+      "nombre": "Joseph Gorgas",
+      "instrumento": "percusión",
+      "nota": "no toca en el tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Kako",
+      "instrumento": "percusión",
+      "nota": "no toca en el tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "“Chihuahua” Martinez",
+      "instrumento": "percusión, voz",
+      "nota": "no toca en el tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "René Hernández",
+      "instrumento": "piano",
+      "nota": "tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Bobo",
+      "instrumento": "timbales, percusión",
+      "nota": "tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Félix \"Pupi\" Legarreta",
+      "instrumento": "violín",
+      "nota": "tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Rolando Lozano",
+      "instrumento": "flauta",
+      "nota": "tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Cuco Martinez",
+      "instrumento": "timbales",
+      "nota": "tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "José \"Chombo\" Silva",
+      "instrumento": "saxo",
+      "nota": "tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "Rudy Calzado",
+      "instrumento": "voz",
+      "nota": "tema 9"
+    },
+    {
+      "musico": null,
+      "nombre": "La Lupe",
+      "instrumento": "voz",
+      "nota": "tema 9"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "souljazz"
   ],
@@ -54,7 +174,13 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-it-watermelon-man",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "Watermelon Man",

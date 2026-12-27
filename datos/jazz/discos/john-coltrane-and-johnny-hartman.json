@@ -44,9 +44,24 @@
       "musico": "hartman",
       "nombre": "Johnny Hartman",
       "instrumento": "voz"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "modal"
   ],
@@ -59,7 +74,13 @@
     "wikidata": null,
     "wikipedia": "John_Coltrane_and_Johnny_Hartman"
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "wp-it-john-coltrane-and-johnny-hartman",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
   "temas": [
     {
       "titulo": "They Say It's Wonderful",

@@ -37,9 +37,49 @@
       "musico": "dameron",
       "nombre": "Tadd Dameron",
       "instrumento": "piano, composición"
+    },
+    {
+      "musico": "brown",
+      "nombre": "Clifford Brown",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Idrees Sulieman",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Herb Mullins",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Gigi Gryce",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "golson",
+      "nombre": "Benny Golson",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Oscar Estell",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Percy Heath",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "bebop"
   ],
@@ -52,5 +92,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "wp-tadd-dameron-discografia",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

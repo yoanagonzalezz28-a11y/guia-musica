@@ -39,9 +39,19 @@
       "musico": "tigran",
       "nombre": "Tigran Hamasyan",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Yerevan State Chamber Choir",
+      "instrumento": "coro"
+    },
+    {
+      "musico": null,
+      "nombre": "Harutyun Topikyan",
+      "instrumento": "dirección del coro"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -54,5 +64,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "hra-luys-i-luso",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

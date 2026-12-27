@@ -39,9 +39,19 @@
       "musico": "fukui",
       "nombre": "Ryo Fukui",
       "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Lisle Atkinson",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Leroy Williams",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "mundo"
   ],
@@ -54,5 +64,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "soundohm-fukui-ny",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

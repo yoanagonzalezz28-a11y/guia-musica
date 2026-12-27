@@ -39,9 +39,29 @@
       "musico": "korwar",
       "nombre": "Sarathy Korwar",
       "instrumento": "batería, tabla"
+    },
+    {
+      "musico": null,
+      "nombre": "Photay",
+      "instrumento": "sintetizador, programación, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Alistair MacSween",
+      "instrumento": "sintetizador, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Danalogue",
+      "instrumento": "sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "Magnus Mehta",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: otras fuentes suman a Tamar Osborn.",
   "corrientes": [
     "mundo"
   ],
@@ -54,5 +74,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "musicalphabet-kalak",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

@@ -38,9 +38,24 @@
       "musico": "binker-moses",
       "nombre": "Binker and Moses",
       "instrumento": "grupo"
+    },
+    {
+      "musico": null,
+      "nombre": "Binker Golding",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "moses-boyd",
+      "nombre": "Moses Boyd",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Max Luthert",
+      "instrumento": "cintas en vivo, electrónica"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -53,5 +68,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-feeding-the-machine",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

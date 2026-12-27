@@ -37,9 +37,29 @@
       "musico": "coryell",
       "nombre": "Larry Coryell",
       "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Randy Brecker",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Mike Mandel",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Danny Trifan",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alphonse Mouzon",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
   "corrientes": [
     "fusion"
   ],
@@ -47,10 +67,16 @@
     "Su banda de fusión: rápida y muy eléctrica. Coryell toca la guitarra con su grupo de fusión, con Randy Brecker en trompeta. Es uno de los discos que el banco elige para conocer a Larry Coryell."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "39dc8f4a-80d9-3090-ab6c-15ca674c5331",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 8c98ce88-8f0a-4c4a-83ce-5ef329927115 (1974)."
+    }
+  ]
 }

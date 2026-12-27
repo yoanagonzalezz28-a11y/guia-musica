@@ -38,9 +38,19 @@
       "musico": "fattoruso",
       "nombre": "Hugo Fattoruso",
       "instrumento": "piano, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Francisco Fattoruso",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": "ofattoruso",
+      "nombre": "Osvaldo Fattoruso",
+      "instrumento": "batería"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Personal según la fuente citada en la ficha.",
   "corrientes": [
     "hoy"
   ],
@@ -53,5 +63,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "aaj-trio-fattoruso",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }

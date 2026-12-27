@@ -37,9 +37,35 @@
       "musico": "dudziak",
       "nombre": "Urszula Dudziak",
       "instrumento": "voz, electrónica"
+    },
+    {
+      "musico": "urbaniak",
+      "nombre": "Michał Urbaniak",
+      "instrumento": "violín, lyricon, saxo tenor, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Harold \"Ivory\" Williams",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Leszek Świerszcz",
+      "instrumento": "trompeta",
+      "nota": "temas 1, 4"
+    },
+    {
+      "musico": null,
+      "nombre": "Dom Um Romão",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Mantilla",
+      "instrumento": "percusión"
     }
   ],
-  "personalNota": "Solo figura el líder; falta cargar el resto del grupo.",
+  "personalNota": "Lista parcial: faltan el bajo y la batería.",
   "corrientes": [
     "fusion"
   ],
@@ -52,5 +78,11 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": []
+  "respaldo": [
+    {
+      "fuente": "jma-midnight-rain",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
 }
