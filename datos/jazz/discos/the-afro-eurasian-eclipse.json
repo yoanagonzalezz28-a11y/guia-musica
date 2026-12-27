@@ -1,0 +1,173 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "F-9498",
+  "lugar": "National Recording Studio, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5xPMXlIf0QxtGi47SsL3lu",
+    "tituloEnSpotify": "The Afro-Eurasian Eclipse",
+    "via": "api-spotify"
+  },
+  "id": "the-afro-eurasian-eclipse",
+  "titulo": "The Afro-Eurasian Eclipse",
+  "credito": "Duke Ellington",
+  "lideres": [
+    "ellington"
+  ],
+  "grabacion": {
+    "desde": 1971,
+    "hasta": 1971,
+    "detalle": "17 de febrero de 1971"
+  },
+  "edicion": {
+    "anio": 1975,
+    "detalle": null
+  },
+  "sello": "Fantasy",
+  "musicos": [
+    {
+      "musico": "ellington",
+      "nombre": "Duke Ellington",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Russell Procope",
+      "instrumento": "saxo alto, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Norris Turney",
+      "instrumento": "saxo alto, clarinete, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Harold Ashby",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Gonsalves",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Carney",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Mercer Ellington",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Money Johnson",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Preston",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Cootie Williams",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Malcolm Taylor",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Booty Wood",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Connors",
+      "instrumento": "trombón bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Benjamin",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Rufus Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "A los setenta y uno, Ellington arma una suite sobre un mundo que se mezcla y la presenta él mismo, con su voz de anfitrión. Hay ritmos que giran sin soltarte, un piano seco y percusivo y hasta un guiño al rock en \"Acht O'Clock Rock\". Nada de nostalgia: la orquesta más elegante de Estados Unidos suena rara y nueva."
+  ],
+  "ids": {
+    "musicbrainz": "2289ee31-5aba-30c9-b958-210c55cde4de",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Afro-Eurasian_Eclipse"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Afro-Eurasian Eclipse\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7a0067dd-3645-49cc-a7ba-4ce904f4e797 (1991)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Chinoiserie",
+      "duracion": 492
+    },
+    {
+      "titulo": "Didjeridoo",
+      "duracion": 217
+    },
+    {
+      "titulo": "Afrique",
+      "duracion": 324
+    },
+    {
+      "titulo": "Acht O'Clock Rock",
+      "duracion": 184
+    },
+    {
+      "titulo": "Gong",
+      "duracion": 283
+    },
+    {
+      "titulo": "Tang",
+      "duracion": 287
+    },
+    {
+      "titulo": "True",
+      "duracion": 216
+    },
+    {
+      "titulo": "Hard Way",
+      "duracion": 250
+    }
+  ],
+  "temasFuente": "Spotify"
+}

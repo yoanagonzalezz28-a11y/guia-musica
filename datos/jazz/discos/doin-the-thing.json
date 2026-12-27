@@ -1,0 +1,107 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "BST 84076",
+  "lugar": "Village Gate, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6CPk8vCQBxUtcPBQgnVvJv",
+    "tituloEnSpotify": "Doin' The Thing: The Horace Silver Quintet At The Village Gate (Remastered 2006/Rudy Van Gelder Edition)",
+    "via": "api-spotify"
+  },
+  "id": "doin-the-thing",
+  "titulo": "Doin' the Thing",
+  "credito": "Horace Silver",
+  "lideres": [
+    "silver"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "19 y 20 de mayo de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "silver",
+      "nombre": "Horace Silver",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "blue-mitchell",
+      "nombre": "Blue Mitchell",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Junior Cook",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Taylor",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Roy Brooks",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El quinteto clásico de Horace Silver frente al público, que es donde mejor se entiende su música. \"Filthy McNasty\" es un blues con cara de villano de historieta, y el piano de Silver no acompaña: provoca. Los temas son más largos que en el estudio y el grupo los aprovecha para calentarse de a poco. Pura alegría de club."
+  ],
+  "ids": {
+    "musicbrainz": "391a0968-ce85-3cce-bb13-52d5194b5eb1",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Doin'_the_Thing"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Doin' the Thing\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 9cf7f9a8-d3ee-40fe-8f65-f3aee9fe6c6a (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Filthy McNasty",
+      "duracion": 662
+    },
+    {
+      "titulo": "Doin' The Thing",
+      "duracion": 676
+    },
+    {
+      "titulo": "Kiss Me Right",
+      "duracion": 559
+    },
+    {
+      "titulo": "The Gringo/The Theme: Cool Eyes",
+      "duracion": 721
+    }
+  ],
+  "temasFuente": "Spotify"
+}

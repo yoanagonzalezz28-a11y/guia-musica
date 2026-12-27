@@ -1,0 +1,119 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7JJjXLVOKnpL94UVRIKksn",
+    "tituloEnSpotify": "Volume Two",
+    "via": "api-spotify"
+  },
+  "id": "sonny-rollins-vol-2",
+  "titulo": "Sonny Rollins, Vol. 2",
+  "credito": "Sonny Rollins",
+  "lideres": [
+    "rollins"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "14 de abril de 1957"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": "Octubre de 1957"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "rollins",
+      "nombre": "Sonny Rollins",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "jj-johnson",
+      "nombre": "J. J. Johnson",
+      "instrumento": "trombón",
+      "nota": "no toca en \"Reflections\""
+    },
+    {
+      "musico": "silver",
+      "nombre": "Horace Silver",
+      "instrumento": "piano",
+      "nota": "no toca en \"Reflections\""
+    },
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano",
+      "nota": "en \"Misterioso\" y \"Reflections\""
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "La lista de invitados parece inventada: Monk, Horace Silver, J. J. Johnson, Paul Chambers y Art Blakey. En \"Misterioso\" los dos pianistas se turnan en el mismo piano, y en \"Reflections\" Monk y Rollins quedan casi a solas y bajan la voz. El resto es hard bop a todo vapor. Hasta la tapa se volvió un clásico: Joe Jackson la copió en 1984."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sonny_Rollins,_Vol._2"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sonny Rollins, Vol. 2\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Why Don't I",
+      "duracion": 345
+    },
+    {
+      "titulo": "Wail March",
+      "duracion": 371
+    },
+    {
+      "titulo": "Misterioso",
+      "duracion": 564
+    },
+    {
+      "titulo": "Reflections",
+      "duracion": 423
+    },
+    {
+      "titulo": "You Stepped Out Of A Dream",
+      "duracion": 384
+    },
+    {
+      "titulo": "Poor Butterfly",
+      "duracion": 366
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5zHrvHvlWNbQYwMEL7IGy4",
+    "tituloEnSpotify": "Mingus Plays Piano",
+    "via": "api-spotify"
+  },
+  "id": "mingus-plays-piano",
+  "titulo": "Mingus Plays Piano",
+  "credito": "Charles Mingus",
+  "lideres": [
+    "mingus"
+  ],
+  "grabacion": {
+    "desde": 1963,
+    "hasta": 1963,
+    "detalle": "30 de julio de 1963"
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": null
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "mingus",
+      "nombre": "Charles Mingus",
+      "instrumento": "piano, voz"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "El contrabajista más bravo del jazz se sienta al piano, solo, y aparece otra persona. \"Myself When I Am Real\" es una improvisación que va encontrando su forma mientras avanza, entre lo clásico y el blues. No toca como un virtuoso sino como un compositor que piensa en voz alta. Es su disco más íntimo y una gran sorpresa."
+  ],
+  "ids": {
+    "musicbrainz": "a4975d1a-2972-35e0-ad35-73afe6295b1c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Mingus_Plays_Piano"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Mingus Plays Piano\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 182ff5ac-eebe-3fab-b417-abc28452cdaa (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Myself When I Am Real",
+      "duracion": 456
+    },
+    {
+      "titulo": "I Can't Get Started",
+      "duracion": 221
+    },
+    {
+      "titulo": "Body And Soul",
+      "duracion": 272
+    },
+    {
+      "titulo": "Roland Kirk's Message",
+      "duracion": 161
+    },
+    {
+      "titulo": "Memories Of You",
+      "duracion": 275
+    },
+    {
+      "titulo": "She's Just Miss Popular Hybrid",
+      "duracion": 188
+    },
+    {
+      "titulo": "Orange Was The Color Of Her Dress, Then Silk Blues",
+      "duracion": 254
+    },
+    {
+      "titulo": "Meditations For Moses",
+      "duracion": 219
+    },
+    {
+      "titulo": "Old Portrait",
+      "duracion": 225
+    },
+    {
+      "titulo": "I'm Getting Sentimental Over You",
+      "duracion": 224
+    },
+    {
+      "titulo": "Compositional Theme Story: Medleys, Anthems And Folklore",
+      "duracion": 516
+    }
+  ],
+  "temasFuente": "Spotify"
+}

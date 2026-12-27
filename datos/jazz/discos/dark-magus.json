@@ -1,0 +1,145 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Carnegie Hall, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0oNoEAy0RMBOqwRYtkhKRb",
+    "tituloEnSpotify": "Dark Magus: Live At Carnegie Hall",
+    "via": "api-spotify"
+  },
+  "id": "dark-magus",
+  "titulo": "Dark Magus",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1974,
+    "hasta": 1974,
+    "detalle": "30 de marzo de 1974"
+  },
+  "edicion": {
+    "anio": 1977,
+    "detalle": null
+  },
+  "sello": "CBS/Sony",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta eléctrica, órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Liebman",
+      "instrumento": "saxo soprano, saxo tenor, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Azar Lawrence",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Tatu\" y \"Nne\""
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Lucas",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Pete Cosey",
+      "instrumento": "guitarra eléctrica, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Dominique Gaumont",
+      "instrumento": "guitarra eléctrica",
+      "nota": "en \"Tatu\" y \"Nne\""
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Henderson",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Foster",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "James Mtume",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Miles en el Carnegie Hall con hasta tres guitarras eléctricas y una pared de ritmo que no afloja. A mitad del concierto suma a un saxofonista y a un guitarrista que estaba probando, y el lío crece todavía más. Es de lo más áspero que grabó: funk oscuro, ruidoso, sin un solo gesto para agradar. Los temas llevan números en suajili."
+  ],
+  "ids": {
+    "musicbrainz": "69bdfd8a-169f-34e7-b8ef-2277275dbbd6",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Dark_Magus"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Dark Magus\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0df3d027-8093-47bb-862a-3b3775da4775 (1997)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Moja (Part 1)",
+      "duracion": 748
+    },
+    {
+      "titulo": "Moja (Part 2)",
+      "duracion": 760
+    },
+    {
+      "titulo": "Wili (Part 1)",
+      "duracion": 860
+    },
+    {
+      "titulo": "Wili (Part 2)",
+      "duracion": 644
+    },
+    {
+      "titulo": "Tatu (Part 1)",
+      "duracion": 1127
+    },
+    {
+      "titulo": "Tatu (Part 2)",
+      "duracion": 389
+    },
+    {
+      "titulo": "Nne (Part 1)",
+      "duracion": 919
+    },
+    {
+      "titulo": "Nne (Part 2)",
+      "duracion": 611
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,181 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "RCA Hollywood, Los Ángeles",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6URIqk1y6x60pUh5RZx03O",
+    "tituloEnSpotify": "The Popular Duke Ellington",
+    "via": "api-spotify"
+  },
+  "id": "the-popular-duke-ellington",
+  "titulo": "The Popular Duke Ellington",
+  "credito": "Duke Ellington",
+  "lideres": [
+    "ellington"
+  ],
+  "grabacion": {
+    "desde": 1966,
+    "hasta": 1966,
+    "detalle": "9 al 11 de mayo de 1966"
+  },
+  "edicion": {
+    "anio": 1967,
+    "detalle": null
+  },
+  "sello": "RCA Victor",
+  "musicos": [
+    {
+      "musico": "ellington",
+      "nombre": "Duke Ellington",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Cat Anderson",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Mercer Ellington",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Herb Jones",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Cootie Williams",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Lawrence Brown",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Buster Cooper",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Connors",
+      "instrumento": "trombón bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Russell Procope",
+      "instrumento": "saxo alto, clarinete"
+    },
+    {
+      "musico": "hodges",
+      "nombre": "Johnny Hodges",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Hamilton",
+      "instrumento": "saxo tenor, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Gonsalves",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Carney",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "John Lamb",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Woodyard",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "Los éxitos de siempre, grabados otra vez en 1966 con la orquesta madura y buen sonido. Podría ser un trámite y no lo es: Cootie Williams gruñe con la trompeta en temas que conocía desde los años veinte y Hodges estira cada nota como si fuera la última. Si buscás una sola puerta de entrada a Ellington, esta es de las más cómodas."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Popular_Duke_Ellington"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Popular Duke Ellington\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Take the \"A\" Train",
+      "duracion": 280
+    },
+    {
+      "titulo": "I Got It Bad (And That Ain't Good)",
+      "duracion": 158
+    },
+    {
+      "titulo": "Perdido",
+      "duracion": 194
+    },
+    {
+      "titulo": "Mood Indigo",
+      "duracion": 311
+    },
+    {
+      "titulo": "Black and Tan Fantasy",
+      "duracion": 312
+    },
+    {
+      "titulo": "The Twitch",
+      "duracion": 191
+    },
+    {
+      "titulo": "Solitude",
+      "duracion": 217
+    },
+    {
+      "titulo": "Do Nothin' Till You Hear from Me",
+      "duracion": 116
+    },
+    {
+      "titulo": "The Mooche",
+      "duracion": 337
+    },
+    {
+      "titulo": "Sophisticated Lady",
+      "duracion": 183
+    },
+    {
+      "titulo": "Creole Love Call",
+      "duracion": 235
+    }
+  ],
+  "temasFuente": "Spotify"
+}

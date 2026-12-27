@@ -1,0 +1,112 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0PCStKQZrC4h0X2MbIz1qg",
+    "tituloEnSpotify": "Plus 4 (Remastered 2025)",
+    "via": "api-spotify"
+  },
+  "id": "sonny-rollins-plus-4",
+  "titulo": "Sonny Rollins Plus 4",
+  "credito": "Sonny Rollins",
+  "lideres": [
+    "rollins"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "22 de marzo de 1956"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": "Agosto de 1956"
+  },
+  "sello": "Prestige",
+  "musicos": [
+    {
+      "musico": "rollins",
+      "nombre": "Sonny Rollins",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "brown",
+      "nombre": "Clifford Brown",
+      "instrumento": "trompeta",
+      "nota": "no toca en \"Count Your Blessings\""
+    },
+    {
+      "musico": null,
+      "nombre": "Richie Powell",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "George Morrow",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Es el quinteto de Clifford Brown y Max Roach, pero por un día manda el saxofonista. \"Valse Hot\" fue uno de los primeros valses del jazz moderno, y en \"Pent-Up House\" Rollins y Brown se pasan la pelota con una naturalidad que da envidia. Tres meses después Brown y Richie Powell murieron en la ruta, y cuesta no escucharlo pensando en eso."
+  ],
+  "ids": {
+    "musicbrainz": "dde2147b-0245-3e83-90d4-db667c2d005c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sonny_Rollins_Plus_4"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sonny Rollins Plus 4\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 10c1b22f-8c82-35e4-a512-3b512444ad86 (1956)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Valse Hot",
+      "duracion": 518
+    },
+    {
+      "titulo": "Kiss And Run",
+      "duracion": 431
+    },
+    {
+      "titulo": "I Feel A Song Coming On",
+      "duracion": 315
+    },
+    {
+      "titulo": "Count Your Blessings",
+      "duracion": 153
+    },
+    {
+      "titulo": "Pent-Up House",
+      "duracion": 533
+    }
+  ],
+  "temasFuente": "Spotify"
+}

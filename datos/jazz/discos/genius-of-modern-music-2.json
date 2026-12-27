@@ -1,0 +1,136 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": true,
+  "tipo": "estudio",
+  "catalogo": "BLP 5009",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2Bp2aFWVUOxTtmSuJu4W9U",
+    "tituloEnSpotify": "Genius Of Modern Music (Vol. 2)",
+    "via": "api-spotify"
+  },
+  "id": "genius-of-modern-music-2",
+  "titulo": "Genius of Modern Music, Vol. 2",
+  "credito": "Thelonious Monk",
+  "lideres": [
+    "monk"
+  ],
+  "grabacion": {
+    "desde": 1947,
+    "hasta": 1951,
+    "detalle": "Sesiones de octubre y noviembre de 1947, julio de 1948 y julio de 1951"
+  },
+  "edicion": {
+    "anio": 1952,
+    "detalle": "LP de 10 pulgadas"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería",
+      "nota": "sesiones de 1947 y 1951"
+    },
+    {
+      "musico": null,
+      "nombre": "Idrees Sulieman",
+      "instrumento": "trompeta",
+      "nota": "octubre de 1947"
+    },
+    {
+      "musico": null,
+      "nombre": "Danny Quebec West",
+      "instrumento": "saxo alto",
+      "nota": "octubre de 1947"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Smith",
+      "instrumento": "saxo tenor",
+      "nota": "octubre de 1947"
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Ramey",
+      "instrumento": "contrabajo",
+      "nota": "octubre de 1947"
+    },
+    {
+      "musico": null,
+      "nombre": "George Taitt",
+      "instrumento": "trompeta",
+      "nota": "noviembre de 1947"
+    },
+    {
+      "musico": null,
+      "nombre": "Sahib Shihab",
+      "instrumento": "saxo alto",
+      "nota": "noviembre de 1947 y 1951"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Paige",
+      "instrumento": "contrabajo",
+      "nota": "noviembre de 1947"
+    },
+    {
+      "musico": "milt-jackson",
+      "nombre": "Milt Jackson",
+      "instrumento": "vibráfono",
+      "nota": "1948 y 1951"
+    },
+    {
+      "musico": null,
+      "nombre": "John Simmons",
+      "instrumento": "contrabajo",
+      "nota": "1948"
+    },
+    {
+      "musico": null,
+      "nombre": "Shadow Wilson",
+      "instrumento": "batería",
+      "nota": "1948"
+    },
+    {
+      "musico": null,
+      "nombre": "Al McKibbon",
+      "instrumento": "contrabajo",
+      "nota": "1951"
+    }
+  ],
+  "personalNota": "Personal del LP original de ocho temas. La versión de doce que está en Spotify tiene otra selección y suma temas de una sesión de 1952.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "La segunda entrega de las primeras grabaciones de Monk, y otra colección de temas que después tocó medio mundo. \"Straight, No Chaser\" es un blues que parece tropezar y siempre cae parado, y \"Ask Me Now\" es una balada llena de esquinas. En la sesión de 1951, el vibráfono de Milt Jackson le agrega brillo a tanta arista."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Genius_of_Modern_Music,_Vol._2"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Genius of Modern Music, Vol. 2\"."
+    }
+  ]
+}

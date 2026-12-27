@@ -1,0 +1,120 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Boston, Nueva York y Tokio",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3hWQ0MixKQvw4zjVzxiwma",
+    "tituloEnSpotify": "We Want Miles (Live - 2022 Remaster)",
+    "via": "api-spotify"
+  },
+  "id": "we-want-miles",
+  "titulo": "We Want Miles",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1981,
+    "hasta": 1981,
+    "detalle": "27 de junio, 5 de julio y 4 de octubre de 1981"
+  },
+  "edicion": {
+    "anio": 1982,
+    "detalle": "Mayo de 1982"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Evans (saxofonista)",
+      "instrumento": "saxo soprano, saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Mike Stern",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": "marcus-miller",
+      "nombre": "Marcus Miller",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Foster",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Mino Cinelu",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Después de más de cinco años sin subir a un escenario, Miles vuelve con una banda joven y una melodía que se puede silbar: \"Jean-Pierre\", casi una canción infantil. Toca poco y elige bien, mientras la guitarra de Mike Stern pone la electricidad y el bajo de Marcus Miller sostiene todo. Tomado de tres conciertos, ganó un Grammy."
+  ],
+  "ids": {
+    "musicbrainz": "52754527-6f04-31a1-b134-88bc5bfcf60e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "We_Want_Miles"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"We Want Miles\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0c091cab-24d8-41a4-a268-f78a7d8c2180 (1990)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Jean Pierre",
+      "duracion": 640
+    },
+    {
+      "titulo": "Back Seat Betty",
+      "duracion": 493
+    },
+    {
+      "titulo": "Fast Track",
+      "duracion": 914
+    },
+    {
+      "titulo": "Jean Pierre",
+      "duracion": 237
+    },
+    {
+      "titulo": "My Man's Gone Now",
+      "duracion": 1207
+    },
+    {
+      "titulo": "Kix",
+      "duracion": 1117
+    }
+  ],
+  "temasFuente": "Spotify"
+}

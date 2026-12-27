@@ -38,6 +38,17 @@
       "discos": []
     },
     {
+      "titulo": "El disco largo",
+      "desde": 1950,
+      "hasta": 1950,
+      "texto": "",
+      "discoClave": {
+        "disco": "masterpieces-by-ellington",
+        "explicacion": "Con el LP, sus temas ya no tenían que terminar a los tres minutos."
+      },
+      "discos": []
+    },
+    {
       "titulo": "El regreso",
       "desde": 1956,
       "hasta": 1956,
@@ -64,19 +75,23 @@
         "such-sweet-thunder",
         "and-his-mother-called-him-bill",
         "black-brown-and-beige",
-        "blues-in-orbit"
+        "blues-in-orbit",
+        "the-popular-duke-ellington",
+        "first-time-the-count-meets-the-duke"
       ]
     },
     {
       "titulo": "Las últimas suites",
       "desde": 1970,
-      "hasta": 1970,
+      "hasta": 1971,
       "texto": "",
       "discoClave": {
         "disco": "new-orleans-suite",
         "explicacion": "La despedida de Johnny Hodges, en un homenaje a Nueva Orleans."
       },
-      "discos": []
+      "discos": [
+        "the-afro-eurasian-eclipse"
+      ]
     }
   ],
   "fuentes": [

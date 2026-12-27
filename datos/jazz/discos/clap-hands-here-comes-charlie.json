@@ -1,0 +1,147 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "V6-4053",
+  "lugar": "Los Ángeles",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/051AdKfsuNyfiUc81mkJIR",
+    "tituloEnSpotify": "Clap Hands, Here Comes Charlie! (Expanded Edition)",
+    "via": "api-spotify"
+  },
+  "id": "clap-hands-here-comes-charlie",
+  "titulo": "Clap Hands, Here Comes Charlie!",
+  "credito": "Ella Fitzgerald",
+  "lideres": [
+    "fitzgerald"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "22 y 23 de junio de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "fitzgerald",
+      "nombre": "Ella Fitzgerald",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Lou Levy",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Herb Ellis",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Mondragon",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Gus Johnson",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "Ella sin orquesta, con un cuarteto y todo el espacio del mundo. Se anima a \"A Night in Tunisia\" y a \"'Round Midnight\", dos temas que le ponen a la voz las mismas trampas que a un saxo, y sale caminando. También sabe quedarse quieta: \"Spring Can Really Hang You Up the Most\" es puro desencanto, dicho sin levantar la voz."
+  ],
+  "ids": {
+    "musicbrainz": "957ecf93-f184-3378-959b-c19cc8f947ec",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Clap_Hands,_Here_Comes_Charlie!"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Clap Hands, Here Comes Charlie!\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición ac2a0fd9-89b1-445f-8f51-bc044a75ee65 (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "A Night In Tunisia",
+      "duracion": 251
+    },
+    {
+      "titulo": "You're My Thrill",
+      "duracion": 219
+    },
+    {
+      "titulo": "My Reverie",
+      "duracion": 200
+    },
+    {
+      "titulo": "Stella By Starlight",
+      "duracion": 201
+    },
+    {
+      "titulo": "'Round Midnight",
+      "duracion": 212
+    },
+    {
+      "titulo": "Jersey Bounce",
+      "duracion": 216
+    },
+    {
+      "titulo": "Signing Off",
+      "duracion": 229
+    },
+    {
+      "titulo": "Cry Me A River",
+      "duracion": 257
+    },
+    {
+      "titulo": "This Year's Kisses",
+      "duracion": 138
+    },
+    {
+      "titulo": "Good Morning Heartache",
+      "duracion": 261
+    },
+    {
+      "titulo": "(I Was) Born To Be Blue",
+      "duracion": 165
+    },
+    {
+      "titulo": "Clap Hands, Here Comes Charlie!",
+      "duracion": 166
+    },
+    {
+      "titulo": "Spring Can Really Hang You Up The Most",
+      "duracion": 377
+    },
+    {
+      "titulo": "Music Goes Round And Around",
+      "duracion": 151
+    }
+  ],
+  "temasFuente": "Spotify"
+}

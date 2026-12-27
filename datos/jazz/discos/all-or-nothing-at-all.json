@@ -1,0 +1,165 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1959; acá se usa 1958."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "MGV 8329",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1q9Yh4EDALgMa8VYsI7bn5",
+    "tituloEnSpotify": "All Or Nothing At All",
+    "via": "api-spotify"
+  },
+  "id": "all-or-nothing-at-all",
+  "titulo": "All or Nothing at All",
+  "credito": "Billie Holiday",
+  "lideres": [
+    "holiday"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1957,
+    "detalle": "Agosto de 1956 y enero de 1957"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "holiday",
+      "nombre": "Billie Holiday",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry \"Sweets\" Edison",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "webster",
+      "nombre": "Ben Webster",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Rowles",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Barney Kessel",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Red Mitchell",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Mondragon",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alvin Stoller",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Bunker",
+      "instrumento": "batería",
+      "nota": "en \"Say It Isn't So\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "La voz ya está gastada, pero Billie hace de eso una herramienta: cada palabra pesa lo que tiene que pesar. La acompaña un grupo chico y comprensivo, con el tenor de Ben Webster respirándole cerca y la trompeta de Edison que comenta en voz baja. \"Ill Wind\" dura seis minutos y parece hecha para la una de la mañana."
+  ],
+  "ids": {
+    "musicbrainz": "2cf5b1a1-423f-3ada-a445-eb78302a5c3d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "All_or_Nothing_at_All_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"All or Nothing at All (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7bc393ff-97bb-4b63-aa37-1f9f08430183 (1959)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Do Nothin' Till You Hear From Me",
+      "duracion": 256
+    },
+    {
+      "titulo": "Cheek To Cheek",
+      "duracion": 217
+    },
+    {
+      "titulo": "Ill Wind",
+      "duracion": 377
+    },
+    {
+      "titulo": "Speak Low",
+      "duracion": 268
+    },
+    {
+      "titulo": "I Wished On The Moon",
+      "duracion": 209
+    },
+    {
+      "titulo": "But Not For Me",
+      "duracion": 230
+    },
+    {
+      "titulo": "All Or Nothing At All",
+      "duracion": 343
+    },
+    {
+      "titulo": "We'll Be Together Again",
+      "duracion": 267
+    },
+    {
+      "titulo": "Sophisticated Lady",
+      "duracion": 292
+    },
+    {
+      "titulo": "April In Paris",
+      "duracion": 185
+    },
+    {
+      "titulo": "Say It Isn't So",
+      "duracion": 198
+    },
+    {
+      "titulo": "Love Is Here To Stay",
+      "duracion": 222
+    }
+  ],
+  "temasFuente": "Spotify"
+}

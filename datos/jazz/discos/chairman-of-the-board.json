@@ -1,0 +1,191 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Universal, Chicago, y Capitol, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1jV2R4bM1fSsKAnqja1YPk",
+    "tituloEnSpotify": "Chairman Of The Board",
+    "via": "api-spotify"
+  },
+  "id": "chairman-of-the-board",
+  "titulo": "Chairman of the Board",
+  "credito": "Count Basie",
+  "lideres": [
+    "basie"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "Marzo, abril y diciembre de 1958"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": "18 de abril de 1959"
+  },
+  "sello": "Roulette",
+  "musicos": [
+    {
+      "musico": "basie",
+      "nombre": "Count Basie",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Wendell Culley",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Newman",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Snooky Young",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Thad Jones",
+      "instrumento": "trompeta, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Coker",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Grey",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Benny Powell",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Marshall Royal",
+      "instrumento": "saxo alto, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Wess",
+      "instrumento": "saxo alto, flauta, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Foster",
+      "instrumento": "saxo tenor, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Mitchell",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Fowlkes",
+      "instrumento": "saxo barítono, clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Freddie Green",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Jones",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonny Payne",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Ernie Wilkins",
+      "instrumento": "arreglos"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "La orquesta de Basie de los años cincuenta en su punto justo. Acá los temas y los arreglos salen casi todos de adentro: Thad Jones, Frank Foster y Frank Wess escriben para compañeros que conocen de memoria. \"Blues in Hoss' Flat\" y \"Segue in C\" muestran el truco de la casa, que es crecer despacio hasta que los metales levantan el techo."
+  ],
+  "ids": {
+    "musicbrainz": "4730d8d4-f64f-307e-a180-c00981163826",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Chairman_of_the_Board_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Chairman of the Board (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición af0d994c-e9a6-4e98-aabf-4ef37e3f969e (2003)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Blues in Hoss' Flat",
+      "duracion": 193
+    },
+    {
+      "titulo": "H.R.H (Her Royal Highness)",
+      "duracion": 160
+    },
+    {
+      "titulo": "Segue in C",
+      "duracion": 375
+    },
+    {
+      "titulo": "Kansas City Shout",
+      "duracion": 215
+    },
+    {
+      "titulo": "Speaking of Sounds",
+      "duracion": 208
+    },
+    {
+      "titulo": "T.V. Time",
+      "duracion": 196
+    },
+    {
+      "titulo": "Who Me",
+      "duracion": 314
+    },
+    {
+      "titulo": "The Deacon",
+      "duracion": 290
+    },
+    {
+      "titulo": "Half Moon Street",
+      "duracion": 206
+    },
+    {
+      "titulo": "Mutt and Jeff",
+      "duracion": 219
+    }
+  ],
+  "temasFuente": "Spotify"
+}

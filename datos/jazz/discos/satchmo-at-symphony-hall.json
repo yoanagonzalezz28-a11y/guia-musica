@@ -1,0 +1,161 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Symphony Hall, Boston",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3NksAuGTtVtAo1fYFwhO6D",
+    "tituloEnSpotify": "Satchmo At Symphony Hall",
+    "via": "api-spotify"
+  },
+  "id": "satchmo-at-symphony-hall",
+  "titulo": "Satchmo at Symphony Hall",
+  "credito": "Louis Armstrong and the All-Stars",
+  "lideres": [
+    "armstrong"
+  ],
+  "grabacion": {
+    "desde": 1947,
+    "hasta": 1947,
+    "detalle": "30 de noviembre de 1947"
+  },
+  "edicion": {
+    "anio": 1951,
+    "detalle": null
+  },
+  "sello": "Decca",
+  "musicos": [
+    {
+      "musico": "armstrong",
+      "nombre": "Louis Armstrong",
+      "instrumento": "trompeta, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Jack Teagarden",
+      "instrumento": "trombón, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Barney Bigard",
+      "instrumento": "clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Dick Cary",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Arvell Shaw",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sid Catlett",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Velma Middleton",
+      "instrumento": "voz"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "origenes"
+  ],
+  "comentario": [
+    "Una noche de 1947 en Boston, con los All-Stars en su primer año. Armstrong ya no necesita demostrar nada y reparte el juego: Teagarden canta \"Stars Fell on Alabama\", Bigard tiene su momento y Sid Catlett convierte \"Steak Face\" en una clase de batería. Es la mejor manera de escuchar cómo era un concierto suyo de punta a punta."
+  ],
+  "ids": {
+    "musicbrainz": "a34ef6d3-f5f7-4769-a352-3fc6b05ee62c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "lahm-symphony-hall",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 3bc389e9-8128-48b4-9b70-e904276b508d (1951)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Mahogany Hall Stomp",
+      "duracion": 234
+    },
+    {
+      "titulo": "(What Did I Do to Be So) Black and Blue",
+      "duracion": 255
+    },
+    {
+      "titulo": "Royal Garden Blues",
+      "duracion": 302
+    },
+    {
+      "titulo": "Lover",
+      "duracion": 143
+    },
+    {
+      "titulo": "Body and Soul",
+      "duracion": 332
+    },
+    {
+      "titulo": "Muskrat Ramble",
+      "duracion": 376
+    },
+    {
+      "titulo": "Stars Fell On Alabama",
+      "duracion": 318
+    },
+    {
+      "titulo": "Since I Fell For You",
+      "duracion": 246
+    },
+    {
+      "titulo": "Tea For Two",
+      "duracion": 284
+    },
+    {
+      "titulo": "Steak Face",
+      "duracion": 430
+    },
+    {
+      "titulo": "On The Sunny Side Of The Street",
+      "duracion": 409
+    },
+    {
+      "titulo": "High Society",
+      "duracion": 211
+    },
+    {
+      "titulo": "C-Jam Blues",
+      "duracion": 210
+    },
+    {
+      "titulo": "Baby Won't You Please Come Home",
+      "duracion": 169
+    },
+    {
+      "titulo": "Boff Boff",
+      "duracion": 308
+    }
+  ],
+  "temasFuente": "Spotify"
+}

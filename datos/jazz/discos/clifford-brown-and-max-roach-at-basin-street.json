@@ -1,0 +1,126 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6PuVuJwyxyBZXMz73teSoV",
+    "tituloEnSpotify": "Clifford Brown And Max Roach At Basin Street (Expanded Edition)",
+    "via": "api-spotify"
+  },
+  "id": "clifford-brown-and-max-roach-at-basin-street",
+  "titulo": "Clifford Brown and Max Roach at Basin Street",
+  "credito": "Clifford Brown y Max Roach",
+  "lideres": [
+    "brown",
+    "roach"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "4 de enero y 16 y 17 de febrero de 1956"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": null
+  },
+  "sello": "EmArcy",
+  "musicos": [
+    {
+      "musico": "brown",
+      "nombre": "Clifford Brown",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "rollins",
+      "nombre": "Sonny Rollins",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Richie Powell",
+      "instrumento": "piano, celesta"
+    },
+    {
+      "musico": null,
+      "nombre": "George Morrow",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "dameron",
+      "nombre": "Tadd Dameron",
+      "instrumento": "arreglos",
+      "nota": "en \"The Scene Is Clean\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El último disco de estudio de un quinteto que duró apenas dos años, ahora con Sonny Rollins en el saxo. Tocan rapidísimo y nadie parece apurado: \"What Is This Thing Called Love?\" es un prodigio de precisión y alegría. Richie Powell firma los arreglos y tres temas propios. A pesar del título no es en vivo: Basin Street era un club donde tocaban seguido."
+  ],
+  "ids": {
+    "musicbrainz": "60c3c8cf-9993-3a26-9473-49790fe430be",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Clifford_Brown_and_Max_Roach_at_Basin_Street"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Clifford Brown and Max Roach at Basin Street\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 819fb2ac-5327-4001-b0d7-2fa0e91e67b7 (1956)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "What Is This Thing Called Love",
+      "duracion": 453
+    },
+    {
+      "titulo": "Love Is A Many Splendored Thing",
+      "duracion": 254
+    },
+    {
+      "titulo": "I'll Remember April",
+      "duracion": 553
+    },
+    {
+      "titulo": "Powell's Prances",
+      "duracion": 208
+    },
+    {
+      "titulo": "Time",
+      "duracion": 303
+    },
+    {
+      "titulo": "The Scene Is Clean",
+      "duracion": 365
+    },
+    {
+      "titulo": "Gertrude's Bounce",
+      "duracion": 249
+    }
+  ],
+  "temasFuente": "Spotify"
+}

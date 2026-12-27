@@ -1,0 +1,260 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "FS 1019",
+  "lugar": "Copa Room, hotel Sands, Las Vegas",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2m0W0n7zBYmRNs1QAgoa6Z",
+    "tituloEnSpotify": "Sinatra At The Sands",
+    "via": "api-spotify"
+  },
+  "id": "sinatra-at-the-sands",
+  "titulo": "Sinatra at the Sands",
+  "credito": "Frank Sinatra y Count Basie",
+  "lideres": [
+    "basie"
+  ],
+  "grabacion": {
+    "desde": 1966,
+    "hasta": 1966,
+    "detalle": "Enero y febrero de 1966"
+  },
+  "edicion": {
+    "anio": 1966,
+    "detalle": "Julio de 1966"
+  },
+  "sello": "Reprise",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Frank Sinatra",
+      "instrumento": "voz"
+    },
+    {
+      "musico": "basie",
+      "nombre": "Count Basie",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Miller",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "quincy-jones",
+      "nombre": "Quincy Jones",
+      "instrumento": "arreglos, dirección"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry \"Sweets\" Edison",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Aarons",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonny Cohn",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Wallace Davenport",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Phil Guilbeau",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Grey",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Henderson Chambers",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Grover Mitchell",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Hughes",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Marshall Royal",
+      "instrumento": "saxo alto, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Bobby Plater",
+      "instrumento": "saxo alto, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Eric Dixon",
+      "instrumento": "saxo tenor, flauta"
+    },
+    {
+      "musico": "lockjaw",
+      "nombre": "Eddie \"Lockjaw\" Davis",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Fowlkes",
+      "instrumento": "saxo barítono, clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Freddie Green",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Norman Keenan",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonny Payne",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Irv Cottler",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "Las Vegas, 1966: Sinatra canta, cuenta chistes y se mueve como el dueño de casa, con la orquesta de Basie empujando desde atrás. Los arreglos y la dirección son de Quincy Jones. \"Fly Me to the Moon\" explica en menos de tres minutos qué es tener swing. Los monólogos envejecieron distinto que la música, que sigue intacta."
+  ],
+  "ids": {
+    "musicbrainz": "847b1738-e277-3a3d-b978-70b40bd6e3a7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sinatra_at_the_Sands"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sinatra at the Sands\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 2a7371a7-97ca-4406-a314-048af63840c5 (1966)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Come Fly With Me",
+      "duracion": 225
+    },
+    {
+      "titulo": "I've Got A Crush On You",
+      "duracion": 163
+    },
+    {
+      "titulo": "I've Got You Under My Skin",
+      "duracion": 224
+    },
+    {
+      "titulo": "The Shadow Of Your Smile",
+      "duracion": 151
+    },
+    {
+      "titulo": "Street Of Dreams",
+      "duracion": 136
+    },
+    {
+      "titulo": "One For My Baby (And One More For The Road)",
+      "duracion": 280
+    },
+    {
+      "titulo": "Fly Me To The Moon",
+      "duracion": 171
+    },
+    {
+      "titulo": "One O'Clock Jump",
+      "duracion": 54
+    },
+    {
+      "titulo": "The Tea Break",
+      "duracion": 708
+    },
+    {
+      "titulo": "You Make Me Feel So Young",
+      "duracion": 202
+    },
+    {
+      "titulo": "All Of Me",
+      "duracion": 176
+    },
+    {
+      "titulo": "The September Of My Years",
+      "duracion": 177
+    },
+    {
+      "titulo": "Get Me To The Church On Time",
+      "duracion": 142
+    },
+    {
+      "titulo": "It Was A Very Good Year",
+      "duracion": 242
+    },
+    {
+      "titulo": "Don't Worry 'Bout Me",
+      "duracion": 199
+    },
+    {
+      "titulo": "Makin' Whoopee",
+      "duracion": 264
+    },
+    {
+      "titulo": "Where Or When",
+      "duracion": 166
+    },
+    {
+      "titulo": "Angel Eyes",
+      "duracion": 206
+    },
+    {
+      "titulo": "My Kind Of Town",
+      "duracion": 185
+    },
+    {
+      "titulo": "A Few Last Words (Monologue)",
+      "duracion": 151
+    },
+    {
+      "titulo": "My Kind Of Town (Reprise)",
+      "duracion": 60
+    }
+  ],
+  "temasFuente": "Spotify"
+}

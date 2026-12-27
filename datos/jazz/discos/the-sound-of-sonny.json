@@ -1,0 +1,98 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "fuera",
+    "motivo": "La versión que está en Spotify viene incompleta. El álbum completo está en YouTube.",
+    "alternativas": [
+      {
+        "texto": "Escuchar en YouTube",
+        "url": "https://www.youtube.com/playlist?list=OLAK5uy_nMwrq6oxcsnePVyyc_EXZ3ZrHyGFXw-rk"
+      }
+    ],
+    "via": "youtube-music",
+    "tituloEnYoutube": "The Sound of Sonny",
+    "consulta": "The Sound of Sonny Sonny Rollins"
+  },
+  "id": "the-sound-of-sonny",
+  "titulo": "The Sound of Sonny",
+  "credito": "Sonny Rollins",
+  "lideres": [
+    "rollins"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "11, 12 y 19 de junio de 1957"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": "Noviembre de 1957"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "rollins",
+      "nombre": "Sonny Rollins",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "sonny-clark",
+      "nombre": "Sonny Clark",
+      "instrumento": "piano",
+      "nota": "no toca en \"The Last Time I Saw Paris\" ni en \"It Could Happen to You\""
+    },
+    {
+      "musico": null,
+      "nombre": "Percy Heath",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo",
+      "nota": "en \"The Last Time I Saw Paris\" y \"What Is There to Say?\""
+    },
+    {
+      "musico": "haynes",
+      "nombre": "Roy Haynes",
+      "instrumento": "batería",
+      "nota": "no toca en \"It Could Happen to You\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Rollins tenía un gusto especial por las canciones que nadie tomaba en serio, y \"Toot, Toot, Tootsie\" es la prueba: la agarra, la da vuelta y la deja brillando. Son temas cortos, de buen humor, con el piano justo de Sonny Clark. En \"It Could Happen to You\" se queda sin nadie al lado, un adelanto de los solos que vendrían después."
+  ],
+  "ids": {
+    "musicbrainz": "ae2eedd1-787d-3620-a60c-d14de556540d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Sound_of_Sonny"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Sound of Sonny\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición ee88d0ca-f50a-4766-9269-545e367fa5b9 (1957)."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "MGV 4006-2",
+  "lugar": "Hollywood",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4zWqQOob980K9drUrUGM8M",
+    "tituloEnSpotify": "Ella And Louis Again",
+    "via": "api-spotify"
+  },
+  "id": "ella-and-louis-again",
+  "titulo": "Ella and Louis Again",
+  "credito": "Ella Fitzgerald y Louis Armstrong",
+  "lideres": [
+    "fitzgerald",
+    "armstrong"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "23 y 31 de julio y 13 de agosto de 1957"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": "Octubre de 1957"
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "fitzgerald",
+      "nombre": "Ella Fitzgerald",
+      "instrumento": "voz"
+    },
+    {
+      "musico": "armstrong",
+      "nombre": "Louis Armstrong",
+      "instrumento": "voz, trompeta",
+      "nota": "toca la trompeta en seis temas"
+    },
+    {
+      "musico": "peterson",
+      "nombre": "Oscar Peterson",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Herb Ellis",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Brown",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Louie Bellson",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "La segunda vuelta de una pareja que no podía fallar: la voz limpia de Ella al lado de la voz de arena de Louis. Hay doce dúos y siete temas en los que canta uno solo. El trío de Oscar Peterson, con Bellson en la batería, acompaña sin apuro, y \"Autumn in New York\" se toma casi seis minutos para pasear."
+  ],
+  "ids": {
+    "musicbrainz": "7108712f-b350-310b-9419-232dceaaba00",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Ella_and_Louis_Again"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Ella and Louis Again\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 8d98ae18-e5cf-46d5-b877-f2daf18e247b (1957)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Don't Be That Way",
+      "duracion": 300
+    },
+    {
+      "titulo": "Makin' Whoopee",
+      "duracion": 237
+    },
+    {
+      "titulo": "They All Laughed",
+      "duracion": 226
+    },
+    {
+      "titulo": "Comes Love",
+      "duracion": 146
+    },
+    {
+      "titulo": "Autumn In New York",
+      "duracion": 357
+    },
+    {
+      "titulo": "Let's Do It (Let's Fall In Love)",
+      "duracion": 521
+    },
+    {
+      "titulo": "Stompin' At The Savoy",
+      "duracion": 312
+    },
+    {
+      "titulo": "I Won't Dance",
+      "duracion": 284
+    },
+    {
+      "titulo": "Gee, Baby, Ain't I Good To You?",
+      "duracion": 252
+    },
+    {
+      "titulo": "Let's Call The Whole Thing Off",
+      "duracion": 252
+    },
+    {
+      "titulo": "These Foolish Things (Remind Me Of You)",
+      "duracion": 456
+    },
+    {
+      "titulo": "I've Got My Love To Keep Me Warm",
+      "duracion": 189
+    },
+    {
+      "titulo": "Willow Weep For Me",
+      "duracion": 259
+    },
+    {
+      "titulo": "I'm Puttin' All My Eggs In One Basket",
+      "duracion": 206
+    },
+    {
+      "titulo": "A Fine Romance",
+      "duracion": 235
+    },
+    {
+      "titulo": "Ill Wind",
+      "duracion": 221
+    },
+    {
+      "titulo": "Love Is Here To Stay",
+      "duracion": 238
+    },
+    {
+      "titulo": "I Get A Kick Out Of You",
+      "duracion": 257
+    },
+    {
+      "titulo": "Learnin' The Blues",
+      "duracion": 431
+    }
+  ],
+  "temasFuente": "Spotify"
+}

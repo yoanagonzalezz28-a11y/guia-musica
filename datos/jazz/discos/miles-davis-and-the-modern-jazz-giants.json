@@ -1,0 +1,139 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "PRLP 7150",
+  "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7ddyOFJLCVaENsGVdqlxjV",
+    "tituloEnSpotify": "Miles Davis & The Modern Jazz Giants",
+    "via": "api-spotify"
+  },
+  "id": "miles-davis-and-the-modern-jazz-giants",
+  "titulo": "Miles Davis and the Modern Jazz Giants",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1954,
+    "hasta": 1956,
+    "detalle": "24 de diciembre de 1954 y 26 de octubre de 1956"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": "Mayo de 1959"
+  },
+  "sello": "Prestige",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "milt-jackson",
+      "nombre": "Milt Jackson",
+      "instrumento": "vibráfono",
+      "nota": "sesión de 1954"
+    },
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano",
+      "nota": "sesión de 1954"
+    },
+    {
+      "musico": null,
+      "nombre": "Percy Heath",
+      "instrumento": "contrabajo",
+      "nota": "sesión de 1954"
+    },
+    {
+      "musico": "clarke",
+      "nombre": "Kenny Clarke",
+      "instrumento": "batería",
+      "nota": "sesión de 1954"
+    },
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor",
+      "nota": "en \"'Round Midnight\""
+    },
+    {
+      "musico": "garland",
+      "nombre": "Red Garland",
+      "instrumento": "piano",
+      "nota": "en \"'Round Midnight\""
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo",
+      "nota": "en \"'Round Midnight\""
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería",
+      "nota": "en \"'Round Midnight\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Nochebuena de 1954: Miles y Monk en el mismo estudio, con ideas muy distintas sobre cuándo hay que tocar y cuándo callarse. De esa tensión salen dos versiones de \"The Man I Love\" llenas de aire. El disco se completa con \"'Round Midnight\", justamente un tema de Monk, tocado dos años después por el quinteto con Coltrane."
+  ],
+  "ids": {
+    "musicbrainz": "3b3675c7-f267-37c0-bda7-e9e96141e8e7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Miles_Davis_and_the_Modern_Jazz_Giants"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Miles Davis and the Modern Jazz Giants\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 944ba506-b20f-499b-b760-49c2818e44a9 (1959)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Man I Love (toma 2)",
+      "duracion": 476
+    },
+    {
+      "titulo": "Swing Spring",
+      "duracion": 643
+    },
+    {
+      "titulo": "'Round Midnight",
+      "duracion": 322
+    },
+    {
+      "titulo": "Bemsha Swing",
+      "duracion": 570
+    },
+    {
+      "titulo": "The Man I Love (toma 1)",
+      "duracion": 509
+    }
+  ],
+  "temasFuente": "Spotify"
+}

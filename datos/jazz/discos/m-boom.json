@@ -1,0 +1,148 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1980; acá se usa 1979."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0uEFetfiIICfto8mXTWhvj",
+    "tituloEnSpotify": "M'Boom",
+    "via": "api-spotify"
+  },
+  "id": "m-boom",
+  "titulo": "M'Boom",
+  "credito": "M'Boom (Max Roach)",
+  "lideres": [
+    "roach"
+  ],
+  "grabacion": {
+    "desde": 1979,
+    "hasta": 1979,
+    "detalle": "25 al 27 de julio de 1979"
+  },
+  "edicion": {
+    "anio": 1979,
+    "detalle": null
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "percusión, batería, vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Roy Brooks",
+      "instrumento": "percusión, batería, vibráfono, marimba"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Chambers",
+      "instrumento": "percusión, batería, vibráfono, marimba"
+    },
+    {
+      "musico": null,
+      "nombre": "Omar Clay",
+      "instrumento": "percusión, batería, vibráfono, marimba"
+    },
+    {
+      "musico": null,
+      "nombre": "Fred King",
+      "instrumento": "percusión, batería, vibráfono, marimba"
+    },
+    {
+      "musico": null,
+      "nombre": "Warren Smith",
+      "instrumento": "percusión, batería, vibráfono, marimba"
+    },
+    {
+      "musico": null,
+      "nombre": "Freddie Waits",
+      "instrumento": "percusión, batería, vibráfono, marimba"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Mantilla",
+      "instrumento": "congas, bongós, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Kenyatte Abdur-Rahman",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Nueve percusionistas y nada más: ni vientos, ni piano, ni contrabajo. Roach demuestra que con marimbas, vibráfonos, timbales y campanas se puede hacer melodía, armonía y hasta una balada. \"Epistrophy\", de Monk, suena como si siempre hubiera sido para esto. Se disfruta más con auriculares, siguiendo de dónde viene cada golpe."
+  ],
+  "ids": {
+    "musicbrainz": "ef191003-5d27-3dea-947d-4a82e3d302a4",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "M'Boom_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"M'Boom (album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Onomatopoeia",
+      "duracion": 317
+    },
+    {
+      "titulo": "Twinkle Toes",
+      "duracion": 213
+    },
+    {
+      "titulo": "Caravanserai",
+      "duracion": 242
+    },
+    {
+      "titulo": "January V",
+      "duracion": 204
+    },
+    {
+      "titulo": "The Glorious Monster",
+      "duracion": 406
+    },
+    {
+      "titulo": "Rumble In The Jungle",
+      "duracion": 435
+    },
+    {
+      "titulo": "Morning/Midday",
+      "duracion": 410
+    },
+    {
+      "titulo": "Epistrophy",
+      "duracion": 258
+    },
+    {
+      "titulo": "Kujichaglia",
+      "duracion": 387
+    }
+  ],
+  "temasFuente": "Spotify"
+}

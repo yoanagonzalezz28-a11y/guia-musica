@@ -1,0 +1,123 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "RCA Victor Studio B, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/76BlSKL6qv5jWmI7azfJqF",
+    "tituloEnSpotify": "Sonny Meets Hawk!",
+    "via": "api-spotify"
+  },
+  "id": "sonny-meets-hawk",
+  "titulo": "Sonny Meets Hawk!",
+  "credito": "Sonny Rollins y Coleman Hawkins",
+  "lideres": [
+    "rollins",
+    "hawkins"
+  ],
+  "grabacion": {
+    "desde": 1963,
+    "hasta": 1963,
+    "detalle": "15 y 18 de julio de 1963"
+  },
+  "edicion": {
+    "anio": 1963,
+    "detalle": "Octubre de 1963"
+  },
+  "sello": "RCA Victor",
+  "musicos": [
+    {
+      "musico": "rollins",
+      "nombre": "Sonny Rollins",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hawkins",
+      "nombre": "Coleman Hawkins",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "paul-bley",
+      "nombre": "Paul Bley",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Cranshaw",
+      "instrumento": "contrabajo",
+      "nota": "en \"Yesterdays\", \"All the Things You Are\" y \"Lover Man\""
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Grimes",
+      "instrumento": "contrabajo",
+      "nota": "en \"Summertime\", \"Just Friends\" y \"At McKie's\""
+    },
+    {
+      "musico": null,
+      "nombre": "Roy McCurdy",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Rollins se encuentra con su héroe y, en vez de imitarlo, toca lo más raro que tiene. Hawkins, que había inventado el saxo tenor moderno, le responde con toda la calma del mundo. En \"All the Things You Are\" el piano de Paul Bley también se corre del camino marcado. Es un diálogo entre dos generaciones en el que nadie se achica."
+  ],
+  "ids": {
+    "musicbrainz": "2cb9e592-0633-42dc-9e26-ac938730f4b8",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sonny_Meets_Hawk!"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sonny Meets Hawk!\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición fd19b00d-8235-4e53-a915-d139de9146ef (1963)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Yesterdays",
+      "duracion": 311
+    },
+    {
+      "titulo": "All the Things You Are",
+      "duracion": 575
+    },
+    {
+      "titulo": "Summertime",
+      "duracion": 359
+    },
+    {
+      "titulo": "Just Friends",
+      "duracion": 281
+    },
+    {
+      "titulo": "Lover Man",
+      "duracion": 535
+    },
+    {
+      "titulo": "At McKie's",
+      "duracion": 424
+    }
+  ],
+  "temasFuente": "Spotify"
+}

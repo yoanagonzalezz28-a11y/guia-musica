@@ -1,0 +1,157 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Wikipedia da 1956; MusicBrainz y la historia de la serie The Genius of Charlie Parker dan 1957."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7KLwxAG5safFwMgxd0XlH3",
+    "tituloEnSpotify": "Now’s The Time: The Genius Of Charlie Parker #3",
+    "via": "api-spotify"
+  },
+  "id": "now-s-the-time-parker",
+  "titulo": "Now's the Time",
+  "credito": "Charlie Parker",
+  "lideres": [
+    "parker"
+  ],
+  "grabacion": {
+    "desde": 1952,
+    "hasta": 1953,
+    "detalle": "30 de diciembre de 1952 y 28 de julio de 1953"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "parker",
+      "nombre": "Charlie Parker",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "hank-jones",
+      "nombre": "Hank Jones",
+      "instrumento": "piano",
+      "nota": "sesión de 1952"
+    },
+    {
+      "musico": null,
+      "nombre": "Teddy Kotick",
+      "instrumento": "contrabajo",
+      "nota": "sesión de 1952"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Haig",
+      "instrumento": "piano",
+      "nota": "sesión de 1953"
+    },
+    {
+      "musico": null,
+      "nombre": "Percy Heath",
+      "instrumento": "contrabajo",
+      "nota": "sesión de 1953"
+    },
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Parker en cuarteto, sin otro instrumento de viento que le dispute el lugar y grabado con muy buen sonido. Es la forma más directa de seguirle el pensamiento: \"Confirmation\" y \"Now's the Time\" suenan nítidas, veloces y alegres. Las tomas alternativas de \"Chi-Chi\" dejan ver que nunca resolvía dos veces de la misma manera."
+  ],
+  "ids": {
+    "musicbrainz": "3f633e25-baf5-4a90-984d-92c20db70a73",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Now's_the_Time:_the_Quartet_of_Charlie_Parker"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Now's the Time: the Quartet of Charlie Parker\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 268d57d5-c006-4bca-b184-b4884b9fce34 (1957)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Song Is You",
+      "duracion": 179
+    },
+    {
+      "titulo": "Laird Baird",
+      "duracion": 167
+    },
+    {
+      "titulo": "Kim",
+      "duracion": 180
+    },
+    {
+      "titulo": "Kim - Alternate Take",
+      "duracion": 180
+    },
+    {
+      "titulo": "Cosmic Rays",
+      "duracion": 186
+    },
+    {
+      "titulo": "Cosmic Rays - Alternate Take",
+      "duracion": 197
+    },
+    {
+      "titulo": "Chi-Chi (toma 1)",
+      "duracion": 188
+    },
+    {
+      "titulo": "Chi-Chi (toma 3)",
+      "duracion": 163
+    },
+    {
+      "titulo": "Chi-Chi (toma 4)",
+      "duracion": 159
+    },
+    {
+      "titulo": "Chi-Chi",
+      "duracion": 184
+    },
+    {
+      "titulo": "I Remember You",
+      "duracion": 185
+    },
+    {
+      "titulo": "Now's The Time",
+      "duracion": 182
+    },
+    {
+      "titulo": "Confirmation",
+      "duracion": 179
+    }
+  ],
+  "temasFuente": "Spotify"
+}

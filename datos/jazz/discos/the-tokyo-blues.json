@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84110",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5Dv1TQLSP6dipg87qpI8pc",
+    "tituloEnSpotify": "The Tokyo Blues (Remastered)",
+    "via": "api-spotify"
+  },
+  "id": "the-tokyo-blues",
+  "titulo": "The Tokyo Blues",
+  "credito": "Horace Silver",
+  "lideres": [
+    "silver"
+  ],
+  "grabacion": {
+    "desde": 1962,
+    "hasta": 1962,
+    "detalle": "13 y 14 de julio de 1962"
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": "Noviembre de 1962"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "silver",
+      "nombre": "Horace Silver",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "blue-mitchell",
+      "nombre": "Blue Mitchell",
+      "instrumento": "trompeta",
+      "nota": "no toca en \"Cherry Blossom\""
+    },
+    {
+      "musico": null,
+      "nombre": "Junior Cook",
+      "instrumento": "saxo tenor",
+      "nota": "no toca en \"Cherry Blossom\""
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Taylor",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Harris",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Silver piensa en Japón sin disfrazarse: el aire del viaje entra en las melodías y el pulso sigue siendo bien suyo, con un toque latino. \"Sayonara Blues\" se queda doce minutos sobre un patrón de piano que hipnotiza. \"Cherry Blossom\" es el respiro, solo con piano, contrabajo y batería. Un disco cálido y con mucho espacio."
+  ],
+  "ids": {
+    "musicbrainz": "242d37d7-13f1-3608-b54e-b2180121c38c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Tokyo_Blues"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Tokyo Blues\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0da71236-db75-48d2-9352-3f12317d1907 (1962)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Too Much Sake",
+      "duracion": 408
+    },
+    {
+      "titulo": "Sayonara Blues",
+      "duracion": 734
+    },
+    {
+      "titulo": "The Tokyo Blues",
+      "duracion": 460
+    },
+    {
+      "titulo": "Cherry Blossom",
+      "duracion": 372
+    },
+    {
+      "titulo": "Ah! So",
+      "duracion": 428
+    }
+  ],
+  "temasFuente": "Spotify"
+}

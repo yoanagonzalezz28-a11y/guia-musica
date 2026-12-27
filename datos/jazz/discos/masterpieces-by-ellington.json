@@ -1,0 +1,177 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ML 4418",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4knin4mUVXdOknjQ3DtVvt",
+    "tituloEnSpotify": "Masterpieces By Ellington (Uncut Concert Arrangements)",
+    "via": "api-spotify"
+  },
+  "id": "masterpieces-by-ellington",
+  "titulo": "Masterpieces by Ellington",
+  "credito": "Duke Ellington",
+  "lideres": [
+    "ellington"
+  ],
+  "grabacion": {
+    "desde": 1950,
+    "hasta": 1950,
+    "detalle": "18 de diciembre de 1950"
+  },
+  "edicion": {
+    "anio": 1951,
+    "detalle": "Septiembre de 1951"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "ellington",
+      "nombre": "Duke Ellington",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Strayhorn",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Cat Anderson",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Shorty Baker",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Fats Ford",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Nance",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Nelson Williams",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Lawrence Brown",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Tyree Glenn",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Quentin Jackson",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Mercer Ellington",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Hamilton",
+      "instrumento": "clarinete, saxo tenor"
+    },
+    {
+      "musico": "hodges",
+      "nombre": "Johnny Hodges",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Russell Procope",
+      "instrumento": "saxo alto, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Gonsalves",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Carney",
+      "instrumento": "saxo barítono, clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Wendell Marshall",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonny Greer",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Yvonne Lanauze",
+      "instrumento": "voz"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "Durante veinte años los temas de Ellington tuvieron que entrar en los tres minutos de un disco de 78. Con el LP recién inventado, \"Mood Indigo\" pasa los quince y cada rincón de la orquesta tiene lugar para hablar. Suena a alguien que por fin puede contar la historia completa. \"The Tattooed Bride\" era lo más nuevo del repertorio."
+  ],
+  "ids": {
+    "musicbrainz": "ad946575-9a0c-3c1f-9a4a-42eb33079501",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Masterpieces_by_Ellington"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Masterpieces by Ellington\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición db260f6e-d99c-49e4-b4c8-7af07f611463 (1951)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Mood Indigo",
+      "duracion": 926
+    },
+    {
+      "titulo": "Sophisticated Lady",
+      "duracion": 688
+    },
+    {
+      "titulo": "The Tattooed Bride",
+      "duracion": 701
+    },
+    {
+      "titulo": "Solitude",
+      "duracion": 505
+    }
+  ],
+  "temasFuente": "Spotify"
+}

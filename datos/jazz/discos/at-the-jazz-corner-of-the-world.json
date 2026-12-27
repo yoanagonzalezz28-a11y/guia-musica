@@ -1,0 +1,131 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "BLP 4015 y BLP 4016",
+  "lugar": "Birdland, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6n8t2kQCO0kUzelAz6xXKK",
+    "tituloEnSpotify": "At The Jazz Corner Of The World",
+    "via": "api-spotify"
+  },
+  "id": "at-the-jazz-corner-of-the-world",
+  "titulo": "At the Jazz Corner of the World",
+  "credito": "Art Blakey & The Jazz Messengers",
+  "lideres": [
+    "blakey"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "15 de abril de 1959"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": "Septiembre y octubre de 1959, en dos volúmenes"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "morgan",
+      "nombre": "Lee Morgan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "mobley",
+      "nombre": "Hank Mobley",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "timmons",
+      "nombre": "Bobby Timmons",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jymie Merritt",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Una noche en Birdland, con presentador y todo, y los Messengers en modo fiesta. Hank Mobley toca redondo y sin esfuerzo, Lee Morgan pone la picardía y Blakey maneja el fuego desde atrás. \"Hipsippy Blues\" abre con ese andar que obliga a mover el pie. Blue Note archivó un disco de estudio recién grabado para sacar este."
+  ],
+  "ids": {
+    "musicbrainz": "d5f8521c-58a6-3c56-af99-a1a1c353925d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "At_the_Jazz_Corner_of_the_World"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"At the Jazz Corner of the World\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 62ffe4da-f4d7-468c-ab7d-91067f5da2c6 (1994)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Hipsippy Blues",
+      "duracion": 566
+    },
+    {
+      "titulo": "Justice",
+      "duracion": 457
+    },
+    {
+      "titulo": "The Theme",
+      "duracion": 138
+    },
+    {
+      "titulo": "Close Your Eyes",
+      "duracion": 658
+    },
+    {
+      "titulo": "Just Coolin'",
+      "duracion": 492
+    },
+    {
+      "titulo": "Chicken An' Dumplings",
+      "duracion": 446
+    },
+    {
+      "titulo": "M & M",
+      "duracion": 401
+    },
+    {
+      "titulo": "Hi-Fly",
+      "duracion": 480
+    },
+    {
+      "titulo": "The Theme",
+      "duracion": 553
+    },
+    {
+      "titulo": "Art's Revelation",
+      "duracion": 493
+    }
+  ],
+  "temasFuente": "Spotify"
+}

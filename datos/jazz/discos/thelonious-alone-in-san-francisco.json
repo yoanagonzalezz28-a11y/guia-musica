@@ -1,0 +1,111 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Fugazi Hall, San Francisco, sin público",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1057gGpzI3MzGn8OGvvFVR",
+    "tituloEnSpotify": "Thelonious Alone In San Francisco (Remastered 2026)",
+    "via": "api-spotify"
+  },
+  "id": "thelonious-alone-in-san-francisco",
+  "titulo": "Thelonious Alone in San Francisco",
+  "credito": "Thelonious Monk",
+  "lideres": [
+    "monk"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "21 y 22 de octubre de 1959"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": null
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Monk solo en una sala vacía, dejando que los silencios trabajen. Entre sus temas de siempre mete canciones viejas, como \"There's Danger in Your Eyes, Cherie\", y las trata con cariño y con humor. \"Bluehawk\" y \"Round Lights\" son blues improvisados que no volvió a grabar. Es un disco para escuchar despacio, casi como quien espía."
+  ],
+  "ids": {
+    "musicbrainz": "26fbe319-0825-3818-9177-d93b9d99c775",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Thelonious_Alone_in_San_Francisco"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Thelonious Alone in San Francisco\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 25910177-91bd-4ec7-9e2e-2e9a9fd8ba86 (1959)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Blue Monk",
+      "duracion": 228
+    },
+    {
+      "titulo": "Ruby, My Dear",
+      "duracion": 241
+    },
+    {
+      "titulo": "Round Lights",
+      "duracion": 221
+    },
+    {
+      "titulo": "Everything Happens To Me",
+      "duracion": 340
+    },
+    {
+      "titulo": "You Took The Words Right Out Of My Heart",
+      "duracion": 244
+    },
+    {
+      "titulo": "Bluehawk",
+      "duracion": 219
+    },
+    {
+      "titulo": "Pannonica",
+      "duracion": 233
+    },
+    {
+      "titulo": "Remember",
+      "duracion": 165
+    },
+    {
+      "titulo": "There's Danger In Your Eyes, Cherie",
+      "duracion": 263
+    },
+    {
+      "titulo": "Reflections",
+      "duracion": 309
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,121 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Fine Sound Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7vuPKUQhuvq0GFnmojAkX1",
+    "tituloEnSpotify": "The Jazz Giants '56",
+    "via": "api-spotify"
+  },
+  "id": "the-jazz-giants-56",
+  "titulo": "The Jazz Giants '56",
+  "credito": "Lester Young",
+  "lideres": [
+    "young"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "12 de enero de 1956"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "young",
+      "nombre": "Lester Young",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "eldridge",
+      "nombre": "Roy Eldridge",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Vic Dickenson",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Teddy Wilson",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Freddie Green",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Ramey",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "jo-jones",
+      "nombre": "Jo Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "Siete veteranos del swing que no tienen ningún apuro. Young toca liviano, con esa manera de quedarse un pelito atrás del ritmo, mientras Eldridge pone el fuego y Dickenson el humor. \"I Didn't Know What Time It Was\" pasa los diez minutos y no le sobra ninguno. Se grabó un día antes que su otro disco con Teddy Wilson."
+  ],
+  "ids": {
+    "musicbrainz": "dedd1f62-5493-3114-b568-4270e1afa5ad",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Jazz_Giants_'56"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Jazz Giants '56\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición dc017ff5-b62f-4d44-8b9b-f7eefdf644e0 (1992)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "I Guess I'll Have To Change My Plan",
+      "duracion": 570
+    },
+    {
+      "titulo": "I Didn't Know What Time It Was",
+      "duracion": 602
+    },
+    {
+      "titulo": "Gigantic Blues",
+      "duracion": 411
+    },
+    {
+      "titulo": "This Year's Kisses",
+      "duracion": 405
+    },
+    {
+      "titulo": "You Can Depend On Me",
+      "duracion": 545
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,100 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "RLP 464",
+  "lugar": "Birdland, Nueva York",
+  "spotify": {
+    "estado": "fuera",
+    "motivo": "El disco no está en Spotify. El tema que le da nombre está en YouTube, publicado por el sello.",
+    "alternativas": [
+      {
+        "texto": "Escuchar en YouTube",
+        "url": "https://www.youtube.com/watch?v=KVgPkjhez5w"
+      }
+    ],
+    "via": "youtube-music",
+    "tituloEnYoutube": "Ugetsu",
+    "consulta": "Ugetsu Art Blakey"
+  },
+  "id": "ugetsu",
+  "titulo": "Ugetsu",
+  "credito": "Art Blakey & The Jazz Messengers",
+  "lideres": [
+    "blakey"
+  ],
+  "grabacion": {
+    "desde": 1963,
+    "hasta": 1963,
+    "detalle": "16 de junio de 1963"
+  },
+  "edicion": {
+    "anio": 1963,
+    "detalle": "Octubre de 1963"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "curtis-fuller",
+      "nombre": "Curtis Fuller",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "walton",
+      "nombre": "Cedar Walton",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Los Messengers en sexteto, pocos meses después de una gira por Japón y con ganas de contarlo: \"Ugetsu\" y \"On the Ginza\" vienen de ese viaje. Con tres vientos el grupo suena casi como una orquesta, y Shorter, que escribe la mitad del disco, ya tiene un mundo propio. \"One by One\" entra caminando con una elegancia que no se olvida."
+  ],
+  "ids": {
+    "musicbrainz": "f17c5384-3fb0-4236-a8bf-670c6ca80ebc",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Ugetsu_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Ugetsu (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 00bb145c-1c76-43cc-9c8a-c897d09e0cc6 (1963)."
+    }
+  ]
+}

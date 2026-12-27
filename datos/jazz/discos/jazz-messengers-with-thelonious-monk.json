@@ -1,0 +1,116 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3C2hpKCQ1C8l8F5sLAQHXe",
+    "tituloEnSpotify": "Art Blakey's Jazz Messengers With Thelonious Monk (Deluxe Edition)",
+    "via": "api-spotify"
+  },
+  "id": "jazz-messengers-with-thelonious-monk",
+  "titulo": "Art Blakey's Jazz Messengers with Thelonious Monk",
+  "credito": "Art Blakey & The Jazz Messengers y Thelonious Monk",
+  "lideres": [
+    "blakey",
+    "monk"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "14 y 15 de mayo de 1957"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": "Mayo de 1958"
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Hardman",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "griffin",
+      "nombre": "Johnny Griffin",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Spanky DeBrest",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Blakey había tocado en los primeros discos de Monk y nadie entendía mejor sus tropezones. Acá los junta con los Messengers y los temas de Monk reciben un empujón de hard bop: \"Evidence\" son golpes sueltos que la batería va cosiendo. Un joven Johnny Griffin toca veloz y feliz, y firma \"Purple Shades\", el único tema que no es de Monk."
+  ],
+  "ids": {
+    "musicbrainz": "be3db52f-cd5d-3a82-b139-ea99e6a062a9",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Art_Blakey's_Jazz_Messengers_with_Thelonious_Monk"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Art Blakey's Jazz Messengers with Thelonious Monk\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición ccd9a8e3-d0cf-3616-8716-c72fd99e7f12 (1958)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Evidence",
+      "duracion": 402
+    },
+    {
+      "titulo": "In Walked Bud",
+      "duracion": 395
+    },
+    {
+      "titulo": "Blue Monk",
+      "duracion": 469
+    },
+    {
+      "titulo": "I Mean You",
+      "duracion": 479
+    },
+    {
+      "titulo": "Rhythm-A-Ning",
+      "duracion": 437
+    },
+    {
+      "titulo": "Purple Shades",
+      "duracion": 460
+    }
+  ],
+  "temasFuente": "Spotify"
+}

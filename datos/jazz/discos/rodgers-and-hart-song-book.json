@@ -1,0 +1,212 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "MG V-4002-2",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2Oci46OYqUTsWPaElEkQMr",
+    "tituloEnSpotify": "Ella Fitzgerald Sings The Rodgers And Hart Song Book",
+    "via": "api-spotify"
+  },
+  "id": "rodgers-and-hart-song-book",
+  "titulo": "Ella Fitzgerald Sings the Rodgers & Hart Song Book",
+  "credito": "Ella Fitzgerald",
+  "lideres": [
+    "fitzgerald"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "21 al 31 de agosto de 1956"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "fitzgerald",
+      "nombre": "Ella Fitzgerald",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Buddy Bregman",
+      "instrumento": "arreglos, dirección"
+    }
+  ],
+  "personalNota": "Lista parcial: falta el personal de la orquesta de estudio.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "Treinta y cuatro canciones de Richard Rodgers y Lorenz Hart cantadas con una claridad que asusta: se entiende cada palabra y cada chiste. Ella entra en \"Bewitched\" o \"My Funny Valentine\" sin exagerar nada, y los arreglos de Buddy Bregman van de la orquesta grande a momentos muy íntimos. No hace falta escucharlo de un tirón: abrilo por cualquier lado."
+  ],
+  "ids": {
+    "musicbrainz": "3750e756-fcaa-38d7-9b43-bbea69fdadaa",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Ella_Fitzgerald_Sings_the_Rodgers_&_Hart_Song_Book"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Ella Fitzgerald Sings the Rodgers & Hart Song Book\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 88595617-1ce6-4e44-be80-9782fe2adbea (1956)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Have You Met Miss Jones?",
+      "duracion": 226
+    },
+    {
+      "titulo": "You Took Advantage Of Me",
+      "duracion": 209
+    },
+    {
+      "titulo": "A Ship Without A Sail",
+      "duracion": 251
+    },
+    {
+      "titulo": "To Keep My Love Alive",
+      "duracion": 216
+    },
+    {
+      "titulo": "Dancing On The Ceiling",
+      "duracion": 249
+    },
+    {
+      "titulo": "The Lady Is A Tramp",
+      "duracion": 205
+    },
+    {
+      "titulo": "With A Song In My Heart",
+      "duracion": 166
+    },
+    {
+      "titulo": "Manhattan",
+      "duracion": 174
+    },
+    {
+      "titulo": "Johnny One Note",
+      "duracion": 134
+    },
+    {
+      "titulo": "I Wish I Were In Love Again",
+      "duracion": 160
+    },
+    {
+      "titulo": "Spring Is Here",
+      "duracion": 221
+    },
+    {
+      "titulo": "It Never Entered My Mind",
+      "duracion": 249
+    },
+    {
+      "titulo": "This Can't Be Love",
+      "duracion": 178
+    },
+    {
+      "titulo": "Thou Swell",
+      "duracion": 126
+    },
+    {
+      "titulo": "My Romance",
+      "duracion": 225
+    },
+    {
+      "titulo": "Where Or When",
+      "duracion": 170
+    },
+    {
+      "titulo": "Little Girl Blue",
+      "duracion": 239
+    },
+    {
+      "titulo": "Give It Back To The Indians",
+      "duracion": 192
+    },
+    {
+      "titulo": "Ten Cents A Dance",
+      "duracion": 249
+    },
+    {
+      "titulo": "There's A Small Hotel",
+      "duracion": 211
+    },
+    {
+      "titulo": "I Didn't Know What Time It Was",
+      "duracion": 229
+    },
+    {
+      "titulo": "Ev'rything I've Got",
+      "duracion": 203
+    },
+    {
+      "titulo": "I Could Write A Book",
+      "duracion": 220
+    },
+    {
+      "titulo": "The Blue Room",
+      "duracion": 151
+    },
+    {
+      "titulo": "My Funny Valentine",
+      "duracion": 237
+    },
+    {
+      "titulo": "Bewitched, Bothered, And Bewildered",
+      "duracion": 422
+    },
+    {
+      "titulo": "Mountain Greenery",
+      "duracion": 135
+    },
+    {
+      "titulo": "Wait Till You See Her",
+      "duracion": 92
+    },
+    {
+      "titulo": "Lover",
+      "duracion": 197
+    },
+    {
+      "titulo": "Isn't It Romantic?",
+      "duracion": 184
+    },
+    {
+      "titulo": "Here In My Arms",
+      "duracion": 115
+    },
+    {
+      "titulo": "Blue Moon",
+      "duracion": 194
+    },
+    {
+      "titulo": "My Heart Stood Still",
+      "duracion": 186
+    },
+    {
+      "titulo": "I've Got Five Dollars",
+      "duracion": 162
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,109 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 1598",
+  "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4GxQznOnt2L9ZgyBJXaqGH",
+    "tituloEnSpotify": "Time Waits: The Amazing Bud Powell, Vol. 4",
+    "via": "api-spotify"
+  },
+  "id": "time-waits",
+  "titulo": "Time Waits",
+  "credito": "Bud Powell",
+  "lideres": [
+    "powell"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "24 de mayo de 1958"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "powell",
+      "nombre": "Bud Powell",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Jones",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Powell en trío y con temas propios casi de principio a fin. Ya no es el rayo de diez años antes, pero lo que pierde en velocidad lo gana en color: \"Buster Rides Again\" tiene aire caribeño y \"Time Waits\" es una balada para quedarse mirando por la ventana. \"John's Abbey\" recuerda que, cuando quería, seguía siendo él."
+  ],
+  "ids": {
+    "musicbrainz": "4c845ceb-01c2-3893-a12c-8fe8aa3c9015",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Time_Waits"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Time Waits\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición b18fc319-7a66-45d4-8b89-eda237aab73a (1958)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Buster Rides Again",
+      "duracion": 334
+    },
+    {
+      "titulo": "Sub City",
+      "duracion": 277
+    },
+    {
+      "titulo": "Time Waits",
+      "duracion": 310
+    },
+    {
+      "titulo": "Marmalade",
+      "duracion": 272
+    },
+    {
+      "titulo": "Monopoly",
+      "duracion": 292
+    },
+    {
+      "titulo": "John's Abbey",
+      "duracion": 341
+    },
+    {
+      "titulo": "Dry Soul",
+      "duracion": 406
+    }
+  ],
+  "temasFuente": "Spotify"
+}

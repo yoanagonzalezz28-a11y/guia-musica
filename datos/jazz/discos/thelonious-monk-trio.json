@@ -1,0 +1,141 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7wINfbNueAcnlGStapuC16",
+    "tituloEnSpotify": "Thelonious Monk Trio",
+    "via": "api-spotify"
+  },
+  "id": "thelonious-monk-trio",
+  "titulo": "Thelonious Monk Trio",
+  "credito": "Thelonious Monk",
+  "lideres": [
+    "monk"
+  ],
+  "grabacion": {
+    "desde": 1952,
+    "hasta": 1954,
+    "detalle": "15 de octubre y 18 de diciembre de 1952, y 22 de septiembre de 1954"
+  },
+  "edicion": {
+    "anio": 1954,
+    "detalle": "Las fuentes dan 1954 o 1956"
+  },
+  "sello": "Prestige",
+  "musicos": [
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Gary Mapp",
+      "instrumento": "contrabajo",
+      "nota": "no toca en \"Blue Monk\" ni en \"Just a Gigolo\""
+    },
+    {
+      "musico": null,
+      "nombre": "Percy Heath",
+      "instrumento": "contrabajo",
+      "nota": "en \"Blue Monk\""
+    },
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería",
+      "nota": "en \"Blue Monk\", \"Little Rootie Tootie\", \"Sweet and Lovely\", \"Bye-Ya\" y \"Monk's Dream\""
+    },
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería",
+      "nota": "en \"Bemsha Swing\", \"Reflections\", \"Trinkle, Tinkle\" y \"These Foolish Things\""
+    },
+    {
+      "musico": null,
+      "nombre": "Garvin Masseaux",
+      "instrumento": "shaker",
+      "nota": "en \"Bye-Ya\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Piano, contrabajo y batería, nada más: ideal para escuchar de cerca cómo pone Monk cada nota, a veces donde menos conviene. Acá aparecen por primera vez \"Blue Monk\" y \"Bemsha Swing\", que hoy toca cualquier músico de jazz. Blakey y Roach se reparten la batería y los dos entienden el chiste. En \"Just a Gigolo\" se queda solo."
+  ],
+  "ids": {
+    "musicbrainz": "c7f301c7-9e6d-39fe-a256-df5a51f123c5",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Thelonious_Monk_Trio"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Thelonious Monk Trio\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición df3f3a65-f352-4da0-9b3d-1e03fa1df34f (1953)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Blue Monk",
+      "duracion": 460
+    },
+    {
+      "titulo": "Just a Gigolo",
+      "duracion": 180
+    },
+    {
+      "titulo": "Bemsha Swing",
+      "duracion": 192
+    },
+    {
+      "titulo": "Reflections",
+      "duracion": 169
+    },
+    {
+      "titulo": "Little Rootie Tootie",
+      "duracion": 187
+    },
+    {
+      "titulo": "Sweet and Lovely",
+      "duracion": 217
+    },
+    {
+      "titulo": "Bye-Ya",
+      "duracion": 168
+    },
+    {
+      "titulo": "Monk's Dream",
+      "duracion": 189
+    },
+    {
+      "titulo": "Trinkle, Tinkle",
+      "duracion": 171
+    },
+    {
+      "titulo": "These Foolish Things",
+      "duracion": 169
+    }
+  ],
+  "temasFuente": "Spotify"
+}

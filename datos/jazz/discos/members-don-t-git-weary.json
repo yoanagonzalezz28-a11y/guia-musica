@@ -1,0 +1,121 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "SD 1510",
+  "lugar": "RCA Studio B, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4IsvKtWOhpW3iutOJ8pU96",
+    "tituloEnSpotify": "Members Don't Get Weary",
+    "via": "api-spotify"
+  },
+  "id": "members-don-t-git-weary",
+  "titulo": "Members, Don't Git Weary",
+  "credito": "Max Roach",
+  "lideres": [
+    "roach"
+  ],
+  "grabacion": {
+    "desde": 1968,
+    "hasta": 1968,
+    "detalle": "25 y 26 de junio de 1968"
+  },
+  "edicion": {
+    "anio": 1968,
+    "detalle": null
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "tolliver",
+      "nombre": "Charles Tolliver",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "bartz",
+      "nombre": "Gary Bartz",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Stanley Cowell",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Jymie Merritt",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Andy Bey",
+      "instrumento": "voz",
+      "nota": "en \"Members Don't Git Weary\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Roach se rodea de gente mucho más joven y les deja escribir casi todo. Stanley Cowell trae temas como \"Equipoise\", con una melodía serena que se queda dando vueltas, y Tolliver y Bartz tocan con hambre. Cuando Andy Bey canta el espiritual del título, el disco se vuelve un pedido de aguante en pleno 1968. Una joya que se nombra poco."
+  ],
+  "ids": {
+    "musicbrainz": "3d9294d9-04af-4af9-a0f3-30feb38a74c0",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Members,_Don't_Git_Weary"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Members, Don't Git Weary\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 86f73454-03a9-39d6-9ec8-23d1c85b52d0 (1968)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Abstrutions",
+      "duracion": 219
+    },
+    {
+      "titulo": "Libra",
+      "duracion": 296
+    },
+    {
+      "titulo": "Effi",
+      "duracion": 374
+    },
+    {
+      "titulo": "Equipoise",
+      "duracion": 381
+    },
+    {
+      "titulo": "Members Don't Git Weary",
+      "duracion": 329
+    },
+    {
+      "titulo": "Absolutions",
+      "duracion": 280
+    }
+  ],
+  "temasFuente": "Spotify"
+}

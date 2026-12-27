@@ -1,0 +1,181 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "CBS 30th Street Studio, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0qGYNrXdjvhz9ij4o9bf7o",
+    "tituloEnSpotify": "Mingus Dynasty",
+    "via": "api-spotify"
+  },
+  "id": "mingus-dynasty",
+  "titulo": "Mingus Dynasty",
+  "credito": "Charles Mingus",
+  "lideres": [
+    "mingus"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "1 y 13 de noviembre de 1959"
+  },
+  "edicion": {
+    "anio": 1960,
+    "detalle": "Mayo de 1960"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "mingus",
+      "nombre": "Charles Mingus",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "john-handy",
+      "nombre": "John Handy",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "ervin",
+      "nombre": "Booker Ervin",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "golson",
+      "nombre": "Benny Golson",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Diane\", \"Song with Orange\", \"Gunslinging Bird\" y \"Far Wells, Mill Valley\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jerome Richardson",
+      "instrumento": "saxo barítono, flauta",
+      "nota": "en \"Diane\", \"Song with Orange\", \"Gunslinging Bird\" y \"Far Wells, Mill Valley\""
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Williams",
+      "instrumento": "trompeta",
+      "nota": "en \"Diane\", \"Song with Orange\", \"Gunslinging Bird\" y \"Far Wells, Mill Valley\""
+    },
+    {
+      "musico": null,
+      "nombre": "Don Ellis",
+      "instrumento": "trompeta",
+      "nota": "en \"Slop\", \"Things Ain't What They Used to Be\", \"Mood Indigo\" y \"Put Me in That Dungeon\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Knepper",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Roland Hanna",
+      "instrumento": "piano",
+      "nota": "no toca en \"New Now Know How\""
+    },
+    {
+      "musico": null,
+      "nombre": "Nico Bunink",
+      "instrumento": "piano",
+      "nota": "en \"New Now Know How\""
+    },
+    {
+      "musico": null,
+      "nombre": "Dannie Richmond",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Teddy Charles",
+      "instrumento": "vibráfono",
+      "nota": "en \"Diane\", \"Song with Orange\", \"Gunslinging Bird\" y \"Far Wells, Mill Valley\""
+    },
+    {
+      "musico": null,
+      "nombre": "Maurice Brown",
+      "instrumento": "violonchelo",
+      "nota": "en \"Diane\" y \"Put Me in That Dungeon\""
+    },
+    {
+      "musico": null,
+      "nombre": "Seymour Barab",
+      "instrumento": "violonchelo",
+      "nota": "en \"Diane\" y \"Put Me in That Dungeon\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El hermano menos famoso de *Mingus Ah Um*, grabado pocos meses después. \"Slop\" vuelve a la iglesia, \"Gunslinging Bird\" es puro nervio y \"Mood Indigo\" se inclina ante Ellington, el gran amor musical de Mingus. El título juega con la dinastía Ming y con una parte china de su familia. Si el otro ya lo gastaste, seguí por acá."
+  ],
+  "ids": {
+    "musicbrainz": "4b268ec1-e204-3c82-91ea-a4bc9eaf0a75",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Mingus_Dynasty"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Mingus Dynasty\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7c40b866-61fb-4c41-9b03-32f640553a43 (1960)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Slop",
+      "duracion": 374
+    },
+    {
+      "titulo": "Diane",
+      "duracion": 448
+    },
+    {
+      "titulo": "Song with Orange",
+      "duracion": 407
+    },
+    {
+      "titulo": "Gunslinging Bird",
+      "duracion": 311
+    },
+    {
+      "titulo": "Things Ain't What They Used to Be",
+      "duracion": 455
+    },
+    {
+      "titulo": "Far Wells, Mill Valley",
+      "duracion": 371
+    },
+    {
+      "titulo": "New Now Know How",
+      "duracion": 252
+    },
+    {
+      "titulo": "Mood Indigo",
+      "duracion": 492
+    },
+    {
+      "titulo": "Put Me in That Dungeon",
+      "duracion": 171
+    }
+  ],
+  "temasFuente": "Spotify"
+}

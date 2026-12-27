@@ -1,0 +1,100 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "C6K 93614",
+  "lugar": "The Cellar Door, Washington D. C.",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0X95vHu2uKrjDlSaa8vT1U",
+    "tituloEnSpotify": "The Cellar Door Sessions 1970",
+    "via": "api-spotify"
+  },
+  "id": "the-cellar-door-sessions-1970",
+  "titulo": "The Cellar Door Sessions 1970",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "16 al 19 de diciembre de 1970"
+  },
+  "edicion": {
+    "anio": 2005,
+    "detalle": "27 de diciembre de 2005"
+  },
+  "sello": "Columbia/Legacy",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta eléctrica"
+    },
+    {
+      "musico": "bartz",
+      "nombre": "Gary Bartz",
+      "instrumento": "saxo soprano, saxo alto, flauta"
+    },
+    {
+      "musico": "jarrett",
+      "nombre": "Keith Jarrett",
+      "instrumento": "piano eléctrico, órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Henderson",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "airto",
+      "nombre": "Airto Moreira",
+      "instrumento": "percusión",
+      "nota": "en los discos 2 a 6"
+    },
+    {
+      "musico": "mclaughlin",
+      "nombre": "John McLaughlin",
+      "instrumento": "guitarra eléctrica",
+      "nota": "en los discos 5 y 6"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Cuatro noches en un club chico de Washington, en seis discos. De acá salió buena parte de *Live-Evil*, pero sin los cortes de estudio se escucha a la banda pensando en vivo. Keith Jarrett, que después dejaría los teclados eléctricos, los hace aullar. No hace falta entrar por el principio: probá con cualquier versión de \"What I Say\"."
+  ],
+  "ids": {
+    "musicbrainz": "91fcfba9-d668-3277-92ab-4817c0cda9eb",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Cellar_Door_Sessions_1970"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Cellar Door Sessions 1970\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 1cce824e-e907-468f-a4f6-06fb8577a343 (2005)."
+    }
+  ]
+}
