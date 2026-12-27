@@ -1,0 +1,125 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1964; acá se usa 1966."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84193",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4qMDshn0sMrt3bf7C0mmCx",
+    "tituloEnSpotify": "Indestructible",
+    "via": "api-spotify"
+  },
+  "id": "indestructible",
+  "titulo": "Indestructible",
+  "credito": "Art Blakey & the Jazz Messengers",
+  "lideres": [
+    "blakey"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "24 de abril y 15 de mayo de 1964"
+  },
+  "edicion": {
+    "anio": 1966,
+    "detalle": "Octubre de 1966"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "morgan",
+      "nombre": "Lee Morgan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "curtis-fuller",
+      "nombre": "Curtis Fuller",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "walton",
+      "nombre": "Cedar Walton",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Lee Morgan vuelve a la banda y se nota: \"Calling Miss Khadija\" tiene un groove que no te suelta. Es la despedida de una formación legendaria, porque poco después Wayne Shorter se fue con Miles Davis. Los temas son largos, intensos y de casi todos los integrantes; el título no exagera."
+  ],
+  "ids": {
+    "musicbrainz": "7f27f88f-a8d7-3954-9bd9-8d6673ef826b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Indestructible_(Art_Blakey_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Indestructible (Art Blakey album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición bf057102-717b-435a-a740-f6bd709e0fd9 (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Egyptian",
+      "duracion": 625
+    },
+    {
+      "titulo": "Sortie",
+      "duracion": 493
+    },
+    {
+      "titulo": "Calling Miss Khadija",
+      "duracion": 442
+    },
+    {
+      "titulo": "When Love Is New",
+      "duracion": 362
+    },
+    {
+      "titulo": "Mr. Jin",
+      "duracion": 425
+    },
+    {
+      "titulo": "It's A Long Way Down",
+      "duracion": 325
+    }
+  ],
+  "temasFuente": "Spotify"
+}

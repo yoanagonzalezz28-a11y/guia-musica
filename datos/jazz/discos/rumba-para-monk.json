@@ -1,0 +1,119 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1kbp1FWMF8iVCd9vc8ROce",
+    "tituloEnSpotify": "Rumba Para Monk",
+    "via": "api-spotify"
+  },
+  "id": "rumba-para-monk",
+  "titulo": "Rumba Para Monk",
+  "credito": "Jerry González & The Fort Apache Band",
+  "lideres": [
+    "jerry-gonzalez"
+  ],
+  "grabacion": {
+    "desde": 1988,
+    "hasta": 1989,
+    "detalle": "26 y 27 de octubre de 1988, 16 de febrero y 3 de marzo de 1989"
+  },
+  "edicion": {
+    "anio": 1989,
+    "detalle": null
+  },
+  "sello": "Sunnyside",
+  "musicos": [
+    {
+      "musico": "jerry-gonzalez",
+      "nombre": "Jerry González",
+      "instrumento": "trompeta, fliscorno, congas, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Carter Jefferson",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Willis",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Andy González",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Berrios",
+      "instrumento": "batería, batá, timbales, percusión"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "latino"
+  ],
+  "comentario": [
+    "Ocho temas de Thelonious Monk pasados por la rumba y los tambores afrocubanos, y parece que siempre hubieran sido así. Jerry González toca la trompeta y también las congas, y la banda entiende los dos idiomas por igual: nada suena a adorno. En Francia lo premiaron como disco de jazz del año."
+  ],
+  "ids": {
+    "musicbrainz": "62cb31a5-f88f-3a05-a000-14d1a8fccb60",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "jazz80s-rumba-para-monk",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Monk's Mood",
+      "duracion": 674
+    },
+    {
+      "titulo": "Bye-Ya",
+      "duracion": 404
+    },
+    {
+      "titulo": "Nutty",
+      "duracion": 338
+    },
+    {
+      "titulo": "Little Rootie Tootie",
+      "duracion": 586
+    },
+    {
+      "titulo": "Misterioso",
+      "duracion": 604
+    },
+    {
+      "titulo": "Ugly Beauty",
+      "duracion": 446
+    },
+    {
+      "titulo": "Reflections",
+      "duracion": 570
+    },
+    {
+      "titulo": "Jackie-Ing",
+      "duracion": 690
+    }
+  ],
+  "temasFuente": "Spotify"
+}

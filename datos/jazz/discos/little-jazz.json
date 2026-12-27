@@ -1,0 +1,92 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Las fechas de grabación salen de la lista de discos faltantes; no pudimos confirmar cada sesión."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": true,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "busqueda",
+    "consulta": "Roy Eldridge Little Jazz"
+  },
+  "id": "little-jazz",
+  "titulo": "Little Jazz",
+  "credito": "Roy Eldridge",
+  "lideres": [
+    "eldridge"
+  ],
+  "grabacion": {
+    "desde": 1935,
+    "hasta": 1940,
+    "detalle": "Entre 1935 y 1940"
+  },
+  "edicion": {
+    "anio": 1989,
+    "detalle": "Recopilación de la serie Columbia Jazz Masterpieces"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "eldridge",
+      "nombre": "Roy Eldridge",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Teddy Hill",
+      "instrumento": "dirección"
+    },
+    {
+      "musico": "fletcher-henderson",
+      "nombre": "Fletcher Henderson",
+      "instrumento": "dirección, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Teddy Wilson",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Mildred Bailey",
+      "instrumento": "voz"
+    },
+    {
+      "musico": "holiday",
+      "nombre": "Billie Holiday",
+      "instrumento": "voz"
+    }
+  ],
+  "personalNota": "Reúne grabaciones con varias orquestas. Acá figuran solo Eldridge y los artistas principales que nombran las fuentes; falta el resto del personal.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "El eslabón entre Louis Armstrong y Dizzy Gillespie, en plena juventud. Son grabaciones de los años 30 con distintas orquestas y cantantes, donde la trompeta de Eldridge entra como un relámpago: rápida, aguda y peleadora. \"Little Jazz\" era su apodo, y le quedaba chico."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "allmusic-little-jazz",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ]
+}

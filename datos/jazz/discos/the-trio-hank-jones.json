@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "El link es de una reedición que suma tres temas de otro disco."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "MG 12023",
+  "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/21CPVPRFjIvXYU4lJVV55c",
+    "tituloEnSpotify": "The Trio",
+    "via": "api-spotify"
+  },
+  "id": "the-trio-hank-jones",
+  "titulo": "The Trio",
+  "credito": "Hank Jones",
+  "lideres": [
+    "hank-jones"
+  ],
+  "grabacion": {
+    "desde": 1955,
+    "hasta": 1955,
+    "detalle": "4 de agosto de 1955"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": null
+  },
+  "sello": "Savoy",
+  "musicos": [
+    {
+      "musico": "hank-jones",
+      "nombre": "Hank Jones",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Wendell Marshall",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "clarke",
+      "nombre": "Kenny Clarke",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Elegancia pura: ni una nota de más, ni un golpe fuera de lugar. Hank Jones tomó del bebop la armonía y dejó afuera el nerviosismo, y Kenny Clarke lo sigue con las escobillas como quien conversa en voz baja. Es un disco modesto que enseña lo difícil que es sonar así de simple."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Trio_(Hank_Jones_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Trio (Hank Jones album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "We're All Together",
+      "duracion": 252
+    },
+    {
+      "titulo": "Odd Number",
+      "duracion": 275
+    },
+    {
+      "titulo": "We Could Make Such Beautiful Music Together",
+      "duracion": 294
+    },
+    {
+      "titulo": "Now's The Time",
+      "duracion": 214
+    },
+    {
+      "titulo": "Cyrano",
+      "duracion": 320
+    },
+    {
+      "titulo": "There's A Small Hotel",
+      "duracion": 496
+    },
+    {
+      "titulo": "My Funny Valentine",
+      "duracion": 355
+    },
+    {
+      "titulo": "When The Hearts Are Young",
+      "duracion": 259
+    }
+  ],
+  "temasFuente": "Spotify"
+}

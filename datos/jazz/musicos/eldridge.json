@@ -1,0 +1,47 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "eldridge",
+  "nombre": "Roy Eldridge",
+  "nacimiento": {
+    "anio": 1911,
+    "lugar": "Pittsburgh"
+  },
+  "muerte": {
+    "anio": 1989
+  },
+  "instrumentos": [
+    "trompeta"
+  ],
+  "corrientes": [
+    "swing"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/4RvXA7BDgqNgGDjsSSJnPc",
+  "resumen": "Le decían \"Little Jazz\". Fue el trompetista más audaz de la era del swing: rápido, agudo y competitivo, influyó muchísimo en Dizzy Gillespie y dejó la puerta abierta al bebop.",
+  "epocas": [
+    {
+      "titulo": "Los años 30",
+      "desde": 1935,
+      "hasta": 1940,
+      "texto": "",
+      "discoClave": {
+        "disco": "little-jazz",
+        "explicacion": "Sus primeros grandes solos, con varias orquestas."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-roy-eldridge"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "little-jazz"
+  ]
+}

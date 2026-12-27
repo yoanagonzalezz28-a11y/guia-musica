@@ -1,0 +1,133 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1962; acá se usa 1963."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "RLP 438",
+  "lugar": "Plaza Sound Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/35Ml0uRskKkYOFi8nBiGzq",
+    "tituloEnSpotify": "Caravan [Keepnews Collection]",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "caravan-art-blakey",
+  "titulo": "Caravan",
+  "credito": "Art Blakey & the Jazz Messengers",
+  "lideres": [
+    "blakey"
+  ],
+  "grabacion": {
+    "desde": 1962,
+    "hasta": 1962,
+    "detalle": "23 y 24 de octubre de 1962"
+  },
+  "edicion": {
+    "anio": 1963,
+    "detalle": "Febrero de 1963"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "curtis-fuller",
+      "nombre": "Curtis Fuller",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "walton",
+      "nombre": "Cedar Walton",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Una de las formaciones más fuertes de los Messengers, con tres vientos y tres compositores en la fila. Blakey abre \"Caravan\" como una tormenta que se acerca, y Wayne Shorter aporta \"This Is for Albert\", ya un clásico del hard bop. En las baladas, Hubbard y Fuller muestran el lado tierno del grupo."
+  ],
+  "ids": {
+    "musicbrainz": "1b1810f9-3693-3b93-b4e0-6e3a1b811e8e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Caravan_(Art_Blakey_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Caravan (Art Blakey album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición d14b6c74-4d22-4d20-b742-05e9618c5d5b (1962)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Caravan",
+      "duracion": 588
+    },
+    {
+      "titulo": "Sweet 'n' Sour",
+      "duracion": 332
+    },
+    {
+      "titulo": "In The Wee Small Hours Of The Morning",
+      "duracion": 246
+    },
+    {
+      "titulo": "This Is For Albert",
+      "duracion": 501
+    },
+    {
+      "titulo": "Skylark",
+      "duracion": 291
+    },
+    {
+      "titulo": "Thermo",
+      "duracion": 409
+    },
+    {
+      "titulo": "Thermo [take 2]",
+      "duracion": 447
+    },
+    {
+      "titulo": "Sweet 'n' Sour [take 4]",
+      "duracion": 328
+    }
+  ],
+  "temasFuente": "Spotify"
+}

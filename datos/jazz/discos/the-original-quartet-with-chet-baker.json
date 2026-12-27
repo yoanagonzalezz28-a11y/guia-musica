@@ -1,0 +1,266 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": true,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7r5zWHLMNah1gedwI4S9AA",
+    "tituloEnSpotify": "The Original Quartet With Chet Baker",
+    "via": "api-spotify"
+  },
+  "id": "the-original-quartet-with-chet-baker",
+  "titulo": "The Original Quartet with Chet Baker",
+  "credito": "Gerry Mulligan & Chet Baker",
+  "lideres": [
+    "mulligan",
+    "baker"
+  ],
+  "grabacion": {
+    "desde": 1952,
+    "hasta": 1953,
+    "detalle": "1952 y 1953"
+  },
+  "edicion": {
+    "anio": 1998,
+    "detalle": "Recopilación en dos discos"
+  },
+  "sello": "Pacific Jazz / Blue Note",
+  "musicos": [
+    {
+      "musico": "mulligan",
+      "nombre": "Gerry Mulligan",
+      "instrumento": "saxo barítono, piano"
+    },
+    {
+      "musico": "baker",
+      "nombre": "Chet Baker",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Whitlock",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Carson Smith",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Red Mitchell",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "chico-hamilton",
+      "nombre": "Chico Hamilton",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Bunker",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según MusicBrainz. Reúne varias sesiones: cambian el contrabajista y el baterista.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Todo empezó sin piano: un saxo barítono, una trompeta, contrabajo y batería, y las dos voces cruzándose como en una conversación entre amigos. Esta recopilación junta en dos discos las grabaciones del cuarteto para Pacific Jazz, de \"Bernie's Tune\" a \"My Funny Valentine\". Es la forma más completa de escuchar el nacimiento del cool californiano."
+  ],
+  "ids": {
+    "musicbrainz": "38574808-1686-3b95-a399-14eca6f7569e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición c0bf30e5-7933-4e04-b112-09d6ed1f104f (1998)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Get Happy (June 1952)",
+      "duracion": 154
+    },
+    {
+      "titulo": "'S Wonderful",
+      "duracion": 215
+    },
+    {
+      "titulo": "Godchild",
+      "duracion": 172
+    },
+    {
+      "titulo": "Dinah",
+      "duracion": 179
+    },
+    {
+      "titulo": "She Didn't Say Yes, She Didn't Say No",
+      "duracion": 155
+    },
+    {
+      "titulo": "Bernie's Tune",
+      "duracion": 174
+    },
+    {
+      "titulo": "Lullaby Of The Leaves",
+      "duracion": 195
+    },
+    {
+      "titulo": "Utter Chaos #1",
+      "duracion": 36
+    },
+    {
+      "titulo": "Aren't You Glad You're You",
+      "duracion": 173
+    },
+    {
+      "titulo": "Frenesi",
+      "duracion": 191
+    },
+    {
+      "titulo": "Nights At The Turnstable",
+      "duracion": 174
+    },
+    {
+      "titulo": "Freeway",
+      "duracion": 167
+    },
+    {
+      "titulo": "Soft Shoe",
+      "duracion": 160
+    },
+    {
+      "titulo": "Walkin' Shoes",
+      "duracion": 194
+    },
+    {
+      "titulo": "Aren't You Glad You're You",
+      "duracion": 220
+    },
+    {
+      "titulo": "Get Happy",
+      "duracion": 352
+    },
+    {
+      "titulo": "Poinciana (Song Of The Trees)",
+      "duracion": 232
+    },
+    {
+      "titulo": "Godchild",
+      "duracion": 239
+    },
+    {
+      "titulo": "Makin' Whoopee",
+      "duracion": 209
+    },
+    {
+      "titulo": "Cherry",
+      "duracion": 178
+    },
+    {
+      "titulo": "Motel",
+      "duracion": 157
+    },
+    {
+      "titulo": "Carson City Stage",
+      "duracion": 150
+    },
+    {
+      "titulo": "My Old Flame",
+      "duracion": 194
+    },
+    {
+      "titulo": "Love Me Or Leave Me - Alternate Take",
+      "duracion": 170
+    },
+    {
+      "titulo": "Love Me Or Leave Me",
+      "duracion": 164
+    },
+    {
+      "titulo": "Swinghouse - 10\" LP Take",
+      "duracion": 176
+    },
+    {
+      "titulo": "Swinghouse - 12\" LP Take",
+      "duracion": 178
+    },
+    {
+      "titulo": "Jeru",
+      "duracion": 151
+    },
+    {
+      "titulo": "Utter Chaos #2",
+      "duracion": 33
+    },
+    {
+      "titulo": "Darn That Dream",
+      "duracion": 231
+    },
+    {
+      "titulo": "Darn That Dream - Alternate Take",
+      "duracion": 203
+    },
+    {
+      "titulo": "I May Be Wrong - 12\" LP Take",
+      "duracion": 181
+    },
+    {
+      "titulo": "I May Be Wrong - 10\" LP Take",
+      "duracion": 173
+    },
+    {
+      "titulo": "I'm Beginning To See The Light - 10\" LP Take",
+      "duracion": 218
+    },
+    {
+      "titulo": "I'm Beginning To See The Light - 12\" LP Take",
+      "duracion": 189
+    },
+    {
+      "titulo": "The Nearness Of You",
+      "duracion": 174
+    },
+    {
+      "titulo": "Tea For Two",
+      "duracion": 170
+    },
+    {
+      "titulo": "Five Brothers",
+      "duracion": 181
+    },
+    {
+      "titulo": "I Can't Get Started",
+      "duracion": 244
+    },
+    {
+      "titulo": "Ide's Side",
+      "duracion": 264
+    },
+    {
+      "titulo": "Funhouse",
+      "duracion": 210
+    },
+    {
+      "titulo": "My Funny Valentine",
+      "duracion": 312
+    }
+  ],
+  "temasFuente": "Spotify"
+}

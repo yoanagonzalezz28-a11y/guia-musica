@@ -1,0 +1,49 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "jerry-gonzalez",
+  "nombre": "Jerry González",
+  "nacimiento": {
+    "anio": 1949,
+    "lugar": "Nueva York"
+  },
+  "muerte": {
+    "anio": 2018
+  },
+  "instrumentos": [
+    "trompeta",
+    "fliscorno",
+    "congas"
+  ],
+  "corrientes": [
+    "latino"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/2BPcNXYiMUiaBwOHyqgeAm",
+  "resumen": "Trompetista y conguero neoyorquino de familia puertorriqueña. Con su hermano Andy y la Fort Apache Band unió el jazz moderno con la rumba sin que ninguno perdiera su raíz. Pasó sus últimos años en Madrid.",
+  "epocas": [
+    {
+      "titulo": "Fort Apache Band",
+      "desde": 1988,
+      "hasta": 1989,
+      "texto": "",
+      "discoClave": {
+        "disco": "rumba-para-monk",
+        "explicacion": "Monk y la rumba, como hermanos de siempre."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-jerry-gonzález"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "rumba-para-monk"
+  ]
+}

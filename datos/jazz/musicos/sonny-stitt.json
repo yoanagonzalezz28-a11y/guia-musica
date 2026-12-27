@@ -1,0 +1,48 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "sonny-stitt",
+  "nombre": "Sonny Stitt",
+  "nacimiento": {
+    "anio": 1924,
+    "lugar": "Boston"
+  },
+  "muerte": {
+    "anio": 1982
+  },
+  "instrumentos": [
+    "saxo alto",
+    "saxo tenor"
+  ],
+  "corrientes": [
+    "bebop"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/217b0uqAzsOOhGcnoANZqj",
+  "resumen": "Uno de los saxofonistas más grabados de su época, con más de cien discos. Lo persiguió siempre la comparación con Charlie Parker; en el tenor encontró una voz más propia.",
+  "epocas": [
+    {
+      "titulo": "Verve",
+      "desde": 1959,
+      "hasta": 1959,
+      "texto": "",
+      "discoClave": {
+        "disco": "sits-in-with-the-oscar-peterson-trio",
+        "explicacion": "Bebop feliz con el trío de Oscar Peterson."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-sonny-stitt"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "sits-in-with-the-oscar-peterson-trio"
+  ]
+}

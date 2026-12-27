@@ -1,0 +1,213 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "puerto-rico",
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Incredible Sounds, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7qr80OW7kvkpx4He1Rzycm",
+    "tituloEnSpotify": "Justicia",
+    "via": "api-spotify"
+  },
+  "id": "justicia",
+  "titulo": "Justicia",
+  "credito": "Eddie Palmieri",
+  "lideres": [
+    "palmieri"
+  ],
+  "grabacion": {
+    "desde": 1969,
+    "hasta": 1969,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1969,
+    "detalle": null
+  },
+  "sello": "Tico",
+  "musicos": [
+    {
+      "musico": "palmieri",
+      "nombre": "Eddie Palmieri",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Ismael Quintana",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Justo Betancourt",
+      "instrumento": "coro"
+    },
+    {
+      "musico": null,
+      "nombre": "Arturo Campa",
+      "instrumento": "coro"
+    },
+    {
+      "musico": null,
+      "nombre": "Carlos “Caíto” Díaz",
+      "instrumento": "coro"
+    },
+    {
+      "musico": null,
+      "nombre": "Elliot Romero",
+      "instrumento": "coro"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Sabater",
+      "instrumento": "coro"
+    },
+    {
+      "musico": null,
+      "nombre": "Lewis Kahn",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Jose Rodrigues",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Julian Priester",
+      "instrumento": "trombón",
+      "nota": "en \"Verdict On Judge Street\""
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Weinstein",
+      "instrumento": "trombón",
+      "nota": "en \"Verdict On Judge Street\""
+    },
+    {
+      "musico": null,
+      "nombre": "Alfredo “Chocolate” Armenteros",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Nicky Marrero",
+      "instrumento": "percusión, timbales"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Bianco",
+      "instrumento": "guitarra eléctrica, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "David Herscher",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Lawrence Evans",
+      "instrumento": "bajo",
+      "nota": "en \"Verdict On Judge Street\""
+    },
+    {
+      "musico": null,
+      "nombre": "Robert Thomas",
+      "instrumento": "batería",
+      "nota": "en \"Verdict On Judge Street\""
+    },
+    {
+      "musico": null,
+      "nombre": "Francisco Aguabella",
+      "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Chino Pozo",
+      "instrumento": "congas, bongó"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Romero",
+      "instrumento": "congas, bongó"
+    },
+    {
+      "musico": null,
+      "nombre": "Manny Oquendo",
+      "instrumento": "bongó"
+    },
+    {
+      "musico": null,
+      "nombre": "Roberto Franquiz",
+      "instrumento": "claves"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "latino"
+  ],
+  "comentario": [
+    "El disco más político de Palmieri: pide justicia para puertorriqueños y afroamericanos sobre una salsa que no afloja. La primera mitad es para bailar; la segunda se mete en el blues, el jazz y la experimentación, con los once minutos de \"Verdict on Judge Street\". Pocos discos muestran tan bien sus dos mundos."
+  ],
+  "ids": {
+    "musicbrainz": "67c5119e-cf54-4190-85bc-a5b7f9c1aac5",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Justicia_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Justicia (album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Justicia",
+      "duracion": 360
+    },
+    {
+      "titulo": "Interlude",
+      "duracion": 36
+    },
+    {
+      "titulo": "Amor Ciego",
+      "duracion": 354
+    },
+    {
+      "titulo": "Lindo Yambú",
+      "duracion": 391
+    },
+    {
+      "titulo": "My Spiritual Indian",
+      "duracion": 400
+    },
+    {
+      "titulo": "Everything Is Everything",
+      "duracion": 278
+    },
+    {
+      "titulo": "Somewhere",
+      "duracion": 24
+    },
+    {
+      "titulo": "Verdict On Judge Street",
+      "duracion": 677
+    },
+    {
+      "titulo": "Somewhere",
+      "duracion": 160
+    }
+  ],
+  "temasFuente": "Spotify"
+}

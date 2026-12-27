@@ -1,0 +1,203 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": true,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5z6TgRwivDm7jOEmB7ScXq",
+    "tituloEnSpotify": "The Legendary Sidney Bechet",
+    "via": "api-spotify"
+  },
+  "id": "the-legendary-sidney-bechet",
+  "titulo": "The Legendary Sidney Bechet",
+  "credito": "Sidney Bechet",
+  "lideres": [
+    "bechet"
+  ],
+  "grabacion": {
+    "desde": 1932,
+    "hasta": 1941,
+    "detalle": "Entre 1932 y 1941"
+  },
+  "edicion": {
+    "anio": 1988,
+    "detalle": "Recopilación de discos de 78 rpm"
+  },
+  "sello": "Bluebird / RCA",
+  "musicos": [
+    {
+      "musico": "bechet",
+      "nombre": "Sidney Bechet",
+      "instrumento": "saxo soprano, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Tommy Ladnier",
+      "instrumento": "trompeta",
+      "nota": "en la sesión de 1932"
+    },
+    {
+      "musico": null,
+      "nombre": "Teddy Nixon",
+      "instrumento": "trombón",
+      "nota": "en la sesión de 1932"
+    },
+    {
+      "musico": null,
+      "nombre": "Hank Duncan",
+      "instrumento": "piano",
+      "nota": "en la sesión de 1932"
+    },
+    {
+      "musico": null,
+      "nombre": "Wilson Myers",
+      "instrumento": "contrabajo, voz",
+      "nota": "en la sesión de 1932 y en \"Indian Summer\""
+    },
+    {
+      "musico": null,
+      "nombre": "Morris Morland",
+      "instrumento": "batería",
+      "nota": "en la sesión de 1932"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonny White",
+      "instrumento": "piano",
+      "nota": "en \"Indian Summer\""
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Howard",
+      "instrumento": "guitarra",
+      "nota": "en \"Indian Summer\""
+    },
+    {
+      "musico": "clarke",
+      "nombre": "Kenny Clarke",
+      "instrumento": "batería",
+      "nota": "en \"Indian Summer\""
+    }
+  ],
+  "personalNota": "Reúne muchas sesiones con grupos distintos. Acá figuran solo los músicos que pudimos confirmar.",
+  "corrientes": [
+    "origenes"
+  ],
+  "comentario": [
+    "Nueve años de grabaciones en un solo disco, de \"Maple Leaf Rag\", tocada en 1932 con una furia que todavía asombra, a los grupos de comienzos de los 40. En \"The Sheik of Araby\" Bechet toca él solo todos los instrumentos, grabándose encima de sí mismo. Es una gran puerta de entrada a su soprano enorme y de vibrato ancho."
+  ],
+  "ids": {
+    "musicbrainz": "c056055d-8dca-36f6-a629-4ff3d1f20c9a",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "syncopated-feetwarmers",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Maple Leaf Rag",
+      "duracion": 177
+    },
+    {
+      "titulo": "I've Found a New Baby",
+      "duracion": 193
+    },
+    {
+      "titulo": "Weary Blues",
+      "duracion": 180
+    },
+    {
+      "titulo": "Really the Blues",
+      "duracion": 219
+    },
+    {
+      "titulo": "High Society",
+      "duracion": 167
+    },
+    {
+      "titulo": "Indian Summer",
+      "duracion": 188
+    },
+    {
+      "titulo": "Sidney's Blues",
+      "duracion": 182
+    },
+    {
+      "titulo": "Shake It and Break It",
+      "duracion": 175
+    },
+    {
+      "titulo": "Wild Man Blues",
+      "duracion": 199
+    },
+    {
+      "titulo": "Save It Pretty Mama",
+      "duracion": 171
+    },
+    {
+      "titulo": "Stompy Jones",
+      "duracion": 169
+    },
+    {
+      "titulo": "Muskrat Ramble",
+      "duracion": 167
+    },
+    {
+      "titulo": "Baby, Won't You Please Come Home?",
+      "duracion": 154
+    },
+    {
+      "titulo": "The Sheik of Araby",
+      "duracion": 130
+    },
+    {
+      "titulo": "When It's Sleepy Time Down South",
+      "duracion": 181
+    },
+    {
+      "titulo": "I'm Coming Virginia",
+      "duracion": 158
+    },
+    {
+      "titulo": "Strange Fruit",
+      "duracion": 152
+    },
+    {
+      "titulo": "Blues In the Air",
+      "duracion": 165
+    },
+    {
+      "titulo": "The Mooche - Take 2",
+      "duracion": 189
+    },
+    {
+      "titulo": "Twelfth Street Rag - Take 2",
+      "duracion": 179
+    },
+    {
+      "titulo": "Mood Indigo",
+      "duracion": 193
+    },
+    {
+      "titulo": "What Is This Thing Called Love ?",
+      "duracion": 213
+    }
+  ],
+  "temasFuente": "Spotify"
+}

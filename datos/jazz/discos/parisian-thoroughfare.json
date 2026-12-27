@@ -1,0 +1,131 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "El LP original salió como \"Stephane Grappelli Meets the Rhythm Section\"."
+    }
+  ],
+  "regiones": [
+    "europa-occidental"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Chappell Studios, Londres",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5XU8fek73VlbEE1sus8oQS",
+    "tituloEnSpotify": "Parisian Thoroughfare",
+    "via": "api-spotify"
+  },
+  "id": "parisian-thoroughfare",
+  "titulo": "Parisian Thoroughfare",
+  "credito": "Stéphane Grappelli",
+  "lideres": [
+    "grappelli"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": "5 y 7 de septiembre de 1973"
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": "La edición en CD, con este título, es de 1989"
+  },
+  "sello": "Black Lion",
+  "musicos": [
+    {
+      "musico": "grappelli",
+      "nombre": "Stéphane Grappelli",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Roland Hanna",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "George Mraz",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Mel Lewis",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "manouche"
+  ],
+  "comentario": [
+    "El violinista del Hot Club de Francia se encuentra con la base de la orquesta de Thad Jones y Mel Lewis, que estaba tocando en Londres. Lejos de las guitarras gitanas, Grappelli suena igual de liviano y feliz, pero con otro empuje. Roland Hanna le contesta con un piano lleno de ideas, a veces eléctrico."
+  ],
+  "ids": {
+    "musicbrainz": "36f6954d-5de4-4781-bf72-6e068d7246ec",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "sussex-grappelli",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Love For Sale",
+      "duracion": 338
+    },
+    {
+      "titulo": "Perugia",
+      "duracion": 275
+    },
+    {
+      "titulo": "Two Cute",
+      "duracion": 225
+    },
+    {
+      "titulo": "Fascinating Rhythm",
+      "duracion": 304
+    },
+    {
+      "titulo": "Shangri-La",
+      "duracion": 360
+    },
+    {
+      "titulo": "Nice Work If You Can Get It",
+      "duracion": 298
+    },
+    {
+      "titulo": "Star Eyes",
+      "duracion": 452
+    },
+    {
+      "titulo": "Parisian Thoroughfare",
+      "duracion": 317
+    },
+    {
+      "titulo": "Improvisation On Prelude In E Minor",
+      "duracion": 305
+    },
+    {
+      "titulo": "Wave",
+      "duracion": 331
+    },
+    {
+      "titulo": "Hallelujah",
+      "duracion": 297
+    }
+  ],
+  "temasFuente": "Spotify"
+}

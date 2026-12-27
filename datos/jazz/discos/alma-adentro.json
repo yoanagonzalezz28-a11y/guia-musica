@@ -1,0 +1,183 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "La fecha de grabación no figura en la fuente; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "puerto-rico",
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5geZ6JWEJv6dIlBezR7XBW",
+    "tituloEnSpotify": "Alma Adentro: The Puerto Rican Songbook",
+    "via": "api-spotify"
+  },
+  "id": "alma-adentro",
+  "titulo": "Alma Adentro: The Puerto Rican Songbook",
+  "credito": "Miguel Zenón",
+  "lideres": [
+    "zenon"
+  ],
+  "grabacion": {
+    "desde": 2011,
+    "hasta": 2011,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2011,
+    "detalle": "30 de agosto de 2011"
+  },
+  "sello": "Marsalis Music",
+  "musicos": [
+    {
+      "musico": "zenon",
+      "nombre": "Miguel Zenón",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Luis Perdomo",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Hans Glawischnig",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Cole",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "klein",
+      "nombre": "Guillermo Klein",
+      "instrumento": "dirección"
+    },
+    {
+      "musico": null,
+      "nombre": "Nathalie Joachim",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Domenica Fossati",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Julietta Curenton",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Romie de Guise-Langlois",
+      "instrumento": "clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Carol McGonnell",
+      "instrumento": "clarinete bajo, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "James Austin Smith",
+      "instrumento": "oboe"
+    },
+    {
+      "musico": null,
+      "nombre": "Brad Balliett",
+      "instrumento": "fagot"
+    },
+    {
+      "musico": null,
+      "nombre": "Keve Wilson",
+      "instrumento": "corno inglés"
+    },
+    {
+      "musico": null,
+      "nombre": "Jennifer Kessler",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "David Byrd-Marrow",
+      "instrumento": "corno francés"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "latino"
+  ],
+  "comentario": [
+    "Las canciones con las que Zenón creció en Puerto Rico, tratadas con el mismo respeto que un estándar de Broadway. Son piezas de cinco grandes compositores de la isla, como Rafael Hernández, Sylvia Rexach y Bobby Capó, para cuarteto de jazz y diez vientos dirigidos por Guillermo Klein. Nostálgico sin ser dulzón, y precioso."
+  ],
+  "ids": {
+    "musicbrainz": "bc8351fe-2bc3-423a-a1b1-77cceb013d6d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "marsalis-alma-adentro",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Juguete",
+      "duracion": 406
+    },
+    {
+      "titulo": "Incomprendido",
+      "duracion": 418
+    },
+    {
+      "titulo": "Silencio",
+      "duracion": 574
+    },
+    {
+      "titulo": "Temes",
+      "duracion": 372
+    },
+    {
+      "titulo": "Perdón",
+      "duracion": 448
+    },
+    {
+      "titulo": "Alma Adentro",
+      "duracion": 416
+    },
+    {
+      "titulo": "Olas Y Arenas",
+      "duracion": 421
+    },
+    {
+      "titulo": "Amor",
+      "duracion": 360
+    },
+    {
+      "titulo": "Perfume De Gardenias",
+      "duracion": 408
+    },
+    {
+      "titulo": "Tiemblas",
+      "duracion": 444
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,138 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Hitomi Memorial Hall, Tokio",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5Bybs5AFT2nP55AlP27d0q",
+    "tituloEnSpotify": "Chet Baker In Tokyo (The Complete Concert)",
+    "via": "api-spotify"
+  },
+  "id": "chet-baker-in-tokyo",
+  "titulo": "Chet Baker in Tokyo",
+  "credito": "Chet Baker",
+  "lideres": [
+    "baker"
+  ],
+  "grabacion": {
+    "desde": 1987,
+    "hasta": 1987,
+    "detalle": "14 de junio de 1987"
+  },
+  "edicion": {
+    "anio": 1988,
+    "detalle": "Salió en dos discos, en 1988 y 1989, reunidos después"
+  },
+  "sello": "King / Paddle Wheel",
+  "musicos": [
+    {
+      "musico": "baker",
+      "nombre": "Chet Baker",
+      "instrumento": "trompeta, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Harold Danko",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Hein van de Geyn",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "John Engels",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Once meses antes de su muerte, Chet Baker tuvo en Tokio una de esas noches en las que todo sale bien. Hace largas versiones de sus clásicos, \"My Funny Valentine\" entre ellas, y una \"Almost Blue\", de Elvis Costello, que parte el alma. La voz está gastada, la trompeta no: canta con las dos."
+  ],
+  "ids": {
+    "musicbrainz": "b9eefc41-e9c1-454b-9ac4-79c167a7f552",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Chet_Baker_in_Tokyo"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Chet Baker in Tokyo\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición d572ccef-1049-49d8-a0b2-0446571d5c49 (1988)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "For All We Know",
+      "duracion": 539
+    },
+    {
+      "titulo": "Portrait in Black and White",
+      "duracion": 948
+    },
+    {
+      "titulo": "Broken Wing",
+      "duracion": 608
+    },
+    {
+      "titulo": "I'm a Fool to Want You",
+      "duracion": 684
+    },
+    {
+      "titulo": "Stella by Starlight",
+      "duracion": 652
+    },
+    {
+      "titulo": "For Minors Only",
+      "duracion": 462
+    },
+    {
+      "titulo": "You'd Be so Nice to Come Home to",
+      "duracion": 657
+    },
+    {
+      "titulo": "Arborway",
+      "duracion": 842
+    },
+    {
+      "titulo": "Four",
+      "duracion": 450
+    },
+    {
+      "titulo": "Almost Blue",
+      "duracion": 475
+    },
+    {
+      "titulo": "Beatrice",
+      "duracion": 411
+    },
+    {
+      "titulo": "My Funny Valentine",
+      "duracion": 795
+    },
+    {
+      "titulo": "Seven Steps to Heaven",
+      "duracion": 478
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,190 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": true,
+  "tipo": "estudio",
+  "catalogo": "BLP 1526",
+  "lugar": "WOR Studios y Audio-Video Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5ZhKPGumfjqX8mz0lql2QZ",
+    "tituloEnSpotify": "Memorial Album (Remastered / Rudy Van Gelder Edition)",
+    "via": "api-spotify"
+  },
+  "id": "memorial-album",
+  "titulo": "Memorial Album",
+  "credito": "Clifford Brown",
+  "lideres": [
+    "brown"
+  ],
+  "grabacion": {
+    "desde": 1953,
+    "hasta": 1953,
+    "detalle": "9 de junio y 28 de agosto de 1953"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": "Septiembre de 1956; reúne dos discos de 10 pulgadas de 1953"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "brown",
+      "nombre": "Clifford Brown",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "donaldson",
+      "nombre": "Lou Donaldson",
+      "instrumento": "saxo alto",
+      "nota": "en la sesión de junio"
+    },
+    {
+      "musico": "elmo-hope",
+      "nombre": "Elmo Hope",
+      "instrumento": "piano",
+      "nota": "en la sesión de junio"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería",
+      "nota": "en la sesión de junio"
+    },
+    {
+      "musico": null,
+      "nombre": "Percy Heath",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Gigi Gryce",
+      "instrumento": "saxo alto, flauta",
+      "nota": "en la sesión de agosto"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Rouse",
+      "instrumento": "saxo tenor",
+      "nota": "en la sesión de agosto"
+    },
+    {
+      "musico": null,
+      "nombre": "John Lewis",
+      "instrumento": "piano",
+      "nota": "en la sesión de agosto"
+    },
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería",
+      "nota": "en la sesión de agosto"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Las primeras grabaciones de Clifford Brown al frente de un grupo, reunidas por Blue Note a poco de su muerte, a los 25 años. Ya tenía todo: el sonido ancho y cálido, la técnica sin esfuerzo y una alegría contagiosa. \"Cherokee\", a toda velocidad, asusta; \"Easy Living\" muestra que también sabía cantar despacio."
+  ],
+  "ids": {
+    "musicbrainz": "83e340a1-ba9b-3971-9737-f0cfdb6702bf",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Memorial_Album_(Clifford_Brown_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Memorial Album (Clifford Brown album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 42092682-27d4-4c9d-b3aa-ea7a732b347e (1956)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Bellarosa",
+      "duracion": 255
+    },
+    {
+      "titulo": "Carvin' The Rock",
+      "duracion": 236
+    },
+    {
+      "titulo": "Cookin'",
+      "duracion": 194
+    },
+    {
+      "titulo": "Brownie Speaks",
+      "duracion": 227
+    },
+    {
+      "titulo": "De-Dah",
+      "duracion": 291
+    },
+    {
+      "titulo": "You Go To My Head",
+      "duracion": 260
+    },
+    {
+      "titulo": "Carvin' The Rock - Alternate Take",
+      "duracion": 232
+    },
+    {
+      "titulo": "Cookin' - Alternate Take",
+      "duracion": 189
+    },
+    {
+      "titulo": "Carvin' The Rock - Alternate Take #2",
+      "duracion": 246
+    },
+    {
+      "titulo": "Wail Bait",
+      "duracion": 243
+    },
+    {
+      "titulo": "Hymn Of The Orient",
+      "duracion": 247
+    },
+    {
+      "titulo": "Brownie Eyes",
+      "duracion": 236
+    },
+    {
+      "titulo": "Cherokee",
+      "duracion": 207
+    },
+    {
+      "titulo": "Easy Living",
+      "duracion": 224
+    },
+    {
+      "titulo": "Minor Mood",
+      "duracion": 275
+    },
+    {
+      "titulo": "Wail Bait - Alternate Take",
+      "duracion": 247
+    },
+    {
+      "titulo": "Cherokee - Alternate Take",
+      "duracion": 222
+    },
+    {
+      "titulo": "Hymn Of The Orient - Alternate Take",
+      "duracion": 242
+    }
+  ],
+  "temasFuente": "Spotify"
+}

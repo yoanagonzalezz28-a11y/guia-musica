@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "C 3527",
+  "lugar": "Contemporary Records, Los Ángeles",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0HyyWDSM4mZcnkHIXo6oza",
+    "tituloEnSpotify": "My Fair Lady",
+    "via": "api-spotify"
+  },
+  "id": "my-fair-lady",
+  "titulo": "My Fair Lady",
+  "credito": "Shelly Manne & His Friends",
+  "lideres": [
+    "shelly-manne"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "17 de agosto de 1956"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": null
+  },
+  "sello": "Contemporary",
+  "musicos": [
+    {
+      "musico": "shelly-manne",
+      "nombre": "Shelly Manne",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "André Previn",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Leroy Vinnegar",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Iban a grabar canciones sueltas de varios musicales y terminaron dedicándole el disco entero a uno, que en ese momento triunfaba en Broadway. Fue de los discos de jazz más vendidos de su época y abrió una moda. André Previn y Leroy Vinnegar tocan con chispa, y Manne demuestra cuánto se puede decir desde la batería sin tapar a nadie."
+  ],
+  "ids": {
+    "musicbrainz": "43d9d1b8-e8f0-44c6-9f28-9c7256f954d8",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "My_Fair_Lady_(Shelly_Manne_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"My Fair Lady (Shelly Manne album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 928c6630-795e-4f6b-9b25-c36b8f4212d7 (1956)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Get Me To The Church On Time",
+      "duracion": 252
+    },
+    {
+      "titulo": "On The Street Where You Live",
+      "duracion": 339
+    },
+    {
+      "titulo": "I've Grown Accustomed To Your Face",
+      "duracion": 203
+    },
+    {
+      "titulo": "Wouldn't It Be Loverly",
+      "duracion": 333
+    },
+    {
+      "titulo": "Ascot Gavotte",
+      "duracion": 259
+    },
+    {
+      "titulo": "Show Me",
+      "duracion": 222
+    },
+    {
+      "titulo": "With A Little Bit Of Luck",
+      "duracion": 362
+    },
+    {
+      "titulo": "I Could Have Danced All Night",
+      "duracion": 181
+    }
+  ],
+  "temasFuente": "Spotify"
+}

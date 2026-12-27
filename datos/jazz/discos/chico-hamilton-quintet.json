@@ -1,0 +1,136 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1955; acá se usa 1956."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "PJ-1209",
+  "lugar": "The Strollers, Long Beach, y Radio Recorders, Hollywood",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4NaOJ8yv6B2KJYFQiQUTtT",
+    "tituloEnSpotify": "Chico Hamilton Quintet",
+    "via": "api-spotify"
+  },
+  "id": "chico-hamilton-quintet",
+  "titulo": "Chico Hamilton Quintet featuring Buddy Collette",
+  "credito": "Chico Hamilton Quintet",
+  "lideres": [
+    "chico-hamilton"
+  ],
+  "grabacion": {
+    "desde": 1955,
+    "hasta": 1955,
+    "detalle": "4 de agosto (en vivo) y 23 de agosto de 1955 (estudio)"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": null
+  },
+  "sello": "Pacific Jazz",
+  "musicos": [
+    {
+      "musico": "chico-hamilton",
+      "nombre": "Chico Hamilton",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Buddy Collette",
+      "instrumento": "saxo tenor, saxo alto, flauta, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Fred Katz",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": "jim-hall",
+      "nombre": "Jim Hall",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Carson Smith",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Un quinteto sin piano ni trompeta y con un violonchelo al frente: en 1955 no había otro igual. Una mitad se grabó en estudio y la otra en un club de Long Beach, y las dos tienen algo de música de cámara y algo de misterio. \"Blue Sands\", con la flauta de Buddy Collette sobre los tambores, hipnotiza."
+  ],
+  "ids": {
+    "musicbrainz": "b87e8476-9ab7-4422-9b8d-bcf6b5ad007e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Chico_Hamilton_Quintet_featuring_Buddy_Collette"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Chico Hamilton Quintet featuring Buddy Collette\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 934279e8-e7c5-4527-89cf-c2977052ce4f (1955)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "A Nice Day",
+      "duracion": 177
+    },
+    {
+      "titulo": "My Funny Valentine",
+      "duracion": 262
+    },
+    {
+      "titulo": "Blue Sands",
+      "duracion": 397
+    },
+    {
+      "titulo": "The Sage",
+      "duracion": 218
+    },
+    {
+      "titulo": "The Morning After",
+      "duracion": 133
+    },
+    {
+      "titulo": "I Want To Be Happy",
+      "duracion": 133
+    },
+    {
+      "titulo": "Spectacular",
+      "duracion": 319
+    },
+    {
+      "titulo": "Free Form",
+      "duracion": 305
+    },
+    {
+      "titulo": "Walking Carson Blues",
+      "duracion": 375
+    },
+    {
+      "titulo": "Buddy Boo",
+      "duracion": 318
+    }
+  ],
+  "temasFuente": "Spotify"
+}

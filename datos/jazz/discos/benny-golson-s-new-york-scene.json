@@ -1,0 +1,152 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1957; acá se usa 1959."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "C 3552",
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4aKTIAmSRfT6tSgSnCTF6Y",
+    "tituloEnSpotify": "Benny Golson's New York Scene",
+    "via": "api-spotify"
+  },
+  "id": "benny-golson-s-new-york-scene",
+  "titulo": "Benny Golson's New York Scene",
+  "credito": "Benny Golson",
+  "lideres": [
+    "golson"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "14 y 17 de octubre de 1957"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": "Enero de 1959"
+  },
+  "sello": "Contemporary",
+  "musicos": [
+    {
+      "musico": "golson",
+      "nombre": "Benny Golson",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "art-farmer",
+      "nombre": "Art Farmer",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Cleveland",
+      "instrumento": "trombón",
+      "nota": "en \"Whisper Not\", \"Just By Myself\" y \"Capri\""
+    },
+    {
+      "musico": null,
+      "nombre": "Julius Watkins",
+      "instrumento": "corno francés",
+      "nota": "en \"Whisper Not\", \"Just By Myself\" y \"Capri\""
+    },
+    {
+      "musico": null,
+      "nombre": "Gigi Gryce",
+      "instrumento": "saxo alto",
+      "nota": "en \"Whisper Not\", \"Just By Myself\" y \"Capri\""
+    },
+    {
+      "musico": null,
+      "nombre": "Sahib Shihab",
+      "instrumento": "saxo barítono",
+      "nota": "en \"Whisper Not\", \"Just By Myself\" y \"Capri\""
+    },
+    {
+      "musico": "wynton-kelly",
+      "nombre": "Wynton Kelly",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Persip",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El debut de Golson como líder, y ya es un compositor hecho y derecho. \"Whisper Not\" aparece en un arreglo para nueve músicos, con corno francés, que la hace flotar; en los temas en quinteto, él y Art Farmer se tiran la pelota con gracia. Es hard bop elegante, más de melodías que de músculo."
+  ],
+  "ids": {
+    "musicbrainz": "a6624902-b064-388e-81a2-f3d374b2227d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Benny_Golson's_New_York_Scene"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Benny Golson's New York Scene\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 25b6ced3-0a7b-479e-90ec-2652e50e048b (1957)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Something In B Flat",
+      "duracion": 363
+    },
+    {
+      "titulo": "Whisper Not",
+      "duracion": 361
+    },
+    {
+      "titulo": "Step Lightly",
+      "duracion": 413
+    },
+    {
+      "titulo": "Just By Myself",
+      "duracion": 250
+    },
+    {
+      "titulo": "Blues It",
+      "duracion": 410
+    },
+    {
+      "titulo": "You're Mine You",
+      "duracion": 260
+    },
+    {
+      "titulo": "Capri",
+      "duracion": 238
+    },
+    {
+      "titulo": "B.G.'s Holiday",
+      "duracion": 334
+    }
+  ],
+  "temasFuente": "Spotify"
+}

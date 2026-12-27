@@ -1,0 +1,202 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "personal",
+      "texto": "La fuente nombra además a Gerald Sanfino como contrabajista, dato que no pudimos confirmar."
+    }
+  ],
+  "regiones": [
+    "cuba"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "LPM-1312",
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/05LANL1q7T46Dngb5OLfcM",
+    "tituloEnSpotify": "Puente Goes Jazz",
+    "via": "api-spotify"
+  },
+  "id": "puente-goes-jazz",
+  "titulo": "Puente Goes Jazz",
+  "credito": "Tito Puente",
+  "lideres": [
+    "puente"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "Mayo y junio de 1956"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": null
+  },
+  "sello": "RCA Victor",
+  "musicos": [
+    {
+      "musico": "puente",
+      "nombre": "Tito Puente",
+      "instrumento": "vibráfono, timbales, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Marty Holmes",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Allen Lehrfeld",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Kurtzer",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Quill",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Allen Fields",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "David Schildkraut",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank LoPinto",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Bernie Glow",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Rapetti",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Francis Williams",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Vincent Frisaura",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Nick Travis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Barry Galbraith",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Alvin Gellers",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Bobby Rodríguez",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Todd Sommer",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Bobo",
+      "instrumento": "bongó"
+    },
+    {
+      "musico": "mongo",
+      "nombre": "Mongo Santamaría",
+      "instrumento": "congas"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "latino"
+  ],
+  "comentario": [
+    "El rey de los timbales arma una big band de jazz con trompetistas y saxofonistas neoyorquinos de primera, y le pone abajo la percusión de Willie Bobo y Mongo Santamaría. El resultado no es ni mambo con solos ni swing con maracas: las dos cosas empujan a la vez. Puente se luce también en el vibráfono."
+  ],
+  "ids": {
+    "musicbrainz": "9e601c6e-46da-3f6a-9985-09b2eae3a45a",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-it-puente-goes-jazz",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "What Is This Thing Called Love",
+      "duracion": 203
+    },
+    {
+      "titulo": "Tiny-Not Ghengis",
+      "duracion": 172
+    },
+    {
+      "titulo": "What Are You Doing, Honey?",
+      "duracion": 169
+    },
+    {
+      "titulo": "Lotus Land",
+      "duracion": 296
+    },
+    {
+      "titulo": "Lucky Dog",
+      "duracion": 206
+    },
+    {
+      "titulo": "Birdland After Dark",
+      "duracion": 280
+    },
+    {
+      "titulo": "That's Puente",
+      "duracion": 156
+    },
+    {
+      "titulo": "Yesterdays",
+      "duracion": 278
+    },
+    {
+      "titulo": "Terry Cloth",
+      "duracion": 299
+    },
+    {
+      "titulo": "Tito'in",
+      "duracion": 180
+    }
+  ],
+  "temasFuente": "Spotify"
+}

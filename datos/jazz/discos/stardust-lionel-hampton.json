@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Wikipedia da 1958 y numera antes un disco de 10 pulgadas; la fecha de la primera edición no está confirmada."
+    },
+    {
+      "campo": "personal",
+      "texto": "Lee Young y Jackie Mills se reparten los temas, pero las fuentes no coinciden en cuáles toca cada uno."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Civic Auditorium, Pasadena, California",
+  "spotify": {
+    "estado": "busqueda",
+    "consulta": "Lionel Hampton Stardust Just Jazz 1947"
+  },
+  "id": "stardust-lionel-hampton",
+  "titulo": "Stardust",
+  "credito": "Lionel Hampton and the Just Jazz All Stars",
+  "lideres": [
+    "hampton"
+  ],
+  "grabacion": {
+    "desde": 1947,
+    "hasta": 1947,
+    "detalle": "4 de agosto de 1947"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": "Publicado también como \"The Original Star Dust\""
+  },
+  "sello": "Decca",
+  "musicos": [
+    {
+      "musico": "hampton",
+      "nombre": "Lionel Hampton",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Shavers",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Smith",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Corky Corcoran",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Barney Kessel",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Tommy Todd",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Slam Stewart",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Lee Young",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Jackie Mills",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la fuente citada en la ficha.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "Una noche de 1947 en Pasadena, un grupo de estrellas del swing se toma su tiempo con \"Stardust\" y nadie quiere que termine. Cada uno dice lo suyo, y Slam Stewart hace cantar al contrabajo con el arco. Cuando entra Hampton, el vibráfono va creciendo hasta uno de los solos más famosos de su vida."
+  ],
+  "ids": {
+    "musicbrainz": "410dd52e-ddc7-4997-a371-f717ce73a1b8",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "flatfive-just-jazz",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 2bc7e702-8736-462a-a2a7-2cae06a1d1ef (1982)."
+    }
+  ]
+}

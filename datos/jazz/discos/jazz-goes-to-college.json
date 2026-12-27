@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Universidades de Míchigan y Cincinnati, y Oberlin College",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2UpxSPIkDs4h0VQ2A2eFzC",
+    "tituloEnSpotify": "Jazz Goes To College",
+    "via": "api-spotify"
+  },
+  "id": "jazz-goes-to-college",
+  "titulo": "Jazz Goes to College",
+  "credito": "The Dave Brubeck Quartet",
+  "lideres": [
+    "brubeck"
+  ],
+  "grabacion": {
+    "desde": 1954,
+    "hasta": 1954,
+    "detalle": "Marzo y abril de 1954"
+  },
+  "edicion": {
+    "anio": 1954,
+    "detalle": "7 de junio de 1954"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "brubeck",
+      "nombre": "Dave Brubeck",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "desmond",
+      "nombre": "Paul Desmond",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Bates",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Dodge",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "El disco que llevó el jazz a las universidades y a Dave Brubeck a la tapa de la revista *Time*. \"Balcony Rock\" es un blues largo e improvisado donde Paul Desmond encuentra una melodía tras otra, sin apuro. Antes de los compases raros de *Time Out*, así de fresco sonaba el cuarteto en vivo."
+  ],
+  "ids": {
+    "musicbrainz": "94d23354-34ba-3fc8-8f92-37e600d7a095",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Jazz_Goes_to_College"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Jazz Goes to College\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 00b91b7a-c4d5-4ac2-b648-8045ea7c1ef1 (1954)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Balcony Rock",
+      "duracion": 715
+    },
+    {
+      "titulo": "Out of Nowhere",
+      "duracion": 484
+    },
+    {
+      "titulo": "Le Souk",
+      "duracion": 276
+    },
+    {
+      "titulo": "Take the \"A\" Train",
+      "duracion": 371
+    },
+    {
+      "titulo": "The Song Is You",
+      "duracion": 338
+    },
+    {
+      "titulo": "Don't Worry 'Bout Me",
+      "duracion": 527
+    },
+    {
+      "titulo": "I Want to Be Happy",
+      "duracion": 396
+    }
+  ],
+  "temasFuente": "Spotify"
+}

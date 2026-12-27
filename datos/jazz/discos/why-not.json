@@ -1,0 +1,121 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3zihaOPU4HFMQjPVt15voV",
+    "tituloEnSpotify": "ホワイ・ノット",
+    "via": "api-spotify"
+  },
+  "id": "why-not",
+  "titulo": "Why Not?",
+  "credito": "Michel Camilo",
+  "lideres": [
+    "michel-camilo"
+  ],
+  "grabacion": {
+    "desde": 1985,
+    "hasta": 1985,
+    "detalle": "Febrero de 1985"
+  },
+  "edicion": {
+    "anio": 1985,
+    "detalle": null
+  },
+  "sello": "Electric Bird",
+  "musicos": [
+    {
+      "musico": "michel-camilo",
+      "nombre": "Michel Camilo",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Anthony Jackson",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Weckl",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Lew Soloff",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Hunter",
+      "instrumento": "saxo tenor, saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Guarionex Aquino",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Sammy Figueroa",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "latino"
+  ],
+  "comentario": [
+    "El debut del pianista dominicano, grabado para un sello japonés cuando todavía tocaba con Paquito D'Rivera. Ya están ahí el ataque percusivo, la técnica de sobra y la alegría caribeña que lo hicieron conocido. \"Why Not?\" se le pega a cualquiera, y la dupla de Anthony Jackson y Dave Weckl no deja un hueco."
+  ],
+  "ids": {
+    "musicbrainz": "57f5e2e6-87c5-3998-bbf0-35ce38631cb5",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Why_Not?_(Michel_Camilo_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Why Not? (Michel Camilo album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Just Kiddin'",
+      "duracion": 322
+    },
+    {
+      "titulo": "Hello and Goodbye",
+      "duracion": 387
+    },
+    {
+      "titulo": "Thinking of You",
+      "duracion": 548
+    },
+    {
+      "titulo": "Why Not?",
+      "duracion": 457
+    },
+    {
+      "titulo": "Not Yet",
+      "duracion": 389
+    },
+    {
+      "titulo": "Suite Sandrine, Pt. 5",
+      "duracion": 340
+    }
+  ],
+  "temasFuente": "Spotify"
+}

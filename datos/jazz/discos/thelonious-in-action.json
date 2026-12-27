@@ -1,0 +1,89 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1961; acá se usa 1958."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Five Spot Café, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2tf5Ow3PRAplFPw7Uvuoud",
+    "tituloEnSpotify": "The Complete Riverside Recordings",
+    "via": "api-spotify",
+    "dentroDe": true
+  },
+  "id": "thelonious-in-action",
+  "titulo": "Thelonious in Action",
+  "credito": "Thelonious Monk Quartet",
+  "lideres": [
+    "monk"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "7 de agosto de 1958"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": null
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "monk",
+      "nombre": "Thelonious Monk",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "griffin",
+      "nombre": "Johnny Griffin",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "abdul-malik",
+      "nombre": "Ahmed Abdul-Malik",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "haynes",
+      "nombre": "Roy Haynes",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Monk en su casa: el Five Spot, el bar de Manhattan que lo volvió a poner en el mapa. Johnny Griffin toca el tenor a una velocidad de vértigo, y Monk a veces lo deja solo con el bajo y la batería, o lo empuja con un acorde torcido. Sale de la misma noche que *Misterioso*, y va perfecto a su lado."
+  ],
+  "ids": {
+    "musicbrainz": "c3fe3f84-a6e1-30c5-8d03-9a21cf52ae92",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Thelonious_in_Action"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Thelonious in Action\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición af95afd1-05d1-4648-a3fc-7484bda63399 (1961)."
+    }
+  ]
+}

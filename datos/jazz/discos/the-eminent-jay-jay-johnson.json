@@ -1,0 +1,173 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "El link y la lista de temas son del volumen 1, que en la edición actual trae solo la sesión de 1953."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": true,
+  "tipo": "estudio",
+  "catalogo": "BLP 1505 / BLP 1506",
+  "lugar": "WOR Studios, Nueva York, y Van Gelder Studio, Hackensack, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4TxTaew1OPodAmKE1ICoIC",
+    "tituloEnSpotify": "The Eminent J.J. Johnson",
+    "via": "api-spotify"
+  },
+  "id": "the-eminent-jay-jay-johnson",
+  "titulo": "The Eminent Jay Jay Johnson, Vols. 1 & 2",
+  "credito": "J. J. Johnson",
+  "lideres": [
+    "jj-johnson"
+  ],
+  "grabacion": {
+    "desde": 1953,
+    "hasta": 1955,
+    "detalle": "22 de junio de 1953, 24 de septiembre de 1954 y 6 de junio de 1955"
+  },
+  "edicion": {
+    "anio": 1956,
+    "detalle": "Reúne tres discos de 10 pulgadas"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "jj-johnson",
+      "nombre": "J. J. Johnson",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "brown",
+      "nombre": "Clifford Brown",
+      "instrumento": "trompeta",
+      "nota": "en la sesión de 1953"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Heath",
+      "instrumento": "saxo tenor, saxo barítono",
+      "nota": "en la sesión de 1953"
+    },
+    {
+      "musico": null,
+      "nombre": "John Lewis",
+      "instrumento": "piano",
+      "nota": "en la sesión de 1953"
+    },
+    {
+      "musico": null,
+      "nombre": "Percy Heath",
+      "instrumento": "contrabajo",
+      "nota": "en la sesión de 1953"
+    },
+    {
+      "musico": "clarke",
+      "nombre": "Kenny Clarke",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "wynton-kelly",
+      "nombre": "Wynton Kelly",
+      "instrumento": "piano",
+      "nota": "en la sesión de 1954"
+    },
+    {
+      "musico": "mingus",
+      "nombre": "Charles Mingus",
+      "instrumento": "contrabajo",
+      "nota": "en la sesión de 1954"
+    },
+    {
+      "musico": null,
+      "nombre": "Sabu Martinez",
+      "instrumento": "congas",
+      "nota": "en la sesión de 1954"
+    },
+    {
+      "musico": "mobley",
+      "nombre": "Hank Mobley",
+      "instrumento": "saxo tenor",
+      "nota": "en la sesión de 1955"
+    },
+    {
+      "musico": "silver",
+      "nombre": "Horace Silver",
+      "instrumento": "piano",
+      "nota": "en la sesión de 1955"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo",
+      "nota": "en la sesión de 1955"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "El trombón parecía demasiado lento para el bebop, hasta que llegó J. J. Johnson. Acá toca con limpieza y velocidad, rodeado de futuros gigantes: Clifford Brown en 1953, Hank Mobley y Horace Silver en 1955. La primera sesión lo encontró casi retirado, trabajando como inspector de planos."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Eminent_Jay_Jay_Johnson,_Vols._1_&_2"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Eminent Jay Jay Johnson, Vols. 1 & 2\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Capri",
+      "duracion": 221
+    },
+    {
+      "titulo": "Lover Man",
+      "duracion": 235
+    },
+    {
+      "titulo": "Turnpike",
+      "duracion": 259
+    },
+    {
+      "titulo": "Sketch One",
+      "duracion": 265
+    },
+    {
+      "titulo": "It Could Happen To You",
+      "duracion": 286
+    },
+    {
+      "titulo": "Get Happy",
+      "duracion": 291
+    },
+    {
+      "titulo": "Capri - Alternate Take",
+      "duracion": 231
+    },
+    {
+      "titulo": "Turnpike - Alternate Take",
+      "duracion": 253
+    },
+    {
+      "titulo": "Get Happy - Alternate Take",
+      "duracion": 252
+    }
+  ],
+  "temasFuente": "Spotify"
+}

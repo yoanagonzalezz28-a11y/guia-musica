@@ -1,0 +1,210 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3AP5uV5JgBu5haJfQjct44",
+    "tituloEnSpotify": "Black, Brown, & Beige (with Mahalia Jackson)",
+    "via": "api-spotify"
+  },
+  "id": "black-brown-and-beige",
+  "titulo": "Black, Brown and Beige",
+  "credito": "Duke Ellington",
+  "lideres": [
+    "ellington"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "4, 5, 11 y 12 de febrero de 1958"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": null
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "ellington",
+      "nombre": "Duke Ellington",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Mahalia Jackson",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Cat Anderson",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Harold “Shorty” Baker",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Clark Terry",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Nance",
+      "instrumento": "trompeta, violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Quentin Jackson",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Britt Woodman",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "John Sanders",
+      "instrumento": "trombón a válvulas"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Hamilton",
+      "instrumento": "clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Graham",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Russell Procope",
+      "instrumento": "clarinete, saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Gonsalves",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Carney",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Woode",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Woodyard",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "Ellington quiso contar en música la historia de los afroamericanos, y en 1943 la crítica recibió mal esa obra larga. Quince años después volvió sobre ella, la achicó y llamó a Mahalia Jackson, la gran voz del gospel. Su \"Come Sunday\" es uno de los momentos más conmovedores de toda la obra de Duke."
+  ],
+  "ids": {
+    "musicbrainz": "c4a2c5fb-a0e5-3c35-84e0-46408ff9384b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Black,_Brown_and_Beige_(1958_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Black, Brown and Beige (1958 album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0bfc2ee8-8236-4f31-b84f-9c738502ae2d (1958)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Part I",
+      "duracion": 497
+    },
+    {
+      "titulo": "Part II",
+      "duracion": 374
+    },
+    {
+      "titulo": "Part III - aka Light",
+      "duracion": 386
+    },
+    {
+      "titulo": "Part IV - aka Come Sunday",
+      "duracion": 478
+    },
+    {
+      "titulo": "Part V - aka Come Sunday",
+      "duracion": 226
+    },
+    {
+      "titulo": "Part VI - 23rd Psalm",
+      "duracion": 181
+    },
+    {
+      "titulo": "Track 360 - (aka Trains) [Alternate Take]",
+      "duracion": 122
+    },
+    {
+      "titulo": "Blues In Orbit - (aka Tender) [Alternate Take]",
+      "duracion": 157
+    },
+    {
+      "titulo": "Part I - Alternate Take",
+      "duracion": 409
+    },
+    {
+      "titulo": "Part II - Alternate Take",
+      "duracion": 398
+    },
+    {
+      "titulo": "Part III - (aka Light) [Alternate Take]",
+      "duracion": 188
+    },
+    {
+      "titulo": "Part IV - (aka Come Sunday) [Alternate Take]",
+      "duracion": 143
+    },
+    {
+      "titulo": "Part V - (aka Come Sunday) [Alternate Take]",
+      "duracion": 351
+    },
+    {
+      "titulo": "Part VI - (23rd Psalm) [Alternate Take]",
+      "duracion": 41
+    },
+    {
+      "titulo": "Studio Conversation - Mahalia Swears",
+      "duracion": 4
+    },
+    {
+      "titulo": "Come Sunday (From Black, Brown and Beige) - Accapella",
+      "duracion": 347
+    }
+  ],
+  "temasFuente": "Spotify"
+}

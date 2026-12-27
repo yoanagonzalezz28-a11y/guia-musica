@@ -1,0 +1,192 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/45DLTe6rsDA8TVpFn6aZYF",
+    "tituloEnSpotify": "New Bottle Old Wine",
+    "via": "api-spotify"
+  },
+  "id": "new-bottle-old-wine",
+  "titulo": "New Bottle Old Wine",
+  "credito": "Gil Evans",
+  "lideres": [
+    "gilevans"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "9 de abril y 2, 21 y 26 de mayo de 1958"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": "Octubre de 1958"
+  },
+  "sello": "World Pacific",
+  "musicos": [
+    {
+      "musico": "gilevans",
+      "nombre": "Gil Evans",
+      "instrumento": "piano, arreglos, dirección"
+    },
+    {
+      "musico": "adderley",
+      "nombre": "Cannonball Adderley",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Johnny Coles",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Mucci",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Ernie Royal",
+      "instrumento": "trompeta",
+      "nota": "no toca en \"Struttin' With Some Barbecue\" ni en \"Manteca\" ni en \"Bird Feathers\""
+    },
+    {
+      "musico": null,
+      "nombre": "Clyde Reasinger",
+      "instrumento": "trompeta",
+      "nota": "en \"Struttin' With Some Barbecue\", \"Manteca\" y \"Bird Feathers\""
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Bennett",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Rehak",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Tom Mitchell",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Julius Watkins",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Harvey Phillips",
+      "instrumento": "tuba",
+      "nota": "en \"St. Louis Blues\", \"King Porter Stomp\", \"Lester Leaps In\" y \"'Round Midnight\""
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Barber",
+      "instrumento": "tuba",
+      "nota": "en \"Willow Tree\", \"Struttin' With Some Barbecue\", \"Manteca\" y \"Bird Feathers\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jerry Sanfino",
+      "instrumento": "maderas",
+      "nota": "en \"St. Louis Blues\", \"King Porter Stomp\", \"Lester Leaps In\" y \"'Round Midnight\""
+    },
+    {
+      "musico": null,
+      "nombre": "Phil Bodner",
+      "instrumento": "maderas",
+      "nota": "en \"Willow Tree\", \"Struttin' With Some Barbecue\", \"Manteca\" y \"Bird Feathers\""
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Wayne",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "philly-joe-jones",
+      "nombre": "Philly Joe Jones",
+      "instrumento": "batería",
+      "nota": "en \"Willow Tree\""
+    },
+    {
+      "musico": "blakey",
+      "nombre": "Art Blakey",
+      "instrumento": "batería",
+      "nota": "no toca en \"Willow Tree\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "La historia del jazz en ocho temas, de W. C. Handy y Jelly Roll Morton a Charlie Parker, vestida de nuevo por Gil Evans. Cannonball Adderley es el solista y toca como en un concierto para saxo alto. Si te gusta lo que Evans hizo con Miles Davis, este es el siguiente paso."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "New_Bottle_Old_Wine"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"New Bottle Old Wine\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "St. Louis Blues",
+      "duracion": 321
+    },
+    {
+      "titulo": "King Porter Stomp",
+      "duracion": 198
+    },
+    {
+      "titulo": "Willow Tree",
+      "duracion": 277
+    },
+    {
+      "titulo": "Struttin' With Some Barbecue",
+      "duracion": 272
+    },
+    {
+      "titulo": "Lester Leaps In",
+      "duracion": 255
+    },
+    {
+      "titulo": "'Round Midnight",
+      "duracion": 245
+    },
+    {
+      "titulo": "Manteca",
+      "duracion": 315
+    },
+    {
+      "titulo": "Bird Feathers",
+      "duracion": 413
+    }
+  ],
+  "temasFuente": "Spotify"
+}

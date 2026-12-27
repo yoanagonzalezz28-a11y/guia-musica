@@ -1,0 +1,136 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1958; acá se usa 1959."
+    }
+  ],
+  "regiones": [
+    "reino-unido"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 4006",
+  "lugar": "Decca Studios, Londres",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5LUiDFf6MTHLMtnNRHfrHy",
+    "tituloEnSpotify": "Blues In Trinity",
+    "via": "api-spotify"
+  },
+  "id": "blues-in-trinity",
+  "titulo": "Blues in Trinity",
+  "credito": "Dizzy Reece",
+  "lideres": [
+    "dizzy-reece"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "24 de agosto de 1958"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": "Junio de 1959"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "dizzy-reece",
+      "nombre": "Dizzy Reece",
+      "instrumento": "trompeta",
+      "nota": "no toca en \"'Round About Midnight\""
+    },
+    {
+      "musico": "byrd",
+      "nombre": "Donald Byrd",
+      "instrumento": "trompeta",
+      "nota": "en \"Close Up\", \"Color Blind\", \"Eboo\" y \"Just A Penny\""
+    },
+    {
+      "musico": null,
+      "nombre": "Tubby Hayes",
+      "instrumento": "saxo tenor",
+      "nota": "no toca en \"I Had The Craziest Dream\""
+    },
+    {
+      "musico": null,
+      "nombre": "Terry Shannon",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Lloyd Thompson",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Taylor",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Una rareza en el catálogo de Blue Note: hard bop grabado en Londres, con un trompetista jamaiquino al frente. Dizzy Reece toca con un filo muy suyo, y el tenor de Tubby Hayes no tiene nada que envidiarle a los de Nueva York. Donald Byrd y Art Taylor, de visita, completan el puente entre las dos orillas."
+  ],
+  "ids": {
+    "musicbrainz": "f2deafa8-150c-4d9f-93e3-614e1310d958",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Blues_in_Trinity"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Blues in Trinity\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición e07397b4-0303-4c50-a52d-7b51e28f6326 (1958)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Blues In Trinity",
+      "duracion": 408
+    },
+    {
+      "titulo": "I Had The Craziest Dream",
+      "duracion": 186
+    },
+    {
+      "titulo": "Close Up",
+      "duracion": 641
+    },
+    {
+      "titulo": "Shepherd's Serenade",
+      "duracion": 398
+    },
+    {
+      "titulo": "Color Blind",
+      "duracion": 364
+    },
+    {
+      "titulo": "'Round About Midnight",
+      "duracion": 288
+    },
+    {
+      "titulo": "Eboo",
+      "duracion": 245
+    },
+    {
+      "titulo": "Just A Penny",
+      "duracion": 329
+    }
+  ],
+  "temasFuente": "Spotify"
+}

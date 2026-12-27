@@ -1,0 +1,124 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84252",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/012q6K9l8vQ83WnDILovA0",
+    "tituloEnSpotify": "Sweet Honey Bee",
+    "via": "api-spotify"
+  },
+  "id": "sweet-honey-bee",
+  "titulo": "Sweet Honey Bee",
+  "credito": "Duke Pearson",
+  "lideres": [
+    "duke-pearson"
+  ],
+  "grabacion": {
+    "desde": 1966,
+    "hasta": 1966,
+    "detalle": "7 de diciembre de 1966"
+  },
+  "edicion": {
+    "anio": 1967,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "duke-pearson",
+      "nombre": "Duke Pearson",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "hubbard",
+      "nombre": "Freddie Hubbard",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "James Spaulding",
+      "instrumento": "flauta, saxo alto"
+    },
+    {
+      "musico": "henderson",
+      "nombre": "Joe Henderson",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Mickey Roker",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Siete temas propios de un compositor que hizo mucho por el sonido de Blue Note desde atrás de escena. El que da nombre al disco es liviano y pegadizo; \"Gaslight\" y \"After the Rain\" tienen una melancolía muy fina. Con Freddie Hubbard y Joe Henderson en la banda, la elegancia nunca se vuelve blanda."
+  ],
+  "ids": {
+    "musicbrainz": "d3ceb02d-62f5-3b13-aae7-693ff65f73bd",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sweet_Honey_Bee"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sweet Honey Bee\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición a78db643-b288-4bd4-a6dd-0e04d59a65cc (1967)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Sweet Honey Bee",
+      "duracion": 297
+    },
+    {
+      "titulo": "Sudel",
+      "duracion": 340
+    },
+    {
+      "titulo": "After The Rain",
+      "duracion": 284
+    },
+    {
+      "titulo": "Gaslight",
+      "duracion": 360
+    },
+    {
+      "titulo": "Big Bertha",
+      "duracion": 358
+    },
+    {
+      "titulo": "Empathy",
+      "duracion": 360
+    },
+    {
+      "titulo": "Ready Rudy?",
+      "duracion": 359
+    }
+  ],
+  "temasFuente": "Spotify"
+}

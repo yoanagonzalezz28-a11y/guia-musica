@@ -1,0 +1,129 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 4048",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/49MlyFg6P1eZKxe9xWPO8n",
+    "tituloEnSpotify": "Byrd In Flight (Remastered 2015)",
+    "via": "api-spotify"
+  },
+  "id": "byrd-in-flight",
+  "titulo": "Byrd in Flight",
+  "credito": "Donald Byrd",
+  "lideres": [
+    "byrd"
+  ],
+  "grabacion": {
+    "desde": 1960,
+    "hasta": 1960,
+    "detalle": "17 y 25 de enero y 10 de julio de 1960"
+  },
+  "edicion": {
+    "anio": 1960,
+    "detalle": "Diciembre de 1960"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "byrd",
+      "nombre": "Donald Byrd",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "mobley",
+      "nombre": "Hank Mobley",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Ghana\", \"Gate City\" y \"Lex\""
+    },
+    {
+      "musico": "mclean",
+      "nombre": "Jackie McLean",
+      "instrumento": "saxo alto",
+      "nota": "en \"Bo\" y \"My Girl Shirl\""
+    },
+    {
+      "musico": "duke-pearson",
+      "nombre": "Duke Pearson",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Doug Watkins",
+      "instrumento": "contrabajo",
+      "nota": "en \"Ghana\", \"Gate City\" y \"Lex\""
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo",
+      "nota": "en \"Little Boy Blue\", \"Bo\" y \"My Girl Shirl\""
+    },
+    {
+      "musico": null,
+      "nombre": "Lex Humphries",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Byrd en su mejor momento de hard bop, con un sonido claro y ya muy seguro. La mitad de los temas tiene a Hank Mobley, redondo y tranquilo; en otros aparece Jackie McLean, más ácido, y el disco cambia de temperatura. Duke Pearson, el pianista, firma tres de las mejores melodías."
+  ],
+  "ids": {
+    "musicbrainz": "256746d5-b408-3cf0-8d2a-73d7bda1d993",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Byrd_in_Flight"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Byrd in Flight\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 07ab0065-8af6-4342-8574-0a6b0cc03450 (1960)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Ghana",
+      "duracion": 439
+    },
+    {
+      "titulo": "Little Boy Blue",
+      "duracion": 447
+    },
+    {
+      "titulo": "Gate City",
+      "duracion": 303
+    },
+    {
+      "titulo": "Lex",
+      "duracion": 456
+    },
+    {
+      "titulo": "Bo",
+      "duracion": 393
+    },
+    {
+      "titulo": "My Girl Shirl",
+      "duracion": 348
+    }
+  ],
+  "temasFuente": "Spotify"
+}

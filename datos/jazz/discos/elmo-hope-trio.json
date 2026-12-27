@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "J(S)-616",
+  "lugar": "Radio Recorders Studio B, Los Ángeles",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7aR2SnBEwHxjZPPWYmNupI",
+    "tituloEnSpotify": "Elmo Hope Trio",
+    "via": "api-spotify"
+  },
+  "id": "elmo-hope-trio",
+  "titulo": "Elmo Hope Trio",
+  "credito": "Elmo Hope Trio",
+  "lideres": [
+    "elmo-hope"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "8 de febrero de 1959"
+  },
+  "edicion": {
+    "anio": 1960,
+    "detalle": null
+  },
+  "sello": "Hifijazz",
+  "musicos": [
+    {
+      "musico": "elmo-hope",
+      "nombre": "Elmo Hope",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Bond",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Butler",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "El amigo menos conocido de Bud Powell y Thelonious Monk, grabado durante sus años en Los Ángeles. Casi todos los temas son suyos, y tienen esquinas raras: melodías que doblan donde nadie espera. Frank Butler lo acompaña con una batería inquieta. Ideal para quien ya quiere a Monk y busca algo por descubrir."
+  ],
+  "ids": {
+    "musicbrainz": "e860d63a-d4c9-45a0-8fa9-10f1dd1e530e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Elmo_Hope_Trio"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Elmo Hope Trio\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 901cc4e4-481f-4e3b-9b7e-74a89810a08b (1990)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "B's a Plenty",
+      "duracion": 339
+    },
+    {
+      "titulo": "Barfly",
+      "duracion": 371
+    },
+    {
+      "titulo": "Eejah",
+      "duracion": 231
+    },
+    {
+      "titulo": "Boa",
+      "duracion": 357
+    },
+    {
+      "titulo": "Something for Kenny",
+      "duracion": 369
+    },
+    {
+      "titulo": "Like Someone in Love",
+      "duracion": 444
+    },
+    {
+      "titulo": "Minor Bertha",
+      "duracion": 286
+    },
+    {
+      "titulo": "Tranquility",
+      "duracion": 175
+    }
+  ],
+  "temasFuente": "Spotify"
+}

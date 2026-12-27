@@ -1,0 +1,49 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "hampton",
+  "nombre": "Lionel Hampton",
+  "nacimiento": {
+    "anio": 1908,
+    "lugar": "Louisville, Kentucky"
+  },
+  "muerte": {
+    "anio": 2002
+  },
+  "instrumentos": [
+    "vibráfono",
+    "batería",
+    "piano"
+  ],
+  "corrientes": [
+    "swing"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/2PjgZkwAEk7UTin4jP6HLP",
+  "resumen": "El hombre que hizo del vibráfono un instrumento de jazz. Empezó a tocarlo junto a Louis Armstrong, brilló en el cuarteto de Benny Goodman, uno de los primeros grupos con músicos negros y blancos, y dirigió su propia orquesta durante décadas.",
+  "epocas": [
+    {
+      "titulo": "Just Jazz",
+      "desde": 1947,
+      "hasta": 1947,
+      "texto": "",
+      "discoClave": {
+        "disco": "stardust-lionel-hampton",
+        "explicacion": "Su solo más famoso, en una noche de 1947."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-lionel-hampton"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "stardust-lionel-hampton"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1957; acá se usa 1958."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "MGV 8222",
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7yyH8DozyrWFMEAWhCV2oS",
+    "tituloEnSpotify": "Birks Works: The Verve Big-Band Sessions",
+    "via": "api-spotify",
+    "dentroDe": true
+  },
+  "id": "birks-works",
+  "titulo": "Birks' Works",
+  "credito": "Dizzy Gillespie",
+  "lideres": [
+    "gillespie"
+  ],
+  "grabacion": {
+    "desde": 1957,
+    "hasta": 1957,
+    "detalle": "7 y 8 de abril de 1957"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "gillespie",
+      "nombre": "Dizzy Gillespie",
+      "instrumento": "trompeta, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Talib Daawud",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "morgan",
+      "nombre": "Lee Morgan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Ermit V. Perry",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Carl Warwick",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "melba-liston",
+      "nombre": "Melba Liston",
+      "instrumento": "trombón, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Grey",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Rod Levitt",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Ernie Henry",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Powell",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "golson",
+      "nombre": "Benny Golson",
+      "instrumento": "saxo tenor, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Mitchell",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Root",
+      "instrumento": "saxo barítono"
+    },
+    {
+      "musico": "wynton-kelly",
+      "nombre": "Wynton Kelly",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul West",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Persip",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Austin Cromer",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Ernie Wilkins",
+      "instrumento": "arreglos"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "La big band de Gillespie de mediados de los 50 era un semillero: acá están Lee Morgan, todavía adolescente, Benny Golson, Wynton Kelly y la trombonista Melba Liston, que también arregla. Suena compacta, moderna y con mucho blues. \"Whisper Not\", de Golson, muestra lo fina que podía ser en un tempo tranquilo."
+  ],
+  "ids": {
+    "musicbrainz": "e7dfd8de-c018-4c66-a0f4-b67047813593",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Birks'_Works"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Birks' Works\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 78586965-fc48-4aec-b951-7d281f426020 (1993)."
+    }
+  ]
+}

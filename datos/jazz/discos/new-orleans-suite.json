@@ -1,0 +1,209 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1971; acá se usa 1970."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "National Recording Studio, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5RadUVxtfqi3AnAumezPvo",
+    "tituloEnSpotify": "New Orleans Suite",
+    "via": "api-spotify"
+  },
+  "id": "new-orleans-suite",
+  "titulo": "New Orleans Suite",
+  "credito": "Duke Ellington",
+  "lideres": [
+    "ellington"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "27 de abril y 13 de mayo de 1970"
+  },
+  "edicion": {
+    "anio": 1970,
+    "detalle": null
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "ellington",
+      "nombre": "Duke Ellington",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Cootie Williams",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Fred Stone",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Money Johnson",
+      "instrumento": "trompeta",
+      "nota": "en \"Blues for New Orleans\", \"Bourbon Street Jingling Jollies\", \"Thanks for the Beautiful Land on the Delta\", \"Second Line\" y \"Aristocracy à la Jean LaFitte\""
+    },
+    {
+      "musico": null,
+      "nombre": "Al Rubin",
+      "instrumento": "trompeta",
+      "nota": "en \"Blues for New Orleans\", \"Bourbon Street Jingling Jollies\", \"Thanks for the Beautiful Land on the Delta\", \"Second Line\" y \"Aristocracy à la Jean LaFitte\""
+    },
+    {
+      "musico": null,
+      "nombre": "Cat Anderson",
+      "instrumento": "trompeta",
+      "nota": "en \"Portrait of Louis Armstrong\", \"Portrait of Wellman Braud\", \"Portrait of Sidney Bechet\" y \"Portrait of Mahalia Jackson\""
+    },
+    {
+      "musico": null,
+      "nombre": "Booty Wood",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Julian Priester",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Taylor",
+      "instrumento": "trombón bajo",
+      "nota": "en \"Blues for New Orleans\", \"Bourbon Street Jingling Jollies\", \"Thanks for the Beautiful Land on the Delta\", \"Second Line\" y \"Aristocracy à la Jean LaFitte\""
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Connors",
+      "instrumento": "trombón bajo",
+      "nota": "en \"Portrait of Louis Armstrong\", \"Portrait of Wellman Braud\", \"Portrait of Sidney Bechet\" y \"Portrait of Mahalia Jackson\""
+    },
+    {
+      "musico": null,
+      "nombre": "Russell Procope",
+      "instrumento": "saxo alto, clarinete"
+    },
+    {
+      "musico": "hodges",
+      "nombre": "Johnny Hodges",
+      "instrumento": "saxo alto",
+      "nota": "en \"Blues for New Orleans\", \"Bourbon Street Jingling Jollies\", \"Thanks for the Beautiful Land on the Delta\", \"Second Line\" y \"Aristocracy à la Jean LaFitte\""
+    },
+    {
+      "musico": null,
+      "nombre": "Norris Turney",
+      "instrumento": "saxo alto, clarinete, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Harold Ashby",
+      "instrumento": "saxo tenor, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Gonsalves",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Carney",
+      "instrumento": "saxo barítono, clarinete, clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Wild Bill Davis",
+      "instrumento": "órgano",
+      "nota": "en \"Blues for New Orleans\""
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Benjamin",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Rufus Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "swing"
+  ],
+  "comentario": [
+    "Un homenaje a la ciudad donde empezó todo, con retratos de Louis Armstrong, Sidney Bechet y Mahalia Jackson. Johnny Hodges, la voz más querida de la orquesta, murió entre las dos sesiones: el blues del comienzo es de lo último que grabó. Ganó un Grammy, y es de lo mejor del Ellington tardío."
+  ],
+  "ids": {
+    "musicbrainz": "2a9d2a63-2026-3cdc-9541-84a8cf554642",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "New_Orleans_Suite"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"New Orleans Suite\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 2c75d418-07fd-4611-898f-2b935dbeffb3 (1971)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Blues for New Orleans",
+      "duracion": 466
+    },
+    {
+      "titulo": "Bourbon Street Jingling Jollies",
+      "duracion": 247
+    },
+    {
+      "titulo": "Portrait of Louis Armstrong",
+      "duracion": 184
+    },
+    {
+      "titulo": "Thanks for the Beautiful Land on the Delta",
+      "duracion": 225
+    },
+    {
+      "titulo": "Portrait of Wellman Braud",
+      "duracion": 247
+    },
+    {
+      "titulo": "Second Line",
+      "duracion": 313
+    },
+    {
+      "titulo": "Portrait of Sidney Bechet",
+      "duracion": 235
+    },
+    {
+      "titulo": "Aristocracy à la Jean LaFitte",
+      "duracion": 237
+    },
+    {
+      "titulo": "Portrait of Mahalia Jackson",
+      "duracion": 295
+    }
+  ],
+  "temasFuente": "Spotify"
+}

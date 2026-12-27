@@ -1,0 +1,211 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "La fecha exacta de grabación no figura en la fuente; se usa el año de edición."
+    }
+  ],
+  "regiones": [
+    "cuba"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Criteria Studios y Sandoval Studios, Miami; New River Studios, Fort Lauderdale",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1FShAA4Dn7jdExYauMrBu2",
+    "tituloEnSpotify": "Hot House",
+    "via": "api-spotify"
+  },
+  "id": "hot-house",
+  "titulo": "Hot House",
+  "credito": "Arturo Sandoval",
+  "lideres": [
+    "sandoval"
+  ],
+  "grabacion": {
+    "desde": 1998,
+    "hasta": 1998,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1998,
+    "detalle": "19 de mayo de 1998"
+  },
+  "sello": "N2K",
+  "musicos": [
+    {
+      "musico": "sandoval",
+      "nombre": "Arturo Sandoval",
+      "instrumento": "trompeta, fliscorno, arreglos, sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "John Stephens",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Tim Devine",
+      "instrumento": "sintetizadores"
+    },
+    {
+      "musico": null,
+      "nombre": "René Toledo",
+      "instrumento": "guitarra acústica, guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Oskar Cartaya",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Dennis Marks",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Jones III",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Edwin Bonilla",
+      "instrumento": "bongó, cencerro, güiro, timbales"
+    },
+    {
+      "musico": null,
+      "nombre": "Manuel Castrillo",
+      "instrumento": "bongó, congas, güiro, timbales"
+    },
+    {
+      "musico": "puente",
+      "nombre": "Tito Puente",
+      "instrumento": "timbales",
+      "nota": "en \"Tito\" y \"Brassmen's Holiday\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ed Calle",
+      "instrumento": "saxo alto, saxo barítono, saxo tenor, arreglos"
+    },
+    {
+      "musico": "brecker",
+      "nombre": "Michael Brecker",
+      "instrumento": "saxo tenor",
+      "nota": "en \"Funky Cha-Cha\", \"Hot House\" y \"Sandunga\""
+    },
+    {
+      "musico": null,
+      "nombre": "Charles McNeill",
+      "instrumento": "saxo tenor, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Barati",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Dana Teboe",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Jason Carder",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Eddy",
+      "instrumento": "arreglos",
+      "nota": "en \"Funky Cha-Cha\", \"Rhythm of Our World\", \"Only You\" y \"New Images\""
+    },
+    {
+      "musico": null,
+      "nombre": "Patti Austin",
+      "instrumento": "voz",
+      "nota": "en \"Only You\""
+    },
+    {
+      "musico": null,
+      "nombre": "Rey Ruiz",
+      "instrumento": "voz",
+      "nota": "en \"Tito\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "latino"
+  ],
+  "comentario": [
+    "Una big band latina a todo motor, con un trompetista que parece no tener techo. Sandoval invita a dos pesos pesados: Tito Puente en los timbales y Michael Brecker, que deja solos encendidos. Es brillante, bailable y sin modestia, y ganó el Grammy al mejor disco de jazz latino."
+  ],
+  "ids": {
+    "musicbrainz": "8d9834de-11db-3a66-a6e1-50b69a7592e6",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Hot_House_(Arturo_Sandoval_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Hot House (Arturo Sandoval album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Funky Cha-Cha",
+      "duracion": 353
+    },
+    {
+      "titulo": "Rhythm of Our World",
+      "duracion": 313
+    },
+    {
+      "titulo": "Hot House",
+      "duracion": 303
+    },
+    {
+      "titulo": "Only You (No Se Tu)",
+      "duracion": 207
+    },
+    {
+      "titulo": "Sandunga",
+      "duracion": 301
+    },
+    {
+      "titulo": "Tito",
+      "duracion": 335
+    },
+    {
+      "titulo": "Closely Dancing",
+      "duracion": 280
+    },
+    {
+      "titulo": "Mam-Bop",
+      "duracion": 297
+    },
+    {
+      "titulo": "New Images",
+      "duracion": 312
+    },
+    {
+      "titulo": "Cuban American Medley",
+      "duracion": 332
+    },
+    {
+      "titulo": "Brassmen's Holiday",
+      "duracion": 211
+    }
+  ],
+  "temasFuente": "Spotify"
+}

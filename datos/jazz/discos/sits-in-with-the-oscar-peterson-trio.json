@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1wOXBNVlNBZKqr9SPZ8VDu",
+    "tituloEnSpotify": "Sonny Stitt Sits In With The Oscar Peterson Trio",
+    "via": "api-spotify"
+  },
+  "id": "sits-in-with-the-oscar-peterson-trio",
+  "titulo": "Sonny Stitt Sits In with the Oscar Peterson Trio",
+  "credito": "Sonny Stitt",
+  "lideres": [
+    "sonny-stitt"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1959,
+    "detalle": "18 de mayo de 1959"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "sonny-stitt",
+      "nombre": "Sonny Stitt",
+      "instrumento": "saxo alto, saxo tenor"
+    },
+    {
+      "musico": "peterson",
+      "nombre": "Oscar Peterson",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Brown",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ed Thigpen",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Un encuentro sin vueltas entre un saxofonista infalible y el trío mejor aceitado de la época. Stitt toca el alto en la primera parte y el tenor en la última, y en los dos suena suelto y con mucho swing. No inventa nada, pero pocas veces tocar bebop pareció tan fácil y tan divertido."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sonny_Stitt_Sits_in_with_the_Oscar_Peterson_Trio"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sonny Stitt Sits in with the Oscar Peterson Trio\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "I Can't Give You Anything But Love",
+      "duracion": 245
+    },
+    {
+      "titulo": "Au Privave",
+      "duracion": 240
+    },
+    {
+      "titulo": "The Gypsy",
+      "duracion": 206
+    },
+    {
+      "titulo": "I'll Remember April",
+      "duracion": 281
+    },
+    {
+      "titulo": "Scrapple From The Apple",
+      "duracion": 261
+    },
+    {
+      "titulo": "Moten Swing",
+      "duracion": 429
+    },
+    {
+      "titulo": "Blues For Pres, Sweets, Ben & All The Other Funky Ones",
+      "duracion": 365
+    },
+    {
+      "titulo": "Easy Does It",
+      "duracion": 322
+    }
+  ],
+  "temasFuente": "Spotify"
+}

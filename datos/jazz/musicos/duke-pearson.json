@@ -1,0 +1,56 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "duke-pearson",
+  "nombre": "Duke Pearson",
+  "nacimiento": {
+    "anio": 1932,
+    "lugar": "Atlanta"
+  },
+  "muerte": {
+    "anio": 1980
+  },
+  "instrumentos": [
+    "piano",
+    "composición",
+    "producción"
+  ],
+  "corrientes": [
+    "hard-bop"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/2SZ1e7QHN5jon9tpSpQl44",
+  "resumen": "Pianista, compositor y productor, una pieza clave de Blue Note en los años 60. Tocó con Donald Byrd y arregló para él \"Cristo Redentor\", que compuso y fue un éxito.",
+  "epocas": [
+    {
+      "titulo": "Blue Note",
+      "desde": 1960,
+      "hasta": 1966,
+      "texto": "",
+      "discoClave": {
+        "disco": "sweet-honey-bee",
+        "explicacion": "Siete temas propios, melódicos y finos."
+      },
+      "discos": [
+        "byrd-in-flight",
+        "fuego",
+        "idle-moments"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-duke-pearson"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "sweet-honey-bee",
+    "byrd-in-flight",
+    "fuego",
+    "idle-moments"
+  ]
+}

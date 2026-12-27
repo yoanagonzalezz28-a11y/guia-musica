@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "UAL 4034",
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7eXMKt6jROOtLWP5szeQS5",
+    "tituloEnSpotify": "Booker Little 4 & Max Roach",
+    "via": "api-spotify"
+  },
+  "id": "booker-little-4-and-max-roach",
+  "titulo": "Booker Little 4 & Max Roach",
+  "credito": "Booker Little",
+  "lideres": [
+    "booker-little"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "Octubre de 1958"
+  },
+  "edicion": {
+    "anio": 1959,
+    "detalle": null
+  },
+  "sello": "United Artists",
+  "musicos": [
+    {
+      "musico": "booker-little",
+      "nombre": "Booker Little",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "George Coleman",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "flanagan",
+      "nombre": "Tommy Flanagan",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Art Davis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "roach",
+      "nombre": "Max Roach",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Booker Little tenía veinte años y ya sonaba a sí mismo: claro, preciso y con un fondo de tristeza. Es su primer disco como líder, y lo acompaña su jefe de entonces, Max Roach. \"Rounder's Mood\" y la extraña \"Dungeon Waltz\" anuncian al compositor original que fue en los pocos años que le quedaban."
+  ],
+  "ids": {
+    "musicbrainz": "b49876cf-6f3b-31dc-8a39-aba2d1575c06",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Booker_Little_4_and_Max_Roach"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Booker Little 4 and Max Roach\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 4216e953-5944-45d7-9a69-5019e1ae97f3 (1959)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Milestones",
+      "duracion": 334
+    },
+    {
+      "titulo": "Sweet And Lovely",
+      "duracion": 253
+    },
+    {
+      "titulo": "Rounder's Mood",
+      "duracion": 320
+    },
+    {
+      "titulo": "Dungeon Waltz",
+      "duracion": 268
+    },
+    {
+      "titulo": "Jewel's Tempo",
+      "duracion": 395
+    },
+    {
+      "titulo": "Moonlight Becomes You",
+      "duracion": 341
+    }
+  ],
+  "temasFuente": "Spotify"
+}
