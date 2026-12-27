@@ -1,0 +1,52 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "joao-donato",
+  "nombre": "João Donato",
+  "nacimiento": {
+    "anio": 1934,
+    "lugar": "Rio Branco, Acre"
+  },
+  "muerte": {
+    "anio": 2023
+  },
+  "instrumentos": [
+    "piano",
+    "voz",
+    "composición"
+  ],
+  "corrientes": [
+    "brasil"
+  ],
+  "regiones": [
+    "brasil"
+  ],
+  "spotify": "https://open.spotify.com/artist/17wDxPR2GcU3r1dpCoCiUi",
+  "resumen": "Pianista y compositor cercano a la bossa nova, con una marca propia: el gusto por la música cubana, que de chico escuchaba en la radio. Autor de \"Amazonas\", \"Lugar Comum\" y \"Até Quem Sabe\".",
+  "epocas": [
+    {
+      "titulo": "Del funk a la canción",
+      "desde": 1970,
+      "hasta": 1973,
+      "texto": "",
+      "discoClave": {
+        "disco": "quem-e-quem",
+        "explicacion": "El disco en que empieza a cantar sus melodías."
+      },
+      "discos": [
+        "a-bad-donato"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-joão-donato"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "quem-e-quem",
+    "a-bad-donato"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1972; acá se usa 1971."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3luFuzmpqNIeQQM485wkI8",
+    "tituloEnSpotify": "Black Unity",
+    "via": "api-spotify"
+  },
+  "id": "black-unity",
+  "titulo": "Black Unity",
+  "credito": "Pharoah Sanders",
+  "lideres": [
+    "sanders"
+  ],
+  "grabacion": {
+    "desde": 1971,
+    "hasta": 1971,
+    "detalle": "24 de noviembre de 1971"
+  },
+  "edicion": {
+    "anio": 1971,
+    "detalle": "Diciembre de 1971"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "sanders",
+      "nombre": "Pharoah Sanders",
+      "instrumento": "saxo tenor, saxo soprano, balafón"
+    },
+    {
+      "musico": null,
+      "nombre": "Hannibal Marvin Peterson",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Carlos Garnett",
+      "instrumento": "saxo tenor, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Bonner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Cecil McBee",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "sclarke",
+      "nombre": "Stanley Clarke",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Norman Connors",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Hart",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Lawrence Killian",
+      "instrumento": "congas, balafón, percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Un solo tema de treinta y siete minutos, montado sobre un ritmo que no se detiene nunca. Dos contrabajos, dos baterías y percusión arman una rueda africana, y arriba los vientos van y vienen, del canto al grito. Pide tiempo y volumen; si entrás, cuesta salir."
+  ],
+  "ids": {
+    "musicbrainz": "f13253d0-122c-3e29-88d8-343fb569272f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Black_Unity"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Black Unity\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 454c0cc5-83de-45e2-bc3f-21de561cbafd (1972)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Black Unity",
+      "duracion": 2242
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,52 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "braxton",
+  "nombre": "Anthony Braxton",
+  "nacimiento": {
+    "anio": 1945,
+    "lugar": "Chicago"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "saxo alto",
+    "clarinete",
+    "composición"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/3UXq4fckDmcPmleixlrl6i",
+  "resumen": "Saxofonista, compositor y teórico, surgido de la AACM de Chicago. Su obra es enorme e inclasificable: solos de saxo, cuartetos, piezas para varias orquestas y títulos que parecen fórmulas.",
+  "epocas": [
+    {
+      "titulo": "De Chicago a Arista",
+      "desde": 1969,
+      "hasta": 1976,
+      "texto": "",
+      "discoClave": {
+        "disco": "new-york-fall-1974",
+        "explicacion": "La mejor entrada a su mundo: cuarteto, sintetizador y saxos."
+      },
+      "discos": [
+        "for-alto",
+        "conference-of-the-birds"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-anthony-braxton"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "new-york-fall-1974",
+    "for-alto",
+    "conference-of-the-birds"
+  ]
+}

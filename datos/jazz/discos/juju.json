@@ -1,0 +1,123 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1964; acá se usa 1965."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 4182",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/46VoobaZCtFPReElOHFEqq",
+    "tituloEnSpotify": "JuJu",
+    "via": "api-spotify"
+  },
+  "id": "juju",
+  "titulo": "JuJu",
+  "credito": "Wayne Shorter",
+  "lideres": [
+    "shorter"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "3 de agosto de 1964"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": "Julio de 1965"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Shorter en cuarteto con tres músicos de Coltrane, y la comparación era inevitable. Pero donde Coltrane acumula, él recorta: frases cortas, con filo, que dejan preguntas en el aire. \"JuJu\" tiene algo de ritual, y \"House of Jade\" es una de sus baladas más lindas."
+  ],
+  "ids": {
+    "musicbrainz": "ec870873-6a4c-3b0a-81f3-cae8ebf365eb",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "JuJu_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"JuJu (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 6212044d-287e-4740-a50a-7f589856a818 (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Juju",
+      "duracion": 516
+    },
+    {
+      "titulo": "Deluge",
+      "duracion": 414
+    },
+    {
+      "titulo": "House Of Jade",
+      "duracion": 414
+    },
+    {
+      "titulo": "Mahjong",
+      "duracion": 464
+    },
+    {
+      "titulo": "Yes Or No",
+      "duracion": 399
+    },
+    {
+      "titulo": "Twelve More Bars To Go",
+      "duracion": 331
+    },
+    {
+      "titulo": "Juju - Alternate Take",
+      "duracion": 471
+    },
+    {
+      "titulo": "House Of Jade - Alternate Take",
+      "duracion": 399
+    }
+  ],
+  "temasFuente": "Spotify"
+}

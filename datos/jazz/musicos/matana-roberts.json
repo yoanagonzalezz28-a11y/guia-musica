@@ -1,0 +1,47 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "matana-roberts",
+  "nombre": "Matana Roberts",
+  "nacimiento": {
+    "anio": 1975,
+    "lugar": "Chicago"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "saxo alto",
+    "clarinete",
+    "voz"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/0JsR3SXB4qNYABygCfyozb",
+  "resumen": "Artista de saxo, voz y composición que formó parte de la AACM. Su serie *Coin Coin*, pensada en doce capítulos, cuenta la historia afroamericana con improvisación, canto y relato.",
+  "epocas": [
+    {
+      "titulo": "Coin Coin",
+      "desde": 2010,
+      "hasta": 2011,
+      "texto": "",
+      "discoClave": {
+        "disco": "coin-coin-chapter-one",
+        "explicacion": "El primer capítulo de su gran obra."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-matana-roberts"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "coin-coin-chapter-one"
+  ]
+}

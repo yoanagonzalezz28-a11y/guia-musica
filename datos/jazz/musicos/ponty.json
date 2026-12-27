@@ -1,0 +1,51 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "ponty",
+  "nombre": "Jean-Luc Ponty",
+  "nacimiento": {
+    "anio": 1942,
+    "lugar": "Avranches, Francia"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "violín",
+    "violín eléctrico"
+  ],
+  "corrientes": [
+    "fusion"
+  ],
+  "regiones": [
+    "europa-occidental"
+  ],
+  "spotify": "https://open.spotify.com/artist/3SInttLnvf5G4Aa95aAYPr",
+  "resumen": "Violinista francés de formación clásica que enchufó el instrumento y lo volvió protagonista de la fusión. Tocó con Frank Zappa y con la Mahavishnu Orchestra antes de armar su propia banda.",
+  "epocas": [
+    {
+      "titulo": "La fusión con violín",
+      "desde": 1969,
+      "hasta": 1977,
+      "texto": "",
+      "discoClave": {
+        "disco": "enigmatic-ocean",
+        "explicacion": "Suites y duelos con la guitarra de Allan Holdsworth."
+      },
+      "discos": [
+        "hot-rats",
+        "my-spanish-heart"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-jean-luc-ponty"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "enigmatic-ocean",
+    "hot-rats",
+    "my-spanish-heart"
+  ]
+}

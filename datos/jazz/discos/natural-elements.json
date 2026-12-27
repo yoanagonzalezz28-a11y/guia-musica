@@ -1,0 +1,118 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "india"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Ginebra",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/05RPG1hN35ucYL4BqEBZdn",
+    "tituloEnSpotify": "Natural Elements (with John McLaughlin)",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "natural-elements",
+  "titulo": "Natural Elements",
+  "credito": "Shakti",
+  "lideres": [
+    "mclaughlin"
+  ],
+  "grabacion": {
+    "desde": 1977,
+    "hasta": 1977,
+    "detalle": "Julio de 1977"
+  },
+  "edicion": {
+    "anio": 1977,
+    "detalle": null
+  },
+  "sello": "CBS",
+  "musicos": [
+    {
+      "musico": "mclaughlin",
+      "nombre": "John McLaughlin",
+      "instrumento": "guitarra acústica, voz"
+    },
+    {
+      "musico": "shankar",
+      "nombre": "L. Shankar",
+      "instrumento": "violín, viola, voz"
+    },
+    {
+      "musico": "zakir",
+      "nombre": "Zakir Hussain",
+      "instrumento": "tabla, percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Vikku Vinayakram",
+      "instrumento": "ghatam, kanjira, percusión, voz"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "Guitarra acústica y violín que corren a la par, sobre una percusión india que parece tener más de cuatro manos. Es el tercer disco de Shakti y el más accesible: los temas son cortos, melódicos y muchas veces festivos. Si el primero te pareció demasiado intenso, empezá por este."
+  ],
+  "ids": {
+    "musicbrainz": "734fd895-c900-3ff7-93bf-c9ec2b249452",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Natural_Elements_(Shakti_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Natural Elements (Shakti album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0f40b97d-44e9-45da-bdd0-6591bfd5fd02 (1977)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Mind Ecology",
+      "duracion": 348
+    },
+    {
+      "titulo": "Face To Face",
+      "duracion": 357
+    },
+    {
+      "titulo": "Come On Baby Dance With Me",
+      "duracion": 116
+    },
+    {
+      "titulo": "The Daffodill And The Eagle",
+      "duracion": 420
+    },
+    {
+      "titulo": "Happiness Is Being Together",
+      "duracion": 267
+    },
+    {
+      "titulo": "Bridge Of Sighs",
+      "duracion": 232
+    },
+    {
+      "titulo": "Get Down And Sruti",
+      "duracion": 421
+    },
+    {
+      "titulo": "Peace Of Mind",
+      "duracion": 203
+    }
+  ],
+  "temasFuente": "Spotify"
+}

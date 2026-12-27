@@ -1,0 +1,116 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Sound Studios, Chicago",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2PWrWz8WH6fNokAkT4Ssk0",
+    "tituloEnSpotify": "Roscoe Mitchell Sextet - Sound",
+    "via": "api-spotify"
+  },
+  "id": "sound-roscoe-mitchell",
+  "titulo": "Sound",
+  "credito": "Roscoe Mitchell Sextet",
+  "lideres": [
+    "roscoe-mitchell"
+  ],
+  "grabacion": {
+    "desde": 1966,
+    "hasta": 1966,
+    "detalle": "10 a 26 de agosto de 1966"
+  },
+  "edicion": {
+    "anio": 1966,
+    "detalle": null
+  },
+  "sello": "Delmark",
+  "musicos": [
+    {
+      "musico": "roscoe-mitchell",
+      "nombre": "Roscoe Mitchell",
+      "instrumento": "saxo alto, clarinete, flauta, flauta dulce"
+    },
+    {
+      "musico": null,
+      "nombre": "Lester Bowie",
+      "instrumento": "trompeta, fliscorno, armónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Maurice McIntyre",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Lester Lashley",
+      "instrumento": "trombón, violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Malachi Favors",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alvin Fielder",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Mientras el free de Nueva York gritaba, en Chicago descubrían el silencio. Mitchell y sus compañeros juegan con soplidos, campanitas, una armónica y mucho espacio vacío: lo que importa es el sonido mismo. Es el primer disco de Mitchell, y ya están ahí las ideas y varios músicos del Art Ensemble of Chicago."
+  ],
+  "ids": {
+    "musicbrainz": "4e93c13e-131e-3620-9e90-f35d894aca5f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sound_(Roscoe_Mitchell_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sound (Roscoe Mitchell album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 344db9e5-8dd4-42d4-905f-ab4d33f85727 (1966)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Ornette",
+      "duracion": 326
+    },
+    {
+      "titulo": "The Little Suite",
+      "duracion": 626
+    },
+    {
+      "titulo": "Sound",
+      "duracion": 1326
+    },
+    {
+      "titulo": "Ornette (Alternate)",
+      "duracion": 343
+    },
+    {
+      "titulo": "Sound (Take 1)",
+      "duracion": 1591
+    }
+  ],
+  "temasFuente": "Spotify"
+}

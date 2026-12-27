@@ -1,0 +1,203 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "personal",
+      "texto": "Wikipedia en inglés nombra a Ron Carter en el bajo y Wikipedia en portugués suma a Paulinho Magalhães; la ficha de Session Days da a Chuck Domanico."
+    }
+  ],
+  "regiones": [
+    "brasil",
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "A&M, Los Ángeles",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3uBQsaREs9haZcR4hM2f8b",
+    "tituloEnSpotify": "A Bad Donato",
+    "via": "api-spotify"
+  },
+  "id": "a-bad-donato",
+  "titulo": "A Bad Donato",
+  "credito": "João Donato",
+  "lideres": [
+    "joao-donato"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "1970"
+  },
+  "edicion": {
+    "anio": 1970,
+    "detalle": null
+  },
+  "sello": "Blue Thumb",
+  "musicos": [
+    {
+      "musico": "joao-donato",
+      "nombre": "João Donato",
+      "instrumento": "piano, órgano, arreglos"
+    },
+    {
+      "musico": "deodato",
+      "nombre": "Eumir Deodato",
+      "instrumento": "arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Bud Shank",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Ernie Watts",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jack Nimitz",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Don Menza",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Hood",
+      "instrumento": "saxo"
+    },
+    {
+      "musico": null,
+      "nombre": "Conte Candoli",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Pete Candoli",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Zito",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Cleveland",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Kenny Shroyer",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Oscar Castro-Neves",
+      "instrumento": "guitarra acústica"
+    },
+    {
+      "musico": null,
+      "nombre": "Warren Klein",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Domanico",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Dom Um Romão",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Stevens",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Porcaro",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Emil Richards",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la ficha del disco en Session Days.",
+  "corrientes": [
+    "brasil"
+  ],
+  "comentario": [
+    "Un pianista de bossa nova que descubre el funk y no vuelve a ser el mismo. Son diez temas cortos, casi todos instrumentales, con teclados eléctricos, vientos punzantes y un humor muy suyo. Eumir Deodato lo ayudó con los arreglos. Es raro, bailable y se escucha en menos de media hora."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "sd-a-bad-donato",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Frog",
+      "duracion": 158
+    },
+    {
+      "titulo": "Celestial Showers",
+      "duracion": 157
+    },
+    {
+      "titulo": "Bambu",
+      "duracion": 142
+    },
+    {
+      "titulo": "Lunar Tune",
+      "duracion": 296
+    },
+    {
+      "titulo": "Cade Jodel",
+      "duracion": 127
+    },
+    {
+      "titulo": "Debutante's Ball",
+      "duracion": 181
+    },
+    {
+      "titulo": "Straight Jacket",
+      "duracion": 208
+    },
+    {
+      "titulo": "Mosquito",
+      "duracion": 180
+    },
+    {
+      "titulo": "Almas Irmas",
+      "duracion": 113
+    },
+    {
+      "titulo": "Malandro",
+      "duracion": 152
+    }
+  ],
+  "temasFuente": "Spotify"
+}

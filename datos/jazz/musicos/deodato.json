@@ -1,0 +1,54 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "deodato",
+  "nombre": "Eumir Deodato",
+  "nacimiento": {
+    "anio": 1942,
+    "lugar": "Río de Janeiro"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "piano",
+    "teclados",
+    "arreglos"
+  ],
+  "corrientes": [
+    "brasil"
+  ],
+  "regiones": [
+    "brasil"
+  ],
+  "spotify": "https://open.spotify.com/artist/0hE3uA2w3guHeKvuc7BpRr",
+  "resumen": "Pianista y arreglador que pasó de la bossa nova al funk sinfónico. Su versión de *Así habló Zaratustra* fue un éxito mundial, y arregló cientos de discos, de Frank Sinatra a Björk.",
+  "epocas": [
+    {
+      "titulo": "De Río a CTI",
+      "desde": 1970,
+      "hasta": 1973,
+      "texto": "",
+      "discoClave": {
+        "disco": "prelude-deodato",
+        "explicacion": "La música de *2001* convertida en funk."
+      },
+      "discos": [
+        "a-bad-donato",
+        "stone-flower",
+        "clube-da-esquina"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-eumir-deodato"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "prelude-deodato",
+    "a-bad-donato",
+    "stone-flower",
+    "clube-da-esquina"
+  ]
+}

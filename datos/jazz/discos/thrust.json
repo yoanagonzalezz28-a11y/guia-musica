@@ -1,0 +1,107 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Wally Heider y Different Fur, San Francisco",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/00Uf5PRAinCJ0oiCX1Cv2k",
+    "tituloEnSpotify": "Thrust",
+    "via": "api-spotify"
+  },
+  "id": "thrust",
+  "titulo": "Thrust",
+  "credito": "Herbie Hancock",
+  "lideres": [
+    "hancock"
+  ],
+  "grabacion": {
+    "desde": 1974,
+    "hasta": 1974,
+    "detalle": "Agosto de 1974"
+  },
+  "edicion": {
+    "anio": 1974,
+    "detalle": "6 de septiembre de 1974"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano eléctrico, clavinet, sintetizadores"
+    },
+    {
+      "musico": null,
+      "nombre": "Bennie Maupin",
+      "instrumento": "saxo tenor, saxo soprano, saxello, clarinete bajo, flauta en sol"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Jackson",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Mike Clark",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Summers",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Más enredado que *Head Hunters* y con un baterista nuevo, Mike Clark, que parte el ritmo en pedacitos sin perder nunca el baile. \"Actual Proof\" es una clase de funk a toda velocidad; \"Butterfly\", una balada húmeda y sensual que muchos volvieron a grabar. Para escuchar con buenos graves."
+  ],
+  "ids": {
+    "musicbrainz": "e4bd9276-84c9-3c90-8c90-7797f487fc8d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Thrust_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Thrust (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 1fdf8593-b479-4ff0-b512-c6408f8696f4 (1974)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Palm Grease",
+      "duracion": 638
+    },
+    {
+      "titulo": "Actual Proof",
+      "duracion": 582
+    },
+    {
+      "titulo": "Butterfly",
+      "duracion": 678
+    },
+    {
+      "titulo": "Spank-A-Lee",
+      "duracion": 432
+    }
+  ],
+  "temasFuente": "Spotify"
+}

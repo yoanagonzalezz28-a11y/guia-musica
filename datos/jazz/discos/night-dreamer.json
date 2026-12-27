@@ -1,0 +1,119 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BLP 4173",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2lcz9fPwBhtESyIFVGKvq6",
+    "tituloEnSpotify": "Night Dreamer",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "night-dreamer",
+  "titulo": "Night Dreamer",
+  "credito": "Wayne Shorter",
+  "lideres": [
+    "shorter"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "29 de abril de 1964"
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": "Noviembre de 1964"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "morgan",
+      "nombre": "Lee Morgan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "El primer disco de Shorter para Blue Note ya suena a él: melodías simples por afuera y extrañas por dentro. \"Black Nile\" es puro impulso, y \"Virgo\", una balada que se toma su tiempo. Con Lee Morgan al lado y la base de Coltrane atrás, es una gran puerta de entrada a su música."
+  ],
+  "ids": {
+    "musicbrainz": "34c8ab17-f33a-3628-8503-e80af7ff0133",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Night_Dreamer"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Night Dreamer\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 9f24ffe6-6c21-48eb-9c0b-0bd1cb00878a (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Night Dreamer",
+      "duracion": 435
+    },
+    {
+      "titulo": "Oriental Folk Song",
+      "duracion": 411
+    },
+    {
+      "titulo": "Virgo",
+      "duracion": 427
+    },
+    {
+      "titulo": "Black Nile",
+      "duracion": 388
+    },
+    {
+      "titulo": "Charcoal Blues",
+      "duracion": 414
+    },
+    {
+      "titulo": "Armageddon",
+      "duracion": 383
+    },
+    {
+      "titulo": "Virgo - Alternate Take",
+      "duracion": 423
+    }
+  ],
+  "temasFuente": "Spotify"
+}

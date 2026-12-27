@@ -1,0 +1,108 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Archway, San Luis, Misuri",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5gErsjcIRixZjtcoxK8dnO",
+    "tituloEnSpotify": "Dogon A.D.",
+    "via": "api-spotify"
+  },
+  "id": "dogon-a-d",
+  "titulo": "Dogon A.D.",
+  "credito": "Julius Hemphill",
+  "lideres": [
+    "hemphill"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": "Febrero de 1972"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": null
+  },
+  "sello": "Mbari",
+  "musicos": [
+    {
+      "musico": "hemphill",
+      "nombre": "Julius Hemphill",
+      "instrumento": "saxo alto, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Baikida Carroll",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Abdul Wadud",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Philip Wilson",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Hamiet Bluiett",
+      "instrumento": "saxo barítono",
+      "nota": "solo en \"The Hard Blues\", tema agregado en la reedición"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Un violonchelo que raspa un riff como si fuera una guitarra de blues, y arriba un saxo y una trompeta que se retuercen. Hemphill lo publicó en su propio sello, en una tirada chica, y con el tiempo se volvió un disco de culto. Es vanguardia con los pies en la tierra: tiene groove, polvo y sur."
+  ],
+  "ids": {
+    "musicbrainz": "de13d1c9-d4dd-339f-a092-0dce937e949f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Dogon_A.D."
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Dogon A.D.\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 5c0a8ae7-9b6a-43cc-920c-bc84d9c6cbaa (1972)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Dogon A.D.",
+      "duracion": 886
+    },
+    {
+      "titulo": "Rites",
+      "duracion": 494
+    },
+    {
+      "titulo": "The Painter",
+      "duracion": 893
+    },
+    {
+      "titulo": "The Hard Blues",
+      "duracion": 1205
+    }
+  ],
+  "temasFuente": "Spotify"
+}

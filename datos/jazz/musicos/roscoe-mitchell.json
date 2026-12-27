@@ -1,0 +1,58 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "roscoe-mitchell",
+  "nombre": "Roscoe Mitchell",
+  "nacimiento": {
+    "anio": 1940,
+    "lugar": "Chicago"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "saxo alto",
+    "saxo soprano",
+    "flauta",
+    "percusión"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/6DR6ugRdVaVi7lyqooqJov",
+  "resumen": "Saxofonista y compositor de Chicago, uno de los fundadores del Art Ensemble of Chicago y miembro de la primera hora de la AACM. Le interesan el timbre y el silencio tanto como las notas.",
+  "epocas": [
+    {
+      "titulo": "De Sound al Art Ensemble",
+      "desde": 1966,
+      "hasta": 1982,
+      "texto": "",
+      "discoClave": {
+        "disco": "sound-roscoe-mitchell",
+        "explicacion": "Su debut, donde el sonido importa más que las notas."
+      },
+      "discos": [
+        "people-in-sorrow",
+        "les-stances-a-sophie",
+        "nice-guys",
+        "full-force",
+        "urban-bushmen"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-roscoe-mitchell"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "sound-roscoe-mitchell",
+    "people-in-sorrow",
+    "les-stances-a-sophie",
+    "nice-guys",
+    "full-force"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "zappa",
+  "nombre": "Frank Zappa",
+  "nacimiento": {
+    "anio": 1940,
+    "lugar": "Baltimore"
+  },
+  "muerte": {
+    "anio": 1993
+  },
+  "instrumentos": [
+    "guitarra",
+    "composición"
+  ],
+  "corrientes": [
+    "fusion"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/6ra4GIOgCZQZMOaUECftGN",
+  "resumen": "Compositor, guitarrista y satírico que mezcló rock, música contemporánea, doo-wop y jazz sin pedir permiso. Publicó más de 60 discos y formó bandas de una exigencia legendaria.",
+  "epocas": [
+    {
+      "titulo": "Del rock al jazz",
+      "desde": 1969,
+      "hasta": 1969,
+      "texto": "",
+      "discoClave": {
+        "disco": "hot-rats",
+        "explicacion": "Casi todo instrumental: \"una película para los oídos\"."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-frank-zappa"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "hot-rats"
+  ]
+}

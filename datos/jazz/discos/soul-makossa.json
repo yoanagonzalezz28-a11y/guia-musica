@@ -1,0 +1,148 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1973; acá se usa 1972."
+    }
+  ],
+  "regiones": [
+    "europa-occidental"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4zVSolem7qvt6njlVAOXMz",
+    "tituloEnSpotify": "Soul Makossa",
+    "via": "api-spotify"
+  },
+  "id": "soul-makossa",
+  "titulo": "Soul Makossa",
+  "credito": "Manu Dibango",
+  "lideres": [
+    "manu-dibango"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": "1972"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": null
+  },
+  "sello": "Fiesta",
+  "musicos": [
+    {
+      "musico": "manu-dibango",
+      "nombre": "Manu Dibango",
+      "instrumento": "saxo, teclados, voz, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Jerry Malekani",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Slim Pezin",
+      "instrumento": "guitarra",
+      "nota": "en \"Soul Makossa\""
+    },
+    {
+      "musico": null,
+      "nombre": "Pierre Zogo",
+      "instrumento": "guitarra acústica"
+    },
+    {
+      "musico": null,
+      "nombre": "Manfred Long",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Joby Jobs",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Lucien Dobat",
+      "instrumento": "batería",
+      "nota": "en \"Soul Makossa\""
+    },
+    {
+      "musico": null,
+      "nombre": "Freddy Mars",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Manu Rodanet",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Tony Brenes",
+      "instrumento": "vientos",
+      "nota": "en \"Soul Makossa\""
+    }
+  ],
+  "personalNota": "Personal según MusicBrainz, por la edición de Atlantic de 1973.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "Un saxo ronco, un bajo que manda y un canto que todo el mundo copió después: \"ma-ma-ko, ma-ma-sa\". El tema nació como lado B de un simple dedicado a la selección de fútbol de Camerún y terminó sonando en las discotecas de Nueva York. El resto del disco mezcla makossa, funk y jazz con la misma energía."
+  ],
+  "ids": {
+    "musicbrainz": "155f0e18-4ab7-3c71-a8a0-2e3d32b9fc22",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 1980ea21-61cd-4881-82bb-a1c0e428f432 (1973)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Soul Makossa",
+      "duracion": 272
+    },
+    {
+      "titulo": "Lily",
+      "duracion": 185
+    },
+    {
+      "titulo": "Dangwa (Three Points)",
+      "duracion": 363
+    },
+    {
+      "titulo": "O Boso",
+      "duracion": 324
+    },
+    {
+      "titulo": "New-Bell (Hard Pulsation)",
+      "duracion": 411
+    },
+    {
+      "titulo": "Nights In Zeralda",
+      "duracion": 278
+    },
+    {
+      "titulo": "Hibiscus",
+      "duracion": 377
+    }
+  ],
+  "temasFuente": "Spotify"
+}

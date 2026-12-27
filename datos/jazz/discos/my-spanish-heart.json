@@ -1,0 +1,213 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Kendun Recorders, Burbank",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5V1WcC2ldcMBdFwQg0LltV",
+    "tituloEnSpotify": "My Spanish Heart",
+    "via": "api-spotify"
+  },
+  "id": "my-spanish-heart",
+  "titulo": "My Spanish Heart",
+  "credito": "Chick Corea",
+  "lideres": [
+    "corea"
+  ],
+  "grabacion": {
+    "desde": 1976,
+    "hasta": 1976,
+    "detalle": "Octubre de 1976"
+  },
+  "edicion": {
+    "anio": 1976,
+    "detalle": null
+  },
+  "sello": "Polydor",
+  "musicos": [
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano, piano eléctrico, órgano, sintetizadores, percusión, voz"
+    },
+    {
+      "musico": "sclarke",
+      "nombre": "Stanley Clarke",
+      "instrumento": "contrabajo, bajo eléctrico"
+    },
+    {
+      "musico": "ponty",
+      "nombre": "Jean-Luc Ponty",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Gadd",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Narada Michael Walden",
+      "instrumento": "batería, palmas"
+    },
+    {
+      "musico": null,
+      "nombre": "Don Alias",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Gayle Moran",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Connie Kupka",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Barry Socher",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Carole Mukogawa",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "David Speltz",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Stuart Blumberg",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "John Rosenburg",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "John Thomas",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Ron Moss",
+      "instrumento": "trombón"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Corea se imagina una España propia, con palmas, sintetizadores, cuerdas y un piano que baila. \"Armando's Rhumba\", con el violín de Jean-Luc Ponty, es una de sus melodías más contagiosas, y la suite \"Spanish Fantasy\" cierra a lo grande. Es un disco doble y desparejo, pero lleno de alegría."
+  ],
+  "ids": {
+    "musicbrainz": "9d0ba007-2eaf-3764-894c-a74e77b49846",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "My_Spanish_Heart"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"My Spanish Heart\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 26a469ea-4d66-4b4f-b900-3ad177350bd8 (1976)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Love Castle",
+      "duracion": 286
+    },
+    {
+      "titulo": "The Gardens",
+      "duracion": 192
+    },
+    {
+      "titulo": "Day Danse",
+      "duracion": 267
+    },
+    {
+      "titulo": "My Spanish Heart",
+      "duracion": 98
+    },
+    {
+      "titulo": "Night Streets",
+      "duracion": 368
+    },
+    {
+      "titulo": "The Hilltop",
+      "duracion": 377
+    },
+    {
+      "titulo": "The Sky",
+      "duracion": 298
+    },
+    {
+      "titulo": "Wind Danse",
+      "duracion": 301
+    },
+    {
+      "titulo": "Armando's Rhumba",
+      "duracion": 319
+    },
+    {
+      "titulo": "Prelude To El Bozo",
+      "duracion": 94
+    },
+    {
+      "titulo": "El Bozo - Pt. 1",
+      "duracion": 172
+    },
+    {
+      "titulo": "El Bozo - Pt. 2",
+      "duracion": 124
+    },
+    {
+      "titulo": "El Bozo - Pt. 3",
+      "duracion": 304
+    },
+    {
+      "titulo": "Spanish Fantasy - Pt. 1",
+      "duracion": 366
+    },
+    {
+      "titulo": "Spanish Fantasy - Pt. 2",
+      "duracion": 315
+    },
+    {
+      "titulo": "Spanish Fantasy - Pt. 3",
+      "duracion": 186
+    },
+    {
+      "titulo": "Spanish Fantasy - Pt. 4",
+      "duracion": 316
+    },
+    {
+      "titulo": "The Clouds",
+      "duracion": 273
+    }
+  ],
+  "temasFuente": "Spotify"
+}

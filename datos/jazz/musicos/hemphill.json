@@ -1,0 +1,52 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "hemphill",
+  "nombre": "Julius Hemphill",
+  "nacimiento": {
+    "anio": 1938,
+    "lugar": "Fort Worth, Texas"
+  },
+  "muerte": {
+    "anio": 1995
+  },
+  "instrumentos": [
+    "saxo alto",
+    "flauta",
+    "composición"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/4BYUn8PnodGSTYhHDRNoz6",
+  "resumen": "Saxofonista y compositor texano que creció entre el blues y la vanguardia. Fue parte del Black Artists' Group de San Luis y fundó el World Saxophone Quartet.",
+  "epocas": [
+    {
+      "titulo": "San Luis y Nueva York",
+      "desde": 1972,
+      "hasta": 1975,
+      "texto": "",
+      "discoClave": {
+        "disco": "dogon-a-d",
+        "explicacion": "Violonchelo, blues y vanguardia en su propio sello."
+      },
+      "discos": [
+        "new-york-fall-1974"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-julius-hemphill"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "dogon-a-d",
+    "new-york-fall-1974"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "brasil"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6GEO5pSp3ojwIm9vZqTtRd",
+    "tituloEnSpotify": "Quem É Quem",
+    "via": "api-spotify"
+  },
+  "id": "quem-e-quem",
+  "titulo": "Quem é Quem",
+  "credito": "João Donato",
+  "lideres": [
+    "joao-donato"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": "1973"
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": null
+  },
+  "sello": "Odeon",
+  "musicos": [
+    {
+      "musico": "joao-donato",
+      "nombre": "João Donato",
+      "instrumento": "voz, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Hélio Delmiro",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Lula Nascimento",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "nana",
+      "nombre": "Naná Vasconcelos",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según Jazz Music Archives. No figuran el bajo ni los arreglos.",
+  "corrientes": [
+    "brasil"
+  ],
+  "comentario": [
+    "Donato se anima a cantar, con una voz chiquita y encantadora, y sus melodías se vuelven canciones. Hay piano eléctrico, ritmos que se mecen y una alegría tranquila que esconde armonías nada simples. \"A Rã\", \"Até Quem Sabe\" y \"Cadê Jodel?\" quedaron entre lo más querido de su obra."
+  ],
+  "ids": {
+    "musicbrainz": "90b5b16e-ed23-303d-96e6-5885084292fc",
+    "discogsMaster": null,
+    "wikidata": null
+  },
+  "respaldo": [
+    {
+      "fuente": "jma-quem-e-quem",
+      "acceso": "extracto",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Chorou, Chorou",
+      "duracion": 161
+    },
+    {
+      "titulo": "Terremoto",
+      "duracion": 148
+    },
+    {
+      "titulo": "Amazonas",
+      "duracion": 130
+    },
+    {
+      "titulo": "Fim De Sonho",
+      "duracion": 219
+    },
+    {
+      "titulo": "A Rã",
+      "duracion": 152
+    },
+    {
+      "titulo": "Ahiê",
+      "duracion": 172
+    },
+    {
+      "titulo": "Cala Boca Menino",
+      "duracion": 143
+    },
+    {
+      "titulo": "Nanã Das Águas",
+      "duracion": 140
+    },
+    {
+      "titulo": "Me Deixa",
+      "duracion": 139
+    },
+    {
+      "titulo": "Até Quem Sabe",
+      "duracion": 131
+    },
+    {
+      "titulo": "Mentiras",
+      "duracion": 256
+    },
+    {
+      "titulo": "Cadê Jodel?",
+      "duracion": 121
+    }
+  ],
+  "temasFuente": "Spotify"
+}

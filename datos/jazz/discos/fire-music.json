@@ -1,0 +1,132 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "A-86",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1vz97Cr9Jw5A4tJnA7dLNk",
+    "tituloEnSpotify": "Fire Music",
+    "via": "api-spotify"
+  },
+  "id": "fire-music",
+  "titulo": "Fire Music",
+  "credito": "Archie Shepp",
+  "lideres": [
+    "archie-shepp"
+  ],
+  "grabacion": {
+    "desde": 1965,
+    "hasta": 1965,
+    "detalle": "16 de febrero y 9 de marzo de 1965"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": "Septiembre de 1965"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "archie-shepp",
+      "nombre": "Archie Shepp",
+      "instrumento": "saxo tenor, recitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Ted Curson",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Joseph Orange",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Marion Brown",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Johnson",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Chambers",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "David Izenzon",
+      "instrumento": "contrabajo",
+      "nota": "solo en \"Malcolm, Malcolm, Semper Malcolm\""
+    },
+    {
+      "musico": null,
+      "nombre": "J.C. Moses",
+      "instrumento": "batería",
+      "nota": "solo en \"Malcolm, Malcolm, Semper Malcolm\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Free jazz con memoria: vientos arreglados a la Ellington, blues, rabia y un poema de despedida a Malcolm X, asesinado días antes de grabarlo. Shepp hasta se mete con \"The Girl from Ipanema\" y la da vuelta como un guante. Es un disco político y apasionado, y mucho más accesible de lo que promete el título."
+  ],
+  "ids": {
+    "musicbrainz": "31674ca5-3f86-36f5-a5e0-73c1ba037cda",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Fire_Music_(Archie_Shepp_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Fire Music (Archie Shepp album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0c801d46-afea-3610-b466-a9e5b813b275 (1965)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Hambone",
+      "duracion": 750
+    },
+    {
+      "titulo": "Los Olvidados",
+      "duracion": 534
+    },
+    {
+      "titulo": "Malcolm, Malcolm - Semper Malcolm",
+      "duracion": 288
+    },
+    {
+      "titulo": "Prelude To A Kiss",
+      "duracion": 289
+    },
+    {
+      "titulo": "The Girl From Ipanema",
+      "duracion": 514
+    },
+    {
+      "titulo": "Hambone",
+      "duracion": 712
+    }
+  ],
+  "temasFuente": "Spotify"
+}

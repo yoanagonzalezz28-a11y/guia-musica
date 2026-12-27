@@ -1,0 +1,127 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Village Vanguard y Village Theatre, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/48cwGSrcgHlUSezWHxrTW7",
+    "tituloEnSpotify": "In Greenwich Village",
+    "via": "api-spotify"
+  },
+  "id": "in-greenwich-village",
+  "titulo": "Albert Ayler in Greenwich Village",
+  "credito": "Albert Ayler",
+  "lideres": [
+    "ayler"
+  ],
+  "grabacion": {
+    "desde": 1966,
+    "hasta": 1967,
+    "detalle": "18 de diciembre de 1966 y 26 de febrero de 1967"
+  },
+  "edicion": {
+    "anio": 1967,
+    "detalle": "Octubre de 1967"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "ayler",
+      "nombre": "Albert Ayler",
+      "instrumento": "saxo tenor, saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Donald Ayler",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Michel Samson",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Joel Freedman",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Call Cobbs",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Folwell",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Alan Silva",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Grimes",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Beaver Harris",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia. Son dos conciertos con grupos distintos.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Marchas, himnos y cantos de iglesia que se deshacen en un grito colectivo y vuelven a armarse. Las cuerdas le dan a la banda de Ayler un sonido de otro mundo, entre lo celestial y lo salvaje. Incluye \"For John Coltrane\", y es su disco en vivo más querido: la mejor forma de entender que su ruido era una manera de rezar."
+  ],
+  "ids": {
+    "musicbrainz": "4cb33795-2768-376b-a464-8d00558174aa",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Albert_Ayler_in_Greenwich_Village"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Albert Ayler in Greenwich Village\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 5eb44b0f-f691-4f5f-83fb-69f8a2c77ab1 (1967)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "For John Coltrane",
+      "duracion": 818
+    },
+    {
+      "titulo": "Change Has Come",
+      "duracion": 384
+    },
+    {
+      "titulo": "Truth Is Marching In",
+      "duracion": 763
+    },
+    {
+      "titulo": "Our Prayer",
+      "duracion": 284
+    }
+  ],
+  "temasFuente": "Spotify"
+}

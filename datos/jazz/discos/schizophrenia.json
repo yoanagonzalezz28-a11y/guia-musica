@@ -1,0 +1,120 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84297",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4Ngkptf4tipkoTOIjoF2kW",
+    "tituloEnSpotify": "Schizophrenia",
+    "via": "api-spotify"
+  },
+  "id": "schizophrenia",
+  "titulo": "Schizophrenia",
+  "credito": "Wayne Shorter",
+  "lideres": [
+    "shorter"
+  ],
+  "grabacion": {
+    "desde": 1967,
+    "hasta": 1967,
+    "detalle": "10 de marzo de 1967"
+  },
+  "edicion": {
+    "anio": 1969,
+    "detalle": "Mayo de 1969"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "curtis-fuller",
+      "nombre": "Curtis Fuller",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "James Spaulding",
+      "instrumento": "saxo alto, flauta"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Chambers",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Un sexteto que pasa del groove amable de \"Tom Thumb\" a momentos bastante más libres, casi sin avisar. Trombón, saxo y flauta le dan un color amplio, y \"Miyako\" es una balada para volver a poner. Se grabó en 1967 y salió dos años más tarde, cuando Shorter ya estaba en otra cosa."
+  ],
+  "ids": {
+    "musicbrainz": "e50ca050-a814-37d3-926f-d8c3d268ded1",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Schizophrenia_(Wayne_Shorter_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Schizophrenia (Wayne Shorter album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 56f468f8-ee8c-4c55-ab88-badc30a39e1f (1969)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Tom Thumb",
+      "duracion": 377
+    },
+    {
+      "titulo": "Go",
+      "duracion": 343
+    },
+    {
+      "titulo": "Schizophrenia",
+      "duracion": 410
+    },
+    {
+      "titulo": "Kryptonite",
+      "duracion": 390
+    },
+    {
+      "titulo": "Miyako",
+      "duracion": 301
+    },
+    {
+      "titulo": "Playground",
+      "duracion": 380
+    }
+  ],
+  "temasFuente": "Spotify"
+}

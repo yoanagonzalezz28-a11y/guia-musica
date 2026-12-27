@@ -1,0 +1,107 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "europa-occidental"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "fuera",
+    "motivo": "No está en Spotify. Se escucha y se compra en Bandcamp.",
+    "alternativas": [
+      {
+        "texto": "Escuchar en Bandcamp",
+        "url": "https://destination-out.bandcamp.com/album/machine-gun"
+      }
+    ]
+  },
+  "id": "machine-gun",
+  "titulo": "Machine Gun",
+  "credito": "The Peter Brötzmann Octet",
+  "lideres": [
+    "brotzmann"
+  ],
+  "grabacion": {
+    "desde": 1968,
+    "hasta": 1968,
+    "detalle": "Mayo de 1968"
+  },
+  "edicion": {
+    "anio": 1968,
+    "detalle": null
+  },
+  "sello": "BRÖ",
+  "musicos": [
+    {
+      "musico": "brotzmann",
+      "nombre": "Peter Brötzmann",
+      "instrumento": "saxo tenor, saxo barítono"
+    },
+    {
+      "musico": null,
+      "nombre": "Willem Breuker",
+      "instrumento": "saxo tenor, clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Evan Parker",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Fred Van Hove",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Peter Kowald",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Buschi Niebergall",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sven-Åke Johansson",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Han Bennink",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "El título no exagera: tres saxos que disparan a la vez, dos contrabajos, dos baterías y un piano aporreado. Se grabó en Europa, en mayo del 68. Brötzmann lo editó él mismo, y se convirtió en la piedra fundamental del free jazz europeo. No es para cualquier momento, pero nadie lo olvida."
+  ],
+  "ids": {
+    "musicbrainz": "be1d0c36-59b0-3dc7-8bcf-4e5f4009ec85",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Machine_Gun_(Peter_Brötzmann_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Machine Gun (Peter Brötzmann album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición e825c038-bbf9-47d8-9c3b-a6ed47ed6185 (1968)."
+    }
+  ]
+}

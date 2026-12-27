@@ -1,0 +1,49 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "manu-dibango",
+  "nombre": "Manu Dibango",
+  "nacimiento": {
+    "anio": 1933,
+    "lugar": "Duala, Camerún"
+  },
+  "muerte": {
+    "anio": 2020
+  },
+  "instrumentos": [
+    "saxo",
+    "vibráfono",
+    "voz"
+  ],
+  "corrientes": [
+    "mundo"
+  ],
+  "regiones": [
+    "europa-occidental"
+  ],
+  "spotify": "https://open.spotify.com/artist/30UIjoCGuL3Fa5BOc3ayNW",
+  "resumen": "Saxofonista camerunés, radicado en Francia, que mezcló la makossa de su país con jazz y funk. \"Soul Makossa\" es la canción africana más sampleada de la historia.",
+  "epocas": [
+    {
+      "titulo": "El éxito de Soul Makossa",
+      "desde": 1972,
+      "hasta": 1972,
+      "texto": "",
+      "discoClave": {
+        "disco": "soul-makossa",
+        "explicacion": "El tema que llevó la makossa a las pistas de todo el mundo."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-manu-dibango"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "soul-makossa"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "japon"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Nippon Columbia, Tokio",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7DIXqjTX8IlgSKRR7DrhB9",
+    "tituloEnSpotify": "キャット",
+    "via": "api-spotify"
+  },
+  "id": "cat-hiroshi-suzuki",
+  "titulo": "Cat",
+  "credito": "Hiroshi Suzuki",
+  "lideres": [
+    "hiroshi-suzuki"
+  ],
+  "grabacion": {
+    "desde": 1975,
+    "hasta": 1975,
+    "detalle": "Octubre de 1975"
+  },
+  "edicion": {
+    "anio": 1976,
+    "detalle": "26 de febrero de 1976"
+  },
+  "sello": "Nippon Columbia",
+  "musicos": [
+    {
+      "musico": "hiroshi-suzuki",
+      "nombre": "Hiroshi Suzuki",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Takeru Muraoka",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Hiromasa Suzuki",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Kunimitsu Inaba",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Akira Ishikawa",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Músicos según la ficha de la reedición (Light in the Attic); la fecha y el estudio, según Wikipedia.",
+  "corrientes": [
+    "mundo"
+  ],
+  "comentario": [
+    "Trombón aterciopelado, piano eléctrico y un groove que no tiene ningún apuro. Suzuki volvió de Estados Unidos a Japón para grabarlo, y en su momento pasó casi inadvertido; décadas después \"Romance\" se volvió un éxito inesperado en internet. Es ideal para la noche, y una linda entrada al jazz japonés de los 70."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "lita-cat",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Shrimp Dance",
+      "duracion": 422
+    },
+    {
+      "titulo": "Kuro to Shiro",
+      "duracion": 703
+    },
+    {
+      "titulo": "Walk Tall",
+      "duracion": 614
+    },
+    {
+      "titulo": "Cat",
+      "duracion": 327
+    },
+    {
+      "titulo": "Romance",
+      "duracion": 353
+    }
+  ],
+  "temasFuente": "Spotify"
+}

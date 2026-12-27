@@ -1,0 +1,53 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "archie-shepp",
+  "nombre": "Archie Shepp",
+  "nacimiento": {
+    "anio": 1937,
+    "lugar": "Fort Lauderdale, Florida"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "saxo tenor",
+    "saxo soprano"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/7C2DSqaNkh0w77O5Jz1FKh",
+  "resumen": "Saxofonista, dramaturgo y docente que hizo del free jazz una herramienta política sin soltar nunca el blues. Coltrane lo apadrinó y lo llevó a Impulse!.",
+  "epocas": [
+    {
+      "titulo": "Impulse!",
+      "desde": 1964,
+      "hasta": 1972,
+      "texto": "",
+      "discoClave": {
+        "disco": "fire-music",
+        "explicacion": "Ellington, Malcolm X e Ipanema en un mismo disco."
+      },
+      "discos": [
+        "four-for-trane",
+        "ascension",
+        "attica-blues"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-archie-shepp"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "fire-music",
+    "four-for-trane",
+    "ascension",
+    "attica-blues"
+  ]
+}

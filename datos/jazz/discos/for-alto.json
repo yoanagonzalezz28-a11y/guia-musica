@@ -1,0 +1,99 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5cZjM0N9SoWsieFsJQ1AWH",
+    "tituloEnSpotify": "For Alto",
+    "via": "api-spotify"
+  },
+  "id": "for-alto",
+  "titulo": "For Alto",
+  "credito": "Anthony Braxton",
+  "lideres": [
+    "braxton"
+  ],
+  "grabacion": {
+    "desde": 1969,
+    "hasta": 1969,
+    "detalle": "1969"
+  },
+  "edicion": {
+    "anio": 1971,
+    "detalle": null
+  },
+  "sello": "Delmark",
+  "musicos": [
+    {
+      "musico": "braxton",
+      "nombre": "Anthony Braxton",
+      "instrumento": "saxo alto"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Un hombre solo con un saxo alto, durante más de una hora. Fue el primer disco de jazz hecho enteramente así, sin nadie más ni grabaciones superpuestas, y cada pieza está dedicada a alguien, de John Cage a Cecil Taylor. Va del susurro al alarido; no es fácil, pero abrió una puerta por la que pasaron muchos."
+  ],
+  "ids": {
+    "musicbrainz": "f688cf40-ddeb-3881-b3ee-a7df4939256f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "For_Alto"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"For Alto\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Dedicated to Multi-Instrumentalist Jack Gell",
+      "duracion": 43
+    },
+    {
+      "titulo": "To Composer John Cage",
+      "duracion": 571
+    },
+    {
+      "titulo": "To Artist Murray De Pillars",
+      "duracion": 258
+    },
+    {
+      "titulo": "To Pianist Cecil Taylor",
+      "duracion": 319
+    },
+    {
+      "titulo": "Dedicated to Ann and Peter Allen",
+      "duracion": 774
+    },
+    {
+      "titulo": "Dedicated to Susan Axelrod",
+      "duracion": 624
+    },
+    {
+      "titulo": "To My Friend Kenny Mckenny",
+      "duracion": 606
+    },
+    {
+      "titulo": "Dedicated to Multi-Instrumentalist Leroy Jenkins",
+      "duracion": 1187
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84232",
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4sxvTow8IffB0lisGJWb6Z",
+    "tituloEnSpotify": "Adam's Apple (Rudy Van Gelder Edition)",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "adam-s-apple",
+  "titulo": "Adam's Apple",
+  "credito": "Wayne Shorter",
+  "lideres": [
+    "shorter"
+  ],
+  "grabacion": {
+    "desde": 1966,
+    "hasta": 1966,
+    "detalle": "3 y 24 de febrero de 1966"
+  },
+  "edicion": {
+    "anio": 1967,
+    "detalle": "Octubre de 1967"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Chambers",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Acá está la primera grabación de \"Footprints\", el tema más famoso de Shorter, que después tocó con el quinteto de Miles. El disco arranca con un groove cercano al soul jazz y enseguida se pone más misterioso. En cuarteto, con Herbie Hancock, se escucha clarito cómo piensa cada frase."
+  ],
+  "ids": {
+    "musicbrainz": "6d538c40-c616-32e3-96cf-3d5e3d96c5ad",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Adam's_Apple_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Adam's Apple (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 4edb0647-e195-4101-b496-0f949e14983b (1967)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Adam's Apple",
+      "duracion": 410
+    },
+    {
+      "titulo": "502 Blues (Drinkin' And Drivin')",
+      "duracion": 394
+    },
+    {
+      "titulo": "El Gaucho",
+      "duracion": 390
+    },
+    {
+      "titulo": "Footprints",
+      "duracion": 450
+    },
+    {
+      "titulo": "Teru",
+      "duracion": 373
+    },
+    {
+      "titulo": "Chief Crazy Horse",
+      "duracion": 454
+    },
+    {
+      "titulo": "The Collector",
+      "duracion": 414
+    }
+  ],
+  "temasFuente": "Spotify"
+}

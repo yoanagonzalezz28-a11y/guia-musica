@@ -1,0 +1,143 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Generation Sound, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3ra5BJuCFVkZGt7CVcwa2m",
+    "tituloEnSpotify": "New York, Fall 1974",
+    "via": "api-spotify"
+  },
+  "id": "new-york-fall-1974",
+  "titulo": "New York, Fall 1974",
+  "credito": "Anthony Braxton",
+  "lideres": [
+    "braxton"
+  ],
+  "grabacion": {
+    "desde": 1974,
+    "hasta": 1974,
+    "detalle": "27 de septiembre y 16 de octubre de 1974"
+  },
+  "edicion": {
+    "anio": 1975,
+    "detalle": null
+  },
+  "sello": "Arista",
+  "musicos": [
+    {
+      "musico": "braxton",
+      "nombre": "Anthony Braxton",
+      "instrumento": "saxo alto, saxo sopranino, clarinete, clarinete contrabajo, flauta"
+    },
+    {
+      "musico": "wheeler",
+      "nombre": "Kenny Wheeler",
+      "instrumento": "trompeta, fliscorno",
+      "nota": "en \"6-77AR-36K\", \"MDD-3/63D\", \"RBHM\" y \"KA-47\""
+    },
+    {
+      "musico": "holland",
+      "nombre": "Dave Holland",
+      "instrumento": "contrabajo",
+      "nota": "en \"6-77AR-36K\", \"MDD-3/63D\", \"RBHM\" y \"KA-47\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jerome Cooper",
+      "instrumento": "batería",
+      "nota": "en \"6-77AR-36K\", \"MDD-3/63D\", \"RBHM\" y \"KA-47\""
+    },
+    {
+      "musico": null,
+      "nombre": "Leroy Jenkins",
+      "instrumento": "violín",
+      "nota": "en \"KA-47\""
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Teitelbaum",
+      "instrumento": "sintetizador",
+      "nota": "en \"N-WH-70\""
+    },
+    {
+      "musico": "hemphill",
+      "nombre": "Julius Hemphill",
+      "instrumento": "saxo alto",
+      "nota": "en \"30-EGN\""
+    },
+    {
+      "musico": null,
+      "nombre": "Oliver Lake",
+      "instrumento": "saxo tenor",
+      "nota": "en \"30-EGN\""
+    },
+    {
+      "musico": null,
+      "nombre": "Hamiet Bluiett",
+      "instrumento": "saxo barítono",
+      "nota": "en \"30-EGN\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Braxton en su versión más llevadera, aunque los títulos parezcan fórmulas. Hay temas angulosos con mucho swing en cuarteto, un dúo con sintetizador y una pieza para cuatro saxos solos que anuncia al World Saxophone Quartet. Es la mejor manera de entrar a una obra enorme y a veces intimidante."
+  ],
+  "ids": {
+    "musicbrainz": "b7e04e06-6549-48a7-8f0f-6e0e9500e20f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "New_York,_Fall_1974"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"New York, Fall 1974\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 9c1c3908-d079-4d3f-b96e-cbed93530929 (1975)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "6-77AR-36K (Opus 23B)",
+      "duracion": 532
+    },
+    {
+      "titulo": "MDD-3/63D (Opus 23C)",
+      "duracion": 192
+    },
+    {
+      "titulo": "RBHM (Opus 23D)",
+      "duracion": 425
+    },
+    {
+      "titulo": "N-WH-70 (Opus 38A)",
+      "duracion": 387
+    },
+    {
+      "titulo": "30-EGN (Opus 37)",
+      "duracion": 498
+    },
+    {
+      "titulo": "KA-47 (Opus 23A)",
+      "duracion": 330
+    }
+  ],
+  "temasFuente": "Spotify"
+}

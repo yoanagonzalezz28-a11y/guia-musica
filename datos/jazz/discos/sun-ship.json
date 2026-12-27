@@ -1,0 +1,106 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "RCA Victor, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3AGtMJ4ScmH500cQwIvIlB",
+    "tituloEnSpotify": "Sun Ship",
+    "via": "api-spotify"
+  },
+  "id": "sun-ship",
+  "titulo": "Sun Ship",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1965,
+    "hasta": 1965,
+    "detalle": "26 de agosto de 1965"
+  },
+  "edicion": {
+    "anio": 1971,
+    "detalle": "Abril de 1971"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "El cuarteto clásico en una de sus últimas grabaciones, tirando de la cuerda hasta que casi se corta. El tema que abre es un estallido de frases breves; \"Dearly Beloved\" y \"Attaining\" traen una calma inquieta, de plegaria. Salió cuatro años después de su muerte, y muestra al grupo en el borde exacto del free jazz."
+  ],
+  "ids": {
+    "musicbrainz": "61782c64-3b25-3ecf-a770-84ecd9cfdfa9",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sun_Ship"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sun Ship\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7e74c286-e12e-451d-95da-e80e16a293ea (1971)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Sun Ship",
+      "duracion": 376
+    },
+    {
+      "titulo": "Dearly Beloved",
+      "duracion": 390
+    },
+    {
+      "titulo": "Amen",
+      "duracion": 500
+    },
+    {
+      "titulo": "Attaining",
+      "duracion": 685
+    },
+    {
+      "titulo": "Ascent",
+      "duracion": 604
+    }
+  ],
+  "temasFuente": "Spotify"
+}

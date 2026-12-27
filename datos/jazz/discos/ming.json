@@ -1,0 +1,126 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Right Track, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3IGI82C9RggoiUkby9qeb7",
+    "tituloEnSpotify": "Ming",
+    "via": "api-spotify"
+  },
+  "id": "ming",
+  "titulo": "Ming",
+  "credito": "David Murray Octet",
+  "lideres": [
+    "david-murray"
+  ],
+  "grabacion": {
+    "desde": 1980,
+    "hasta": 1980,
+    "detalle": "25 y 28 de julio de 1980"
+  },
+  "edicion": {
+    "anio": 1980,
+    "detalle": null
+  },
+  "sello": "Black Saint",
+  "musicos": [
+    {
+      "musico": "david-murray",
+      "nombre": "David Murray",
+      "instrumento": "saxo tenor, clarinete bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Threadgill",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Olu Dara",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Lawrence D. “Butch” Morris",
+      "instrumento": "corneta"
+    },
+    {
+      "musico": null,
+      "nombre": "George Lewis",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Anthony Davis",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Wilber Morris",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve McCall",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Ocho músicos que suenan como una banda de Nueva Orleans llegada del futuro: improvisación colectiva, riffs y mucho swing. Murray toma la libertad de los 60 y la ordena con una escritura llena de color, cercana a la de Mingus. Es el primer disco de su octeto y uno de los mejores argumentos a favor del jazz de los 80."
+  ],
+  "ids": {
+    "musicbrainz": "07bd4b0c-d078-35ec-a974-0d2a922c3327",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Ming_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Ming (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición b50e70e0-2243-4963-be06-1556ebbc9187 (1980)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The Fast Life",
+      "duracion": 535
+    },
+    {
+      "titulo": "The Hill",
+      "duracion": 640
+    },
+    {
+      "titulo": "Ming",
+      "duracion": 268
+    },
+    {
+      "titulo": "Jasvan",
+      "duracion": 532
+    },
+    {
+      "titulo": "Dewey's Circle",
+      "duracion": 396
+    }
+  ],
+  "temasFuente": "Spotify"
+}

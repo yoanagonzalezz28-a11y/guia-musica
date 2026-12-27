@@ -1,0 +1,87 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "fuera",
+    "motivo": "No está en Spotify. Se escucha y se compra en Bandcamp.",
+    "alternativas": [
+      {
+        "texto": "Escuchar en Bandcamp",
+        "url": "https://modreloaded.bandcamp.com/album/ask-the-ages"
+      }
+    ]
+  },
+  "id": "ask-the-ages",
+  "titulo": "Ask the Ages",
+  "credito": "Sonny Sharrock",
+  "lideres": [
+    "sharrock"
+  ],
+  "grabacion": {
+    "desde": 1991,
+    "hasta": 1991,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1991,
+    "detalle": null
+  },
+  "sello": "Axiom",
+  "musicos": [
+    {
+      "musico": "sharrock",
+      "nombre": "Sonny Sharrock",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": "sanders",
+      "nombre": "Pharoah Sanders",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Charnett Moffett",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Una guitarra eléctrica que canta como un saxo y ruge como un amplificador a punto de romperse. Sharrock se da el gusto de tocar con Pharoah Sanders y Elvin Jones, y el espíritu de Coltrane ronda por todas partes. \"Who Does She Hope to Be?\" es una melodía inolvidable. Fue su último disco, y para muchos el mejor."
+  ],
+  "ids": {
+    "musicbrainz": "16b77104-a9a4-3f7c-8949-a6b60878f94f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Ask_the_Ages"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Ask the Ages\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición a65e6bce-e59a-466b-881e-a141018e738a (1991)."
+    }
+  ]
+}

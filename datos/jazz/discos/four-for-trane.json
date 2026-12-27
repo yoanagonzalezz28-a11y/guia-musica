@@ -1,0 +1,121 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1964; acá se usa 1965."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2bZJE5GJyEH2l60yMvbC4n",
+    "tituloEnSpotify": "Four For Trane",
+    "via": "api-spotify"
+  },
+  "id": "four-for-trane",
+  "titulo": "Four for Trane",
+  "credito": "Archie Shepp",
+  "lideres": [
+    "archie-shepp"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "10 de agosto de 1964"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": "Enero de 1965"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "archie-shepp",
+      "nombre": "Archie Shepp",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Alan Shorter",
+      "instrumento": "fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "John Tchicai",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Roswell Rudd",
+      "instrumento": "trombón, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Workman",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Charles Moffett",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Cuatro temas de Coltrane, entre ellos \"Naima\", desarmados y vueltos a armar con cariño y picardía. Shepp y el trombonista Roswell Rudd reparten las melodías entre los vientos, y todo suena suelto, casi como una banda callejera. Coltrane lo coprodujo, y fue la entrada de Shepp a Impulse!."
+  ],
+  "ids": {
+    "musicbrainz": "33e408de-fcc3-3ab6-a49f-5a9868d9e5fb",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Four_for_Trane"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Four for Trane\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 86012709-a46c-3748-9326-334ccecc2ee6 (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Syeeda's Song Flute",
+      "duracion": 510
+    },
+    {
+      "titulo": "Mr. Syms",
+      "duracion": 462
+    },
+    {
+      "titulo": "Cousin Mary",
+      "duracion": 434
+    },
+    {
+      "titulo": "Naima",
+      "duracion": 429
+    },
+    {
+      "titulo": "Rufus",
+      "duracion": 384
+    }
+  ],
+  "temasFuente": "Spotify"
+}

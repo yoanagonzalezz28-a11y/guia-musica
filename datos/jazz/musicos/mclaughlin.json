@@ -23,6 +23,17 @@
   "resumen": "Guitarrista inglés, pionero de la fusión. Combinó jazz y rock con músicas clásicas y de la India, también con el grupo Shakti.[^wp-mclaughlin]",
   "epocas": [
     {
+      "titulo": "Londres",
+      "desde": 1969,
+      "hasta": 1969,
+      "texto": "",
+      "discoClave": {
+        "disco": "extrapolation",
+        "explicacion": "Su debut, con la vanguardia británica, antes de viajar a Estados Unidos."
+      },
+      "discos": []
+    },
+    {
       "titulo": "Mahavishnu",
       "desde": 1971,
       "hasta": 1973,
@@ -47,7 +58,9 @@
         "disco": "shakti",
         "explicacion": "El primer disco del grupo, grabado en vivo: guitarra acústica, tablas y violín a toda velocidad."
       },
-      "discos": []
+      "discos": [
+        "natural-elements"
+      ]
     }
   ],
   "fuentes": [

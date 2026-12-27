@@ -1,0 +1,49 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "brotzmann",
+  "nombre": "Peter Brötzmann",
+  "nacimiento": {
+    "anio": 1941,
+    "lugar": "Remscheid, Alemania"
+  },
+  "muerte": {
+    "anio": 2023
+  },
+  "instrumentos": [
+    "saxo tenor",
+    "saxo barítono",
+    "clarinete"
+  ],
+  "corrientes": [
+    "free"
+  ],
+  "regiones": [
+    "europa-occidental"
+  ],
+  "spotify": "https://open.spotify.com/artist/5DlFW9TwvDgSJHJuufuiAO",
+  "resumen": "Saxofonista y artista plástico alemán, figura central del free jazz europeo. Tocaba con una potencia física que se volvió leyenda, y diseñó la mayoría de sus tapas.",
+  "epocas": [
+    {
+      "titulo": "El free jazz europeo",
+      "desde": 1967,
+      "hasta": 1968,
+      "texto": "",
+      "discoClave": {
+        "disco": "machine-gun",
+        "explicacion": "La piedra fundamental del free jazz en Europa."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-peter-brötzmann"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "machine-gun"
+  ]
+}

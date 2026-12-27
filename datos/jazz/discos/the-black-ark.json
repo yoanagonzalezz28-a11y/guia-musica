@@ -1,0 +1,117 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "FLP 40105",
+  "lugar": "Bell Sound, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/66O3gYID2IutnCx8mzjeTO",
+    "tituloEnSpotify": "The Black Ark",
+    "via": "api-spotify"
+  },
+  "id": "the-black-ark",
+  "titulo": "The Black Ark",
+  "credito": "Noah Howard",
+  "lideres": [
+    "noah-howard"
+  ],
+  "grabacion": {
+    "desde": 1969,
+    "hasta": 1969,
+    "detalle": "1969"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": null
+  },
+  "sello": "Freedom",
+  "musicos": [
+    {
+      "musico": "noah-howard",
+      "nombre": "Noah Howard",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Arthur Doyle",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Earl Cross",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Leslie Waldron",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Norris Jones",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Muhammad Ali",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Juma Sultan",
+      "instrumento": "congas"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Melodías que se pueden tararear y, un segundo después, una tormenta. Howard escribe temas cantables, con aires latinos y japoneses, y Arthur Doyle los prende fuego con uno de los saxos más feroces que se hayan grabado. Ese contraste lo hace especial: free jazz extremo, pero con canciones adentro."
+  ],
+  "ids": {
+    "musicbrainz": "0ae9d316-d465-39ca-bd1c-751d445eff89",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Black_Ark_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Black Ark (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 13e628ff-6402-377d-ba42-0d4fc98ec8ae (1972)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Domiabra",
+      "duracion": 633
+    },
+    {
+      "titulo": "Ole Negro",
+      "duracion": 529
+    },
+    {
+      "titulo": "Mount Fuji",
+      "duracion": 932
+    },
+    {
+      "titulo": "Queen Anne",
+      "duracion": 344
+    }
+  ],
+  "temasFuente": "Spotify"
+}

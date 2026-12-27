@@ -1,0 +1,143 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Pacific, San Mateo, y Different Fur, San Francisco",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1uPpf0LfR227I6vruxYkxZ",
+    "tituloEnSpotify": "Crossings",
+    "via": "api-spotify"
+  },
+  "id": "crossings",
+  "titulo": "Crossings",
+  "credito": "Herbie Hancock",
+  "lideres": [
+    "hancock"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": "15 a 17 de febrero de 1972"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": "Mayo de 1972"
+  },
+  "sello": "Warner Bros.",
+  "musicos": [
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano, piano eléctrico, Mellotron, percusión"
+    },
+    {
+      "musico": "eddie-henderson",
+      "nombre": "Eddie Henderson",
+      "instrumento": "trompeta, fliscorno, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Bennie Maupin",
+      "instrumento": "saxo soprano, flauta en sol, clarinete bajo, flautín, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Julian Priester",
+      "instrumento": "trombón, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Buster Williams",
+      "instrumento": "contrabajo, bajo eléctrico, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Hart",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Patrick Gleeson",
+      "instrumento": "sintetizador Moog, Mellotron"
+    },
+    {
+      "musico": null,
+      "nombre": "Victor Pantoja",
+      "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Candy Love",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Sandra Stevens",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Della Horne",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Victoria Domagalski",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Scott Beach",
+      "instrumento": "voz"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "\"Sleeping Giant\" dura casi veinticinco minutos y respira como un animal enorme: percusión, calma, estallido, calma otra vez. Es el disco en que el grupo Mwandishi incorpora el sintetizador; Patrick Gleeson venía a instalar el Moog de Hancock y terminó en la banda. Música para viajar sin moverse del sillón."
+  ],
+  "ids": {
+    "musicbrainz": "b7afc7b8-e9be-3287-8f64-62e211f64981",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Crossings_(Herbie_Hancock_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Crossings (Herbie Hancock album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 63a4e562-b9fc-40c0-9a35-5e14904906de (1972)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Sleeping Giant",
+      "duracion": 1478
+    },
+    {
+      "titulo": "Quasar",
+      "duracion": 443
+    },
+    {
+      "titulo": "Water Torture",
+      "duracion": 836
+    }
+  ],
+  "temasFuente": "Spotify"
+}

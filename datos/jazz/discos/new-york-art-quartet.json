@@ -1,0 +1,112 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Bell Sound, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0LXPowWgpSqB90rSi8kVBD",
+    "tituloEnSpotify": "New York Art Quartet",
+    "via": "api-spotify"
+  },
+  "id": "new-york-art-quartet",
+  "titulo": "New York Art Quartet",
+  "credito": "New York Art Quartet",
+  "lideres": [
+    "new-york-art-quartet"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "26 de noviembre de 1964"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": null
+  },
+  "sello": "ESP-Disk",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "John Tchicai",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Roswell Rudd",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Lewis Worrell",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Milford Graves",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Amiri Baraka",
+      "instrumento": "recitado",
+      "nota": "en \"Black Dada Nihilismus\"; figura como LeRoi Jones"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Cuatro músicos que conversan sin jefe: el saxo seco de Tchicai, el trombón burlón de Rudd y una percusión que no marca el tiempo, lo rodea. En un tema, el poeta LeRoi Jones lee \"Black Dada Nihilismus\", y el aire se corta con cuchillo. Es de los primeros discos del free jazz de Nueva York, y todavía suena audaz."
+  ],
+  "ids": {
+    "musicbrainz": "cd755782-87ab-3835-a475-38c5a9d1acb0",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "New_York_Art_Quartet_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"New York Art Quartet (album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Short",
+      "duracion": 504
+    },
+    {
+      "titulo": "Black Dada Nihilismus",
+      "duracion": 219
+    },
+    {
+      "titulo": "Sweet",
+      "duracion": 506
+    },
+    {
+      "titulo": "Rosmosis",
+      "duracion": 298
+    },
+    {
+      "titulo": "Untitled",
+      "duracion": 596
+    },
+    {
+      "titulo": "No. 6",
+      "duracion": 487
+    }
+  ],
+  "temasFuente": "Spotify"
+}

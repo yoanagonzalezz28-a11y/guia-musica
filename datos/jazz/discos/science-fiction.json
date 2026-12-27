@@ -1,0 +1,163 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Columbia Studio E, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1WEi45sOKRTSC1UkQWN74b",
+    "tituloEnSpotify": "The Complete Science Fiction Sessions",
+    "via": "api-spotify",
+    "dentroDe": true
+  },
+  "id": "science-fiction",
+  "titulo": "Science Fiction",
+  "credito": "Ornette Coleman",
+  "lideres": [
+    "ornette"
+  ],
+  "grabacion": {
+    "desde": 1971,
+    "hasta": 1971,
+    "detalle": "9 y 10 de septiembre y 13 de octubre de 1971"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": "Febrero de 1972"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "ornette",
+      "nombre": "Ornette Coleman",
+      "instrumento": "saxo alto, trompeta, violín"
+    },
+    {
+      "musico": "cherry",
+      "nombre": "Don Cherry",
+      "instrumento": "trompeta de bolsillo",
+      "nota": "en \"Civilization Day\", \"Street Woman\" y \"Science Fiction\""
+    },
+    {
+      "musico": null,
+      "nombre": "Bobby Bradford",
+      "instrumento": "trompeta",
+      "nota": "en \"Science Fiction\", \"Law Years\" y \"The Jungle Is a Skyscraper\""
+    },
+    {
+      "musico": null,
+      "nombre": "Carmine Fornarotto",
+      "instrumento": "trompeta",
+      "nota": "en \"What Reason Could I Give\" y \"All My Life\""
+    },
+    {
+      "musico": null,
+      "nombre": "Gerard Schwarz",
+      "instrumento": "trompeta",
+      "nota": "en \"What Reason Could I Give\" y \"All My Life\""
+    },
+    {
+      "musico": null,
+      "nombre": "Dewey Redman",
+      "instrumento": "saxo tenor, musette",
+      "nota": "no toca en \"Civilization Day\" ni en \"Street Woman\""
+    },
+    {
+      "musico": "haden",
+      "nombre": "Charlie Haden",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Higgins",
+      "instrumento": "batería",
+      "nota": "no toca en \"Rock the Clock\" ni en \"Law Years\" ni en \"The Jungle Is a Skyscraper\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ed Blackwell",
+      "instrumento": "batería",
+      "nota": "no toca en \"Civilization Day\" ni en \"Street Woman\""
+    },
+    {
+      "musico": null,
+      "nombre": "Asha Puthli",
+      "instrumento": "voz",
+      "nota": "en \"What Reason Could I Give\" y \"All My Life\""
+    },
+    {
+      "musico": null,
+      "nombre": "David Henderson",
+      "instrumento": "recitado",
+      "nota": "en \"Science Fiction\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Ornette junta a sus músicos viejos y nuevos, y la fiesta es total: dos baterías, contrabajo con wah-wah, un bebé que llora sobre un poema. En medio del vértigo aparece la voz de Asha Puthli, que canta dos baladas bellísimas y extrañas. Es de lo más variado que hizo, y de lo más divertido."
+  ],
+  "ids": {
+    "musicbrainz": "1f5ce9a4-6186-34d3-9424-475d7952a222",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Science_Fiction_(Ornette_Coleman_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Science Fiction (Ornette Coleman album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 705c372a-b045-40a4-93e0-72954d24ccdd (1972)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "What Reason Could I Give",
+      "duracion": 185
+    },
+    {
+      "titulo": "Civilization Day",
+      "duracion": 364
+    },
+    {
+      "titulo": "Street Woman",
+      "duracion": 289
+    },
+    {
+      "titulo": "Science Fiction",
+      "duracion": 301
+    },
+    {
+      "titulo": "Rock the Clock",
+      "duracion": 196
+    },
+    {
+      "titulo": "All My Life",
+      "duracion": 235
+    },
+    {
+      "titulo": "Law Years",
+      "duracion": 321
+    },
+    {
+      "titulo": "The Jungle Is a Skyscraper",
+      "duracion": 326
+    }
+  ],
+  "temasFuente": "Spotify"
+}

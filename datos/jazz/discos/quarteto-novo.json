@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "brasil"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5Q3A14v6SefpTHQVXw2B3X",
+    "tituloEnSpotify": "Quarteto Novo",
+    "via": "api-spotify"
+  },
+  "id": "quarteto-novo",
+  "titulo": "Quarteto Novo",
+  "credito": "Quarteto Novo",
+  "lideres": [
+    "quarteto-novo"
+  ],
+  "grabacion": {
+    "desde": 1967,
+    "hasta": 1967,
+    "detalle": "1967"
+  },
+  "edicion": {
+    "anio": 1967,
+    "detalle": null
+  },
+  "sello": "Odeon",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Theo de Barros",
+      "instrumento": "guitarra, contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Heraldo do Monte",
+      "instrumento": "viola caipira, guitarra eléctrica"
+    },
+    {
+      "musico": "hermeto",
+      "nombre": "Hermeto Pascoal",
+      "instrumento": "flauta, piano"
+    },
+    {
+      "musico": "airto",
+      "nombre": "Airto Moreira",
+      "instrumento": "batería, percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "brasil"
+  ],
+  "comentario": [
+    "La música del nordeste de Brasil tocada con la libertad del jazz: baiões, viola caipira y flauta en lugar de samba y bossa. Es el único disco del cuarteto donde se dieron a conocer Hermeto Pascoal y Airto Moreira. Suena a campo abierto, y su influencia fue mucho más grande que su fama."
+  ],
+  "ids": {
+    "musicbrainz": "9abbab0c-cc0d-3f76-8c27-0384a6b070aa",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Quarteto_Novo"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Quarteto Novo\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "O Ovo",
+      "duracion": 138
+    },
+    {
+      "titulo": "Fica Mal Com Deus",
+      "duracion": 207
+    },
+    {
+      "titulo": "Canto Geral",
+      "duracion": 224
+    },
+    {
+      "titulo": "Algodão",
+      "duracion": 439
+    },
+    {
+      "titulo": "Canta Maria",
+      "duracion": 166
+    },
+    {
+      "titulo": "Síntese",
+      "duracion": 157
+    },
+    {
+      "titulo": "Misturada",
+      "duracion": 256
+    },
+    {
+      "titulo": "Vim De Sant'Ana",
+      "duracion": 310
+    }
+  ],
+  "temasFuente": "Spotify"
+}

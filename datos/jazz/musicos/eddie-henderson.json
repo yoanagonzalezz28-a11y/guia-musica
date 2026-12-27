@@ -1,0 +1,53 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "eddie-henderson",
+  "nombre": "Eddie Henderson",
+  "nacimiento": {
+    "anio": 1940,
+    "lugar": "Nueva York"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "trompeta",
+    "fliscorno"
+  ],
+  "corrientes": [
+    "fusion"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/4LMsUGCTzMsLYcL90zb8sF",
+  "resumen": "Trompetista y médico psiquiatra. A los nueve años recibió una clase informal de Louis Armstrong, y en los 70 fue parte de Mwandishi, el grupo más aventurero de Herbie Hancock.",
+  "epocas": [
+    {
+      "titulo": "Con Mwandishi",
+      "desde": 1970,
+      "hasta": 1973,
+      "texto": "",
+      "discoClave": {
+        "disco": "realization",
+        "explicacion": "La banda de Hancock, con la trompeta al mando."
+      },
+      "discos": [
+        "mwandishi",
+        "crossings",
+        "sextant"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-eddie-henderson-musician"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "realization",
+    "mwandishi",
+    "crossings",
+    "sextant"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "brasil",
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/246Qr8alRj19uzDFPfe4te",
+    "tituloEnSpotify": "Prelude",
+    "via": "api-spotify"
+  },
+  "id": "prelude-deodato",
+  "titulo": "Prelude",
+  "credito": "Deodato",
+  "lideres": [
+    "deodato"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": "12 a 14 de septiembre de 1972"
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": "Enero de 1973"
+  },
+  "sello": "CTI",
+  "musicos": [
+    {
+      "musico": "deodato",
+      "nombre": "Eumir Deodato",
+      "instrumento": "piano, piano eléctrico, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "John Tropea",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Jay Berliner",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo, bajo eléctrico"
+    },
+    {
+      "musico": "sclarke",
+      "nombre": "Stanley Clarke",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": "cobham",
+      "nombre": "Billy Cobham",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "airto",
+      "nombre": "Airto Moreira",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": "barretto",
+      "nombre": "Ray Barretto",
+      "instrumento": "congas"
+    },
+    {
+      "musico": null,
+      "nombre": "Hubert Laws",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Phil Bodner",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "George Marge",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Romeo Penque",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Marvin Stamm",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "John Frosk",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Marky Markowitz",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Shepley",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Wayne Andre",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Garnett Brown",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Faulise",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "George Strakey",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Watrous",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Jim Buffington",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Peter Gordon",
+      "instrumento": "corno francés"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia. Toca además una sección de cuerdas.",
+  "corrientes": [
+    "brasil"
+  ],
+  "comentario": [
+    "La fanfarria de *2001: Odisea del espacio* convertida en nueve minutos de funk, con piano eléctrico y guitarra al rojo. Fue un éxito enorme: llegó al número dos en Estados Unidos y ganó un Grammy. El resto del disco mezcla bossa, Debussy y groove con una orquesta de primera; suena a los 70 en el mejor sentido."
+  ],
+  "ids": {
+    "musicbrainz": "68f00cab-90fb-3d31-9b9e-db974476e87e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Prelude_(Deodato_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Prelude (Deodato album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0994e46c-bbcc-4f3e-9692-d8303f4bdaa5 (1973)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Also sprach Zarathustra",
+      "duracion": 541
+    },
+    {
+      "titulo": "Spirit Of Summer",
+      "duracion": 254
+    },
+    {
+      "titulo": "Carly & Carole",
+      "duracion": 221
+    },
+    {
+      "titulo": "Baubles, Bangles And Beads",
+      "duracion": 320
+    },
+    {
+      "titulo": "Prelude To The Afternoon Of A Faun",
+      "duracion": 313
+    },
+    {
+      "titulo": "September 13",
+      "duracion": 356
+    }
+  ],
+  "temasFuente": "Spotify"
+}

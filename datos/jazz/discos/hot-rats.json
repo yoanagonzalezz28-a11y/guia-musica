@@ -1,0 +1,154 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "T.T.G. y Sunset Sound, Los Ángeles; Whitney, Glendale",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0WYYrC9My9rYWigac003hw",
+    "tituloEnSpotify": "Hot Rats",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "hot-rats",
+  "titulo": "Hot Rats",
+  "credito": "Frank Zappa",
+  "lideres": [
+    "zappa"
+  ],
+  "grabacion": {
+    "desde": 1969,
+    "hasta": 1969,
+    "detalle": "18 de julio a 30 de agosto de 1969"
+  },
+  "edicion": {
+    "anio": 1969,
+    "detalle": "10 de octubre de 1969"
+  },
+  "sello": "Bizarre / Reprise",
+  "musicos": [
+    {
+      "musico": "zappa",
+      "nombre": "Frank Zappa",
+      "instrumento": "guitarra, bajo, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Ian Underwood",
+      "instrumento": "piano, órgano, flauta, clarinetes, saxos"
+    },
+    {
+      "musico": null,
+      "nombre": "Captain Beefheart",
+      "instrumento": "voz",
+      "nota": "en \"Willie the Pimp\""
+    },
+    {
+      "musico": null,
+      "nombre": "Don “Sugarcane” Harris",
+      "instrumento": "violín",
+      "nota": "en \"Willie the Pimp\" y \"The Gumbo Variations\""
+    },
+    {
+      "musico": "ponty",
+      "nombre": "Jean-Luc Ponty",
+      "instrumento": "violín",
+      "nota": "en \"It Must Be a Camel\""
+    },
+    {
+      "musico": null,
+      "nombre": "Max Bennett",
+      "instrumento": "bajo eléctrico",
+      "nota": "no toca en \"Peaches en Regalia\""
+    },
+    {
+      "musico": null,
+      "nombre": "Shuggie Otis",
+      "instrumento": "bajo eléctrico",
+      "nota": "en \"Peaches en Regalia\""
+    },
+    {
+      "musico": null,
+      "nombre": "John Guerin",
+      "instrumento": "batería",
+      "nota": "en \"Willie the Pimp\", \"Little Umbrellas\" e \"It Must Be a Camel\""
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Humphrey",
+      "instrumento": "batería",
+      "nota": "en \"Son of Mr. Green Genes\" y \"The Gumbo Variations\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ron Selico",
+      "instrumento": "batería",
+      "nota": "en \"Peaches en Regalia\""
+    },
+    {
+      "musico": null,
+      "nombre": "Lowell George",
+      "instrumento": "guitarra",
+      "nota": "sin figurar en los créditos"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "\"Peaches en Regalia\" condensa en tres minutos y medio más ideas que muchos discos enteros. Zappa mezcla melodías de dibujo animado, solos largos de guitarra y un Captain Beefheart que gruñe en el único tema cantado. Lo definió como \"una película para los oídos\", y es de los primeros discos en cruzar en serio el rock con el jazz."
+  ],
+  "ids": {
+    "musicbrainz": "3f974fbd-9db8-3dff-9466-b9ae6fd9146c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Hot_Rats"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Hot Rats\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición c5a131a3-1478-4d4c-af8d-0afa977c1337 (1969)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Peaches En Regalia",
+      "duracion": 219
+    },
+    {
+      "titulo": "Willie The Pimp",
+      "duracion": 563
+    },
+    {
+      "titulo": "Son Of Mr. Green Genes",
+      "duracion": 537
+    },
+    {
+      "titulo": "Little Umbrellas",
+      "duracion": 189
+    },
+    {
+      "titulo": "The Gumbo Variations",
+      "duracion": 774
+    },
+    {
+      "titulo": "It Must Be A Camel",
+      "duracion": 317
+    }
+  ],
+  "temasFuente": "Spotify"
+}
