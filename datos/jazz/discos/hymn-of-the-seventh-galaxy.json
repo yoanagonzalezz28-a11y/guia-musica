@@ -1,0 +1,110 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Record Plant, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0ddNu3IWO5iEHoBe9qOr5L",
+    "tituloEnSpotify": "Hymn Of The Seventh Galaxy",
+    "via": "api-spotify"
+  },
+  "id": "hymn-of-the-seventh-galaxy",
+  "titulo": "Hymn of the Seventh Galaxy",
+  "credito": "Return to Forever",
+  "lideres": [
+    "corea"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": "Agosto de 1973"
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": "Octubre de 1973"
+  },
+  "sello": "Polydor",
+  "musicos": [
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano, piano eléctrico, clave, órgano, gongs"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Connors",
+      "instrumento": "guitarra eléctrica, guitarra acústica"
+    },
+    {
+      "musico": "sclarke",
+      "nombre": "Stanley Clarke",
+      "instrumento": "bajo eléctrico, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Lenny White",
+      "instrumento": "batería, percusión, congas"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Return to Forever cambia el aire brasileño por los amplificadores y se convierte en una banda de rock con dedos de jazz. Todo es rápido, brillante y un poco cósmico, con títulos de ciencia ficción incluidos. Es el único disco con el guitarrista Bill Connors, y tiene \"Captain Señor Mouse\", un clásico de Corea."
+  ],
+  "ids": {
+    "musicbrainz": "4b9f84d5-7a48-387d-bf73-2b5871031d3d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Hymn_of_the_Seventh_Galaxy"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Hymn of the Seventh Galaxy\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0e526863-e129-4879-8c64-7d92a042d801 (1973)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Hymn Of The 7th Galaxy",
+      "duracion": 212
+    },
+    {
+      "titulo": "After The Cosmic Rain",
+      "duracion": 505
+    },
+    {
+      "titulo": "Captain Señor Mouse",
+      "duracion": 541
+    },
+    {
+      "titulo": "Theme To The Mothership",
+      "duracion": 529
+    },
+    {
+      "titulo": "Space Circus",
+      "duracion": 342
+    },
+    {
+      "titulo": "The Game Maker",
+      "duracion": 407
+    }
+  ],
+  "temasFuente": "Spotify"
+}

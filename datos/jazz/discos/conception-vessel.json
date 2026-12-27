@@ -1,0 +1,125 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1028",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3bSDhqiPEzNSi3Cjf2b3tu",
+    "tituloEnSpotify": "Conception Vessel",
+    "via": "api-spotify"
+  },
+  "id": "conception-vessel",
+  "titulo": "Conception Vessel",
+  "credito": "Paul Motian",
+  "lideres": [
+    "motian"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": "25 y 26 de noviembre de 1972"
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "motian",
+      "nombre": "Paul Motian",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": "jarrett",
+      "nombre": "Keith Jarrett",
+      "instrumento": "piano, flauta",
+      "nota": "en \"Conception Vessel\" y \"American Indian: Song Of Sitting Bull\""
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Brown",
+      "instrumento": "guitarra",
+      "nota": "en \"Georgian Bay\" y \"Rebica\""
+    },
+    {
+      "musico": "haden",
+      "nombre": "Charlie Haden",
+      "instrumento": "contrabajo",
+      "nota": "en \"Georgian Bay\", \"Rebica\" y \"Inspiration From A Vietnamese Lullaby\""
+    },
+    {
+      "musico": null,
+      "nombre": "Leroy Jenkins",
+      "instrumento": "violín",
+      "nota": "en \"Inspiration From A Vietnamese Lullaby\""
+    },
+    {
+      "musico": null,
+      "nombre": "Becky Friend",
+      "instrumento": "flauta",
+      "nota": "en \"Inspiration From A Vietnamese Lullaby\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "El baterista que había tocado con Bill Evans se anima, a los cuarenta y un años, a su primer disco propio. Cada tema tiene una formación distinta: un trío con guitarra, un solo de batería, un dúo con Keith Jarrett. Motian pinta más de lo que marca. Es música abierta, silenciosa y con mucho aire."
+  ],
+  "ids": {
+    "musicbrainz": "27855677-3112-30fd-85b1-47802abd3bf6",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Conception_Vessel"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Conception Vessel\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición d2d39b6c-5096-42c7-8b5d-e48b049235bb (1973)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Georgian Bay",
+      "duracion": 456
+    },
+    {
+      "titulo": "Ch'i Energie",
+      "duracion": 158
+    },
+    {
+      "titulo": "Rebica",
+      "duracion": 675
+    },
+    {
+      "titulo": "Conception Vessel",
+      "duracion": 467
+    },
+    {
+      "titulo": "American Indian: Song Of Sitting Bull",
+      "duracion": 166
+    },
+    {
+      "titulo": "Inspiration From A Vietnamese Lullaby",
+      "duracion": 583
+    }
+  ],
+  "temasFuente": "Spotify"
+}

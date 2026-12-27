@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1072",
+  "lugar": "Bauer, Ludwigsburg",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3XPRp7E4Ku7V4M3sWXV45q",
+    "tituloEnSpotify": "Dreams So Real - Music Of Carla Bley",
+    "via": "api-spotify"
+  },
+  "id": "dreams-so-real",
+  "titulo": "Dreams So Real",
+  "credito": "Gary Burton Quintet",
+  "lideres": [
+    "burton"
+  ],
+  "grabacion": {
+    "desde": 1975,
+    "hasta": 1975,
+    "detalle": "Diciembre de 1975"
+  },
+  "edicion": {
+    "anio": 1976,
+    "detalle": "Junio de 1976"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "burton",
+      "nombre": "Gary Burton",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Mick Goodrick",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": "metheny",
+      "nombre": "Pat Metheny",
+      "instrumento": "guitarra eléctrica de 12 cuerdas"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Swallow",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Moses",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Un disco entero con música de Carla Bley, que escribe melodías simples con una curva inesperada al final. El vibráfono y dos guitarras, una de ellas la de un Pat Metheny muy joven, arman un tejido transparente. \"Jesus Maria\" y \"Ictus\" muestran los dos extremos: la calma y el chispazo."
+  ],
+  "ids": {
+    "musicbrainz": "a8461350-8e17-38a5-b22c-d0e0307804e1",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Dreams_So_Real_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Dreams So Real (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición b19e6cc4-d9d2-30c6-a86a-21b1c33df38c (1976)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Dreams So Real",
+      "duracion": 380
+    },
+    {
+      "titulo": "Ictus - Syndrome - Wrong Key Donkey",
+      "duracion": 624
+    },
+    {
+      "titulo": "Jesus Maria",
+      "duracion": 225
+    },
+    {
+      "titulo": "Vox Humana",
+      "duracion": 421
+    },
+    {
+      "titulo": "Doctor",
+      "duracion": 253
+    },
+    {
+      "titulo": "Intermission Music",
+      "duracion": 390
+    }
+  ],
+  "temasFuente": "Spotify"
+}

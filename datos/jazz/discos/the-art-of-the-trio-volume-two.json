@@ -1,0 +1,105 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Village Vanguard, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3gAmnTrafv3RJ8UcIvTKfe",
+    "tituloEnSpotify": "The Art of the Trio, Vol. 2: Live at the Village Vanguard",
+    "via": "api-spotify"
+  },
+  "id": "the-art-of-the-trio-volume-two",
+  "titulo": "The Art of the Trio, Volume Two: Live at the Village Vanguard",
+  "credito": "Brad Mehldau",
+  "lideres": [
+    "mehldau"
+  ],
+  "grabacion": {
+    "desde": 1997,
+    "hasta": 1997,
+    "detalle": "29 de julio a 3 de agosto de 1997"
+  },
+  "edicion": {
+    "anio": 1998,
+    "detalle": "10 de marzo de 1998"
+  },
+  "sello": "Warner Bros.",
+  "musicos": [
+    {
+      "musico": "mehldau",
+      "nombre": "Brad Mehldau",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Grenadier",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jorge Rossy",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "El mismo trío, pero en vivo y sin freno de mano. Son solo seis temas, todos de más de diez minutos, y cada uno se estira hasta lugares que la canción original no imaginaba. \"Moon River\" flota; \"Countdown\", de Coltrane, es una carrera. Para quien quiera escuchar cómo piensa una banda en tiempo real."
+  ],
+  "ids": {
+    "musicbrainz": "e540f57d-eb98-34ac-ad3e-a674c8051898",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Live_at_the_Village_Vanguard:_The_Art_of_the_Trio_Volume_Two"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Live at the Village Vanguard: The Art of the Trio Volume Two\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 58b7150d-7519-4d6a-8476-c5657e7ec22a (1998)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "It's All Right With Me",
+      "duracion": 759
+    },
+    {
+      "titulo": "Young and Foolish",
+      "duracion": 787
+    },
+    {
+      "titulo": "Monk's Dream",
+      "duracion": 669
+    },
+    {
+      "titulo": "The Way You Look Tonight",
+      "duracion": 753
+    },
+    {
+      "titulo": "Moon River",
+      "duracion": 652
+    },
+    {
+      "titulo": "Countdown",
+      "duracion": 760
+    }
+  ],
+  "temasFuente": "Spotify"
+}

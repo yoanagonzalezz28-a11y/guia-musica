@@ -1,0 +1,111 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos",
+    "nordicos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ECM 1115",
+  "lugar": "Talent, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6ID17PzjagQlFsc1KFha5v",
+    "tituloEnSpotify": "My Song",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "my-song",
+  "titulo": "My Song",
+  "credito": "Keith Jarrett",
+  "lideres": [
+    "jarrett"
+  ],
+  "grabacion": {
+    "desde": 1977,
+    "hasta": 1977,
+    "detalle": "Noviembre de 1977"
+  },
+  "edicion": {
+    "anio": 1978,
+    "detalle": "Junio de 1978"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "jarrett",
+      "nombre": "Keith Jarrett",
+      "instrumento": "piano, percusión"
+    },
+    {
+      "musico": "garbarek",
+      "nombre": "Jan Garbarek",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Palle Danielsson",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "jon-christensen",
+      "nombre": "Jon Christensen",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Si alguien te dice que no entiende el jazz, ponele este disco. El cuarteto europeo toca melodías que parecen canciones de siempre: \"My Song\", \"Country\" y \"The Journey Home\" son pura luz, con el saxo de Jan Garbarek cantando arriba. Debajo de esa sencillez hay cuatro músicos que se adivinan."
+  ],
+  "ids": {
+    "musicbrainz": "b60a80b9-5077-38f7-92df-fda49d5a73f5",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "My_Song_(Keith_Jarrett_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"My Song (Keith Jarrett album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 1206aebc-1f05-4157-b26c-d69eb3f9b9c7 (1978)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Questar",
+      "duracion": 550
+    },
+    {
+      "titulo": "My Song",
+      "duracion": 370
+    },
+    {
+      "titulo": "Tabarka",
+      "duracion": 551
+    },
+    {
+      "titulo": "Country",
+      "duracion": 301
+    },
+    {
+      "titulo": "Mandala",
+      "duracion": 498
+    },
+    {
+      "titulo": "The Journey Home",
+      "duracion": 634
+    }
+  ],
+  "temasFuente": "Spotify"
+}

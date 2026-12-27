@@ -1,0 +1,115 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1977; acá se usa 1978."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Talent, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4TC69U5HGclykFldzvsIao",
+    "tituloEnSpotify": "Pat Metheny Group",
+    "via": "api-spotify"
+  },
+  "id": "pat-metheny-group",
+  "titulo": "Pat Metheny Group",
+  "credito": "Pat Metheny Group",
+  "lideres": [
+    "metheny"
+  ],
+  "grabacion": {
+    "desde": 1978,
+    "hasta": 1978,
+    "detalle": "Enero de 1978"
+  },
+  "edicion": {
+    "anio": 1978,
+    "detalle": "Marzo de 1978"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "metheny",
+      "nombre": "Pat Metheny",
+      "instrumento": "guitarra eléctrica, guitarra acústica, guitarra de 12 cuerdas"
+    },
+    {
+      "musico": null,
+      "nombre": "Lyle Mays",
+      "instrumento": "piano, sintetizador, autoarpa"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Egan",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Danny Gottlieb",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Suena a ruta, a cielo abierto y a ventanilla baja. En el debut del grupo ya está todo lo que lo hizo famoso: melodías que se quedan pegadas, guitarras que brillan y los teclados de Lyle Mays pintando el fondo. \"San Lorenzo\" y \"Phase Dance\" abren el disco y son de lo mejor de su obra."
+  ],
+  "ids": {
+    "musicbrainz": "c9c1397d-1a53-3115-9485-88776b468c2d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Pat_Metheny_Group_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Pat Metheny Group (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición f995420d-a65c-4f22-bd60-bfa532d9898f (1977)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "San Lorenzo",
+      "duracion": 613
+    },
+    {
+      "titulo": "Phase Dance",
+      "duracion": 499
+    },
+    {
+      "titulo": "Jaco",
+      "duracion": 337
+    },
+    {
+      "titulo": "Aprilwind",
+      "duracion": 129
+    },
+    {
+      "titulo": "April Joy",
+      "duracion": 493
+    },
+    {
+      "titulo": "Lone Jack",
+      "duracion": 403
+    }
+  ],
+  "temasFuente": "Spotify"
+}

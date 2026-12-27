@@ -1,0 +1,130 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6wWTwjZnReqUVUNcX9nKOC",
+    "tituloEnSpotify": "Pursuance: The Music Of John Coltrane",
+    "via": "api-spotify"
+  },
+  "id": "pursuance",
+  "titulo": "Pursuance: The Music of John Coltrane",
+  "credito": "Kenny Garrett",
+  "lideres": [
+    "kenny-garrett"
+  ],
+  "grabacion": {
+    "desde": 1996,
+    "hasta": 1996,
+    "detalle": "1996"
+  },
+  "edicion": {
+    "anio": 1996,
+    "detalle": null
+  },
+  "sello": "Warner Bros.",
+  "musicos": [
+    {
+      "musico": "kenny-garrett",
+      "nombre": "Kenny Garrett",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "metheny",
+      "nombre": "Pat Metheny",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Rodney Whitaker",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "blade",
+      "nombre": "Brian Blade",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Tocar Coltrane sin imitarlo es difícil, y Garrett lo logra cambiando los colores: saxo alto en lugar de tenor, guitarra en lugar de piano. Pat Metheny aparece más áspero que de costumbre, y Brian Blade empuja como un vendaval. \"Countdown\" y \"Pursuance\" queman; \"Dear Lord\" es un remanso."
+  ],
+  "ids": {
+    "musicbrainz": "0994c1ba-2a95-3132-8b46-a9a375d352a7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Pursuance:_The_Music_of_John_Coltrane"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Pursuance: The Music of John Coltrane\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 90a1c09c-ba80-4093-a5c5-2f5930f1f74b (1996)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Countdown",
+      "duracion": 223
+    },
+    {
+      "titulo": "Equinox",
+      "duracion": 459
+    },
+    {
+      "titulo": "Liberia",
+      "duracion": 453
+    },
+    {
+      "titulo": "Dear Lord",
+      "duracion": 354
+    },
+    {
+      "titulo": "Lonnie's Lament",
+      "duracion": 324
+    },
+    {
+      "titulo": "After the Rain",
+      "duracion": 440
+    },
+    {
+      "titulo": "Like Sonny",
+      "duracion": 372
+    },
+    {
+      "titulo": "Pursuance",
+      "duracion": 366
+    },
+    {
+      "titulo": "Alabama",
+      "duracion": 370
+    },
+    {
+      "titulo": "Giant Steps",
+      "duracion": 204
+    },
+    {
+      "titulo": "Latifa",
+      "duracion": 348
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,124 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Power Station, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0Y5OP5tQzRnNxqaFMjag1o",
+    "tituloEnSpotify": "Song X",
+    "via": "api-spotify"
+  },
+  "id": "song-x",
+  "titulo": "Song X",
+  "credito": "Pat Metheny y Ornette Coleman",
+  "lideres": [
+    "metheny",
+    "ornette"
+  ],
+  "grabacion": {
+    "desde": 1985,
+    "hasta": 1985,
+    "detalle": "12 a 14 de diciembre de 1985"
+  },
+  "edicion": {
+    "anio": 1986,
+    "detalle": "14 de abril de 1986"
+  },
+  "sello": "Geffen",
+  "musicos": [
+    {
+      "musico": "metheny",
+      "nombre": "Pat Metheny",
+      "instrumento": "guitarra, guitarra sintetizada"
+    },
+    {
+      "musico": "ornette",
+      "nombre": "Ornette Coleman",
+      "instrumento": "saxo alto, violín"
+    },
+    {
+      "musico": "haden",
+      "nombre": "Charlie Haden",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Denardo Coleman",
+      "instrumento": "batería, percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Quien espere al Metheny melódico se lleva un susto: esto es free jazz a toda máquina, con su ídolo Ornette Coleman al lado. \"Endangered Species\" son trece minutos de avalancha, y \"Kathelin Gray\", una melodía de una ternura inesperada. Dos baterías empujan todo el tiempo. Difícil y lleno de alegría."
+  ],
+  "ids": {
+    "musicbrainz": "8b9217e4-5d29-3f9b-aeec-5d66f83954fe",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Song_X"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Song X\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 64600ec4-1594-4252-b0be-844bcb41dd7c (1986)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Song X",
+      "duracion": 335
+    },
+    {
+      "titulo": "Mob Job",
+      "duracion": 252
+    },
+    {
+      "titulo": "Endangered Species",
+      "duracion": 799
+    },
+    {
+      "titulo": "Video Games",
+      "duracion": 321
+    },
+    {
+      "titulo": "Kathelin Gray",
+      "duracion": 253
+    },
+    {
+      "titulo": "Trigonometry",
+      "duracion": 306
+    },
+    {
+      "titulo": "Song X Duo",
+      "duracion": 188
+    },
+    {
+      "titulo": "Long Time No See",
+      "duracion": 456
+    }
+  ],
+  "temasFuente": "Spotify"
+}

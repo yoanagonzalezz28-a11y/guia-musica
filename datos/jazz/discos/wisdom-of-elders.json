@@ -1,0 +1,143 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "reino-unido",
+    "sudafrica"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Johannesburgo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6Kf1JMtmpxC4ffNnv1keSl",
+    "tituloEnSpotify": "Wisdom of Elders",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "wisdom-of-elders",
+  "titulo": "Wisdom of Elders",
+  "credito": "Shabaka and the Ancestors",
+  "lideres": [
+    "hutchings"
+  ],
+  "grabacion": {
+    "desde": 2015,
+    "hasta": 2015,
+    "detalle": "2015"
+  },
+  "edicion": {
+    "anio": 2016,
+    "detalle": "16 de septiembre de 2016"
+  },
+  "sello": "Brownswood",
+  "musicos": [
+    {
+      "musico": "hutchings",
+      "nombre": "Shabaka Hutchings",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Mthunzi Mvubu",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Mandla Mlangeni",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Siyabonga Mthembu",
+      "instrumento": "voz"
+    },
+    {
+      "musico": "makhathini",
+      "nombre": "Nduduzo Makhathini",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Ariel Zamonsky",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Gontse Makhene",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Tumi Mogorosi",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la página oficial del grupo en Bandcamp.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Un saxofonista de Londres se junta con siete músicos sudafricanos en Johannesburgo y sale una especie de ceremonia en nueve partes. Los vientos cantan como un coro, la voz de Siyabonga Mthembu recita y ruega, y la percusión no deja de caminar. Es jazz espiritual de hoy, con raíces hondas y mucho fuego."
+  ],
+  "ids": {
+    "musicbrainz": "9b91e9ed-0de3-45a2-830c-8572d5c36b2d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": null
+  },
+  "respaldo": [
+    {
+      "fuente": "bw-wisdom-of-elders",
+      "acceso": "completa",
+      "aporta": "Personal del disco."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 18dd1871-4e33-42e1-86eb-9e9c354e804b (2016)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Mzwandile",
+      "duracion": 811
+    },
+    {
+      "titulo": "Joyous",
+      "duracion": 398
+    },
+    {
+      "titulo": "The Observer",
+      "duracion": 542
+    },
+    {
+      "titulo": "The Sea",
+      "duracion": 708
+    },
+    {
+      "titulo": "The Observed",
+      "duracion": 103
+    },
+    {
+      "titulo": "Natty",
+      "duracion": 597
+    },
+    {
+      "titulo": "OBS",
+      "duracion": 314
+    },
+    {
+      "titulo": "Give Thanks",
+      "duracion": 489
+    },
+    {
+      "titulo": "Nguni",
+      "duracion": 569
+    }
+  ],
+  "temasFuente": "Spotify"
+}

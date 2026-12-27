@@ -1,0 +1,49 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "zorn",
+  "nombre": "John Zorn",
+  "nacimiento": {
+    "anio": 1953,
+    "lugar": "Nueva York"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "saxo alto",
+    "composición"
+  ],
+  "corrientes": [
+    "neotrad"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/3gkJ7lXtLpE4KauFHpk2vK",
+  "resumen": "Compositor y saxofonista neoyorquino que salta del jazz al hardcore, el cine, la música clásica y la tradición judía. Creó el sello Tzadik y es una figura central de la vanguardia de su ciudad.",
+  "epocas": [
+    {
+      "titulo": "Naked City y Masada",
+      "desde": 1989,
+      "hasta": 1994,
+      "texto": "",
+      "discoClave": {
+        "disco": "naked-city",
+        "explicacion": "Todos los géneros a la vez, a toda velocidad."
+      },
+      "discos": [
+        "masada-alef"
+      ]
+    }
+  ],
+  "fuentes": [
+    "wp-john-zorn"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "naked-city",
+    "masada-alef"
+  ]
+}

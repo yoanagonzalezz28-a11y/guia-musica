@@ -1,0 +1,146 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "reino-unido"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Abbey Road, Londres",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2JtNvZDxlCZYb1mmoH4PQe",
+    "tituloEnSpotify": "Isla",
+    "via": "api-spotify"
+  },
+  "id": "isla",
+  "titulo": "Isla",
+  "credito": "Portico Quartet",
+  "lideres": [
+    "portico-quartet"
+  ],
+  "grabacion": {
+    "desde": 2009,
+    "hasta": 2009,
+    "detalle": "Mayo de 2009"
+  },
+  "edicion": {
+    "anio": 2009,
+    "detalle": "19 de octubre de 2009"
+  },
+  "sello": "Real World",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Jack Wyllie",
+      "instrumento": "saxos, electrónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Milo Fitzpatrick",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Duncan Bellamy",
+      "instrumento": "batería, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Nick Mulvey",
+      "instrumento": "hang, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Mizuka Yamamoto",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "David Larkin",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Jose Gandia",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Greg Duggan",
+      "instrumento": "violonchelo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Las canciones del primer disco nacieron en la calle; estas, en un galpón de jardín durante el invierno, y se nota. Es más oscuro y cinematográfico, con cuerdas y electrónica que se cuelan por los bordes. \"Clipper\" y \"Line\" van creciendo casi sin que uno se dé cuenta. Para escuchar de corrido y con auriculares."
+  ],
+  "ids": {
+    "musicbrainz": "e5ef39fe-66c9-41b0-b89d-85926f661c96",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Isla_(Portico_Quartet_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Isla (Portico Quartet album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 26be5af3-9ba8-4bdb-9e4b-3fb87f3c6f8f (2009)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Paper Scissors Stone",
+      "duracion": 327
+    },
+    {
+      "titulo": "The Visitor",
+      "duracion": 330
+    },
+    {
+      "titulo": "Dawn Patrol",
+      "duracion": 359
+    },
+    {
+      "titulo": "Line",
+      "duracion": 449
+    },
+    {
+      "titulo": "Life Mask - Interlude",
+      "duracion": 75
+    },
+    {
+      "titulo": "Clipper",
+      "duracion": 392
+    },
+    {
+      "titulo": "Life Mask",
+      "duracion": 436
+    },
+    {
+      "titulo": "Isla",
+      "duracion": 309
+    },
+    {
+      "titulo": "Shed Song - Improv No 1",
+      "duracion": 503
+    },
+    {
+      "titulo": "Su-Bo's Mental Meltdown",
+      "duracion": 347
+    }
+  ],
+  "temasFuente": "Spotify"
+}

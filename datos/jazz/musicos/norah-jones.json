@@ -1,0 +1,46 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "norah-jones",
+  "nombre": "Norah Jones",
+  "nacimiento": {
+    "anio": 1979,
+    "lugar": "Nueva York"
+  },
+  "muerte": null,
+  "instrumentos": [
+    "voz",
+    "piano"
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/2Kx7MNY7cI1ENniW7vT30N",
+  "resumen": "Cantante y pianista que mezcla jazz, country y folk en canciones de tono íntimo. Su debut la convirtió en una de las artistas más vendidas de su época, y ganó diez Grammy.",
+  "epocas": [
+    {
+      "titulo": "El debut",
+      "desde": 2000,
+      "hasta": 2001,
+      "texto": "",
+      "discoClave": {
+        "disco": "come-away-with-me",
+        "explicacion": "Jazz, country y folk en voz baja."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-norah-jones"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "come-away-with-me"
+  ]
+}

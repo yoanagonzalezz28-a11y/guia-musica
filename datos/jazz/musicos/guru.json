@@ -1,0 +1,48 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "guru",
+  "nombre": "Guru",
+  "nacimiento": {
+    "anio": 1961,
+    "lugar": "Boston"
+  },
+  "muerte": {
+    "anio": 2010
+  },
+  "instrumentos": [
+    "voz",
+    "producción"
+  ],
+  "corrientes": [
+    "acid"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/6xyaria4AcxjRuJZLkWvMW",
+  "resumen": "Rapero de voz grave y pareja, mitad del dúo Gang Starr junto con DJ Premier. Con la serie *Jazzmatazz* llevó al estudio a sus héroes del jazz para tocar sobre bases de hip hop.",
+  "epocas": [
+    {
+      "titulo": "Jazzmatazz",
+      "desde": 1992,
+      "hasta": 1993,
+      "texto": "",
+      "discoClave": {
+        "disco": "jazzmatazz-vol-1",
+        "explicacion": "Hip hop con Donald Byrd y Roy Ayers en persona."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-guru-rapper"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "jazzmatazz-vol-1"
+  ]
+}

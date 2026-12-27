@@ -1,0 +1,169 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Berklee, Boston, y The Parlor, Nueva Orleans",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7vFWddoQjyL0jlwzizSy7N",
+    "tituloEnSpotify": "Stretch Music",
+    "via": "api-spotify"
+  },
+  "id": "stretch-music",
+  "titulo": "Stretch Music",
+  "credito": "Christian Scott",
+  "lideres": [
+    "christian-scott"
+  ],
+  "grabacion": {
+    "desde": 2014,
+    "hasta": 2014,
+    "detalle": "17 a 19 de diciembre de 2014"
+  },
+  "edicion": {
+    "anio": 2015,
+    "detalle": "18 de septiembre de 2015"
+  },
+  "sello": "Ropeadope / Stretch Music",
+  "musicos": [
+    {
+      "musico": "christian-scott",
+      "nombre": "Christian Scott",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Elena Pinderhughes",
+      "instrumento": "flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Braxton Cook",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Corey King",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Cliff Hines",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Matthew Stevens",
+      "instrumento": "guitarra",
+      "nota": "en \"West of the West\", \"Liberation over Gangsterism\", \"Of a New Cool\" y \"The Last Chieftain\""
+    },
+    {
+      "musico": null,
+      "nombre": "Lawrence Fields",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Kris Funn",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Corey Fonville",
+      "instrumento": "batería",
+      "nota": "no toca en \"The Corner\" ni en \"The Horizon\""
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Dyson",
+      "instrumento": "percusión",
+      "nota": "no toca en \"Perspectives\" ni en \"West of the West\""
+    },
+    {
+      "musico": null,
+      "nombre": "Warren Wolf",
+      "instrumento": "vibráfono",
+      "nota": "en \"Of a New Cool\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "La idea es estirar el jazz sin romperlo: que entren el trap, el rock y los ritmos de Nueva Orleans, y que siga siendo jazz. La trompeta suena enorme y dolida, y la flauta de Elena Pinderhughes es la gran revelación. \"West of the West\" y \"The Last Chieftain\" muestran por qué fue uno de los discos comentados de 2015."
+  ],
+  "ids": {
+    "musicbrainz": "bdffc742-54fd-4c70-b442-d9fc5063c029",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Stretch_Music"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Stretch Music\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 6ad15f6f-84f7-4ead-b057-1a6d30d513de (2015)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Sunrise in Beijing",
+      "duracion": 304
+    },
+    {
+      "titulo": "Twin",
+      "duracion": 255
+    },
+    {
+      "titulo": "Perspectives",
+      "duracion": 262
+    },
+    {
+      "titulo": "West of the West",
+      "duracion": 488
+    },
+    {
+      "titulo": "Liberation over Gangsterism",
+      "duracion": 250
+    },
+    {
+      "titulo": "The Corner",
+      "duracion": 94
+    },
+    {
+      "titulo": "Of a New Cool",
+      "duracion": 454
+    },
+    {
+      "titulo": "Runnin in 7's (For Big Chief Donald Harrison Sr)",
+      "duracion": 127
+    },
+    {
+      "titulo": "Tantric",
+      "duracion": 264
+    },
+    {
+      "titulo": "The Last Chieftain",
+      "duracion": 432
+    },
+    {
+      "titulo": "The Horizon",
+      "duracion": 130
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,121 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Talent, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1Z7F0qEhrmM1VvwyjJ3cR0",
+    "tituloEnSpotify": "80/81",
+    "via": "api-spotify"
+  },
+  "id": "80-81",
+  "titulo": "80/81",
+  "credito": "Pat Metheny",
+  "lideres": [
+    "metheny"
+  ],
+  "grabacion": {
+    "desde": 1980,
+    "hasta": 1980,
+    "detalle": "26 a 29 de mayo de 1980"
+  },
+  "edicion": {
+    "anio": 1980,
+    "detalle": "1 de septiembre de 1980"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "metheny",
+      "nombre": "Pat Metheny",
+      "instrumento": "guitarra acústica, guitarra eléctrica"
+    },
+    {
+      "musico": "haden",
+      "nombre": "Charlie Haden",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Dewey Redman",
+      "instrumento": "saxo tenor",
+      "nota": "en \"80/81\", \"The Bat\", \"Open\" y \"Pretty Scattered\""
+    },
+    {
+      "musico": "brecker",
+      "nombre": "Michael Brecker",
+      "instrumento": "saxo tenor",
+      "nota": "no toca en \"80/81\" ni en \"Turnaround\" ni en \"Goin' Ahead\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Metheny deja los teclados en casa y se junta con dos hombres de Ornette Coleman, un baterista enorme y dos saxos tenores. \"Two Folk Songs\" arranca rasgueando como un cantor folk hasta que Michael Brecker lo prende fuego. \"Every Day (I Thank You)\" es una balada de las que se guardan para siempre."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "80/81"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"80/81\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Two Folk Songs",
+      "duracion": 1246
+    },
+    {
+      "titulo": "80/81",
+      "duracion": 447
+    },
+    {
+      "titulo": "The Bat",
+      "duracion": 358
+    },
+    {
+      "titulo": "Turnaround",
+      "duracion": 425
+    },
+    {
+      "titulo": "Open",
+      "duracion": 866
+    },
+    {
+      "titulo": "Pretty Scattered",
+      "duracion": 417
+    },
+    {
+      "titulo": "Every Day (I Thank You)",
+      "duracion": 796
+    },
+    {
+      "titulo": "Goin' Ahead",
+      "duracion": 231
+    }
+  ],
+  "temasFuente": "Spotify"
+}

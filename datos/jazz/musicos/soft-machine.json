@@ -1,0 +1,48 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "soft-machine",
+  "nombre": "Soft Machine",
+  "nacimiento": {
+    "anio": 1966,
+    "lugar": null
+  },
+  "muerte": null,
+  "instrumentos": [
+    "órgano",
+    "saxo",
+    "bajo eléctrico",
+    "batería"
+  ],
+  "corrientes": [
+    "fusion"
+  ],
+  "regiones": [
+    "reino-unido"
+  ],
+  "spotify": "https://open.spotify.com/artist/5A0MH7JfEBEMySevsmauds",
+  "resumen": "Banda de Canterbury que empezó en la psicodelia y terminó siendo pionera del jazz rock británico. Pasaron por ella Robert Wyatt, Mike Ratledge, Hugh Hopper, Elton Dean y Allan Holdsworth.",
+  "epocas": [
+    {
+      "titulo": "De la psicodelia al jazz",
+      "desde": 1970,
+      "hasta": 1970,
+      "texto": "",
+      "discoClave": {
+        "disco": "third-soft-machine",
+        "explicacion": "Cuatro temas largos que cambian de piel."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-soft-machine"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "third-soft-machine"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "nordicos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Bohus Sound, Gotemburgo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1FXFyWXLIdOVgjR0MaRa9y",
+    "tituloEnSpotify": "Tuesday Wonderland",
+    "via": "api-spotify"
+  },
+  "id": "tuesday-wonderland",
+  "titulo": "Tuesday Wonderland",
+  "credito": "Esbjörn Svensson Trio",
+  "lideres": [
+    "svensson"
+  ],
+  "grabacion": {
+    "desde": 2006,
+    "hasta": 2006,
+    "detalle": "Marzo de 2006"
+  },
+  "edicion": {
+    "anio": 2006,
+    "detalle": null
+  },
+  "sello": "ACT",
+  "musicos": [
+    {
+      "musico": "svensson",
+      "nombre": "Esbjörn Svensson",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Dan Berglund",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Magnus Öström",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Un trío de piano que suena como una banda de rock con modales de cámara. Empieza como un coral antiguo y de golpe el contrabajo ruge con distorsión; así todo el disco, entre la delicadeza y el estadio. \"Tuesday Wonderland\" y \"Goldwrap\" tienen melodías que se tararean a la primera."
+  ],
+  "ids": {
+    "musicbrainz": "2acbf27a-caaf-31b7-92fc-b68428f02eae",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Tuesday_Wonderland"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Tuesday Wonderland\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 29b95fd9-6c50-4bf6-93c3-2596be774561 (2006)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Fading Maid Preludium",
+      "duracion": 251
+    },
+    {
+      "titulo": "Tuesday Wonderland",
+      "duracion": 392
+    },
+    {
+      "titulo": "The Goldhearted Miner",
+      "duracion": 291
+    },
+    {
+      "titulo": "Brewery of Beggars",
+      "duracion": 503
+    },
+    {
+      "titulo": "Beggar's Blanket",
+      "duracion": 176
+    },
+    {
+      "titulo": "Dolores in a Shoestand",
+      "duracion": 533
+    },
+    {
+      "titulo": "Where We Used to Live",
+      "duracion": 267
+    },
+    {
+      "titulo": "Eighthundred Streets by Feet",
+      "duracion": 409
+    },
+    {
+      "titulo": "Goldwrap",
+      "duracion": 243
+    },
+    {
+      "titulo": "Sipping on the Solid Ground",
+      "duracion": 277
+    },
+    {
+      "titulo": "Fading Maid Postludium",
+      "duracion": 749
+    }
+  ],
+  "temasFuente": "Spotify"
+}

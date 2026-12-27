@@ -1,0 +1,139 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "30th Street, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0xr31or2qYglJpiX6pODjY",
+    "tituloEnSpotify": "A Tribute To Jack Johnson",
+    "via": "api-spotify"
+  },
+  "id": "a-tribute-to-jack-johnson",
+  "titulo": "A Tribute to Jack Johnson",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "18 de febrero y 7 de abril de 1970"
+  },
+  "edicion": {
+    "anio": 1971,
+    "detalle": "24 de febrero de 1971"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Grossman",
+      "instrumento": "saxo soprano"
+    },
+    {
+      "musico": "mclaughlin",
+      "nombre": "John McLaughlin",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Henderson",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": "cobham",
+      "nombre": "Billy Cobham",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Brock Peters",
+      "instrumento": "recitado"
+    },
+    {
+      "musico": null,
+      "nombre": "Bennie Maupin",
+      "instrumento": "clarinete bajo",
+      "nota": "en una parte de \"Yesternow\""
+    },
+    {
+      "musico": "sharrock",
+      "nombre": "Sonny Sharrock",
+      "instrumento": "guitarra eléctrica",
+      "nota": "en una parte de \"Yesternow\""
+    },
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano eléctrico",
+      "nota": "en una parte de \"Yesternow\""
+    },
+    {
+      "musico": "holland",
+      "nombre": "Dave Holland",
+      "instrumento": "bajo eléctrico",
+      "nota": "en una parte de \"Yesternow\""
+    },
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería",
+      "nota": "en una parte de \"Yesternow\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia. El segundo grupo no figuraba en el LP original.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "El disco más rockero de Miles, hecho para un documental sobre el boxeador Jack Johnson. \"Right Off\" empieza con un riff de John McLaughlin que parece improvisado en el momento, y Miles entra con una fuerza que no se le conocía. Son dos temas largos, sudor puro y una lección de cómo se arma tensión."
+  ],
+  "ids": {
+    "musicbrainz": "0ecf90fb-59ad-3194-b96b-57ad00e8bf1e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Jack_Johnson_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Jack Johnson (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición ac75288b-e9bb-4005-ab0b-cd39923887e0 (1971)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Right Off",
+      "duracion": 1613
+    },
+    {
+      "titulo": "Yesternow",
+      "duracion": 1534
+    }
+  ],
+  "temasFuente": "Spotify"
+}

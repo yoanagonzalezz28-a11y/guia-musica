@@ -1,0 +1,127 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "reino-unido"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "IBC, Londres; en vivo en Croydon y Birmingham",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7bJytEOVzTT0TIYfL18hU9",
+    "tituloEnSpotify": "Third",
+    "via": "api-spotify"
+  },
+  "id": "third-soft-machine",
+  "titulo": "Third",
+  "credito": "Soft Machine",
+  "lideres": [
+    "soft-machine"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "Enero a mayo de 1970"
+  },
+  "edicion": {
+    "anio": 1970,
+    "detalle": "Junio de 1970"
+  },
+  "sello": "CBS",
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Mike Ratledge",
+      "instrumento": "órgano, piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Robert Wyatt",
+      "instrumento": "batería, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Hugh Hopper",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Elton Dean",
+      "instrumento": "saxo alto, saxello",
+      "nota": "en \"Facelift\", \"Slightly All The Time\" y \"Out-Bloody-Rageous\""
+    },
+    {
+      "musico": null,
+      "nombre": "Lyn Dobson",
+      "instrumento": "flauta, saxo soprano",
+      "nota": "en \"Facelift\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Hastings",
+      "instrumento": "flauta, clarinete bajo",
+      "nota": "en \"Slightly All The Time\" y \"Out-Bloody-Rageous\""
+    },
+    {
+      "musico": null,
+      "nombre": "Nick Evans",
+      "instrumento": "trombón",
+      "nota": "en \"Slightly All The Time\" y \"Out-Bloody-Rageous\""
+    },
+    {
+      "musico": null,
+      "nombre": "Rab Spall",
+      "instrumento": "violín",
+      "nota": "en \"Moon In June\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Cuatro temas, uno por cara, y una banda psicodélica de Canterbury que se va convirtiendo en otra cosa ante nuestros oídos. Hay órgano distorsionado, vientos de jazz, cintas aceleradas y un sonido áspero, de sótano. En el medio está \"Moon in June\", la despedida de Robert Wyatt como cantante del grupo: frágil, rara y preciosa."
+  ],
+  "ids": {
+    "musicbrainz": "9fabbd9f-c6a2-3773-91ce-6ef937d47daa",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Third_(Soft_Machine_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Third (Soft Machine album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 941941d2-4ef9-4975-a91f-dcec92dafd84 (1991)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Facelift",
+      "duracion": 1126
+    },
+    {
+      "titulo": "Slightly All The Time",
+      "duracion": 1092
+    },
+    {
+      "titulo": "Moon In June",
+      "duracion": 1147
+    },
+    {
+      "titulo": "Out-Bloody-Rageous",
+      "duracion": 1154
+    }
+  ],
+  "temasFuente": "Spotify"
+}

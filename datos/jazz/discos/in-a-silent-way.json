@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "CBS 30th Street, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0Hs3BomCdwIWRhgT57x22T",
+    "tituloEnSpotify": "In A Silent Way",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "in-a-silent-way",
+  "titulo": "In a Silent Way",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1969,
+    "hasta": 1969,
+    "detalle": "18 de febrero de 1969"
+  },
+  "edicion": {
+    "anio": 1969,
+    "detalle": "30 de julio de 1969"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo soprano"
+    },
+    {
+      "musico": "mclaughlin",
+      "nombre": "John McLaughlin",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano eléctrico"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano eléctrico"
+    },
+    {
+      "musico": "zawinul",
+      "nombre": "Joe Zawinul",
+      "instrumento": "piano eléctrico, órgano"
+    },
+    {
+      "musico": "holland",
+      "nombre": "Dave Holland",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "tonyw",
+      "nombre": "Tony Williams",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Tres teclados eléctricos, una guitarra que casi susurra y una batería que apenas marca: el jazz entra en la electricidad en puntas de pie. Teo Macero armó los dos temas largos cortando y repitiendo cintas de una sola sesión. Es hipnótico y sereno, y una de las mejores puertas para entrar al Miles eléctrico."
+  ],
+  "ids": {
+    "musicbrainz": "7d0a9612-7636-34fe-84d9-445c8df9c0f3",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "In_a_Silent_Way"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"In a Silent Way\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 47873c43-4337-4d3b-9bf2-959f85a7cec1 (1969)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Shhh / Peaceful",
+      "duracion": 1098
+    },
+    {
+      "titulo": "In a Silent Way",
+      "duracion": 1193
+    }
+  ],
+  "temasFuente": "Spotify"
+}

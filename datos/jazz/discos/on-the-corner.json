@@ -1,0 +1,187 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Columbia 52nd Street, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4K7w2LiKZz0CyHXl6OtkOu",
+    "tituloEnSpotify": "On The Corner",
+    "via": "api-spotify"
+  },
+  "id": "on-the-corner",
+  "titulo": "On the Corner",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": "1 y 6 de junio y 7 de julio de 1972"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": "11 de octubre de 1972"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Henderson",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Don Alias",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Hart",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Foster",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "James Mtume",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Carlos Garnett",
+      "instrumento": "saxo soprano, saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Liebman",
+      "instrumento": "saxo soprano, saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Bennie Maupin",
+      "instrumento": "clarinete bajo"
+    },
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano eléctrico, sintetizador"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano eléctrico, órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Harold \"Ivory\" Williams",
+      "instrumento": "piano eléctrico"
+    },
+    {
+      "musico": "lonnie-liston-smith",
+      "nombre": "Lonnie Liston Smith",
+      "instrumento": "piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Cedric Lawson",
+      "instrumento": "órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Creamer",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": "mclaughlin",
+      "nombre": "John McLaughlin",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Khalil Balakrishna",
+      "instrumento": "sitar eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Collin Walcott",
+      "instrumento": "sitar eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Buckmaster",
+      "instrumento": "violonchelo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Badal Roy",
+      "instrumento": "tabla"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Un solo acorde, un bajo que no afloja y capas de percusión, tablas, wah-wah y sitar que se amontonan como el ruido de una esquina. En 1972 la crítica de jazz lo destrozó y vendió poquísimo; con los años lo reivindicaron los oyentes del hip hop y la electrónica. No busques solos: dejate llevar por el ritmo."
+  ],
+  "ids": {
+    "musicbrainz": "d8ced714-bc46-3657-9076-8577c9d50231",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "On_the_Corner"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"On the Corner\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición d0ef45e2-4cf0-42bc-9562-e21c425dff31 (1972)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "On the Corner / New York Girl / Thinkin' of One Thing and Doin' Another / Vote for Miles",
+      "duracion": 1199
+    },
+    {
+      "titulo": "Black Satin",
+      "duracion": 320
+    },
+    {
+      "titulo": "One and One",
+      "duracion": 369
+    },
+    {
+      "titulo": "Helen Butte / Mr. Freedom X",
+      "duracion": 1398
+    }
+  ],
+  "temasFuente": "Spotify"
+}

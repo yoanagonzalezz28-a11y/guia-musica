@@ -1,0 +1,48 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "id": "mal-waldron",
+  "nombre": "Mal Waldron",
+  "nacimiento": {
+    "anio": 1925,
+    "lugar": "Nueva York"
+  },
+  "muerte": {
+    "anio": 2002
+  },
+  "instrumentos": [
+    "piano",
+    "composición"
+  ],
+  "corrientes": [
+    "ecm"
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "spotify": "https://open.spotify.com/artist/4cP0bprQSFtZdI9QEKKZA3",
+  "resumen": "Pianista de toque oscuro y obsesivo. Acompañó a Billie Holiday en sus últimos años y escribió \"Soul Eyes\" para Coltrane. Tras una crisis de salud en 1963 tuvo que reaprender a tocar, y siguió su carrera en Europa.",
+  "epocas": [
+    {
+      "titulo": "Europa",
+      "desde": 1969,
+      "hasta": 1969,
+      "texto": "",
+      "discoClave": {
+        "disco": "free-at-last",
+        "explicacion": "El primer disco del sello ECM."
+      },
+      "discos": []
+    }
+  ],
+  "fuentes": [
+    "wp-mal-waldron"
+  ],
+  "respaldo": [],
+  "discosEsenciales": [
+    "free-at-last"
+  ]
+}

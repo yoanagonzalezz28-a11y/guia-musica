@@ -1,0 +1,79 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "ECM 1035-37",
+  "lugar": "Épalinges, cerca de Lausana, y Kleiner Sendesaal, Bremen",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2CMCLp7kOI8Be6rPaYyHeZ",
+    "tituloEnSpotify": "Solo-Concerts Bremen / Lausanne (Live)",
+    "deLaDiscotecaDeYoana": true
+  },
+  "id": "solo-concerts-bremen-lausanne",
+  "titulo": "Solo Concerts: Bremen/Lausanne",
+  "credito": "Keith Jarrett",
+  "lideres": [
+    "jarrett"
+  ],
+  "grabacion": {
+    "desde": 1973,
+    "hasta": 1973,
+    "detalle": "20 de marzo y 12 de julio de 1973"
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": "Noviembre de 1973"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "jarrett",
+      "nombre": "Keith Jarrett",
+      "instrumento": "piano"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Dos noches, un piano y ningún plan: Jarrett se sienta e inventa durante más de dos horas. Pasa del góspel al folk y del trance a la tormenta, y cuando encuentra un motivo lo trabaja hasta sacarle música de adentro. Es anterior al célebre concierto de Colonia, y hay quien lo prefiere. Escuchalo por partes, sin apuro."
+  ],
+  "ids": {
+    "musicbrainz": "e64d5bbe-7494-3634-ac11-a4ac06b37144",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Solo_Concerts:_Bremen/Lausanne"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Solo Concerts: Bremen/Lausanne\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Bremen, July 12, 1973, Part I",
+      "duracion": 1083
+    },
+    {
+      "titulo": "Bremen, July 12, 1973, Part II",
+      "duracion": 2709
+    },
+    {
+      "titulo": "Lausanne, March 20, 1973",
+      "duracion": 3894
+    }
+  ],
+  "temasFuente": "Spotify"
+}

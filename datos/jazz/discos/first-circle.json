@@ -1,0 +1,123 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Power Station, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2JmaVWONJhR1O37mawKX2s",
+    "tituloEnSpotify": "First Circle",
+    "via": "api-spotify"
+  },
+  "id": "first-circle",
+  "titulo": "First Circle",
+  "credito": "Pat Metheny Group",
+  "lideres": [
+    "metheny"
+  ],
+  "grabacion": {
+    "desde": 1984,
+    "hasta": 1984,
+    "detalle": "15 a 19 de febrero de 1984"
+  },
+  "edicion": {
+    "anio": 1984,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "metheny",
+      "nombre": "Pat Metheny",
+      "instrumento": "guitarras, sitar eléctrico, Synclavier"
+    },
+    {
+      "musico": null,
+      "nombre": "Lyle Mays",
+      "instrumento": "piano, sintetizadores, órgano, trompeta, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Rodby",
+      "instrumento": "contrabajo, bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Wertico",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Pedro Aznar",
+      "instrumento": "voz, percusión, guitarras"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Acá entra Pedro Aznar, que venía de Serú Girán, y el grupo gana una voz. El tema que da nombre al disco, con palmas en un compás imposible y un final que levanta vuelo, es de los momentos más emocionantes de Metheny. También está \"Más allá\", en castellano. El disco ganó un Grammy."
+  ],
+  "ids": {
+    "musicbrainz": "a158e519-a40d-3ea6-866d-d34d90bc0604",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "First_Circle_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"First Circle (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 1095fab2-8acf-40c1-9d30-dd955500d6d4 (1984)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Forward March",
+      "duracion": 169
+    },
+    {
+      "titulo": "Yolanda, You Learn",
+      "duracion": 286
+    },
+    {
+      "titulo": "The First Circle",
+      "duracion": 552
+    },
+    {
+      "titulo": "If I Could",
+      "duracion": 415
+    },
+    {
+      "titulo": "Tell It All",
+      "duracion": 477
+    },
+    {
+      "titulo": "End Of The Game",
+      "duracion": 479
+    },
+    {
+      "titulo": "Mas Alla (Beyond)",
+      "duracion": 340
+    },
+    {
+      "titulo": "Praise",
+      "duracion": 258
+    }
+  ],
+  "temasFuente": "Spotify"
+}

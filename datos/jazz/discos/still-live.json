@@ -1,0 +1,117 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "ECM 1360/61",
+  "lugar": "Philharmonie, Múnich",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5rQaZGSxnTBpFvj5V2fp7P",
+    "tituloEnSpotify": "Still Live",
+    "via": "api-spotify"
+  },
+  "id": "still-live",
+  "titulo": "Still Live",
+  "credito": "Keith Jarrett Trio",
+  "lideres": [
+    "jarrett"
+  ],
+  "grabacion": {
+    "desde": 1986,
+    "hasta": 1986,
+    "detalle": "13 de julio de 1986"
+  },
+  "edicion": {
+    "anio": 1988,
+    "detalle": "Marzo de 1988"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "jarrett",
+      "nombre": "Keith Jarrett",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Gary Peacock",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "El trío que rejuveneció las canciones de siempre, en una gran noche de Múnich. \"My Funny Valentine\" llega después de una introducción larga y misteriosa, y \"Autumn Leaves\" corre como si se acabara de escribir. Los tres se siguen tan de cerca que cuesta saber quién propone. Uno de los mejores lugares para conocerlos."
+  ],
+  "ids": {
+    "musicbrainz": "c9e02421-4053-3517-a201-d759f669fe8d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Still_Live_(Keith_Jarrett_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Still Live (Keith Jarrett album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7421c2c7-56fc-4838-8c85-a78a81c0fffb (1988)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "My Funny Valentine",
+      "duracion": 651
+    },
+    {
+      "titulo": "Autumn Leaves",
+      "duracion": 624
+    },
+    {
+      "titulo": "When I Fall In Love",
+      "duracion": 503
+    },
+    {
+      "titulo": "The Song Is You",
+      "duracion": 1053
+    },
+    {
+      "titulo": "Come Rain Or Come Shine",
+      "duracion": 606
+    },
+    {
+      "titulo": "Late Lament",
+      "duracion": 520
+    },
+    {
+      "titulo": "You And The Night And The Music / Extension / Intro / Someday My Prince Will Come",
+      "duracion": 1148
+    },
+    {
+      "titulo": "Billie's Bounce",
+      "duracion": 546
+    },
+    {
+      "titulo": "I Remember Clifford",
+      "duracion": 241
+    }
+  ],
+  "temasFuente": "Spotify"
+}

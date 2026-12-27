@@ -1,0 +1,159 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "The Bomb Shelter, Los Ángeles",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6jRvDpOc9oi3sjQuoPK7if",
+    "tituloEnSpotify": "Shades Of Blue: Madlib Invades Blue Note",
+    "via": "api-spotify"
+  },
+  "id": "shades-of-blue",
+  "titulo": "Shades of Blue",
+  "credito": "Madlib",
+  "lideres": [
+    "madlib"
+  ],
+  "grabacion": {
+    "desde": 2003,
+    "hasta": 2003,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2003,
+    "detalle": "24 de junio de 2003"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "madlib",
+      "nombre": "Madlib",
+      "instrumento": "producción, instrumentos"
+    },
+    {
+      "musico": null,
+      "nombre": "M.E.D.",
+      "instrumento": "voz",
+      "nota": "en \"Please Set Me at Ease\""
+    },
+    {
+      "musico": null,
+      "nombre": "Dan Ubick",
+      "instrumento": "guitarra",
+      "nota": "en \"Stormy\""
+    },
+    {
+      "musico": null,
+      "nombre": "James King",
+      "instrumento": "flauta",
+      "nota": "en \"Stormy\""
+    },
+    {
+      "musico": null,
+      "nombre": "DJ Lord Such",
+      "instrumento": "bandejas",
+      "nota": "en \"Slim's Return\" y \"Montara\""
+    }
+  ],
+  "personalNota": "Personal según Wikipedia y MusicBrainz; no se cuentan los grupos con nombres inventados por Madlib. Suenan además fragmentos de grabaciones originales de Blue Note.",
+  "corrientes": [
+    "acid"
+  ],
+  "comentario": [
+    "Le abrieron el archivo de Blue Note a un fanático con un sampler, y salió esto. Madlib remezcla a Donald Byrd, Bobby Hutcherson o Gene Harris, y también vuelve a tocar clásicos como \"Footprints\" y \"Song for My Father\" con bandas de nombres inventados. Polvoriento, relajado y lleno de guiños para quien conozca los originales."
+  ],
+  "ids": {
+    "musicbrainz": "ce569c5b-b67b-3e0c-b4c0-04d916d13891",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Shades_of_Blue:_Madlib_Invades_Blue_Note"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Shades of Blue: Madlib Invades Blue Note\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición b883bdd1-5dca-46e8-bdb2-31f6b7dc9102 (2003)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Introduction",
+      "duracion": 33
+    },
+    {
+      "titulo": "Slim's Return",
+      "duracion": 236
+    },
+    {
+      "titulo": "Distant Land",
+      "duracion": 239
+    },
+    {
+      "titulo": "Mystic Bounce",
+      "duracion": 236
+    },
+    {
+      "titulo": "Stormy",
+      "duracion": 222
+    },
+    {
+      "titulo": "Blue Note Interlude",
+      "duracion": 42
+    },
+    {
+      "titulo": "Please Set Me At Ease",
+      "duracion": 303
+    },
+    {
+      "titulo": "Funky Blue Note",
+      "duracion": 188
+    },
+    {
+      "titulo": "Alfred Lion Interlude",
+      "duracion": 45
+    },
+    {
+      "titulo": "Stepping Into Tomorrow",
+      "duracion": 457
+    },
+    {
+      "titulo": "Andrew Hill Break",
+      "duracion": 67
+    },
+    {
+      "titulo": "Montara",
+      "duracion": 352
+    },
+    {
+      "titulo": "Song For My Father",
+      "duracion": 346
+    },
+    {
+      "titulo": "Footprints",
+      "duracion": 298
+    },
+    {
+      "titulo": "Peace/Dolphin Dance",
+      "duracion": 339
+    },
+    {
+      "titulo": "Outro",
+      "duracion": 17
+    }
+  ],
+  "temasFuente": "Spotify"
+}

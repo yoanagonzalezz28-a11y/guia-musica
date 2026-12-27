@@ -1,0 +1,167 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Columbia, Nueva York; en vivo en Shibuya Kokaido, Tokio",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4YONjOkR8gd9iMc2Z4cCfA",
+    "tituloEnSpotify": "I Sing The Body Electric",
+    "via": "api-spotify"
+  },
+  "id": "i-sing-the-body-electric",
+  "titulo": "I Sing the Body Electric",
+  "credito": "Weather Report",
+  "lideres": [
+    "zawinul"
+  ],
+  "grabacion": {
+    "desde": 1971,
+    "hasta": 1972,
+    "detalle": "Noviembre de 1971 y 13 de enero de 1972"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": "26 de mayo de 1972"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "zawinul",
+      "nombre": "Joe Zawinul",
+      "instrumento": "piano, piano eléctrico, sintetizador"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxos"
+    },
+    {
+      "musico": "vitous",
+      "nombre": "Miroslav Vitouš",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Eric Gravatt",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Dom Um Romão",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Andrew White",
+      "instrumento": "corno inglés",
+      "nota": "en \"Unknown Soldiers\""
+    },
+    {
+      "musico": null,
+      "nombre": "Hubert Laws",
+      "instrumento": "flauta",
+      "nota": "en \"Unknown Soldiers\""
+    },
+    {
+      "musico": null,
+      "nombre": "Wilmer Wise",
+      "instrumento": "trompeta",
+      "nota": "en \"Unknown Soldiers\""
+    },
+    {
+      "musico": null,
+      "nombre": "Yolande Bavan",
+      "instrumento": "voz",
+      "nota": "en \"Unknown Soldiers\""
+    },
+    {
+      "musico": null,
+      "nombre": "Joshie Armstrong",
+      "instrumento": "voz",
+      "nota": "en \"Unknown Soldiers\""
+    },
+    {
+      "musico": null,
+      "nombre": "Chapman Roberts",
+      "instrumento": "voz",
+      "nota": "en \"Unknown Soldiers\""
+    },
+    {
+      "musico": null,
+      "nombre": "Roger Powell",
+      "instrumento": "programación de sintetizador",
+      "nota": "en \"Unknown Soldiers\""
+    },
+    {
+      "musico": "towner",
+      "nombre": "Ralph Towner",
+      "instrumento": "guitarra de 12 cuerdas",
+      "nota": "en \"The Moors\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Un lado de estudio, con coros, sintetizadores y climas de película; el otro, en vivo en Tokio, con la banda en llamas. Es el Weather Report de los comienzos, más misterioso y libre que el de los éxitos. \"The Moors\" se abre con una guitarra de doce cuerdas de Ralph Towner que vale por sí sola."
+  ],
+  "ids": {
+    "musicbrainz": "35c24abc-f1b5-3908-b4e0-53517080afd1",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "I_Sing_the_Body_Electric_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"I Sing the Body Electric (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 9743befe-665f-4de8-b3d9-feedbe8e3872 (1972)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Unknown Soldiers",
+      "duracion": 477
+    },
+    {
+      "titulo": "The Moors",
+      "duracion": 280
+    },
+    {
+      "titulo": "Crystal",
+      "duracion": 436
+    },
+    {
+      "titulo": "Second Sunday In August",
+      "duracion": 249
+    },
+    {
+      "titulo": "Vertical Invader / T. H. / Dr. Honoris Causa",
+      "duracion": 640
+    },
+    {
+      "titulo": "Surucucu",
+      "duracion": 461
+    },
+    {
+      "titulo": "Directions",
+      "duracion": 275
+    }
+  ],
+  "temasFuente": "Spotify"
+}

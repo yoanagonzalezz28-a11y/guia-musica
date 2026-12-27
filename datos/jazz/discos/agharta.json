@@ -1,0 +1,121 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Festival Hall, Osaka",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7ACMLIVtCkZP7EzxzsZISW",
+    "tituloEnSpotify": "Agharta",
+    "via": "api-spotify"
+  },
+  "id": "agharta",
+  "titulo": "Agharta",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1975,
+    "hasta": 1975,
+    "detalle": "1 de febrero de 1975, concierto de la tarde"
+  },
+  "edicion": {
+    "anio": 1975,
+    "detalle": "Agosto de 1975, primero en Japón"
+  },
+  "sello": "CBS/Sony",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta, órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Sonny Fortune",
+      "instrumento": "saxo alto, saxo soprano, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Pete Cosey",
+      "instrumento": "guitarra eléctrica, sintetizador, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Reggie Lucas",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Henderson",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Al Foster",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "James Mtume",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Una tarde en Osaka, siete músicos y un muro de funk eléctrico que se abre y se cierra con un gesto de Miles. La guitarra de Pete Cosey es de otro planeta: ácida, enroscada, todavía moderna. Pocos meses después Miles dejó de tocar por varios años; esto es lo último antes del silencio, y es tremendo."
+  ],
+  "ids": {
+    "musicbrainz": "6356c6a7-99c5-345d-9758-f1194c61de23",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Agharta_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Agharta (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 328eabf3-3679-4458-bf14-a3ea172a6edc (1975)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Prelude (Part I)",
+      "duracion": 1561
+    },
+    {
+      "titulo": "Prelude, Pt. 2",
+      "duracion": 394
+    },
+    {
+      "titulo": "Maiysha",
+      "duracion": 740
+    },
+    {
+      "titulo": "Interlude",
+      "duracion": 1580
+    },
+    {
+      "titulo": "Theme From Jack Johnson",
+      "duracion": 1531
+    }
+  ],
+  "temasFuente": "Spotify"
+}

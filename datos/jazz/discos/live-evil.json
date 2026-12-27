@@ -1,0 +1,203 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "The Cellar Door, Washington, y Columbia Studio B, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4eK5DQxLCshZCUk6D5a8Q1",
+    "tituloEnSpotify": "Live - Evil",
+    "via": "api-spotify"
+  },
+  "id": "live-evil",
+  "titulo": "Live-Evil",
+  "credito": "Miles Davis",
+  "lideres": [
+    "miles"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "6 de febrero, 3 y 4 de junio (estudio) y 19 de diciembre de 1970 (en vivo)"
+  },
+  "edicion": {
+    "anio": 1971,
+    "detalle": "17 de noviembre de 1971"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "miles",
+      "nombre": "Miles Davis",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Gary Bartz",
+      "instrumento": "saxo alto, saxo soprano",
+      "nota": "en \"Sivad\", \"What I Say\", \"Funky Tonk\" y \"Inamorata and Narration By Conrad Roberts\""
+    },
+    {
+      "musico": "mclaughlin",
+      "nombre": "John McLaughlin",
+      "instrumento": "guitarra eléctrica",
+      "nota": "no toca en \"Nem um Talvez\" ni en \"Selim\""
+    },
+    {
+      "musico": "jarrett",
+      "nombre": "Keith Jarrett",
+      "instrumento": "piano eléctrico, órgano",
+      "nota": "no toca en \"Medley: Gemini / Double Image\""
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Henderson",
+      "instrumento": "bajo eléctrico",
+      "nota": "en \"Sivad\", \"What I Say\", \"Funky Tonk\" y \"Inamorata and Narration By Conrad Roberts\""
+    },
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "airto",
+      "nombre": "Airto Moreira",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Grossman",
+      "instrumento": "saxo soprano",
+      "nota": "en \"Little Church\", \"Nem um Talvez\" y \"Selim\""
+    },
+    {
+      "musico": "hermeto",
+      "nombre": "Hermeto Pascoal",
+      "instrumento": "batería, silbido, voz, piano eléctrico",
+      "nota": "en \"Little Church\", \"Nem um Talvez\" y \"Selim\""
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano eléctrico",
+      "nota": "en \"Little Church\", \"Nem um Talvez\" y \"Selim\""
+    },
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano eléctrico",
+      "nota": "en \"Little Church\", \"Medley: Gemini / Double Image\", \"Nem um Talvez\" y \"Selim\""
+    },
+    {
+      "musico": "holland",
+      "nombre": "Dave Holland",
+      "instrumento": "contrabajo, bajo eléctrico",
+      "nota": "en \"Little Church\" y \"Medley: Gemini / Double Image\""
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo",
+      "nota": "en \"Nem um Talvez\" y \"Selim\""
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo soprano",
+      "nota": "en \"Medley: Gemini / Double Image\""
+    },
+    {
+      "musico": "zawinul",
+      "nombre": "Joe Zawinul",
+      "instrumento": "piano eléctrico",
+      "nota": "en \"Medley: Gemini / Double Image\""
+    },
+    {
+      "musico": null,
+      "nombre": "Khalil Balakrishna",
+      "instrumento": "sitar eléctrico",
+      "nota": "en \"Medley: Gemini / Double Image\""
+    },
+    {
+      "musico": "cobham",
+      "nombre": "Billy Cobham",
+      "instrumento": "batería",
+      "nota": "en \"Medley: Gemini / Double Image\""
+    },
+    {
+      "musico": null,
+      "nombre": "Conrad Roberts",
+      "instrumento": "recitado",
+      "nota": "en \"Inamorata and Narration By Conrad Roberts\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Dos discos en uno: improvisaciones feroces grabadas en un club de Washington y, en el medio, miniaturas de estudio que parecen sueños. Varias de esas piezas breves son de Hermeto Pascoal, que también silba y canta en ellas. En las largas, Keith Jarrett en los teclados y Michael Henderson en el bajo son una máquina."
+  ],
+  "ids": {
+    "musicbrainz": "105ad848-00d2-39c4-8f0f-5a1b426358cd",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Live-Evil_(Miles_Davis_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Live-Evil (Miles Davis album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 34c2052d-254e-4bd2-85db-e39e2363c772 (1971)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Sivad",
+      "duracion": 917
+    },
+    {
+      "titulo": "Little Church",
+      "duracion": 197
+    },
+    {
+      "titulo": "Medley: Gemini / Double Image",
+      "duracion": 354
+    },
+    {
+      "titulo": "What I Say",
+      "duracion": 1272
+    },
+    {
+      "titulo": "Nem um Talvez",
+      "duracion": 243
+    },
+    {
+      "titulo": "Selim",
+      "duracion": 136
+    },
+    {
+      "titulo": "Funky Tonk",
+      "duracion": 1408
+    },
+    {
+      "titulo": "Inamorata and Narration By Conrad Roberts",
+      "duracion": 1589
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,151 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0zVWcCYxijtR8JcX5bBJfZ",
+    "tituloEnSpotify": "Heartcore",
+    "via": "api-spotify"
+  },
+  "id": "heartcore",
+  "titulo": "Heartcore",
+  "credito": "Kurt Rosenwinkel",
+  "lideres": [
+    "rosenwinkel"
+  ],
+  "grabacion": {
+    "desde": 2001,
+    "hasta": 2003,
+    "detalle": "2001 a 2003"
+  },
+  "edicion": {
+    "anio": 2003,
+    "detalle": "Agosto de 2003"
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "rosenwinkel",
+      "nombre": "Kurt Rosenwinkel",
+      "instrumento": "guitarra, teclados, batería, programación"
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Turner",
+      "instrumento": "saxo tenor, clarinete bajo",
+      "nota": "en \"Heartcore\", \"Blue Line\", \"Our Secret World\", \"dcba//>>\" y \"Tone Poem\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ben Street",
+      "instrumento": "contrabajo",
+      "nota": "en \"Blue Line\", \"All The Way To Rajasthan\", \"Our Secret World\", \"Love In The Modern World\" y \"Tone Poem\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jeff Ballard",
+      "instrumento": "batería",
+      "nota": "en \"Blue Line\", \"All The Way To Rajasthan\", \"Our Secret World\", \"dcba//>>\" y \"Tone Poem\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ethan Iverson",
+      "instrumento": "piano, teclados",
+      "nota": "en \"Our Secret World\" y \"dcba//>>\""
+    },
+    {
+      "musico": null,
+      "nombre": "Andrew D'Angelo",
+      "instrumento": "clarinete bajo",
+      "nota": "en \"Your Vision\""
+    },
+    {
+      "musico": null,
+      "nombre": "Mariano Gil",
+      "instrumento": "flauta",
+      "nota": "en \"Interlude\" y \"Love In The Modern World\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Un guitarrista de jazz encerrado con su computadora, armando ritmos de hip hop y capas de teclados en su propio estudio. Lo produjo junto con Q-Tip, de A Tribe Called Quest, y se nota: es nocturno, brumoso y lleno de detalles. \"Our Secret World\" tiene una de las grandes melodías de Rosenwinkel."
+  ],
+  "ids": {
+    "musicbrainz": "252c8f5d-496b-3f74-aae0-fa5066cc41d6",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Heartcore_(Kurt_Rosenwinkel_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Heartcore (Kurt Rosenwinkel album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición edb8e30a-e8b9-4ff5-8729-92dd90b8bbd3 (2003)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Heartcore",
+      "duracion": 517
+    },
+    {
+      "titulo": "Blue Line",
+      "duracion": 371
+    },
+    {
+      "titulo": "All The Way To Rajasthan",
+      "duracion": 419
+    },
+    {
+      "titulo": "Your Vision",
+      "duracion": 516
+    },
+    {
+      "titulo": "Interlude",
+      "duracion": 165
+    },
+    {
+      "titulo": "Our Secret World",
+      "duracion": 373
+    },
+    {
+      "titulo": "Dream/Memory?",
+      "duracion": 206
+    },
+    {
+      "titulo": "Love In The Modern World",
+      "duracion": 495
+    },
+    {
+      "titulo": "dcba//>>",
+      "duracion": 474
+    },
+    {
+      "titulo": "Thought About You",
+      "duracion": 344
+    },
+    {
+      "titulo": "Tone Poem",
+      "duracion": 187
+    }
+  ],
+  "temasFuente": "Spotify"
+}

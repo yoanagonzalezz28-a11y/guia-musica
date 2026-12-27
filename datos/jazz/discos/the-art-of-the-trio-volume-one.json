@@ -1,0 +1,117 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Mad Hatter, Los Ángeles",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3MIOYuA2uqGXFiwDbBK9Fc",
+    "tituloEnSpotify": "The Art of the Trio, Vol. 1",
+    "via": "api-spotify"
+  },
+  "id": "the-art-of-the-trio-volume-one",
+  "titulo": "The Art of the Trio, Volume One",
+  "credito": "Brad Mehldau",
+  "lideres": [
+    "mehldau"
+  ],
+  "grabacion": {
+    "desde": 1996,
+    "hasta": 1996,
+    "detalle": "4 y 5 de septiembre de 1996"
+  },
+  "edicion": {
+    "anio": 1997,
+    "detalle": "28 de enero de 1997"
+  },
+  "sello": "Warner Bros.",
+  "musicos": [
+    {
+      "musico": "mehldau",
+      "nombre": "Brad Mehldau",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Grenadier",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jorge Rossy",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "El comienzo de la serie que puso a Mehldau en el mapa. Toca viejas baladas y un \"Blackbird\" de los Beatles con la misma seriedad, y sus dos manos parecen tener ideas independientes. \"Blame It on My Youth\" es melancolía en estado puro. Elegante, introspectivo, ideal para empezar con él."
+  ],
+  "ids": {
+    "musicbrainz": "1fbcef48-bc5b-3df7-86ec-8b156ca86896",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Art_of_the_Trio_Volume_One"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Art of the Trio Volume One\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 78eace67-e96a-412e-9d0d-438f6fbb4e31 (1997)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Blame It on My Youth",
+      "duracion": 377
+    },
+    {
+      "titulo": "I Didn't Know What Time It Was",
+      "duracion": 391
+    },
+    {
+      "titulo": "Ron's Place",
+      "duracion": 391
+    },
+    {
+      "titulo": "Blackbird",
+      "duracion": 299
+    },
+    {
+      "titulo": "Lament for Linus",
+      "duracion": 279
+    },
+    {
+      "titulo": "Mignon's Song",
+      "duracion": 396
+    },
+    {
+      "titulo": "I Fall in Love Too Easily",
+      "duracion": 438
+    },
+    {
+      "titulo": "Lucid",
+      "duracion": 343
+    },
+    {
+      "titulo": "Nobody Else but Me",
+      "duracion": 456
+    }
+  ],
+  "temasFuente": "Spotify"
+}

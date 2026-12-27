@@ -1,0 +1,196 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2wGW87aOvooeJ5r8eTYg4W",
+    "tituloEnSpotify": "Here's To Life",
+    "via": "api-spotify"
+  },
+  "id": "here-s-to-life",
+  "titulo": "Here's to Life",
+  "credito": "Shirley Horn",
+  "lideres": [
+    "shirley-horn"
+  ],
+  "grabacion": {
+    "desde": 1991,
+    "hasta": 1991,
+    "detalle": "Septiembre de 1991"
+  },
+  "edicion": {
+    "anio": 1992,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "shirley-horn",
+      "nombre": "Shirley Horn",
+      "instrumento": "voz, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Charles Ables",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Williams",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Johnny Mandel",
+      "instrumento": "arreglos, dirección"
+    },
+    {
+      "musico": "marsalis",
+      "nombre": "Wynton Marsalis",
+      "instrumento": "trompeta",
+      "nota": "en \"A Time for Love\" y \"Quietly There\""
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Todd",
+      "instrumento": "corno francés",
+      "nota": "en \"Here's to Life\""
+    },
+    {
+      "musico": null,
+      "nombre": "Alan Broadbent",
+      "instrumento": "piano",
+      "nota": "en \"Here's To Life\" y \"Where Do You Start\""
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Domanico",
+      "instrumento": "contrabajo",
+      "nota": "en \"Here's To Life\", \"Where Do You Start\" y \"Return To Paradise\""
+    },
+    {
+      "musico": null,
+      "nombre": "Harvey Mason",
+      "instrumento": "batería, percusión",
+      "nota": "en \"Here's To Life\" y \"Where Do You Start\""
+    },
+    {
+      "musico": null,
+      "nombre": "James Walker",
+      "instrumento": "flauta",
+      "nota": "en \"How Am I To Know?\" y \"Return To Paradise\""
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Kujala",
+      "instrumento": "flauta",
+      "nota": "en \"Where Do You Start\" y \"Return To Paradise\""
+    },
+    {
+      "musico": null,
+      "nombre": "John Chiodini",
+      "instrumento": "guitarra",
+      "nota": "en \"Where Do You Start\""
+    },
+    {
+      "musico": null,
+      "nombre": "Ian Underwood",
+      "instrumento": "sintetizador",
+      "nota": "en \"Where Do You Start\""
+    },
+    {
+      "musico": null,
+      "nombre": "Luis Conte",
+      "instrumento": "percusión",
+      "nota": "en \"Return To Paradise\""
+    },
+    {
+      "musico": null,
+      "nombre": "Larry Bunker",
+      "instrumento": "vibráfono",
+      "nota": "en \"Quietly There\""
+    }
+  ],
+  "personalNota": "Personal según Wikipedia y MusicBrainz. Toca además una orquesta de cuerdas.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Nadie cantaba tan lento como Shirley Horn, ni lograba que el silencio pesara tanto. Johnny Mandel la envuelve en cuerdas de terciopelo, y ella dice cada palabra como si la estuviera pensando. La canción que da título al disco, un brindis por la vida con sus golpes incluidos, quedó como su firma."
+  ],
+  "ids": {
+    "musicbrainz": "e30ce9ae-8650-3520-a654-6451c0e1b3a2",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Here's_to_Life"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Here's to Life\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0e86a678-892a-423c-bd68-5da98b52648a (1992)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Here's To Life",
+      "duracion": 336
+    },
+    {
+      "titulo": "Come A Little Closer / Wild Is The Wind",
+      "duracion": 447
+    },
+    {
+      "titulo": "How Am I To Know?",
+      "duracion": 203
+    },
+    {
+      "titulo": "A Time For Love",
+      "duracion": 404
+    },
+    {
+      "titulo": "Where Do You Start",
+      "duracion": 276
+    },
+    {
+      "titulo": "You're Nearer",
+      "duracion": 211
+    },
+    {
+      "titulo": "Return To Paradise",
+      "duracion": 309
+    },
+    {
+      "titulo": "Isn't It A Pity?",
+      "duracion": 347
+    },
+    {
+      "titulo": "Quietly There",
+      "duracion": 368
+    },
+    {
+      "titulo": "If You Love Me (Really Love Me)",
+      "duracion": 363
+    },
+    {
+      "titulo": "Summer (Estaté)",
+      "duracion": 458
+    }
+  ],
+  "temasFuente": "Spotify"
+}

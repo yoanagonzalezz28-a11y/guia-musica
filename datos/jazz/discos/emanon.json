@@ -1,0 +1,128 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Avatar, Nueva York; Ciudad de Panamá, y The Barbican, Londres",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4Uguo06n5X81MwqGM9H2Ok",
+    "tituloEnSpotify": "EMANON",
+    "via": "api-spotify"
+  },
+  "id": "emanon",
+  "titulo": "Emanon",
+  "credito": "Wayne Shorter",
+  "lideres": [
+    "shorter"
+  ],
+  "grabacion": {
+    "desde": 2016,
+    "hasta": 2016,
+    "detalle": "2016"
+  },
+  "edicion": {
+    "anio": 2018,
+    "detalle": "14 de septiembre de 2018"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "danilo-perez",
+      "nombre": "Danilo Pérez",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "John Patitucci",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "blade",
+      "nombre": "Brian Blade",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Orpheus Chamber Orchestra",
+      "instrumento": "orquesta",
+      "nota": "en la suite de estudio"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Tres discos y una novela gráfica de ciencia ficción, a los ochenta y cinco años. El primero es una suite para cuarteto y orquesta de cámara; los otros dos, conciertos en Londres con versiones muy distintas de la misma música. El título es \"no name\" al revés, y un guiño a Dizzy Gillespie. Una despedida a lo grande."
+  ],
+  "ids": {
+    "musicbrainz": "450e28a4-bbca-4b6f-a05c-e2b322596259",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Emanon_(Wayne_Shorter_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Emanon (Wayne Shorter album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Pegasus",
+      "duracion": 895
+    },
+    {
+      "titulo": "Prometheus Unbound",
+      "duracion": 499
+    },
+    {
+      "titulo": "Lotus",
+      "duracion": 917
+    },
+    {
+      "titulo": "The Three Marias",
+      "duracion": 750
+    },
+    {
+      "titulo": "The Three Marias (en vivo en Londres)",
+      "duracion": 1651
+    },
+    {
+      "titulo": "Lost And Orbits Medley (en vivo en Londres)",
+      "duracion": 591
+    },
+    {
+      "titulo": "Lotus (en vivo en Londres)",
+      "duracion": 816
+    },
+    {
+      "titulo": "She Moves Through The Fair (en vivo en Londres)",
+      "duracion": 384
+    },
+    {
+      "titulo": "Adventures Aboard the Golden Mean (en vivo en Londres)",
+      "duracion": 271
+    },
+    {
+      "titulo": "Prometheus Unbound (en vivo en Londres)",
+      "duracion": 866
+    }
+  ],
+  "temasFuente": "Spotify"
+}

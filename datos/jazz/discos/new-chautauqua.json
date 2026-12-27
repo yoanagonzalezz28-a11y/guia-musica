@@ -1,0 +1,91 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Talent, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2FCg1tqAD1OR1oXkV4dRK5",
+    "tituloEnSpotify": "New Chautauqua",
+    "via": "api-spotify"
+  },
+  "id": "new-chautauqua",
+  "titulo": "New Chautauqua",
+  "credito": "Pat Metheny",
+  "lideres": [
+    "metheny"
+  ],
+  "grabacion": {
+    "desde": 1978,
+    "hasta": 1978,
+    "detalle": "Agosto de 1978"
+  },
+  "edicion": {
+    "anio": 1979,
+    "detalle": "Primavera boreal de 1979"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "metheny",
+      "nombre": "Pat Metheny",
+      "instrumento": "guitarra eléctrica, guitarra acústica, guitarra de 12 cuerdas, guitarra arpa, bajo eléctrico"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Metheny solo, grabándose encima de sí mismo: guitarras acústicas, eléctricas, de doce cuerdas y hasta una guitarra arpa. Suena a campo, a mañana y a música folk del medio oeste, con alguna zona de niebla en el medio. \"New Chautauqua\" y \"Daybreak\" son pura luz. Un disco chico y muy querible."
+  ],
+  "ids": {
+    "musicbrainz": "9cf670df-62a1-36fc-b842-b47bf3c3e295",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "New_Chautauqua"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"New Chautauqua\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "New Chautauqua",
+      "duracion": 316
+    },
+    {
+      "titulo": "Country Poem",
+      "duracion": 152
+    },
+    {
+      "titulo": "Long Ago Child / Fallen Star",
+      "duracion": 616
+    },
+    {
+      "titulo": "Hermitage",
+      "duracion": 337
+    },
+    {
+      "titulo": "Sueño Con Mexico",
+      "duracion": 356
+    },
+    {
+      "titulo": "Daybreak",
+      "duracion": 519
+    }
+  ],
+  "temasFuente": "Spotify"
+}
