@@ -1,0 +1,162 @@
+{
+  "id": "austin-tv",
+  "nombre": "Austin TV",
+  "enfoque": "instrumental",
+  "ciudad": "Ciudad de México",
+  "pais": "México",
+  "actividad": [
+    {
+      "desde": 2001,
+      "hasta": 2011
+    },
+    {
+      "desde": 2022,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Tocaban disfrazados y con máscaras para que nadie mirara quiénes eran. Su post-rock es tierno y melancólico, lleno de juguetes, teclados y melodías que se quedan.",
+  "integrantes": [
+    {
+      "nombre": "Chiosan",
+      "instrumento": "teclados, samplers",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2011
+        },
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Xnayer",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2011
+        },
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Chato",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Pasa",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2003
+        }
+      ]
+    },
+    {
+      "nombre": "Rata",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2011
+        },
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Totore",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2011
+        },
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Acky",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años de Rata y Totore son aproximados. También pasaron por la guitarra Isachar y Chavo, que en *Caballeros del albedrío* firma como Fando.",
+  "discoClave": {
+    "disco": "fontana-bella",
+    "explicacion": "Viene con un librito: el diario inventado de un anciano que vive solo en un bosque. \"Voló al cielo\", de trece minutos, es su pieza más ambiciosa.[^wp-fontana-bella]"
+  },
+  "etapas": [
+    {
+      "titulo": "Máscaras",
+      "desde": 2001,
+      "hasta": 2004,
+      "texto": "Dos de ellos vienen de bandas punk de la capital. Ocultan su identidad con trajes y máscaras para que importe solo la música.[^wp-austin-tv]",
+      "discos": [
+        "la-ultima-noche-del-mundo"
+      ]
+    },
+    {
+      "titulo": "De gira",
+      "desde": 2005,
+      "hasta": 2011,
+      "texto": "Componen su segundo disco en una casita en el bosque de Avándaro. Acompañan a Café Tacvba por Estados Unidos y tocan en Coachella. Se separan después del tercer disco.[^wp-austin-tv]",
+      "discos": [
+        "fontana-bella",
+        "caballeros-del-albedrio"
+      ]
+    },
+    {
+      "titulo": "El regreso",
+      "desde": 2022,
+      "hasta": null,
+      "texto": "Vuelven en 2022, y al año siguiente editan *Rizoma*. En 2024 tocan entero su primer disco en el Foro Alicia, cinco noches.[^wp-austin-tv]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5x0koyeJkLR4odx4gCD5lR",
+  "ids": {
+    "musicbrainz": "e4e829e0-5a9c-4b48-a694-b15fc7c18974",
+    "wikipedia": "Austin_TV"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-austin-tv",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-austin-tv",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

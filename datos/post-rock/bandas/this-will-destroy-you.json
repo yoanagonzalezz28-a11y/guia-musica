@@ -1,0 +1,160 @@
+{
+  "id": "this-will-destroy-you",
+  "nombre": "This Will Destroy You",
+  "enfoque": "instrumental",
+  "alias": [
+    "TWDY"
+  ],
+  "ciudad": "San Marcos",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2004,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Empezaron con el molde texano del crescendo y lo fueron ensuciando hasta volverlo una masa de ruido lento. Guitarras con mucho efecto, graves profundos y una tristeza sin adornos.",
+  "integrantes": [
+    {
+      "nombre": "Jeremy Galindo",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Christopher Royal King",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Raymond Brown",
+      "instrumento": "bajo, teclados",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2007
+        }
+      ]
+    },
+    {
+      "nombre": "Andrew Miller",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Donovan Jones",
+      "instrumento": "bajo, teclados",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2016
+        }
+      ]
+    },
+    {
+      "nombre": "Alex Bhore",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2016
+        }
+      ]
+    },
+    {
+      "nombre": "Jesse Kees",
+      "instrumento": "bajo, teclados",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Robi Gonzalez",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "MusicBrainz registra que King dejó la banda en 2020; Wikipedia lo sigue contando.",
+  "discoClave": {
+    "disco": "this-will-destroy-you",
+    "explicacion": "El equilibrio justo entre melodía y peso. \"The Mighty Rio Grande\" sonó en películas como *Moneyball* y *La habitación*.[^wp-this-will-destroy-you]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un demo que quedó",
+      "desde": 2004,
+      "hasta": 2008,
+      "texto": "En las primeras pruebas Galindo cantaba y no les gustó, así que siguieron sin voz. *Young Mountain* era un demo para vender en los shows. El segundo disco ya lo graban con John Congleton.[^wp-this-will-destroy-you][^wp-young-mountain]",
+      "discos": [
+        "young-mountain",
+        "this-will-destroy-you"
+      ]
+    },
+    {
+      "titulo": "El lado oscuro",
+      "desde": 2009,
+      "hasta": 2016,
+      "texto": "Con otra base rítmica se vuelven más pesados y más abstractos. *Another Language* sale después de un período muy difícil que casi los separa.[^wp-another-language]",
+      "discos": [
+        "tunnel-blanket",
+        "another-language"
+      ]
+    },
+    {
+      "titulo": "Dos partes y un restaurante",
+      "desde": 2017,
+      "hasta": null,
+      "texto": "Editan *New Others* en dos entregas, con pocas semanas de diferencia. *Vespertine* es la música que hicieron para un restaurante de California, una pieza por ambiente.[^wp-new-others-part-one][^mb-this-will-destroy-you]",
+      "discos": [
+        "new-others-part-one",
+        "new-others-part-two",
+        "vespertine"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0MG4LXIw7n4x0wjDc6WYXk",
+  "ids": {
+    "musicbrainz": "9512eed7-a1a9-4e2f-8cac-c10d1448c1ce",
+    "wikipedia": "This_Will_Destroy_You"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-this-will-destroy-you",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-this-will-destroy-you",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "neu",
+  "nombre": "Neu!",
+  "enfoque": "instrumental",
+  "ciudad": "Düsseldorf",
+  "pais": "Alemania",
+  "actividad": [
+    {
+      "desde": 1971,
+      "hasta": 1975
+    },
+    {
+      "desde": 1985,
+      "hasta": 1986
+    }
+  ],
+  "corrientes": [
+    "precursores"
+  ],
+  "resumen": "Klaus Dinger y Michael Rother salieron de Kraftwerk y se quedaron con lo mínimo: una batería que avanza sin parar y guitarras que flotan encima. Con tres discos armaron el molde que el post-rock usaría veinte años después.",
+  "etiqueta": "Se los asocia al krautrock. Entran como precursores: el ritmo recto y sostenido de Dinger, el *motorik*, es una de las bases del género.[^wp-neu]",
+  "integrantes": [
+    {
+      "nombre": "Klaus Dinger",
+      "instrumento": "batería, voz, guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 1971,
+          "hasta": 1975
+        },
+        {
+          "desde": 1985,
+          "hasta": 1986
+        }
+      ]
+    },
+    {
+      "nombre": "Michael Rother",
+      "instrumento": "guitarra, bajo, teclados",
+      "periodos": [
+        {
+          "desde": 1971,
+          "hasta": 1975
+        },
+        {
+          "desde": 1985,
+          "hasta": 1986
+        }
+      ]
+    },
+    {
+      "nombre": "Thomas Dinger",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1974,
+          "hasta": 1975
+        }
+      ]
+    },
+    {
+      "nombre": "Hans Lampe",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1974,
+          "hasta": 1975
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Eberhard Kranemann y Uli Trepte tocaron el bajo en vivo en 1972. El productor Conny Plank suele figurar como el miembro oculto del grupo.",
+  "discoClave": {
+    "disco": "neu",
+    "explicacion": "\"Hallogallo\" abre el disco con diez minutos de un solo pulso. No hay estribillo ni final: solo movimiento.[^wp-neu--disco]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos discos en Hamburgo",
+      "desde": 1971,
+      "hasta": 1973,
+      "texto": "Dejan Kraftwerk después de una grabación fallida con Conny Plank y se quedan con él como productor. El primer disco vende unas 35.000 copias en Alemania y casi nada afuera. En el segundo se les termina la plata a mitad de camino.[^wp-neu][^wp-neu--disco][^wp-neu-2]",
+      "discos": [
+        "neu",
+        "neu-2"
+      ]
+    },
+    {
+      "titulo": "Dos ideas en un disco",
+      "desde": 1974,
+      "hasta": 1975,
+      "texto": "Rother vuelve de trabajar con Cluster en Harmonia y quiere calma; Dinger quiere rock más agresivo. *Neu! '75* les da un lado a cada uno y es el último de la primera época.[^wp-neu-75]",
+      "discos": [
+        "neu-75"
+      ]
+    },
+    {
+      "titulo": "La vuelta corta",
+      "desde": 1985,
+      "hasta": 1986,
+      "texto": "Se juntan otra vez a mediados de los ochenta, sin llegar a terminar un disco en ese momento.[^wp-neu]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2CqEOngQOOMstJupNn6Hmf",
+  "ids": {
+    "musicbrainz": "adec1fc3-83c1-48f7-9e49-8347ac6d40b0",
+    "wikipedia": "Neu!"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-neu",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-neu",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

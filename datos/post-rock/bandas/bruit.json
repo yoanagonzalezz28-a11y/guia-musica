@@ -1,0 +1,103 @@
+{
+  "id": "bruit",
+  "nombre": "BRUIT ≤",
+  "enfoque": "instrumental",
+  "alias": [
+    "Bruit"
+  ],
+  "ciudad": "Toulouse",
+  "pais": "Francia",
+  "actividad": [
+    {
+      "desde": 2016,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Cuerdas, metales, electrónica y una bronca clara contra las máquinas que ordenan el mundo. Llevan esa idea hasta el final: su música no está en Spotify.",
+  "integrantes": [
+    {
+      "nombre": "Clément Libes",
+      "instrumento": "bajo, violín, teclados, grabación",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Théophile Antolinos",
+      "instrumento": "guitarra, banjo",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Julien Aoufi",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Luc Blanchot",
+      "instrumento": "chelo, sintetizador",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "MusicBrainz ubica el comienzo en 2016, pero no da los años de cada integrante.",
+  "discoClave": {
+    "disco": "the-machine-is-burning",
+    "explicacion": "Cuatro piezas que arrancan en la industria y terminan en el incendio, con clarinete y cornos entre las guitarras.[^mb-bruit]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos discos",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "El primero sale en 2021 y circula de boca en boca. Para el segundo graban un conjunto de guitarras en una iglesia y suman un coro.[^mb-bruit]",
+      "discos": [
+        "the-machine-is-burning",
+        "the-age-of-ephemerality"
+      ]
+    }
+  ],
+  "bandcamp": "https://bruitofficial.bandcamp.com/",
+  "ids": {
+    "musicbrainz": "749dd6b7-c4bc-4116-b889-91718c7b0cf7"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-bruit",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-the-machine-is-burning",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-the-age-of-ephemerality",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

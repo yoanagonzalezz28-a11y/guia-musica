@@ -1,0 +1,141 @@
+{
+  "id": "mono",
+  "nombre": "Mono",
+  "enfoque": "instrumental",
+  "ciudad": "Tokio",
+  "pais": "Japón",
+  "actividad": [
+    {
+      "desde": 1999,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Guitarras ahogadas en eco, piano, y muchas veces una orquesta de verdad. Su música avanza despacio, como una ceremonia, y termina en un volumen que se siente en el cuerpo.",
+  "etiqueta": "Rechazan la etiqueta post-rock: dicen que su meta es ir más allá de los géneros.[^wp-mono]",
+  "integrantes": [
+    {
+      "nombre": "Takaakira \"Taka\" Goto",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Hideki \"Yoda\" Suematsu",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tamaki Kunishi",
+      "instrumento": "bajo, piano, guitarra",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Yasunori Takada",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2017
+        }
+      ]
+    },
+    {
+      "nombre": "Dahm Majuri Cipolla",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "hymn-to-the-immortal-wind",
+    "explicacion": "El encuentro más logrado entre la banda y una orquesta. \"Ashes in the Snow\" resume todo lo que hacen en menos de doce minutos.[^wp-hymn-to-the-immortal-wind]"
+  },
+  "etapas": [
+    {
+      "titulo": "De Tokio a la ruta",
+      "desde": 1999,
+      "hasta": 2003,
+      "texto": "Goto pasa un año buscando músicos para una banda de rock sin voz. El primer disco sale por Tzadik, el sello de John Zorn, y tocan sin parar por Asia, Europa y América.[^wp-mono]",
+      "discos": [
+        "under-the-pipal-tree",
+        "one-step-more-and-you-die"
+      ]
+    },
+    {
+      "titulo": "Con Steve Albini",
+      "desde": 2004,
+      "hasta": 2009,
+      "texto": "Firman con Temporary Residence y empiezan a grabar en Chicago con Steve Albini, casi siempre en vivo y con cuerdas. Después de una pausa vuelven con una orquesta completa.[^wp-mono][^wp-hymn-to-the-immortal-wind]",
+      "discos": [
+        "walking-cloud",
+        "you-are-there",
+        "hymn-to-the-immortal-wind"
+      ]
+    },
+    {
+      "titulo": "Luz y oscuridad",
+      "desde": 2010,
+      "hasta": 2017,
+      "texto": "Dedican un disco a sus padres. En 2014 editan dos a la vez, uno luminoso y uno oscuro, y en 2016 se meten con el infierno. Takada, el baterista original, deja la banda en 2017.[^wp-mono]",
+      "discos": [
+        "for-my-parents",
+        "the-last-dawn",
+        "rays-of-darkness",
+        "requiem-for-hell"
+      ]
+    },
+    {
+      "titulo": "Nueva batería",
+      "desde": 2018,
+      "hasta": null,
+      "texto": "Entra Dahm Majuri Cipolla. Suman algo de electrónica, vientos y, por primera vez, la voz de Tamaki en un tema.[^wp-mono][^mb-mono]",
+      "discos": [
+        "nowhere-now-here",
+        "pilgrimage-of-the-soul",
+        "oath",
+        "snowdrop"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/53LVoipNTQ4lvUSJ61XKU3",
+  "ids": {
+    "musicbrainz": "ffe02aed-ef7e-4736-a186-c2f1dd55ce8d",
+    "wikipedia": "Mono_(Japanese_band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-mono",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-mono",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

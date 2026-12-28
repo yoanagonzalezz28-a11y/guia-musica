@@ -1,0 +1,185 @@
+{
+  "id": "red-sparowes",
+  "nombre": "Red Sparowes",
+  "enfoque": "instrumental",
+  "ciudad": "Los Ángeles",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2003,
+      "hasta": 2011
+    },
+    {
+      "desde": 2019,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "Un grupo de músicos de Isis, Neurosis y otras bandas que quiso dejar el grito de lado. La guitarra pedal steel, rara en este mundo, les da un aire de desierto.",
+  "integrantes": [
+    {
+      "nombre": "Bryant Clifford Meyer",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2011
+        },
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Greg Burns",
+      "instrumento": "bajo, pedal steel",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2011
+        },
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Josh Graham",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Jeff Caxide",
+      "instrumento": "guitarra, bajo",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2004
+        }
+      ]
+    },
+    {
+      "nombre": "Dana Berkowitz",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2004
+        }
+      ]
+    },
+    {
+      "nombre": "Andy Arahood",
+      "instrumento": "guitarra, bajo",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2011
+        },
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "David Clifford",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2011
+        },
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Brendan Tobin",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Emma Ruth Rundle",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2011
+        },
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "every-red-heart",
+    "explicacion": "Sin una sola palabra cantada cuenta un hecho histórico: los títulos, larguísimos, narran la campaña china contra los gorriones y la hambruna que siguió.[^wp-every-red-heart]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un proyecto paralelo",
+      "desde": 2003,
+      "hasta": 2005,
+      "texto": "Empieza como descanso de las bandas principales de cada uno. Los edita Neurot, el sello de Neurosis.[^wp-red-sparowes]",
+      "discos": [
+        "at-the-soundless-dawn"
+      ]
+    },
+    {
+      "titulo": "Banda de verdad",
+      "desde": 2006,
+      "hasta": 2011,
+      "texto": "Cambian de guitarristas varias veces. En 2009 entra Emma Ruth Rundle y graban el tercer disco con Toshi Kasai.[^wp-red-sparowes][^wp-the-fear-is-excruciating]",
+      "discos": [
+        "every-red-heart",
+        "the-fear-is-excruciating"
+      ]
+    },
+    {
+      "titulo": "Regreso",
+      "desde": 2019,
+      "hasta": null,
+      "texto": "Vuelven a reunirse en 2019 con la última formación.[^wp-red-sparowes]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4MT9A89Dq8xRJ9hMvvPiJw",
+  "ids": {
+    "musicbrainz": "5153eb0e-b6dd-4882-a24a-7d464c153962",
+    "wikipedia": "Red_Sparowes"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-red-sparowes",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-red-sparowes",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

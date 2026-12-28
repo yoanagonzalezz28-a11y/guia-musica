@@ -1,0 +1,135 @@
+{
+  "id": "bohren",
+  "nombre": "Bohren & der Club of Gore",
+  "enfoque": "instrumental",
+  "alias": [
+    "Bohren"
+  ],
+  "ciudad": "Mülheim an der Ruhr",
+  "pais": "Alemania",
+  "actividad": [
+    {
+      "desde": 1992,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "neoclasico-dark-jazz"
+  ],
+  "resumen": "Jazz de madrugada tocado a la velocidad del doom. Un golpe de platillo, una nota de saxo y mucho espacio: la música más lenta de este banco.",
+  "etiqueta": "Se los llama dark jazz o doom jazz. Ellos se describieron como una mezcla impía de baladas lentas de jazz y el peso de Black Sabbath.[^wp-bohren]",
+  "integrantes": [
+    {
+      "nombre": "Morten Gass",
+      "instrumento": "piano, órgano, melotrón, bajo de ocho cuerdas",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Robin Rodenberg",
+      "instrumento": "contrabajo, bajo",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Thorsten Benning",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Reiner Henseleit",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1996
+        }
+      ]
+    },
+    {
+      "nombre": "Christoph Clöser",
+      "instrumento": "saxo, piano eléctrico, vibráfono",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Desde 2016 son un trío y se reparten la batería. Tocaban juntos en bandas de hardcore desde 1988.",
+  "discoClave": {
+    "disco": "black-earth",
+    "explicacion": "Una hora larga en penumbra. Cuando el sello Ipecac lo reeditó en 2004, llegaron a Estados Unidos.[^wp-black-earth]"
+  },
+  "etapas": [
+    {
+      "titulo": "Guitarra",
+      "desde": 1992,
+      "hasta": 1996,
+      "texto": "Vienen del hardcore. Los primeros discos ya son lentísimos, pero todavía sin saxo.[^wp-bohren]",
+      "discos": []
+    },
+    {
+      "titulo": "Llega el saxo",
+      "desde": 1997,
+      "hasta": 2004,
+      "texto": "Christoph Clöser entra con el saxo donde antes había una guitarra, y la banda se acerca de lleno al jazz.[^wp-sunset-mission]",
+      "discos": [
+        "sunset-mission",
+        "black-earth"
+      ]
+    },
+    {
+      "titulo": "Variaciones de la noche",
+      "desde": 2005,
+      "hasta": 2015,
+      "texto": "Cada disco mueve una sola pieza: menos notas en *Geisterfaust*, órgano en *Dolores*, piano en *Piano Nights*. Thorsten Benning se va en 2015.[^wp-bohren][^wp-dolores]",
+      "discos": [
+        "geisterfaust",
+        "dolores",
+        "piano-nights"
+      ]
+    },
+    {
+      "titulo": "Trío",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "Siguen los tres, sin baterista fijo.[^wp-bohren]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4VpWzXVUAR2YyQuWQpNGAf",
+  "ids": {
+    "musicbrainz": "938df0a0-c650-4cf8-9b23-5ad8a5cb4805",
+    "wikipedia": "Bohren_&_der_Club_of_Gore"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-bohren",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-bohren",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

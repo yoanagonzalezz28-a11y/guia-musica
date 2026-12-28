@@ -1,0 +1,135 @@
+{
+  "id": "rachels",
+  "nombre": "Rachel's",
+  "enfoque": "instrumental",
+  "ciudad": "Louisville",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1991,
+      "hasta": 2012
+    }
+  ],
+  "corrientes": [
+    "neoclasico-dark-jazz"
+  ],
+  "resumen": "Música de cámara hecha por gente que venía del rock ruidoso. Piano, viola y chelo al frente; la guitarra, casi siempre atrás.",
+  "integrantes": [
+    {
+      "nombre": "Jason Noble",
+      "instrumento": "guitarra, bajo, teclados",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Christian Frederickson",
+      "instrumento": "viola",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Rachel Grimes",
+      "instrumento": "piano",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Eve Miller",
+      "instrumento": "chelo",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Edward Grimes",
+      "instrumento": "batería, vibráfono",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Greg King",
+      "instrumento": "percusión, películas",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 2012
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "El grupo cambiaba según el disco y las fuentes no dan años de entrada: los de esta lista son aproximados. El nombre no viene de Rachel Grimes: Noble ya lo usaba cuando tocaba solo.",
+  "discoClave": {
+    "disco": "music-for-egon-schiele",
+    "explicacion": "Solo piano, viola y chelo, escrito para una obra de teatro sobre el pintor Egon Schiele. Es el más simple y el más querido.[^wp-music-for-egon-schiele]"
+  },
+  "etapas": [
+    {
+      "titulo": "De Rodan a la sala de conciertos",
+      "desde": 1991,
+      "hasta": 1995,
+      "texto": "Jason Noble arranca solo, mientras toca en Rodan, una de las bandas fuertes de Louisville. Se le suman Christian Frederickson y Rachel Grimes. El primer disco reúne grabaciones de tres años.[^wp-rachels][^wp-handwriting]",
+      "discos": [
+        "handwriting"
+      ]
+    },
+    {
+      "titulo": "Pintores, barcos y mapas",
+      "desde": 1996,
+      "hasta": 2000,
+      "texto": "Cada disco tiene su tema: un pintor, el mar, la geografía de la Luna. En los créditos aparece Robert Weston, de Shellac.[^wp-music-for-egon-schiele][^wp-selenography]",
+      "discos": [
+        "music-for-egon-schiele",
+        "the-sea-and-the-bells",
+        "selenography"
+      ]
+    },
+    {
+      "titulo": "Teatro",
+      "desde": 2001,
+      "hasta": 2012,
+      "texto": "El último disco nace de una obra con la compañía SITI, de Nueva York. Noble muere de cáncer en agosto de 2012 y el grupo termina con él.[^wp-systems-layers][^wp-rachels]",
+      "discos": [
+        "systems-layers"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0sXLPUQAB1hir58hoQnxZa",
+  "ids": {
+    "musicbrainz": "7b16e4ca-a204-4158-8293-20cb44c11d88",
+    "wikipedia": "Rachel's"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-rachels",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-rachels",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

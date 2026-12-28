@@ -1,0 +1,108 @@
+{
+  "id": "dirty-three",
+  "nombre": "Dirty Three",
+  "enfoque": "instrumental",
+  "ciudad": "Melbourne",
+  "pais": "Australia",
+  "actividad": [
+    {
+      "desde": 1992,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "nacimiento"
+  ],
+  "resumen": "Violín, guitarra y batería, casi nunca voz. Warren Ellis toca el violín como si cantara, Jim White rodea el ritmo en vez de marcarlo y Mick Turner sostiene el paisaje.",
+  "integrantes": [
+    {
+      "nombre": "Warren Ellis",
+      "instrumento": "violín, piano, teclados",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mick Turner",
+      "instrumento": "guitarra, bajo, órgano",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jim White",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Turner pinta además las tapas de casi todos los discos.",
+  "discoClave": {
+    "disco": "ocean-songs",
+    "explicacion": "Un disco entero sobre el mar, lento y sin apuro por explotar. Lo grabó Steve Albini en Chicago, con David Grubbs en piano y armonio.[^wp-ocean-songs]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un violín con una bandita elástica",
+      "desde": 1992,
+      "hasta": 1996,
+      "texto": "En el primer show, Ellis ata un micrófono de guitarra a su violín con una goma y sale un sonido sucio, lleno de acople. Un casete grabado en el cuarto de Turner los hace conocidos en Melbourne. *Horse Stories* los lleva afuera.[^wp-dirty-three]",
+      "discos": [
+        "dirty-three",
+        "horse-stories"
+      ]
+    },
+    {
+      "titulo": "El mar y la calma",
+      "desde": 1997,
+      "hasta": 2005,
+      "texto": "Graban en Chicago y en Londres, cada vez más despacio. *Whatever You Love, You Are* gana un premio ARIA en 2000. *Cinder* prueba lo contrario: diecinueve piezas cortas y, por una vez, algunas voces.[^wp-whatever-you-love][^wp-cinder]",
+      "discos": [
+        "ocean-songs",
+        "whatever-you-love",
+        "she-has-no-strings-apollo",
+        "cinder"
+      ]
+    },
+    {
+      "titulo": "De vez en cuando",
+      "desde": 2006,
+      "hasta": null,
+      "texto": "Viven en ciudades distintas y tienen otros grupos; Ellis toca con Nick Cave and the Bad Seeds desde los noventa. Vuelven con un disco en 2012 y otro en 2024.[^wp-dirty-three]",
+      "discos": [
+        "toward-the-low-sun",
+        "love-changes-everything"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1QUsHFoDqNsC0W9AlNyHWF",
+  "ids": {
+    "musicbrainz": "af8bb921-4d67-4f0d-ba17-6215315f92e4",
+    "wikipedia": "Dirty_Three"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-dirty-three",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-dirty-three",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

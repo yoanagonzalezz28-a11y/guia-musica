@@ -1,0 +1,137 @@
+{
+  "id": "do-make-say-think",
+  "nombre": "Do Make Say Think",
+  "enfoque": "instrumental",
+  "ciudad": "Toronto",
+  "pais": "Canadá",
+  "actividad": [
+    {
+      "desde": 1995,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "montreal"
+  ],
+  "resumen": "Dos baterías, guitarras, bajo y vientos, con más calidez y más swing que sus compañeros de sello. Son de Toronto, pero su casa es Constellation, de Montreal.",
+  "integrantes": [
+    {
+      "nombre": "Ohad Benchetrit",
+      "instrumento": "guitarra, bajo, saxo, flauta",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Justin Small",
+      "instrumento": "guitarra, bajo, teclados",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Charles Spearin",
+      "instrumento": "bajo, guitarra, trompeta",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "James Payment",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dave Mitchell",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jason MacKenzie",
+      "instrumento": "teclados, efectos",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 2000
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Salvo la entrada de Mitchell, los años de comienzo son aproximados. En vivo y en los discos se suman vientos y violín, entre ellos Julie Penner, Jay Baird y Brian Cram.",
+  "discoClave": {
+    "disco": "winter-hymn",
+    "explicacion": "Tres grupos de tres piezas, grabados en una casa de campo y en el estudio propio. Es donde mejor se equilibran la melodía, el ruido y los vientos.[^wp-winter-hymn]"
+  },
+  "etapas": [
+    {
+      "titulo": "Cuatro verbos en la pared",
+      "desde": 1995,
+      "hasta": 2000,
+      "texto": "Ensayan música para una obra juvenil en un aula vacía. En las paredes estaban pintados cuatro verbos, y de ahí sale el nombre. Editan el primer disco por su cuenta y después lo toma Constellation.[^wp-do-make-say-think][^wp-do-make-say-think--disco]",
+      "discos": [
+        "do-make-say-think",
+        "goodbye-enemy-airship"
+      ]
+    },
+    {
+      "titulo": "Casas, granjas y vientos",
+      "desde": 2001,
+      "hasta": 2009,
+      "texto": "Graban en casas y graneros, y se mezclan solos. En 2007 se animan a poner voces invitadas en dos temas.[^wp-history-in-rust]",
+      "discos": [
+        "and-yet-and-yet",
+        "winter-hymn",
+        "history-in-rust",
+        "other-truths"
+      ]
+    },
+    {
+      "titulo": "Ocho años después",
+      "desde": 2010,
+      "hasta": null,
+      "texto": "*Stubborn Persistent Illusions* llega en 2017 y gana el premio Juno al mejor disco instrumental.[^wp-do-make-say-think]",
+      "discos": [
+        "stubborn-persistent-illusions"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1WudHeuEN3d18SXVos95mc",
+  "ids": {
+    "musicbrainz": "882d41ca-194d-405a-bfc5-b698ccfd77b4",
+    "wikipedia": "Do_Make_Say_Think"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-do-make-say-think",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-do-make-say-think",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

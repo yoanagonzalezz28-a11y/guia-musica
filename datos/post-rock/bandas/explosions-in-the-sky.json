@@ -1,0 +1,121 @@
+{
+  "id": "explosions-in-the-sky",
+  "nombre": "Explosions in the Sky",
+  "enfoque": "instrumental",
+  "alias": [
+    "EITS"
+  ],
+  "ciudad": "Austin",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1999,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Tres guitarras que se responden y una batería que las empuja. Cuentan historias sin decir una palabra, y su manera de llegar al clímax terminó en el cine, la televisión y cientos de bandas.",
+  "integrantes": [
+    {
+      "nombre": "Munaf Rayani",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mark Smith",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Michael James",
+      "instrumento": "guitarra, bajo, teclados",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Chris Hrasky",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "En vivo se suma un quinto músico. Carlos Torres ocupó ese lugar entre 2010 y 2018, y volvió en 2024.",
+  "discoClave": {
+    "disco": "the-earth-is-not-a-cold-dead-place",
+    "explicacion": "Cinco piezas sin un minuto de más. \"Your Hand in Mine\" se volvió su firma: una melodía simple que crece hasta emocionar.[^wp-explosions-in-the-sky]"
+  },
+  "etapas": [
+    {
+      "titulo": "Fuegos artificiales",
+      "desde": 1999,
+      "hasta": 2002,
+      "texto": "Se llamaban Breaker Morant. La noche de su primera grabación en una radio, Hrasky comentó los fuegos artificiales que se veían afuera, y ahí apareció el nombre. Del debut hicieron solo trescientas copias. El sello Temporary Residence los fichó sin terminar de escuchar el demo.[^wp-explosions-in-the-sky][^wp-how-strange-innocence]",
+      "discos": [
+        "how-strange-innocence",
+        "those-who-tell-the-truth"
+      ]
+    },
+    {
+      "titulo": "La banda sonora de todo",
+      "desde": 2003,
+      "hasta": 2011,
+      "texto": "*The Earth Is Not a Cold Dead Place* los hace conocidos fuera del género. *The Rescue* lo escriben a razón de un tema por día. Empiezan también a componer para el cine.[^wp-the-rescue][^wp-explosions-in-the-sky]",
+      "discos": [
+        "the-earth-is-not-a-cold-dead-place",
+        "the-rescue",
+        "all-of-a-sudden",
+        "take-care"
+      ]
+    },
+    {
+      "titulo": "Otras formas",
+      "desde": 2012,
+      "hasta": null,
+      "texto": "*The Wilderness* cambia los crescendos largos por piezas cortas con electrónica. En 2023 sale *End*, que a pesar del título no es una despedida.[^wp-the-wilderness][^wp-end]",
+      "discos": [
+        "the-wilderness",
+        "end"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1uQWmt1OhuHGRKmZ2ZcL6p",
+  "ids": {
+    "musicbrainz": "4236acde-2ce2-441c-a3d4-38d55f1b5474",
+    "wikipedia": "Explosions_in_the_Sky"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-explosions-in-the-sky",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-explosions-in-the-sky",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

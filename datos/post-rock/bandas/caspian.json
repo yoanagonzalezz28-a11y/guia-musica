@@ -1,0 +1,157 @@
+{
+  "id": "caspian",
+  "nombre": "Caspian",
+  "enfoque": "instrumental",
+  "ciudad": "Beverly",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2003,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Hasta cuatro guitarras a la vez, tocadas con la fuerza de una banda de rock pesado y el cuidado de quien arma una melodía. Son la cara más física del crescendo.",
+  "integrantes": [
+    {
+      "nombre": "Philip Jamieson",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Calvin Joss",
+      "instrumento": "guitarra, pedal steel",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Chris Friedrich",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2013
+        }
+      ]
+    },
+    {
+      "nombre": "Joe Vickers",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2018
+        }
+      ]
+    },
+    {
+      "nombre": "Erin Burke-Moran",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2021
+        }
+      ]
+    },
+    {
+      "nombre": "Jonny Ashburn",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jani Zubkovs",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Justin Forrest",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "waking-season",
+    "explicacion": "Con el productor Matt Bayles suman teclados, voces tratadas y ritmos programados, sin perder fuerza. \"Gone in Bloom and Bough\" lo muestra en diez minutos.[^wp-waking-season]"
+  },
+  "etapas": [
+    {
+      "titulo": "Autos y giras",
+      "desde": 2003,
+      "hasta": 2008,
+      "texto": "Todavía buscaban cantante y no tenían nombre cuando dieron su primer show, en agosto de 2004. Con un EP y un disco recorren Estados Unidos de punta a punta.[^wp-caspian]",
+      "discos": [
+        "you-are-the-conductor",
+        "the-four-trees"
+      ]
+    },
+    {
+      "titulo": "Cuatro guitarras",
+      "desde": 2009,
+      "hasta": 2013,
+      "texto": "Con Burke-Moran y Ashburn el sonido se agranda. En 2013 muere Chris Friedrich, el bajista fundador. El EP *Hymn for the Greatest Generation* está dedicado a él.[^wp-caspian]",
+      "discos": [
+        "tertia",
+        "waking-season",
+        "hymn-for-the-greatest-generation"
+      ]
+    },
+    {
+      "titulo": "Después de la pérdida",
+      "desde": 2014,
+      "hasta": null,
+      "texto": "*Dust and Disquiet* nace de ese duelo y lleva cuerdas, trompeta y algunas voces. Más tarde cambian de baterista y de productor, y en 2026 editan un disco con el nombre de la banda.[^wp-caspian][^mb-caspian]",
+      "discos": [
+        "dust-and-disquiet",
+        "on-circles",
+        "caspian"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4SXj7TVoA3bgfR8AVssACa",
+  "ids": {
+    "musicbrainz": "f8a5d80c-a6b7-414c-9482-c5d710171622",
+    "wikipedia": "Caspian_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-caspian",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-caspian",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

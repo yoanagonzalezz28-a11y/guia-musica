@@ -1,0 +1,171 @@
+{
+  "id": "we-lost-the-sea",
+  "nombre": "We Lost the Sea",
+  "enfoque": "instrumental",
+  "ciudad": "Sídney",
+  "pais": "Australia",
+  "actividad": [
+    {
+      "desde": 2007,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Tres guitarras, piano y una paciencia enorme para contar tragedias. Empezaron como banda pesada con cantante; cuando lo perdieron, siguieron sin voz y encontraron su sonido.",
+  "integrantes": [
+    {
+      "nombre": "Mark Owen",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Chris Torpy",
+      "instrumento": "voz",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2013
+        }
+      ]
+    },
+    {
+      "nombre": "Nathaniel D'Ugo",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2023
+        }
+      ]
+    },
+    {
+      "nombre": "Brendon Warner",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2016
+        }
+      ]
+    },
+    {
+      "nombre": "Grant Warner",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Kieran Elliott",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mathew Kelly",
+      "instrumento": "piano, teclados",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Matt Harvey",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Carl Whitbread",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Alasdair Belling",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2023,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "departure-songs",
+    "explicacion": "Cada pieza cuenta un viaje sin regreso, de un buzo que no volvió a subir al transbordador Challenger. Es de los discos de post-rock más queridos de la última década.[^wp-we-lost-the-sea][^mb-we-lost-the-sea]"
+  },
+  "etapas": [
+    {
+      "titulo": "Con voz",
+      "desde": 2007,
+      "hasta": 2013,
+      "texto": "Se arma con amigos de varias bandas de Campbelltown, en las afueras de Sídney, y llega a tener nueve integrantes. Graban dos discos pesados con Chris Torpy en la voz. Torpy muere en 2013.[^wp-we-lost-the-sea]",
+      "discos": []
+    },
+    {
+      "titulo": "Canciones de despedida",
+      "desde": 2014,
+      "hasta": 2018,
+      "texto": "Deciden no reemplazarlo. *Departure Songs*, pagado por ellos mismos y dedicado a él, los hace conocidos en todo el mundo.[^wp-we-lost-the-sea]",
+      "discos": [
+        "departure-songs"
+      ]
+    },
+    {
+      "titulo": "El fin del mundo y después",
+      "desde": 2019,
+      "hasta": null,
+      "texto": "*Triumph & Disaster* sale junto con un cuento ilustrado por la propia banda. Con otro baterista, en 2025 sale *A Single Flower*.[^wp-we-lost-the-sea][^mb-we-lost-the-sea]",
+      "discos": [
+        "triumph-and-disaster",
+        "a-single-flower"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/7GVByFFfFJYCzK4d8ZyL6s",
+  "ids": {
+    "musicbrainz": "cdf2c4db-a712-4ea1-a214-ff87845b0d19",
+    "wikipedia": "We_Lost_the_Sea"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-we-lost-the-sea",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-we-lost-the-sea",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

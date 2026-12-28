@@ -1,0 +1,129 @@
+{
+  "id": "65daysofstatic",
+  "nombre": "65daysofstatic",
+  "enfoque": "instrumental",
+  "alias": [
+    "65dos",
+    "65days"
+  ],
+  "ciudad": "Sheffield",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 2001,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Guitarras a todo volumen contra una computadora que dispara baterías imposibles. Tomaron el crescendo del post-rock y le sumaron drum and bass, ruido digital y urgencia.",
+  "integrantes": [
+    {
+      "nombre": "Paul Wolinski",
+      "instrumento": "teclados, programación, guitarra",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Joe Shrewsbury",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Iain Armstrong",
+      "instrumento": "programación",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2003
+        }
+      ]
+    },
+    {
+      "nombre": "Rob Jones",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Simon Wright",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Wikipedia ubica la entrada de Wright en 2003 y MusicBrainz en 2004.",
+  "discoClave": {
+    "disco": "the-fall-of-math",
+    "explicacion": "El choque entre la banda y la máquina en su forma más nerviosa. \"Retreat! Retreat!\" sigue siendo su grito de guerra.[^wp-the-fall-of-math]"
+  },
+  "etapas": [
+    {
+      "titulo": "Robar para empezar",
+      "desde": 2001,
+      "hasta": 2005,
+      "texto": "Arrancan mezclando éxitos pop ajenos en ediciones que no se podían vender. Con Rob Jones y Simon Wright se vuelven una banda y graban dos discos en Sheffield con Alan Smyth.[^wp-65daysofstatic]",
+      "discos": [
+        "the-fall-of-math",
+        "one-time-for-all-time"
+      ]
+    },
+    {
+      "titulo": "De la guitarra a la pista",
+      "desde": 2006,
+      "hasta": 2012,
+      "texto": "Primero hacen un disco largo y muy orgánico. Después giran hacia la música bailable, con sintetizadores al frente y Robert Smith, de The Cure, como invitado.[^wp-we-were-exploding-anyway]",
+      "discos": [
+        "the-destruction-of-small-ideas",
+        "we-were-exploding-anyway"
+      ]
+    },
+    {
+      "titulo": "Películas, juegos y algoritmos",
+      "desde": 2013,
+      "hasta": null,
+      "texto": "*Wild Light* junta las dos mitades. Escriben la música del videojuego *No Man's Sky* y prueban con composiciones generadas por programas.[^wp-65daysofstatic]",
+      "discos": [
+        "wild-light"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6DVVsQAnpHdJjb1nYuOQ6g",
+  "ids": {
+    "musicbrainz": "0cd12ab3-9628-45ef-a97b-ff18624f14a0",
+    "wikipedia": "65daysofstatic"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-65daysofstatic",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-65daysofstatic",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

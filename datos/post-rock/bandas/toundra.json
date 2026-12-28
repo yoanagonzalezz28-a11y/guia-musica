@@ -1,0 +1,147 @@
+{
+  "id": "toundra",
+  "nombre": "Toundra",
+  "enfoque": "instrumental",
+  "ciudad": "Madrid",
+  "pais": "España",
+  "actividad": [
+    {
+      "desde": 2007,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Riffs de metal, melodías claras y un aire de guitarra española que aparece cuando menos se lo espera. Son la banda instrumental más importante de España.",
+  "integrantes": [
+    {
+      "nombre": "Alberto Tocados",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Esteban Girón",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2025
+        }
+      ]
+    },
+    {
+      "nombre": "Víctor García-Tapia",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2013
+        }
+      ]
+    },
+    {
+      "nombre": "Guillermo \"Chucky\"",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Álex Pérez",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "David López \"Macón\"",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jorge García",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2025,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "El año del cambio de baterista y el de la salida de Girón son aproximados. En los créditos de los discos, Girón figura como Esteban Jiménez.",
+  "discoClave": {
+    "disco": "toundra-iv",
+    "explicacion": "Cuenta la huida de dos zorros durante un incendio. Es donde mejor se juntan la fuerza, los vientos y las cuerdas.[^wp-toundra]"
+  },
+  "etapas": [
+    {
+      "titulo": "Los números romanos",
+      "desde": 2007,
+      "hasta": 2013,
+      "texto": "Salen de la escena post-hardcore de Madrid. Los tres primeros discos no tienen título, solo un número. Con el tercero llegan a los festivales grandes.[^wp-toundra]",
+      "discos": [
+        "toundra",
+        "toundra-ii",
+        "toundra-iii"
+      ]
+    },
+    {
+      "titulo": "Hacia afuera",
+      "desde": 2014,
+      "hasta": 2022,
+      "texto": "Firman con un sello internacional. En el medio hacen un disco con el cantaor Niño de Elche, con el nombre de Exquirla, y le ponen música a la película muda *El gabinete del doctor Caligari*.[^wp-toundra]",
+      "discos": [
+        "toundra-iv",
+        "vortex",
+        "hex-toundra"
+      ]
+    },
+    {
+      "titulo": "Sello propio",
+      "desde": 2023,
+      "hasta": null,
+      "texto": "Después de una pausa vuelven en 2025 con Jorge García en guitarra. *Siete* sale por su sello, Grabaciones Strelka.[^wp-toundra]",
+      "discos": [
+        "siete"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3cgIU3hh7Y4pUsPgHB8aYT",
+  "ids": {
+    "musicbrainz": "68766d21-1668-4e06-b49d-e881446afc02",
+    "wikipedia": "Toundra"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-toundra",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-toundra",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

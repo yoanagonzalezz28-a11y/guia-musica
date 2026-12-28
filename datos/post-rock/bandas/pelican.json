@@ -1,0 +1,129 @@
+{
+  "id": "pelican",
+  "nombre": "Pelican",
+  "enfoque": "instrumental",
+  "ciudad": "Chicago",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2001,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "Metal lento y sin cantante, pero lleno de melodía. Mostraron que un riff pesado también puede sonar a primavera.",
+  "etiqueta": "Se los nombra como post-metal, doom o stoner tanto como post-rock.[^wp-pelican]",
+  "integrantes": [
+    {
+      "nombre": "Trevor de Brauw",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Laurent Schroeder-Lebec",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2012
+        },
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Bryan Herweg",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Larry Herweg",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dallas Thomas",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": 2020
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "the-fire-in-our-throats",
+    "explicacion": "El peso sigue ahí, pero entran las guitarras acústicas y una luz nueva. \"March to the Sea\" es su pieza más conocida.[^wp-the-fire-in-our-throats]"
+  },
+  "etapas": [
+    {
+      "titulo": "Hydra Head",
+      "desde": 2001,
+      "hasta": 2008,
+      "texto": "Graban el primer disco apurados, en un estudio a medio construir. El segundo se hace con tiempo en Electrical Audio y se nota.[^wp-australasia][^wp-the-fire-in-our-throats]",
+      "discos": [
+        "australasia",
+        "the-fire-in-our-throats",
+        "city-of-echoes"
+      ]
+    },
+    {
+      "titulo": "Cansancio y cambio",
+      "desde": 2009,
+      "hasta": 2021,
+      "texto": "Pasan a Southern Lord en su momento más oscuro, agotados de girar. En 2012 se va Schroeder-Lebec y lo reemplaza Dallas Thomas.[^wp-what-we-all-come-to-need][^wp-pelican]",
+      "discos": [
+        "what-we-all-come-to-need"
+      ]
+    },
+    {
+      "titulo": "Otra vez los cuatro",
+      "desde": 2022,
+      "hasta": null,
+      "texto": "Schroeder-Lebec vuelve en 2022. Con la formación original graban *Flickering Resonance*, que sale en mayo de 2025.[^wp-pelican][^mb-pelican]",
+      "discos": [
+        "flickering-resonance"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0Gq06EJlfPumvCdMsnkJFp",
+  "ids": {
+    "musicbrainz": "5a797e16-f69a-4957-820f-1152ec19d236",
+    "wikipedia": "Pelican_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-pelican",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-pelican",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

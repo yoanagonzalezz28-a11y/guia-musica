@@ -1,0 +1,156 @@
+{
+  "id": "tortoise",
+  "nombre": "Tortoise",
+  "enfoque": "instrumental",
+  "ciudad": "Chicago",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1990,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "resumen": "Una banda pensada desde el ritmo, con dos bajos al principio y varios bateristas que se pasan al vibráfono y la marimba. Mezclan dub, krautrock, minimalismo, electrónica y jazz sin que se note la costura.",
+  "integrantes": [
+    {
+      "nombre": "Doug McCombs",
+      "instrumento": "bajo, guitarra",
+      "periodos": [
+        {
+          "desde": 1990,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "John Herndon",
+      "instrumento": "batería, vibráfono, teclados",
+      "periodos": [
+        {
+          "desde": 1990,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "John McEntire",
+      "instrumento": "batería, sintetizador, grabación",
+      "periodos": [
+        {
+          "desde": 1990,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dan Bitney",
+      "instrumento": "percusión, batería, teclados",
+      "periodos": [
+        {
+          "desde": 1990,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Bundy K. Brown",
+      "instrumento": "bajo, guitarra",
+      "periodos": [
+        {
+          "desde": 1990,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "David Pajo",
+      "instrumento": "guitarra, bajo",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 1998
+        }
+      ]
+    },
+    {
+      "nombre": "Jeff Parker",
+      "instrumento": "guitarra, bajo",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años de entrada de los primeros integrantes son aproximados: la banda se formó de a poco desde 1990.",
+  "discoClave": {
+    "disco": "millions-now-living",
+    "explicacion": "\"Djed\" ocupa veinte minutos y cambia de piel varias veces, hasta que la cinta parece romperse. Mostró que el rock experimental también podía ser lindo.[^wp-tortoise]"
+  },
+  "etapas": [
+    {
+      "titulo": "Una base rítmica en alquiler",
+      "desde": 1990,
+      "hasta": 1995,
+      "texto": "Doug McCombs y John Herndon querían ofrecerse como base rítmica, a la manera de Sly and Robbie. No salió, pero se sumaron John McEntire, Bundy K. Brown y Dan Bitney. El primer disco trae dos bajos y tres percusionistas.[^wp-tortoise]",
+      "discos": [
+        "tortoise"
+      ]
+    },
+    {
+      "titulo": "El sonido de Chicago",
+      "desde": 1995,
+      "hasta": 1998,
+      "texto": "David Pajo, que venía de Slint, reemplaza a Brown. Después llega Jeff Parker, guitarrista de jazz, y la banda se pasa un año armando *TNT* en el estudio.[^wp-tortoise][^wp-tnt]",
+      "discos": [
+        "millions-now-living",
+        "tnt"
+      ]
+    },
+    {
+      "titulo": "Estudio propio",
+      "desde": 1999,
+      "hasta": 2016,
+      "texto": "Con McEntire al mando del estudio Soma prueban distorsión, sintetizadores y piezas más cortas. *Standards* sale de un Soma nuevo, con lugar para tocar todos juntos.[^wp-standards]",
+      "discos": [
+        "standards",
+        "its-all-around-you",
+        "beacons-of-ancestorship",
+        "the-catastrophist"
+      ]
+    },
+    {
+      "titulo": "El regreso",
+      "desde": 2017,
+      "hasta": null,
+      "texto": "Pasan nueve años sin disco nuevo. *Touch* sale en 2025 por International Anthem, un sello de Chicago cercano al jazz.[^mb-tortoise]",
+      "discos": [
+        "touch"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3WggbHDpj4rPKbL97zG5MQ",
+  "ids": {
+    "musicbrainz": "e0953daa-860f-4dc8-9f1a-b12587cdaf17",
+    "wikipedia": "Tortoise_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-tortoise",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-tortoise",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

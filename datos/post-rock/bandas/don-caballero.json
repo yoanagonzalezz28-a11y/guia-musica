@@ -1,0 +1,194 @@
+{
+  "id": "don-caballero",
+  "nombre": "Don Caballero",
+  "enfoque": "instrumental",
+  "alias": [
+    "Don Cab"
+  ],
+  "ciudad": "Pittsburgh",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1991,
+      "hasta": 2000
+    },
+    {
+      "desde": 2003,
+      "hasta": 2009
+    },
+    {
+      "desde": 2026,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "resumen": "La batería de Damon Che toca como si fuera el instrumento solista y las guitarras se encastran alrededor, en compases que cuesta contar. Son de los que inventaron el math rock.",
+  "etiqueta": "Casi siempre figuran como math rock, el primo más nervioso del post-rock.[^wp-don-caballero]",
+  "integrantes": [
+    {
+      "nombre": "Damon Che",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 2000
+        },
+        {
+          "desde": 2003,
+          "hasta": 2009
+        },
+        {
+          "desde": 2026,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Ian Williams",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 2000
+        },
+        {
+          "desde": 2026,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mike Banfield",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1999
+        }
+      ]
+    },
+    {
+      "nombre": "Pat Morris",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1993
+        },
+        {
+          "desde": 1997,
+          "hasta": 1998
+        }
+      ]
+    },
+    {
+      "nombre": "Matt Jencik",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1993,
+          "hasta": 1996
+        }
+      ]
+    },
+    {
+      "nombre": "Eric Emm",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2000
+        },
+        {
+          "desde": 2026,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Gene Doyle",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Jason Jouver",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Jeff Ellsworth",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2006
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "George Draguns y Dave Reid también pasaron por el bajo entre 1993 y 1995.",
+  "discoClave": {
+    "disco": "american-don",
+    "explicacion": "Quedan tres y suena a más: Ian Williams arma capas de guitarra mientras Che no se queda quieto. Es menos agresivo que los anteriores y el más admirado.[^wp-don-caballero]"
+  },
+  "etapas": [
+    {
+      "titulo": "Sin cantante",
+      "desde": 1991,
+      "hasta": 1996,
+      "texto": "Pensaban buscar una voz, pero los primeros ensayos los convencieron de seguir sin ella. Con Ian Williams graban un debut y un segundo disco de casi una hora. Después paran dos años.[^wp-don-caballero][^wp-don-caballero-2]",
+      "discos": [
+        "don-caballero-2"
+      ]
+    },
+    {
+      "titulo": "Regreso y ruptura",
+      "desde": 1997,
+      "hasta": 2000,
+      "texto": "Vuelve la formación del comienzo y las guitarras se ponen más finas. Con Eric Emm en el bajo quedan como trío, y se separan en 2000 por la tensión entre Williams y Che.[^wp-don-caballero]",
+      "discos": [
+        "what-burns-never-returns",
+        "american-don"
+      ]
+    },
+    {
+      "titulo": "Otra banda, el mismo nombre",
+      "desde": 2003,
+      "hasta": null,
+      "texto": "Che la rearma con músicos nuevos y saca dos discos hasta 2009. En 2026 anuncian la vuelta con Williams y Emm.[^wp-don-caballero]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/30h1cDhDvSG9RZlfBHmt9C",
+  "ids": {
+    "musicbrainz": "b93697af-a318-417a-b16e-a9eb47fbe2f8",
+    "wikipedia": "Don_Caballero"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-don-caballero",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-don-caballero",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

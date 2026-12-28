@@ -1,0 +1,117 @@
+{
+  "id": "jambinai",
+  "nombre": "Jambinai",
+  "enfoque": "instrumental",
+  "alias": [
+    "잠비나이"
+  ],
+  "ciudad": "Seúl",
+  "pais": "Corea del Sur",
+  "actividad": [
+    {
+      "desde": 2009,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Instrumentos tradicionales coreanos llevados al volumen del metal. El haegeum llora, el geomungo golpea como un bajo y la guitarra eléctrica termina de prender fuego todo.",
+  "integrantes": [
+    {
+      "nombre": "Kim Bo-mi",
+      "instrumento": "haegeum",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Lee Il-woo",
+      "instrumento": "guitarra, piri, taepyeongso, voz",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Sim Eun-yong",
+      "instrumento": "geomungo",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Yu Byeong-koo",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Choi Jae-hyuk",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años de Yu Byeong-koo y Choi Jae-hyuk son aproximados. El haegeum es un violín de dos cuerdas, el geomungo una cítara grave, y el piri y el taepyeongso son oboes.",
+  "discoClave": {
+    "disco": "a-hermitage",
+    "explicacion": "Su primer disco con distribución mundial, por el sello inglés Bella Union. Alterna furia y contemplación como ninguna otra banda del género.[^wp-jambinai]"
+  },
+  "etapas": [
+    {
+      "titulo": "Seúl",
+      "desde": 2009,
+      "hasta": 2015,
+      "texto": "Tres músicos de formación tradicional arman una banda de rock pesado. El debut gana el premio al mejor disco de fusión en los Korean Music Awards de 2013.[^wp-jambinai]",
+      "discos": [
+        "differance"
+      ]
+    },
+    {
+      "titulo": "El mundo",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "Los edita Bella Union. En 2018 tocan en la ceremonia de cierre de los Juegos Olímpicos de Invierno, con una orquesta de geomungos.[^wp-jambinai]",
+      "discos": [
+        "a-hermitage",
+        "onda"
+      ]
+    }
+  ],
+  "ids": {
+    "musicbrainz": "74c9db5a-cece-4381-afa8-a5f381901487",
+    "wikipedia": "Jambinai"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-jambinai",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-jambinai",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

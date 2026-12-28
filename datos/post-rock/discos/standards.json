@@ -1,0 +1,139 @@
+{
+  "id": "standards",
+  "titulo": "Standards",
+  "credito": "Tortoise",
+  "lideres": [
+    "tortoise"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2000,
+    "hasta": 2000,
+    "detalle": "2000"
+  },
+  "edicion": {
+    "anio": 2001,
+    "detalle": "20 de febrero de 2001"
+  },
+  "sello": "Thrill Jockey",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "John McEntire"
+  ],
+  "ingenieria": "John McEntire",
+  "estudios": [
+    "Soma, Chicago"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Dan Bitney",
+      "instrumento": "batería, percusión, vibráfono, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "John Herndon",
+      "instrumento": "batería, vibráfono, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Doug McCombs",
+      "instrumento": "bajo, guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "John McEntire",
+      "instrumento": "batería, sintetizador, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Jeff Parker",
+      "instrumento": "guitarra, bajo"
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "comentario": [
+    "\"Seneca\" empieza con un estallido de guitarra saturada, todo lo contrario de *TNT*. La sala nueva les permitió tocar juntos, y se nota en las baterías. Después lo ensuciaron con distorsión y sintetizadores."
+  ],
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/06yyCBmJlTtk572VzOZBIQ"
+  },
+  "ids": {
+    "musicbrainz": "98193de1-283d-37c5-8df4-c765561450f2",
+    "discogsMaster": "4050",
+    "wikidata": "Q3496585",
+    "wikipedia": "Standards_(Tortoise_album)"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Wikipedia da el 20 de febrero de 2001; MusicBrainz tiene una edición del 19."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-standards",
+      "acceso": "completa",
+      "aporta": "Grabación, edición y recepción del disco."
+    },
+    {
+      "fuente": "mb-tortoise",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Seneca",
+      "duracion": 380
+    },
+    {
+      "titulo": "Eros",
+      "duracion": 267
+    },
+    {
+      "titulo": "Benway",
+      "duracion": 286
+    },
+    {
+      "titulo": "Firefly",
+      "duracion": 237
+    },
+    {
+      "titulo": "Six Pack",
+      "duracion": 191
+    },
+    {
+      "titulo": "Eden 2",
+      "duracion": 129
+    },
+    {
+      "titulo": "Monica",
+      "duracion": 390
+    },
+    {
+      "titulo": "Blackjack",
+      "duracion": 248
+    },
+    {
+      "titulo": "Eden 1",
+      "duracion": 157
+    },
+    {
+      "titulo": "Speakeasy",
+      "duracion": 379
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "49236c2e-b664-3848-b2c2-ba8ae1352b94",
+  "portada": "https://dn711104.ca.archive.org/0/items/mbid-e5119f58-fd32-3144-9eef-a03708ae3047/mbid-e5119f58-fd32-3144-9eef-a03708ae3047-8213250772_thumb250.jpg"
+}

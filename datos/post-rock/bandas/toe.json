@@ -1,0 +1,114 @@
+{
+  "id": "toe",
+  "nombre": "toe",
+  "enfoque": "instrumental",
+  "ciudad": "Tokio",
+  "pais": "Japón",
+  "actividad": [
+    {
+      "desde": 2000,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Dos guitarras limpias, casi siempre sin distorsión, y uno de los bateristas más finos del rock. Es música complicada que nunca suena difícil.",
+  "etiqueta": "Muchas veces los clasifican como math rock. Comparten con el post-rock las texturas y la falta casi total de voz.[^wp-toe]",
+  "integrantes": [
+    {
+      "nombre": "Kashikura Takashi",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mino Takaaki",
+      "instrumento": "guitarra, grabación",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Yamane Satoshi",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Yamazaki Hirokazu",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "idle-plot",
+    "explicacion": "Casi una pieza sola partida en once: las guitarras apenas rozan las cuerdas y la batería lleva toda la emoción.[^wp-toe]"
+  },
+  "etapas": [
+    {
+      "titulo": "Después del grito",
+      "desde": 2000,
+      "hasta": 2006,
+      "texto": "Yamazaki y Yamane venían de una banda de screamo; Mino y Kashikura, de otra de rock. Juntos bajan el volumen. Fundan su sello, Machu Picchu.[^wp-toe]",
+      "discos": [
+        "idle-plot"
+      ]
+    },
+    {
+      "titulo": "Rhodes, guitarra acústica y voces",
+      "desde": 2007,
+      "hasta": 2015,
+      "texto": "Suman piano eléctrico, cuerdas de nylon y cantantes invitados. *Hear You* se acerca al hip hop.[^wp-for-long-tomorrow][^wp-toe]",
+      "discos": [
+        "for-long-tomorrow",
+        "hear-you"
+      ]
+    },
+    {
+      "titulo": "Nueve años",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "Tardan casi una década en editar el cuarto disco, que sale en julio de 2024.[^mb-toe]",
+      "discos": [
+        "now-i-see-the-light"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0rpKM0MniNkXM1SLSglYUZ",
+  "ids": {
+    "musicbrainz": "7ea8a523-b33d-4944-ad31-fad25a81d603",
+    "wikipedia": "Toe_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-toe",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-toe",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

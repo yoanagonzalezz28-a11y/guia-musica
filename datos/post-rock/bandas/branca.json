@@ -1,0 +1,83 @@
+{
+  "id": "branca",
+  "nombre": "Glenn Branca",
+  "enfoque": "instrumental",
+  "ciudad": "Nueva York",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1976,
+      "hasta": 2018
+    }
+  ],
+  "corrientes": [
+    "precursores"
+  ],
+  "resumen": "Compositor que llevó la guitarra eléctrica al tamaño de una orquesta: muchas a la vez, con afinaciones propias y a un volumen enorme. Venía del teatro experimental y del no wave de Nueva York.",
+  "etiqueta": "Es un compositor de vanguardia ligado al no wave, no una banda de post-rock. Entra como precursor por sus crescendos largos de guitarras en capas.[^wp-branca]",
+  "integrantes": [
+    {
+      "nombre": "Glenn Branca",
+      "instrumento": "composición, guitarra, dirección",
+      "periodos": [
+        {
+          "desde": 1976,
+          "hasta": 2018
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Cada obra tenía su propio grupo. Por el de los primeros años pasó Lee Ranaldo, después en Sonic Youth.",
+  "discoClave": {
+    "disco": "the-ascension",
+    "explicacion": "Cuatro guitarras, bajo y batería afinados para que las cuerdas resuenen entre sí. Es el paso del punk a algo parecido a una sinfonía.[^wp-the-ascension]"
+  },
+  "etapas": [
+    {
+      "titulo": "Del teatro al ruido",
+      "desde": 1976,
+      "hasta": 1979,
+      "texto": "Llega a Nueva York para hacer teatro experimental. Conoce a Jeffrey Lohn y termina armando dos bandas, The Static y Theoretical Girls.[^wp-branca]",
+      "discos": []
+    },
+    {
+      "titulo": "99 Records",
+      "desde": 1980,
+      "hasta": 1981,
+      "texto": "*Lesson No. 1* es la primera edición del sello 99 Records. Un año después, *The Ascension* vende más de diez mil copias, mucho para una música así.[^wp-lesson-no-1][^wp-the-ascension]",
+      "discos": [
+        "lesson-no-1",
+        "the-ascension"
+      ]
+    },
+    {
+      "titulo": "Sinfonías y una secuela",
+      "desde": 1982,
+      "hasta": 2018,
+      "texto": "Se dedica a obras largas para muchas guitarras. En 2010 vuelve al formato de banda con una segunda parte de *The Ascension*. Muere en mayo de 2018.[^wp-branca][^mb-branca]",
+      "discos": [
+        "the-ascension-the-sequel"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0eiyrB0ET8AbrR5s6rrLJr",
+  "ids": {
+    "musicbrainz": "7c0735b8-6444-47a3-a244-522fa7925834",
+    "wikipedia": "Glenn_Branca"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-branca",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-branca",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

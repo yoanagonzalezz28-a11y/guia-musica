@@ -1,0 +1,84 @@
+{
+  "derivaPendiente": [],
+  "regiones": [],
+  "musicosPendientes": [],
+  "sinRedescubrimiento": "Se define con la carga completa.",
+  "id": "precursores",
+  "nombre": "Precursores",
+  "lema": "Repetir, estirar, texturizar",
+  "tinta": "#7A5A34",
+  "tintaTexto": "#F3F5F6",
+  "periodo": {
+    "desde": 1968,
+    "hasta": 1985
+  },
+  "deriva": [],
+  "lugares": [
+    "Düsseldorf",
+    "Nueva York"
+  ],
+  "texto": [
+    "Nadie decía \"post-rock\" en los setenta, pero varias ideas ya estaban dando vueltas. En Alemania, un grupo de bandas dejó de mirar al blues y se puso a repetir. Neu! fijó un pulso recto, sin adornos, que parece no terminar nunca: se lo conoce como *motorik*.[^wp-neu]",
+    "En Nueva York, a fines de esa década, Glenn Branca puso a varias guitarras eléctricas a tocar como si fueran la sección de cuerdas de una orquesta. Entre notas casi iguales aparecen sonidos que nadie está tocando. Su sello editó los primeros discos de Sonic Youth.[^wp-branca][^wp-the-ascension]",
+    "Las dos ideas, el trance y la masa de guitarras, vuelven una y otra vez en este banco, desde Tortoise hasta Godspeed You! Black Emperor.[^wp-post-rock][^wp-tortoise]"
+  ],
+  "suena": [
+    "Un pulso fijo que no se detiene.",
+    "Pocos acordes, durante mucho tiempo.",
+    "Guitarras usadas como textura o como orquesta.",
+    "El estudio como un instrumento más."
+  ],
+  "hitos": [
+    {
+      "fecha": "1972",
+      "texto": "Sale el primer disco de Neu!, con \"Hallogallo\".[^wp-neu--disco]"
+    },
+    {
+      "fecha": "1981",
+      "texto": "Glenn Branca edita *The Ascension*.[^wp-the-ascension]"
+    },
+    {
+      "fecha": "1982",
+      "texto": "Branca funda Neutral, el primer sello de Sonic Youth.[^wp-branca]"
+    }
+  ],
+  "legado": "Dejaron la repetición y el volumen como herramientas para construir, sin necesidad de estrofa y estribillo.",
+  "musicos": [
+    "neu",
+    "branca"
+  ],
+  "discosEsenciales": [
+    {
+      "disco": "neu",
+      "porque": "El pulso que medio género iba a copiar."
+    },
+    {
+      "disco": "neu-75",
+      "porque": "Una mitad en calma y otra casi punk."
+    },
+    {
+      "disco": "the-ascension",
+      "porque": "Guitarras apiladas como una orquesta."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-neu",
+      "acceso": "completa",
+      "aporta": "El pulso motorik y la influencia de la banda."
+    },
+    {
+      "fuente": "wp-branca",
+      "acceso": "completa",
+      "aporta": "El sello Neutral y las piezas para guitarras."
+    },
+    {
+      "fuente": "wp-post-rock",
+      "acceso": "completa",
+      "aporta": "Influencias reconocidas del género."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}
