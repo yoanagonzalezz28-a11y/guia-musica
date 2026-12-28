@@ -4,13 +4,13 @@ import { cargarGenero } from './datos.mjs';
 
 const CABECERAS = { 'User-Agent': 'banco-de-musica/0.1 (proyecto educativo)', Accept: 'application/json' };
 const pausa = ms => new Promise(r => setTimeout(r, ms));
-const normalizar = s => String(s || '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/volume/g, 'vol').replace(/[^a-z0-9]/g, '');
+const normalizar = s => String(s || '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/volume/g, 'vol').replace(/[^\p{L}\p{N}]/gu, '');
 const coincide = (a, b) => { const x = normalizar(a), y = normalizar(b); return Boolean(x && y) && (x.includes(y) || y.includes(x)); };
 
-async function json(url) {
+async function json(url, extra = {}) {
   for (let i = 0; i < 3; i++) {
     try {
-      const r = await fetch(url, { headers: CABECERAS, signal: AbortSignal.timeout(20000) });
+      const r = await fetch(url, { headers: { ...CABECERAS, ...extra }, signal: AbortSignal.timeout(20000) });
       if (r.status === 429 || r.status === 503) { await pausa(4000); continue; }
       return r.ok ? await r.json() : { _estado: r.status };
     } catch { await pausa(1500); }
@@ -50,15 +50,20 @@ async function musicbrainz() {
   }
 }
 
+// La clave de Discogs sale de DISCOGS_TOKEN, en .env. Va solo en este pedido y nunca se imprime.
 async function discogs() {
+  const clave = process.env.DISCOGS_TOKEN ? { Authorization: `Discogs token=${process.env.DISCOGS_TOKEN}` } : {};
+  let bien = 0;
   for (const d of g.discos.filter(x => x.ids.discogsMaster)) {
-    const dg = await json(`https://api.discogs.com/masters/${d.ids.discogsMaster}`);
+    const dg = await json(`https://api.discogs.com/masters/${d.ids.discogsMaster}`, clave);
     // Sin credenciales, Discogs rechaza todo: se dice una vez y no se insiste.
     if (dg._estado === 401) { problemas++; console.log(`  ! Discogs pide credenciales (401): quedó sin revisar desde ${d.id}`); return; }
     if (dg._estado) avisar(d, `Discogs respondió ${dg._estado}`);
     else if (!coincide(dg.title, d.titulo) && !coincide(dg.title, d.tituloOriginal)) avisar(d, `el título en Discogs es "${dg.title}" (master ${d.ids.discogsMaster})`);
+    else bien++;
     await pausa(1100);
   }
+  console.log(`  · Discogs: ${bien} números confirmados`);
 }
 
 async function spotify() {
@@ -74,7 +79,18 @@ async function spotify() {
   }
 }
 
-await Promise.all([musicbrainz(), discogs(), spotify()]);
+// Los discos que van a Bandcamp: que la página exista y sea de ese disco.
+async function bandcamp() {
+  for (const d of g.discos.filter(x => x.spotify.estado === 'fuera' && /bandcamp\.com/.test(x.spotify.alternativas[0].url))) {
+    const r = await fetch(d.spotify.alternativas[0].url, { headers: CABECERAS, signal: AbortSignal.timeout(20000) }).catch(() => null);
+    const titulo = r?.ok ? (await r.text()).match(/<title>\s*([^<|]*)/)?.[1].replace(/&amp;/g, '&').replace(/&#39;/g, "'").trim() : null;
+    if (!titulo) avisar(d, `Bandcamp respondió ${r?.status || 'sin respuesta'}`);
+    else if (!coincide(titulo, d.titulo) && !coincide(titulo, d.tituloOriginal)) avisar(d, `el título en Bandcamp es "${titulo}"`);
+    await pausa(700);
+  }
+}
+
+await Promise.all([musicbrainz(), discogs(), spotify(), bandcamp()]);
 
 console.log(`\n${g.discos.length} discos revisados, ${confirmados} confirmados en MusicBrainz, ${problemas} avisos.`);
 process.exitCode = problemas ? 1 : 0;

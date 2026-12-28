@@ -99,6 +99,8 @@ En los géneros con `"fichaPrincipal": "banda"` (hoy, el post-rock) las fichas v
 | `discoClave`, `etapas` | Un disco clave por banda, y la historia por etapas (`titulo`, `desde`, `hasta`, `texto`, `discos`) |
 | `ids`, `spotify`, `respaldo`, `revision` | Igual que en las demás fichas |
 
+Un disco con `"discoteca": true` está en la biblioteca de Yoana: la ficha lo dice en una línea, y el link de Spotify es el de su archivo. La banda puede llevar `bandcamp` (la dirección principal) cuando no está en Spotify; en ese caso su botón va ahí.
+
 La ficha de disco suma `enfoque` (puede ser distinto del de su banda), `produccion` y `estudios` (listas; vacías si no se confirmaron), `ingenieria` y `formato` (`"EP"`).
 
 ### Género

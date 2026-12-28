@@ -662,7 +662,7 @@ const construir = {
       </header>
       <div class="contratapa-grilla">
         <div class="notas-tapa lectura">${d.compilacion ? `<p class="nota-datos">${textoRecopilacion(ctx, d)}</p>` : ''}${notas}
-          ${sp.fuera ? `<p class="ayuda">${esc(d.spotify.motivo)}${d.spotify.alternativas.slice(1).map(a => ` <a href="${esc(a.url)}" rel="noopener">${esc(a.texto)}</a>.`).join('')}</p>` : sp.verificado ? (d.spotify.dentroDe ? '<p class="ayuda">En Spotify se escucha dentro de una recopilación.</p>' : '') : '<p class="ayuda">Todavía no confirmamos un álbum exacto en Spotify, así que este link abre una búsqueda.</p>'}
+          ${d.discoteca ? '<p class="ayuda">Viene de la discoteca personal de quien arma el banco.</p>' : ''}${sp.fuera ? `<p class="ayuda">${esc(d.spotify.motivo)}${d.spotify.alternativas.slice(1).map(a => ` <a href="${esc(a.url)}" rel="noopener">${esc(a.texto)}</a>.`).join('')}</p>` : sp.verificado ? (d.spotify.dentroDe ? '<p class="ayuda">En Spotify se escucha dentro de una recopilación.</p>' : '') : '<p class="ayuda">Todavía no confirmamos un álbum exacto en Spotify, así que este link abre una búsqueda.</p>'}
         </div>
         <div class="columna-datos">
           <section class="marcas-disco" data-marca="${marca('disco', d.id)}" data-marca-titulo="${esc(d.titulo)}" aria-label="Tus marcas">

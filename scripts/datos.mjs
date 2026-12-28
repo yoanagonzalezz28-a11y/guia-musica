@@ -181,6 +181,7 @@ export function validar(g, fuentes) {
     revisarTexto(donde, resto);
   };
 
+  for (const c of g.corrientesPlanificadas || []) if (g.por.corriente.has(c.id)) err(`corriente ${c.id}`, 'ya está cargada: hay que sacarla de corrientesPlanificadas');
   for (const c of g.corrientes) {
     const d = `corriente ${c.id}`;
     base(d, c);
@@ -228,6 +229,7 @@ export function validar(g, fuentes) {
       if (!m.nombre || !m.instrumento) aviso(d, 'cada músico necesita nombre e instrumento');
     });
     if (x.portada && (!PORTADA.test(x.portada) || !x.ids.musicbrainz)) err(d, 'la portada necesita el id de MusicBrainz y una dirección de archive.org');
+    if (x.discoteca !== undefined && x.discoteca !== true) err(d, 'discoteca solo puede ser true');
     if (x.temas && !(x.temasFuente && x.temas.length && x.temas.every(t => t.titulo))) err(d, 'la lista de temas está incompleta');
     // De Spotify se guarda solo el link: sus condiciones no dejan guardar datos de su API.
     for (const k of Object.keys(x.spotify)) if (!CAMPOS_SPOTIFY.has(k)) err(d, `spotify.${k} no va en los datos`);
@@ -282,6 +284,7 @@ export function validar(g, fuentes) {
     if (!m.ciudad || !m.pais) aviso(d, 'necesita ciudad y país');
     if (!m.actividad?.length) err(d, 'necesita sus años de actividad');
     revisarEnfoque(d, m);
+    if (m.bandcamp && !/^https:\/\/[a-z0-9-]+\.bandcamp\.com\/$/.test(m.bandcamp)) err(d, 'link de Bandcamp con formato inválido');
     if (!m.integrantes?.length) aviso(d, 'necesita integrantes');
     const tramo = (de, t) => { if (!Number.isInteger(t.desde) || (t.hasta !== null && t.hasta < t.desde)) err(de, `tramo de años inválido: ${t.desde}–${t.hasta}`); };
     (m.actividad || []).forEach(t => tramo(d, t));

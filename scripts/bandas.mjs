@@ -30,7 +30,7 @@ export function paginaBanda({ g, m, ctx, discos, enfoque, URL, esc, unir, largoT
         <h1 style="--largo:${largoTitular(m.nombre)}">${esc(m.nombre)}</h1>
         <p class="heroe-datos">${m.corrientes.length === 1 ? 'Corriente' : 'Corrientes'}: ${unir(m.corrientes.map(c => enlaceCorriente(ctx, c)))}.${enfoque ? ` Enfoque: ${esc(enfoque.toLowerCase())}.` : ''}</p>
         <div class="afiche-banda" aria-hidden="true"></div>
-        <div class="musico-acciones" data-discos-de="${esc(discos.map(d => d.id).join(' '))}">${marcarMusico(m)}<a class="boton boton-chico" href="${esc(spotify)}" rel="noopener">${m.spotify ? 'Abrir en Spotify' : 'Buscar en Spotify'}</a></div>
+        <div class="musico-acciones" data-discos-de="${esc(discos.map(d => d.id).join(' '))}">${marcarMusico(m)}<a class="boton boton-chico" href="${esc(m.bandcamp || spotify)}" rel="noopener">${m.bandcamp ? 'Abrir en Bandcamp' : m.spotify ? 'Abrir en Spotify' : 'Buscar en Spotify'}</a></div>
       </header>
       <div class="lectura bloque"><p class="entrada">${ctx.texto(m.resumen)}</p>
       ${m.etiqueta ? `<p class="nota-datos"><strong>Sobre la etiqueta.</strong> ${ctx.texto(m.etiqueta)}</p>` : ''}</div>

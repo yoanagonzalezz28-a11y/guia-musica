@@ -8,7 +8,7 @@
     "construir": "node --env-file-if-exists=.env scripts/construir.mjs",
     "servir": "node --env-file-if-exists=.env scripts/construir.mjs && node scripts/servir.mjs",
     "servir:pages": "node --env-file-if-exists=.env scripts/construir.mjs && node scripts/servir.mjs --base /guia-musica/",
-    "verificar": "node scripts/verificar-fuentes.mjs",
+    "verificar": "node --env-file-if-exists=.env scripts/verificar-fuentes.mjs",
     "auditar": "node scripts/auditar.mjs",
     "verificar:podcasts": "node scripts/verificar-podcasts.mjs",
     "spotify": "node --env-file=.env scripts/spotify.mjs",
