@@ -5,6 +5,7 @@
   "lideres": [
     "orang"
   ],
+  "enfoque": "voz",
   "grabacion": {
     "desde": 1994,
     "hasta": 1994,
@@ -19,9 +20,13 @@
   "lugar": null,
   "tipo": "estudio",
   "compilacion": false,
-  "produccion": [],
+  "produccion": [
+    "Phill Brown (coproducción)"
+  ],
   "ingenieria": "Phill Brown",
-  "estudios": [],
+  "estudios": [
+    "The Slug"
+  ],
   "musicos": [
     {
       "musico": null,
@@ -51,11 +56,12 @@
     "Horas de improvisación con invitados, cortadas y rearmadas. Se parece al método de Talk Talk, pero sin un plan previo y con un pulso de dub y percusiones por todos lados. Phill Brown, el ingeniero de aquellos discos, hizo la mezcla."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "Herd of Instinct .O.rang"
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4enyNnYZPG63zcw5Mwlnkh"
   },
   "ids": {
-    "musicbrainz": "1c20a65d-b95a-365b-9b60-7f1f7e02b20a"
+    "musicbrainz": "1c20a65d-b95a-365b-9b60-7f1f7e02b20a",
+    "discogsMaster": "53900"
   },
   "discrepancias": [],
   "respaldo": [

@@ -5,6 +5,7 @@
   "lideres": [
     "pram"
   ],
+  "enfoque": "voz",
   "grabacion": {
     "desde": 1994,
     "hasta": 1994,
@@ -22,7 +23,9 @@
   "produccion": [
     "Pram"
   ],
-  "estudios": [],
+  "estudios": [
+    "Third Sex"
+  ],
   "musicos": [
     {
       "musico": null,
@@ -62,11 +65,18 @@
     "El sampler gana lugar entre teclados viejos y ritmos de otros países. Usa los ingredientes de la música de salón, pero el resultado incomoda en vez de relajar."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "Helium Pram"
+    "estado": "fuera",
+    "motivo": "No encontramos este disco en Spotify: el link abre el Bandcamp oficial.",
+    "alternativas": [
+      {
+        "url": "https://pram.bandcamp.com/album/helium",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "289c1475-c141-31e0-ab4b-db0cd55d66ca",
+    "discogsMaster": "21300",
     "wikidata": "Q17009385",
     "wikipedia": "Helium_(Pram_album)"
   },

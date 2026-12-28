@@ -243,6 +243,7 @@ export function validar(g, fuentes) {
   g.discos.forEach(x => (x.noEsRepetidoDe || []).forEach(id => existe(`disco ${x.id}`, g.por.disco, id, 'disco')));
   discosRepetidos(g.discos).forEach(r => aviso(`discos ${r.ids.join(' y ')}`, `posible repetido: ${r.motivo}`));
 
+  if (g.enfoques) g.discos.forEach(x => revisarEnfoque(`disco ${x.id}`, x));
   if (g.deBandas) g.musicos.forEach(m => revisarBanda(m));
   else for (const m of g.musicos) {
     const d = `músico ${m.id}`;
@@ -269,6 +270,10 @@ export function validar(g, fuentes) {
     }
   }
 
+  function revisarEnfoque(d, x) {
+    if (g.enfoques && !g.enfoques.some(e => e.id === x.enfoque)) err(d, `enfoque inexistente: ${x.enfoque}`);
+  }
+
   function revisarBanda(m) {
     const d = `banda ${m.id}`;
     base(d, m);
@@ -276,6 +281,7 @@ export function validar(g, fuentes) {
     m.corrientes.forEach(c => existe(d, g.por.corriente, c, 'corriente'));
     if (!m.ciudad || !m.pais) aviso(d, 'necesita ciudad y país');
     if (!m.actividad?.length) err(d, 'necesita sus años de actividad');
+    revisarEnfoque(d, m);
     if (!m.integrantes?.length) aviso(d, 'necesita integrantes');
     const tramo = (de, t) => { if (!Number.isInteger(t.desde) || (t.hasta !== null && t.hasta < t.desde)) err(de, `tramo de años inválido: ${t.desde}–${t.hasta}`); };
     (m.actividad || []).forEach(t => tramo(d, t));

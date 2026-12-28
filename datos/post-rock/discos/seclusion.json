@@ -5,6 +5,7 @@
   "lideres": [
     "aereogramme"
   ],
+  "enfoque": "voz",
   "grabacion": {
     "desde": 2004,
     "hasta": 2004,
@@ -22,7 +23,9 @@
   "produccion": [
     "Aereogramme"
   ],
-  "estudios": [],
+  "estudios": [
+    "Alucard, Glasgow"
+  ],
   "musicos": [
     {
       "musico": null,
@@ -43,9 +46,13 @@
       "musico": null,
       "nombre": "Martin Scott",
       "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Lynsey Joss",
+      "instrumento": "voz"
     }
   ],
-  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
   "corrientes": [
     "glasgow"
   ],
@@ -53,11 +60,12 @@
     "Seis temas, uno de casi once minutos y otro de The Flaming Lips. La tapa es de Aaron Turner, el cantante de Isis, con quienes grabaron dos años después."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "Seclusion Aereogramme"
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2vf6PHd43AEy3C24DfKM6T"
   },
   "ids": {
     "musicbrainz": "83686269-e01e-3557-8a13-3c7a9e09c24e",
+    "discogsMaster": "332814",
     "wikidata": "Q7442937",
     "wikipedia": "Seclusion_(Aereogramme_album)"
   },

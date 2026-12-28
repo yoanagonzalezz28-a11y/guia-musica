@@ -7,6 +7,11 @@
   "prefijo": "pr",
   "fichaPrincipal": "banda",
   "papel": { "claro": "#e8eaeb", "oscuro": "#08090a" },
+  "enfoques": [
+    { "id": "instrumental", "nombre": "Instrumental" },
+    { "id": "voz", "nombre": "Con voz" },
+    { "id": "ambient", "nombre": "Ambient y electrónica" }
+  ],
   "orden": ["precursores", "nacimiento", "chicago-louisville", "glasgow", "montreal", "islandia", "crescendo", "post-metal", "neoclasico-dark-jazz", "hoy"],
   "corrientesPlanificadas": [
     { "id": "precursores", "nombre": "Precursores", "lema": "Repetir, estirar, texturizar", "tinta": "#7A5A34", "tintaTexto": "#F3F5F6", "periodo": { "desde": 1968, "hasta": 1985 } },

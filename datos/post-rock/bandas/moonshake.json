@@ -1,6 +1,7 @@
 {
   "id": "moonshake",
   "nombre": "Moonshake",
+  "enfoque": "voz",
   "ciudad": "Londres",
   "pais": "Inglaterra",
   "actividad": [
@@ -117,8 +118,7 @@
       "hasta": 1993,
       "texto": "Callahan, que venía de The Wolfhounds, conoce a Fiedler por un aviso en Melody Maker. Después de un primer EP en Creation pasan a Too Pure y encuentran su sonido. La tensión entre los dos termina con la banda partida tras una gira por Estados Unidos, y Fiedler y Frenett forman Laika.[^wp-moonshake]",
       "discos": [
-        "eva-luna",
-        "big-good-angel"
+        "eva-luna"
       ]
     },
     {
@@ -126,12 +126,10 @@
       "desde": 1994,
       "hasta": 1997,
       "texto": "Callahan sigue con saxo y samples en lugar de guitarra. Entre las invitadas pasan PJ Harvey y dos integrantes de Stereolab. Cansados de girar sin resultados, se separan en buenos términos en 1997.[^wp-moonshake]",
-      "discos": [
-        "the-sound-your-eyes-can-follow",
-        "dirty-and-divine"
-      ]
+      "discos": []
     }
   ],
+  "spotify": "https://open.spotify.com/artist/5wRMAVogaNWmArSGRcAMYl",
   "ids": {
     "musicbrainz": "c7ce0ddd-4118-45ad-8852-8a9525d681f2",
     "wikidata": "Q6907957",

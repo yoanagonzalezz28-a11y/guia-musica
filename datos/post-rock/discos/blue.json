@@ -5,6 +5,7 @@
   "lideres": [
     "bark-psychosis"
   ],
+  "enfoque": "voz",
   "grabacion": {
     "desde": 1994,
     "hasta": 1994,
@@ -20,8 +21,12 @@
   "tipo": "estudio",
   "compilacion": false,
   "formato": "EP",
-  "produccion": [],
-  "estudios": [],
+  "produccion": [
+    "Bark Psychosis"
+  ],
+  "estudios": [
+    "Blackwing, Londres"
+  ],
   "musicos": [
     {
       "musico": null,
@@ -41,11 +46,12 @@
     "Lo que quedó de la banda después de *Hex*: dos personas y muchas ganas de bailar. El tema del título está más cerca de New Order que del post-rock, y anuncia el paso de Sutton al drum and bass."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "Blue Bark Psychosis"
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2yqsk9PAonw79ZBxYYlsVk"
   },
   "ids": {
-    "musicbrainz": "ec9bc8ac-919e-3cd8-8e7d-0679ad90233e"
+    "musicbrainz": "ec9bc8ac-919e-3cd8-8e7d-0679ad90233e",
+    "discogsMaster": "21366"
   },
   "discrepancias": [],
   "respaldo": [

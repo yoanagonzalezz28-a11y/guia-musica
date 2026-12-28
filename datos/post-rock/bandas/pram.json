@@ -1,6 +1,7 @@
 {
   "id": "pram",
   "nombre": "Pram",
+  "enfoque": "voz",
   "ciudad": "Birmingham",
   "pais": "Inglaterra",
   "actividad": [
@@ -147,9 +148,7 @@
       "hasta": 1995,
       "texto": "Tres amigos de colegio y una bajista empiezan solo con voces y un theremin casero. Descartan cualquier idea que les recuerde a otra banda. Firman con Too Pure en 1993 y sacan tres discos en tres años; la revista NME le puso un cero al tercero y ellos lo tomaron como un elogio.[^wp-pram]",
       "discos": [
-        "the-stars-are-so-big",
-        "helium",
-        "sargasso-sea"
+        "helium"
       ]
     },
     {
@@ -157,21 +156,14 @@
       "desde": 1996,
       "hasta": 2008,
       "texto": "Después de un tiempo sin sello pasan a Domino, y suman trompeta y más aire de banda sonora. *Dark Island* es su disco más conocido. Rosie Cuckston se va en 2008 para dedicarse a la vida académica.[^wp-pram]",
-      "discos": [
-        "north-pole-radio-station",
-        "museum-of-imaginary-animals",
-        "dark-island",
-        "the-moving-frontier"
-      ]
+      "discos": []
     },
     {
       "titulo": "Sin Cuckston",
       "desde": 2009,
       "hasta": null,
       "texto": "Pasan años entre instalaciones, talleres y espectáculos con sombras y cine. Vuelven al disco en 2018, con Sam Owen en la voz.[^wp-pram]",
-      "discos": [
-        "across-the-meridian"
-      ]
+      "discos": []
     }
   ],
   "spotify": "https://open.spotify.com/artist/2aFm5gM8lQefcKzOvP2eH8",

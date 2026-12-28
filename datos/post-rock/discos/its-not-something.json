@@ -5,6 +5,7 @@
   "lideres": [
     "errors"
   ],
+  "enfoque": "instrumental",
   "grabacion": {
     "desde": 2008,
     "hasta": 2008,
@@ -20,17 +21,20 @@
   "tipo": "estudio",
   "compilacion": false,
   "produccion": [],
-  "estudios": [],
+  "ingenieria": "Errors y John Cummings",
+  "estudios": [
+    "Castle of Doom, Glasgow"
+  ],
   "musicos": [
     {
       "musico": null,
       "nombre": "Simon Ward",
-      "instrumento": "sintetizadores, guitarra"
+      "instrumento": "guitarra, sintetizador, programación"
     },
     {
       "musico": null,
-      "nombre": "Stephen Livingstone",
-      "instrumento": "sintetizadores, guitarra"
+      "nombre": "Steev Livingstone",
+      "instrumento": "guitarra, sintetizador, programación"
     },
     {
       "musico": null,
@@ -43,7 +47,6 @@
       "instrumento": "batería"
     }
   ],
-  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
   "corrientes": [
     "glasgow"
   ],

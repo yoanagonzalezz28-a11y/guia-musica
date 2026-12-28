@@ -19,7 +19,7 @@ function integrantes(m, { esc }) {
     ${m.integrantesNota ? `<p class="ayuda">${esc(m.integrantesNota)}</p>` : ''}</section>`;
 }
 
-export function paginaBanda({ g, m, ctx, discos, URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceCorriente, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos, mapas, fuentes }) {
+export function paginaBanda({ g, m, ctx, discos, enfoque, URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceCorriente, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos, mapas, fuentes }) {
   const clave = g.por.disco.get(m.discoClave.disco);
   const spotify = m.spotify || `https://open.spotify.com/search/${encodeURIComponent(m.nombre)}/artists`;
   const vecinas = bandasVecinas(g, m.id);
@@ -28,7 +28,7 @@ export function paginaBanda({ g, m, ctx, discos, URL, esc, unir, largoTitular, t
       <header class="heroe-musico heroe-banda">
         <p class="heroe-anios dato">${esc([m.ciudad, m.pais].join(', '))} · ${aniosDe(m.actividad)}</p>
         <h1 style="--largo:${largoTitular(m.nombre)}">${esc(m.nombre)}</h1>
-        <p class="heroe-datos">${m.corrientes.length === 1 ? 'Corriente' : 'Corrientes'}: ${unir(m.corrientes.map(c => enlaceCorriente(ctx, c)))}.</p>
+        <p class="heroe-datos">${m.corrientes.length === 1 ? 'Corriente' : 'Corrientes'}: ${unir(m.corrientes.map(c => enlaceCorriente(ctx, c)))}.${enfoque ? ` Enfoque: ${esc(enfoque.toLowerCase())}.` : ''}</p>
         <div class="afiche-banda" aria-hidden="true"></div>
         <div class="musico-acciones" data-discos-de="${esc(discos.map(d => d.id).join(' '))}">${marcarMusico(m)}<a class="boton boton-chico" href="${esc(spotify)}" rel="noopener">${m.spotify ? 'Abrir en Spotify' : 'Buscar en Spotify'}</a></div>
       </header>

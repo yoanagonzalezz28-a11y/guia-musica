@@ -5,6 +5,7 @@
   "lideres": [
     "remember-remember"
   ],
+  "enfoque": "instrumental",
   "grabacion": {
     "desde": 2008,
     "hasta": 2008,
@@ -20,7 +21,11 @@
   "tipo": "estudio",
   "compilacion": false,
   "produccion": [],
-  "estudios": [],
+  "ingenieria": "Sam Smith",
+  "estudios": [
+    "Green Door, Glasgow",
+    "Soundhaus, Glasgow"
+  ],
   "musicos": [
     {
       "musico": null,
@@ -45,11 +50,12 @@
     "Una persona superponiendo capas: teclados y guitarras, pero también tijeras, cubiertos, encendedores y fósforos usados como percusión."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "Remember Remember Remember Remember"
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1RQVpxIrQ9UteNvoEytBMf"
   },
   "ids": {
-    "musicbrainz": "b16389f8-8711-356c-9f93-010f8dec9c77"
+    "musicbrainz": "b16389f8-8711-356c-9f93-010f8dec9c77",
+    "discogsMaster": "513970"
   },
   "discrepancias": [],
   "respaldo": [

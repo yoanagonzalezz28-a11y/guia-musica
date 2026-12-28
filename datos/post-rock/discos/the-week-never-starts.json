@@ -5,6 +5,7 @@
   "lideres": [
     "arab-strap"
   ],
+  "enfoque": "voz",
   "grabacion": {
     "desde": 1996,
     "hasta": 1996,
@@ -22,7 +23,9 @@
   "produccion": [
     "Paul Savage"
   ],
-  "estudios": [],
+  "estudios": [
+    "MCM, Hamilton"
+  ],
   "musicos": [
     {
       "musico": null,
@@ -43,8 +46,14 @@
     "Un casete de dormitorio con guitarra, caja de ritmos y alguien que cuenta su fin de semana. Middleton dijo que es su favorito, porque todavía no esperaban nada de sí mismos."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "The Week Never Starts Round Here Arab Strap"
+    "estado": "fuera",
+    "motivo": "No encontramos la edición original en Spotify: el link abre la versión remasterizada, con los mismos 13 temas, en el Bandcamp oficial.",
+    "alternativas": [
+      {
+        "url": "https://arabstrapband.bandcamp.com/album/the-week-never-starts-round-here-remastered",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "af2ba6b9-8844-372f-833d-062b5c0db0ed",

@@ -5,6 +5,7 @@
   "lideres": [
     "remember-remember"
   ],
+  "enfoque": "instrumental",
   "grabacion": {
     "desde": 2011,
     "hasta": 2011,
@@ -19,33 +20,35 @@
   "lugar": null,
   "tipo": "estudio",
   "compilacion": false,
-  "produccion": [],
+  "produccion": [
+    "Davey McAuley"
+  ],
   "estudios": [],
   "musicos": [
     {
       "musico": null,
       "nombre": "Graeme Ronald",
-      "instrumento": "varios instrumentos"
+      "instrumento": "guitarra, bajo, piano, sintetizador, percusión"
     },
     {
       "musico": null,
       "nombre": "James Swinburne",
-      "instrumento": "saxo, teclados"
+      "instrumento": "saxo, clarinete, flauta, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Joseph L. Quimby",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Steven Kane",
+      "instrumento": "guitarra"
     },
     {
       "musico": null,
       "nombre": "Tommy Stuart",
-      "instrumento": "sintetizadores"
-    },
-    {
-      "musico": null,
-      "nombre": "Joanne Murtagh",
-      "instrumento": "percusión"
-    },
-    {
-      "musico": null,
-      "nombre": "Joseph Quimby",
-      "instrumento": "guitarra"
+      "instrumento": "sintetizador"
     },
     {
       "musico": null,
@@ -54,11 +57,25 @@
     },
     {
       "musico": null,
+      "nombre": "Stacey Sievwright",
+      "instrumento": "chelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Marshall",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Joan Sweeney",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
       "nombre": "RM Hubbert",
-      "instrumento": "guitarra"
+      "instrumento": "guitarra acústica"
     }
   ],
-  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
   "corrientes": [
     "glasgow"
   ],
@@ -66,11 +83,12 @@
     "Las melodías que giran y se repiten ganan cuerpo con una banda de siete. RM Hubbert, guitarrista de la escena, toca como invitado."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "The Quickening Remember Remember"
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2iunGHmWsl2Ibq02WlbyEc"
   },
   "ids": {
-    "musicbrainz": "4638c3db-94e3-4a87-ad86-f1f9b03e8b3a"
+    "musicbrainz": "4638c3db-94e3-4a87-ad86-f1f9b03e8b3a",
+    "discogsMaster": "495477"
   },
   "discrepancias": [],
   "respaldo": [

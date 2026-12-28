@@ -8,6 +8,8 @@ Es lo que sigue. El jazz está publicado completo, con el diseño nuevo; los pen
 
 - **Orden acordado:** post-rock → mapas siguientes del jazz (ver "Mapas siguientes del jazz") → mapa general. Los climas están cancelados, en jazz y en post-rock.
 - **Forma de trabajo:** en una rama, frenar al final de cada etapa con la vista previa y no subir a `main` sin su aprobación. El post-rock no se enlaza desde la portada hasta que lo apruebe; hoy figura como "planificado" en `datos/generos.json`.
+- **Dónde está (28/12/2026):** rama local `post-rock`. La parte 1 está aprobada. De la parte 2 está hecho el enfoque, los recortes (quedan 56 discos y 16 bandas) y la lista propuesta en [post-rock-lista.md](post-rock-lista.md); no se carga nada nuevo hasta que Yoana la apruebe. Lo pendiente de confirmar está en [post-rock-sin-confirmar.md](post-rock-sin-confirmar.md).
+- **Anotado para la parte 3:** "Mis marcas" y "Sobre este banco" con un diseño que sirva para los dos géneros, y el post-rock sumado al perfil de escucha.
 - **Lo que hay:** `previo/postrock.json` (fuera de GitHub) es el borrador de la versión anterior, con 10 períodos y 27 figuras. No está verificado.
 - **Marcas:** el post-rock usa los prefijos `prdisco:`, `prmusico:` y `prcorriente:` (ver "Prefijos por género" en [modelo-de-datos.md](modelo-de-datos.md)). Los del jazz no cambian nunca.
 - **Lo que hoy está atado al jazz** y hay que abrir a más géneros: `cargarGenero('jazz')` y las direcciones en `scripts/construir.mjs`, y las rutas fijas en `scripts/musicbrainz.mjs`, `scripts/probar-mapas.mjs`, `scripts/auditar.mjs`, `scripts/verificar-fuentes.mjs`, `sitio/sitio.js` y `sitio/perfil.js`.

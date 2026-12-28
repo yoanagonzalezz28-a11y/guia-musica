@@ -5,6 +5,7 @@
   "lideres": [
     "ganger"
   ],
+  "enfoque": "instrumental",
   "grabacion": {
     "desde": 1998,
     "hasta": 1998,
@@ -19,8 +20,13 @@
   "lugar": null,
   "tipo": "estudio",
   "compilacion": false,
-  "produccion": [],
-  "estudios": [],
+  "produccion": [
+    "Ganger",
+    "Jamie Watson"
+  ],
+  "estudios": [
+    "Chamber, Edimburgo"
+  ],
   "musicos": [
     {
       "musico": null,
@@ -51,11 +57,12 @@
     "Más pausado y melódico, con los dos bajos entrelazados y la guitarra de Craig B. Después lo presentaron en Estados Unidos junto a Mogwai."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "Hammock Style Ganger"
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2JrbKoGsyQ0hTA0pOfBdOu"
   },
   "ids": {
-    "musicbrainz": "f1adfcd5-343c-30cf-b130-cfe842fe1bca"
+    "musicbrainz": "f1adfcd5-343c-30cf-b130-cfe842fe1bca",
+    "discogsMaster": "53254"
   },
   "discrepancias": [],
   "respaldo": [

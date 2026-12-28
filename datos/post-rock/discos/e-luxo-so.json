@@ -5,6 +5,7 @@
   "lideres": [
     "labradford"
   ],
+  "enfoque": "ambient",
   "grabacion": {
     "desde": 1999,
     "hasta": 1999,
@@ -20,7 +21,10 @@
   "tipo": "estudio",
   "compilacion": false,
   "produccion": [],
-  "estudios": [],
+  "ingenieria": "John Morand",
+  "estudios": [
+    "Sound of Music, Richmond"
+  ],
   "musicos": [
     {
       "musico": null,
@@ -36,9 +40,33 @@
       "musico": null,
       "nombre": "Robert Donne",
       "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Peter Neff",
+      "instrumento": "dulcémele"
+    },
+    {
+      "musico": null,
+      "nombre": "Chris Johnston",
+      "instrumento": "cuerdas"
+    },
+    {
+      "musico": null,
+      "nombre": "Craig Markva",
+      "instrumento": "cuerdas"
+    },
+    {
+      "musico": null,
+      "nombre": "Jamie Evans",
+      "instrumento": "cuerdas"
+    },
+    {
+      "musico": null,
+      "nombre": "Jonathan Morken",
+      "instrumento": "cuerdas"
     }
   ],
-  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
   "corrientes": [
     "nacimiento"
   ],
@@ -46,8 +74,8 @@
     "Los títulos de los seis temas son los créditos del disco: quién grabó, quién tocó, quién hizo la tapa. Uno de ellos volvió a sonar en la serie *The Young Pope*."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "E Luxo So Labradford"
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1IhGD61Hct65qknltGj6QT"
   },
   "ids": {
     "musicbrainz": "49a731ad-ff5e-37a4-ad9d-1ae8438281c2",

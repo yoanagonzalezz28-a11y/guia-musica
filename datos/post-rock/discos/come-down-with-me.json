@@ -5,6 +5,7 @@
   "lideres": [
     "errors"
   ],
+  "enfoque": "ambient",
   "grabacion": {
     "desde": 2010,
     "hasta": 2010,
@@ -19,8 +20,13 @@
   "lugar": null,
   "tipo": "estudio",
   "compilacion": false,
-  "produccion": [],
-  "estudios": [],
+  "produccion": [
+    "Errors",
+    "Steven Ward"
+  ],
+  "estudios": [
+    "The Freezer"
+  ],
   "musicos": [
     {
       "musico": null,
@@ -51,11 +57,12 @@
     "Más ajustado y más bailable, sin perder las melodías de guitarra. Ese mismo año salió una versión con remezclas de otros artistas."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "Come Down With Me Errors"
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2CrJVguBuD0NvN03ToOaEI"
   },
   "ids": {
-    "musicbrainz": "43d13849-4a01-4e06-add7-7ef2a0e0b907"
+    "musicbrainz": "43d13849-4a01-4e06-add7-7ef2a0e0b907",
+    "discogsMaster": "290166"
   },
   "discrepancias": [],
   "respaldo": [

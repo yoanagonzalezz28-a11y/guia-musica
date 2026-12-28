@@ -1,6 +1,7 @@
 {
   "id": "errors",
   "nombre": "Errors",
+  "enfoque": "ambient",
   "ciudad": "Glasgow",
   "pais": "Escocia",
   "actividad": [
@@ -77,11 +78,7 @@
       "desde": 2012,
       "hasta": 2015,
       "texto": "Greg Paterson se va a fines de 2011. En 2012 sacan dos discos, el segundo en una edición limitada en VHS, y en 2015 el último álbum hasta ahora.[^wp-errors]",
-      "discos": [
-        "have-some-faith-in-magic",
-        "new-relics",
-        "lease-of-life"
-      ]
+      "discos": []
     }
   ],
   "spotify": "https://open.spotify.com/artist/3L72kawpHGE2QnSl3a95Ya",

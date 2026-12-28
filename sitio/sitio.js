@@ -165,6 +165,7 @@
         const escuchado = !!marcas[fila.dataset.marcaFila]?.escuchado;
         const ok = (!f.get('corriente') || fila.dataset.corriente.split(' ').includes(f.get('corriente')))
           && (!f.get('tipo') || fila.dataset.tipo === f.get('tipo'))
+          && (!f.get('enfoque') || fila.dataset.enfoque === f.get('enfoque'))
           && (!f.get('redescubrimiento') || fila.dataset.redescubrimiento === f.get('redescubrimiento'))
           && (!f.get('marca') || (f.get('marca') === 'escuchado') === escuchado);
         fila.hidden = !ok;
@@ -189,6 +190,7 @@
       let visibles = 0;
       for (const fila of filas) {
         const ok = (!f.get('corriente') || fila.dataset.corriente.split(' ').includes(f.get('corriente')))
+          && (!f.get('enfoque') || fila.dataset.enfoque === f.get('enfoque'))
           && (!f.get('instrumento') || fila.dataset.instrumento.split(' ').includes(f.get('instrumento')));
         fila.hidden = !ok;
         if (ok) visibles++;

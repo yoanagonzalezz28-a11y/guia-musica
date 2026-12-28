@@ -5,6 +5,7 @@
   "lideres": [
     "disco-inferno"
   ],
+  "enfoque": "voz",
   "grabacion": {
     "desde": 1991,
     "hasta": 1991,
@@ -19,8 +20,13 @@
   "lugar": null,
   "tipo": "estudio",
   "compilacion": false,
-  "produccion": [],
-  "estudios": [],
+  "produccion": [
+    "Charlie McIntosh",
+    "Disco Inferno"
+  ],
+  "estudios": [
+    "Cazimi, Londres"
+  ],
   "musicos": [
     {
       "musico": null,
@@ -49,7 +55,8 @@
     "consulta": "Open Doors, Closed Windows Disco Inferno"
   },
   "ids": {
-    "musicbrainz": "fb24be56-78c7-497d-a82d-b2d57e915cef"
+    "musicbrainz": "fb24be56-78c7-497d-a82d-b2d57e915cef",
+    "discogsMaster": "597648"
   },
   "discrepancias": [],
   "respaldo": [

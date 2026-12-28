@@ -283,12 +283,17 @@ function cincoDiscos(ctx, m) {
     <div class="resena-pie">${marcarDisco(d)}<a class="enlace-externo" href="${esc(enlaceSpotify(d).url)}" rel="noopener">${enlaceSpotify(d).texto}</a></div></div></li>`).join('')}</ol></section>`;
 }
 
+// Los géneros con "enfoques" en su genero.json suman ese dato a bandas y discos: filtro, listas y fichas.
+const nombreEnfoque = x => g.enfoques?.find(e => e.id === x.enfoque)?.nombre || '';
+const datoEnfoque = x => (nombreEnfoque(x) ? ` data-enfoque="${x.enfoque}"` : '');
+const filtroEnfoque = () => (g.enfoques ? `<label>Enfoque <select name="enfoque"><option value="">Todos</option>${g.enfoques.map(e => `<option value="${e.id}">${esc(e.nombre)}</option>`).join('')}</select></label>\n        ` : '');
+
 function filaDisco(ctx, d) {
   const c = corrienteDe(d);
-  return `<li class="fila-disco" style="${tintaVars(c)}" data-corriente="${esc(d.corrientes.join(' '))}" data-tipo="${d.tipo}" data-redescubrimiento="${d.redescubrimiento ? 'si' : 'no'}" data-marca-fila="${marca('disco', d.id)}">
+  return `<li class="fila-disco" style="${tintaVars(c)}" data-corriente="${esc(d.corrientes.join(' '))}" data-tipo="${d.tipo}" data-redescubrimiento="${d.redescubrimiento ? 'si' : 'no'}"${datoEnfoque(d)} data-marca-fila="${marca('disco', d.id)}">
     <a class="tapa-enlace" href="${ctx.a(URL.disco(d.id))}" tabindex="-1" aria-hidden="true">${tapaDe(d)}</a>
     <span class="fila-disco-cuerpo"><span><a class="fila-disco-titulo" href="${ctx.a(URL.disco(d.id))}">${esc(d.titulo)}</a>${d.redescubrimiento ? ` ${etiquetaRedescubrimiento(true)}` : ''}</span>
-    <span class="fila-disco-meta"><span class="fila-disco-anio">${anioDisco(d)}</span> ${nombreEpoca(d) ? `<span class="fila-disco-epoca">${esc(nombreEpoca(d))}</span> · ` : ''}${esc(d.credito)}${d.sello ? ` · ${esc(d.sello)}` : ''} · ${d.formato === 'EP' ? 'EP' : d.tipo === 'vivo' ? 'en vivo' : 'estudio'}</span>
+    <span class="fila-disco-meta"><span class="fila-disco-anio">${anioDisco(d)}</span> ${nombreEpoca(d) ? `<span class="fila-disco-epoca">${esc(nombreEpoca(d))}</span> · ` : ''}${esc(d.credito)}${d.sello ? ` · ${esc(d.sello)}` : ''} · ${d.formato === 'EP' ? 'EP' : d.tipo === 'vivo' ? 'en vivo' : 'estudio'}${nombreEnfoque(d) ? ` · ${esc(nombreEnfoque(d).toLowerCase())}` : ''}</span>
     <span class="fila-disco-marca" data-marca-chip="${marca('disco', d.id)}"></span></span>
     <span class="fila-disco-acciones">${enlaceEscuchar(d)}${marcarDisco(d)}</span>
   </li>`;
@@ -303,7 +308,7 @@ const familiasDe = m => Object.entries(FAMILIAS).filter(([, re]) => m.instrument
 function tarjetaMusico(ctx, id) {
   const m = g.por.musico.get(id);
   const discos = discosDe(g, id).map(d => d.id);
-  return `<li class="tarjeta-musico" data-corriente="${esc(m.corrientes.join(' '))}" data-instrumento="${esc(m.integrantes ? '' : familiasDe(m).join(' '))}" data-discos-de="${esc(discos.join(' '))}"><a href="${ctx.a(URL.musico(id))}"><strong>${esc(m.nombre)}</strong><span>${esc(m.integrantes ? datosBanda(m) : vidaE(aniosVida(m), m.instrumentos[0]))}</span></a>${marcarMusico(m)}</li>`;
+  return `<li class="tarjeta-musico" data-corriente="${esc(m.corrientes.join(' '))}" data-instrumento="${esc(m.integrantes ? '' : familiasDe(m).join(' '))}" data-discos-de="${esc(discos.join(' '))}"${datoEnfoque(m)}><a href="${ctx.a(URL.musico(id))}"><strong>${esc(m.nombre)}</strong><span>${esc(m.integrantes ? datosBanda(m) : vidaE(aniosVida(m), m.instrumentos[0]))}</span></a>${marcarMusico(m)}</li>`;
 }
 
 // ---------- Tapas de disco: las épocas ----------
@@ -607,7 +612,7 @@ const construir = {
       titulo: 'Discos', descripcion: segun('Discos con año, sello, músicos, época y link para escuchar.', 'Discos con año, sello, músicos, productor, estudio y link para escuchar.'), seccion: 'discos',
       cuerpo: `<header class="encabezado" style="--largo:6"><h1>Discos</h1><p>${g.discos.length} discos, ordenados por año de edición.</p></header>
       <form class="filtros" data-filtros aria-label="Filtrar discos">
-        <label>${segun('Época', 'Corriente')} <select name="corriente"><option value="">Todas</option>${ORDEN.map(c => `<option value="${c.id}">${esc(c.nombre)}</option>`).join('')}</select></label>
+        ${filtroEnfoque()}<label>${segun('Época', 'Corriente')} <select name="corriente"><option value="">Todas</option>${ORDEN.map(c => `<option value="${c.id}">${esc(c.nombre)}</option>`).join('')}</select></label>
         <label>Tipo <select name="tipo"><option value="">Todos</option><option value="estudio">Estudio</option><option value="vivo">En vivo</option></select></label>
         <label>Etiqueta <select name="redescubrimiento"><option value="">Todas</option><option value="si">Redescubrimientos</option></select></label>
         <label>Marcas <select name="marca"><option value="">Todos</option><option value="pendiente">Sin escuchar</option><option value="escuchado">Escuchados</option></select></label>
@@ -679,7 +684,7 @@ const construir = {
             ${g.deBandas && !d.grabacion.detalle ? '' : dato('Grabado', esc(grabado))}
             ${dato('Editado', esc(editado))}
             ${g.deBandas ? `${dato('Sello', esc(d.sello))}${dato('Producción', esc(unir(d.produccion || [])))}${dato('Ingeniería de sonido', esc(d.ingenieria))}${dato((d.estudios || []).length > 1 ? 'Estudios' : 'Estudio', (d.estudios || []).map(esc).join('<br>'))}` : ''}${dato('Lugar', esc(d.lugar))}
-            ${dato(segun('Época', 'Corriente'), d.corrientes.length ? unir(d.corrientes.map(x => enlaceCorriente(ctx, x))) : esc(d.corrientePendiente))}
+            ${dato(segun('Época', 'Corriente'), d.corrientes.length ? unir(d.corrientes.map(x => enlaceCorriente(ctx, x))) : esc(d.corrientePendiente))}${nombreEnfoque(d) ? dato('Enfoque', esc(nombreEnfoque(d))) : ''}
             ${d.regiones?.length ? dato('Región', unir(d.regiones.filter(x => g.por.region.has(x)).map(x => enlaceRegion(ctx, x)))) : ''}
           </dl></section>
         </div>
@@ -925,7 +930,7 @@ function listaDeBandas() {
     titulo: 'Bandas', descripcion: `Bandas de ${g.nombre.toLowerCase()}, con integrantes, historia y discos.`, seccion: 'musicos',
     cuerpo: `<header class="encabezado" style="--largo:6"><h1>Bandas</h1><p>${g.musicos.length} bandas, ordenadas por año de formación. Cada ficha dice quién tocó qué y cuándo, cuenta la historia por etapas y elige un disco clave.</p></header>
       <form class="filtros" data-filtros-musicos aria-label="Filtrar bandas">
-        <label>Corriente <select name="corriente"><option value="">Todas</option>${ORDEN.map(c => `<option value="${c.id}">${esc(c.nombre)}</option>`).join('')}</select></label>
+        ${filtroEnfoque()}<label>Corriente <select name="corriente"><option value="">Todas</option>${ORDEN.map(c => `<option value="${c.id}">${esc(c.nombre)}</option>`).join('')}</select></label>
         <output class="filtros-cuenta" aria-live="polite" data-cuenta-musicos></output>
       </form>
       <ul class="lista-musicos" data-lista-musicos>${orden.map(m => tarjetaMusico(ctx, m.id)).join('')}</ul>`,
@@ -936,7 +941,7 @@ function fichaDeBanda(m) {
   const discos = discosDe(g, m.id).sort((a, b) => anioDisco(a) - anioDisco(b) || a.titulo.localeCompare(b.titulo));
   pagina(ruta, ctx, {
     titulo: m.nombre, descripcion: m.resumen, seccion: 'musicos',
-    cuerpo: paginaBanda({ g, m, ctx, discos, URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceCorriente, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos,
+    cuerpo: paginaBanda({ g, m, ctx, discos, enfoque: nombreEnfoque(m), URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceCorriente, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos,
       mapas: g.mapas.filter(x => x.musico === m.id).map(x => mapaDeConexiones(ctx, x)).join(''),
       fuentes: () => fuentesPlegadas(ctx, { respaldo: bloqueRespaldo(m), cotejado: false }) }),
   });
