@@ -2,6 +2,15 @@
 
 Actualizado el 28 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
+> **RETOMAR ACÁ (28/12/2026, pausa por apagar la compu).** Todo está en la rama local `post-rock`, sin subir. **Falta el "sí" de Yoana para publicar.** Ya entraron Can, This Heat, Sigur Rós y múm (134 bandas, 398 discos), las correcciones que pidió y el sitio con dos géneros (portada, Mis marcas, Sobre este banco, perfil, privacidad). Lo que dice más abajo sobre esos puntos quedó viejo.
+>
+> Falta, en este orden:
+> 1. Repetir `general.mjs`, `portadas.mjs`, `creditos.mjs` y `postrock.mjs` (tres grupos): se cortaron con error o por tiempo de espera y no se sabe todavía si es el sitio, la prueba o muchas corriendo a la vez. `general.mjs` se corre desde `previo/pruebas/`. Dieron bien `probar:sitio`, `probar:mapas`, `probar:sincronizar`, `dos-generos.mjs` y `perfil.mjs`.
+> 2. Comprobar que el jazz siga igual (`.avance/post-rock/comparar-jazz.mjs <dist vieja>`, sin resultado todavía) y que no se suba ninguna clave ni archivo privado.
+> 3. `npm run auditar` y `npm run verificar -- --genero post-rock`; última mirada a frases de discografía (`frases.mjs`).
+> 4. Poner al día la lista, este documento y `modelo-de-datos.md`; commit local.
+> 5. `npm run servir:pages`, frenar con la vista previa y preguntar si se publica.
+
 ## Para arrancar el post-rock
 
 Es lo que sigue. El jazz está publicado completo, con el diseño nuevo; los pendientes están en "Qué falta". **Empezar solo con el pedido de Yoana**, que lo pasa aparte; lo que diga ese pedido manda sobre esta lista.
