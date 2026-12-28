@@ -6,7 +6,7 @@ Actualizado el 28 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz
 
 En la cuenta de Yoana hay 19 playlists públicas: "Banco de música · Recorrido completo" (1414 temas) y una por época. Se armaron en noviembre de 2026 con `npm run playlists`, con un tema de cada disco.
 
-- **No correr el script ni borrar las playlists.** Unos 408 discos con link, casi todos de la etapa previa, no están incluidos. La forma de sumarlos sin guardar datos de la API está propuesta y la decide Yoana.
+- **No correr el script ni borrar las playlists.** Unos 408 discos con link, casi todos de la etapa previa, no están incluidos. Yoana los suma a mano, con las listas por época de `previo/playlists/` (fuera de GitHub).
 - **Botones del sitio:** "Escuchar esta época en Spotify" en las 18 épocas y "Escuchar el recorrido completo en Spotify" en la portada del jazz. Salen de `datos/playlists.json`, que tiene solo los links.
 - **Datos de la API:** `datos/spotify-playlists.json` (el tema elegido de cada disco) y `datos/spotify-busqueda.json` quedaron solo en la computadora de Yoana, en `.gitignore`. Siguen en el historial de Git, que no se reescribió.
 - **Visibilidad:** Spotify crea las playlists públicas aunque se pidan privadas; se cambia a mano en la app.
