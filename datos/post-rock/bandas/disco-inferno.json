@@ -1,0 +1,114 @@
+{
+  "id": "disco-inferno",
+  "nombre": "Disco Inferno",
+  "ciudad": "Essex",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 1989,
+      "hasta": 1995
+    }
+  ],
+  "corrientes": [
+    "nacimiento"
+  ],
+  "resumen": "Un trío de adolescentes de Essex que cambió el post-punk por el sampler. La guitarra y la batería disparaban vidrios rotos, agua, pájaros y choques, y arriba de todo eso había canciones.",
+  "etiqueta": "La crítica los pone en la primera ola del post-rock. Ian Crause contaba que las otras bandas de esa ola los miraban como un grupo de juguete, por las melodías pop y los samples.[^wp-disco-inferno]",
+  "integrantes": [
+    {
+      "nombre": "Ian Crause",
+      "instrumento": "voz, guitarra, samplers",
+      "periodos": [
+        {
+          "desde": 1989,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Paul Willmott",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1989,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Rob Whatley",
+      "instrumento": "batería, samplers",
+      "periodos": [
+        {
+          "desde": 1989,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Daniel Gish",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 1989,
+          "hasta": 1989
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Daniel Gish se fue pronto, para sumarse a Bark Psychosis. El año exacto de su salida no está confirmado.",
+  "discoClave": {
+    "disco": "di-go-pop",
+    "explicacion": "El punto máximo de su método: agua, vidrios, autos y máquinas de fax tocados como instrumentos, con el bajo como única parte estable.[^wp-disco-inferno]"
+  },
+  "etapas": [
+    {
+      "titulo": "Post-punk",
+      "desde": 1989,
+      "hasta": 1991,
+      "texto": "Suenan a Joy Division y a Wire, y tocan casi para nadie. Editan un primer disco y un EP en el sello Ché.[^wp-disco-inferno]",
+      "discos": [
+        "open-doors-closed-windows"
+      ]
+    },
+    {
+      "titulo": "El sampler",
+      "desde": 1992,
+      "hasta": 1994,
+      "texto": "Crause gasta sus ahorros en un sampler, fascinado con Public Enemy, The Young Gods y My Bloody Valentine. Entre 1992 y 1994 sacan cinco EP y *D.I. Go Pop*, la parte más celebrada de su obra. La prensa los elogia, pero no venden.[^wp-disco-inferno]",
+      "discos": [
+        "the-5-eps",
+        "di-go-pop"
+      ]
+    },
+    {
+      "titulo": "La separación",
+      "desde": 1995,
+      "hasta": 1996,
+      "texto": "Sin plata y peleados, se separan en 1995. *Technicolour*, que ya estaba grabado, sale un año después.[^wp-disco-inferno][^wp-technicolour]",
+      "discos": [
+        "technicolour"
+      ]
+    }
+  ],
+  "ids": {
+    "musicbrainz": "a9301bf4-cd9d-41e6-86f1-20463a9d1292",
+    "wikidata": "Q1228453",
+    "wikipedia": "Disco_Inferno_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-disco-inferno",
+      "acceso": "completa",
+      "aporta": "Formación, método de trabajo con samplers y discografía."
+    },
+    {
+      "fuente": "mb-disco-inferno",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

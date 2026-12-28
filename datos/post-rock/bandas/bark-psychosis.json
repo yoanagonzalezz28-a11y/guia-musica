@@ -1,0 +1,146 @@
+{
+  "id": "bark-psychosis",
+  "nombre": "Bark Psychosis",
+  "ciudad": "Londres",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 1986,
+      "hasta": 1994
+    },
+    {
+      "desde": 1999,
+      "hasta": 2005
+    }
+  ],
+  "corrientes": [
+    "nacimiento"
+  ],
+  "resumen": "Dos compañeros de colegio del este de Londres que empezaron haciendo versiones de Napalm Death y terminaron obsesionados con el silencio. La reseña de su primer disco es la que hizo conocida la palabra *post-rock*.",
+  "etiqueta": "Fueron una de las bandas que Simon Reynolds usó para explicar la idea en 1994. Graham Sutton, por su parte, decía que el disco no encajaba en ningún lado y que eso lo ponía contento.[^wp-bark-psychosis]",
+  "integrantes": [
+    {
+      "nombre": "Graham Sutton",
+      "instrumento": "voz, guitarra, piano, samplers",
+      "periodos": [
+        {
+          "desde": 1986,
+          "hasta": 1994
+        },
+        {
+          "desde": 1999,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "John Ling",
+      "instrumento": "bajo, samplers, percusión",
+      "periodos": [
+        {
+          "desde": 1986,
+          "hasta": 1994
+        }
+      ]
+    },
+    {
+      "nombre": "Mark Simnett",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1988,
+          "hasta": 1994
+        }
+      ]
+    },
+    {
+      "nombre": "Rashied Garrison",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1988,
+          "hasta": 1988
+        }
+      ]
+    },
+    {
+      "nombre": "Sue Page",
+      "instrumento": "voz",
+      "periodos": [
+        {
+          "desde": 1989,
+          "hasta": 1992
+        }
+      ]
+    },
+    {
+      "nombre": "Daniel Gish",
+      "instrumento": "teclados, piano",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1993
+        },
+        {
+          "desde": 1994,
+          "hasta": 1994
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Desde 1999 fue un proyecto de Graham Sutton con invitados. Las fuentes no coinciden en el año exacto en que se fue Sue Page.",
+  "discoClave": {
+    "disco": "hex",
+    "explicacion": "Un año de grabación, buena parte en la iglesia St John's de Stratford, para aprovechar su eco natural. Suena a ciudad de noche: piano, vibráfono, guitarra limpia y una voz casi hablada.[^wp-hex][^wp-bark-psychosis]"
+  },
+  "etapas": [
+    {
+      "titulo": "La cripta de St John's",
+      "desde": 1986,
+      "hasta": 1992,
+      "texto": "Mark Simnett consigue que ensayen en la cripta de una iglesia de Stratford, y ese lugar les cambia el sonido. En vivo son muy ruidosos; en los discos, cada vez más quietos. *Scum*, una pieza de 21 minutos grabada ahí mismo, los pone en la mira de la prensa.[^wp-bark-psychosis]",
+      "discos": [
+        "scum"
+      ]
+    },
+    {
+      "titulo": "Hex y el final",
+      "desde": 1993,
+      "hasta": 1994,
+      "texto": "La grabación de *Hex* los agota: Daniel Gish y John Ling se van. Sutton y Simnett sacan *Blue*, cerca de la música de baile, y poco después el grupo se disuelve. Sutton sigue con el drum and bass como Boymerang y se hace productor.[^wp-bark-psychosis]",
+      "discos": [
+        "hex",
+        "blue"
+      ]
+    },
+    {
+      "titulo": "El regreso de Sutton",
+      "desde": 1999,
+      "hasta": 2005,
+      "texto": "Sutton graba de a poco, en su propio estudio y con invitados. Uno es Lee Harris, el baterista de Talk Talk, su vieja influencia. Desde 2005 no hay discos nuevos, aunque nunca anunció un final.[^wp-bark-psychosis][^wp-dustsucker]",
+      "discos": [
+        "codename-dustsucker"
+      ]
+    }
+  ],
+  "ids": {
+    "musicbrainz": "1a5c6b6c-3b81-431a-b5d3-15a7698de499",
+    "wikidata": "Q808235",
+    "wikipedia": "Bark_Psychosis"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-bark-psychosis",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes con años y grabación de los discos."
+    },
+    {
+      "fuente": "mb-bark-psychosis",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

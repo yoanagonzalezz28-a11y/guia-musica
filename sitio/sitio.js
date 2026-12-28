@@ -2,6 +2,9 @@
 (function () {
   const raiz = document.documentElement.dataset.raiz || '';
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  // Cada género pone su prefijo en las marcas: nada en el jazz, "pr" en el post-rock (viene en camino-<género>.js).
+  const PREFIJO = window.CAMINO?.prefijo || '';
+  const DE_BANDAS = !!PREFIJO;
   const normalizar = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ');
 
   // ---------- Buscador ----------
@@ -51,7 +54,7 @@
       if (!hallados.length) {
         const li = document.createElement('li');
         li.className = 'sin-resultados';
-        li.textContent = `Nada con "${q}". Probá con un músico, un disco o un sello.`;
+        li.textContent = `Nada con "${q}". Probá con ${DE_BANDAS ? 'una banda' : 'un músico'}, un disco o un sello.`;
         lista.append(li);
       }
       for (const r of hallados) {
@@ -190,7 +193,7 @@
         fila.hidden = !ok;
         if (ok) visibles++;
       }
-      cuenta.textContent = `${visibles} ${visibles === 1 ? 'músico' : 'músicos'}`;
+      cuenta.textContent = `${visibles} ${DE_BANDAS ? (visibles === 1 ? 'banda' : 'bandas') : visibles === 1 ? 'músico' : 'músicos'}`;
     };
     form.addEventListener('change', aplicar);
     form.addEventListener('submit', e => e.preventDefault());
@@ -220,6 +223,11 @@
   }
 
   // ---------- Página "Mis marcas" ----------
+  // Junta las marcas de todos los géneros. El prefijo de cada una dice de cuál es.
+  const GENEROS = {
+    '': { base: 'jazz', musicos: 'musicos', epoca: 'Época', visto: 'Músico visto', nombre: '' },
+    pr: { base: 'post-rock', musicos: 'bandas', epoca: 'Corriente', visto: 'Banda vista', nombre: 'Post-rock' },
+  };
   function iniciarPanelMarcas() {
     const lista = document.querySelector('[data-lista-marcas]');
     if (!lista) return;
@@ -231,14 +239,15 @@
       const entradas = Object.entries(Marcas.leer().marcas).sort((a, b) => b[1].actualizado.localeCompare(a[1].actualizado));
       lista.textContent = '';
       vacio.hidden = entradas.length > 0;
-      const cuenta = t => entradas.filter(([id, m]) => id.startsWith(t) && (m.escuchado || m.completada)).length;
+      const cuenta = t => entradas.filter(([id, m]) => id.split(':')[0].endsWith(t.slice(0, -1)) && (m.escuchado || m.completada)).length;
       const [d, mu, c] = [cuenta('disco:'), cuenta('musico:'), cuenta('corriente:')];
-      resumen.textContent = entradas.length ? `${d} ${d === 1 ? 'disco escuchado' : 'discos escuchados'}, ${mu} ${mu === 1 ? 'músico visto' : 'músicos vistos'} y ${c} ${c === 1 ? 'época completada' : 'épocas completadas'}` : 'Tus marcas';
+      resumen.textContent = entradas.length ? `${d} ${d === 1 ? 'disco escuchado' : 'discos escuchados'}, ${mu} ${entradas.some(([id]) => id.startsWith('pr')) ? `${mu === 1 ? 'músico o banda' : 'músicos y bandas'} y ${c} ${c === 1 ? 'época o corriente completada' : 'épocas y corrientes completadas'}` : `${mu === 1 ? 'músico visto' : 'músicos vistos'} y ${c} ${c === 1 ? 'época completada' : 'épocas completadas'}`}` : 'Tus marcas';
       for (const [id, m] of entradas) {
         const li = document.createElement('li');
-        const [tipo, clave] = id.split(':');
-        const ruta = `jazz/${{ disco: 'discos', musico: 'musicos', corriente: 'corrientes' }[tipo] || 'discos'}/${clave}/`;
-        const nombre = m.titulo || tituloDe(ruta) || id;
+        const [, prefijo, tipo, clave] = id.match(/^([a-z]*?)(disco|musico|corriente):(.*)$/) || [null, '', ...id.split(':')];
+        const gen = GENEROS[prefijo] || GENEROS[''];
+        const ruta = `${gen.base}/${{ disco: 'discos', musico: gen.musicos, corriente: 'corrientes' }[tipo] || 'discos'}/${clave}/`;
+        const nombre = m.titulo || tituloDe(ruta) || window.TITULOS?.[id] || id;
         // Una ficha que salió del banco no tiene página, pero la marca y sus notas se conservan.
         const retirada = Marcas.retirada(id);
         const a = retirada ? document.createElement('strong') : document.createElement('a');
@@ -246,8 +255,8 @@
         a.textContent = nombre;
         const datos = document.createElement('span');
         datos.className = 'marca-datos';
-        const estado = tipo === 'corriente' ? (m.completada ? `Época completada el ${new Date(m.fechaCompletada).toLocaleDateString('es-AR')}` : 'Época') : tipo === 'musico' ? (m.escuchado ? 'Músico visto' : 'Músico') : (m.escuchado ? 'Escuchado' : 'Sin escuchar');
-        datos.textContent = [estado, estrellas(m.puntaje), retirada ? 'ya no está en el banco' : ''].filter(Boolean).join(' · ');
+        const estado = tipo === 'corriente' ? (m.completada ? `${gen.epoca} completada el ${new Date(m.fechaCompletada).toLocaleDateString('es-AR')}` : gen.epoca) : tipo === 'musico' ? (m.escuchado ? gen.visto : gen.visto.split(' ')[0]) : (m.escuchado ? 'Escuchado' : 'Sin escuchar');
+        datos.textContent = [gen.nombre, estado, estrellas(m.puntaje), retirada ? 'ya no está en el banco' : ''].filter(Boolean).join(' · ');
         li.append(a, datos);
         for (const n of m.notas || []) {
           const p = document.createElement('p');
@@ -453,21 +462,21 @@
 
   // ---------- Progreso: discos escuchados, músicos vistos y épocas completadas ----------
   const CAMINO = window.CAMINO || { corrientes: [], musicos: {} };
-  const escuchado = (marcas, id) => !!marcas[`disco:${id}`]?.escuchado;
+  const escuchado = (marcas, id) => !!marcas[`${PREFIJO}disco:${id}`]?.escuchado;
   // Un músico cuenta como visto si se lo marcó a él o si escuchaste algún disco suyo.
   function vistoMusico(marcas, id) {
-    if (marcas[`musico:${id}`]?.escuchado) return 'marcado';
+    if (marcas[`${PREFIJO}musico:${id}`]?.escuchado) return 'marcado';
     return (CAMINO.musicos[id] || []).some(d => escuchado(marcas, d)) ? 'por-disco' : '';
   }
   function progresoDe(marcas, c) {
     const total = c.discos.length + c.musicos.length;
     const hechos = c.discos.filter(d => escuchado(marcas, d)).length + c.musicos.filter(m => vistoMusico(marcas, m)).length;
-    const completa = !!marcas[`corriente:${c.id}`]?.completada;
+    const completa = !!marcas[`${PREFIJO}corriente:${c.id}`]?.completada;
     // La primera actividad en la época es lo que la ubica en el camino.
     const fechas = [
-      ...c.discos.filter(d => escuchado(marcas, d)).map(d => marcas[`disco:${d}`].fechaEscuchado),
-      ...c.musicos.filter(m => marcas[`musico:${m}`]?.escuchado).map(m => marcas[`musico:${m}`].fechaEscuchado),
-      completa ? marcas[`corriente:${c.id}`].fechaCompletada : null,
+      ...c.discos.filter(d => escuchado(marcas, d)).map(d => marcas[`${PREFIJO}disco:${d}`].fechaEscuchado),
+      ...c.musicos.filter(m => marcas[`${PREFIJO}musico:${m}`]?.escuchado).map(m => marcas[`${PREFIJO}musico:${m}`].fechaEscuchado),
+      completa ? marcas[`${PREFIJO}corriente:${c.id}`].fechaCompletada : null,
     ].filter(Boolean).sort();
     return { total, hechos, completa, p: completa ? 100 : total ? Math.round((hechos / total) * 100) : 0, desde: fechas[0] || null };
   }
@@ -480,7 +489,7 @@
     $$('[data-marcar]').forEach(input => {
       const [tipo, id] = input.dataset.marcar.split(':');
       const etiqueta = input.closest('.marcar');
-      if (tipo === 'musico') {
+      if (tipo === `${PREFIJO}musico`) {
         const v = vistoMusico(marcas, id);
         input.checked = !!v;
         etiqueta.classList.toggle('por-disco', v === 'por-disco');
@@ -508,7 +517,7 @@
       s.dataset.p = pr.p;
       s.style.setProperty('--p', pr.p);
       s.classList.toggle('completa', pr.completa);
-      s.title = pr.completa ? 'Época completada' : `${pr.hechos} de ${pr.total} marcados`;
+      s.title = pr.completa ? `${DE_BANDAS ? 'Corriente' : 'Época'} completada` : `${pr.hechos} de ${pr.total} marcados`;
     });
   }
 
@@ -542,7 +551,7 @@
       li.classList.toggle('completa', pr.completa);
       li.style.setProperty('--p', pr.completa ? 100 : Math.max(pr.p, empezada ? 12 : 0));
       li.querySelector('[data-parada-cuenta]').textContent = `${pr.hechos} de ${pr.total}`;
-      li.querySelector('[data-parada-fecha]').textContent = pr.completa ? ` · estudiada el ${fecha(marcas[`corriente:${c.id}`].fechaCompletada)}` : '';
+      li.querySelector('[data-parada-fecha]').textContent = pr.completa ? ` · estudiada el ${fecha(marcas[`${PREFIJO}corriente:${c.id}`].fechaCompletada)}` : '';
     }
 
     // La sugerencia va debajo de la línea.
@@ -554,7 +563,7 @@
     if (!pendientes.length) return;
     const sugerida = siguienteParada(visitadas, pendientes);
     if (sugerida) elegir.append(el('span', { className: 'dato', textContent: visitadas.length ? 'Próxima parada:' : 'Para empezar:' }), el('a', { className: 'boton boton-chico', href: raiz + sugerida.url, textContent: sugerida.nombre }));
-    const select = el('select', { ariaLabel: 'Elegir otra época' }, el('option', { value: '', textContent: 'O elegí otra…' }), ...pendientes.filter(c => c !== sugerida).map(c => el('option', { value: raiz + c.url, textContent: `${c.nombre} (${c.desde})` })));
+    const select = el('select', { ariaLabel: `Elegir otra ${DE_BANDAS ? 'corriente' : 'época'}` }, el('option', { value: '', textContent: 'O elegí otra…' }), ...pendientes.filter(c => c !== sugerida).map(c => el('option', { value: raiz + c.url, textContent: `${c.nombre} (${c.desde})` })));
     select.addEventListener('change', () => { if (select.value) location.href = select.value; });
     elegir.append(select);
   }

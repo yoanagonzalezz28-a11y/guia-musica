@@ -1,0 +1,161 @@
+{
+  "id": "seefeel",
+  "nombre": "Seefeel",
+  "ciudad": "Londres",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 1992,
+      "hasta": 1996
+    },
+    {
+      "desde": 2009,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "nacimiento"
+  ],
+  "resumen": "Guitarras procesadas hasta que dejan de sonar a guitarra, sobre un pulso que viene del techno y del dub. Fueron la primera banda con guitarras del sello electrónico Warp.",
+  "etiqueta": "A Mark Clifford le molestaba que lo encasillaran. Decía que no intentaban entrar en ninguna escena y que les imponían justo la convención contra la que reaccionaban.[^wp-quique]",
+  "integrantes": [
+    {
+      "nombre": "Mark Clifford",
+      "instrumento": "guitarra, programación",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1996
+        },
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Sarah Peacock",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1996
+        },
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Daren Seymour",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1996
+        }
+      ]
+    },
+    {
+      "nombre": "Justin Fletcher",
+      "instrumento": "batería, programación",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1996
+        }
+      ]
+    },
+    {
+      "nombre": "Mark Van Hoen",
+      "instrumento": "electrónica",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1992
+        }
+      ]
+    },
+    {
+      "nombre": "Shigeru Ishihara",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Iida Kazuhisa",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2011
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "La banda se muestra hoy como dúo de Clifford y Peacock. Ishihara figura en los créditos de 2024; hasta qué año siguió Iida Kazuhisa no está confirmado, y acá se cuenta hasta el disco de 2011.",
+  "discoClave": {
+    "disco": "quique",
+    "explicacion": "Bucles de guitarra y voces sin palabras que se mueven apenas, sobre líneas de bajo de dub. Los fans del rock lo oyeron como un disco de techno, y al revés.[^wp-quique]"
+  },
+  "etapas": [
+    {
+      "titulo": "Too Pure",
+      "desde": 1992,
+      "hasta": 1993,
+      "texto": "Clifford arma la banda con avisos, uno de ellos en su facultad. Graban en casa, John Peel los llama por teléfono para felicitarlos y en un mismo año sacan varios EP y *Quique*. Aphex Twin remezcla \"Time to Find Me\" y casi no la toca, porque le gustaba como estaba.[^wp-seefeel]",
+      "discos": [
+        "pure-impure",
+        "quique"
+      ]
+    },
+    {
+      "titulo": "Warp y Rephlex",
+      "desde": 1994,
+      "hasta": 1996,
+      "texto": "Pasan a Warp y el sonido se vuelve más oscuro y electrónico. Las giras los desgastan y la pausa, pensada como corta, dura más de diez años.[^wp-seefeel]",
+      "discos": [
+        "starethrough",
+        "succour",
+        "ch-vox"
+      ]
+    },
+    {
+      "titulo": "La vuelta",
+      "desde": 2009,
+      "hasta": null,
+      "texto": "La reedición de *Quique* anima a Clifford y Peacock a seguir, con una base rítmica nueva. Después de otro silencio largo, volvieron a editar en 2024 y 2026.[^wp-seefeel]",
+      "discos": [
+        "seefeel-2011",
+        "everything-squared",
+        "sol-hz"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0jyH4jtanxaysaxwDVhR6f",
+  "ids": {
+    "musicbrainz": "8ffcd7d7-6293-4fbf-b0f6-46aef9ce9f69",
+    "wikidata": "Q2264804",
+    "wikipedia": "Seefeel"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-seefeel",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes, sellos y regreso."
+    },
+    {
+      "fuente": "mb-seefeel",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

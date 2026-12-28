@@ -1,0 +1,190 @@
+{
+  "id": "slint",
+  "nombre": "Slint",
+  "ciudad": "Louisville",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1986,
+      "hasta": 1991
+    },
+    {
+      "desde": 1992,
+      "hasta": 1992
+    },
+    {
+      "desde": 1994,
+      "hasta": 1994
+    },
+    {
+      "desde": 2005,
+      "hasta": 2007
+    },
+    {
+      "desde": 2013,
+      "hasta": 2014
+    }
+  ],
+  "corrientes": [
+    "nacimiento"
+  ],
+  "resumen": "Cuatro amigos de Louisville que venían del punk y ensayaban en el sótano de los padres del baterista. Se separaron antes de que saliera *Spiderland*, casi nadie lo compró entonces, y con los años se volvió un disco de culto.",
+  "integrantes": [
+    {
+      "nombre": "Brian McMahan",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1986,
+          "hasta": 1991
+        },
+        {
+          "desde": 1992,
+          "hasta": 1992
+        },
+        {
+          "desde": 1994,
+          "hasta": 1994
+        },
+        {
+          "desde": 2005,
+          "hasta": 2007
+        },
+        {
+          "desde": 2013,
+          "hasta": 2014
+        }
+      ]
+    },
+    {
+      "nombre": "David Pajo",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1986,
+          "hasta": 1991
+        },
+        {
+          "desde": 1992,
+          "hasta": 1992
+        },
+        {
+          "desde": 1994,
+          "hasta": 1994
+        },
+        {
+          "desde": 2005,
+          "hasta": 2007
+        },
+        {
+          "desde": 2013,
+          "hasta": 2014
+        }
+      ]
+    },
+    {
+      "nombre": "Britt Walford",
+      "instrumento": "batería, voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1986,
+          "hasta": 1991
+        },
+        {
+          "desde": 1992,
+          "hasta": 1992
+        },
+        {
+          "desde": 1994,
+          "hasta": 1994
+        },
+        {
+          "desde": 2005,
+          "hasta": 2007
+        },
+        {
+          "desde": 2013,
+          "hasta": 2014
+        }
+      ]
+    },
+    {
+      "nombre": "Ethan Buckler",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1986,
+          "hasta": 1987
+        }
+      ]
+    },
+    {
+      "nombre": "Todd Brashear",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1988,
+          "hasta": 1991
+        },
+        {
+          "desde": 1992,
+          "hasta": 1992
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "En las reuniones tocaron además Michael McMahan, Todd Cook y Matt Jencik.",
+  "discoClave": {
+    "disco": "spiderland",
+    "explicacion": "Seis piezas grabadas en cuatro días, con la voz entre el susurro y el grito. De ahí sale buena parte de la dinámica suave-fuerte que el género usó después.[^wp-spiderland]"
+  },
+  "etapas": [
+    {
+      "titulo": "El sótano de los Walford",
+      "desde": 1986,
+      "hasta": 1989,
+      "texto": "Se forman con músicos de Squirrel Bait y Maurice, dos bandas de la ciudad. Graban *Tweez* con Steve Albini; a Ethan Buckler no le gusta el resultado y se va. Una amiga, Jennifer Hartman, paga la edición. A comienzos de 1989 graban otros dos temas, que quedan guardados hasta 1994.[^wp-slint]",
+      "discos": [
+        "tweez",
+        "slint-ep"
+      ]
+    },
+    {
+      "titulo": "Spiderland",
+      "desde": 1990,
+      "hasta": 1991,
+      "texto": "Repiten un mismo riff durante horas y le van sumando detalles. Graban en agosto de 1990 con Brian Paulson. Por la depresión de McMahan, la banda se separa antes de que el disco salga, y no hay gira ni notas que lo presenten.[^wp-slint][^wp-spiderland]",
+      "discos": [
+        "spiderland"
+      ]
+    },
+    {
+      "titulo": "Los regresos",
+      "desde": 1992,
+      "hasta": 2014,
+      "texto": "Vuelven por poco tiempo en 1992 y 1994. En 2005 se reúnen para el festival All Tomorrow's Parties, en 2007 tocan *Spiderland* entero y en 2013 y 2014 dan sus últimos shows. David Pajo pasó por Tortoise y cantó en *Rock Action*, de Mogwai.[^wp-slint][^wp-rock-action]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4IwOItqRhsIoRuD5HP4vyC",
+  "ids": {
+    "musicbrainz": "2869c510-2679-4a3f-bf15-e5e8b49f2f28",
+    "wikidata": "Q578979",
+    "wikipedia": "Slint"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-slint",
+      "acceso": "completa",
+      "aporta": "Formación, integrantes, grabaciones y reuniones."
+    },
+    {
+      "fuente": "mb-slint",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

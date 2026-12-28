@@ -4,6 +4,7 @@
 //   npm run musicbrainz -- temas      busca la lista de temas de los discos que la llevan (una por segundo)
 //   npm run musicbrainz -- portadas   averigua qué discos tienen portada y cuál es su dirección final; no baja imágenes
 //   npm run musicbrainz -- aplicar    pasa a las fichas lo encontrado y escribe docs/sin-musicbrainz.md
+// Agregar "--genero post-rock" para trabajar con otro género; sin eso, es el jazz.
 // Agregar "--de-nuevo" a portadas vuelve a revisar todas (sirve si Internet Archive cambió archivos de servidor).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,11 +13,12 @@ import { cargarGenero } from './datos.mjs';
 import { PORTADA } from './tapas.mjs';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DISCOS = path.join(RAIZ, 'datos', 'jazz', 'discos');
-const AVANCE = path.join(RAIZ, '.avance');
+const GENERO = process.argv.includes('--genero') ? process.argv[process.argv.indexOf('--genero') + 1] : 'jazz';
+const DISCOS = path.join(RAIZ, 'datos', GENERO, 'discos');
+const AVANCE = GENERO === 'jazz' ? path.join(RAIZ, '.avance') : path.join(RAIZ, '.avance', GENERO);
 const CABECERAS = { 'User-Agent': 'consulta-de-discos/1.0', Accept: 'application/json' };
 const pausa = ms => new Promise(r => setTimeout(r, ms));
-const g = cargarGenero('jazz');
+const g = cargarGenero(GENERO);
 
 function abrir(nombre) {
   const f = path.join(AVANCE, `${nombre}.json`);
@@ -231,7 +233,7 @@ function aplicar() {
   const fila = d => `| ${d.titulo} | ${d.credito} | ${d.edicion.anio} |`;
   const de = e => g.discos.filter(d => ids[d.id]?.estado === e);
   const dudosos = de('dudoso'), no = de('no-esta');
-  if (dudosos.length + no.length) fs.writeFileSync(path.join(RAIZ, 'docs', 'sin-musicbrainz.md'), `# Discos sin id de MusicBrainz
+  if (dudosos.length + no.length) fs.writeFileSync(path.join(RAIZ, 'docs', GENERO === 'jazz' ? 'sin-musicbrainz.md' : `sin-musicbrainz-${GENERO}.md`), `# Discos sin id de MusicBrainz
 
 Sin id no hay portada real ni lista de temas: se ve la tapa tipográfica. Lo genera \`npm run musicbrainz -- aplicar\`.
 
@@ -253,6 +255,6 @@ ${no.map(fila).join('\n')}
 }
 
 const pasos = { ids: buscarIds, temas: buscarTemas, portadas: buscarPortadas, aplicar };
-const pedidos = process.argv.slice(2).filter(x => !x.startsWith('--'));
+const pedidos = process.argv.slice(2).filter((x, i, l) => !x.startsWith('--') && l[i - 1] !== '--genero');
 if (!pedidos.length || pedidos.some(p => !pasos[p])) { console.error(`Uso: npm run musicbrainz -- ${Object.keys(pasos).join(' | ')}`); process.exit(1); }
 for (const p of pedidos) await pasos[p]();

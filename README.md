@@ -13,6 +13,8 @@ npm run musicbrainz   # busca ids, temas y portadas que faltan (MusicBrainz y Co
 npm run auditar       # informa qué tan sólido es el respaldo de cada ficha
 ```
 
+`verificar`, `musicbrainz` y `auditar` trabajan sobre el jazz. Para otro género: `npm run auditar -- --genero post-rock`. Para reconstruir solo un género, con el sitio ya construido: `npm run construir -- --solo post-rock`.
+
 - `datos/`: las fichas en JSON. El formato está en [docs/modelo-de-datos.md](docs/modelo-de-datos.md) y las reglas, en [docs/criterios-editoriales.md](docs/criterios-editoriales.md).
 - `scripts/`: carga, validación, generación del sitio y verificación.
 - `sitio/`: estilos y JavaScript que usa el navegador.

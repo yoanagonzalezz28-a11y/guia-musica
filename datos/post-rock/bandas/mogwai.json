@@ -1,0 +1,156 @@
+{
+  "id": "mogwai",
+  "nombre": "Mogwai",
+  "ciudad": "Glasgow",
+  "pais": "Escocia",
+  "actividad": [
+    {
+      "desde": 1995,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "glasgow"
+  ],
+  "resumen": "Tres compañeros que querían tocar muy bajo y muy fuerte, casi sin cantar. Llevan treinta años, once discos de estudio y varias bandas sonoras, y son la referencia cuando alguien dice post-rock.",
+  "etiqueta": "Barry Burns contó que a él y al resto de la banda no les gusta la palabra post-rock, porque lleva a analizar todo de más.[^wp-mogwai]",
+  "integrantes": [
+    {
+      "nombre": "Stuart Braithwaite",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dominic Aitchison",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Martin Bulloch",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "John Cummings",
+      "instrumento": "guitarra, programación",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Brendan O'Hare",
+      "instrumento": "teclados, guitarra",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "Barry Burns",
+      "instrumento": "teclados, guitarra, voz",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "En vivo suma a Alex Mackay desde 2016. James Hamilton, de Errors, reemplazó a Martin Bulloch entre 2011 y 2013.",
+  "discoClave": {
+    "disco": "young-team",
+    "explicacion": "Entraron al estudio con solo tres temas escritos. Salieron con un disco que cierra con \"Mogwai Fear Satan\", dieciséis minutos de calma y explosión que resumen a la banda.[^wp-mogwai-young-team]"
+  },
+  "etapas": [
+    {
+      "titulo": "Chemikal Underground",
+      "desde": 1995,
+      "hasta": 1999,
+      "texto": "Dos simples elegidos por la NME los hacen conocidos antes del primer disco. Brendan O'Hare dura lo que dura *Young Team*: lo echan, según se contó, por hablar durante un show de Arab Strap. Con Barry Burns entran el piano y la flauta.[^wp-mogwai]",
+      "discos": [
+        "4-satin",
+        "young-team",
+        "come-on-die-young",
+        "mogwai-ep"
+      ]
+    },
+    {
+      "titulo": "Más colores",
+      "desde": 2000,
+      "hasta": 2006,
+      "texto": "Suman sintetizadores, cuerdas y cantantes invitados. Arman su propio estudio en Glasgow, Castle of Doom, y hacen su primera banda sonora, para una película sobre Zidane.[^wp-mogwai][^wp-mr-beast]",
+      "discos": [
+        "rock-action",
+        "my-father-my-king",
+        "happy-songs-for-happy-people",
+        "mr-beast",
+        "zidane"
+      ]
+    },
+    {
+      "titulo": "Sello propio",
+      "desde": 2007,
+      "hasta": 2015,
+      "texto": "Después de un disco en Wall of Sound, pasan a editar en Rock Action. Los sintetizadores ganan lugar y la música para la serie *Les Revenants* les abre otro público. En 2015 se va John Cummings.[^wp-mogwai][^wp-les-revenants]",
+      "discos": [
+        "the-hawk-is-howling",
+        "hardcore-will-never-die",
+        "les-revenants",
+        "rave-tapes"
+      ]
+    },
+    {
+      "titulo": "El número uno",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "Vuelven a trabajar con Dave Fridmann después de quince años. *As the Love Continues* llega al primer puesto en 2021. El disco siguiente nace de un tiempo difícil, con pérdidas y una enfermedad grave en la familia de Burns.[^wp-mogwai][^wp-the-bad-fire]",
+      "discos": [
+        "atomic",
+        "every-countrys-sun",
+        "as-the-love-continues",
+        "the-bad-fire"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/34UhPkLbtFKRq3nmfFgejG",
+  "ids": {
+    "musicbrainz": "d700b3f5-45af-4d02-95ed-57d301bda93e",
+    "wikidata": "Q645980",
+    "wikipedia": "Mogwai"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-mogwai",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes, sellos y discografía."
+    },
+    {
+      "fuente": "mb-mogwai",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

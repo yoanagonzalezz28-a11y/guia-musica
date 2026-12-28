@@ -83,6 +83,27 @@ Datos básicos (`nombre`, `apodo`, `nacimiento`, `muerte`, `instrumentos`, `corr
 
 `epocasPendientes` sigue existiendo para listar etapas por cargar, pero hoy no queda ninguna.
 
+### Banda
+
+En los géneros con `"fichaPrincipal": "banda"` (hoy, el post-rock) las fichas van en `datos/<género>/bandas/` y ocupan el lugar de los músicos: su marca es `prmusico:<id>` y su dirección, `/post-rock/bandas/<id>/`.
+
+| Campo | Qué guarda |
+|---|---|
+| `nombre`, `alias`, `ciudad`, `pais` | `alias` son otras formas de escribir el nombre, para el buscador |
+| `actividad` | Lista de períodos `desde`–`hasta`. `hasta: null` es "hoy" |
+| `corrientes`, `resumen` | Igual que en un músico |
+| `etiqueta` | Qué relación tiene la banda con la palabra post-rock, si es dudosa o la rechaza |
+| `integrantes` | `nombre`, `instrumento` y `periodos`. Con eso se dibujan las barras |
+| `integrantesNota` | Aclaraciones: años aproximados, músicos de gira |
+| `discoClave`, `etapas` | Un disco clave por banda, y la historia por etapas (`titulo`, `desde`, `hasta`, `texto`, `discos`) |
+| `ids`, `spotify`, `respaldo`, `revision` | Igual que en las demás fichas |
+
+La ficha de disco suma `produccion` y `estudios` (listas; vacías si no se confirmaron), `ingenieria` y `formato` (`"EP"`).
+
+### Género
+
+`genero.json` guarda `nombre`, `lema`, `intro`, `papel` (color de fondo claro y oscuro, para calcular el contraste), `prefijo` (el de las marcas), `orden` (la numeración de las corrientes) y `corrientesPlanificadas`. Con `"publicado": false` el género se construye, pero la portada no lo enlaza, sus fuentes no se cuentan en "Sobre este banco" y sus ids todavía pueden cambiar.
+
 ### Corriente
 
 `nombre`, `lema`, `tinta` y `tintaTexto` (sus colores), `periodo` (`desde`, `hasta`, `aproximado`), `deriva`, `derivaPendiente`, `regiones`, `lugares`, `texto`, `suena`, `hitos`, `legado`, `musicos`, `musicosPendientes`, `discosEsenciales`, `respaldo` y `revision`.

@@ -14,9 +14,9 @@ const RENOMBRES = path.join(RAIZ, 'datos', 'renombres.json');
 const leer = (f, vacio) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : vacio);
 
 export const idsConMarcas = g => [
-  ...g.corrientes.map(c => `corriente:${c.id}`),
-  ...g.musicos.map(m => `musico:${m.id}`),
-  ...g.discos.map(d => `disco:${d.id}`),
+  ...g.corrientes.map(c => `${g.prefijo}corriente:${c.id}`),
+  ...g.musicos.map(m => `${g.prefijo}musico:${m.id}`),
+  ...g.discos.map(d => `${g.prefijo}disco:${d.id}`),
 ];
 
 // Sigue la cadena a → b → c hasta un id vigente (o null si la ficha se retiró).
@@ -32,10 +32,12 @@ export function destinoFinal(renombres, id) {
   return actual;
 }
 
-export function revisarIds(g) {
+export function revisarIds(generos) {
   const { renombres = {} } = leer(RENOMBRES, {});
   const publicados = leer(PUBLICADOS, []);
-  const vigentes = new Set(idsConMarcas(g));
+  const vigentes = new Set(generos.flatMap(idsConMarcas));
+  // Un género en preparación ("publicado": false en su genero.json) todavía puede cambiar sus ids sin dejar rastro.
+  const enPreparacion = new Set(generos.filter(g => g.publicado === false).flatMap(idsConMarcas));
   const errores = [];
 
   for (const [viejo, nuevo] of Object.entries(renombres)) {
@@ -52,7 +54,7 @@ export function revisarIds(g) {
   }
 
   // Los ids nuevos quedan registrados desde la primera construcción.
-  const nuevos = [...vigentes].filter(id => !publicados.includes(id));
+  const nuevos = [...vigentes].filter(id => !publicados.includes(id) && !enPreparacion.has(id));
   const guardar = () => {
     if (nuevos.length) fs.writeFileSync(PUBLICADOS, `${JSON.stringify([...publicados, ...nuevos].sort(), null, 1)}\n`);
   };

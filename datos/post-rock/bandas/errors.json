@@ -1,0 +1,108 @@
+{
+  "id": "errors",
+  "nombre": "Errors",
+  "ciudad": "Glasgow",
+  "pais": "Escocia",
+  "actividad": [
+    {
+      "desde": 2004,
+      "hasta": 2015
+    }
+  ],
+  "corrientes": [
+    "glasgow"
+  ],
+  "resumen": "Empezaron haciendo electrónica en un dormitorio y Mogwai los llevó a su sello. Guitarras cortadas como sintetizadores, sintetizadores tocados como guitarras, y ganas de bailar.",
+  "etiqueta": "Se los define como post-electro. Comparten con el post-rock el sello, las giras y la falta de cantante de sus primeros discos.[^wp-errors]",
+  "integrantes": [
+    {
+      "nombre": "Simon Ward",
+      "instrumento": "sintetizadores, guitarra",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Stephen Livingstone",
+      "instrumento": "sintetizadores, guitarra",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Greg Paterson",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2011
+        }
+      ]
+    },
+    {
+      "nombre": "James Hamilton",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2015
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "El instrumento de Ward y Livingstone y el año de entrada de Hamilton son aproximados. La actividad se cuenta hasta el último disco.",
+  "discoClave": {
+    "disco": "come-down-with-me",
+    "explicacion": "El título se burla de un programa de cocina de la televisión inglesa. Es el disco en el que la banda y la pista de baile terminan de encontrarse.[^wp-errors]"
+  },
+  "etapas": [
+    {
+      "titulo": "Los cuatro",
+      "desde": 2004,
+      "hasta": 2011,
+      "texto": "Rock Action les edita un simple de tirada corta. Suman a James Hamilton en batería, tocan con Underworld y con 65daysofstatic, y salen muchas veces de gira con Mogwai.[^wp-errors]",
+      "discos": [
+        "its-not-something",
+        "come-down-with-me"
+      ]
+    },
+    {
+      "titulo": "El trío",
+      "desde": 2012,
+      "hasta": 2015,
+      "texto": "Greg Paterson se va a fines de 2011. En 2012 sacan dos discos, el segundo en una edición limitada en VHS, y en 2015 el último álbum hasta ahora.[^wp-errors]",
+      "discos": [
+        "have-some-faith-in-magic",
+        "new-relics",
+        "lease-of-life"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3L72kawpHGE2QnSl3a95Ya",
+  "ids": {
+    "musicbrainz": "2736bad5-6280-4c8f-92c8-27a5e63bbab2",
+    "wikidata": "Q3732599",
+    "wikipedia": "Errors_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-errors",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes, giras y discografía."
+    },
+    {
+      "fuente": "mb-errors",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

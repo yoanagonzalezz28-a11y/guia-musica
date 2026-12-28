@@ -48,6 +48,10 @@ const CORTOS = {
   'Guillermo Klein y Los Guachos': 'Los Guachos',
   'Dollar Brand (Abdullah Ibrahim)': 'Dollar Brand',
   'Cachao y su Ritmo Caliente': 'Cachao',
+  'Bark Psychosis': 'Bark Psych.',
+  'Disco Inferno': 'Disco Inf.',
+  'Remember Remember': 'Remember R.',
+  'Aereogramme e Isis': 'Aereogramme',
   // Varios líderes
   'Bix Beiderbecke y Frankie Trumbauer': 'Bix y Tram',
   'Ella Fitzgerald y Louis Armstrong': 'Ella y Louis',

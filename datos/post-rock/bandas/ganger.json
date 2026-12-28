@@ -1,0 +1,155 @@
+{
+  "id": "ganger",
+  "nombre": "Ganger",
+  "ciudad": "Glasgow",
+  "pais": "Escocia",
+  "actividad": [
+    {
+      "desde": 1995,
+      "hasta": 1999
+    }
+  ],
+  "corrientes": [
+    "glasgow"
+  ],
+  "resumen": "Una banda con dos bajos que miraba a Alemania: Faust, Neu!, Ash Ra Tempel. Duró poco y cambió casi entera a mitad de camino, pero dejó una de las piezas menos conocidas de la escena.",
+  "integrantes": [
+    {
+      "nombre": "Stuart Henderson",
+      "instrumento": "bajo, teclados",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 1999
+        }
+      ]
+    },
+    {
+      "nombre": "James A. Young",
+      "instrumento": "batería, teclados",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 1999
+        }
+      ]
+    },
+    {
+      "nombre": "Graham Gavin",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "Lucy McKenzie",
+      "instrumento": "guitarra, clarinete",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "Steven Clark",
+      "instrumento": "batería, teclados",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 1996
+        }
+      ]
+    },
+    {
+      "nombre": "Martin Allen",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "Caroline Kraabel",
+      "instrumento": "saxo",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "Craig B",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 1999
+        }
+      ]
+    },
+    {
+      "nombre": "Natasha Noramly",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 1999
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Hubo un tercer disco, *Canopy*, que Wikipedia fecha en 1999. No está en MusicBrainz y no se carga hasta confirmarlo.",
+  "discoClave": {
+    "disco": "hammock-style",
+    "explicacion": "El disco de la segunda formación, con Craig B en guitarra y voz. En su momento lo compararon con Tortoise y con Slint.[^wp-ganger]"
+  },
+  "etapas": [
+    {
+      "titulo": "La primera formación",
+      "desde": 1995,
+      "hasta": 1997,
+      "texto": "Dos bajistas, una guitarrista y un baterista prestado por Bis. Sacan tres EP en 1996 y los reúnen en *Fore*.[^wp-ganger]",
+      "discos": [
+        "fore"
+      ]
+    },
+    {
+      "titulo": "La segunda",
+      "desde": 1998,
+      "hasta": 1999,
+      "texto": "Henderson y Young siguen con Craig B y Natasha Noramly, que venían de Fukuyama. Giran por Estados Unidos con Mogwai. Craig B se va para formar Aereogramme y la banda se termina.[^wp-ganger]",
+      "discos": [
+        "with-tongue-twisting-words",
+        "hammock-style"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3DmOr9e8d9mOVtcui8t8L6",
+  "ids": {
+    "musicbrainz": "2f4313da-f514-4584-ac6d-0350e8e48422",
+    "wikidata": "Q5521108",
+    "wikipedia": "Ganger_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-ganger",
+      "acceso": "completa",
+      "aporta": "Formaciones, influencias, discos y final."
+    },
+    {
+      "fuente": "mb-ganger",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "fixed-context",
+  "titulo": "Fixed::Context",
+  "credito": "Labradford",
+  "lideres": [
+    "labradford"
+  ],
+  "grabacion": {
+    "desde": 2001,
+    "hasta": 2001,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2001,
+    "detalle": "2001"
+  },
+  "sello": "Kranky",
+  "catalogo": "KRANK 047",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "Steve Albini"
+  ],
+  "estudios": [
+    "Electrical Audio, Chicago"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Mark Nelson",
+      "instrumento": "voz, guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Carter Brown",
+      "instrumento": "teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Robert Donne",
+      "instrumento": "bajo"
+    }
+  ],
+  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
+  "corrientes": [
+    "nacimiento"
+  ],
+  "comentario": [
+    "Todo instrumental, alrededor de una guitarra con eco que The Guardian comparó con Duane Eddy tocando la música de Twin Peaks. No volvieron a editar."
+  ],
+  "spotify": {
+    "estado": "busqueda",
+    "consulta": "Fixed::Context Labradford"
+  },
+  "ids": {
+    "musicbrainz": "7aa3c85d-1e41-34f8-95ab-3453035b5c5b",
+    "discogsMaster": "9348",
+    "wikidata": "Q23304489",
+    "wikipedia": "Fixed::Context"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz anota el año 2000; Wikipedia, 2001."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "mb-labradford",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    },
+    {
+      "fuente": "wp-labradford",
+      "acceso": "completa",
+      "aporta": "El lugar del disco en la historia de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Twenty",
+      "duracion": 1107
+    },
+    {
+      "titulo": "Up to Pizmo",
+      "duracion": 381
+    },
+    {
+      "titulo": "David",
+      "duracion": 395
+    },
+    {
+      "titulo": "Wien",
+      "duracion": 344
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "7c6cd35a-a86e-4ad5-97e9-b36d568bf6a7",
+  "portada": "https://dn721806.ca.archive.org/0/items/mbid-7c6cd35a-a86e-4ad5-97e9-b36d568bf6a7/mbid-7c6cd35a-a86e-4ad5-97e9-b36d568bf6a7-22386593905_thumb250.jpg"
+}

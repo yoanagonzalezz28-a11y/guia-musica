@@ -1,0 +1,198 @@
+{
+  "id": "pram",
+  "nombre": "Pram",
+  "ciudad": "Birmingham",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 1988,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "nacimiento"
+  ],
+  "resumen": "Pianos de juguete, theremin casero, cítara y una voz de cuento infantil que da un poco de miedo. Pram armó desde Birmingham un mundo propio, entre el krautrock, el dub y la música de películas viejas.",
+  "integrantes": [
+    {
+      "nombre": "Rosie Cuckston",
+      "instrumento": "voz, teclados",
+      "periodos": [
+        {
+          "desde": 1988,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Matt Eaton",
+      "instrumento": "guitarra, bajo, teclados, sampler",
+      "periodos": [
+        {
+          "desde": 1988,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Sam Owen",
+      "instrumento": "bajo, guitarra, vientos, voz",
+      "periodos": [
+        {
+          "desde": 1988,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Max Simpson",
+      "instrumento": "teclados, sampler",
+      "periodos": [
+        {
+          "desde": 1990,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Andy Weir",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1988,
+          "hasta": 1993
+        }
+      ]
+    },
+    {
+      "nombre": "Daren Garratt",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1993,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "Mark Butterworth",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 1999
+        }
+      ]
+    },
+    {
+      "nombre": "Nick Sales",
+      "instrumento": "teclados, guitarra, theremin",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Steve Perkins",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Alex Clare",
+      "instrumento": "trompeta",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Laurence Hunt",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Harry Dawes",
+      "instrumento": "trombón, theremin",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "La formación cambió muchas veces. Los años de Max Simpson, Mark Butterworth, Nick Sales, Alex Clare y Laurence Hunt son aproximados.",
+  "discoClave": {
+    "disco": "helium",
+    "explicacion": "El sampler y los instrumentos raros ya están en su lugar. Usa sonidos de música ligera, pero para inquietar.[^wp-helium]"
+  },
+  "etapas": [
+    {
+      "titulo": "Too Pure",
+      "desde": 1988,
+      "hasta": 1995,
+      "texto": "Tres amigos de colegio y una bajista empiezan solo con voces y un theremin casero. Descartan cualquier idea que les recuerde a otra banda. Firman con Too Pure en 1993 y sacan tres discos en tres años; la revista NME le puso un cero al tercero y ellos lo tomaron como un elogio.[^wp-pram]",
+      "discos": [
+        "the-stars-are-so-big",
+        "helium",
+        "sargasso-sea"
+      ]
+    },
+    {
+      "titulo": "Domino",
+      "desde": 1996,
+      "hasta": 2008,
+      "texto": "Después de un tiempo sin sello pasan a Domino, y suman trompeta y más aire de banda sonora. *Dark Island* es su disco más conocido. Rosie Cuckston se va en 2008 para dedicarse a la vida académica.[^wp-pram]",
+      "discos": [
+        "north-pole-radio-station",
+        "museum-of-imaginary-animals",
+        "dark-island",
+        "the-moving-frontier"
+      ]
+    },
+    {
+      "titulo": "Sin Cuckston",
+      "desde": 2009,
+      "hasta": null,
+      "texto": "Pasan años entre instalaciones, talleres y espectáculos con sombras y cine. Vuelven al disco en 2018, con Sam Owen en la voz.[^wp-pram]",
+      "discos": [
+        "across-the-meridian"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2aFm5gM8lQefcKzOvP2eH8",
+  "ids": {
+    "musicbrainz": "eb87c32c-d604-4be5-a70c-92c2c78be9d0",
+    "wikidata": "Q2107722",
+    "wikipedia": "Pram_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-pram",
+      "acceso": "completa",
+      "aporta": "Historia, formaciones y discografía."
+    },
+    {
+      "fuente": "mb-pram",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

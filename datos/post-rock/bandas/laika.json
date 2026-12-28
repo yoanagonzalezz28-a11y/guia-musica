@@ -1,0 +1,127 @@
+{
+  "id": "laika",
+  "nombre": "Laika",
+  "ciudad": "Londres",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 1993,
+      "hasta": 2003
+    }
+  ],
+  "corrientes": [
+    "nacimiento"
+  ],
+  "resumen": "Lo que Margaret Fiedler hizo después de Moonshake, junto con el productor Guy Fixsen: ritmos impares, bajo de dub, flauta y una voz murmurada. Llevan el nombre de la perra soviética que viajó al espacio.",
+  "etiqueta": "Reynolds los nombró en su artículo de 1994 sobre el género, como una mezcla de música de máquinas y funk de carne y hueso.[^wp-laika]",
+  "integrantes": [
+    {
+      "nombre": "Margaret Fiedler",
+      "instrumento": "voz, guitarra, samplers",
+      "periodos": [
+        {
+          "desde": 1993,
+          "hasta": 2003
+        }
+      ]
+    },
+    {
+      "nombre": "Guy Fixsen",
+      "instrumento": "guitarra, samplers, voz",
+      "periodos": [
+        {
+          "desde": 1993,
+          "hasta": 2003
+        }
+      ]
+    },
+    {
+      "nombre": "John Frenett",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1993,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Lou Ciccotelli",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 2003
+        }
+      ]
+    },
+    {
+      "nombre": "Louise Elliott",
+      "instrumento": "flauta, saxo",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Rob Ellis",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 1997
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Rob Ellis fue un segundo baterista ocasional, y sus años son aproximados. Frenett y Elliott no tocaron en el disco de 2003. Nunca hubo un anuncio de separación.",
+  "discoClave": {
+    "disco": "silver-apples-of-the-moon",
+    "explicacion": "Toma el nombre de una obra electrónica de Morton Subotnick. Es un disco de ritmos entrelazados, donde la batería tocada y los samples no se distinguen.[^wp-silver-apples]"
+  },
+  "etapas": [
+    {
+      "titulo": "De Moonshake al espacio",
+      "desde": 1993,
+      "hasta": 1996,
+      "texto": "Fiedler y Frenett dejan Moonshake y arman la banda con Fixsen, que había sido su productor. Querían dar vuelta los ritmos del rock: \"El 7 es genial\", decía Fiedler sobre los compases.[^wp-laika]",
+      "discos": [
+        "silver-apples-of-the-moon"
+      ]
+    },
+    {
+      "titulo": "Más liviano, más bailable",
+      "desde": 1997,
+      "hasta": 2003,
+      "texto": "Lijan las asperezas y salen de gira con Radiohead. El último disco lo graban casi solos Fiedler y Fixsen, vende poco y la banda queda en pausa. Fiedler tocó en la banda de PJ Harvey y después estudió derecho.[^wp-laika]",
+      "discos": [
+        "sounds-of-the-satellites",
+        "good-looking-blues",
+        "wherever-i-am"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1x7QlgJUVrLv1SSyeknnJq",
+  "ids": {
+    "musicbrainz": "571a3166-8676-4e5d-b432-876aa98ea760",
+    "wikidata": "Q1800696",
+    "wikipedia": "Laika_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-laika",
+      "acceso": "completa",
+      "aporta": "Origen en Moonshake, integrantes y discos."
+    },
+    {
+      "fuente": "mb-laika",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

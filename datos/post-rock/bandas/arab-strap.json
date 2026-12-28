@@ -1,0 +1,112 @@
+{
+  "id": "arab-strap",
+  "nombre": "Arab Strap",
+  "ciudad": "Falkirk",
+  "pais": "Escocia",
+  "actividad": [
+    {
+      "desde": 1995,
+      "hasta": 2006
+    },
+    {
+      "desde": 2016,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "glasgow"
+  ],
+  "resumen": "Aidan Moffat cuenta, casi siempre hablando, borracheras, resacas y parejas que se rompen. Malcolm Middleton pone la guitarra y la melodía. Son de Falkirk, pero su historia es la de la escena de Glasgow.",
+  "etiqueta": "Suelen figurar como rock independiente, no como post-rock. Están acá por la escena, los sellos y los músicos que comparten con Mogwai.[^wp-arab-strap]",
+  "integrantes": [
+    {
+      "nombre": "Aidan Moffat",
+      "instrumento": "voz, batería, programación",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 2006
+        },
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Malcolm Middleton",
+      "instrumento": "guitarra, bajo, piano",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 2006
+        },
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Gary Miller (bajo) y David Gow (batería) se sumaron en los comienzos para tocar en vivo; sus años no están confirmados.",
+  "discoClave": {
+    "disco": "philophobia",
+    "explicacion": "El título significa miedo a enamorarse. Es su retrato más crudo: voz en primer plano, muy pocos instrumentos y ningún adorno en lo que se cuenta.[^wp-philophobia]"
+  },
+  "etapas": [
+    {
+      "titulo": "El primer gran fin de semana",
+      "desde": 1995,
+      "hasta": 1999,
+      "texto": "Se hacen amigos por los discos de Will Oldham y Smog. Su debut trae \"The First Big Weekend\", cinco minutos de crónica de una salida que terminan en un coro. Pasan un disco por Go! Beat antes de volver a Chemikal Underground.[^wp-arab-strap]",
+      "discos": [
+        "the-week-never-starts",
+        "philophobia",
+        "elephant-shoe"
+      ]
+    },
+    {
+      "titulo": "Sonido de banda",
+      "desde": 2000,
+      "hasta": 2006,
+      "texto": "La música se vuelve más trabajada, con cuerdas e invitados, y los temas de las letras siguen siendo los mismos. En septiembre de 2006 anuncian el final y se despiden en Japón.[^wp-arab-strap]",
+      "discos": [
+        "the-red-thread",
+        "monday-at-the-hug-and-pint",
+        "the-last-romance"
+      ]
+    },
+    {
+      "titulo": "El regreso",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "Vuelven para tres shows por los veinte años y se quedan. Firman con Rock Action, el sello de Mogwai, y desde 2021 llevan tres discos nuevos.[^wp-arab-strap]",
+      "discos": [
+        "as-days-get-dark",
+        "im-totally-fine-with-it",
+        "half-told-tales"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6g8Jqb5JMfv92eB2r0awTN",
+  "ids": {
+    "musicbrainz": "6caf09f5-2f01-4f76-bcc7-6207930c56c6",
+    "wikidata": "Q2632762",
+    "wikipedia": "Arab_Strap"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-arab-strap",
+      "acceso": "completa",
+      "aporta": "Historia, sellos, separación y regreso."
+    },
+    {
+      "fuente": "mb-arab-strap",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "moonshake",
+  "nombre": "Moonshake",
+  "ciudad": "Londres",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 1991,
+      "hasta": 1997
+    }
+  ],
+  "corrientes": [
+    "nacimiento"
+  ],
+  "resumen": "Dos cantantes que escribían por separado y se turnaban: David Callahan, urbano y furioso; Margaret Fiedler, en voz baja y casi en sueños. En el medio, un bajo de dub y samples tratados como los del hip hop.",
+  "integrantes": [
+    {
+      "nombre": "David Callahan",
+      "instrumento": "voz, guitarra, samplers",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "Margaret Fiedler",
+      "instrumento": "voz, guitarra, samplers",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1993
+        }
+      ]
+    },
+    {
+      "nombre": "John Frenett",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1993
+        }
+      ]
+    },
+    {
+      "nombre": "Mig Morland",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Raymond Dickaty",
+      "instrumento": "saxo",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "Matt Brewer",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "Katharine Gifford",
+      "instrumento": "voz",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 1996
+        }
+      ]
+    },
+    {
+      "nombre": "Kevin Bass",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Michael Rother",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 1997
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Este Michael Rother no es el guitarrista de Neu!. El nombre de la banda viene de un tema de Can.",
+  "discoClave": {
+    "disco": "eva-luna",
+    "explicacion": "El único álbum largo con los dos cantantes. Las canciones de cada uno se alternan y chocan, y ese choque es el sonido de la banda.[^wp-eva-luna]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos cabezas",
+      "desde": 1991,
+      "hasta": 1993,
+      "texto": "Callahan, que venía de The Wolfhounds, conoce a Fiedler por un aviso en Melody Maker. Después de un primer EP en Creation pasan a Too Pure y encuentran su sonido. La tensión entre los dos termina con la banda partida tras una gira por Estados Unidos, y Fiedler y Frenett forman Laika.[^wp-moonshake]",
+      "discos": [
+        "eva-luna",
+        "big-good-angel"
+      ]
+    },
+    {
+      "titulo": "Sin guitarras",
+      "desde": 1994,
+      "hasta": 1997,
+      "texto": "Callahan sigue con saxo y samples en lugar de guitarra. Entre las invitadas pasan PJ Harvey y dos integrantes de Stereolab. Cansados de girar sin resultados, se separan en buenos términos en 1997.[^wp-moonshake]",
+      "discos": [
+        "the-sound-your-eyes-can-follow",
+        "dirty-and-divine"
+      ]
+    }
+  ],
+  "ids": {
+    "musicbrainz": "c7ce0ddd-4118-45ad-8852-8a9525d681f2",
+    "wikidata": "Q6907957",
+    "wikipedia": "Moonshake"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-moonshake",
+      "acceso": "completa",
+      "aporta": "Formaciones, discos y separación."
+    },
+    {
+      "fuente": "mb-moonshake",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

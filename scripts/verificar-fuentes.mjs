@@ -18,43 +18,63 @@ async function json(url) {
   return { _estado: 'sin respuesta' };
 }
 
-const g = cargarGenero('jazz');
+// Otro género: npm run verificar -- --genero post-rock
+const GENERO = process.argv.includes('--genero') ? process.argv[process.argv.indexOf('--genero') + 1] : 'jazz';
+const g = cargarGenero(GENERO);
 let problemas = 0;
 let confirmados = 0;
 const avisar = (d, msg) => { problemas++; console.log(`  ! ${d.id}: ${msg}`); };
 
-for (const d of g.discos) {
-  const mb = d.ids.musicbrainz ? await json(`https://musicbrainz.org/ws/2/release-group/${d.ids.musicbrainz}?fmt=json`) : {};
-  if (!d.ids.musicbrainz) console.log(`  · ${d.id}: sin ficha en MusicBrainz`);
-  else if (mb._estado) avisar(d, `MusicBrainz respondió ${mb._estado}`);
-  else if (!coincide(mb.title, d.titulo) && !coincide(mb.title, d.tituloOriginal)) avisar(d, `el título en MusicBrainz es "${mb.title}"`);
-  else {
-    confirmados++;
-    const anioMb = Number(String(mb['first-release-date']).slice(0, 4));
-    const explicado = d.discrepancias.some(x => x.campo === 'edición');
-    if (anioMb && anioMb !== d.edicion.anio && !explicado) avisar(d, `MusicBrainz da ${anioMb}, la ficha ${d.edicion.anio} y no hay discrepancia anotada`);
+// Cada servicio va por su lado, a su propio ritmo: así la espera de uno no frena a los otros.
+// MusicBrainz se consulta de a 50 ids por pedido; lo que no venga en el lote se pide suelto.
+async function musicbrainz() {
+  const lote = new Map(), conId = g.discos.filter(d => d.ids.musicbrainz);
+  for (let i = 0; i < conId.length; i += 50) {
+    const r = await json(`https://musicbrainz.org/ws/2/release-group?query=${encodeURIComponent(`rgid:(${conId.slice(i, i + 50).map(d => d.ids.musicbrainz).join(' OR ')})`)}&limit=100&fmt=json`);
+    for (const x of r['release-groups'] || []) lote.set(x.id, x);
+    await pausa(1100);
   }
-  if (d.ids.musicbrainz) await pausa(1100);
+  for (const d of g.discos) {
+    if (!d.ids.musicbrainz) { console.log(`  · ${d.id}: sin ficha en MusicBrainz`); continue; }
+    const enLote = lote.get(d.ids.musicbrainz);
+    const mb = enLote || await json(`https://musicbrainz.org/ws/2/release-group/${d.ids.musicbrainz}?fmt=json`);
+    if (mb._estado) avisar(d, `MusicBrainz respondió ${mb._estado}`);
+    else if (!coincide(mb.title, d.titulo) && !coincide(mb.title, d.tituloOriginal)) avisar(d, `el título en MusicBrainz es "${mb.title}"`);
+    else {
+      confirmados++;
+      const anioMb = Number(String(mb['first-release-date']).slice(0, 4));
+      const explicado = d.discrepancias.some(x => x.campo === 'edición');
+      if (anioMb && anioMb !== d.edicion.anio && !explicado) avisar(d, `MusicBrainz da ${anioMb}, la ficha ${d.edicion.anio} y no hay discrepancia anotada`);
+    }
+    if (!enLote) await pausa(1100);
+  }
+}
 
-  if (d.ids.discogsMaster) {
+async function discogs() {
+  for (const d of g.discos.filter(x => x.ids.discogsMaster)) {
     const dg = await json(`https://api.discogs.com/masters/${d.ids.discogsMaster}`);
+    // Sin credenciales, Discogs rechaza todo: se dice una vez y no se insiste.
+    if (dg._estado === 401) { problemas++; console.log(`  ! Discogs pide credenciales (401): quedó sin revisar desde ${d.id}`); return; }
     if (dg._estado) avisar(d, `Discogs respondió ${dg._estado}`);
     else if (!coincide(dg.title, d.titulo) && !coincide(dg.title, d.tituloOriginal)) avisar(d, `el título en Discogs es "${dg.title}" (master ${d.ids.discogsMaster})`);
     await pausa(1100);
   }
+}
 
-  if (d.spotify.estado === 'verificado') {
+async function spotify() {
+  for (const d of g.discos.filter(x => x.spotify.estado === 'verificado')) {
     const sp = await json(`https://open.spotify.com/oembed?url=${encodeURIComponent(d.spotify.url)}`);
     if (sp._estado) avisar(d, `Spotify respondió ${sp._estado}`);
     else if (!d.spotify.dentroDe && !coincide(sp.title, d.titulo) && !coincide(sp.title, d.tituloOriginal)) avisar(d, `el título en Spotify es "${sp.title}"`);
   }
+  for (const m of g.musicos.filter(x => x.spotify)) {
+    const sp = await json(`https://open.spotify.com/oembed?url=${encodeURIComponent(m.spotify)}`);
+    if (sp._estado) avisar(m, `Spotify respondió ${sp._estado}`);
+    else if (!coincide(sp.title, m.nombre)) avisar(m, `el artista en Spotify es "${sp.title}"`);
+  }
 }
 
-for (const m of g.musicos.filter(x => x.spotify)) {
-  const sp = await json(`https://open.spotify.com/oembed?url=${encodeURIComponent(m.spotify)}`);
-  if (sp._estado) { problemas++; console.log(`  ! ${m.id}: Spotify respondió ${sp._estado}`); }
-  else if (!coincide(sp.title, m.nombre)) { problemas++; console.log(`  ! ${m.id}: el artista en Spotify es "${sp.title}"`); }
-}
+await Promise.all([musicbrainz(), discogs(), spotify()]);
 
 console.log(`\n${g.discos.length} discos revisados, ${confirmados} confirmados en MusicBrainz, ${problemas} avisos.`);
 process.exitCode = problemas ? 1 : 0;

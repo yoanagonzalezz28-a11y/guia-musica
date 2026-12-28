@@ -9,6 +9,7 @@ import { nombreCorto } from './nombres-cortos.mjs';
 import { tapaDisco, SPRITE } from './tapas.mjs';
 import { personasDelMapa, clavePersona } from './mapas.mjs';
 import { PAGINAS_LEGALES } from './legales.mjs';
+import { paginaBanda, datosBanda } from './bandas.mjs';
 
 const DIST = path.join(RAIZ, 'dist');
 // Cuenta con Google (Supabase): opcional. Sin estas dos variables el sitio se arma igual, sin cuentas.
@@ -19,13 +20,20 @@ const CUENTA = process.env.SUPABASE_URL && process.env.SUPABASE_ANON_KEY
 const SITIO = 'Banco de música';
 const fuentes = cargarFuentes();
 const generos = cargarGeneros();
-const g = cargarGenero('jazz');
+// Un género se construye cuando tiene su carpeta en datos/. Las plantillas leen siempre el género activo (`g`):
+// activar() lo cambia y se arma uno después del otro.
+const GENEROS = generos.filter(x => fs.existsSync(path.join(RAIZ, 'datos', x.id, 'genero.json'))).map(x => cargarGenero(x.id));
+let g = GENEROS[0];
+// El jazz habla de épocas y músicos; los géneros de bandas, de corrientes y bandas.
+const segun = (jazz, bandas) => (g.deBandas ? bandas : jazz);
+const marca = (tipo, id) => `${g.prefijo}${tipo}:${id}`;
 // Playlists públicas del banco en Spotify: solo el link de cada una, para los botones.
 const playlists = JSON.parse(fs.readFileSync(path.join(RAIZ, 'datos', 'playlists.json'), 'utf8'));
-const botonPlaylist = (clave, texto) => (/^https:\/\/open\.spotify\.com\/playlist\/[A-Za-z0-9]+$/.test(playlists[clave] || '') ? `<a class="boton-playlist" href="${esc(playlists[clave])}" rel="noopener">${texto}</a>` : '');
+const botonPlaylist = (clave, texto) => (g.id === 'jazz' && /^https:\/\/open\.spotify\.com\/playlist\/[A-Za-z0-9]+$/.test(playlists[clave] || '') ? `<a class="boton-playlist" href="${esc(playlists[clave])}" rel="noopener">${texto}</a>` : '');
 
-const { errores, avisos } = validar(g, fuentes);
-const ids = revisarIds(g);
+const errores = [], avisos = [];
+for (const x of GENEROS) { const r = validar(x, fuentes); errores.push(...r.errores); avisos.push(...r.avisos); }
+const ids = revisarIds(GENEROS);
 errores.push(...ids.errores);
 if (avisos.length) console.log(`${avisos.length} aviso(s) que no bloquean. Detalle: npm run auditar.`);
 // Los posibles repetidos se nombran siempre: entre cientos de avisos pasarían de largo.
@@ -51,13 +59,13 @@ const dos = n => String(n).padStart(2, '0');
 const duracion = s => (s ? `${Math.floor(s / 60)}:${dos(s % 60)}` : '');
 
 const URL = {
-  jazz: () => 'jazz/',
-  corrientes: () => 'jazz/corrientes/',
-  corriente: id => `jazz/corrientes/${id}/`,
-  musicos: () => 'jazz/musicos/',
-  musico: id => `jazz/musicos/${id}/`,
-  discos: () => 'jazz/discos/',
-  disco: id => `jazz/discos/${id}/`,
+  genero: () => `${g.id}/`,
+  corrientes: () => `${g.id}/corrientes/`,
+  corriente: id => `${g.id}/corrientes/${id}/`,
+  musicos: () => `${g.id}/${segun('musicos', 'bandas')}/`,
+  musico: id => `${g.id}/${segun('musicos', 'bandas')}/${id}/`,
+  discos: () => `${g.id}/discos/`,
+  disco: id => `${g.id}/discos/${id}/`,
   regiones: () => 'jazz/regiones/',
   region: id => `jazz/regiones/${id}/`,
   comparaciones: () => 'jazz/comparar/',
@@ -65,7 +73,7 @@ const URL = {
   podcasts: () => 'jazz/podcasts/',
   audiovisual: () => 'jazz/audiovisual/',
   // Un mapa vive en la ficha de su músico; solo tiene página propia si no hay una ficha donde ponerlo.
-  mapa: m => (m.musico ? `jazz/musicos/${m.musico}/#mapa` : `jazz/mapas/${m.id}/`),
+  mapa: m => (m.musico ? `${URL.musico(m.musico)}#mapa` : `${g.id}/mapas/${m.id}/`),
   marcas: () => 'mis-marcas/',
   acerca: () => 'acerca/',
   privacidad: () => 'privacidad/',
@@ -94,25 +102,27 @@ function nuevoContexto(ruta) {
 
 // ---------- Color de las épocas ----------
 // Cada época tiene un color plano. Para usarlo como texto sobre crema o sobre negro, se ajusta hasta tener contraste suficiente.
-const PAPEL_CLARO = '#f2e8d5', PAPEL_OSCURO = '#0f0d0b';
+const papelClaro = () => g.papel?.claro || '#f2e8d5', papelOscuro = () => g.papel?.oscuro || '#0f0d0b';
 const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
 const hex = c => `#${c.map(v => Math.round(Math.max(0, Math.min(255, v))).toString(16).padStart(2, '0')).join('')}`;
 const luminancia = h => { const [r, gg, b] = rgb(h).map(v => v / 255).map(c => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)); return 0.2126 * r + 0.7152 * gg + 0.0722 * b; };
 const contraste = (a, b) => { const [x, y] = [luminancia(a), luminancia(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
-function sobreFondo(color, fondo, minimo = 4) {
+// Los géneros con papel propio piden más: la ficha de disco va sobre un panel más claro que el fondo.
+function sobreFondo(color, fondo, minimo = g.papel ? 5.2 : 4) {
   const hacia = luminancia(fondo) > 0.5 ? [0, 0, 0] : [255, 255, 255];
   let c = rgb(color);
   for (let i = 0; i < 20 && contraste(hex(c), fondo) < minimo; i++) c = c.map((v, k) => v + (hacia[k] - v) * 0.12);
   return hex(c);
 }
-const tintaVars = c => `--tinta-c:${c.tinta};--tinta-c-texto:${c.tintaTexto};--tinta-c-claro:${sobreFondo(c.tinta, PAPEL_CLARO)};--tinta-c-oscuro:${sobreFondo(c.tinta, PAPEL_OSCURO)}`;
+const tintaVars = c => `--tinta-c:${c.tinta};--tinta-c-texto:${c.tintaTexto};--tinta-c-claro:${sobreFondo(c.tinta, papelClaro())};--tinta-c-oscuro:${sobreFondo(c.tinta, papelOscuro())}`;
 const NEUTRA = { tinta: '#3a342c', tintaTexto: '#f2e8d5' };
 const corrienteDe = d => (d.corrientes.length ? g.por.corriente.get(d.corrientes[0]) : NEUTRA);
 // El nombre de la época va escrito junto a su color: el color solo no alcanza para saber de qué época es.
 const nombreEpoca = d => (d.corrientes.length ? g.por.corriente.get(d.corrientes[0]).nombre : '');
 const rotuloEpoca = d => (nombreEpoca(d) ? `<span class="rotulo-epoca">${esc(nombreEpoca(d))}</span>` : '');
-const ORDEN = [...g.corrientes].sort((x, y) => x.periodo.desde - y.periodo.desde || x.periodo.hasta - y.periodo.hasta);
-const numeroDe = id => ORDEN.findIndex(c => c.id === id) + 1;
+let ORDEN, paralelas, porNombre; // Dependen del género activo: los pone activar().
+// "orden" (en genero.json) fija la numeración aunque falten corrientes por cargar.
+const numeroDe = id => (g.orden ? g.orden.indexOf(id) : ORDEN.findIndex(c => c.id === id)) + 1;
 const largoTitular = nombre => Math.max(...String(nombre).split(/\s+/).map(p => p.length));
 
 // ---------- Piezas compartidas ----------
@@ -124,8 +134,8 @@ const fechaCorta = f => (f ? new Date(`${f}T12:00:00Z`).toLocaleDateString('es-A
 
 // Marcar ahí mismo: un disco se marca como escuchado y un músico como visto.
 const marcar = (id, titulo, texto) => `<label class="marcar"><input type="checkbox" data-marcar="${id}" data-marcar-titulo="${esc(titulo)}"><span>${texto}</span></label>`;
-const marcarDisco = d => marcar(`disco:${d.id}`, d.titulo, 'Escuchado');
-const marcarMusico = m => marcar(`musico:${m.id}`, m.nombre, 'Visto');
+const marcarDisco = d => marcar(marca('disco', d.id), d.titulo, 'Escuchado');
+const marcarMusico = m => marcar(marca('musico', m.id), m.nombre, segun('Visto', 'Vista'));
 
 // El orden de prioridad lo pidió Yoana: Spotify exacto, búsqueda en Spotify y, si no está ahí, el link original.
 function accesoEpisodio(e) {
@@ -181,8 +191,7 @@ const enlaceSpotify = d => d.spotify.estado === 'fuera'
 // ---------- Portadas ----------
 // En las tapas chicas va el apellido o la forma corta del grupo (scripts/nombres-cortos.mjs).
 const GRUPOS = /^(grupo|colectivo|quinteto|piano trío)$/;
-const porNombre = new Map(g.musicos.map(m => [m.nombre, m]));
-const grupoEnTapa = n => { const m = porNombre.get(n); return !!m && (GRUPOS.test(m.instrumentos?.[0] || '') || /\bQuartet$/.test(n)); };
+const grupoEnTapa = n => { const m = porNombre.get(n); return !!m && (m.integrantes || GRUPOS.test(m.instrumentos?.[0] || '') || /\bQuartet$/.test(n)); };
 const creditoCorto = d => nombreCorto(d.credito, { esGrupo: grupoEnTapa, esPersona: n => porNombre.has(n) && !grupoEnTapa(n) });
 const tapaDe = (d, opciones = {}) => tapaDisco(d, { esc, corto: creditoCorto(d), ...opciones });
 const enlaceEscuchar = d => { const sp = enlaceSpotify(d); return `<a class="enlace-externo" href="${esc(sp.url)}" rel="noopener" aria-label="${esc(`${sp.texto}: ${d.titulo}`)}">${sp.texto}</a>`; };
@@ -194,7 +203,7 @@ function lineaDeTiempo(ctx, c, discos) {
   for (const d of discos) { const a = anioDisco(d); if (!anios.has(a)) anios.set(a, []); anios.get(a).push(d); }
   return `<div class="tiempo" data-tiempo>
     <div class="tiempo-botones" hidden><button type="button" class="boton boton-chico boton-secundario" data-tiempo-mover="-1" aria-label="Años anteriores">←</button><button type="button" class="boton boton-chico boton-secundario" data-tiempo-mover="1" aria-label="Años siguientes">→</button></div>
-    <div class="tiempo-tira" tabindex="0" role="region" aria-label="Discos de ${esc(c.nombre)} por año"><ol>${[...anios].map(([a, l]) => `<li class="tiempo-anio"><h3>${a}</h3><ul>${l.map(d => `<li class="tiempo-disco" style="${tintaVars(corrienteDe(d))}"><a class="tiempo-ficha" href="${ctx.a(URL.disco(d.id))}">${tapaDe(d)}<strong><b class="oido" data-oido="disco:${d.id}" hidden>✓<span class="oculto"> Escuchado: </span></b>${esc(d.titulo)}</strong><span>${esc(d.credito)}</span></a>${enlaceEscuchar(d)}</li>`).join('')}</ul></li>`).join('')}</ol></div></div>`;
+    <div class="tiempo-tira" tabindex="0" role="region" aria-label="Discos de ${esc(c.nombre)} por año"><ol>${[...anios].map(([a, l]) => `<li class="tiempo-anio"><h3>${a}</h3><ul>${l.map(d => `<li class="tiempo-disco" style="${tintaVars(corrienteDe(d))}"><a class="tiempo-ficha" href="${ctx.a(URL.disco(d.id))}">${tapaDe(d)}<strong><b class="oido" data-oido="${marca('disco', d.id)}" hidden>✓<span class="oculto"> Escuchado: </span></b>${esc(d.titulo)}</strong><span>${esc(d.credito)}</span></a>${enlaceEscuchar(d)}</li>`).join('')}</ul></li>`).join('')}</ol></div></div>`;
 }
 
 // ---------- Mapa de conexiones ----------
@@ -204,12 +213,12 @@ function mapaDeConexiones(ctx, m) {
   const personas = personasDelMapa(m, g);
   const musico = m.musico && g.por.musico.get(m.musico);
   const quienes = d => esc([...new Set(d.musicos.map(clavePersona))].join('|'));
-  const oido = d => `<b class="oido" data-escuchado-de="disco:${d.id}" hidden>✓<span class="oculto"> Escuchado: </span> </b>`;
+  const oido = d => `<b class="oido" data-escuchado-de="${marca('disco', d.id)}" hidden>✓<span class="oculto"> Escuchado: </span> </b>`;
   const enlaceTapa = d => `<a class="mapa-disco" href="${ctx.a(URL.disco(d.id))}" data-disco="${d.id}" data-quienes="${quienes(d)}" aria-label="${esc(`${d.titulo}, ${d.credito}, ${anioDisco(d)}`)}" style="${tintaVars(corrienteDe(d))}">${tapaDe(d)}</a>`;
   const panel = (d, previo, paso) => `<template data-panel-de="${d.id}"><div class="panel-grilla" style="${tintaVars(corrienteDe(d))}">
       <div class="panel-tapa">${tapaDe(d, { clase: 'grande', alt: `Portada de ${d.titulo}` })}</div>
       <div><h2 id="panel-${m.id}">${esc(d.titulo)}</h2><p class="panel-credito">${esc(d.credito)}</p><p class="panel-datos">${esc([d.sello, anioDisco(d)].filter(Boolean).join(', '))}</p>
-      <div class="panel-botones"><a class="principal" href="${esc(enlaceSpotify(d).url)}" target="_blank" rel="noopener">${enlaceSpotify(d).texto}</a><button type="button" data-mapa-escuchar="disco:${d.id}" data-titulo="${esc(d.titulo)}" aria-pressed="false">Ya lo escuché</button></div>
+      <div class="panel-botones"><a class="principal" href="${esc(enlaceSpotify(d).url)}" target="_blank" rel="noopener">${enlaceSpotify(d).texto}</a><button type="button" data-mapa-escuchar="${marca('disco', d.id)}" data-titulo="${esc(d.titulo)}" aria-pressed="false">Ya lo escuché</button></div>
       ${paso ? `<p class="panel-llegada"><b>Desde ${esc(previo.titulo)}: ${esc(paso.rotulo || unir(paso.musicos))}</b> ${esc(paso.frase)}</p>` : ''}
       ${d.comentario.map(p => `<p>${esc(sinCitas(p))}</p>`).join('')}
       <h3>Quiénes tocan</h3><ul class="panel-musicos">${d.musicos.map(x => { const otros = personas.get(clavePersona(x)).discos.filter(id => id !== d.id); return `<li><b>${esc(x.nombre)}</b><span>${esc(x.instrumento)}</span>${otros.length ? `<em>También en ${esc(otros.map(id => disco(id).titulo).join(', '))}</em>` : ''}</li>`; }).join('')}</ul>
@@ -276,11 +285,11 @@ function cincoDiscos(ctx, m) {
 
 function filaDisco(ctx, d) {
   const c = corrienteDe(d);
-  return `<li class="fila-disco" style="${tintaVars(c)}" data-corriente="${esc(d.corrientes.join(' '))}" data-tipo="${d.tipo}" data-redescubrimiento="${d.redescubrimiento ? 'si' : 'no'}" data-marca-fila="disco:${d.id}">
+  return `<li class="fila-disco" style="${tintaVars(c)}" data-corriente="${esc(d.corrientes.join(' '))}" data-tipo="${d.tipo}" data-redescubrimiento="${d.redescubrimiento ? 'si' : 'no'}" data-marca-fila="${marca('disco', d.id)}">
     <a class="tapa-enlace" href="${ctx.a(URL.disco(d.id))}" tabindex="-1" aria-hidden="true">${tapaDe(d)}</a>
     <span class="fila-disco-cuerpo"><span><a class="fila-disco-titulo" href="${ctx.a(URL.disco(d.id))}">${esc(d.titulo)}</a>${d.redescubrimiento ? ` ${etiquetaRedescubrimiento(true)}` : ''}</span>
-    <span class="fila-disco-meta"><span class="fila-disco-anio">${anioDisco(d)}</span> ${nombreEpoca(d) ? `<span class="fila-disco-epoca">${esc(nombreEpoca(d))}</span> · ` : ''}${esc(d.credito)}${d.sello ? ` · ${esc(d.sello)}` : ''} · ${d.tipo === 'vivo' ? 'en vivo' : 'estudio'}</span>
-    <span class="fila-disco-marca" data-marca-chip="disco:${d.id}"></span></span>
+    <span class="fila-disco-meta"><span class="fila-disco-anio">${anioDisco(d)}</span> ${nombreEpoca(d) ? `<span class="fila-disco-epoca">${esc(nombreEpoca(d))}</span> · ` : ''}${esc(d.credito)}${d.sello ? ` · ${esc(d.sello)}` : ''} · ${d.formato === 'EP' ? 'EP' : d.tipo === 'vivo' ? 'en vivo' : 'estudio'}</span>
+    <span class="fila-disco-marca" data-marca-chip="${marca('disco', d.id)}"></span></span>
     <span class="fila-disco-acciones">${enlaceEscuchar(d)}${marcarDisco(d)}</span>
   </li>`;
 }
@@ -294,7 +303,7 @@ const familiasDe = m => Object.entries(FAMILIAS).filter(([, re]) => m.instrument
 function tarjetaMusico(ctx, id) {
   const m = g.por.musico.get(id);
   const discos = discosDe(g, id).map(d => d.id);
-  return `<li class="tarjeta-musico" data-corriente="${esc(m.corrientes.join(' '))}" data-instrumento="${esc(familiasDe(m).join(' '))}" data-discos-de="${esc(discos.join(' '))}"><a href="${ctx.a(URL.musico(id))}"><strong>${esc(m.nombre)}</strong><span>${esc(vidaE(aniosVida(m), m.instrumentos[0]))}</span></a>${marcarMusico(m)}</li>`;
+  return `<li class="tarjeta-musico" data-corriente="${esc(m.corrientes.join(' '))}" data-instrumento="${esc(m.integrantes ? '' : familiasDe(m).join(' '))}" data-discos-de="${esc(discos.join(' '))}"><a href="${ctx.a(URL.musico(id))}"><strong>${esc(m.nombre)}</strong><span>${esc(m.integrantes ? datosBanda(m) : vidaE(aniosVida(m), m.instrumentos[0]))}</span></a>${marcarMusico(m)}</li>`;
 }
 
 // ---------- Tapas de disco: las épocas ----------
@@ -305,6 +314,8 @@ function tapa(ctx, c) {
     <span class="tapa-lema">${esc(c.lema)}</span>
     <span class="sticker" data-progreso="${c.id}" aria-hidden="true"></span></a></li>`;
 }
+// Una corriente que todavía no tiene ficha: se ve su lugar y su color, sin link.
+const tapaPendiente = c => `<li class="tapa tapa-pendiente" style="${tintaVars(c)};--largo:${largoTitular(c.nombre)}"><div><span class="tapa-arriba"><span>En preparación</span><span>${c.periodo.desde}–${finEpoca(c)}</span></span><strong class="tapa-nombre">${esc(c.nombre)}</strong><span class="tapa-lema">${esc(c.lema)}</span></div></li>`;
 // Las corrientes que conviven quedan una al lado de la otra: cada fila es una década de inicio.
 function porDecada(corrientes) {
   const grupos = new Map();
@@ -315,13 +326,12 @@ function porDecada(corrientes) {
   }
   return [...grupos];
 }
-const grillaDeTapas = ctx => `<div class="grilla-tapas">${porDecada(g.corrientes).map(([dec, lista]) => `<section class="fila-tapas" aria-label="Épocas que empiezan en los ${dec}"><h2 class="decada-rotulo">${dec}</h2><ul class="tapas">${lista.map(c => tapa(ctx, c)).join('')}</ul></section>`).join('')}</div>`;
+const grillaDeTapas = ctx => `<div class="grilla-tapas">${porDecada([...g.corrientes, ...(g.corrientesPlanificadas || []).map(c => ({ ...c, pendiente: true }))]).map(([dec, lista]) => `<section class="fila-tapas" aria-label="${segun('Épocas', 'Corrientes')} que empiezan en los ${dec}"><h2 class="decada-rotulo">${dec}</h2><ul class="tapas">${lista.map(c => (c.pendiente ? tapaPendiente(c) : tapa(ctx, c))).join('')}</ul></section>`).join('')}</div>`;
 
 // ---------- Tu camino: la línea completa, de Orígenes a hoy ----------
 // Sale gris desde el servidor; sitio.js la colorea con las marcas guardadas en el navegador.
 const totalDeEpoca = c => g.discos.filter(d => d.corrientes.includes(c.id)).length + c.musicos.filter(id => g.por.musico.has(id)).length;
 // Una sola línea fina y continua; las épocas paralelas (genero.json → caminoParalelas) van apenas desplazadas.
-const paralelas = new Set(g.caminoParalelas || []);
 const metroInicial = ctx => `<ol class="metro-linea">${ORDEN.map(c => `<li class="parada sin-empezar${paralelas.has(c.id) ? ' paralela' : ''}" data-parada="${c.id}" style="${tintaVars(c)};--p:0">
   <span class="parada-punto" aria-hidden="true"></span>
   <a class="parada-nombre" href="${ctx.a(URL.corriente(c.id))}">${esc(c.nombre)}</a>
@@ -374,16 +384,19 @@ function recurso(nombre) {
   return `recursos/${nombre}?v=${versiones.get(nombre)}`;
 }
 
+// El índice y el camino de cada género van en su archivo: indice.js es el del jazz e indice-post-rock.js, el del post-rock.
+const propio = f => (g.id === 'jazz' ? f : f.replace('.', `-${g.id}.`));
+
 function pagina(ruta, ctx, { titulo, descripcion, cuerpo, seccion, claseCuerpo = '', scripts = [] }) {
   if (cuerpo.includes('class="tapa-disco')) { cuerpo = SPRITE + cuerpo; scripts = [...scripts, 'portadas.js']; }
   if (cuerpo.includes('data-mapa ')) scripts = [...scripts, 'mapa.js'];
-  const nav = [['Épocas', URL.corrientes(), 'corrientes'], ['Músicos', URL.musicos(), 'musicos'], ['Discos', URL.discos(), 'discos'], ['Regiones', URL.regiones(), 'regiones'], ['Audiovisual', URL.audiovisual(), 'audiovisual'], ['Comparar', URL.comparaciones(), 'comparar'], ['Mis marcas', URL.marcas(), 'marcas']];
+  const nav = g.deBandas ? [['Corrientes', URL.corrientes(), 'corrientes'], ['Bandas', URL.musicos(), 'musicos'], ['Discos', URL.discos(), 'discos'], ['Mis marcas', URL.marcas(), 'marcas']] : [['Épocas', URL.corrientes(), 'corrientes'], ['Músicos', URL.musicos(), 'musicos'], ['Discos', URL.discos(), 'discos'], ['Regiones', URL.regiones(), 'regiones'], ['Audiovisual', URL.audiovisual(), 'audiovisual'], ['Comparar', URL.comparaciones(), 'comparar'], ['Mis marcas', URL.marcas(), 'marcas']];
   const html = `<!doctype html>
-<html lang="es-AR" data-raiz="${ctx.raiz}">
+<html lang="es-AR" data-raiz="${ctx.raiz}"${g.id === 'jazz' ? '' : ` data-genero="${g.id}"`}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(titulo)}${titulo === SITIO ? '' : ` · ${SITIO}`}</title>
+<title>${esc(titulo)}${titulo === SITIO ? '' : g.id === 'jazz' ? ` · ${SITIO}` : `${titulo === g.nombre ? '' : ` · ${g.nombre}`} · ${SITIO}`}</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="${esc(sinCitas(descripcion))}">
 <script>try{if(localStorage.getItem('banco-musica:tema')==='oscuro')document.documentElement.dataset.theme='dark'}catch(e){}</script>
@@ -391,17 +404,17 @@ function pagina(ruta, ctx, { titulo, descripcion, cuerpo, seccion, claseCuerpo =
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=League+Gothic&display=swap">
-<link rel="stylesheet" href="${ctx.a(recurso('estilos.css'))}">
+<link rel="stylesheet" href="${ctx.a(recurso('estilos.css'))}">${g.id === 'jazz' ? '' : `\n<link rel="stylesheet" href="${ctx.a(recurso(`${g.id}.css`))}">`}
 </head>
 <body class="${claseCuerpo}">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera">
-  <a class="marca-sitio" href="${ctx.a(URL.jazz())}">Banco de <span>música</span></a>
+  <a class="marca-sitio" href="${ctx.a(URL.genero())}">Banco de <span>música</span></a>
   <nav aria-label="Principal"><ul>${nav.map(([t, u, s]) => `<li><a href="${ctx.a(u)}"${s === seccion ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul></nav>
   <div class="herramientas">
     <div class="buscador" role="search">
       <label class="oculto" for="buscar">Buscar en el banco</label>
-      <input id="buscar" type="search" placeholder="Disco, músico, época…" autocomplete="off" aria-controls="resultados" aria-expanded="false">
+      <input id="buscar" type="search" placeholder="${segun('Disco, músico, época…', 'Disco, banda, sello…')}" autocomplete="off" aria-controls="resultados" aria-expanded="false">
       <ul id="resultados" class="resultados" hidden></ul>
     </div>
     <button type="button" class="tema" data-tema aria-pressed="false">Oscuro</button>
@@ -414,9 +427,9 @@ ${cuerpo}
   <p>${SITIO}. Datos de <a href="https://musicbrainz.org" rel="noopener">MusicBrainz</a>, <a href="https://www.discogs.com" rel="noopener">Discogs</a> y <a href="https://www.wikipedia.org" rel="noopener">Wikipedia</a>. Textos propios. Portadas: <a href="https://coverartarchive.org" rel="noopener">Cover Art Archive</a>. Los derechos son de sus dueños. <a href="${ctx.a(URL.acerca())}">Sobre este banco</a>. <a href="${ctx.a(URL.privacidad())}">Privacidad</a>.</p>
   <p class="en-construccion">En construcción: se suman músicos, discos y enlaces todo el tiempo.</p>
 </footer>
-<script src="${ctx.a(recurso('indice.js'))}"></script>
+<script src="${ctx.a(recurso(propio('indice.js')))}"></script>
 <script src="${ctx.a(recurso('buscador.js'))}"></script>
-<script src="${ctx.a(recurso('camino.js'))}"></script>
+<script src="${ctx.a(recurso(propio('camino.js')))}"></script>
 <script src="${ctx.a(recurso('renombres.js'))}"></script>
 <script src="${ctx.a(recurso('marcas.js'))}"></script>${CUENTA ? `
 <script src="${ctx.a(recurso('cuenta-config.js'))}"></script>
@@ -444,8 +457,9 @@ const construir = {
     });
   },
 
-  jazz() {
-    const ruta = URL.jazz();
+  genero() {
+    if (g.deBandas) return portadaDeBandas();
+    const ruta = URL.genero();
     const ctx = nuevoContexto(ruta);
     pagina(ruta, ctx, {
       titulo: 'Jazz', descripcion: 'El camino del jazz, época por época.', claseCuerpo: 'inicio-jazz',
@@ -463,8 +477,8 @@ const construir = {
     const ruta = URL.corrientes();
     const ctx = nuevoContexto(ruta);
     pagina(ruta, ctx, {
-      titulo: 'Épocas', descripcion: 'Las épocas del jazz, ordenadas por el año en que empiezan.', seccion: 'corrientes',
-      cuerpo: `<header class="encabezado" style="--largo:6"><h1>Épocas</h1><p>${g.corrientes.length} épocas, ordenadas por el año en que empiezan. Las que conviven en el tiempo quedan una al lado de la otra.</p></header>
+      titulo: segun('Épocas', 'Corrientes'), descripcion: segun('Las épocas del jazz, ordenadas por el año en que empiezan.', `Las corrientes del ${g.nombre.toLowerCase()}, ordenadas por el año en que empiezan.`), seccion: 'corrientes',
+      cuerpo: `<header class="encabezado" style="--largo:${segun(6, 10)}"><h1>${segun('Épocas', 'Corrientes')}</h1><p>${g.corrientes.length + (g.corrientesPlanificadas || []).length} ${segun('épocas', 'corrientes')}, ordenadas por el año en que empiezan. Las que conviven en el tiempo quedan una al lado de la otra.</p></header>
       ${grillaDeTapas(ctx)}`,
     });
   },
@@ -487,18 +501,18 @@ const construir = {
         return `<li class="esencial" style="${tintaVars(corrienteDe(d))}"><a class="tapa-enlace" href="${ctx.a(URL.disco(d.id))}" tabindex="-1" aria-hidden="true">${tapaDe(d)}</a><div class="esencial-cuerpo"><span class="dato">${esc(d.credito)} · ${anioDisco(d)}</span><h3><a href="${ctx.a(URL.disco(d.id))}">${esc(d.titulo)}</a></h3><p>${ctx.texto(e.porque)}</p><div class="resena-pie">${marcarDisco(d)}${enlaceEscuchar(d)}</div></div></li>`;
       }).join('')}</ol>`, 'Para empezar') : '',
       numerado(++n, `<ul class="lista-musicos">${c.musicos.filter(id => g.por.musico.has(id)).map(id => tarjetaMusico(ctx, id)).join('')}</ul>
-        `, 'Músicos'),
+        `, segun('Músicos', 'Bandas')),
       discos.length ? numerado(++n, lineaDeTiempo(ctx, c, discos), 'Línea de tiempo') : '',
       numerado(++n, `<p class="ayuda">${discos.length} discos. Marcá los que vas escuchando: tu camino se llena con ellos.</p>${listaDiscos(ctx, discos)}`, 'Los discos'),
       bloqueVerYEscuchar(ctx, 'corriente', c.id, { numero: ++n }),
     ].filter(Boolean).join('');
     // "Época estudiada" está arriba, en el afiche, y otra vez al final. No hace falta marcar todos los discos.
-    const botonEstudiada = `<button type="button" class="boton-completar" data-completar="corriente:${c.id}" data-completar-titulo="${esc(c.nombre)}" aria-pressed="false">Época estudiada</button>`;
+    const botonEstudiada = `<button type="button" class="boton-completar" data-completar="${marca('corriente', c.id)}" data-completar-titulo="${esc(c.nombre)}" aria-pressed="false">${segun('Época', 'Corriente')} estudiada</button>`;
     pagina(ruta, ctx, {
       titulo: c.nombre, descripcion: `${c.lema}. ${sinCitas(c.texto[0])}`, seccion: 'corrientes',
       cuerpo: `<div style="${tintaVars(c)}">
       <header class="afiche">
-        <p class="afiche-datos dato"><span>N.º ${dos(numeroDe(c.id))} de ${g.corrientes.length}</span><span>${esc(c.lugares.join(' · '))}</span></p>
+        <p class="afiche-datos dato"><span>N.º ${dos(numeroDe(c.id))} de ${g.corrientes.length + (g.corrientesPlanificadas || []).length}</span><span>${esc(c.lugares.join(' · '))}</span></p>
         <p class="afiche-anios" aria-label="De ${c.periodo.desde} a ${finEpoca(c)}">${c.periodo.desde}–${hastaHoy(c) ? 'hoy' : String(c.periodo.hasta).slice(2)}</p>
         <h1 style="--largo:${largoTitular(c.nombre)}">${esc(c.nombre)}</h1>
         <p class="afiche-lema">${esc(c.lema)}</p>
@@ -508,7 +522,7 @@ const construir = {
       </header>
       ${bloques}
       ${comparaciones.map(x => `<a class="comparar-enlace" href="${ctx.a(URL.comparacion(x.id))}"><span class="dato">Comparar</span> ${esc(x.titulo)}</a>`).join('')}
-      <section class="completar" aria-label="Estado de la época">
+      <section class="completar" aria-label="Estado de la ${segun('época', 'corriente')}">
         ${botonEstudiada}
         <p class="completar-fecha dato" data-completar-fecha></p>
         <p class="ayuda">No hace falta marcar todos los discos: tocalo cuando sientas que la estudiaste. Se puede desmarcar.</p>
@@ -519,6 +533,7 @@ const construir = {
   },
 
   musicos() {
+    if (g.deBandas) return listaDeBandas();
     const ruta = URL.musicos();
     const ctx = nuevoContexto(ruta);
     const orden = [...g.musicos].sort((a, b) => (a.nacimiento.anio ?? 9999) - (b.nacimiento.anio ?? 9999) || a.nombre.localeCompare(b.nombre));
@@ -535,6 +550,7 @@ const construir = {
   },
 
   musico(m) {
+    if (g.deBandas) return fichaDeBanda(m);
     const ruta = URL.musico(m.id);
     const ctx = nuevoContexto(ruta);
     const propios = new Set(m.epocas.flatMap(e => [e.discoClave.disco, ...e.discos]));
@@ -588,10 +604,10 @@ const construir = {
     const ctx = nuevoContexto(ruta);
     const orden = [...g.discos].sort((a, b) => anioDisco(a) - anioDisco(b) || a.titulo.localeCompare(b.titulo));
     pagina(ruta, ctx, {
-      titulo: 'Discos', descripcion: 'Discos con año, sello, músicos, época y link para escuchar.', seccion: 'discos',
+      titulo: 'Discos', descripcion: segun('Discos con año, sello, músicos, época y link para escuchar.', 'Discos con año, sello, músicos, productor, estudio y link para escuchar.'), seccion: 'discos',
       cuerpo: `<header class="encabezado" style="--largo:6"><h1>Discos</h1><p>${g.discos.length} discos, ordenados por año de edición.</p></header>
       <form class="filtros" data-filtros aria-label="Filtrar discos">
-        <label>Época <select name="corriente"><option value="">Todas</option>${ORDEN.map(c => `<option value="${c.id}">${esc(c.nombre)}</option>`).join('')}</select></label>
+        <label>${segun('Época', 'Corriente')} <select name="corriente"><option value="">Todas</option>${ORDEN.map(c => `<option value="${c.id}">${esc(c.nombre)}</option>`).join('')}</select></label>
         <label>Tipo <select name="tipo"><option value="">Todos</option><option value="estudio">Estudio</option><option value="vivo">En vivo</option></select></label>
         <label>Etiqueta <select name="redescubrimiento"><option value="">Todas</option><option value="si">Redescubrimientos</option></select></label>
         <label>Marcas <select name="marca"><option value="">Todos</option><option value="pendiente">Sin escuchar</option><option value="escuchado">Escuchados</option></select></label>
@@ -619,7 +635,7 @@ const construir = {
     const notas = `${d.comentario.map(p => `<p>${ctx.texto(p)}</p>`).join('')}
       ${d.resenaExtensa?.length ? `<span class="rotulo">En detalle</span>${d.resenaExtensa.map(p => `<p>${ctx.texto(p)}</p>`).join('')}` : ''}
       ${d.redescubrimiento ? `<p class="nota-datos"><strong>Por qué es un redescubrimiento.</strong> ${ctx.texto(d.redescubrimiento.motivo)}</p>` : ''}
-      ${d.corrienteNota ? `<p class="nota-datos"><strong>Por qué está en esta época.</strong> ${ctx.texto(d.corrienteNota)}</p>` : ''}`;
+      ${d.corrienteNota ? `<p class="nota-datos"><strong>Por qué está en esta ${segun('época', 'corriente')}.</strong> ${ctx.texto(d.corrienteNota)}</p>` : ''}`;
     const respaldo = bloqueRespaldo(d);
     const extra = [
       enlacesFuente.length && { n: enlacesFuente.length, html: `<h3>Ficha en</h3><p>${enlacesFuente.map(([t, u]) => `<a href="${esc(u)}" rel="noopener">${t}</a>`).join(' · ')}</p>` },
@@ -631,10 +647,10 @@ const construir = {
       cuerpo: `<div style="${tintaVars(c)}"><article class="contratapa">
       <div class="contratapa-banda">
         <span class="catalogo">${esc([d.catalogo, d.sello, d.edicion.anio].filter(Boolean).join(' · '))}</span>
-        <span class="formato">${d.tipo === 'vivo' ? 'EN VIVO' : 'ESTUDIO'}${d.compilacion ? ' · RECOPILACIÓN' : ''}</span>
+        <span class="formato">${d.formato === 'EP' ? 'EP' : d.tipo === 'vivo' ? 'EN VIVO' : 'ESTUDIO'}${d.compilacion ? ' · RECOPILACIÓN' : ''}</span>
       </div>
       <header class="heroe-disco">
-        <div class="heroe-titulo"><h1 style="--largo:${largoTitular(d.titulo)}">${esc(d.titulo)}</h1><p class="credito">${esc(d.credito)}</p></div>
+        <div class="heroe-titulo"><h1 style="--largo:${largoTitular(d.titulo)}">${esc(d.titulo)}</h1><p class="credito">${g.deBandas ? d.lideres.reduce((t, id) => t.replace(esc(g.por.musico.get(id).nombre), () => enlaceMusico(ctx, id)), esc(d.credito)) : esc(d.credito)}</p></div>
         <div class="heroe-tapa">${tapaDe(d, { clase: 'grande', alt: `Portada de ${d.titulo}` })}
           <div class="heroe-escuchar"><a class="boton" href="${esc(sp.url)}" rel="noopener">${sp.texto}</a></div></div>
         ${d.redescubrimiento ? etiquetaRedescubrimiento() : ''}
@@ -644,7 +660,7 @@ const construir = {
           ${sp.fuera ? `<p class="ayuda">${esc(d.spotify.motivo)}${d.spotify.alternativas.slice(1).map(a => ` <a href="${esc(a.url)}" rel="noopener">${esc(a.texto)}</a>.`).join('')}</p>` : sp.verificado ? (d.spotify.dentroDe ? '<p class="ayuda">En Spotify se escucha dentro de una recopilación.</p>' : '') : '<p class="ayuda">Todavía no confirmamos un álbum exacto en Spotify, así que este link abre una búsqueda.</p>'}
         </div>
         <div class="columna-datos">
-          <section class="marcas-disco" data-marca="disco:${d.id}" data-marca-titulo="${esc(d.titulo)}" aria-label="Tus marcas">
+          <section class="marcas-disco" data-marca="${marca('disco', d.id)}" data-marca-titulo="${esc(d.titulo)}" aria-label="Tus marcas">
             <h2>Tus marcas</h2>
             <label class="marca-escuchado"><input type="checkbox" data-campo="escuchado"> Ya lo escuché</label>
             <fieldset class="marca-puntaje"><legend>Puntaje</legend>
@@ -660,10 +676,10 @@ const construir = {
             ${d.personalNota && !/falta cargar/i.test(d.personalNota) ? `<p class="ayuda">${ctx.texto(d.personalNota)}</p>` : ''}</section>
           ${d.temas?.length ? `<section><span class="rotulo">Temas</span><ol class="temas">${d.temas.map(t => `<li><span>${esc(t.titulo)}</span><span class="duracion">${duracion(t.duracion)}</span></li>`).join('')}</ol></section>` : ''}
           <section><span class="rotulo">Ficha</span><dl class="ficha">
-            ${dato('Grabado', esc(grabado))}
+            ${g.deBandas && !d.grabacion.detalle ? '' : dato('Grabado', esc(grabado))}
             ${dato('Editado', esc(editado))}
-            ${dato('Lugar', esc(d.lugar))}
-            ${dato('Época', d.corrientes.length ? unir(d.corrientes.map(x => enlaceCorriente(ctx, x))) : esc(d.corrientePendiente))}
+            ${g.deBandas ? `${dato('Sello', esc(d.sello))}${dato('Producción', esc(unir(d.produccion || [])))}${dato('Ingeniería de sonido', esc(d.ingenieria))}${dato((d.estudios || []).length > 1 ? 'Estudios' : 'Estudio', (d.estudios || []).map(esc).join('<br>'))}` : ''}${dato('Lugar', esc(d.lugar))}
+            ${dato(segun('Época', 'Corriente'), d.corrientes.length ? unir(d.corrientes.map(x => enlaceCorriente(ctx, x))) : esc(d.corrientePendiente))}
             ${d.regiones?.length ? dato('Región', unir(d.regiones.filter(x => g.por.region.has(x)).map(x => enlaceRegion(ctx, x)))) : ''}
           </dl></section>
         </div>
@@ -771,7 +787,7 @@ const construir = {
     const ctx = nuevoContexto(ruta);
     pagina(ruta, ctx, {
       titulo: 'Mis marcas', descripcion: 'Lo que escuchaste, tus puntajes, tus notas y tus épocas completadas, guardados en este navegador.', seccion: 'marcas',
-      scripts: ['qrcode.js', 'perfil.js'],
+      scripts: ['titulos.js', 'qrcode.js', 'perfil.js'],
       cuerpo: `<header class="encabezado" style="--largo:5"><h1>Mis marcas</h1><p>Discos escuchados, músicos vistos, puntajes, notas y épocas completadas. Se guardan en este navegador y, si entrás con Google, también en tu cuenta. Nadie más los ve.</p></header>
       <section class="bloque perfil" id="perfil" data-perfil="${recurso('perfil.json')}" aria-labelledby="perfil-titulo">
         <h2 id="perfil-titulo">Tu perfil de escucha</h2>
@@ -864,7 +880,11 @@ ${CUENTA ? `<section class="cuenta" data-cuenta-panel hidden aria-labelledby="cu
     const ruta = URL.acerca();
     const ctx = nuevoContexto(ruta);
     const verificados = g.discos.filter(d => d.spotify.estado === 'verificado').length;
-    const porNivel = NIVEL_ORDEN.map(n => [n, Object.entries(fuentes).filter(([, f]) => f.nivel === n).sort((a, b) => a[1].titulo.localeCompare(b[1].titulo))]);
+    // Las fuentes que solo usa un género sin publicar no se cuentan todavía.
+    const usa = x => { const t = JSON.stringify([x.corrientes, x.musicos, x.discos]); return id => t.includes(`"${id}"`) || t.includes(`[^${id}]`); };
+    const [si, no] = [true, false].map(p => GENEROS.filter(x => (x.publicado !== false) === p).map(usa));
+    const visibles = Object.entries(fuentes).filter(([id]) => !no.some(u => u(id)) || si.some(u => u(id)));
+    const porNivel = NIVEL_ORDEN.map(n => [n, visibles.filter(([, f]) => f.nivel === n).sort((a, b) => a[1].titulo.localeCompare(b[1].titulo))]);
     pagina(ruta, ctx, {
       titulo: 'Sobre este banco', descripcion: 'De dónde salen los datos y los textos, con qué criterio se eligen y todas las fuentes consultadas.',
       cuerpo: `<header class="encabezado" style="--largo:6"><h1>Sobre este banco</h1><p>Cómo se elige lo que entra, de dónde salen los datos y todas las fuentes consultadas.</p></header>
@@ -877,11 +897,50 @@ ${CUENTA ? `<section class="cuenta" data-cuenta-panel hidden aria-labelledby="cu
         <p>${verificados} de ${g.discos.length} discos tienen un link exacto de Spotify. Los demás abren una búsqueda o llevan a otro sitio, como YouTube.</p>
         <p>Las portadas salen del <a href="https://coverartarchive.org" rel="noopener">Cover Art Archive</a>, un proyecto de MusicBrainz e Internet Archive: el banco no las copia, las muestra desde ahí. Sus derechos son de sus dueños. Hoy ${g.discos.filter(d => d.portada).length} discos tienen portada; los demás llevan una tapa propia con el color de la época. Las listas de temas salen de MusicBrainz.</p>
         <p>Los textos son propios y no copian a ninguna fuente. Las notas no se ven en el texto: cada ficha las reúne al pie, en "Fuentes".</p></div>`, 'Los datos y los textos')}
-      ${numerado(3, `<p class="ayuda">${Object.keys(fuentes).length} fuentes, agrupadas por tipo.</p>${porNivel.filter(([, l]) => l.length).map(([n, l]) => `<h3>${NIVEL_TEXTO[n]} · ${l.length}</h3><ul class="lista-fuentes">${l.map(([, f]) => `<li>${f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.titulo)}</a>` : esc(f.titulo)}</li>`).join('')}</ul>`).join('')}`, 'Todas las fuentes')}
+      ${numerado(3, `<p class="ayuda">${visibles.length} fuentes, agrupadas por tipo.</p>${porNivel.filter(([, l]) => l.length).map(([n, l]) => `<h3>${NIVEL_TEXTO[n]} · ${l.length}</h3><ul class="lista-fuentes">${l.map(([, f]) => `<li>${f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.titulo)}</a>` : esc(f.titulo)}</li>`).join('')}</ul>`).join('')}`, 'Todas las fuentes')}
       ${numerado(4, `<div class="lectura"><p>Lo que marcás se guarda en tu navegador. Si querés, podés entrar con tu cuenta de Google desde Mis marcas: tus marcas se guardan también ahí y se sincronizan entre tus dispositivos. Sin cuenta, el sitio no recibe nada. Desde <a href="${ctx.a(URL.marcas())}">Mis marcas</a> podés exportarlo, importarlo o llevarlo a otro dispositivo con un link o un código QR.</p></div>`, 'Tus marcas')}`,
     });
   },
 };
+
+// ---------- Géneros de bandas ----------
+// Mismas piezas que el jazz; cambian la portada, la lista y la ficha principal, que es la de la banda (scripts/bandas.mjs).
+function portadaDeBandas() {
+  const ruta = URL.genero(), ctx = nuevoContexto(ruta);
+  pagina(ruta, ctx, {
+    titulo: g.nombre, descripcion: g.intro, claseCuerpo: 'inicio-genero',
+    cuerpo: `<header class="genero-cabeza"><h1>${esc(g.nombre)}</h1><p>${esc(g.lema)}</p></header>
+      <p class="presentacion">${esc(g.intro)}</p>
+      ${grillaDeTapas(ctx)}
+      <section class="camino" aria-labelledby="titulo-camino"><h2 id="titulo-camino">Tu camino</h2>
+        <p class="ayuda">Cada parada toma su color cuando marcás algo de esa corriente y se llena cuando la marcás como estudiada.</p>
+        <div class="metro" data-metro>${metroInicial(ctx)}</div>
+      </section>`,
+  });
+}
+function listaDeBandas() {
+  const ruta = URL.musicos(), ctx = nuevoContexto(ruta);
+  const orden = [...g.musicos].sort((a, b) => a.actividad[0].desde - b.actividad[0].desde || a.nombre.localeCompare(b.nombre));
+  pagina(ruta, ctx, {
+    titulo: 'Bandas', descripcion: `Bandas de ${g.nombre.toLowerCase()}, con integrantes, historia y discos.`, seccion: 'musicos',
+    cuerpo: `<header class="encabezado" style="--largo:6"><h1>Bandas</h1><p>${g.musicos.length} bandas, ordenadas por año de formación. Cada ficha dice quién tocó qué y cuándo, cuenta la historia por etapas y elige un disco clave.</p></header>
+      <form class="filtros" data-filtros-musicos aria-label="Filtrar bandas">
+        <label>Corriente <select name="corriente"><option value="">Todas</option>${ORDEN.map(c => `<option value="${c.id}">${esc(c.nombre)}</option>`).join('')}</select></label>
+        <output class="filtros-cuenta" aria-live="polite" data-cuenta-musicos></output>
+      </form>
+      <ul class="lista-musicos" data-lista-musicos>${orden.map(m => tarjetaMusico(ctx, m.id)).join('')}</ul>`,
+  });
+}
+function fichaDeBanda(m) {
+  const ruta = URL.musico(m.id), ctx = nuevoContexto(ruta);
+  const discos = discosDe(g, m.id).sort((a, b) => anioDisco(a) - anioDisco(b) || a.titulo.localeCompare(b.titulo));
+  pagina(ruta, ctx, {
+    titulo: m.nombre, descripcion: m.resumen, seccion: 'musicos',
+    cuerpo: paginaBanda({ g, m, ctx, discos, URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceCorriente, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos,
+      mapas: g.mapas.filter(x => x.musico === m.id).map(x => mapaDeConexiones(ctx, x)).join(''),
+      fuentes: () => fuentesPlegadas(ctx, { respaldo: bloqueRespaldo(m), cotejado: false }) }),
+  });
+}
 
 construir.mapa = m => {
   const ruta = URL.mapa(m);
@@ -906,9 +965,9 @@ function indiceDeBusqueda() {
   const conAlias = (x, alias) => (alias ? { ...x, alias } : x); // otro nombre con el que también se lo busca
   const discosDeCada = new Map(g.musicos.map(m => [m.id, discosDe(g, m.id).length]));
   return [
-    ...g.corrientes.map(c => conAlias(item('Época', c.nombre, c.lema, URL.corriente(c.id), (c.alias || []).join(' ')), (c.alias || []).join(' '))),
-    ...[...g.musicos].sort((a, b) => discosDeCada.get(b.id) - discosDeCada.get(a.id)).map(m => conAlias(item('Músico', m.nombre, vidaE(aniosVida(m), m.instrumentos.join(', ')), URL.musico(m.id), m.apodo || ''), m.apodo)),
-    ...g.discos.map(d => item('Disco', d.titulo, `${d.credito}, ${d.edicion.anio}`, URL.disco(d.id), `${d.sello || ''} ${d.musicos.map(m => m.nombre).join(' ')} ${d.tipo === 'vivo' ? 'en vivo' : 'estudio'} ${d.redescubrimiento ? 'redescubrimiento' : ''}`)),
+    ...g.corrientes.map(c => conAlias(item(segun('Época', 'Corriente'), c.nombre, c.lema, URL.corriente(c.id), (c.alias || []).join(' ')), (c.alias || []).join(' '))),
+    ...[...g.musicos].sort((a, b) => discosDeCada.get(b.id) - discosDeCada.get(a.id)).map(m => m.integrantes ? conAlias(item('Banda', m.nombre, datosBanda(m), URL.musico(m.id), m.integrantes.map(x => x.nombre).join(' ')), m.alias) : conAlias(item('Músico', m.nombre, vidaE(aniosVida(m), m.instrumentos.join(', ')), URL.musico(m.id), m.apodo || ''), m.apodo)),
+    ...g.discos.map(d => item('Disco', d.titulo, `${d.credito}, ${d.edicion.anio}`, URL.disco(d.id), `${d.sello || ''} ${d.musicos.map(m => m.nombre).join(' ')}${g.deBandas ? ` ${[...(d.produccion || []), ...(d.estudios || []), d.formato || ''].join(' ')}` : ''} ${d.tipo === 'vivo' ? 'en vivo' : 'estudio'} ${d.redescubrimiento ? 'redescubrimiento' : ''}`)),
     ...g.mapas.map(m => item('Mapa', `Mapa de ${m.titulo}`, 'Discos unidos por los músicos que comparten', URL.mapa(m), 'conexiones')),
     ...g.regiones.map(r => item('Región', r.nombre, r.resumen, URL.region(r.id))),
     ...g.regiones.flatMap(r => (r.escenaActual || []).map(e => item('Escena actual', e.nombre, `${e.instrumento} · ${r.nombre}`, URL.musico(e.musico)))),
@@ -923,11 +982,11 @@ function indiceDeBusqueda() {
 function datosDelCamino() {
   const corrientes = ORDEN.map(c => ({
     id: c.id, nombre: c.nombre, url: URL.corriente(c.id), desde: c.periodo.desde, hasta: finEpoca(c),
-    tinta: c.tinta, texto: c.tintaTexto, claro: sobreFondo(c.tinta, PAPEL_CLARO), oscuro: sobreFondo(c.tinta, PAPEL_OSCURO),
+    tinta: c.tinta, texto: c.tintaTexto, claro: sobreFondo(c.tinta, papelClaro()), oscuro: sobreFondo(c.tinta, papelOscuro()),
     deriva: c.deriva, discos: g.discos.filter(d => d.corrientes.includes(c.id)).map(d => d.id), musicos: c.musicos.filter(id => g.por.musico.has(id)),
   }));
   const musicos = Object.fromEntries(g.musicos.map(m => [m.id, discosDe(g, m.id).map(d => d.id)]));
-  return { corrientes, musicos };
+  return g.deBandas ? { corrientes, musicos, prefijo: g.prefijo } : { corrientes, musicos };
 }
 
 // Datos para "Tu perfil de escucha" (Mis marcas): lo justo para calcular gustos y recomendaciones en el navegador.
@@ -962,9 +1021,10 @@ function datosDelPerfil() {
 // Un link viejo (guardado o compartido) sigue llevando a la ficha aunque el id haya cambiado.
 function redirecciones() {
   const rutas = { disco: URL.disco, musico: URL.musico, corriente: URL.corriente };
+  const delGenero = id => id.startsWith(g.prefijo) && id.slice(g.prefijo.length).split(':')[0] in rutas;
   for (const [viejo, nuevo] of Object.entries(ids.renombres)) {
-    if (!nuevo) continue;
-    const [tipo, id] = viejo.split(':');
+    if (!nuevo || !delGenero(viejo)) continue;
+    const [tipo, id] = viejo.slice(g.prefijo.length).split(':');
     const ruta = rutas[tipo](id);
     const destino = esc(nuevoContexto(ruta).a(rutas[tipo](nuevo.split(':')[1])));
     fs.mkdirSync(path.join(DIST, ruta), { recursive: true });
@@ -981,42 +1041,46 @@ function textoRecopilacion(ctx, d) {
 }
 
 // ---------- Ejecución ----------
-fs.rmSync(DIST, { recursive: true, force: true });
+// --solo <género>: rehace solo las páginas de ese género, para probar rápido. La publicación arma siempre todo.
+const SOLO = process.argv.includes('--solo') ? process.argv[process.argv.indexOf('--solo') + 1] : null;
+if (!SOLO) fs.rmSync(DIST, { recursive: true, force: true });
+else if (!GENEROS.some(x => x.id === SOLO) || !fs.existsSync(DIST)) { console.error(`--solo necesita un género con datos y el sitio ya construido: ${SOLO}`); process.exit(1); }
+else fs.rmSync(path.join(DIST, SOLO), { recursive: true, force: true });
 fs.mkdirSync(path.join(DIST, 'recursos'), { recursive: true });
 for (const f of fs.readdirSync(path.join(RAIZ, 'sitio'))) fs.copyFileSync(path.join(RAIZ, 'sitio', f), path.join(DIST, 'recursos', f));
-fs.writeFileSync(path.join(DIST, 'recursos', 'indice.js'), `window.INDICE_BUSQUEDA=${JSON.stringify(indiceDeBusqueda())};\n`);
-fs.writeFileSync(path.join(DIST, 'recursos', 'camino.js'), `window.CAMINO=${JSON.stringify(datosDelCamino())};\n`);
-if (CUENTA) fs.writeFileSync(path.join(DIST, 'recursos', 'cuenta-config.js'), `window.CUENTA=${JSON.stringify(CUENTA)};
+const escribir = (nombre, texto) => fs.writeFileSync(path.join(DIST, 'recursos', nombre), texto);
+if (CUENTA) escribir('cuenta-config.js', `window.CUENTA=${JSON.stringify(CUENTA)};
 `);
-fs.writeFileSync(path.join(DIST, 'recursos', 'perfil.json'), JSON.stringify(datosDelPerfil()));
-fs.writeFileSync(path.join(DIST, 'recursos', 'renombres.js'), `window.RENOMBRES=${JSON.stringify(ids.renombres)};\n`);
+escribir('renombres.js', `window.RENOMBRES=${JSON.stringify(ids.renombres)};\n`);
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 
-construir.inicio();
-construir.jazz();
-construir.corrientes();
-g.corrientes.forEach(construir.corriente);
-construir.musicos();
-g.musicos.forEach(construir.musico);
-construir.discos();
-g.discos.forEach(construir.disco);
-construir.regiones();
-g.regiones.forEach(construir.region);
-construir.comparaciones();
-g.comparaciones.forEach(construir.comparacion);
-construir.podcasts();
-construir.marcas();
-construir.acerca();
-construir.audiovisual();
-construir.privacidad();
-const mapasSueltos = g.mapas.filter(m => !m.musico);
-mapasSueltos.forEach(construir.mapa);
+function activar(genero) {
+  g = genero;
+  ORDEN = [...g.corrientes].sort((x, y) => x.periodo.desde - y.periodo.desde || x.periodo.hasta - y.periodo.hasta);
+  paralelas = new Set(g.caminoParalelas || []);
+  porNombre = new Map(g.musicos.map(m => [m.nombre, m]));
+}
 
-redirecciones();
+// Los títulos de los demás géneros, para nombrar en "Mis marcas" las que llegan sin título (por link).
+escribir('titulos.js', `window.TITULOS=${JSON.stringify(Object.fromEntries(GENEROS.filter(x => x.id !== 'jazz').flatMap(x => { g = x; return [...x.corrientes.map(c => [marca('corriente', c.id), c.nombre]), ...x.musicos.map(m => [marca('musico', m.id), m.nombre]), ...x.discos.map(d => [marca('disco', d.id), d.titulo])]; })))};\n`);
+
+let total = 0;
+for (const genero of GENEROS.filter(x => !SOLO || x.id === SOLO)) {
+  activar(genero);
+  escribir(propio('indice.js'), `window.INDICE_BUSQUEDA=${JSON.stringify(indiceDeBusqueda())};\n`);
+  escribir(propio('camino.js'), `window.CAMINO=${JSON.stringify(datosDelCamino())};\n`);
+  if (g.id === 'jazz') {
+    escribir('perfil.json', JSON.stringify(datosDelPerfil()));
+    // Las páginas del sitio que no son de un género.
+    for (const p of ['inicio', 'marcas', 'acerca', 'privacidad']) { construir[p](); total++; }
+  }
+  for (const p of ['genero', 'corrientes', 'musicos', 'discos', ...(g.deBandas ? [] : ['regiones', 'comparaciones', 'podcasts', 'audiovisual'])]) { construir[p](); total++; }
+  const mapasSueltos = g.mapas.filter(m => !m.musico);
+  for (const [p, fichas] of [['corriente', g.corrientes], ['musico', g.musicos], ['disco', g.discos], ['region', g.regiones], ['comparacion', g.comparaciones], ['mapa', mapasSueltos]]) { fichas.forEach(construir[p]); total += fichas.length; }
+  redirecciones();
+  const conPortada = g.discos.filter(d => d.portada).length;
+  console.log(`${g.nombre}: ${g.discos.length} discos y ${g.musicos.length} ${segun('músicos', 'bandas')}. Portadas: ${conPortada} reales y ${g.discos.length - conPortada} tipográficas. Listas de temas: ${g.discos.filter(d => d.temas?.length).length}.`);
+}
 ids.guardar();
 if (ids.nuevos.length) console.log(`${ids.nuevos.length} id(s) nuevo(s) registrados en datos/ids-publicados.json.`);
-
-const total = 12 + g.corrientes.length + g.musicos.length + g.discos.length + g.regiones.length + g.comparaciones.length + mapasSueltos.length;
 console.log(`Listo: ${total} páginas en dist/.`);
-const conPortada = g.discos.filter(d => d.portada).length;
-console.log(`Portadas: ${conPortada} discos con portada real; ${g.discos.length - conPortada} con tapa tipográfica. Listas de temas: ${g.discos.filter(d => d.temas?.length).length}.`);

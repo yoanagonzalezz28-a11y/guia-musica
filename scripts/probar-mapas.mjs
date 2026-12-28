@@ -1,5 +1,7 @@
 // Prueba las reglas de los mapas de conexiones y las tapas, sin navegador ni red. Uso: npm run probar:mapas
-import { cargarGenero } from './datos.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import { cargarGenero, cargarGeneros, RAIZ } from './datos.mjs';
 import { revisarMapa, personasDelMapa, idsDelMapa } from './mapas.mjs';
 import { tapaDisco, componerTitulo, PORTADA } from './tapas.mjs';
 
@@ -23,6 +25,14 @@ frena(m => { m.lineas = []; }, 'al menos una línea', 'no hay líneas');
 ok(personasDelMapa(miles, g).get('Jimmy Cobb').discos.length === 5, 'Jimmy Cobb, sin ficha, se reconoce en sus 5 discos del mapa');
 
 const esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+// Las tapas y las listas de temas se controlan en todos los géneros cargados.
+for (const otro of cargarGeneros().map(x => x.id).filter(id => id !== 'jazz' && fs.existsSync(path.join(RAIZ, 'datos', id, 'genero.json')))) {
+  const o = cargarGenero(otro);
+  ok(o.discos.every(d => !d.portada || (PORTADA.test(d.portada) && d.ids.musicbrainz)), `${otro}: las ${o.discos.filter(d => d.portada).length} portadas son de Internet Archive`);
+  ok(o.discos.every(d => { const { f, renglones } = componerTitulo(d.titulo); return f > 0 && Number.isFinite(f) && renglones.join(' ') === d.titulo.split(/\s+/).join(' '); }), `${otro}: ningún título pierde palabras en la tapa tipográfica`);
+  ok(o.discos.every(d => !d.temas || d.temasEdicion), `${otro}: cada lista de temas dice de qué edición sale`);
+  ok(o.mapas.every(m => !revisarMapa(m, o).length), `${otro}: mapas válidos (${o.mapas.length})`);
+}
 const conPortada = g.discos.filter(d => d.portada);
 ok(conPortada.length > 0 && conPortada.every(d => PORTADA.test(d.portada) && d.ids.musicbrainz && tapaDisco(d, { esc }).includes(`data-portada="${d.portada}"`)), `las ${conPortada.length} portadas son de Internet Archive y tienen id de MusicBrainz`);
 ok(g.discos.filter(d => !d.portada).every(d => !tapaDisco(d, { esc }).includes('data-portada')), 'los discos sin portada no piden nada');

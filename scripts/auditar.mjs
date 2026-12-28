@@ -1,23 +1,25 @@
 // Informe de calidad: muestra qué tan sólido es el respaldo de cada ficha. No modifica nada.
 import { cargarGenero, cargarFuentes, fuentesDe, discosRepetidos } from './datos.mjs';
 
-const g = cargarGenero('jazz');
+// Otro género: npm run auditar -- --genero post-rock
+const GENERO = process.argv.includes('--genero') ? process.argv[process.argv.indexOf('--genero') + 1] : 'jazz';
+const g = cargarGenero(GENERO);
 const fuentes = cargarFuentes();
 const ANIO = new Date().getFullYear();
 const ALTOS = new Set(['musico', 'guia-critica', 'especialista']);
 
-const fichas = [...g.discos.map(x => ['disco', x]), ...g.musicos.map(x => ['músico', x])];
+const fichas = [...g.discos.map(x => ['disco', x]), ...g.musicos.map(x => [g.deBandas ? 'banda' : 'músico', x])];
 const conteo = { completa: 0, extracto: 0, indirecta: 0 };
 const sinAlto = [], sinLeido = [];
 for (const [tipo, x] of fichas) {
   const res = x.respaldo || [];
   res.forEach(r => { conteo[r.acceso]++; });
-  if (!res.some(r => ALTOS.has(fuentes[r.fuente].nivel))) sinAlto.push(`${tipo} ${x.id}`);
+  if (!g.deBandas && !res.some(r => ALTOS.has(fuentes[r.fuente].nivel))) sinAlto.push(`${tipo} ${x.id}`);
   if (!res.some(r => r.acceso === 'completa')) sinLeido.push(`${tipo} ${x.id}`);
 }
 
 const conMusico = fichas.filter(([, x]) => (x.respaldo || []).some(r => fuentes[r.fuente].nivel === 'musico')).length;
-console.log(`Fichas: ${g.discos.length} discos y ${g.musicos.length} músicos.`);
+console.log(`Fichas: ${g.discos.length} discos y ${g.musicos.length} ${g.deBandas ? 'bandas' : 'músicos'}.`);
 console.log(`Mínimo de dos fuentes: ${fichas.filter(([, x]) => fuentesDe(x).size >= 2).length} de ${fichas.length}.`);
 console.log(`Con opinión de músicos: ${conMusico} de ${fichas.length}.`);
 console.log(`Respaldos: ${conteo.completa} leídos, ${conteo.extracto} solo extracto, ${conteo.indirecta} citados por terceros.`);
@@ -27,6 +29,8 @@ const repetidos = discosRepetidos(g.discos);
 console.log(`\nPosibles repetidos (${repetidos.length}):\n  ${repetidos.map(r => `${r.ids.join(' y ')}: ${r.motivo}`).join('\n  ') || 'ninguno'}`);
 const solos = g.discos.filter(x => !x.solista && (x.musicos.length < 2 || /falta cargar/i.test(x.personalNota || '')));
 console.log(`\nDiscos de grupo con el personal incompleto: ${solos.length}. Lista: docs/personal-incompleto.md.`);
+const sinCreditos = g.discos.filter(x => /no están confirmados/.test(x.personalNota || ''));
+if (sinCreditos.length) console.log(`\nCon la formación de la época en lugar de los créditos (${sinCreditos.length}): ${sinCreditos.map(x => x.id).join(', ')}.`);
 console.log(`\nSin músico, guía crítica ni especialista (${sinAlto.length}):\n  ${sinAlto.join('\n  ') || 'ninguna'}`);
 console.log(`\nSin ninguna fuente leída completa (${sinLeido.length}):\n  ${sinLeido.join('\n  ') || 'ninguna'}`);
 console.log('\nEscena actual:');
@@ -47,4 +51,4 @@ const corrientesSin = g.corrientes.filter(c => !eps.some(e => e.refs.corriente.i
 const regionesSin = g.regiones.filter(r => !eps.some(e => e.refs.region.includes(r.id))).map(r => r.nombre);
 console.log(`  Corrientes sin episodios: ${corrientesSin.join(', ') || 'ninguna'}.`);
 console.log(`  Regiones sin episodios: ${regionesSin.join(', ') || 'ninguna'}.`);
-console.log('\nGioia: cotejo pendiente en todas las fichas.');
+if (!g.deBandas) console.log('\nGioia: cotejo pendiente en todas las fichas.');

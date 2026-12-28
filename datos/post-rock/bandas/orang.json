@@ -1,0 +1,87 @@
+{
+  "id": "orang",
+  "nombre": ".O.rang",
+  "alias": [
+    "'O'rang",
+    "Orang"
+  ],
+  "ciudad": "Londres",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 1992,
+      "hasta": 1997
+    }
+  ],
+  "corrientes": [
+    "nacimiento"
+  ],
+  "resumen": "La base rítmica de Talk Talk, Lee Harris y Paul Webb, con las puertas del estudio abiertas a los amigos. Grababan primero y componían después, cortando y pegando horas de improvisación.",
+  "integrantes": [
+    {
+      "nombre": "Lee Harris",
+      "instrumento": "batería, varios instrumentos",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "Paul Webb",
+      "instrumento": "bajo, varios instrumentos",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1997
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: van desde el final de Talk Talk hasta el último lanzamiento. Un tercer disco, previsto para 2001, no salió.",
+  "discoClave": {
+    "disco": "herd-of-instinct",
+    "explicacion": "Lleva el método de los últimos discos de Talk Talk hacia el dub y las músicas de otros países. Entre los invitados están Graham Sutton, de Bark Psychosis, y Beth Gibbons, que quiso ser la cantante del grupo antes del éxito de Portishead.[^wp-orang]"
+  },
+  "etapas": [
+    {
+      "titulo": "Grabar antes de escribir",
+      "desde": 1992,
+      "hasta": 1994,
+      "texto": "Harris y Webb se reencuentran después de Talk Talk. \"Se grabó antes de escribirse\", explicó Webb sobre el primer disco.[^wp-orang]",
+      "discos": [
+        "herd-of-instinct"
+      ]
+    },
+    {
+      "titulo": "El dúo",
+      "desde": 1995,
+      "hasta": 1997,
+      "texto": "Tras varios comienzos fallidos hacen un segundo disco más ordenado, más cerca del krautrock y centrado en ellos dos.[^wp-orang]",
+      "discos": [
+        "fields-and-waves"
+      ]
+    }
+  ],
+  "ids": {
+    "musicbrainz": "a6efc125-0e75-467b-9c3c-491cedd0de6c",
+    "wikidata": "Q3355029",
+    "wikipedia": ".O.rang"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-orang",
+      "acceso": "completa",
+      "aporta": "Origen, método de grabación e invitados."
+    },
+    {
+      "fuente": "mb-orang",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

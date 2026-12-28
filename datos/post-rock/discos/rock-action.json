@@ -1,0 +1,150 @@
+{
+  "id": "rock-action",
+  "titulo": "Rock Action",
+  "credito": "Mogwai",
+  "lideres": [
+    "mogwai"
+  ],
+  "grabacion": {
+    "desde": 2001,
+    "hasta": 2001,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2001,
+    "detalle": "Abril de 2001"
+  },
+  "sello": "Southpaw",
+  "catalogo": "PAWCD1",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "Dave Fridmann"
+  ],
+  "estudios": [
+    "CaVa, Glasgow",
+    "Sorcerer Sound, Nueva York"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Stuart Braithwaite",
+      "instrumento": "guitarra, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Dominic Aitchison",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Martin Bulloch",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "John Cummings",
+      "instrumento": "guitarra, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Barry Burns",
+      "instrumento": "guitarra, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "David Pajo",
+      "instrumento": "coros"
+    },
+    {
+      "musico": null,
+      "nombre": "Gruff Rhys",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Gary Lightbody",
+      "instrumento": "coros"
+    },
+    {
+      "musico": null,
+      "nombre": "The Remote Viewer",
+      "instrumento": "banjo, programación"
+    }
+  ],
+  "corrientes": [
+    "glasgow"
+  ],
+  "comentario": [
+    "Más corto, más cantado y con sintetizadores por primera vez. Gruff Rhys canta en galés y David Pajo, de Slint, hace coros. El título, que era el apodo del baterista de The Stooges, le dio nombre al sello de la banda."
+  ],
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/34DvEbkQlFz3bxgaSpNhn9"
+  },
+  "ids": {
+    "musicbrainz": "cb5d08d3-e7bd-31a4-87c4-2bae64572faa",
+    "discogsMaster": "18092",
+    "wikidata": "Q2279265",
+    "wikipedia": "Rock_Action_(album)"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Wikipedia da el 30 de abril de 2001; MusicBrainz tiene una edición anterior, del 4 de abril."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "mb-mogwai",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    },
+    {
+      "fuente": "wp-mogwai",
+      "acceso": "completa",
+      "aporta": "El lugar del disco en la historia de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Sine Wave",
+      "duracion": 295
+    },
+    {
+      "titulo": "Take Me Somewhere Nice",
+      "duracion": 419
+    },
+    {
+      "titulo": "O I Sleep",
+      "duracion": 56
+    },
+    {
+      "titulo": "Dial: Revenge",
+      "duracion": 208
+    },
+    {
+      "titulo": "You Don’t Know Jesus",
+      "duracion": 483
+    },
+    {
+      "titulo": "Robot Chant",
+      "duracion": 64
+    },
+    {
+      "titulo": "2 Rights Make 1 Wrong",
+      "duracion": 573
+    },
+    {
+      "titulo": "Secret Pint",
+      "duracion": 217
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "bc05e207-7793-4bc2-91fc-c37fbdfa0367",
+  "portada": "https://dn710709.ca.archive.org/0/items/mbid-bab6a289-08e8-4f9c-aba9-5259c28e9dfc/mbid-bab6a289-08e8-4f9c-aba9-5259c28e9dfc-9636050668_thumb250.jpg"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "aereogramme",
+  "nombre": "Aereogramme",
+  "ciudad": "Glasgow",
+  "pais": "Escocia",
+  "actividad": [
+    {
+      "desde": 1998,
+      "hasta": 2007
+    }
+  ],
+  "corrientes": [
+    "glasgow"
+  ],
+  "resumen": "La parte más pesada de la escena: del canto en voz baja al grito, con cuerdas y electrónica en el medio. Se separaron cansados de no llegar a fin de mes.",
+  "etiqueta": "Se los presenta más como rock alternativo. Entran por el origen de Craig B en Ganger y por su manera de armar los temas, entre la calma y la descarga.[^wp-aereogramme]",
+  "integrantes": [
+    {
+      "nombre": "Craig B",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2007
+        }
+      ]
+    },
+    {
+      "nombre": "Iain Cook",
+      "instrumento": "guitarra, programación",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2007
+        }
+      ]
+    },
+    {
+      "nombre": "Campbell McNeil",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2007
+        }
+      ]
+    },
+    {
+      "nombre": "Martin Scott",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2007
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Martin Doherty tocó piano y teclados en el último disco. Los años de cada uno son los de la banda; las fuentes no los detallan.",
+  "discoClave": {
+    "disco": "sleep-and-release",
+    "explicacion": "Craig B lo recuerda con especial cariño. Los temas están enganchados, así que no hay dónde descansar, y ahí conviven lo más pesado y lo más íntimo que hicieron.[^wp-sleep-and-release]"
+  },
+  "etapas": [
+    {
+      "titulo": "Del grito al susurro",
+      "desde": 1998,
+      "hasta": 2004,
+      "texto": "Craig B deja Ganger y arma la banda. Firman con Chemikal Underground en 2000. El tercer disco sale en otro sello, Undergroove.[^wp-aereogramme][^wp-ganger]",
+      "discos": [
+        "a-story-in-white",
+        "sleep-and-release",
+        "seclusion"
+      ]
+    },
+    {
+      "titulo": "Sin voz",
+      "desde": 2005,
+      "hasta": 2007,
+      "texto": "Craig B se queda sin voz durante seis meses, después de años de gritar todas las noches. Vuelven con un disco más cantado y melódico, y se separan en agosto de 2007. Iain Cook y Martin Doherty forman más tarde Chvrches.[^wp-aereogramme]",
+      "discos": [
+        "in-the-fishtank-14",
+        "my-heart-has-a-wish"
+      ]
+    }
+  ],
+  "ids": {
+    "musicbrainz": "765e3c07-026f-46ad-9cbc-e06b6a2383f7",
+    "wikidata": "Q381108",
+    "wikipedia": "Aereogramme"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-aereogramme",
+      "acceso": "completa",
+      "aporta": "Formación, sellos, separación y proyectos posteriores."
+    },
+    {
+      "fuente": "mb-aereogramme",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

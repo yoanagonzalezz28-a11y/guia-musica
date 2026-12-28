@@ -1,0 +1,135 @@
+{
+  "id": "remember-remember",
+  "nombre": "Remember Remember",
+  "ciudad": "Glasgow",
+  "pais": "Escocia",
+  "actividad": [
+    {
+      "desde": 2006,
+      "hasta": 2015
+    }
+  ],
+  "corrientes": [
+    "glasgow"
+  ],
+  "resumen": "Graeme Ronald empezó solo, grabando en capas instrumentos, tijeras, cucharitas y encendedores. Terminó con un septeto que cruzaba el minimalismo de Steve Reich con el pulso del krautrock.",
+  "etiqueta": "Los describían como post-rock, pero Ronald se encargaba de aclarar que la etiqueta no era suya.[^wp-remember-remember]",
+  "integrantes": [
+    {
+      "nombre": "Graeme Ronald",
+      "instrumento": "varios instrumentos",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "James Swinburne",
+      "instrumento": "saxo, teclados",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Tommy Stuart",
+      "instrumento": "sintetizadores",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Joanne Murtagh",
+      "instrumento": "percusión",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Joseph Quimby",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Andy Brown",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2015
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Instrumentos según una entrevista de 2014. Los años de entrada son aproximados: hacia fines de 2009 ya eran siete. También pasó Steven Kane, sin fechas confirmadas.",
+  "discoClave": {
+    "disco": "the-quickening",
+    "explicacion": "El primer álbum hecho por la banda completa. Lo que Ronald armaba solo, por capas, pasa a tocarlo un grupo, con el guitarrista RM Hubbert como invitado.[^wp-remember-remember]"
+  },
+  "etapas": [
+    {
+      "titulo": "Una persona sola",
+      "desde": 2006,
+      "hasta": 2009,
+      "texto": "Ronald toca casi todo, con ayuda de algunos amigos. Uno es James Hamilton, de Errors. Mogwai lo edita en Rock Action.[^wp-remember-remember]",
+      "discos": [
+        "remember-remember-disco"
+      ]
+    },
+    {
+      "titulo": "El septeto",
+      "desde": 2010,
+      "hasta": 2015,
+      "texto": "El proyecto se convierte en banda, con saxo, percusión y teclados. El tercer disco se graba en Castle of Doom, el estudio de Mogwai. En junio de 2015 anuncian el final y dan un último show en Glasgow.[^skinny-remember][^skinny-remember-final]",
+      "discos": [
+        "the-quickening",
+        "forgetting-the-present"
+      ]
+    }
+  ],
+  "ids": {
+    "musicbrainz": "c95b68f3-e8c1-43c0-8bb8-331c6099cacc",
+    "wikidata": "Q16931808",
+    "wikipedia": "Remember_Remember"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-remember-remember",
+      "acceso": "completa",
+      "aporta": "Origen, integrantes y separación."
+    },
+    {
+      "fuente": "mb-remember-remember",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "skinny-remember",
+      "acceso": "completa",
+      "aporta": "Integrantes e instrumentos en 2014, estudio del tercer disco."
+    },
+    {
+      "fuente": "skinny-remember-final",
+      "acceso": "completa",
+      "aporta": "Anuncio de la separación y último show."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "fore",
+  "titulo": "Fore",
+  "credito": "Ganger",
+  "lideres": [
+    "ganger"
+  ],
+  "grabacion": {
+    "desde": 1997,
+    "hasta": 1997,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1997,
+    "detalle": "1997"
+  },
+  "sello": "Domino",
+  "catalogo": "wiglp30",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "DP Johnson"
+  ],
+  "estudios": [
+    "The Practice Pad, Glasgow"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Graham Gavin",
+      "instrumento": "bajo, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Stuart Henderson",
+      "instrumento": "bajo, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Lucy McKenzie",
+      "instrumento": "guitarra, clarinete"
+    },
+    {
+      "musico": null,
+      "nombre": "James A. Young",
+      "instrumento": "batería, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Martin Allen",
+      "instrumento": "teclados"
+    }
+  ],
+  "corrientes": [
+    "glasgow"
+  ],
+  "comentario": [
+    "Reúne grabaciones de sus primeros EP. Temas instrumentales armados sobre dos bajos y un pulso que no afloja, como si Neu! hubiera nacido en Escocia."
+  ],
+  "spotify": {
+    "estado": "busqueda",
+    "consulta": "Fore Ganger"
+  },
+  "ids": {
+    "musicbrainz": "57dc5a6f-8c69-30be-8872-cf751859d5f4"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz tiene una edición en vinilo de 1996; Wikipedia y la edición en CD dan 1997."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "mb-ganger",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    },
+    {
+      "fuente": "wp-ganger",
+      "acceso": "completa",
+      "aporta": "El lugar del disco en la historia de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Hollywood Loaf",
+      "duracion": 752
+    },
+    {
+      "titulo": "Missile That Back-Fired",
+      "duracion": 386
+    },
+    {
+      "titulo": "Drummer's Arms and Bionic Thumbs",
+      "duracion": 326
+    },
+    {
+      "titulo": "Smorgasbord",
+      "duracion": 392
+    },
+    {
+      "titulo": "Fore",
+      "duracion": 328
+    },
+    {
+      "titulo": "Jellyneck",
+      "duracion": 1165
+    },
+    {
+      "titulo": "Anomovieshot",
+      "duracion": 616
+    },
+    {
+      "titulo": "Prisoner of My Eyeball",
+      "duracion": 379
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "373a791f-ac24-4c6d-874a-60749f504669",
+  "portada": "https://dn711301.ca.archive.org/0/items/mbid-373a791f-ac24-4c6d-874a-60749f504669/mbid-373a791f-ac24-4c6d-874a-60749f504669-5044909084_thumb250.jpg"
+}

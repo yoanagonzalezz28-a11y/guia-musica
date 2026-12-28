@@ -18,13 +18,17 @@ export function cargarGenero(id) {
     ...leer(path.join(dir, 'genero.json')),
     corrientes: coleccion(path.join(dir, 'corrientes')),
     regiones: coleccion(path.join(dir, 'regiones')),
-    musicos: coleccion(path.join(dir, 'musicos')),
+    musicos: coleccion(path.join(dir, 'musicos')).concat(coleccion(path.join(dir, 'bandas'))),
     discos: coleccion(path.join(dir, 'discos')),
     comparaciones: coleccion(path.join(dir, 'comparaciones')),
     podcasts: coleccion(path.join(dir, 'podcasts')),
     audiovisual: coleccion(path.join(dir, 'audiovisual')),
     mapas: coleccion(path.join(dir, 'mapas')),
   };
+  // Prefijo de las marcas (docs/modelo-de-datos.md). El jazz no lleva ninguno.
+  g.prefijo ||= '';
+  // Géneros en los que la ficha principal es la banda, con sus integrantes, y no la persona.
+  g.deBandas = g.fichaPrincipal === 'banda';
   g.por = {
     corriente: new Map(g.corrientes.map(x => [x.id, x])),
     region: new Map(g.regiones.map(x => [x.id, x])),
@@ -73,7 +77,15 @@ export const cargarFuentes = () => leer(path.join(RAIZ, 'datos', 'fuentes.json')
 export const cargarGeneros = () => leer(path.join(RAIZ, 'datos', 'generos.json'));
 
 // Relaciones que nunca se escriben a mano: siempre salen de la lista de músicos de cada disco.
-export const discosDe = (g, musicoId) => g.discos.filter(d => d.musicos.some(m => m.musico === musicoId));
+// En los géneros de bandas, los discos de una banda son los que lidera.
+export const discosDe = (g, musicoId) => g.discos.filter(d => (g.deBandas ? d.lideres.includes(musicoId) : d.musicos.some(m => m.musico === musicoId)));
+
+// Bandas que comparten gente: por integrantes o por músicos invitados en los discos cargados.
+export function bandasVecinas(g, id) {
+  const gente = b => new Set([...b.integrantes.map(x => x.nombre), ...discosDe(g, b.id).flatMap(d => d.musicos.map(x => x.nombre))]);
+  const propia = gente(g.por.musico.get(id));
+  return g.musicos.filter(b => b.id !== id).map(b => ({ id: b.id, personas: [...gente(b)].filter(n => propia.has(n)) })).filter(x => x.personas.length).sort((a, b) => b.personas.length - a.personas.length);
+}
 
 export function tocoCon(g, musicoId) {
   const veces = new Map();
@@ -209,7 +221,7 @@ export function validar(g, fuentes) {
     (x.regiones || []).forEach(r => existe(d, g.por.region, r, 'región'));
     x.lideres.forEach(l => {
       existe(d, g.por.musico, l, 'músico');
-      if (!x.musicos.some(m => m.musico === l)) aviso(d, `el líder ${l} no aparece entre los músicos`);
+      if (!g.deBandas && !x.musicos.some(m => m.musico === l)) aviso(d, `el líder ${l} no aparece entre los músicos`);
     });
     x.musicos.forEach(m => {
       if (m.musico) existe(d, g.por.musico, m.musico, 'músico');
@@ -231,7 +243,8 @@ export function validar(g, fuentes) {
   g.discos.forEach(x => (x.noEsRepetidoDe || []).forEach(id => existe(`disco ${x.id}`, g.por.disco, id, 'disco')));
   discosRepetidos(g.discos).forEach(r => aviso(`discos ${r.ids.join(' y ')}`, `posible repetido: ${r.motivo}`));
 
-  for (const m of g.musicos) {
+  if (g.deBandas) g.musicos.forEach(m => revisarBanda(m));
+  else for (const m of g.musicos) {
     const d = `músico ${m.id}`;
     base(d, m);
     m.corrientes.forEach(c => existe(d, g.por.corriente, c, 'corriente'));
@@ -254,6 +267,30 @@ export function validar(g, fuentes) {
     for (const disco of g.discos) {
       if (disco.lideres.includes(m.id) && !enEpocas.has(disco.id)) aviso(d, `lidera "${disco.id}" pero no está en ninguna época`);
     }
+  }
+
+  function revisarBanda(m) {
+    const d = `banda ${m.id}`;
+    base(d, m);
+    revisarRespaldo(d, m);
+    m.corrientes.forEach(c => existe(d, g.por.corriente, c, 'corriente'));
+    if (!m.ciudad || !m.pais) aviso(d, 'necesita ciudad y país');
+    if (!m.actividad?.length) err(d, 'necesita sus años de actividad');
+    if (!m.integrantes?.length) aviso(d, 'necesita integrantes');
+    const tramo = (de, t) => { if (!Number.isInteger(t.desde) || (t.hasta !== null && t.hasta < t.desde)) err(de, `tramo de años inválido: ${t.desde}–${t.hasta}`); };
+    (m.actividad || []).forEach(t => tramo(d, t));
+    for (const p of m.integrantes || []) {
+      if (!p.nombre || !p.instrumento) aviso(d, 'cada integrante necesita nombre e instrumento');
+      (p.periodos || []).forEach(t => tramo(`${d}, ${p.nombre}`, t));
+    }
+    const propios = new Set(discosDe(g, m.id).map(x => x.id));
+    if (!m.discoClave?.disco || !m.discoClave.explicacion) err(d, 'necesita un disco clave con su explicación');
+    else if (!propios.has(m.discoClave.disco)) err(d, `el disco clave "${m.discoClave.disco}" no es de la banda`);
+    for (const e of m.etapas || []) {
+      tramo(`${d}, etapa "${e.titulo}"`, e);
+      e.discos.forEach(id => { if (!propios.has(id)) err(d, `la etapa "${e.titulo}" nombra un disco que no es de la banda: ${id}`); propios.delete(id); });
+    }
+    if (propios.size) aviso(d, `discos fuera de las etapas: ${[...propios].join(', ')}`);
   }
 
   for (const p of g.podcasts) {

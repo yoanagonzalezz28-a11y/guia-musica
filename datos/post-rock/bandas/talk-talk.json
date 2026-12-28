@@ -1,0 +1,116 @@
+{
+  "id": "talk-talk",
+  "nombre": "Talk Talk",
+  "ciudad": "Londres",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 1981,
+      "hasta": 1991
+    }
+  ],
+  "corrientes": [
+    "nacimiento"
+  ],
+  "resumen": "Empezaron como una banda de synth-pop con éxitos en las radios de Europa y terminaron grabando a oscuras, con músicos invitados que improvisaban durante horas. Sus dos últimos discos son un punto de partida del post-rock.",
+  "etiqueta": "La palabra no existía cuando grabaron. La crítica se la puso después a *Spirit of Eden* y *Laughing Stock*.[^wp-talk-talk]",
+  "integrantes": [
+    {
+      "nombre": "Mark Hollis",
+      "instrumento": "voz, guitarra, piano",
+      "periodos": [
+        {
+          "desde": 1981,
+          "hasta": 1991
+        }
+      ]
+    },
+    {
+      "nombre": "Lee Harris",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1981,
+          "hasta": 1991
+        }
+      ]
+    },
+    {
+      "nombre": "Paul Webb",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1981,
+          "hasta": 1988
+        }
+      ]
+    },
+    {
+      "nombre": "Simon Brenner",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 1981,
+          "hasta": 1983
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Tim Friese-Greene produjo, tocó teclados y compuso con Hollis desde 1983, pero nunca fue integrante oficial.",
+  "discoClave": {
+    "disco": "spirit-of-eden",
+    "explicacion": "Es el disco en el que la banda deja de escribir canciones para radio. Hollis y Friese-Greene editaron horas de improvisaciones hasta dejar seis piezas que van del silencio al estallido.[^wp-spirit-of-eden]"
+  },
+  "etapas": [
+    {
+      "titulo": "Synth-pop",
+      "desde": 1981,
+      "hasta": 1984,
+      "texto": "Comparten sello y productor con Duran Duran, y la prensa los compara todo el tiempo. Tienen éxitos como \"Talk Talk\", \"It's My Life\" y \"Such a Shame\", más en el continente que en Inglaterra.[^wp-talk-talk]",
+      "discos": [
+        "the-partys-over",
+        "its-my-life"
+      ]
+    },
+    {
+      "titulo": "La salida del pop",
+      "desde": 1985,
+      "hasta": 1986,
+      "texto": "Dejan los sintetizadores por el piano, el órgano y la guitarra. *The Colour of Spring* es su mayor éxito, y con esa plata consiguen tiempo de estudio. El último show es en Salamanca, en septiembre de 1986.[^wp-talk-talk]",
+      "discos": [
+        "the-colour-of-spring"
+      ]
+    },
+    {
+      "titulo": "El silencio",
+      "desde": 1987,
+      "hasta": 1991,
+      "texto": "Se encierran en los estudios Wessex con el ingeniero Phill Brown. Paul Webb se va, la relación con EMI termina en tribunales y la banda pasa a Polydor, que edita *Laughing Stock* en Verve, su sello de jazz. Después se separan.[^wp-talk-talk][^wp-laughing-stock]",
+      "discos": [
+        "spirit-of-eden",
+        "laughing-stock"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/7Fo8TAyGJr4VmhE68QamMf",
+  "ids": {
+    "musicbrainz": "a74f43e4-50c4-4b19-a2ce-c05ce9bccb03",
+    "wikidata": "Q595705",
+    "wikipedia": "Talk_Talk"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-talk-talk",
+      "acceso": "completa",
+      "aporta": "Formación, etapas, relación con EMI y separación."
+    },
+    {
+      "fuente": "mb-talk-talk",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

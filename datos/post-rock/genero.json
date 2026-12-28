@@ -1,0 +1,21 @@
+{
+  "id": "post-rock",
+  "nombre": "Post-rock",
+  "lema": "Rock sin la forma del rock",
+  "intro": "Guitarras, bajo y batería usados para otra cosa: texturas, silencios y piezas largas que crecen. Un recorrido por corrientes, bandas y discos, desde los precursores hasta hoy.",
+  "publicado": false,
+  "prefijo": "pr",
+  "fichaPrincipal": "banda",
+  "papel": { "claro": "#e8eaeb", "oscuro": "#08090a" },
+  "orden": ["precursores", "nacimiento", "chicago-louisville", "glasgow", "montreal", "islandia", "crescendo", "post-metal", "neoclasico-dark-jazz", "hoy"],
+  "corrientesPlanificadas": [
+    { "id": "precursores", "nombre": "Precursores", "lema": "Repetir, estirar, texturizar", "tinta": "#7A5A34", "tintaTexto": "#F3F5F6", "periodo": { "desde": 1968, "hasta": 1985 } },
+    { "id": "chicago-louisville", "nombre": "Chicago y Louisville", "lema": "Rock con jazz, dub y electrónica", "tinta": "#A04F2C", "tintaTexto": "#F3F5F6", "periodo": { "desde": 1991, "hasta": 2005 } },
+    { "id": "montreal", "nombre": "Montreal", "lema": "Cuerdas, cintas y barricadas", "tinta": "#6E1F2C", "tintaTexto": "#F3F5F6", "periodo": { "desde": 1994, "hasta": 2026 } },
+    { "id": "islandia", "nombre": "Islandia", "lema": "La voz como otro instrumento", "tinta": "#9CC0CC", "tintaTexto": "#0E1012", "periodo": { "desde": 1994, "hasta": 2026 } },
+    { "id": "post-metal", "nombre": "Post-metal", "lema": "El peso, sin apuro", "tinta": "#2C2D31", "tintaTexto": "#F3F5F6", "periodo": { "desde": 1995, "hasta": 2026 } },
+    { "id": "crescendo", "nombre": "El crescendo cinemático", "lema": "Subir hasta que todo estalla", "tinta": "#CB9330", "tintaTexto": "#0E1012", "periodo": { "desde": 1999, "hasta": 2018 } },
+    { "id": "neoclasico-dark-jazz", "nombre": "Neoclásico y dark jazz", "lema": "Piano, cuerdas y medianoche", "tinta": "#5B4869", "tintaTexto": "#F3F5F6", "periodo": { "desde": 1994, "hasta": 2026 } },
+    { "id": "hoy", "nombre": "Post-rock hoy", "lema": "Después del después", "tinta": "#2A6B66", "tintaTexto": "#F3F5F6", "periodo": { "desde": 2010, "hasta": 2026 } }
+  ]
+}
