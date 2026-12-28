@@ -127,7 +127,7 @@
       el('ul', { className: 'perfil-lista perfil-recomendaciones' }, ...p.recomendaciones.map(x => el('li', {}, enlace(x.d.t, x.d.u), el('span', { className: 'dato', textContent: ` ${x.d.n} · ${x.d.a}` }), el('span', { className: 'perfil-motivo', textContent: motivoTexto(x.motivo) })))));
   }
 
-  fetch(`${raiz}recursos/perfil.json`).then(r => r.json()).then(j => { datos = j; pintar(); })
+  fetch(raiz + document.querySelector('[data-perfil]').dataset.perfil).then(r => r.json()).then(j => { datos = j; pintar(); })
     .catch(() => { caja.textContent = 'No se pudo cargar el perfil. Probá recargar la página.'; });
   window.addEventListener('storage', e => { if (datos && e.key === 'banco-musica:marcas') pintar(); });
   document.addEventListener('marcas-cambiaron', () => { if (datos) pintar(); });

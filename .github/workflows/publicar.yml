@@ -30,6 +30,9 @@ jobs:
           # Cuenta con Google: variables del repositorio (no secretas; son públicas por diseño).
           SUPABASE_URL: ${{ vars.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+      # Si una prueba falla, no se publica.
+      - run: npm run probar:sitio
+      - run: npm run probar:mapas
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

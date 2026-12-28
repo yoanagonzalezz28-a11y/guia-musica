@@ -2,6 +2,18 @@
 
 Actualizado el 28 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
+## Para arrancar el post-rock
+
+Es lo que sigue. El jazz está publicado completo, con el diseño nuevo; los pendientes están en "Qué falta". **Empezar solo con el pedido de Yoana**, que lo pasa aparte; lo que diga ese pedido manda sobre esta lista.
+
+- **Orden acordado:** post-rock → mapas siguientes del jazz (ver "Mapas siguientes del jazz") → mapa general. Los climas están cancelados, en jazz y en post-rock.
+- **Forma de trabajo:** en una rama, frenar al final de cada etapa con la vista previa y no subir a `main` sin su aprobación. El post-rock no se enlaza desde la portada hasta que lo apruebe; hoy figura como "planificado" en `datos/generos.json`.
+- **Lo que hay:** `previo/postrock.json` (fuera de GitHub) es el borrador de la versión anterior, con 10 períodos y 27 figuras. No está verificado.
+- **Marcas:** el post-rock usa los prefijos `prdisco:`, `prmusico:` y `prcorriente:` (ver "Prefijos por género" en [modelo-de-datos.md](modelo-de-datos.md)). Los del jazz no cambian nunca.
+- **Lo que hoy está atado al jazz** y hay que abrir a más géneros: `cargarGenero('jazz')` y las direcciones en `scripts/construir.mjs`, y las rutas fijas en `scripts/musicbrainz.mjs`, `scripts/probar-mapas.mjs`, `scripts/auditar.mjs`, `scripts/verificar-fuentes.mjs`, `sitio/sitio.js` y `sitio/perfil.js`.
+- **Fuentes de los datos:** ids, temas y portadas salen de MusicBrainz y del Cover Art Archive. De Spotify se guarda solo el link. No se usa su API para las playlists.
+- **Antes de publicar:** `npm run construir`, `probar:sitio`, `probar:mapas`, `probar:sincronizar` y las de navegador de `previo/pruebas/` (con `npm run servir:pages` andando). Después, `previo/pruebas/publicado.mjs` comprueba el sitio publicado.
+
 ## Playlists de Spotify: en pausa
 
 En la cuenta de Yoana hay 19 playlists públicas: "Banco de música · Recorrido completo" (1414 temas) y una por época. Se armaron en noviembre de 2026 con `npm run playlists`, con un tema de cada disco.
@@ -76,7 +88,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Llevar las marcas a otro dispositivo:** en "Mis marcas", un botón genera un link y un código QR con las marcas adentro, sin servidor ni cuenta. Al abrirlo, el otro navegador pregunta si combinar o reemplazar. El QR aparece hasta unas 55 marcas; con más, queda solo el link. "Mis marcas" también avisa que se guardan en este navegador y muestra cuándo fue la última exportación.
 - **Ids estables:** si un id publicado desaparece sin estar en `datos/renombres.json`, la construcción se frena. Las marcas de un id renombrado se mudan solas al nuevo, y la dirección vieja redirige. Ya hay registrados cuatro renombres y cuatro fichas retiradas.
 - **Formato de las marcas:** al convertir una versión vieja o mudar un id, la copia original queda como respaldo en el navegador. Los datos ilegibles o de una versión más nueva nunca se pisan. Detalle en [modelo-de-datos.md](modelo-de-datos.md).
-- **Pruebas:** las de Playwright con Edge (43 generales, 18 de diseño y 31 de marcas) se corren a mano en local y **no están en el repositorio**. La publicación en GitHub Pages solo corre `npm run construir`, que frena ante errores en los datos, pero no espera a las pruebas del navegador.
+- **Pruebas:** las de Playwright con Edge (43 generales, 18 de diseño y 31 de marcas) se corren a mano en local y **no están en el repositorio**. La publicación en GitHub Pages corre `npm run construir`, `probar:sitio` y `probar:mapas`, y se frena si algo falla, pero no corre las pruebas del navegador.
 
 ### Etapa previa: discos y músicos que faltaban (terminada el 27/12/2026)
 
@@ -86,7 +98,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Personal:** quedan 210 discos con el grupo incompleto ([personal-incompleto.md](personal-incompleto.md)).
 - **Sin verificar:** 1556 discos tienen menos de dos fuentes de personal (campo `verificacion`); en el sitio no se muestra.
 - **Homónimos:** se distinguen con una aclaración en el nombre, por ejemplo Steve Davis (contrabajista) y Steve Davis (trombonista).
-- **Lo que sigue:** post-rock (cuando Yoana lo pida), los mapas siguientes del jazz y al final el mapa general. Los climas están cancelados por ahora, en jazz y en post-rock.
+- **Lo que sigue:** ver "Para arrancar el post-rock", al principio.
 
 ### Etapa de diseño (publicada el 28/12/2026)
 
@@ -104,7 +116,19 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Línea de tiempo:** en cada época, los discos por año con sus portadas, para deslizar.
 - **Pruebas:** `npm run probar:mapas`. Las de navegador están en `previo/pruebas/` (fuera de GitHub), con Internet Archive simulado.
 - **Artista en las tapas tipográficas:** las personas van por el apellido y los grupos, enteros o con una forma corta escrita a mano ("O.D.J.B."), en `scripts/nombres-cortos.mjs`. Al sumar un grupo de nombre largo, agregarlo ahí.
-- **Los mapas siguientes del jazz quedan para después del post-rock:** John Coltrane, Bill Evans, Herbie Hancock, Charles Mingus, Blue Note y ECM. Primero se proponen los discos y las líneas; se arman con la aprobación de Yoana.
+- **Archivos con versión:** los CSS, JS y datos propios se piden con una versión calculada de su contenido (`estilos.css?v=…`, función `recurso` en `scripts/construir.mjs`). GitHub Pages los deja guardados 10 minutos y, sin eso, una página nueva podía cargar con el estilo viejo. Un archivo que se pida desde JavaScript tiene que recibir su dirección desde la página, como `perfil.json`.
+- **Buscador:** primero las fichas de músicos, épocas y regiones que se llaman como lo buscado (hasta cinco, por cantidad de discos en el banco) y después el resto (`sitio/buscador.js`).
+
+### Mapas siguientes del jazz
+
+Se hacen después del post-rock, por tandas. **Yoana pasa los discos y las líneas de cada uno.** El de Miles Davis ya está publicado.
+
+1. **De dónde viene:** Duke Ellington; Charlie Parker y Dizzy Gillespie (un solo mapa); las voces (Louis Armstrong, Billie Holiday y Ella Fitzgerald).
+2. **Los modernos:** Thelonious Monk, Sonny Rollins, John Coltrane, Charles Mingus, Bill Evans y Ornette Coleman.
+3. **Los que conectan todo:** Wayne Shorter, Art Blakey, Herbie Hancock, Keith Jarrett y Charlie Haden.
+4. **Ellas y la guitarra:** Alice Coltrane, Geri Allen, Esperanza Spalding y Bill Frisell.
+5. **De este lado:** Bebo Valdés y Hugo Fattoruso.
+6. **Sellos:** Blue Note y ECM.
 
 ### Cambios del 17/11/2026
 
@@ -187,7 +211,8 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
    - Buddy Bolden y Popo Romano no tienen disco clave. Europa occidental todavía no tiene escena actual.
    - Popo Romano no tiene discos cargados (MusicBrainz solo registra *Susurro montevideano*, de 2009, sin datos para reseñarlo). *Éthiopiques, Vol. 21* no figura como recopilación porque no se sabe qué años abarca.
 6. **Pendientes de contenido opcionales:** más reseñas extensas, más comparaciones si ayudan y nuevas regiones o épocas, por ejemplo spiritual jazz o third stream, que se propusieron pero no se agregaron.
-7. **Otros géneros:** música clásica y post-rock están previstos en la portada pero sin contenido.
+   - **Jazz flamenco:** cargar a Pedro Iturralde, Paco de Lucía (con discos propios), Tete Montoliu, Carles Benavent, Jorge Pardo y Dorantes. Hoy ninguno tiene ficha.
+7. **Otros géneros:** sigue el post-rock (ver el principio). Después, la música clásica, que está prevista en la portada pero sin contenido.
 8. **Cuentas con sincronización:** la etapa 1 (entrar con Google y sincronizar) está hecha y probada con una cuenta real. Falta:
    - Después de la prueba del 21/11: borrar el usuario de prueba en Supabase, desactivar el proveedor Email (estaba activo y permitía crear cuentas con contraseña por la API) y sacar `SUPABASE_PRUEBA_EMAIL` y `SUPABASE_PRUEBA_CLAVE` de `.env`.
    - Etapa 2: opción para borrar la cuenta desde el sitio. Por ahora se pide por mail, como dice la página de privacidad. Borrar los datos también de las copias viejas del repositorio de respaldos es un trabajo manual.
@@ -207,5 +232,6 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
 | `npm run verificar:podcasts` | Comprueba los links de los podcasts. |
 | `npm run probar:cuenta` | Prueba la tabla `marcas` y sus reglas contra el Supabase real. Sin usuario de prueba en `.env`, hace solo la primera comprobación. |
 | `npm run probar:sincronizar` | Prueba la regla de sincronización con un navegador simulado. |
+| `npm run probar:sitio` | Con el sitio ya construido, controla que los archivos propios se pidan con su versión y el orden del buscador. Corre también al publicar, igual que `probar:mapas`: si falla, no se publica. |
 | `npm run probar:mapas` | Prueba las reglas de los mapas de conexiones y las tapas. |
 | `npm run playlists` | **En pausa: no correr.** Crea o actualiza las playlists del banco en Spotify. |

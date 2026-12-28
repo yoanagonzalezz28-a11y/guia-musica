@@ -1,5 +1,6 @@
 // Genera el sitio estático en dist/. Sin dependencias: `node scripts/construir.mjs`.
 // Dirección visual: tapas y contratapas de discos de un sello de jazz de los 50 y 60.
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { RAIZ, cargarGenero, cargarGeneros, cargarFuentes, validar, discosDe, tocoCon, musicosEnAmbas, episodiosDe } from './datos.mjs';
@@ -365,6 +366,14 @@ function fuentesPlegadas(ctx, { respaldo = '', extra = [], cotejado = null } = {
     <p class="aviso-gioia">${gioia ? 'Texto propio, cotejado con <cite>Historia del jazz</cite>, de Ted Gioia.' : 'Texto propio.'} <a href="${ctx.a(URL.acerca())}">Sobre este banco</a>.</p></details>`;
 }
 
+// Los CSS, JS y datos propios llevan una versión calculada con su contenido: si el archivo cambia, cambia la dirección
+// y el navegador no puede usar la copia vieja que tenga guardada. Los archivos ya están en dist/ cuando se arman las páginas.
+const versiones = new Map();
+function recurso(nombre) {
+  if (!versiones.has(nombre)) versiones.set(nombre, createHash('sha256').update(fs.readFileSync(path.join(DIST, 'recursos', nombre))).digest('hex').slice(0, 10));
+  return `recursos/${nombre}?v=${versiones.get(nombre)}`;
+}
+
 function pagina(ruta, ctx, { titulo, descripcion, cuerpo, seccion, claseCuerpo = '', scripts = [] }) {
   if (cuerpo.includes('class="tapa-disco')) { cuerpo = SPRITE + cuerpo; scripts = [...scripts, 'portadas.js']; }
   if (cuerpo.includes('data-mapa ')) scripts = [...scripts, 'mapa.js'];
@@ -382,7 +391,7 @@ function pagina(ruta, ctx, { titulo, descripcion, cuerpo, seccion, claseCuerpo =
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=League+Gothic&display=swap">
-<link rel="stylesheet" href="${ctx.a('recursos/estilos.css')}">
+<link rel="stylesheet" href="${ctx.a(recurso('estilos.css'))}">
 </head>
 <body class="${claseCuerpo}">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -405,13 +414,14 @@ ${cuerpo}
   <p>${SITIO}. Datos de <a href="https://musicbrainz.org" rel="noopener">MusicBrainz</a>, <a href="https://www.discogs.com" rel="noopener">Discogs</a> y <a href="https://www.wikipedia.org" rel="noopener">Wikipedia</a>. Textos propios. Portadas: <a href="https://coverartarchive.org" rel="noopener">Cover Art Archive</a>. Los derechos son de sus dueños. <a href="${ctx.a(URL.acerca())}">Sobre este banco</a>. <a href="${ctx.a(URL.privacidad())}">Privacidad</a>.</p>
   <p class="en-construccion">En construcción: se suman músicos, discos y enlaces todo el tiempo.</p>
 </footer>
-<script src="${ctx.a('recursos/indice.js')}"></script>
-<script src="${ctx.a('recursos/camino.js')}"></script>
-<script src="${ctx.a('recursos/renombres.js')}"></script>
-<script src="${ctx.a('recursos/marcas.js')}"></script>${CUENTA ? `
-<script src="${ctx.a('recursos/cuenta-config.js')}"></script>
-<script src="${ctx.a('recursos/cuenta.js')}"></script>` : ''}${scripts.map(s => `\n<script src="${ctx.a(`recursos/${s}`)}"></script>`).join('')}
-<script src="${ctx.a('recursos/sitio.js')}"></script>
+<script src="${ctx.a(recurso('indice.js'))}"></script>
+<script src="${ctx.a(recurso('buscador.js'))}"></script>
+<script src="${ctx.a(recurso('camino.js'))}"></script>
+<script src="${ctx.a(recurso('renombres.js'))}"></script>
+<script src="${ctx.a(recurso('marcas.js'))}"></script>${CUENTA ? `
+<script src="${ctx.a(recurso('cuenta-config.js'))}"></script>
+<script src="${ctx.a(recurso('cuenta.js'))}"></script>` : ''}${scripts.map(s => `\n<script src="${ctx.a(recurso(s))}"></script>`).join('')}
+<script src="${ctx.a(recurso('sitio.js'))}"></script>
 </body>
 </html>
 `;
@@ -763,7 +773,7 @@ const construir = {
       titulo: 'Mis marcas', descripcion: 'Lo que escuchaste, tus puntajes, tus notas y tus épocas completadas, guardados en este navegador.', seccion: 'marcas',
       scripts: ['qrcode.js', 'perfil.js'],
       cuerpo: `<header class="encabezado" style="--largo:5"><h1>Mis marcas</h1><p>Discos escuchados, músicos vistos, puntajes, notas y épocas completadas. Se guardan en este navegador y, si entrás con Google, también en tu cuenta. Nadie más los ve.</p></header>
-      <section class="bloque perfil" id="perfil" data-perfil aria-labelledby="perfil-titulo">
+      <section class="bloque perfil" id="perfil" data-perfil="${recurso('perfil.json')}" aria-labelledby="perfil-titulo">
         <h2 id="perfil-titulo">Tu perfil de escucha</h2>
         <div data-perfil-cuerpo><p class="ayuda">Se calcula con tus puntajes, acá en el navegador.</p></div>
       </section>
@@ -893,9 +903,11 @@ for (const [nombre, legal] of Object.entries(PAGINAS_LEGALES)) construir[nombre]
 
 function indiceDeBusqueda() {
   const item = (tipo, titulo, sub, url, extra = '') => ({ tipo, titulo, sub, url, claves: `${titulo} ${sub} ${extra}` });
+  const conAlias = (x, alias) => (alias ? { ...x, alias } : x); // otro nombre con el que también se lo busca
+  const discosDeCada = new Map(g.musicos.map(m => [m.id, discosDe(g, m.id).length]));
   return [
-    ...g.corrientes.map(c => item('Época', c.nombre, c.lema, URL.corriente(c.id), (c.alias || []).join(' '))),
-    ...g.musicos.map(m => item('Músico', m.nombre, vidaE(aniosVida(m), m.instrumentos.join(', ')), URL.musico(m.id), m.apodo || '')),
+    ...g.corrientes.map(c => conAlias(item('Época', c.nombre, c.lema, URL.corriente(c.id), (c.alias || []).join(' ')), (c.alias || []).join(' '))),
+    ...[...g.musicos].sort((a, b) => discosDeCada.get(b.id) - discosDeCada.get(a.id)).map(m => conAlias(item('Músico', m.nombre, vidaE(aniosVida(m), m.instrumentos.join(', ')), URL.musico(m.id), m.apodo || ''), m.apodo)),
     ...g.discos.map(d => item('Disco', d.titulo, `${d.credito}, ${d.edicion.anio}`, URL.disco(d.id), `${d.sello || ''} ${d.musicos.map(m => m.nombre).join(' ')} ${d.tipo === 'vivo' ? 'en vivo' : 'estudio'} ${d.redescubrimiento ? 'redescubrimiento' : ''}`)),
     ...g.mapas.map(m => item('Mapa', `Mapa de ${m.titulo}`, 'Discos unidos por los músicos que comparten', URL.mapa(m), 'conexiones')),
     ...g.regiones.map(r => item('Región', r.nombre, r.resumen, URL.region(r.id))),

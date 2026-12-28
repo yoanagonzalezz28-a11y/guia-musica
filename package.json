@@ -15,6 +15,7 @@
     "probar:cuenta": "node --env-file=.env scripts/probar-cuenta.mjs",
     "probar:sincronizar": "node scripts/probar-sincronizar.mjs",
     "probar:mapas": "node scripts/probar-mapas.mjs",
+    "probar:sitio": "node scripts/probar-sitio.mjs",
     "musicbrainz": "node scripts/musicbrainz.mjs",
     "playlists": "node --env-file=.env scripts/playlists.mjs"
   }

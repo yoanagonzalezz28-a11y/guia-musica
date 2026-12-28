@@ -9,18 +9,10 @@
     const entrada = document.getElementById('buscar');
     const lista = document.getElementById('resultados');
     if (!entrada || !lista) return;
-    const indice = (window.INDICE_BUSQUEDA || []).map(x => ({ ...x, _t: normalizar(x.titulo), _c: normalizar(x.claves) }));
+    const indice = window.Buscador.preparar(window.INDICE_BUSQUEDA || []);
     let activo = -1;
 
-    const buscar = q => {
-      const terminos = normalizar(q).split(/\s+/).filter(Boolean);
-      if (!terminos.length) return [];
-      return indice
-        .filter(x => terminos.every(t => x._c.includes(t)))
-        .map(x => ({ x, p: (x._t.startsWith(terminos[0]) ? 3 : 0) + (terminos.every(t => x._t.includes(t)) ? 2 : 0) }))
-        .sort((a, b) => b.p - a.p || a.x.titulo.localeCompare(b.x.titulo))
-        .slice(0, 8).map(r => r.x);
-    };
+    const buscar = q => window.Buscador.buscar(indice, q); // sitio/buscador.js
     const cerrar = () => { lista.hidden = true; entrada.setAttribute('aria-expanded', 'false'); activo = -1; };
     const marcarActivo = () => $$('a', lista).forEach((a, i) => a.classList.toggle('activo', i === activo));
 
