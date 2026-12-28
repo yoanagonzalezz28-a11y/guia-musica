@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0MVaGeFdZy81oPZJFzSqKI",
-    "tituloEnSpotify": "Souvenance",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0MVaGeFdZy81oPZJFzSqKI"
   },
   "id": "souvenance",
   "titulo": "Souvenance",
@@ -104,33 +102,35 @@
       "duracion": 557
     },
     {
-      "titulo": "Tunis At Dawn",
+      "titulo": "Tunis at Dawn",
       "duracion": 402
     },
     {
-      "titulo": "Youssef's Song",
+      "titulo": "Youssef’s Song",
       "duracion": 624
     },
     {
       "titulo": "January",
-      "duracion": 440
+      "duracion": 439
     },
     {
-      "titulo": "Like A Dream",
+      "titulo": "Like a Dream",
       "duracion": 580
     },
     {
-      "titulo": "On The Road",
+      "titulo": "On the Road",
       "duracion": 479
     },
     {
       "titulo": "Kasserine",
-      "duracion": 576
+      "duracion": 575
     },
     {
-      "titulo": "Nouvelle vague",
+      "titulo": "Nouvelle Vague",
       "duracion": 160
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710603.ca.archive.org/0/items/mbid-d68fc539-6b81-41c3-9c50-81dfd3d1aa8c/mbid-d68fc539-6b81-41c3-9c50-81dfd3d1aa8c-16345231961_thumb250.jpg",
+  "temasEdicion": "924b6d92-7342-4b92-b55d-ce26e271bc8c"
 }

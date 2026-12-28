@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2BwKd9lWotQIhROHSWQ78h",
-    "tituloEnSpotify": "Dance, No One's Watching",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2BwKd9lWotQIhROHSWQ78h"
   },
   "id": "dance-no-one-s-watching",
   "titulo": "Dance, No One's Watching",
@@ -58,36 +56,36 @@
     {
       "musico": null,
       "nombre": "Joe Armon-Jones",
-      "instrumento": "synthesiser"
+      "instrumento": "sintetizador"
     },
     {
       "musico": null,
       "nombre": "Yazmin Lacey",
       "instrumento": "voz",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "Olivia Dean",
       "instrumento": "voz",
-      "nota": "temas 10"
+      "nota": "tema 10"
     },
     {
       "musico": null,
       "nombre": "M.anifest",
       "instrumento": "voz",
-      "nota": "temas 15"
+      "nota": "tema 15"
     },
     {
       "musico": null,
       "nombre": "Moonchild Sanelly",
       "instrumento": "voz",
-      "nota": "temas 15"
+      "nota": "tema 15"
     },
     {
       "musico": "ezra-collective",
       "nombre": "Ezra Collective",
-      "instrumento": "producers"
+      "instrumento": "producción"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -98,7 +96,7 @@
     "Pensado para la pista de baile. El grupo de Londres toca afrobeat, jazz y calipso con mucha energía y vientos al frente. Está entre los discos esenciales de Ezra Collective."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "72b18440-7761-4b91-834a-e75fb671e141",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Dance,_No_One's_Watching"
@@ -109,5 +107,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Dance, No One's Watching\"."
     }
-  ]
+  ],
+  "portada": "https://dn721601.ca.archive.org/0/items/mbid-429eca84-6e10-4f31-8377-564c5d3ad21e/mbid-429eca84-6e10-4f31-8377-564c5d3ad21e-39120062935_thumb250.jpg"
 }

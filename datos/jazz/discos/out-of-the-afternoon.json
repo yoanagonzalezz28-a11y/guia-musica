@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6O4fYnrfut23ZDcIe7gq7h",
-    "tituloEnSpotify": "Out Of The Afternoon",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6O4fYnrfut23ZDcIe7gq7h"
   },
   "id": "out-of-the-afternoon",
   "titulo": "Out of the Afternoon",
@@ -79,10 +77,10 @@
   "temas": [
     {
       "titulo": "Moon Ray",
-      "duracion": 401
+      "duracion": 402
     },
     {
-      "titulo": "Fly Me To The Moon",
+      "titulo": "Fly Me to the Moon (In Other Words)",
       "duracion": 401
     },
     {
@@ -103,8 +101,10 @@
     },
     {
       "titulo": "Some Other Spring",
-      "duracion": 209
+      "duracion": 210
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721904.ca.archive.org/0/items/mbid-a2f63dd9-3224-3bc0-a253-fbc739b36e9d/mbid-a2f63dd9-3224-3bc0-a253-fbc739b36e9d-31696674429_thumb250.jpg",
+  "temasEdicion": "6d83ae06-bc3c-3663-9864-64867f07b984"
 }

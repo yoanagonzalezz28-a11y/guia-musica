@@ -13,9 +13,7 @@
   "lugar": "Power Station, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1p4NGsGHAGYkWF7Sf7Lb1n",
-    "tituloEnSpotify": "Question and Answer",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1p4NGsGHAGYkWF7Sf7Lb1n"
   },
   "id": "question-and-answer",
   "titulo": "Question and Answer",
@@ -79,27 +77,27 @@
   "temas": [
     {
       "titulo": "Solar",
-      "duracion": 505
+      "duracion": 508
     },
     {
       "titulo": "Question and Answer",
-      "duracion": 426
+      "duracion": 430
     },
     {
       "titulo": "H & H",
-      "duracion": 409
+      "duracion": 411
     },
     {
       "titulo": "Never Too Far Away",
-      "duracion": 352
+      "duracion": 355
     },
     {
       "titulo": "Law Years",
-      "duracion": 412
+      "duracion": 414
     },
     {
       "titulo": "Change of Heart",
-      "duracion": 374
+      "duracion": 376
     },
     {
       "titulo": "All the Things You Are",
@@ -107,12 +105,14 @@
     },
     {
       "titulo": "Old Folks",
-      "duracion": 396
+      "duracion": 400
     },
     {
       "titulo": "Three Flights Up",
-      "duracion": 369
+      "duracion": 372
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720901.ca.archive.org/0/items/mbid-3d1259c9-76ce-4624-aa9e-94e3a1817cb8/mbid-3d1259c9-76ce-4624-aa9e-94e3a1817cb8-44169318384_thumb250.jpg",
+  "temasEdicion": "3d1259c9-76ce-4624-aa9e-94e3a1817cb8"
 }

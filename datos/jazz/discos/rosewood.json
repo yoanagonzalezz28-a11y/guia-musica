@@ -18,9 +18,7 @@
   "lugar": "Columbia 30th Street, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4Yps8KpeR0FUBkyGXGtmT3",
-    "tituloEnSpotify": "Rosewood",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4Yps8KpeR0FUBkyGXGtmT3"
   },
   "id": "rosewood",
   "titulo": "Rosewood",
@@ -147,28 +145,30 @@
   "temas": [
     {
       "titulo": "Rosewood",
-      "duracion": 432
-    },
-    {
-      "titulo": "Every Time I See You",
       "duracion": 434
     },
     {
-      "titulo": "The Legend of the Cheops",
-      "duracion": 363
+      "titulo": "Every Time I See You",
+      "duracion": 436
+    },
+    {
+      "titulo": "The Legend of Cheops",
+      "duracion": 366
     },
     {
       "titulo": "Rahsaan's Run",
-      "duracion": 311
+      "duracion": 313
     },
     {
       "titulo": "Sunshowers",
-      "duracion": 469
+      "duracion": 471
     },
     {
       "titulo": "Theme for Maxine",
-      "duracion": 436
+      "duracion": 435
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710108.ca.archive.org/0/items/mbid-fa7ec6c3-945c-4924-87cb-d383811935be/mbid-fa7ec6c3-945c-4924-87cb-d383811935be-46366823389_thumb250.jpg",
+  "temasEdicion": "fa7ec6c3-945c-4924-87cb-d383811935be"
 }

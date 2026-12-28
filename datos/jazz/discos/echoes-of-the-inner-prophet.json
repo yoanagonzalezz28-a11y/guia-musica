@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3nJsyrcJShA6wyjSPvAwEg",
-    "tituloEnSpotify": "Echoes Of The Inner Prophet",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3nJsyrcJShA6wyjSPvAwEg"
   },
   "id": "echoes-of-the-inner-prophet",
   "titulo": "Echoes of the Inner Prophet",
@@ -69,7 +67,7 @@
     "Más introspectivo. Aldana toca el saxo tenor con un sonido más oscuro y temas lentos. Es uno de los discos que el banco elige para conocer a Melissa Aldana."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "96b2635f-fcb2-47b0-8eb6-8daf366c3f3f",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -80,5 +78,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721602.ca.archive.org/0/items/mbid-3e0a4d7c-f34c-4a3a-a033-5ae46a7206d5/mbid-3e0a4d7c-f34c-4a3a-a033-5ae46a7206d5-38514856514_thumb250.jpg"
 }

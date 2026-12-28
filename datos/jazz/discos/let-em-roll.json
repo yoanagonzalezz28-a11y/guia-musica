@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6GikhGod1ea9wJLMdX7Fk7",
-    "tituloEnSpotify": "Let 'Em Roll",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6GikhGod1ea9wJLMdX7Fk7"
   },
   "id": "let-em-roll",
   "titulo": "Let 'em Roll",
@@ -87,16 +85,16 @@
   ],
   "temas": [
     {
-      "titulo": "Let 'Em Roll",
-      "duracion": 408
+      "titulo": "Let 'em Roll",
+      "duracion": 410
     },
     {
       "titulo": "Latona",
-      "duracion": 444
+      "duracion": 446
     },
     {
-      "titulo": "The Shadow Of Your Smile",
-      "duracion": 416
+      "titulo": "The Shadow of Your Smile (Love Theme From ''The Sandpiper'')",
+      "duracion": 418
     },
     {
       "titulo": "The Turnaround",
@@ -104,12 +102,14 @@
     },
     {
       "titulo": "Jakey",
-      "duracion": 337
+      "duracion": 339
     },
     {
       "titulo": "One Step Ahead",
-      "duracion": 387
+      "duracion": 388
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711309.ca.archive.org/0/items/mbid-c238413c-7711-42ae-9127-f0388e170f3f/mbid-c238413c-7711-42ae-9127-f0388e170f3f-16852358982_thumb250.jpg",
+  "temasEdicion": "4203eebb-1dfd-44c9-8611-588be553d988"
 }

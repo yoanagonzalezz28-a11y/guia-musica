@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1gXaGvDPjuiQSxZeyJrX8n",
-    "tituloEnSpotify": "El Imperio de las Luces",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1gXaGvDPjuiQSxZeyJrX8n"
   },
   "id": "el-imperio-de-las-luces",
   "titulo": "El imperio de las luces",
@@ -71,25 +64,30 @@
       "duracion": 384
     },
     {
-      "titulo": "El Elogio de la Sombra",
-      "duracion": 349
+      "titulo": "El elogio de la sombra",
+      "duracion": 348
     },
     {
-      "titulo": "El Imperio de las Luces",
+      "titulo": "El imperio de las luces",
       "duracion": 328
     },
     {
       "titulo": "Gratitud",
-      "duracion": 384
+      "duracion": 383
     },
     {
-      "titulo": "El Otro Lado",
-      "duracion": 341
+      "titulo": "Otras voces",
+      "duracion": 432
+    },
+    {
+      "titulo": "El otro lado",
+      "duracion": 340
     },
     {
       "titulo": "Sudeste",
-      "duracion": 377
+      "duracion": 376
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "a67d61c6-7ae8-4739-b3ca-6361451ce3bd"
 }

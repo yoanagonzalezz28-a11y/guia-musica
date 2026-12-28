@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0IRc2LWfTtj82CaZ5jHhvn",
-    "tituloEnSpotify": "Little Barefoot Soul",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0IRc2LWfTtj82CaZ5jHhvn"
   },
   "id": "little-barefoot-soul",
   "titulo": "Little Barefoot Soul",
@@ -74,28 +72,30 @@
   "temas": [
     {
       "titulo": "A Little Barefoot Soul",
-      "duracion": 308
+      "duracion": 295
     },
     {
-      "titulo": "Walkin', Wadin', Sittin', Ridin'",
-      "duracion": 476
+      "titulo": "Walkin’, Wadin’, Sittin’, Ridin’",
+      "duracion": 465
     },
     {
       "titulo": "Little One",
-      "duracion": 236
+      "duracion": 240
     },
     {
       "titulo": "Cut Me Loose, Charlie",
-      "duracion": 290
+      "duracion": 330
     },
     {
-      "titulo": "Ain't Thinkin' 'bout It",
-      "duracion": 534
+      "titulo": "Ain’t Thinkin’ ’Bout It",
+      "duracion": 520
     },
     {
-      "titulo": "Nobody Knows the Trouble I've Seen",
-      "duracion": 149
+      "titulo": "Nobody Knows the Trouble I’ve Seen",
+      "duracion": 140
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710903.ca.archive.org/0/items/mbid-162ec1fd-6abf-49bd-b171-196c80d7b9ee/mbid-162ec1fd-6abf-49bd-b171-196c80d7b9ee-27275501869_thumb250.jpg",
+  "temasEdicion": "12e1e063-0a6c-4082-981f-01efc6d2f219"
 }

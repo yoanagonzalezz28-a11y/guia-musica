@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5yj8fr40OGYwODHZKsRJZY",
-    "tituloEnSpotify": "In Movement",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5yj8fr40OGYwODHZKsRJZY"
   },
   "id": "in-movement",
   "titulo": "In Movement",
@@ -38,12 +36,12 @@
     {
       "musico": "dejohnette",
       "nombre": "Jack DeJohnette",
-      "instrumento": "batería, piano, electronic percusión"
+      "instrumento": "batería, piano, percusión electrónica"
     },
     {
       "musico": "ravi-coltrane",
       "nombre": "Ravi Coltrane",
-      "instrumento": "sopranino saxo, saxo soprano, saxo tenor"
+      "instrumento": "saxo sopranino, saxo soprano, saxo tenor"
     },
     {
       "musico": null,
@@ -59,7 +57,7 @@
     "Batería, saxo y bajo eléctrico, en temas propios y versiones. Ravi Coltrane es hijo de John Coltrane, y Matthew Garrison, de Jimmy Garrison, el contrabajista del cuarteto de Coltrane. Es uno de los discos que el banco elige para conocer a Jack DeJohnette."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "0352870a-cb08-4404-a5ab-410489b3f32f",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "In_Movement"
@@ -74,19 +72,19 @@
   "temas": [
     {
       "titulo": "Alabama",
-      "duracion": 412
+      "duracion": 411
     },
     {
       "titulo": "In Movement",
-      "duracion": 562
+      "duracion": 561
     },
     {
       "titulo": "Two Jimmys",
       "duracion": 494
     },
     {
-      "titulo": "Blue In Green",
-      "duracion": 358
+      "titulo": "Blue in Green",
+      "duracion": 357
     },
     {
       "titulo": "Serpentine Fire",
@@ -94,7 +92,7 @@
     },
     {
       "titulo": "Lydia",
-      "duracion": 287
+      "duracion": 286
     },
     {
       "titulo": "Rashied",
@@ -102,8 +100,10 @@
     },
     {
       "titulo": "Soulful Ballad",
-      "duracion": 263
+      "duracion": 262
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710304.ca.archive.org/0/items/mbid-f5698b98-1558-43cf-9bd8-9b2a4d143bfa/mbid-f5698b98-1558-43cf-9bd8-9b2a4d143bfa-21294089478_thumb250.jpg",
+  "temasEdicion": "77c36e7a-990b-433f-ad5f-ba7e0de9e33e"
 }

@@ -14,9 +14,7 @@
   "lugar": "Avatar, Nueva York; Ciudad de Panamá, y The Barbican, Londres",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4Uguo06n5X81MwqGM9H2Ok",
-    "tituloEnSpotify": "EMANON",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4Uguo06n5X81MwqGM9H2Ok"
   },
   "id": "emanon",
   "titulo": "Emanon",
@@ -85,7 +83,7 @@
   "temas": [
     {
       "titulo": "Pegasus",
-      "duracion": 895
+      "duracion": 894
     },
     {
       "titulo": "Prometheus Unbound",
@@ -93,36 +91,38 @@
     },
     {
       "titulo": "Lotus",
-      "duracion": 917
+      "duracion": 916
     },
     {
       "titulo": "The Three Marias",
-      "duracion": 750
+      "duracion": 749
     },
     {
-      "titulo": "The Three Marias (en vivo en Londres)",
+      "titulo": "The Three Marias (Live In London/The Barbican, London, UK/2016)",
       "duracion": 1651
     },
     {
-      "titulo": "Lost And Orbits Medley (en vivo en Londres)",
-      "duracion": 591
+      "titulo": "Lost And Orbits Medley (Live In London/The Barbican, London, UK/2016)",
+      "duracion": 560
     },
     {
-      "titulo": "Lotus (en vivo en Londres)",
+      "titulo": "Lotus (Live In London/The Barbican, London, UK/2016)",
       "duracion": 816
     },
     {
-      "titulo": "She Moves Through The Fair (en vivo en Londres)",
+      "titulo": "She Moves Through The Fair (Live In London/The Barbican, London, UK/2016)",
       "duracion": 384
     },
     {
-      "titulo": "Adventures Aboard the Golden Mean (en vivo en Londres)",
-      "duracion": 271
+      "titulo": "Adventures Aboard the Golden Mean (Live In London/The Barbican, London, UK/2016)",
+      "duracion": 270
     },
     {
-      "titulo": "Prometheus Unbound (en vivo en Londres)",
+      "titulo": "Prometheus Unbound (Live In London/The Barbican, London, UK/2016)",
       "duracion": 866
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711201.ca.archive.org/0/items/mbid-9b53be5a-e8f5-43ba-af99-e78300820590/mbid-9b53be5a-e8f5-43ba-af99-e78300820590-20935546510_thumb250.jpg",
+  "temasEdicion": "9b53be5a-e8f5-43ba-af99-e78300820590"
 }

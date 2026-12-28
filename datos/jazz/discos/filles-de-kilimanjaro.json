@@ -13,9 +13,7 @@
   "lugar": "Columbia 30th Street, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7pFyY6SvB0XlUKp8srk8Az",
-    "tituloEnSpotify": "Filles De Kilimanjaro",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7pFyY6SvB0XlUKp8srk8Az"
   },
   "id": "filles-de-kilimanjaro",
   "titulo": "Filles de Kilimanjaro",
@@ -101,8 +99,8 @@
   ],
   "temas": [
     {
-      "titulo": "Frelon brun",
-      "duracion": 341
+      "titulo": "Frelon brun (Brown Hornet)",
+      "duracion": 340
     },
     {
       "titulo": "Tout de suite",
@@ -110,16 +108,18 @@
     },
     {
       "titulo": "Petits Machins (Little Stuff)",
-      "duracion": 488
+      "duracion": 487
     },
     {
-      "titulo": "Filles de Kilimanjaro",
+      "titulo": "Filles de Kilimanjaro (Girls of Kilimanjaro)",
       "duracion": 723
     },
     {
       "titulo": "Mademoiselle Mabry (Miss Mabry)",
-      "duracion": 994
+      "duracion": 993
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721809.ca.archive.org/0/items/mbid-6b29fce8-b7b7-43cb-9300-ec6b90abd695/mbid-6b29fce8-b7b7-43cb-9300-ec6b90abd695-4940799894_thumb250.jpg",
+  "temasEdicion": "ca653d0a-de03-41d0-bc8c-cd6ff7558fd5"
 }

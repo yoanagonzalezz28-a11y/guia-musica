@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7188JsHTl3rladofF7CVvW",
-    "tituloEnSpotify": "Esperanza",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7188JsHTl3rladofF7CVvW"
   },
   "id": "esperanza",
   "titulo": "Esperanza",
@@ -44,19 +42,19 @@
     {
       "musico": "genovese",
       "nombre": "Leo Genovese",
-      "instrumento": "piano, wurlitzer piano eléctrico, piano eléctrico Rhodes",
+      "instrumento": "piano, piano eléctrico Wurlitzer, piano eléctrico Rhodes",
       "nota": "temas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11"
     },
     {
       "musico": null,
       "nombre": "Jamey Haddad",
-      "instrumento": "bongós, caxixi, crotales, platillos, shakers, triángulo, djembé, percusión, surdo",
+      "instrumento": "bongós, caxixi, crótalos, platillos, shakers, triángulo, djembé, percusión, surdo",
       "nota": "temas 1, 2, 4, 10"
     },
     {
       "musico": "esperanza",
       "nombre": "Esperanza Spalding",
-      "instrumento": "contrabajo, voz, contrabajo guitarra"
+      "instrumento": "contrabajo, voz, bajo acústico"
     },
     {
       "musico": "parlato",
@@ -74,7 +72,7 @@
       "musico": null,
       "nombre": "Theresa Perez",
       "instrumento": "voz",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
@@ -92,7 +90,7 @@
       "musico": null,
       "nombre": "Niño Josele",
       "instrumento": "guitarra",
-      "nota": "temas 12"
+      "nota": "tema 12"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -117,7 +115,7 @@
   ],
   "temas": [
     {
-      "titulo": "Ponta De Areia",
+      "titulo": "Ponta de Areia",
       "duracion": 337
     },
     {
@@ -125,19 +123,19 @@
       "duracion": 225
     },
     {
-      "titulo": "Fall In",
+      "titulo": "Fall In (Album version)",
       "duracion": 237
     },
     {
-      "titulo": "I Adore You",
+      "titulo": "I Adore You (Album version)",
       "duracion": 447
     },
     {
-      "titulo": "Cuerpo Y Alma",
+      "titulo": "Cuerpo Y Alma (Album version)",
       "duracion": 481
     },
     {
-      "titulo": "She Got To You",
+      "titulo": "She Got to You (Album version)",
       "duracion": 268
     },
     {
@@ -149,21 +147,23 @@
       "duracion": 416
     },
     {
-      "titulo": "Love In Time",
+      "titulo": "Love in Time",
       "duracion": 346
     },
     {
-      "titulo": "Espera",
+      "titulo": "Espera (Album version)",
       "duracion": 278
     },
     {
-      "titulo": "If That's True",
+      "titulo": "If That's True (Album version)",
       "duracion": 451
     },
     {
-      "titulo": "Samba Em Preludio",
+      "titulo": "Samba Em Preludio (Album version)",
       "duracion": 311
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710108.ca.archive.org/0/items/mbid-dcf0e814-fd59-4e20-8c5e-98f041faaf4a/mbid-dcf0e814-fd59-4e20-8c5e-98f041faaf4a-42913676188_thumb250.jpg",
+  "temasEdicion": "dcf0e814-fd59-4e20-8c5e-98f041faaf4a"
 }

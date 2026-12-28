@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1wq4WlOpndhRd3nhjIFO38",
-    "tituloEnSpotify": "But Who's Gonna Play the Melody?",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1wq4WlOpndhRd3nhjIFO38"
   },
   "id": "but-who-s-gonna-play-the-melody",
   "titulo": "But Who's Gonna Play the Melody?",
@@ -128,5 +126,7 @@
       "duracion": 242
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710108.ca.archive.org/0/items/mbid-a9321210-338c-4838-b8cf-e236f5880d84/mbid-a9321210-338c-4838-b8cf-e236f5880d84-38356597178_thumb250.jpg",
+  "temasEdicion": "0d0035ae-4f7d-4b79-9828-aac793919486"
 }

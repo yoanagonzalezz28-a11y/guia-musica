@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1CuAcz0JFL9Te3RMU6hHgS",
-    "tituloEnSpotify": "Libertango",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1CuAcz0JFL9Te3RMU6hHgS"
   },
   "id": "libertango",
   "titulo": "Libertango",
@@ -104,7 +102,7 @@
     "El tema que lo hizo famoso en Europa. Piazzolla toca el bandoneón con un grupo italiano eléctrico, en temas que mezclan tango con rock y jazz. Es uno de los discos que el banco elige para conocer a Astor Piazzolla."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "b41a5356-03cf-3f8e-a997-9af6adf0f785",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -115,5 +113,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Libertango (álbum)\" (Wikipedia en castellano)."
     }
-  ]
+  ],
+  "portada": "https://ia600901.us.archive.org/4/items/mbid-e2fbccc8-b997-3542-aeca-474bd40155d1/mbid-e2fbccc8-b997-3542-aeca-474bd40155d1-7759326701_thumb250.jpg"
 }

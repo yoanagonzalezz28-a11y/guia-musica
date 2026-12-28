@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6glNa1tv5xDIevYwSvxNkm",
-    "tituloEnSpotify": "RoundAgain (feat. Brad Mehldau, Christian McBride, Brian Blade)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6glNa1tv5xDIevYwSvxNkm"
   },
   "id": "roundagain",
   "titulo": "RoundAgain",
@@ -64,7 +62,7 @@
     "Reunión de su cuarteto de los 90 con Brad Mehldau, Christian McBride y Brian Blade. Redman toca el saxo con Mehldau, McBride y Blade, ahora con temas de todos los integrantes. Es el disco clave de Joshua Redman en la etapa \"Jazz de hoy\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "8cd2b94d-995b-42d5-99ed-28462fc07e86",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "RoundAgain"
@@ -78,33 +76,35 @@
   ],
   "temas": [
     {
-      "titulo": "Undertow (feat. Brad Mehldau, Christian McBride & Brian Blade)",
+      "titulo": "Undertow",
       "duracion": 443
     },
     {
-      "titulo": "Moe Honk (feat. Brad Mehldau, Christian McBride & Brian Blade)",
+      "titulo": "Moe Honk",
       "duracion": 432
     },
     {
-      "titulo": "Silly Little Love Song (feat. Brad Mehldau, Christian McBride & Brian Blade)",
+      "titulo": "Silly Little Love Song",
       "duracion": 422
     },
     {
-      "titulo": "Right Back Round Again (feat. Brad Mehldau, Christian McBride & Brian Blade)",
+      "titulo": "Right Back Round Again",
       "duracion": 361
     },
     {
-      "titulo": "Floppy Diss (feat. Brad Mehldau, Christian McBride & Brian Blade)",
+      "titulo": "Floppy Diss",
       "duracion": 323
     },
     {
-      "titulo": "Father (feat. Brad Mehldau, Christian McBride & Brian Blade)",
+      "titulo": "Father",
       "duracion": 397
     },
     {
-      "titulo": "Your Part To Play (feat. Brad Mehldau, Christian McBride & Brian Blade)",
+      "titulo": "Your Part To Play",
       "duracion": 305
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721609.ca.archive.org/0/items/mbid-7106296a-7966-47f2-9094-4b48cd60125d/mbid-7106296a-7966-47f2-9094-4b48cd60125d-32079138324_thumb250.jpg",
+  "temasEdicion": "7106296a-7966-47f2-9094-4b48cd60125d"
 }

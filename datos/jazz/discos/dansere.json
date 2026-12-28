@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1J0sT7wXfMLd3R3W7C2QS2",
-    "tituloEnSpotify": "Dansere",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1J0sT7wXfMLd3R3W7C2QS2"
   },
   "id": "dansere",
   "titulo": "Dansere",
@@ -64,7 +62,7 @@
     "Con Bobo Stenson y Palle Danielsson: el sonido ECM ya consolidado. Garbarek toca el saxo con un sonido frío y largo, sobre el piano de Stenson y un ritmo flotante. Está entre los discos esenciales de Jan Garbarek."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1ca5c425-2cd0-36e1-b020-1bb015f3fcaf",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Dansere"
@@ -79,28 +77,30 @@
   "temas": [
     {
       "titulo": "Dansere",
-      "duracion": 906
+      "duracion": 903
     },
     {
       "titulo": "Svevende",
-      "duracion": 303
+      "duracion": 298
     },
     {
       "titulo": "Bris",
-      "duracion": 376
+      "duracion": 371
     },
     {
       "titulo": "Skrik & Hyl",
-      "duracion": 97
+      "duracion": 90
     },
     {
       "titulo": "Lokk (Etter Thorvald Tronsgard)",
-      "duracion": 343
+      "duracion": 339
     },
     {
       "titulo": "Til Vennene",
-      "duracion": 292
+      "duracion": 287
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710805.ca.archive.org/0/items/mbid-61d4be89-f7b2-46c1-be88-6b7bba1ff095/mbid-61d4be89-f7b2-46c1-be88-6b7bba1ff095-11903505752_thumb250.jpg",
+  "temasEdicion": "61d4be89-f7b2-46c1-be88-6b7bba1ff095"
 }

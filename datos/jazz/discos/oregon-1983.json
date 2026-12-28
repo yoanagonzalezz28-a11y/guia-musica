@@ -14,9 +14,7 @@
   "lugar": "Tonstudio Bauer, Ludwigsburg",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6rLKhqk3zLtbanKUBo2kPT",
-    "tituloEnSpotify": "Oregon",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6rLKhqk3zLtbanKUBo2kPT"
   },
   "id": "oregon-1983",
   "titulo": "Oregon",
@@ -64,7 +62,7 @@
     "Los cuatro de siempre, con un juguete nuevo: Towner suma un sintetizador a las guitarras, y el grupo más acústico del mundo se anima a las nubes electrónicas. \"The Rapids\" corre como el río del título. Hay improvisaciones colectivas y también melodías de cámara, como \"Beside a Brook\", con el oboe adelante."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "22358006-1fb2-367a-a07a-35080c569950",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Oregon_(album)"
@@ -79,36 +77,38 @@
   "temas": [
     {
       "titulo": "The Rapids",
-      "duracion": 505
+      "duracion": 510
     },
     {
       "titulo": "Beacon",
-      "duracion": 172
+      "duracion": 177
     },
     {
       "titulo": "Taos",
-      "duracion": 371
+      "duracion": 375
     },
     {
-      "titulo": "Beside A Brook",
-      "duracion": 259
+      "titulo": "Beside a Brook",
+      "duracion": 266
     },
     {
       "titulo": "Arianna",
-      "duracion": 386
+      "duracion": 389
     },
     {
       "titulo": "There Was No Moon That Night",
-      "duracion": 438
+      "duracion": 440
     },
     {
       "titulo": "Skyline",
-      "duracion": 78
+      "duracion": 79
     },
     {
       "titulo": "Impending Bloom",
       "duracion": 472
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711004.ca.archive.org/0/items/mbid-44e8ec45-6e53-4a7e-bc8d-9ffeda366afc/mbid-44e8ec45-6e53-4a7e-bc8d-9ffeda366afc-16611046780_thumb250.jpg",
+  "temasEdicion": "44e8ec45-6e53-4a7e-bc8d-9ffeda366afc"
 }

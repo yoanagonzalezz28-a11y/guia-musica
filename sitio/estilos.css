@@ -11,7 +11,7 @@
   --linea: rgba(22, 19, 15, .2);
   --rojo: #c2301f;
   --rojo-texto: #f2e8d5;
-  --grano: .11;
+  --grano: .06;
   --display: "League Gothic", "Bebas Neue", "Arial Narrow", Impact, sans-serif;
   --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --ancho: 1120px;
@@ -34,9 +34,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 1.0625rem/1.6 var(--sans); font-stretch: 100%; overflow-x: hidden; }
-/* Grano de impresión sobre toda la página: no toca la lectura, solo el papel. */
-body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 50; opacity: var(--grano); mix-blend-mode: multiply;
+body { isolation: isolate; margin: 0; background: var(--papel); color: var(--tinta); font: 400 1.0625rem/1.6 var(--sans); font-stretch: 100%; overflow-x: hidden; }
+/* Grano de impresión sobre el papel. Va detrás de todo: las portadas no pueden llevar nada encima. */
+body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1; opacity: var(--grano); mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"); }
 :root[data-theme="dark"] body::after { mix-blend-mode: screen; filter: invert(1); }
 a { color: inherit; text-decoration-color: var(--rojo); text-underline-offset: .18em; text-decoration-thickness: 1.5px; }
@@ -60,7 +60,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Cabecera ---------- */
 .en-construccion { margin-top: 6px; color: var(--gris); font-size: .875rem; }
-.cabecera { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; padding: 14px var(--gutter); border-bottom: 1px solid var(--tinta); background: var(--papel); position: relative; z-index: 40; }
+.cabecera { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; padding: 14px var(--gutter); border-bottom: 1px solid var(--tinta); position: relative; z-index: 40; }
 .marca-sitio { font: 400 1.625rem/1 var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--tinta); text-decoration: none; }
 .marca-sitio span { color: var(--rojo); }
 .cabecera nav { flex: 1 1 auto; }
@@ -234,21 +234,21 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 
 /* ---------- Listas de discos y músicos ---------- */
 .lista-discos { border-top: 1px solid var(--linea); }
-.fila-disco { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 4px 12px; align-items: start; padding: 12px 0; border-bottom: 1px solid var(--linea); }
-.fila-disco-anio { padding: 4px 0; text-align: center; background: var(--tinta-c); color: var(--tinta-c-texto); font: 700 .8125rem/1 var(--sans); font-stretch: 62%; letter-spacing: .06em; }
+.fila-disco { display: grid; grid-template-columns: 84px minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--linea); }
+.fila-disco-anio { display: inline-block; padding: 3px 6px 2px; margin-right: 4px; background: var(--tinta-c); color: var(--tinta-c-texto); font: 700 .8125rem/1 var(--sans); font-stretch: 62%; letter-spacing: .06em; }
 .fila-disco-cuerpo { display: grid; gap: 2px; min-width: 0; }
 .fila-disco-titulo { font: 800 1.0625rem/1.2 var(--sans); font-stretch: 85%; text-decoration: none; }
 .fila-disco-meta { font-size: .8125rem; line-height: 1.35; color: var(--gris); }
 .fila-disco-marca { font: 600 .6875rem var(--sans); font-stretch: 62%; text-transform: uppercase; letter-spacing: .08em; color: var(--gris); }
 .fila-disco-marca:empty { display: none; }
-.fila-disco .marcar { align-self: center; }
+.fila-disco-acciones { display: flex; align-items: center; gap: 8px 18px; }
 .lista-musicos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 0 18px; border-top: 1px solid var(--linea); }
 .tarjeta-musico { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--linea); }
 .tarjeta-musico a { display: grid; gap: 1px; text-decoration: none; min-width: 0; }
 .tarjeta-musico strong { font: 400 1.5rem/1 var(--display); text-transform: uppercase; letter-spacing: .01em; }
 .tarjeta-musico a > span { font-size: .8125rem; color: var(--gris); }
 .esenciales { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 14px; }
-.esencial { display: grid; gap: 8px; align-content: start; padding: 16px; background: var(--papel-2); border-top: 6px solid var(--tinta-c); }
+.esencial { display: grid; gap: 14px; align-content: start; padding: 16px; background: var(--papel-2); border-top: 6px solid var(--tinta-c); }
 .esencial h3 { font: 400 1.875rem/.95 var(--display); text-transform: uppercase; }
 .esencial h3 a { text-decoration: none; }
 .esencial p { margin: 0; font-size: .9375rem; line-height: 1.45; }
@@ -268,12 +268,12 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 .epoca-anios { display: block; font: 400 clamp(2.25rem, 6vw, 3.25rem)/.9 var(--display); color: var(--tinta-c-fg); }
 .epoca-cabeza h3 { margin-top: 4px; font-size: 1.125rem; }
 .epoca-cuerpo { max-width: 70ch; }
-.disco-clave { margin: 14px 0; padding: 16px; background: var(--tinta-c); color: var(--tinta-c-texto); }
+.disco-clave { display: grid; grid-template-columns: clamp(104px, 30%, 170px) minmax(0, 1fr); gap: 16px; align-items: start; margin: 14px 0; padding: 16px; background: var(--tinta-c); color: var(--tinta-c-texto); }
 .disco-clave h4 { margin: 4px 0; font: 400 clamp(1.75rem, 5vw, 2.5rem)/.95 var(--display); text-transform: uppercase; }
 .disco-clave a { color: inherit; }
 .disco-clave p { margin: 8px 0; font-size: .9375rem; line-height: 1.45; }
 .lista-resenas { display: grid; gap: 22px; }
-.lista-resenas li { display: grid; gap: 6px; padding-left: 16px; border-left: 6px solid var(--tinta-c); }
+.lista-resenas li { display: grid; grid-template-columns: clamp(96px, 22vw, 150px) minmax(0, 1fr); align-items: start; gap: 6px 18px; padding-left: 16px; border-left: 6px solid var(--tinta-c); }
 .lista-resenas h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; font: 400 1.875rem/.95 var(--display); text-transform: uppercase; }
 .lista-resenas h3 a { text-decoration: none; }
 .lista-resenas h3 .dato { color: var(--gris); }
@@ -289,7 +289,7 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 .catalogo { font: 800 clamp(.9375rem, 2.6vw, 1.125rem)/1 var(--sans); font-stretch: 62%; letter-spacing: .14em; text-transform: uppercase; }
 .formato { padding: 6px 10px; background: var(--tinta); color: var(--papel); font: 800 .75rem/1 var(--sans); font-stretch: 62%; letter-spacing: .16em; }
 .heroe-disco { padding-top: 18px; }
-.heroe-disco h1 { font-size: min(clamp(3rem, 12vw, 7.5rem), calc((100vw - 32px) / (var(--largo, 6) * .48))); line-height: .86; padding-right: 0; }
+.heroe-disco h1 { font-size: min(clamp(3rem, 12vw, 7.5rem), calc(100cqi / (var(--largo, 6) * .48))); line-height: .86; padding-right: 0; }
 .heroe-disco .credito { margin: 10px 0 0; font: 800 clamp(1.125rem, 3.6vw, 1.75rem)/1.1 var(--sans); font-stretch: 75%; text-transform: uppercase; color: var(--tinta-c-fg); }
 .contratapa-grilla { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 24px; }
 @media (min-width: 900px) { .contratapa-grilla { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; } }
@@ -311,7 +311,7 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 .etiqueta { display: inline-grid; place-items: center; width: 104px; height: 104px; padding: 8px; border-radius: 50%; background: var(--rojo); color: var(--rojo-texto); transform: rotate(-12deg); text-align: center;
   font: 800 .75rem/1.05 var(--sans); font-stretch: 62%; letter-spacing: .1em; text-transform: uppercase; box-shadow: 2px 3px 0 rgba(0, 0, 0, .25); }
 .heroe-disco .etiqueta { position: absolute; top: -26px; right: 6px; }
-@media (min-width: 720px) { .heroe-disco .etiqueta { top: 54px; right: 24px; width: 120px; height: 120px; } }
+@media (min-width: 720px) { .heroe-disco .etiqueta { top: 88px; right: 24px; width: 120px; height: 120px; } }
 .fila-disco .etiqueta, .etiqueta-chica { width: auto; height: auto; padding: 2px 8px; border-radius: 999px; transform: none; font-size: .625rem; box-shadow: none; display: inline-block; }
 .marcas-disco { padding: 16px; border: 2px solid var(--tinta); background: var(--papel); }
 .marcas-disco h2 { font-size: 1.125rem; margin-bottom: 12px; }
@@ -453,8 +453,9 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
   .comparativa tbody td { padding: 4px 8px 12px 0; }
   .tinta { padding: 7px; }
   .tintas-escala span:nth-child(even) { display: none; }
-  .fila-disco { grid-template-columns: 46px minmax(0, 1fr); }
-  .fila-disco .marcar { grid-column: 2; justify-self: start; }
+  .fila-disco { grid-template-columns: 84px minmax(0, 1fr); align-items: start; }
+  .fila-disco .tapa-enlace { grid-row: span 2; }
+  .fila-disco-acciones { grid-column: 2; flex-wrap: wrap; min-height: 32px; }
   .tapa-lema { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } .tapa > a:hover { transform: none; } }
@@ -502,3 +503,161 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 .cuenta [data-cuenta-aviso]:empty { display: none; }
 .cuenta-motivo { font-size: .75rem; color: var(--gris); margin: -4px 0 10px; font-family: ui-monospace, Consolas, monospace; }
 .cuenta-motivo:empty { display: none; }
+
+/* ---------- Portadas de disco ---------- */
+/* Tapa tipográfica: color de la época y una figura abstracta. La portada real la reemplaza entera, sin recortes ni nada encima.
+   Esquinas de 4 px en pantallas chicas y medianas, y de 8 px en grandes. */
+:root { --radio-tapa: 4px; }
+@media (min-width: 1024px) { :root { --radio-tapa: 8px; } }
+.figuras { position: absolute; }
+.tapa-enlace { display: block; text-decoration: none; }
+.tapa-disco { position: relative; isolation: isolate; container-type: inline-size; display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: var(--radio-tapa); background: var(--tinta-c, #3a342c); color: var(--tinta-c-texto, #f2e8d5); }
+.tapa-disco > svg { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; }
+.td-arriba { display: flex; justify-content: space-between; gap: 6px; padding: 6.5cqi 6.5cqi 0; font: 700 max(11px, 5.4cqi)/1.1 var(--sans); font-stretch: 62%; text-transform: uppercase; letter-spacing: .05em; }
+.td-arriba > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.td-anio { flex: none; }
+.td-corto { display: none; }
+.td-titulo { align-self: end; padding: 0 6cqi 5cqi; font: 400 calc(var(--f) * 1cqi)/.84 var(--display); text-transform: uppercase; white-space: nowrap; }
+@container (max-width: 118px) {
+  .td-arriba { padding: 4px 5px 0; font-size: 10px; letter-spacing: .02em; }
+  .td-largo, .td-anio { display: none; }
+  .td-corto { display: block; }
+}
+@container (max-width: 205px) {
+  .td-si-entra .td-largo { display: none; }
+  .td-si-entra .td-corto { display: block; }
+}
+.td-nunca .td-largo { display: none; }
+.td-nunca .td-corto { display: block; }
+/* Mientras la portada carga, y si no hay, se ve la tapa tipográfica. */
+.tapa-disco.real { place-items: center; grid-template-rows: 100%; overflow: visible; background: none; }
+.tapa-disco.real img { display: block; border-radius: var(--radio-tapa); }
+.tapa-disco.real .a-lo-ancho { width: 100%; height: auto; }
+.tapa-disco.real .a-lo-alto { width: auto; height: 100%; }
+
+.oido { color: var(--rojo); font-weight: 900; }
+
+/* La ficha de un disco: la portada grande, junto al título. */
+.heroe-disco { display: grid; gap: 20px; }
+.heroe-titulo { container-type: inline-size; min-width: 0; }
+.heroe-tapa { display: grid; gap: 12px; align-content: start; width: min(100%, 340px); }
+.heroe-escuchar { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; }
+@media (min-width: 720px) {
+  .heroe-disco { grid-template-columns: clamp(240px, 32vw, 340px) minmax(0, 1fr); gap: 36px; align-items: end; }
+  .heroe-tapa { grid-column: 1; grid-row: 1; width: 100%; }
+  .heroe-titulo { grid-column: 2; grid-row: 1; padding-bottom: 60px; }
+}
+
+.esencial-cuerpo { display: grid; gap: 8px; align-content: start; }
+.resena-cuerpo { display: grid; gap: 6px; }
+/* La tapa propia lleva el mismo color que el bloque: un filo la separa. */
+.disco-clave .tapa-disco:not(.real) { box-shadow: 0 0 0 1px currentColor; }
+@media (max-width: 600px) { .esencial { grid-template-columns: 110px minmax(0, 1fr); } }
+
+/* ---------- Línea de tiempo de una época ---------- */
+.tiempo { position: relative; }
+.tiempo-botones { position: absolute; right: 0; top: -48px; display: flex; gap: 8px; }
+.tiempo-botones .boton { min-width: 44px; min-height: 40px; font-size: 1rem; }
+.tiempo-botones .boton:disabled { opacity: .3; cursor: default; }
+.tiempo-tira { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--tinta) transparent; padding: 4px 4px 14px; }
+.tiempo-tira > ol { display: flex; width: max-content; }
+.tiempo-anio { flex: none; padding-right: 26px; }
+.tiempo-anio h3 { position: relative; margin-bottom: 16px; padding-bottom: 14px; font: 400 2.25rem/1 var(--display); color: var(--tinta-c-fg); }
+/* La vía: una línea continua con una parada por año. */
+.tiempo-anio h3::before { content: ""; position: absolute; left: 0; right: -26px; bottom: 0; height: 2px; background: var(--tinta); }
+.tiempo-anio h3::after { content: ""; position: absolute; left: 0; bottom: -5px; width: 12px; height: 12px; border-radius: 50%; background: var(--tinta-c); border: 2px solid var(--tinta); }
+.tiempo-anio ul { display: flex; gap: 16px; }
+.tiempo-disco { flex: none; width: clamp(132px, 38vw, 168px); }
+.tiempo-ficha { display: grid; gap: 2px; margin-bottom: 4px; text-decoration: none; }
+.tiempo-ficha strong { margin-top: 6px; font: 800 .9375rem/1.2 var(--sans); font-stretch: 80%; overflow-wrap: anywhere; }
+.tiempo-ficha > span:last-child { font-size: .8125rem; line-height: 1.3; color: var(--gris); }
+
+/* ---------- Mapa de conexiones ---------- */
+/* Una sección más de la ficha, algo más ancha que el texto. La tapa (--t) sale del ancho y del alto de la ventana,
+   de cuántas líneas hay (--lineas) y de cuántos discos tiene la más larga (--pasos), con un mínimo:
+   si la ventana es muy baja se desliza un poco, pero las tapas y las frases no se achican más. */
+.mapa-seccion { --medio: min(50vw - 12px, 660px); margin-inline: calc(50% - var(--medio)); container-type: inline-size; scroll-margin-top: 6px; }
+.mapa-cabeza { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid var(--tinta); }
+.mapa-cabeza h2 { font-size: clamp(1.1875rem, 3.4vw, 1.875rem); white-space: nowrap; }
+.mapa-cabeza select { flex: 0 1 240px; min-width: 0; height: 40px; padding: 0 10px; border: 1px solid var(--tinta); border-radius: 999px; background: var(--papel); color: var(--tinta); font: 600 1rem var(--sans); font-stretch: 85%; }
+.mapa { position: relative; display: grid; }
+.mapa * { min-width: 0; }
+.mapa-vias { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; color: var(--tinta); }
+.mapa p { margin: 0; }
+.mapa-etiqueta { display: inline-block; padding: 4px 9px; background: #c2301f; color: #f8efdf; font: 700 .75rem/1.25 var(--sans); font-stretch: 68%; text-transform: uppercase; letter-spacing: .06em; }
+.mapa-disco { display: block; border-radius: var(--radio-tapa); text-decoration: none; }
+.mapa-disco:hover { box-shadow: 0 0 0 3px var(--tinta); }
+.mapa-disco.toca, .mapa-disco.toca:hover { box-shadow: 0 0 0 4px var(--rojo); }
+.mapa-disco:focus-visible { outline-offset: 5px; }
+.mapa-lineas { display: grid; align-content: space-between; }
+.mapa-linea h3 { height: 18px; font: 800 .9375rem/1 var(--sans); font-stretch: 75%; text-transform: uppercase; letter-spacing: .01em; white-space: nowrap; }
+.mapa-linea ol { display: grid; grid-template-columns: repeat(var(--pasos), minmax(0, 1fr)); }
+.mapa-paso { display: grid; grid-template-columns: minmax(0, 1fr) var(--t); }
+.mapa-conexion { position: relative; height: var(--t); }
+.mapa-conexion strong { position: absolute; inset: auto 12px calc(50% + 6px) 8px; color: var(--rojo); font: 700 .75rem/1.05 var(--sans); font-stretch: 66%; text-transform: uppercase; letter-spacing: .04em; }
+/* La frase va debajo de la flecha y puede seguir hasta el pie del título de al lado. */
+.mapa-conexion p { position: absolute; inset: calc(50% + 6px) 12px auto 8px; font-size: .8125rem; line-height: 1.16; font-stretch: 84%; }
+.mapa-titulo { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; height: 27px; margin-top: 4px; font: 700 .78125rem/13.5px var(--sans); font-stretch: 72%; }
+.no-toca { opacity: .18; }
+
+/* Vertical: celular y tableta parada. Las conexiones se leen al tocar un disco. */
+.mapa { --k: clamp(84px, 11svh, 150px); --t: min((100cqw - 16px) / var(--pasos) - 17px, max(65px, (100svh - var(--k) - 76px) / var(--lineas) - 53px)); gap: 8px; padding-left: 16px; }
+.mapa-inicio { display: grid; grid-template-columns: var(--k) minmax(0, 1fr); gap: 12px; align-items: center; }
+.mapa-intro { font-size: .8125rem; line-height: 1.28; }
+.mapa-intro p { margin-top: 4px; }
+.mapa-conexion strong, .mapa-conexion p { display: none; }
+.mapa-lineas { row-gap: 4px; }
+
+@media (min-width: 640px) { .mapa { --k: 20svh; } }
+
+/* Apaisado: compu y tableta acostada. */
+@media (min-width: 900px), (min-width: 640px) and (orientation: landscape) {
+  .mapa-seccion { --medio: min(50vw - var(--gutter), 660px); }
+  .mapa { --k: min(20cqw, 42svh, 300px); --hueco: clamp(30px, 3.4cqw, 46px); --col: ((100cqw - var(--k) - var(--hueco)) / var(--pasos)); --t: min(var(--col) * .5, max(70px, (100svh - 76px) / var(--lineas) - 57px)); grid-template: 1fr / var(--k) minmax(0, 1fr); gap: 0 var(--hueco); padding: 0; }
+  .mapa-inicio { grid-template-columns: 100%; gap: 10px; align-content: center; }
+  .mapa-intro { font-size: .875rem; line-height: 1.35; }
+  .mapa-lineas { row-gap: 8px; }
+}
+@media (min-width: 1000px) {
+  /* Siempre queda lugar para leer: la flecha mide al menos 122 px. */
+  .mapa { --t: min(var(--col) - 122px, var(--col) * .5, max(70px, (100svh - 76px) / var(--lineas) - 57px)); }
+  .mapa-conexion strong, .mapa-conexion p { display: block; }
+}
+@media (min-width: 1000px) and (max-width: 1199px) {
+  .mapa { --k: min(17cqw, 42svh); --hueco: 26px; }
+  .mapa-lineas { row-gap: clamp(10px, 2.4svh, 20px); }
+  .mapa-conexion strong { inset-inline: 5px 9px; font-size: .6875rem; font-stretch: 62%; letter-spacing: .01em; }
+  .mapa-conexion p { inset-inline: 5px 9px; font-size: .78125rem; font-stretch: 78%; }
+  .mapa-titulo { font-stretch: 64%; }
+}
+
+/* El panel de un disco. */
+.mapa-panel { width: min(760px, 100%); max-width: none; max-height: 92vh; max-height: 92dvh; margin: auto; padding: 0; border: 2px solid var(--tinta); background: var(--papel); color: var(--tinta); overflow-x: hidden; overscroll-behavior: contain; }
+.mapa-panel::backdrop { background: rgba(10, 8, 6, .72); }
+.panel-grilla { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 28px; padding: 28px; }
+.panel-grilla h2 { padding-right: 44px; font: 400 3.625rem/.86 var(--display); text-transform: uppercase; overflow-wrap: anywhere; }
+.panel-grilla .panel-credito { margin: 8px 0 4px; font: 800 1.3125rem/1.1 var(--sans); font-stretch: 78%; }
+.panel-grilla .panel-datos { margin: 0 0 12px; color: var(--gris); font-size: 1rem; }
+.panel-botones { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.panel-botones > * { display: inline-flex; align-items: center; min-height: 46px; padding: 0 17px; border: 2px solid var(--tinta); border-radius: 999px; background: transparent; color: inherit; font: 700 1rem/1 var(--sans); text-decoration: none; cursor: pointer; }
+.panel-botones .principal, .panel-botones .principal:hover { background: #c2301f; border-color: #c2301f; color: #f8efdf; }
+.panel-botones [aria-pressed="true"] { background: var(--tinta); color: var(--papel); }
+.panel-llegada { margin: 0 0 14px; padding: 2px 0 2px 12px; border-left: 4px solid var(--rojo); font-size: 1rem; line-height: 1.4; }
+.panel-llegada b { display: block; color: var(--rojo); }
+.panel-grilla h3 { margin: 20px 0 6px; font: 800 1.0625rem/1 var(--sans); font-stretch: 78%; text-transform: uppercase; }
+.panel-musicos li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; padding: 7px 0; border-bottom: 1px solid var(--linea); font-size: 1rem; }
+.panel-musicos span { color: var(--gris); }
+.panel-musicos em { flex: 1 0 100%; font-style: normal; font-size: .90625rem; color: var(--rojo); }
+.panel-ficha { margin: 18px 0 0; }
+.panel-cerrar { position: absolute; right: 10px; top: 10px; z-index: 2; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: inherit; font-size: 1.875rem; line-height: 1; cursor: pointer; }
+@media (max-width: 640px) {
+  .mapa-panel { margin: auto 0 0; border-inline: 0; border-bottom: 0; }
+  .panel-grilla { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 20px 18px 28px; }
+  .panel-tapa { display: flex; align-items: end; gap: 6px; }
+  .panel-tapa .tapa-disco { width: 150px; }
+  .panel-grilla h2 { padding-right: 0; font-size: 2.875rem; }
+}
+
+/* ---------- Privacidad y términos ---------- */
+.legal h2 { margin: 32px 0 10px; font-size: 1.375rem; }
+.legal ul { display: grid; gap: 8px; margin: 0 0 1em; padding-left: 20px; list-style: disc; }

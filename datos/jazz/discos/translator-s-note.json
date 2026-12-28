@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2DfkUe9ybAGmBKtY1sjIq7",
-    "tituloEnSpotify": "Translator's Note (with Shai Maestro, Petros Klampanis & Ziv Ravitz)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2DfkUe9ybAGmBKtY1sjIq7"
   },
   "id": "translator-s-note",
   "titulo": "Translator's Note",
@@ -94,9 +92,11 @@
       "duracion": 569
     },
     {
-      "titulo": "Lonnie's Lament",
+      "titulo": "Lonnie’s Lament",
       "duracion": 348
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710002.ca.archive.org/0/items/mbid-50d57946-e5e6-42e4-b637-f7167111f10f/mbid-50d57946-e5e6-42e4-b637-f7167111f10f-34504314163_thumb250.jpg",
+  "temasEdicion": "8606b2c2-260a-40de-baae-d481ea0e47c3"
 }

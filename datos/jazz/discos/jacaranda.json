@@ -20,9 +20,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/574GqifDRYz5907qCC7TgU",
-    "tituloEnSpotify": "Jacaranda",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/574GqifDRYz5907qCC7TgU"
   },
   "id": "jacaranda",
   "titulo": "Jacarandá",
@@ -313,44 +311,46 @@
   "temas": [
     {
       "titulo": "Apache Talk",
-      "duracion": 321
-    },
-    {
-      "titulo": "Empty Room",
-      "duracion": 415
-    },
-    {
-      "titulo": "The Gentle Rain",
-      "duracion": 335
-    },
-    {
-      "titulo": "Danse V",
-      "duracion": 407
-    },
-    {
-      "titulo": "Song Thoughts",
-      "duracion": 206
-    },
-    {
-      "titulo": "You or Not to Be",
-      "duracion": 151
-    },
-    {
-      "titulo": "Don Quixote",
-      "duracion": 210
-    },
-    {
-      "titulo": "Strange Message",
-      "duracion": 208
+      "duracion": 333
     },
     {
       "titulo": "Jacarandá",
-      "duracion": 249
+      "duracion": 227
+    },
+    {
+      "titulo": "Gentle Rain",
+      "duracion": 314
+    },
+    {
+      "titulo": "You Are Not to Be",
+      "duracion": 159
+    },
+    {
+      "titulo": "Strange Message",
+      "duracion": 225
+    },
+    {
+      "titulo": "Don Quixote",
+      "duracion": 213
+    },
+    {
+      "titulo": "Song Thoughts",
+      "duracion": 212
+    },
+    {
+      "titulo": "Danse V",
+      "duracion": 417
+    },
+    {
+      "titulo": "Empty Room",
+      "duracion": 428
     },
     {
       "titulo": "Sun Flower",
-      "duracion": 321
+      "duracion": 336
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711205.ca.archive.org/0/items/mbid-bc8d499b-4cbc-45f7-92f5-f2af69cd39c0/mbid-bc8d499b-4cbc-45f7-92f5-f2af69cd39c0-5589659004_thumb250.jpg",
+  "temasEdicion": "bc8d499b-4cbc-45f7-92f5-f2af69cd39c0"
 }

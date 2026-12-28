@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0Oko9SZeGlIDRiURyc1f3y",
-    "tituloEnSpotify": "Returnings",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0Oko9SZeGlIDRiURyc1f3y"
   },
   "id": "returnings",
   "titulo": "Returnings",
@@ -86,7 +84,7 @@
       "duracion": 285
     },
     {
-      "titulo": "Song For Nicolai",
+      "titulo": "Song for Nicolai",
       "duracion": 321
     },
     {
@@ -110,5 +108,7 @@
       "duracion": 158
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721900.ca.archive.org/0/items/mbid-46c3e79e-9a83-4988-9cd6-c7c2e370b757/mbid-46c3e79e-9a83-4988-9cd6-c7c2e370b757-34783851101_thumb250.jpg",
+  "temasEdicion": "10ba222e-f2d8-40bd-a851-b77a599e57b5"
 }

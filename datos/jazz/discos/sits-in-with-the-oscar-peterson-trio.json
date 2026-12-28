@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1wOXBNVlNBZKqr9SPZ8VDu",
-    "tituloEnSpotify": "Sonny Stitt Sits In With The Oscar Peterson Trio",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1wOXBNVlNBZKqr9SPZ8VDu"
   },
   "id": "sits-in-with-the-oscar-peterson-trio",
   "titulo": "Sonny Stitt Sits In with the Oscar Peterson Trio",
@@ -64,7 +62,7 @@
     "Un encuentro sin vueltas entre un saxofonista infalible y el trío mejor aceitado de la época. Stitt toca el alto en la primera parte y el tenor en la última, y en los dos suena suelto y con mucho swing. No inventa nada, pero pocas veces tocar bebop pareció tan fácil y tan divertido."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "418bad58-c484-36f8-9573-8699aedd1ea4",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Sonny_Stitt_Sits_in_with_the_Oscar_Peterson_Trio"
@@ -78,7 +76,7 @@
   ],
   "temas": [
     {
-      "titulo": "I Can't Give You Anything But Love",
+      "titulo": "I Can't Give You Anything but Love",
       "duracion": 245
     },
     {
@@ -91,24 +89,26 @@
     },
     {
       "titulo": "I'll Remember April",
-      "duracion": 281
+      "duracion": 283
     },
     {
-      "titulo": "Scrapple From The Apple",
+      "titulo": "Scrapple From the Apple",
       "duracion": 261
     },
     {
       "titulo": "Moten Swing",
-      "duracion": 429
+      "duracion": 430
     },
     {
-      "titulo": "Blues For Pres, Sweets, Ben & All The Other Funky Ones",
+      "titulo": "Blues for Prez, Sweets, Ben and All the Other Funky Ones",
       "duracion": 365
     },
     {
       "titulo": "Easy Does It",
-      "duracion": 322
+      "duracion": 324
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710609.ca.archive.org/0/items/mbid-94ccb80d-3a38-43bb-8da0-a05fe21dd98b/mbid-94ccb80d-3a38-43bb-8da0-a05fe21dd98b-22828180489_thumb250.jpg",
+  "temasEdicion": "0ed6bfc5-7bfe-4fee-9077-25ed254320ee"
 }

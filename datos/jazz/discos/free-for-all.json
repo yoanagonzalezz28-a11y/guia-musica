@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1iYuqmkhvfNCTpo94ZjVuY",
-    "tituloEnSpotify": "Free For All (Remastered / Rudy Van Gelder Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1iYuqmkhvfNCTpo94ZjVuY"
   },
   "id": "free-for-all",
   "titulo": "Free for All",
@@ -97,21 +95,23 @@
   ],
   "temas": [
     {
-      "titulo": "Free For All - 2004 Remaster/Rudy Van Gelder Edition",
-      "duracion": 669
+      "titulo": "Free for All",
+      "duracion": 670
     },
     {
-      "titulo": "Hammer Head - Rudy Van Gelder Edition / 2004 Remaster",
+      "titulo": "Hammer Head",
       "duracion": 471
     },
     {
       "titulo": "The Core",
-      "duracion": 565
+      "duracion": 570
     },
     {
-      "titulo": "Pensativa - Rudy Van Gelder Edition / 2004 Remaster",
-      "duracion": 503
+      "titulo": "Pensativa",
+      "duracion": 502
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721500.ca.archive.org/0/items/mbid-54bddea7-4ecc-4cad-a2e8-215c66edb010/mbid-54bddea7-4ecc-4cad-a2e8-215c66edb010-15723814547_thumb250.jpg",
+  "temasEdicion": "54bddea7-4ecc-4cad-a2e8-215c66edb010"
 }

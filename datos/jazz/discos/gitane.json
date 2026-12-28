@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4znaNePIozc3RSE2uEVSGx",
-    "tituloEnSpotify": "Gitane",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4znaNePIozc3RSE2uEVSGx"
   },
   "id": "gitane",
   "titulo": "Gitane",
@@ -71,23 +69,23 @@
   "temas": [
     {
       "titulo": "Django",
-      "duracion": 539
+      "duracion": 536
     },
     {
       "titulo": "Boléro",
-      "duracion": 263
+      "duracion": 265
     },
     {
-      "titulo": "Manoir De Mes Reves",
-      "duracion": 358
+      "titulo": "Manoir de mes rêves",
+      "duracion": 357
     },
     {
       "titulo": "Gitane",
-      "duracion": 216
+      "duracion": 195
     },
     {
       "titulo": "Nuages",
-      "duracion": 539
+      "duracion": 540
     },
     {
       "titulo": "Dinette",
@@ -95,8 +93,10 @@
     },
     {
       "titulo": "Improvisation",
-      "duracion": 173
+      "duracion": 175
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721807.ca.archive.org/0/items/mbid-d9963b0c-1922-4307-9bfe-064e5a898504/mbid-d9963b0c-1922-4307-9bfe-064e5a898504-37609714478_thumb250.jpg",
+  "temasEdicion": "d9963b0c-1922-4307-9bfe-064e5a898504"
 }

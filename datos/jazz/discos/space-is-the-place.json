@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4tovdE0ZxbD1cH40Sd0ZP3",
-    "tituloEnSpotify": "Space Is The Place (Music From The Original Soundtrack)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4tovdE0ZxbD1cH40Sd0ZP3"
   },
   "id": "space-is-the-place",
   "titulo": "Space Is the Place",
@@ -38,7 +36,7 @@
     {
       "musico": "sunra",
       "nombre": "Sun Ra",
-      "instrumento": "farfisa órgano, piano, arrangement",
+      "instrumento": "órgano Farfisa, piano, arreglos",
       "nota": "temas 1, 3, 4, 5, 2"
     },
     {
@@ -93,19 +91,19 @@
       "musico": null,
       "nombre": "Lex Humphries",
       "instrumento": "batería",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
       "nombre": "Atakatun",
       "instrumento": "percusión",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
       "nombre": "Odun",
       "instrumento": "percusión",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
@@ -140,7 +138,7 @@
     "El afrofuturismo de Sun Ra en su forma más popular: cantos, sintetizador y big band. Sun Ra toca teclados y sintetizador con la Arkestra y voces, en temas largos sobre el espacio exterior. Es uno de los discos que el banco elige para conocer a Sun Ra."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d12aff28-a9e3-3be8-a36a-71e2f11bf575",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Space_Is_the_Place_(album)"
@@ -151,5 +149,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Space Is the Place (Sun Ra album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn711104.ca.archive.org/0/items/mbid-87e49acf-c2f5-427c-a699-d3df4ac149f0/mbid-87e49acf-c2f5-427c-a699-d3df4ac149f0-19797762895_thumb250.jpg"
 }

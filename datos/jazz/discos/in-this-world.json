@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0DIf5lGZ7qw6Es3GA9nHnq",
-    "tituloEnSpotify": "In This World",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0DIf5lGZ7qw6Es3GA9nHnq"
   },
   "id": "in-this-world",
   "titulo": "In This World",
@@ -93,7 +91,7 @@
   "temas": [
     {
       "titulo": "Mesa",
-      "duracion": 454
+      "duracion": 453
     },
     {
       "titulo": "Lennie Groove",
@@ -109,11 +107,11 @@
     },
     {
       "titulo": "Barcelona",
-      "duracion": 406
+      "duracion": 405
     },
     {
       "titulo": "In This World",
-      "duracion": 477
+      "duracion": 476
     },
     {
       "titulo": "Days of Wine and Roses",
@@ -121,12 +119,14 @@
     },
     {
       "titulo": "Bo Brussels",
-      "duracion": 286
+      "duracion": 285
     },
     {
       "titulo": "She Said, She Said",
       "duracion": 373
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721602.ca.archive.org/0/items/mbid-8f54f553-f751-4db5-a415-629ddb92ccb6/mbid-8f54f553-f751-4db5-a415-629ddb92ccb6-35300555323_thumb250.jpg",
+  "temasEdicion": "8f54f553-f751-4db5-a415-629ddb92ccb6"
 }

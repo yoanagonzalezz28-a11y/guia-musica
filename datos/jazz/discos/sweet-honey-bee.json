@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/012q6K9l8vQ83WnDILovA0",
-    "tituloEnSpotify": "Sweet Honey Bee",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/012q6K9l8vQ83WnDILovA0"
   },
   "id": "sweet-honey-bee",
   "titulo": "Sweet Honey Bee",
@@ -100,7 +98,7 @@
       "duracion": 340
     },
     {
-      "titulo": "After The Rain",
+      "titulo": "After the Rain",
       "duracion": 284
     },
     {
@@ -117,8 +115,10 @@
     },
     {
       "titulo": "Ready Rudy?",
-      "duracion": 359
+      "duracion": 358
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800608.us.archive.org/3/items/mbid-0780aa6c-8b83-4775-8751-a3cef3179980/mbid-0780aa6c-8b83-4775-8751-a3cef3179980-32275236247_thumb250.jpg",
+  "temasEdicion": "a78db643-b288-4bd4-a6dd-0e04d59a65cc"
 }

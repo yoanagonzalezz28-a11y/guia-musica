@@ -14,9 +14,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7p96a8I3q2MRN5Ely3WiVm",
-    "tituloEnSpotify": "Expansions",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7p96a8I3q2MRN5Ely3WiVm"
   },
   "id": "expansions-lonnie-liston-smith",
   "titulo": "Expansions",
@@ -103,32 +101,34 @@
   "temas": [
     {
       "titulo": "Expansions",
-      "duracion": 367
+      "duracion": 364
     },
     {
       "titulo": "Desert Nights",
-      "duracion": 404
+      "duracion": 405
     },
     {
       "titulo": "Summer Days",
-      "duracion": 351
+      "duracion": 353
     },
     {
       "titulo": "Voodoo Woman",
-      "duracion": 263
+      "duracion": 260
     },
     {
       "titulo": "Peace",
-      "duracion": 258
+      "duracion": 253
     },
     {
       "titulo": "Shadows",
-      "duracion": 371
+      "duracion": 380
     },
     {
       "titulo": "My Love",
-      "duracion": 341
+      "duracion": 340
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721805.ca.archive.org/0/items/mbid-ab400da1-d8bb-4574-b674-ccbc9f8062f8/mbid-ab400da1-d8bb-4574-b674-ccbc9f8062f8-13798152698_thumb250.jpg",
+  "temasEdicion": "ab400da1-d8bb-4574-b674-ccbc9f8062f8"
 }

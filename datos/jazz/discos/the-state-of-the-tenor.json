@@ -13,9 +13,7 @@
   "lugar": "Village Vanguard, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7INlctDonyMxjSHSSFCf3S",
-    "tituloEnSpotify": "The State Of The Tenor: Live At The Village Vanguard (Vol. 1 & 2 / Expanded Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7INlctDonyMxjSHSSFCf3S"
   },
   "id": "the-state-of-the-tenor",
   "titulo": "The State of the Tenor, Vols. 1 & 2",
@@ -78,15 +76,15 @@
   "temas": [
     {
       "titulo": "Beatrice",
-      "duracion": 349
+      "duracion": 348
     },
     {
-      "titulo": "Friday The Thirteenth",
-      "duracion": 506
+      "titulo": "Friday the Thirteenth",
+      "duracion": 505
     },
     {
       "titulo": "Happy Reunion",
-      "duracion": 520
+      "duracion": 519
     },
     {
       "titulo": "Loose Change",
@@ -98,40 +96,10 @@
     },
     {
       "titulo": "Isotope",
-      "duracion": 595
-    },
-    {
-      "titulo": "Stella By Starlight",
-      "duracion": 621
-    },
-    {
-      "titulo": "Boo Boo's Birthday",
-      "duracion": 437
-    },
-    {
-      "titulo": "Cheryl",
-      "duracion": 462
-    },
-    {
-      "titulo": "Y Ya La Quiero",
-      "duracion": 404
-    },
-    {
-      "titulo": "Soulville",
-      "duracion": 339
-    },
-    {
-      "titulo": "Portrait",
-      "duracion": 426
-    },
-    {
-      "titulo": "The Bead Game",
-      "duracion": 585
-    },
-    {
-      "titulo": "All The Things You Are - Live",
-      "duracion": 549
+      "duracion": 601
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711102.ca.archive.org/0/items/mbid-f95548bc-1828-4fad-af0a-98ad63216aa8/mbid-f95548bc-1828-4fad-af0a-98ad63216aa8-13322905213_thumb250.jpg",
+  "temasEdicion": "47077b92-6190-4018-94dc-0d401e9b0819"
 }

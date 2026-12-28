@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2um2dQYtaghxHpyV6C612R",
-    "tituloEnSpotify": "Bumpin’",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2um2dQYtaghxHpyV6C612R"
   },
   "id": "bumpin",
   "titulo": "Bumpin'",
@@ -173,37 +171,39 @@
   ],
   "temas": [
     {
-      "titulo": "Bumpin'",
-      "duracion": 406
+      "titulo": "Bumpin’",
+      "duracion": 400
     },
     {
       "titulo": "Tear It Down",
-      "duracion": 197
+      "duracion": 190
     },
     {
       "titulo": "A Quiet Thing",
-      "duracion": 213
+      "duracion": 207
     },
     {
       "titulo": "Con Alma",
       "duracion": 205
     },
     {
-      "titulo": "The Shadow Of Your Smile",
-      "duracion": 139
+      "titulo": "Love Theme From “the Sandpiper” (The Shadow of Your Smile)",
+      "duracion": 135
     },
     {
       "titulo": "Mi Cosa",
-      "duracion": 202
+      "duracion": 195
     },
     {
-      "titulo": "Here's That Rainy Day",
-      "duracion": 300
+      "titulo": "Here’s That Rainy Day",
+      "duracion": 290
     },
     {
       "titulo": "Musty",
-      "duracion": 255
+      "duracion": 252
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711002.ca.archive.org/0/items/mbid-e349d209-f2f3-4ffb-b8ba-8286da54262f/mbid-e349d209-f2f3-4ffb-b8ba-8286da54262f-15042914079_thumb250.jpg",
+  "temasEdicion": "d786ba9e-1021-4f7e-b40d-5f4e55411f4e"
 }

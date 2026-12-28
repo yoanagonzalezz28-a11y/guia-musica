@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/32yfhls2u9NuMvTgf3I5YM",
-    "tituloEnSpotify": "Shadow Plays (Live at Konzerthaus, Wien / 2020)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/32yfhls2u9NuMvTgf3I5YM"
   },
   "id": "shadow-plays",
   "titulo": "Shadow Plays",
@@ -49,7 +47,7 @@
     "Taborn toca el piano solo en vivo, con piezas que se construyen nota a nota, sin un tema previo. Se grabó en un concierto en Viena, en la Konzerthaus, y todo es improvisado. Es el disco clave de Craig Taborn en la etapa \"ECM y jazz europeo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "0b19d478-7106-44a3-b818-b6399044024c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Shadow_Plays"
@@ -61,5 +59,6 @@
       "aporta": "Personal de la página \"Shadow Plays\"."
     }
   ],
-  "solista": true
+  "solista": true,
+  "portada": "https://dn721807.ca.archive.org/0/items/mbid-0b0a0a55-408d-4e9c-bebd-02ae96d2d973/mbid-0b0a0a55-408d-4e9c-bebd-02ae96d2d973-30980644423_thumb250.jpg"
 }

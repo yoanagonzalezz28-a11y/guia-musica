@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3Ot8usQajsFawIAsULDrqj",
-    "tituloEnSpotify": "Impressions",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3Ot8usQajsFawIAsULDrqj"
   },
   "id": "impressions",
   "titulo": "Impressions",
@@ -67,13 +65,13 @@
       "musico": null,
       "nombre": "Reggie Workman",
       "instrumento": "contrabajo",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": "haynes",
       "nombre": "Roy Haynes",
       "instrumento": "batería",
-      "nota": "temas 4"
+      "nota": "tema 4"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -98,21 +96,23 @@
   ],
   "temas": [
     {
-      "titulo": "India - Live At The Village Vanguard, New York/1961",
-      "duracion": 849
+      "titulo": "India",
+      "duracion": 847
     },
     {
-      "titulo": "Up 'Gainst The Wall",
-      "duracion": 194
+      "titulo": "Up 'Gainst the Wall",
+      "duracion": 192
     },
     {
-      "titulo": "Impressions - Live At The Village Vanguard, New York/1961",
-      "duracion": 902
+      "titulo": "Impressions",
+      "duracion": 903
     },
     {
-      "titulo": "After The Rain",
+      "titulo": "After the Rain",
       "duracion": 249
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia903107.us.archive.org/23/items/mbid-b43b5595-a344-4a07-80c3-cbbdbdb8560e/mbid-b43b5595-a344-4a07-80c3-cbbdbdb8560e-24196169618_thumb250.jpg",
+  "temasEdicion": "50eb42e4-01a8-3959-8766-01a0648422cd"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2MxcrtQBHD4YbrPdCJaAY0",
-    "tituloEnSpotify": "Omega",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2MxcrtQBHD4YbrPdCJaAY0"
   },
   "id": "omega",
   "titulo": "Omega",
@@ -80,7 +78,7 @@
   "temas": [
     {
       "titulo": "Warriors",
-      "duracion": 416
+      "duracion": 415
     },
     {
       "titulo": "Ferguson - An American Tradition",
@@ -88,15 +86,15 @@
     },
     {
       "titulo": "The Dreamer",
-      "duracion": 218
+      "duracion": 217
     },
     {
       "titulo": "Mary Turner - An American Tradition",
       "duracion": 262
     },
     {
-      "titulo": "Grace And Mercy",
-      "duracion": 410
+      "titulo": "Grace and Mercy",
+      "duracion": 409
     },
     {
       "titulo": "Part 1. The Key",
@@ -104,7 +102,7 @@
     },
     {
       "titulo": "Part 2. Saudade",
-      "duracion": 445
+      "duracion": 444
     },
     {
       "titulo": "Part 3. Eulogy",
@@ -119,5 +117,7 @@
       "duracion": 527
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721904.ca.archive.org/0/items/mbid-73882490-f6a2-47d8-9082-fd703d7f6587/mbid-73882490-f6a2-47d8-9082-fd703d7f6587-33191654627_thumb250.jpg",
+  "temasEdicion": "3fd11cb6-8c8f-4a18-8e5c-c8b46af45cce"
 }

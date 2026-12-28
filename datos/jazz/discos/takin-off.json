@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/61bXefFZqGbVkmb7qzIIOl",
-    "tituloEnSpotify": "Takin' Off (Expanded Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/61bXefFZqGbVkmb7qzIIOl"
   },
   "id": "takin-off",
   "titulo": "Takin' Off",
@@ -88,11 +86,11 @@
   "temas": [
     {
       "titulo": "Watermelon Man",
-      "duracion": 429
+      "duracion": 434
     },
     {
       "titulo": "Three Bags Full",
-      "duracion": 327
+      "duracion": 331
     },
     {
       "titulo": "Empty Pockets",
@@ -100,28 +98,18 @@
     },
     {
       "titulo": "The Maze",
-      "duracion": 408
+      "duracion": 410
     },
     {
-      "titulo": "Driftin'",
-      "duracion": 418
+      "titulo": "Driftin’",
+      "duracion": 421
     },
     {
-      "titulo": "Alone And I",
-      "duracion": 390
-    },
-    {
-      "titulo": "Watermelon Man - Alternate Take",
-      "duracion": 395
-    },
-    {
-      "titulo": "Three Bags Full - Alternate Take",
-      "duracion": 332
-    },
-    {
-      "titulo": "Empty Pockets - Alternate Take",
-      "duracion": 388
+      "titulo": "Alone and I",
+      "duracion": 389
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710707.ca.archive.org/0/items/mbid-a4de06d8-ec13-3d7e-abf0-42509a1c31f6/mbid-a4de06d8-ec13-3d7e-abf0-42509a1c31f6-15723924280_thumb250.jpg",
+  "temasEdicion": "a4de06d8-ec13-3d7e-abf0-42509a1c31f6"
 }

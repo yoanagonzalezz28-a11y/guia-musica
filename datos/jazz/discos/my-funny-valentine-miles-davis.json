@@ -13,9 +13,7 @@
   "lugar": "Philharmonic Hall, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4RvpKDJOaZviOSomNRyob4",
-    "tituloEnSpotify": "My Funny Valentine",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4RvpKDJOaZviOSomNRyob4"
   },
   "id": "my-funny-valentine-miles-davis",
   "titulo": "My Funny Valentine: Miles Davis in Concert",
@@ -88,24 +86,26 @@
   "temas": [
     {
       "titulo": "My Funny Valentine",
-      "duracion": 901
+      "duracion": 894
     },
     {
       "titulo": "All of You",
-      "duracion": 895
+      "duracion": 884
     },
     {
       "titulo": "Stella by Starlight",
-      "duracion": 779
+      "duracion": 775
     },
     {
       "titulo": "All Blues",
-      "duracion": 535
+      "duracion": 532
     },
     {
       "titulo": "I Thought About You",
-      "duracion": 675
+      "duracion": 668
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721502.ca.archive.org/0/items/mbid-bedd8c07-21d9-40aa-bcc4-c11e95832dad/mbid-bedd8c07-21d9-40aa-bcc4-c11e95832dad-42732765646_thumb250.jpg",
+  "temasEdicion": "bedd8c07-21d9-40aa-bcc4-c11e95832dad"
 }

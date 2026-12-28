@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5XxvFw1K9lYu78ipjF8gpG",
-    "tituloEnSpotify": "The Bandwagon",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5XxvFw1K9lYu78ipjF8gpG"
   },
   "id": "the-bandwagon",
   "titulo": "The Bandwagon",
@@ -38,7 +36,7 @@
     {
       "musico": null,
       "nombre": "Tarus Mateen",
-      "instrumento": "contrabajo guitarra, bajo eléctrico",
+      "instrumento": "bajo acústico, bajo eléctrico",
       "nota": "temas 2, 3, 4, 5, 6, 7, 8, 9, 10"
     },
     {
@@ -57,7 +55,7 @@
       "musico": null,
       "nombre": "Ahu Gural",
       "instrumento": "voz",
-      "nota": "temas 4"
+      "nota": "tema 4"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -79,5 +77,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición a75925b6-e0bd-4367-9c7b-bc7e4dbab30a (2003)."
     }
-  ]
+  ],
+  "portada": "https://dn710108.ca.archive.org/0/items/mbid-a75925b6-e0bd-4367-9c7b-bc7e4dbab30a/mbid-a75925b6-e0bd-4367-9c7b-bc7e4dbab30a-38051303772_thumb250.jpg"
 }

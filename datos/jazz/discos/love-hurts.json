@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/72SR28cHjGmcS8xaJJ0fve",
-    "tituloEnSpotify": "Love Hurts",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/72SR28cHjGmcS8xaJJ0fve"
   },
   "id": "love-hurts",
   "titulo": "Love Hurts",
@@ -77,7 +75,7 @@
       "duracion": 275
     },
     {
-      "titulo": "Tomorrow Is The Question",
+      "titulo": "Tomorrow Is the Question",
       "duracion": 217
     },
     {
@@ -90,10 +88,10 @@
     },
     {
       "titulo": "In Circles",
-      "duracion": 270
+      "duracion": 271
     },
     {
-      "titulo": "Encore (A)",
+      "titulo": "Encore (a)",
       "duracion": 285
     },
     {
@@ -101,7 +99,7 @@
       "duracion": 226
     },
     {
-      "titulo": "Trudgin'",
+      "titulo": "Trudgin’",
       "duracion": 238
     },
     {
@@ -113,5 +111,7 @@
       "duracion": 334
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710802.ca.archive.org/0/items/mbid-1ef9b1d0-ec4f-49b4-ba95-ab3c228a6f94/mbid-1ef9b1d0-ec4f-49b4-ba95-ab3c228a6f94-25360334100_thumb250.jpg",
+  "temasEdicion": "062297e8-b69e-43f8-b1c6-33fe0b43d282"
 }

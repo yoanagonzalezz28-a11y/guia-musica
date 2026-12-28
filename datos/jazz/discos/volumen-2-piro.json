@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2taoH1rKlNauSuPAVxhcoO",
-    "tituloEnSpotify": "Volumen 2",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2taoH1rKlNauSuPAVxhcoO"
   },
   "id": "volumen-2-piro",
   "titulo": "Volumen 2",
@@ -49,7 +47,7 @@
     "La voz suave de Piro con un grupo de jazz porteño. Fue nominado al Gardel al mejor álbum de jazz. Es el disco clave de Ligia Piro en la etapa \"Jazz de hoy\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "867b045b-3203-4394-89ec-4efdafecfa82",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -60,5 +58,6 @@
       "acceso": "extracto",
       "aporta": "Nominado al Gardel 2025."
     }
-  ]
+  ],
+  "portada": "https://dn710000.ca.archive.org/0/items/mbid-cd63f746-d831-4661-87f7-1febe504756e/mbid-cd63f746-d831-4661-87f7-1febe504756e-39776781207_thumb250.jpg"
 }

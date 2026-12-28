@@ -13,9 +13,7 @@
   "lugar": "Trident Studios, Londres",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/595Y69vDazXtZ938LMXPKb",
-    "tituloEnSpotify": "Elastic Rock",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/595Y69vDazXtZ938LMXPKb"
   },
   "id": "elastic-rock",
   "titulo": "Elastic Rock",
@@ -93,35 +91,35 @@
   "temas": [
     {
       "titulo": "1916",
-      "duracion": 71
+      "duracion": 70
     },
     {
       "titulo": "Elastic Rock",
-      "duracion": 245
+      "duracion": 246
     },
     {
-      "titulo": "Striaton",
+      "titulo": "Striation",
       "duracion": 136
     },
     {
       "titulo": "Taranaki",
-      "duracion": 96
+      "duracion": 99
     },
     {
       "titulo": "Twisted Track",
-      "duracion": 319
+      "duracion": 316
     },
     {
-      "titulo": "Crude Blues - Pt.1",
-      "duracion": 55
+      "titulo": "Crude Blues, Part One",
+      "duracion": 53
     },
     {
-      "titulo": "Crude Blues - Pt.2",
-      "duracion": 154
+      "titulo": "Crude Blues, Part Two",
+      "duracion": 156
     },
     {
-      "titulo": "1916 - The Battle Of Boogaloo",
-      "duracion": 186
+      "titulo": "1916 (Battle of Boogaloo)",
+      "duracion": 188
     },
     {
       "titulo": "Torrid Zone",
@@ -136,13 +134,15 @@
       "duracion": 315
     },
     {
-      "titulo": "Speaking For Myself, Personally, In My Own Opinion, I Think...",
+      "titulo": "Speaking for Myself, Personally, in My Own Opinion, I Think...",
       "duracion": 91
     },
     {
-      "titulo": "Persephone's Jive",
-      "duracion": 135
+      "titulo": "Persephones Jive",
+      "duracion": 133
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721809.ca.archive.org/0/items/mbid-4bd8c8fb-db95-4182-b96f-201089cc11d5/mbid-4bd8c8fb-db95-4182-b96f-201089cc11d5-29030581749_thumb250.jpg",
+  "temasEdicion": "4bd8c8fb-db95-4182-b96f-201089cc11d5"
 }

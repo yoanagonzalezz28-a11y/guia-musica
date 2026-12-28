@@ -13,8 +13,7 @@
   "lugar": "Generation Sound, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3ZJDOnK3ypck3huOlnBYrn",
-    "tituloEnSpotify": "Gnu High"
+    "url": "https://open.spotify.com/album/3ZJDOnK3ypck3huOlnBYrn"
   },
   "id": "gnu-high",
   "titulo": "Gnu High",
@@ -89,16 +88,18 @@
   "temas": [
     {
       "titulo": "Heyoke",
-      "duracion": 1310
+      "duracion": 1316
     },
     {
-      "titulo": "Smatter",
-      "duracion": 359
+      "titulo": "'Smatter",
+      "duracion": 361
     },
     {
       "titulo": "Gnu Suite",
       "duracion": 769
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711100.ca.archive.org/0/items/mbid-4ca77518-b153-3703-8719-1531d01af5c9/mbid-4ca77518-b153-3703-8719-1531d01af5c9-16584683186_thumb250.jpg",
+  "temasEdicion": "e847fd19-8424-4bfd-86b2-e24ea4444b00"
 }

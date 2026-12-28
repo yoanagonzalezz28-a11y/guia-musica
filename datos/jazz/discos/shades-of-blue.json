@@ -13,9 +13,7 @@
   "lugar": "The Bomb Shelter, Los Ángeles",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6jRvDpOc9oi3sjQuoPK7if",
-    "tituloEnSpotify": "Shades Of Blue: Madlib Invades Blue Note",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6jRvDpOc9oi3sjQuoPK7if"
   },
   "id": "shades-of-blue",
   "titulo": "Shades of Blue",
@@ -95,7 +93,7 @@
       "duracion": 33
     },
     {
-      "titulo": "Slim's Return",
+      "titulo": "Slim’s Return",
       "duracion": 236
     },
     {
@@ -115,7 +113,7 @@
       "duracion": 42
     },
     {
-      "titulo": "Please Set Me At Ease",
+      "titulo": "Please Set Me at Ease",
       "duracion": 303
     },
     {
@@ -139,7 +137,7 @@
       "duracion": 352
     },
     {
-      "titulo": "Song For My Father",
+      "titulo": "Song for My Father",
       "duracion": 346
     },
     {
@@ -147,13 +145,15 @@
       "duracion": 298
     },
     {
-      "titulo": "Peace/Dolphin Dance",
+      "titulo": "Peace / Dolphin Dance",
       "duracion": 339
     },
     {
       "titulo": "Outro",
-      "duracion": 17
+      "duracion": 15
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710004.ca.archive.org/0/items/mbid-8f47e20d-60b9-48fe-8b5a-5457116892aa/mbid-8f47e20d-60b9-48fe-8b5a-5457116892aa-36146264487_thumb250.jpg",
+  "temasEdicion": "b883bdd1-5dca-46e8-bdb2-31f6b7dc9102"
 }

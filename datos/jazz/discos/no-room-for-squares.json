@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3qer0IWDm6mSLUJy4ji0Oi",
-    "tituloEnSpotify": "No Room For Squares (Remastered 2000 / Rudy Van Gelder Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3qer0IWDm6mSLUJy4ji0Oi"
   },
   "id": "no-room-for-squares",
   "titulo": "No Room for Squares",
@@ -104,37 +102,31 @@
   ],
   "temas": [
     {
-      "titulo": "Three Way Split - Remastered 2000 / Rudy Van Gelder Edition",
-      "duracion": 470
+      "titulo": "Three Way Split",
+      "duracion": 467
     },
     {
-      "titulo": "Carolyn - Remastered 2000 / Rudy Van Gelder Edition",
-      "duracion": 331
+      "titulo": "Carolyn",
+      "duracion": 328
     },
     {
-      "titulo": "Up A Step - Remastered 2000 / Rudy Van Gelder Edition",
-      "duracion": 512
+      "titulo": "Up a Step",
+      "duracion": 509
     },
     {
-      "titulo": "No Room For Squares - Remastered 2000 / Rudy Van Gelder Edition",
-      "duracion": 418
+      "titulo": "No Room for Squares",
+      "duracion": 415
     },
     {
-      "titulo": "Me 'N You - Remastered 2000 / Rudy Van Gelder Edition",
-      "duracion": 438
+      "titulo": "Me 'n You",
+      "duracion": 435
     },
     {
-      "titulo": "Old World, New Imports - Remastered 2000 / Rudy Van Gelder Edition",
-      "duracion": 368
-    },
-    {
-      "titulo": "Carolyn - Alternate Take / Remastered 2000 / Rudy Van Gelder Edition",
-      "duracion": 335
-    },
-    {
-      "titulo": "No Room For Squares - Alternate Take / Remastered 2000 / Rudy Van Gelder Edition",
-      "duracion": 406
+      "titulo": "Old World, New Imports",
+      "duracion": 365
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710607.ca.archive.org/0/items/mbid-0f1b819e-0ccf-4daa-9002-6cb682591d36/mbid-0f1b819e-0ccf-4daa-9002-6cb682591d36-8039727813_thumb250.jpg",
+  "temasEdicion": "0f1b819e-0ccf-4daa-9002-6cb682591d36"
 }

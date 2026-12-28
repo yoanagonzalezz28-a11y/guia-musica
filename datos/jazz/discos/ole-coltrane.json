@@ -13,9 +13,7 @@
   "lugar": "A&R, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5BGkenbuo3xY3CRblRPj8K",
-    "tituloEnSpotify": "Olé Coltrane (Deluxe Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5BGkenbuo3xY3CRblRPj8K"
   },
   "id": "ole-coltrane",
   "titulo": "Olé Coltrane",
@@ -99,21 +97,19 @@
   ],
   "temas": [
     {
-      "titulo": "Ole",
-      "duracion": 1099
+      "titulo": "Olé",
+      "duracion": 1094
     },
     {
       "titulo": "Dahomey Dance",
-      "duracion": 650
+      "duracion": 651
     },
     {
       "titulo": "Aisha",
-      "duracion": 465
-    },
-    {
-      "titulo": "To Her Ladyship",
-      "duracion": 540
+      "duracion": 455
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600805.us.archive.org/17/items/mbid-f0bd1b2e-bb84-36fc-a251-30d5f1c66b00/mbid-f0bd1b2e-bb84-36fc-a251-30d5f1c66b00-18781526649_thumb250.jpg",
+  "temasEdicion": "9821f5cf-c371-4c04-95bf-d6bd135f0803"
 }

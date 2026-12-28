@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3umW5Iv1dGHICvfdtkwQ1H",
-    "tituloEnSpotify": "Libera Me (with Nils Petter Molvaer, Jon Christensen & Cæcilie Norby)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3umW5Iv1dGHICvfdtkwQ1H"
   },
   "id": "libera-me",
   "titulo": "Libera Me",
@@ -78,7 +76,7 @@
     "Con Nils Petter Molvær entre los solistas: lírico y orquestal. Danielsson toca el contrabajo con una orquesta y solistas como Molvær, en temas lentos. Está entre los discos esenciales de Lars Danielsson."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "12887ae5-d3e0-3b05-b589-0d56e820c063",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -93,7 +91,7 @@
   "temas": [
     {
       "titulo": "Asta",
-      "duracion": 339
+      "duracion": 338
     },
     {
       "titulo": "Suffering",
@@ -101,7 +99,7 @@
     },
     {
       "titulo": "The Teacher",
-      "duracion": 170
+      "duracion": 169
     },
     {
       "titulo": "Newborn Broken",
@@ -109,7 +107,7 @@
     },
     {
       "titulo": "Libera Me",
-      "duracion": 440
+      "duracion": 439
     },
     {
       "titulo": "Shimmering",
@@ -125,7 +123,7 @@
     },
     {
       "titulo": "Forever You",
-      "duracion": 244
+      "duracion": 243
     },
     {
       "titulo": "Bird Through the Wall",
@@ -137,8 +135,10 @@
     },
     {
       "titulo": "Asnah",
-      "duracion": 444
+      "duracion": 443
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710006.ca.archive.org/0/items/mbid-e2b11f39-b804-448f-a709-25ec4e06ec37/mbid-e2b11f39-b804-448f-a709-25ec4e06ec37-37720895687_thumb250.jpg",
+  "temasEdicion": "e2b11f39-b804-448f-a709-25ec4e06ec37"
 }

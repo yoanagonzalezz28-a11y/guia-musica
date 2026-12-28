@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3EeViYdRAbHKKmIub6qqCm",
-    "tituloEnSpotify": "Expression",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3EeViYdRAbHKKmIub6qqCm"
   },
   "id": "expression",
   "titulo": "Expression",
@@ -89,7 +87,7 @@
   "temas": [
     {
       "titulo": "Ogunde",
-      "duracion": 218
+      "duracion": 220
     },
     {
       "titulo": "To Be",
@@ -97,12 +95,14 @@
     },
     {
       "titulo": "Offering",
-      "duracion": 507
+      "duracion": 508
     },
     {
       "titulo": "Expression",
-      "duracion": 652
+      "duracion": 651
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711106.ca.archive.org/0/items/mbid-6d026c97-b031-420d-a90e-401db730b238/mbid-6d026c97-b031-420d-a90e-401db730b238-5516483653_thumb250.jpg",
+  "temasEdicion": "1feabe55-a77c-38c1-ad96-7072882140a8"
 }

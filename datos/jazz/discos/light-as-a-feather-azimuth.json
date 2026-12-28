@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4Bc3Vi6eMdJKEGN3haOTGF",
-    "tituloEnSpotify": "Light As A Feather",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4Bc3Vi6eMdJKEGN3haOTGF"
   },
   "id": "light-as-a-feather-azimuth",
   "titulo": "Light as a Feather",
@@ -64,7 +62,7 @@
     "Sintetizadores y bajo funk en temas instrumentales luminosos. \"Jazz Carnival\" se volvió un éxito en las pistas de baile de Inglaterra, lejos de Brasil. Está entre los discos esenciales de Azymuth."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "27156715-aa27-3425-b031-7711a3e82d9e",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -72,48 +70,46 @@
   "respaldo": [],
   "temas": [
     {
-      "titulo": "Jazz Carnival",
-      "duracion": 574
+      "titulo": "Partido alto",
+      "duracion": 246
     },
     {
-      "titulo": "Partido Alto",
-      "duracion": 251
+      "titulo": "Avenida das Mangueiras",
+      "duracion": 265
     },
     {
-      "titulo": "Avenida Das Mangueiras",
-      "duracion": 264
+      "titulo": "Light as a Feather",
+      "duracion": 406
     },
     {
-      "titulo": "Light As A Feather",
-      "duracion": 409
-    },
-    {
-      "titulo": "Fly Over The Horizon (Voo Sobre O Horizonte)",
-      "duracion": 356
+      "titulo": "Fly Over the Horizon = Vôo sobre o horizonte",
+      "duracion": 352
     },
     {
       "titulo": "Amazonia",
-      "duracion": 47
+      "duracion": 43
     },
     {
-      "titulo": "Young Embrace (Um Abraco Da Mocidade)",
-      "duracion": 203
+      "titulo": "Jazz carnival",
+      "duracion": 569
+    },
+    {
+      "titulo": "Young Embrace = Um abraço da mocidade",
+      "duracion": 199
     },
     {
       "titulo": "Dona Olimpia",
-      "duracion": 166
+      "duracion": 162
     },
     {
-      "titulo": "This Exists (Existe Isto)",
-      "duracion": 275
-    },
-    {
-      "titulo": "Montreux",
-      "duracion": 220
+      "titulo": "This Exists = Existe isto",
+      "duracion": 272
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "fuentes": [
     "wp-azimuth-band"
-  ]
+  ],
+  "portada": "https://dn710301.ca.archive.org/0/items/mbid-06079749-3c0b-4ca7-ab8d-8d268471c6c9/mbid-06079749-3c0b-4ca7-ab8d-8d268471c6c9-46687954986_thumb250.jpg",
+  "temasEdicion": "06079749-3c0b-4ca7-ab8d-8d268471c6c9"
 }

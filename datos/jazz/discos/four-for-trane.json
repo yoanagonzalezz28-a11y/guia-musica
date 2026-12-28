@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2bZJE5GJyEH2l60yMvbC4n",
-    "tituloEnSpotify": "Four For Trane",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2bZJE5GJyEH2l60yMvbC4n"
   },
   "id": "four-for-trane",
   "titulo": "Four for Trane",
@@ -102,7 +100,7 @@
     },
     {
       "titulo": "Mr. Syms",
-      "duracion": 462
+      "duracion": 461
     },
     {
       "titulo": "Cousin Mary",
@@ -110,12 +108,14 @@
     },
     {
       "titulo": "Naima",
-      "duracion": 429
+      "duracion": 430
     },
     {
-      "titulo": "Rufus",
-      "duracion": 384
+      "titulo": "Rufus (Swung, His Face at Last to the Wind, Then His Neck Snapped)",
+      "duracion": 385
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710609.ca.archive.org/0/items/mbid-907e341e-9285-4841-8ed4-552be78bea81/mbid-907e341e-9285-4841-8ed4-552be78bea81-21666707483_thumb250.jpg",
+  "temasEdicion": "86012709-a46c-3748-9326-334ccecc2ee6"
 }

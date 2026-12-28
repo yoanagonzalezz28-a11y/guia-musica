@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4XZmtRKGaFmcJHak5xii6m",
-    "tituloEnSpotify": "KingMaker",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4XZmtRKGaFmcJHak5xii6m"
   },
   "id": "kingmaker",
   "titulo": "KingMaker",
@@ -75,7 +73,7 @@
     "Su debut: vibráfono moderno con Immanuel Wilkins. Ross toca el vibráfono con un grupo joven, en temas propios con mucha libertad. En la ficha de Joel Ross es el disco que representa la etapa \"Jazz de hoy\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "6cd0a509-b96a-40cc-a807-7b6025bc2a99",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -89,7 +87,7 @@
   ],
   "temas": [
     {
-      "titulo": "Touched By An Angel",
+      "titulo": "Touched by an Angel",
       "duracion": 653
     },
     {
@@ -137,5 +135,7 @@
       "duracion": 206
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721807.ca.archive.org/0/items/mbid-0d190bc8-5715-41b9-8968-ec3d32b2ef9b/mbid-0d190bc8-5715-41b9-8968-ec3d32b2ef9b-37417697569_thumb250.jpg",
+  "temasEdicion": "0d190bc8-5715-41b9-8968-ec3d32b2ef9b"
 }

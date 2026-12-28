@@ -13,9 +13,7 @@
   "lugar": "San Francisco y Los Ángeles",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5ez9bb1h1hOLV8Wb5YCmkj",
-    "tituloEnSpotify": "Man-Child",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5ez9bb1h1hOLV8Wb5YCmkj"
   },
   "id": "man-child",
   "titulo": "Man-Child",
@@ -163,28 +161,30 @@
   "temas": [
     {
       "titulo": "Hang Up Your Hang Ups",
-      "duracion": 449
+      "duracion": 450
     },
     {
       "titulo": "Sun Touch",
-      "duracion": 312
+      "duracion": 311
     },
     {
       "titulo": "The Traitor",
-      "duracion": 578
+      "duracion": 577
     },
     {
       "titulo": "Bubbles",
-      "duracion": 542
+      "duracion": 541
     },
     {
-      "titulo": "Steppin' In It",
-      "duracion": 522
+      "titulo": "Steppin' in It",
+      "duracion": 520
     },
     {
       "titulo": "Heartbeat",
-      "duracion": 316
+      "duracion": 317
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710803.ca.archive.org/0/items/mbid-d3221d8f-a304-4b5f-bebc-9c895f0fd7fd/mbid-d3221d8f-a304-4b5f-bebc-9c895f0fd7fd-6314115745_thumb250.jpg",
+  "temasEdicion": "8cef4def-a484-44af-94f9-62c647dfde09"
 }

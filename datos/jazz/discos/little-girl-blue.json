@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/58gOQaPc4RCw8eWdTDRes7",
-    "tituloEnSpotify": "Little Girl Blue (2013 Remastered Version)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/58gOQaPc4RCw8eWdTDRes7"
   },
   "id": "little-girl-blue",
   "titulo": "Little Girl Blue",
@@ -78,45 +76,51 @@
   ],
   "temas": [
     {
-      "titulo": "Mood Indigo - 2013 Remastered Version",
-      "duracion": 241
+      "titulo": "Mood Indigo",
+      "duracion": 240
     },
     {
-      "titulo": "Don't Smoke in Bed - 2013 Remastered Version",
-      "duracion": 190
+      "titulo": "Don’t Smoke in Bed",
+      "duracion": 189
     },
     {
-      "titulo": "He Needs Me - 2013 Remastered Version",
-      "duracion": 149
+      "titulo": "He Needs Me",
+      "duracion": 146
     },
     {
-      "titulo": "Little Girl Blue - 2013 Remastered Version",
-      "duracion": 258
+      "titulo": "Little Girl Blue",
+      "duracion": 252
     },
     {
-      "titulo": "Love Me or Leave Me - 2013 Remastered Version",
-      "duracion": 201
+      "titulo": "Love Me or Leave Me",
+      "duracion": 198
     },
     {
-      "titulo": "My Baby Just Cares for Me - 2013 Remastered Version",
-      "duracion": 216
+      "titulo": "My Baby Just Cares for Me",
+      "duracion": 213
     },
     {
-      "titulo": "Good Bait - 2013 Remastered Version",
-      "duracion": 327
+      "titulo": "Good Bait",
+      "duracion": 325
     },
     {
-      "titulo": "Plain Gold Ring - 2013 Remastered Version",
-      "duracion": 228
+      "titulo": "Plain Gold Ring",
+      "duracion": 230
     },
     {
-      "titulo": "You'll Never Walk Alone - 2013 Remastered Version",
-      "duracion": 225
+      "titulo": "You’ll Never Walk Alone",
+      "duracion": 238
     },
     {
-      "titulo": "I Loves You Porgy - 2013 Remastered Version",
-      "duracion": 250
+      "titulo": "Porgy",
+      "duracion": 243
+    },
+    {
+      "titulo": "Central Park Blues",
+      "duracion": 185
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710803.ca.archive.org/0/items/mbid-8f663ff6-b63f-4501-86ae-40b3cc41448b/mbid-8f663ff6-b63f-4501-86ae-40b3cc41448b-16085186464_thumb250.jpg",
+  "temasEdicion": "8f663ff6-b63f-4501-86ae-40b3cc41448b"
 }

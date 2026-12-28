@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6VwDnT2q9r7HbxNsyGr0r8",
-    "tituloEnSpotify": "One Flight Up (Remastered 2015)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6VwDnT2q9r7HbxNsyGr0r8"
   },
   "id": "one-flight-up",
   "titulo": "One Flight Up",
@@ -84,17 +82,19 @@
   ],
   "temas": [
     {
-      "titulo": "Tanya - Remastered 2015",
-      "duracion": 1098
+      "titulo": "Tanya",
+      "duracion": 1099
     },
     {
-      "titulo": "Coppin' The Haven - Remastered 2015",
+      "titulo": "Coppin' the Haven",
       "duracion": 678
     },
     {
-      "titulo": "Darn That Dream - Remastered 2015",
-      "duracion": 451
+      "titulo": "Darn That Dream",
+      "duracion": 452
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721801.ca.archive.org/0/items/mbid-42feabb5-2f94-4377-ba96-b9cd3acc8d7f/mbid-42feabb5-2f94-4377-ba96-b9cd3acc8d7f-32187030846_thumb250.jpg",
+  "temasEdicion": "467e6c95-4705-4619-b347-0f8e67802336"
 }

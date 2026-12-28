@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4rCo3zGQW3xzkuHYwhJg40",
-    "tituloEnSpotify": "We Get Requests",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4rCo3zGQW3xzkuHYwhJg40"
   },
   "id": "we-get-requests",
   "titulo": "We Get Requests",
@@ -73,45 +71,47 @@
   ],
   "temas": [
     {
-      "titulo": "Quiet Nights Of Quiet Stars (Corcovado)",
-      "duracion": 169
+      "titulo": "Corcovado (Quiet Nights of Quiet Stars)",
+      "duracion": 171
     },
     {
-      "titulo": "Days Of Wine And Roses",
-      "duracion": 160
+      "titulo": "Days of Wine and Roses",
+      "duracion": 162
     },
     {
-      "titulo": "My One And Only Love",
-      "duracion": 308
+      "titulo": "My One and Only Love",
+      "duracion": 310
     },
     {
       "titulo": "People",
-      "duracion": 211
+      "duracion": 212
     },
     {
       "titulo": "Have You Met Miss Jones?",
-      "duracion": 251
+      "duracion": 255
     },
     {
-      "titulo": "You Look Good To Me",
+      "titulo": "You Look Good to Me",
       "duracion": 289
     },
     {
-      "titulo": "The Girl From Ipanema (Garota De Ipanema)",
-      "duracion": 232
+      "titulo": "The Girl From Ipanema",
+      "duracion": 234
     },
     {
       "titulo": "D & E",
-      "duracion": 311
+      "duracion": 313
     },
     {
-      "titulo": "Time And Again",
-      "duracion": 278
+      "titulo": "Time and Again",
+      "duracion": 279
     },
     {
-      "titulo": "Goodbye J.D.",
-      "duracion": 177
+      "titulo": "Goodbye, J.D.",
+      "duracion": 174
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600900.us.archive.org/28/items/mbid-8469e6b3-6812-4d60-b779-693e0179a8fe/mbid-8469e6b3-6812-4d60-b779-693e0179a8fe-13463893154_thumb250.jpg",
+  "temasEdicion": "597e439c-5f37-4c48-a4d9-c991afbbec5e"
 }

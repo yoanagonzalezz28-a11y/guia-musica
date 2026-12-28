@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5AEdjCWVy16ZX8eo2Cwy6L",
-    "tituloEnSpotify": "Afro-Caribbean Mixtape",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5AEdjCWVy16ZX8eo2Cwy6L"
   },
   "id": "afro-caribbean-mixtape",
   "titulo": "Afro-Caribbean Mixtape",
@@ -74,7 +72,7 @@
     "Groove, hip hop y música afrocaribeña. Payton toca trompeta y teclados y mezcla voces grabadas, samples y ritmos del Caribe en un disco armado casi como un programa de radio. Es uno de los discos que el banco elige para conocer a Nicholas Payton."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "41631ff5-afb8-4cce-9dff-fec0726ce999",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -85,5 +83,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721807.ca.archive.org/0/items/mbid-afd57263-7372-4896-af4a-eb30ad2c916e/mbid-afd57263-7372-4896-af4a-eb30ad2c916e-36461638957_thumb250.jpg"
 }

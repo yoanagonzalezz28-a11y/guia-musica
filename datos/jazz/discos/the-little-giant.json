@@ -18,9 +18,7 @@
   "lugar": "Reeves Sound Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6JNX8XMb5oKD6WrCeBzJbG",
-    "tituloEnSpotify": "The Little Giant - Change of Pace",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6JNX8XMb5oKD6WrCeBzJbG"
   },
   "id": "the-little-giant",
   "titulo": "The Little Giant",
@@ -106,11 +104,11 @@
     },
     {
       "titulo": "Lonely One",
-      "duracion": 248
+      "duracion": 250
     },
     {
       "titulo": "63rd Street Theme",
-      "duracion": 453
+      "duracion": 454
     },
     {
       "titulo": "Playmates",
@@ -118,8 +116,10 @@
     },
     {
       "titulo": "Venus and the Moon",
-      "duracion": 390
+      "duracion": 389
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801604.us.archive.org/28/items/mbid-06f60ade-065a-46ae-94b1-2b08d51296c3/mbid-06f60ade-065a-46ae-94b1-2b08d51296c3-2324838096_thumb250.jpg",
+  "temasEdicion": "06f60ade-065a-46ae-94b1-2b08d51296c3"
 }

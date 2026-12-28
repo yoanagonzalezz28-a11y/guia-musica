@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6lUW37ehhdAZNF3cJPkSpK",
-    "tituloEnSpotify": "One Quiet Night",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6lUW37ehhdAZNF3cJPkSpK"
   },
   "id": "one-quiet-night",
   "titulo": "One Quiet Night",
@@ -38,7 +36,7 @@
     {
       "musico": "metheny",
       "nombre": "Pat Metheny",
-      "instrumento": "baritone guitarra, recording"
+      "instrumento": "guitarra barítono, grabación"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -68,53 +66,51 @@
     },
     {
       "titulo": "Song for the Boys",
-      "duracion": 270
+      "duracion": 272
     },
     {
       "titulo": "Don't Know Why",
-      "duracion": 188
+      "duracion": 189
     },
     {
       "titulo": "Another Chance",
-      "duracion": 408
+      "duracion": 414
     },
     {
-      "titulo": "Time Goes On",
-      "duracion": 198
+      "titulo": "And Time Goes On",
+      "duracion": 200
     },
     {
       "titulo": "My Song",
-      "duracion": 260
+      "duracion": 262
     },
     {
       "titulo": "Peace Memory",
-      "duracion": 371
+      "duracion": 373
     },
     {
       "titulo": "Ferry Cross the Mersey",
-      "duracion": 237
+      "duracion": 238
     },
     {
       "titulo": "Over on 4th Street",
-      "duracion": 219
+      "duracion": 221
     },
     {
       "titulo": "I Will Find the Way",
-      "duracion": 469
+      "duracion": 472
     },
     {
       "titulo": "North to South, East to West",
-      "duracion": 721
+      "duracion": 724
     },
     {
       "titulo": "Last Train Home",
       "duracion": 275
-    },
-    {
-      "titulo": "In All We See",
-      "duracion": 400
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://ia601805.us.archive.org/27/items/mbid-afaf7f86-3ec9-3bce-b58b-48231c57ed89/mbid-afaf7f86-3ec9-3bce-b58b-48231c57ed89-12669540151_thumb250.jpg",
+  "temasEdicion": "afaf7f86-3ec9-3bce-b58b-48231c57ed89"
 }

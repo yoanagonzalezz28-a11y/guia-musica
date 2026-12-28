@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4WPwANSgcW1616wt7B3e3W",
-    "tituloEnSpotify": "African Flashback",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4WPwANSgcW1616wt7B3e3W"
   },
   "id": "african-flashback",
   "titulo": "African Flashback",
@@ -57,7 +55,7 @@
     "Texier toca en trío con Louis Sclavis en clarinetes y saxos y Aldo Romano en batería. Es el tercer disco del grupo inspirado en sus viajes por África con el fotógrafo Guy Le Querrec, después de *Carnet de routes* y *Suite africaine*. Está entre los discos esenciales de Henri Texier."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "ce473202-526d-3b99-896c-49ed57965aa3",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -95,7 +93,7 @@
       "duracion": 142
     },
     {
-      "titulo": "Surreal Politik",
+      "titulo": "Surreal politik",
       "duracion": 339
     },
     {
@@ -111,11 +109,11 @@
       "duracion": 264
     },
     {
-      "titulo": "55 Wheels",
+      "titulo": "55 wheels",
       "duracion": 277
     },
     {
-      "titulo": "Look the Lobis",
+      "titulo": "Look the lobis",
       "duracion": 273
     },
     {
@@ -123,5 +121,7 @@
       "duracion": 253
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710903.ca.archive.org/0/items/mbid-e781ae25-16c9-412b-b548-4120a5c193e0/mbid-e781ae25-16c9-412b-b548-4120a5c193e0-40804630988_thumb250.jpg",
+  "temasEdicion": "e781ae25-16c9-412b-b548-4120a5c193e0"
 }

@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0Q0bftWuBSwZAHBKZr0lxB",
-    "tituloEnSpotify": "Steamin' With The Miles Davis Quintet",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0Q0bftWuBSwZAHBKZr0lxB"
   },
   "id": "steamin-with-the-miles-davis-quintet",
   "titulo": "Steamin' with the Miles Davis Quintet",
@@ -88,7 +86,7 @@
   ],
   "temas": [
     {
-      "titulo": "Surrey With The Fringe On Top",
+      "titulo": "Surrey With the Fringe on Top",
       "duracion": 544
     },
     {
@@ -105,12 +103,14 @@
     },
     {
       "titulo": "Well You Needn't",
-      "duracion": 380
+      "duracion": 378
     },
     {
-      "titulo": "When I Fall In Love",
+      "titulo": "When I Fall in Love",
       "duracion": 264
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710806.ca.archive.org/0/items/mbid-5de0053c-a7b3-48b5-94c2-377e73aefc0b/mbid-5de0053c-a7b3-48b5-94c2-377e73aefc0b-9998668528_thumb250.jpg",
+  "temasEdicion": "0c266559-4ccd-4713-ba0e-6b8a08d330bc"
 }

@@ -13,9 +13,7 @@
   "lugar": "Fantasy Studios, Berkeley, California",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0W8P7q1BKAMkeAUBdIt1Fd",
-    "tituloEnSpotify": "Fly With The Wind",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0W8P7q1BKAMkeAUBdIt1Fd"
   },
   "id": "fly-with-the-wind",
   "titulo": "Fly with the Wind",
@@ -47,7 +45,7 @@
     {
       "musico": null,
       "nombre": "Paul Renzi",
-      "instrumento": "piccolo, flauta"
+      "instrumento": "flautín, flauta"
     },
     {
       "musico": null,
@@ -159,25 +157,27 @@
   ],
   "temas": [
     {
-      "titulo": "Fly With The Wind",
-      "duracion": 506
+      "titulo": "Fly With the Wind",
+      "duracion": 509
     },
     {
-      "titulo": "Salvadore De Samba",
-      "duracion": 732
+      "titulo": "Salvadore de Samba",
+      "duracion": 734
     },
     {
-      "titulo": "Beyond The Sun",
-      "duracion": 331
+      "titulo": "Beyond the Sun",
+      "duracion": 334
     },
     {
-      "titulo": "You Stepped Out Of A Dream",
-      "duracion": 413
+      "titulo": "You Stepped Out of a Dream",
+      "duracion": 415
     },
     {
       "titulo": "Rolem",
       "duracion": 344
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710804.ca.archive.org/0/items/mbid-379d38b9-536c-4356-8454-c53ed433725d/mbid-379d38b9-536c-4356-8454-c53ed433725d-41440176722_thumb250.jpg",
+  "temasEdicion": "e513f721-92d4-4474-87e4-1ca5fdf27903"
 }

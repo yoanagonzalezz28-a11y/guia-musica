@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1NcTTZqU6GGgyez1avoqwl",
-    "tituloEnSpotify": "Circuits",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1NcTTZqU6GGgyez1avoqwl"
   },
   "id": "circuits",
   "titulo": "Circuits",
@@ -84,7 +82,7 @@
     },
     {
       "titulo": "Hold It",
-      "duracion": 410
+      "duracion": 409
     },
     {
       "titulo": "The Nerve",
@@ -92,7 +90,7 @@
     },
     {
       "titulo": "Koutomé",
-      "duracion": 408
+      "duracion": 407
     },
     {
       "titulo": "Circuits",
@@ -100,20 +98,22 @@
     },
     {
       "titulo": "Green Pastures",
-      "duracion": 505
+      "duracion": 504
     },
     {
       "titulo": "Queens of Brooklyn",
-      "duracion": 215
+      "duracion": 214
     },
     {
       "titulo": "Exclamation",
-      "duracion": 437
+      "duracion": 436
     },
     {
-      "titulo": "Pressed For Time",
+      "titulo": "Press for Time",
       "duracion": 515
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711004.ca.archive.org/0/items/mbid-e48b820d-54a1-4ea0-8199-987b11884c1f/mbid-e48b820d-54a1-4ea0-8199-987b11884c1f-25736873180_thumb250.jpg",
+  "temasEdicion": "23ff6190-5b18-44cd-b226-490aabb244b3"
 }

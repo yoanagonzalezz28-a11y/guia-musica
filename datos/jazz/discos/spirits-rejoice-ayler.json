@@ -13,9 +13,7 @@
   "lugar": "Judson Hall, Nueva York (sin público)",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6zF2s0VPbQJk1vxX6WIe8W",
-    "tituloEnSpotify": "Spirits Rejoice",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6zF2s0VPbQJk1vxX6WIe8W"
   },
   "id": "spirits-rejoice-ayler",
   "titulo": "Spirits Rejoice",
@@ -101,24 +99,26 @@
   "temas": [
     {
       "titulo": "Spirits Rejoice",
-      "duracion": 703
+      "duracion": 691
     },
     {
       "titulo": "Holy Family",
-      "duracion": 133
+      "duracion": 130
     },
     {
       "titulo": "D.C.",
-      "duracion": 482
+      "duracion": 475
     },
     {
       "titulo": "Angels",
-      "duracion": 333
+      "duracion": 324
     },
     {
       "titulo": "Prophet",
-      "duracion": 336
+      "duracion": 325
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710707.ca.archive.org/0/items/mbid-06bb1c0a-5bf1-49ed-8b15-8e35e72f9dc9/mbid-06bb1c0a-5bf1-49ed-8b15-8e35e72f9dc9-16993356584_thumb250.jpg",
+  "temasEdicion": "06bb1c0a-5bf1-49ed-8b15-8e35e72f9dc9"
 }

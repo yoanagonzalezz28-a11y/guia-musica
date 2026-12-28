@@ -13,8 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2FBK03r5TaxQmWMqLuOdF7",
-    "tituloEnSpotify": "Mulatu Of Ethiopia"
+    "url": "https://open.spotify.com/album/2FBK03r5TaxQmWMqLuOdF7"
   },
   "id": "mulatu-of-ethiopia",
   "titulo": "Mulatu of Ethiopia",
@@ -48,37 +47,37 @@
       "musico": null,
       "nombre": "Fèqadu Amdè‐Mesqel",
       "instrumento": "flauta, saxo",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Mogès Habté",
       "instrumento": "saxo",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Temare Haregu",
       "instrumento": "batería",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Giovanni Rico",
       "instrumento": "bajo eléctrico",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Yohannes Tekola",
       "instrumento": "trompeta",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Andrew Wilson",
       "instrumento": "guitarra",
-      "nota": "temas 3"
+      "nota": "tema 3"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -113,61 +112,35 @@
   ],
   "temas": [
     {
-      "titulo": "Mulatu - Stereo Master",
-      "duracion": 304
+      "titulo": "Mulatu",
+      "duracion": 305
     },
     {
-      "titulo": "Mascaram Setaba - Stereo Master",
-      "duracion": 168
+      "titulo": "Mascaram setaba",
+      "duracion": 170
     },
     {
-      "titulo": "Dewel - Stereo Master",
-      "duracion": 253
-    },
-    {
-      "titulo": "Kulunmanqueleshi - Stereo Master",
-      "duracion": 132
-    },
-    {
-      "titulo": "Kasalefkut-hulu - Stereo Master",
-      "duracion": 146
-    },
-    {
-      "titulo": "Munaye - Stereo Version",
-      "duracion": 213
-    },
-    {
-      "titulo": "Chifara - Stereo Master",
-      "duracion": 428
-    },
-    {
-      "titulo": "Mulatu - Mono Master",
-      "duracion": 332
-    },
-    {
-      "titulo": "Mascaram Setaba - Mono Master",
-      "duracion": 186
-    },
-    {
-      "titulo": "Dewel - Mono Master",
+      "titulo": "Dèwèl",
       "duracion": 256
     },
     {
-      "titulo": "Kulunmanqueleshi - Mono Master",
-      "duracion": 132
+      "titulo": "Kulunmanqueleshi",
+      "duracion": 135
     },
     {
-      "titulo": "Kasalefkut-hulu - Mono Master",
+      "titulo": "Kasalefkut‐Hulu",
       "duracion": 149
     },
     {
-      "titulo": "Munaye - Mono Master",
-      "duracion": 325
+      "titulo": "Munaye",
+      "duracion": 216
     },
     {
-      "titulo": "Chifara - Mono Master",
-      "duracion": 452
+      "titulo": "Chifara",
+      "duracion": 423
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710602.ca.archive.org/0/items/mbid-f64dc9c1-661c-4f23-be86-9281c5ff4c57/mbid-f64dc9c1-661c-4f23-be86-9281c5ff4c57-16913817809_thumb250.jpg",
+  "temasEdicion": "f64dc9c1-661c-4f23-be86-9281c5ff4c57"
 }

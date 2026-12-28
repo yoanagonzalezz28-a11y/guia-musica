@@ -13,9 +13,7 @@
   "lugar": "Archway, San Luis, Misuri",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5gErsjcIRixZjtcoxK8dnO",
-    "tituloEnSpotify": "Dogon A.D.",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5gErsjcIRixZjtcoxK8dnO"
   },
   "id": "dogon-a-d",
   "titulo": "Dogon A.D.",
@@ -89,20 +87,18 @@
   "temas": [
     {
       "titulo": "Dogon A.D.",
-      "duracion": 886
+      "duracion": 870
     },
     {
       "titulo": "Rites",
-      "duracion": 494
+      "duracion": 487
     },
     {
       "titulo": "The Painter",
-      "duracion": 893
-    },
-    {
-      "titulo": "The Hard Blues",
-      "duracion": 1205
+      "duracion": 900
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721608.ca.archive.org/0/items/mbid-5c0a8ae7-9b6a-43cc-920c-bc84d9c6cbaa/mbid-5c0a8ae7-9b6a-43cc-920c-bc84d9c6cbaa-39822819135_thumb250.jpg",
+  "temasEdicion": "5c0a8ae7-9b6a-43cc-920c-bc84d9c6cbaa"
 }

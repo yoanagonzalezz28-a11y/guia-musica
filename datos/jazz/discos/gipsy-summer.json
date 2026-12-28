@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6mUAnkJgL919Tc8baKkge3",
-    "tituloEnSpotify": "Gipsy Summer",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6mUAnkJgL919Tc8baKkge3"
   },
   "id": "gipsy-summer",
   "titulo": "Gipsy Summer",
@@ -57,7 +55,7 @@
     "Uno de los primeros discos del Rosenberg Trio, formado por Stochelo con sus primos Nous'che y Nonnie. Guitarra solista veloz y limpia sobre la pompe, el ritmo de mano derecha del jazz gitano. Muestra la escuela holandesa del jazz manouche."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "bf2d5cce-c1ee-3001-91cc-9f450ab292b1",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -65,5 +63,6 @@
   "respaldo": [],
   "fuentes": [
     "wp-stochelo-rosenberg"
-  ]
+  ],
+  "portada": "https://dn721904.ca.archive.org/0/items/mbid-168ee85f-6cb8-44fd-9610-a3c865d3495d/mbid-168ee85f-6cb8-44fd-9610-a3c865d3495d-33701584573_thumb250.jpg"
 }

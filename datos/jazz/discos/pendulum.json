@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/12tNQGQ1bum3xekiknXuFt",
-    "tituloEnSpotify": "Pendulum",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/12tNQGQ1bum3xekiknXuFt"
   },
   "id": "pendulum",
   "titulo": "Pendulum",
@@ -36,7 +34,7 @@
     {
       "musico": "weber",
       "nombre": "Eberhard Weber",
-      "instrumento": "bajo, producer, liner notes"
+      "instrumento": "bajo, producción, notas del disco"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -47,7 +45,7 @@
     "Contrabajo solo, con superposiciones: el instrumento como una orquesta. Weber graba varias capas de su contrabajo eléctrico, una sobre otra, y arma piezas lentas y melódicas. Está entre los discos esenciales de Eberhard Weber."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "e9c0ed7e-d1d6-37c8-9011-4044958433a2",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Pendulum_(Eberhard_Weber_album)"
@@ -59,5 +57,6 @@
       "aporta": "Personal de la página \"Pendulum (Eberhard Weber album)\"."
     }
   ],
-  "solista": true
+  "solista": true,
+  "portada": "https://dn710901.ca.archive.org/0/items/mbid-a938099b-8e26-4ad1-9283-16dbd760dcea/mbid-a938099b-8e26-4ad1-9283-16dbd760dcea-12516372313_thumb250.jpg"
 }

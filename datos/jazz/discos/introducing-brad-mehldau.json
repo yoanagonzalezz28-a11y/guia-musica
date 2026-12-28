@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3Xof3jYaVXRtGnmiREePG1",
-    "tituloEnSpotify": "Introducing Brad Mehldau",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3Xof3jYaVXRtGnmiREePG1"
   },
   "id": "introducing-brad-mehldau",
   "titulo": "Introducing Brad Mehldau",
@@ -123,5 +121,7 @@
       "duracion": 565
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710702.ca.archive.org/0/items/mbid-3961cab0-691f-473c-a08d-14a4ae520e8d/mbid-3961cab0-691f-473c-a08d-14a4ae520e8d-19641191134_thumb250.jpg",
+  "temasEdicion": "56e48438-0753-46b9-9def-b69247a8e4ef"
 }

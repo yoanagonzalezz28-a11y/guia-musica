@@ -13,9 +13,7 @@
   "lugar": "Reeves Sound Studio, Nueva York, y Ter-Mar, Chicago",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0XOpvC5VjPdl39BcvHZMx7",
-    "tituloEnSpotify": "Them Dirty Blues",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0XOpvC5VjPdl39BcvHZMx7"
   },
   "id": "them-dirty-blues",
   "titulo": "Them Dirty Blues",
@@ -95,32 +93,34 @@
   "temas": [
     {
       "titulo": "Work Song",
-      "duracion": 308
-    },
-    {
-      "titulo": "Jeannine",
-      "duracion": 438
-    },
-    {
-      "titulo": "Easy Living",
-      "duracion": 263
-    },
-    {
-      "titulo": "Them Dirty Blues",
-      "duracion": 432
+      "duracion": 304
     },
     {
       "titulo": "Dat Dere",
-      "duracion": 331
+      "duracion": 327
+    },
+    {
+      "titulo": "Easy Living",
+      "duracion": 259
     },
     {
       "titulo": "Del Sasser",
-      "duracion": 283
+      "duracion": 278
+    },
+    {
+      "titulo": "Jeannine",
+      "duracion": 435
     },
     {
       "titulo": "Soon",
-      "duracion": 337
+      "duracion": 332
+    },
+    {
+      "titulo": "Them Dirty Blues",
+      "duracion": 430
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711005.ca.archive.org/0/items/mbid-28add73d-7935-4276-bfc8-9d44849ed3c1/mbid-28add73d-7935-4276-bfc8-9d44849ed3c1-15730379195_thumb250.jpg",
+  "temasEdicion": "28add73d-7935-4276-bfc8-9d44849ed3c1"
 }

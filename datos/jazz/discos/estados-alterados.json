@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4cswSYiJcZhp58i0fkzral",
-    "tituloEnSpotify": "Estados Alterados",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4cswSYiJcZhp58i0fkzral"
   },
   "id": "estados-alterados",
   "titulo": "Estados alterados",
@@ -66,7 +59,7 @@
       "duracion": 343
     },
     {
-      "titulo": "Estados Alterados",
+      "titulo": "Estados alterados",
       "duracion": 274
     },
     {
@@ -74,7 +67,7 @@
       "duracion": 502
     },
     {
-      "titulo": "Estado de Sitio",
+      "titulo": "Estados de sitio",
       "duracion": 331
     },
     {
@@ -98,7 +91,7 @@
       "duracion": 470
     },
     {
-      "titulo": "Lime y Vaqueta",
+      "titulo": "Lime y vaqueta",
       "duracion": 393
     },
     {
@@ -106,5 +99,6 @@
       "duracion": 337
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "75ab1115-e7ed-4705-877a-895d52e736e0"
 }

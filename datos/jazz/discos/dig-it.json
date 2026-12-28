@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4SOdXLpm6j63dPJLCL40cs",
-    "tituloEnSpotify": "Dig It!",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4SOdXLpm6j63dPJLCL40cs"
   },
   "id": "dig-it",
   "titulo": "Dig It!",
@@ -93,20 +91,22 @@
   "temas": [
     {
       "titulo": "Billie's Bounce",
-      "duracion": 563
+      "duracion": 564
     },
     {
-      "titulo": "Crazy Rhythm - Instrumental",
-      "duracion": 205
+      "titulo": "Crazy Rhythm",
+      "duracion": 207
     },
     {
-      "titulo": "CTA - Instrumental",
-      "duracion": 280
+      "titulo": "CTA",
+      "duracion": 282
     },
     {
-      "titulo": "Lazy Mae - Instrumental",
+      "titulo": "Lazy Mae",
       "duracion": 967
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800906.us.archive.org/0/items/mbid-fd1d165c-0e17-4048-9abd-ed396e1a1c87/mbid-fd1d165c-0e17-4048-9abd-ed396e1a1c87-24144437446_thumb250.jpg",
+  "temasEdicion": "fd1d165c-0e17-4048-9abd-ed396e1a1c87"
 }

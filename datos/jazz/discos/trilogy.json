@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/11OAJzPzK0K97F8rUISAjt",
-    "tituloEnSpotify": "Trilogy",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/11OAJzPzK0K97F8rUISAjt"
   },
   "id": "trilogy",
   "titulo": "Trilogy",
@@ -91,8 +89,8 @@
   ],
   "temas": [
     {
-      "titulo": "You’re My Everything",
-      "duracion": 720
+      "titulo": "You’re Everything",
+      "duracion": 719
     },
     {
       "titulo": "Recorda Me",
@@ -104,7 +102,7 @@
     },
     {
       "titulo": "Work",
-      "duracion": 314
+      "duracion": 315
     },
     {
       "titulo": "My Foolish Heart",
@@ -112,7 +110,7 @@
     },
     {
       "titulo": "Fingerprints",
-      "duracion": 622
+      "duracion": 623
     },
     {
       "titulo": "Spain",
@@ -120,7 +118,7 @@
     },
     {
       "titulo": "This Is New",
-      "duracion": 762
+      "duracion": 763
     },
     {
       "titulo": "Alice In Wonderland",
@@ -136,19 +134,19 @@
     },
     {
       "titulo": "Armando’s Rhumba",
-      "duracion": 553
+      "duracion": 554
     },
     {
       "titulo": "Op. 11, No. 9",
       "duracion": 643
     },
     {
-      "titulo": "How Deep Is the Ocean?",
-      "duracion": 828
+      "titulo": "How Deep Is The Ocean",
+      "duracion": 827
     },
     {
       "titulo": "Homage",
-      "duracion": 602
+      "duracion": 603
     },
     {
       "titulo": "Piano Sonata: The Moon",
@@ -156,8 +154,10 @@
     },
     {
       "titulo": "Someday My Prince Will Come",
-      "duracion": 622
+      "duracion": 621
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710008.ca.archive.org/0/items/mbid-6213d250-82a1-4c87-8a81-18e1199f18cf/mbid-6213d250-82a1-4c87-8a81-18e1199f18cf-30355312221_thumb250.jpg",
+  "temasEdicion": "6213d250-82a1-4c87-8a81-18e1199f18cf"
 }

@@ -15,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3YsL9HfhpFId3BvXmjHfnf",
-    "tituloEnSpotify": "Los Guachos Cristal",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3YsL9HfhpFId3BvXmjHfnf"
   },
   "id": "los-guachos-cristal",
   "titulo": "Los Guachos Cristal",
@@ -74,23 +72,23 @@
   ],
   "temas": [
     {
-      "titulo": "Melodia De Arrabal",
+      "titulo": "Melodia de arrabal",
       "duracion": 332
     },
     {
-      "titulo": "Burrito Volver (3Am)",
+      "titulo": "Burrito volver",
       "duracion": 284
     },
     {
-      "titulo": "Nos Miraran Pasar",
+      "titulo": "Nos mirarán pasar",
       "duracion": 248
     },
     {
-      "titulo": "A Orillas Del Rin",
+      "titulo": "A orillas del rin",
       "duracion": 396
     },
     {
-      "titulo": "Burrito Cristal",
+      "titulo": "Burrito cristal",
       "duracion": 371
     },
     {
@@ -98,7 +96,7 @@
       "duracion": 535
     },
     {
-      "titulo": "Quien Te Ve",
+      "titulo": "Quien te ve",
       "duracion": 389
     },
     {
@@ -110,5 +108,7 @@
       "duracion": 366
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia802801.us.archive.org/32/items/mbid-9f9ff4f3-e185-4ea9-9c7a-10fca48784bf/mbid-9f9ff4f3-e185-4ea9-9c7a-10fca48784bf-25631977693_thumb250.jpg",
+  "temasEdicion": "9f9ff4f3-e185-4ea9-9c7a-10fca48784bf"
 }

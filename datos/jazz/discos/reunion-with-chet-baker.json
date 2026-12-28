@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/25FnmQMWGTGiwTGK8IKFGs",
-    "tituloEnSpotify": "Reunion With Chet Baker",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/25FnmQMWGTGiwTGK8IKFGs"
   },
   "id": "reunion-with-chet-baker",
   "titulo": "Reunion with Chet Baker",
@@ -90,7 +88,7 @@
       "duracion": 286
     },
     {
-      "titulo": "My Heart Belongs To Daddy",
+      "titulo": "My Heart Belongs to Daddy",
       "duracion": 255
     },
     {
@@ -98,15 +96,15 @@
       "duracion": 269
     },
     {
-      "titulo": "The Surrey With The Fringe On Top",
+      "titulo": "The Surrey With the Fringe on Top",
       "duracion": 284
     },
     {
-      "titulo": "Trav'lin Light",
+      "titulo": "Trav'Lin' Light",
       "duracion": 224
     },
     {
-      "titulo": "Trav'lin Light - Alternate Take",
+      "titulo": "Trav'Lin' Light (alternate take)",
       "duracion": 275
     },
     {
@@ -114,7 +112,7 @@
       "duracion": 314
     },
     {
-      "titulo": "People Will Say We're In Love",
+      "titulo": "People Will Say We're in Love",
       "duracion": 223
     },
     {
@@ -122,11 +120,11 @@
       "duracion": 203
     },
     {
-      "titulo": "Gee Baby, Ain't I Good To You",
+      "titulo": "Gee Baby, Ain't I Good to You",
       "duracion": 217
     },
     {
-      "titulo": "Gee Baby, Ain't I Good To You - Alternate Take",
+      "titulo": "Gee Baby, Ain't I Good to You (alternate take)",
       "duracion": 214
     },
     {
@@ -134,9 +132,11 @@
       "duracion": 361
     },
     {
-      "titulo": "All The Things You Are",
+      "titulo": "All the Things You Are",
       "duracion": 406
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600501.us.archive.org/2/items/mbid-1da66aea-4bac-4a4c-bca5-5d31db8a589a/mbid-1da66aea-4bac-4a4c-bca5-5d31db8a589a-22722530424_thumb250.jpg",
+  "temasEdicion": "8702bd60-050c-4276-a8e9-b615d322547a"
 }

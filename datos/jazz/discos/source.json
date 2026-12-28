@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5iooBeTrG8wPKMgo7OAOX6",
-    "tituloEnSpotify": "SOURCE",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5iooBeTrG8wPKMgo7OAOX6"
   },
   "id": "source",
   "titulo": "Source",
@@ -39,25 +37,25 @@
       "musico": null,
       "nombre": "Joe Armon‐Jones",
       "instrumento": "piano, teclados",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Daniel Casimir",
       "instrumento": "contrabajo",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": "nubya",
       "nombre": "Nubya Garcia",
       "instrumento": "saxo tenor",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Sam Jones",
       "instrumento": "batería",
-      "nota": "temas 1"
+      "nota": "tema 1"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -90,15 +88,15 @@
       "duracion": 405
     },
     {
-      "titulo": "Source [Feat. Ms MAURICE, Cassie Kinoshi, & Richie Seivwright]",
+      "titulo": "Source",
       "duracion": 728
     },
     {
-      "titulo": "Together Is A Beautiful Place To Be",
+      "titulo": "Together Is a Beautiful Place to Be",
       "duracion": 456
     },
     {
-      "titulo": "Stand With Each Other [Feat. Ms MAURICE, Cassie Kinoshi, & Richie Seivwright]",
+      "titulo": "Stand With Each Other",
       "duracion": 219
     },
     {
@@ -106,17 +104,19 @@
       "duracion": 465
     },
     {
-      "titulo": "La Cumbia Me Está Llamando [Feat. La Perla]",
+      "titulo": "La cumbia me está llamando",
       "duracion": 255
     },
     {
-      "titulo": "Before Us: In Demerara & Caura [Feat. Ms MAURICE]",
+      "titulo": "Before Us: In Demerara & Caura",
       "duracion": 481
     },
     {
-      "titulo": "Boundless Beings [Feat. Akenya]",
+      "titulo": "Boundless Beings",
       "duracion": 167
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710202.ca.archive.org/0/items/mbid-6d015137-8b65-40c4-9229-89c3bfaa12fb/mbid-6d015137-8b65-40c4-9229-89c3bfaa12fb-27059066252_thumb250.jpg",
+  "temasEdicion": "22acfba8-665f-4605-b4a6-d5fcee194b6f"
 }

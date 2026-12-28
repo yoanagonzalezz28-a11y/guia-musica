@@ -13,9 +13,7 @@
   "lugar": "RCA Victor, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3AGtMJ4ScmH500cQwIvIlB",
-    "tituloEnSpotify": "Sun Ship",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3AGtMJ4ScmH500cQwIvIlB"
   },
   "id": "sun-ship",
   "titulo": "Sun Ship",
@@ -83,24 +81,26 @@
   "temas": [
     {
       "titulo": "Sun Ship",
-      "duracion": 376
+      "duracion": 374
     },
     {
       "titulo": "Dearly Beloved",
-      "duracion": 390
+      "duracion": 388
     },
     {
       "titulo": "Amen",
-      "duracion": 500
+      "duracion": 496
     },
     {
       "titulo": "Attaining",
-      "duracion": 685
+      "duracion": 687
     },
     {
       "titulo": "Ascent",
-      "duracion": 604
+      "duracion": 605
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721906.ca.archive.org/0/items/mbid-1b05393d-e6cf-4c91-a95d-9047d7470a93/mbid-1b05393d-e6cf-4c91-a95d-9047d7470a93-24238444042_thumb250.jpg",
+  "temasEdicion": "7e74c286-e12e-451d-95da-e80e16a293ea"
 }

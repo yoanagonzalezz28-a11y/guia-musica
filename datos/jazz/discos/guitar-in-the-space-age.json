@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1ueFFIHSmbmmi6gkNbo8BJ",
-    "tituloEnSpotify": "Guitar in the Space Age",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1ueFFIHSmbmmi6gkNbo8BJ"
   },
   "id": "guitar-in-the-space-age",
   "titulo": "Guitar in the Space Age!",
@@ -86,7 +84,7 @@
       "duracion": 161
     },
     {
-      "titulo": "Messin' with the Kid",
+      "titulo": "Messin’ With the Kid",
       "duracion": 179
     },
     {
@@ -118,11 +116,11 @@
       "duracion": 362
     },
     {
-      "titulo": "Reflections from the Moon",
+      "titulo": "Reflections From the Moon",
       "duracion": 202
     },
     {
-      "titulo": "Bryant's Boogie",
+      "titulo": "Bryant’s Boogie",
       "duracion": 189
     },
     {
@@ -134,5 +132,7 @@
       "duracion": 195
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601500.us.archive.org/34/items/mbid-80e2cf94-2320-4a81-9e34-e56e0899a8e9/mbid-80e2cf94-2320-4a81-9e34-e56e0899a8e9-40428493322_thumb250.jpg",
+  "temasEdicion": "80e2cf94-2320-4a81-9e34-e56e0899a8e9"
 }

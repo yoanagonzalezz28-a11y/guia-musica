@@ -13,9 +13,7 @@
   "lugar": "Pacific, San Mateo, y Different Fur, San Francisco",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1uPpf0LfR227I6vruxYkxZ",
-    "tituloEnSpotify": "Crossings",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1uPpf0LfR227I6vruxYkxZ"
   },
   "id": "crossings",
   "titulo": "Crossings",
@@ -128,16 +126,18 @@
   "temas": [
     {
       "titulo": "Sleeping Giant",
-      "duracion": 1478
+      "duracion": 1490
     },
     {
       "titulo": "Quasar",
-      "duracion": 443
+      "duracion": 447
     },
     {
       "titulo": "Water Torture",
-      "duracion": 836
+      "duracion": 844
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801004.us.archive.org/10/items/mbid-63a4e562-b9fc-40c0-9a35-5e14904906de/mbid-63a4e562-b9fc-40c0-9a35-5e14904906de-37545558486_thumb250.jpg",
+  "temasEdicion": "63a4e562-b9fc-40c0-9a35-5e14904906de"
 }

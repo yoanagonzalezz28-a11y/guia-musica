@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "estados-unidos"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0kWxhEJGTl1ch0FGvBamCa",
-    "tituloEnSpotify": "Traces",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0kWxhEJGTl1ch0FGvBamCa"
   },
   "id": "traces-camila-meza",
   "titulo": "Traces",
@@ -69,7 +62,7 @@
     "Guitarra y voz al frente, con temas propios y canciones latinoamericanas como \"Luchín\", de Víctor Jara. El piano de Shai Maestro y la batería de Kendrick Scott le dan un aire de jazz neoyorquino a canciones que se cantan en castellano y en inglés. \"Para volar\" ganó un Independent Music Award a la mejor canción latina."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "3ea0c26f-0f3f-4a41-bb2f-c1558c057fde",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -80,7 +73,7 @@
   ],
   "temas": [
     {
-      "titulo": "Para Volar",
+      "titulo": "Para volar",
       "duracion": 312
     },
     {
@@ -96,11 +89,11 @@
       "duracion": 392
     },
     {
-      "titulo": "Mar Elastico",
+      "titulo": "Mar elástico",
       "duracion": 374
     },
     {
-      "titulo": "Luchin",
+      "titulo": "Luchín",
       "duracion": 231
     },
     {
@@ -120,5 +113,7 @@
       "duracion": 247
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710001.ca.archive.org/0/items/mbid-703ce083-f361-42b2-8737-647d0e301e4f/mbid-703ce083-f361-42b2-8737-647d0e301e4f-33301549705_thumb250.jpg",
+  "temasEdicion": "703ce083-f361-42b2-8737-647d0e301e4f"
 }

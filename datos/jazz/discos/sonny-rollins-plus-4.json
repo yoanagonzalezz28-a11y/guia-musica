@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0PCStKQZrC4h0X2MbIz1qg",
-    "tituloEnSpotify": "Plus 4 (Remastered 2025)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0PCStKQZrC4h0X2MbIz1qg"
   },
   "id": "sonny-rollins-plus-4",
   "titulo": "Sonny Rollins Plus 4",
@@ -92,21 +90,23 @@
       "duracion": 518
     },
     {
-      "titulo": "Kiss And Run",
-      "duracion": 431
+      "titulo": "Kiss and Run",
+      "duracion": 430
     },
     {
-      "titulo": "I Feel A Song Coming On",
+      "titulo": "I Feel a Song Comin' On",
       "duracion": 315
     },
     {
-      "titulo": "Count Your Blessings",
-      "duracion": 153
+      "titulo": "Count Your Blessings (Instead of Sheep)",
+      "duracion": 151
     },
     {
       "titulo": "Pent-Up House",
       "duracion": 533
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710700.ca.archive.org/0/items/mbid-69866621-97f0-4c4e-8504-51ee4dad78c7/mbid-69866621-97f0-4c4e-8504-51ee4dad78c7-3486415309_thumb250.jpg",
+  "temasEdicion": "10c1b22f-8c82-35e4-a512-3b512444ad86"
 }

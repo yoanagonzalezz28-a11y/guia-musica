@@ -13,9 +13,7 @@
   "lugar": "Carnegie Hall, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0oNoEAy0RMBOqwRYtkhKRb",
-    "tituloEnSpotify": "Dark Magus: Live At Carnegie Hall",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0oNoEAy0RMBOqwRYtkhKRb"
   },
   "id": "dark-magus",
   "titulo": "Dark Magus",
@@ -109,37 +107,23 @@
   ],
   "temas": [
     {
-      "titulo": "Moja (Part 1)",
-      "duracion": 748
+      "titulo": "Moja",
+      "duracion": 1524
     },
     {
-      "titulo": "Moja (Part 2)",
-      "duracion": 760
+      "titulo": "Wili",
+      "duracion": 1508
     },
     {
-      "titulo": "Wili (Part 1)",
-      "duracion": 860
+      "titulo": "Tatu",
+      "duracion": 1520
     },
     {
-      "titulo": "Wili (Part 2)",
-      "duracion": 644
-    },
-    {
-      "titulo": "Tatu (Part 1)",
-      "duracion": 1127
-    },
-    {
-      "titulo": "Tatu (Part 2)",
-      "duracion": 389
-    },
-    {
-      "titulo": "Nne (Part 1)",
-      "duracion": 919
-    },
-    {
-      "titulo": "Nne (Part 2)",
-      "duracion": 611
+      "titulo": "Nne",
+      "duracion": 1532
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720708.ca.archive.org/0/items/mbid-0df3d027-8093-47bb-862a-3b3775da4775/mbid-0df3d027-8093-47bb-862a-3b3775da4775-41756354772_thumb250.jpg",
+  "temasEdicion": "062adbe5-45a3-403e-b105-c1e90e2ea17e"
 }

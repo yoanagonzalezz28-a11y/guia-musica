@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4xc3MwwLL5wFOtZLERUsZH",
-    "tituloEnSpotify": "Ask for Chaos",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4xc3MwwLL5wFOtZLERUsZH"
   },
   "id": "ask-for-chaos",
   "titulo": "Ask for Chaos",
@@ -91,7 +89,7 @@
       "duracion": 23
     },
     {
-      "titulo": "VBlues",
+      "titulo": "Vblues",
       "duracion": 408
     },
     {
@@ -111,11 +109,11 @@
       "duracion": 349
     },
     {
-      "titulo": "Home To You",
+      "titulo": "Home to You",
       "duracion": 523
     },
     {
-      "titulo": "Little Song For You",
+      "titulo": "Little Song for You",
       "duracion": 221
     },
     {
@@ -127,5 +125,7 @@
       "duracion": 326
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721808.ca.archive.org/0/items/mbid-a28b600f-b45a-40c9-9900-e0925fce53d2/mbid-a28b600f-b45a-40c9-9900-e0925fce53d2-32166248547_thumb250.jpg",
+  "temasEdicion": "110e155a-a530-4230-b489-a210ff577635"
 }

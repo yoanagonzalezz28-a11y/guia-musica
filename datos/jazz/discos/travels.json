@@ -13,9 +13,7 @@
   "lugar": "Filadelfia, Dallas, Sacramento, Hartford y Nacogdoches (Estados Unidos)",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2rxe6u2Pm52WtUbbgcof2c",
-    "tituloEnSpotify": "Travels",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2rxe6u2Pm52WtUbbgcof2c"
   },
   "id": "travels",
   "titulo": "Travels",
@@ -42,7 +40,7 @@
     {
       "musico": null,
       "nombre": "Lyle Mays",
-      "instrumento": "piano, sintetizadores, órgano, autoharp"
+      "instrumento": "piano, sintetizadores, órgano, autoarpa"
     },
     {
       "musico": null,
@@ -91,7 +89,7 @@
       "duracion": 558
     },
     {
-      "titulo": "The Fields, The Sky",
+      "titulo": "The Fields, the Sky",
       "duracion": 467
     },
     {
@@ -103,8 +101,8 @@
       "duracion": 483
     },
     {
-      "titulo": "Straight On Red",
-      "duracion": 446
+      "titulo": "Straight on Red",
+      "duracion": 447
     },
     {
       "titulo": "Farmer's Trust",
@@ -112,18 +110,18 @@
     },
     {
       "titulo": "Extradition",
-      "duracion": 343
+      "duracion": 346
     },
     {
       "titulo": "Goin' Ahead / As Falls Wichita, So Falls Wichita Falls",
-      "duracion": 980
+      "duracion": 982
     },
     {
       "titulo": "Travels",
       "duracion": 303
     },
     {
-      "titulo": "Song For Bilbao",
+      "titulo": "Song for Bilbao",
       "duracion": 506
     },
     {
@@ -131,5 +129,7 @@
       "duracion": 816
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710707.ca.archive.org/0/items/mbid-baf7b80e-ed08-4440-91e6-005eb73a5bff/mbid-baf7b80e-ed08-4440-91e6-005eb73a5bff-31622901017_thumb250.jpg",
+  "temasEdicion": "7c2b1fd2-d590-4052-b351-b73ad9b0aa52"
 }

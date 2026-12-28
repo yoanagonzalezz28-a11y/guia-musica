@@ -13,9 +13,7 @@
   "lugar": "WOR Studios y Audio-Video Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5ZhKPGumfjqX8mz0lql2QZ",
-    "tituloEnSpotify": "Memorial Album (Remastered / Rudy Van Gelder Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5ZhKPGumfjqX8mz0lql2QZ"
   },
   "id": "memorial-album",
   "titulo": "Memorial Album",
@@ -114,77 +112,47 @@
   ],
   "temas": [
     {
-      "titulo": "Bellarosa",
-      "duracion": 255
-    },
-    {
-      "titulo": "Carvin' The Rock",
-      "duracion": 236
-    },
-    {
-      "titulo": "Cookin'",
-      "duracion": 194
-    },
-    {
-      "titulo": "Brownie Speaks",
-      "duracion": 227
-    },
-    {
-      "titulo": "De-Dah",
-      "duracion": 291
-    },
-    {
-      "titulo": "You Go To My Head",
-      "duracion": 260
-    },
-    {
-      "titulo": "Carvin' The Rock - Alternate Take",
-      "duracion": 232
-    },
-    {
-      "titulo": "Cookin' - Alternate Take",
-      "duracion": 189
-    },
-    {
-      "titulo": "Carvin' The Rock - Alternate Take #2",
-      "duracion": 246
-    },
-    {
-      "titulo": "Wail Bait",
-      "duracion": 243
-    },
-    {
-      "titulo": "Hymn Of The Orient",
+      "titulo": "Hymn of the Orient",
       "duracion": 247
     },
     {
-      "titulo": "Brownie Eyes",
-      "duracion": 236
-    },
-    {
-      "titulo": "Cherokee",
-      "duracion": 207
-    },
-    {
       "titulo": "Easy Living",
-      "duracion": 224
+      "duracion": 225
     },
     {
       "titulo": "Minor Mood",
       "duracion": 275
     },
     {
-      "titulo": "Wail Bait - Alternate Take",
-      "duracion": 247
+      "titulo": "Cherokee",
+      "duracion": 207
     },
     {
-      "titulo": "Cherokee - Alternate Take",
-      "duracion": 222
-    },
-    {
-      "titulo": "Hymn Of The Orient - Alternate Take",
+      "titulo": "Wail Bait",
       "duracion": 242
+    },
+    {
+      "titulo": "Brownie Speaks",
+      "duracion": 229
+    },
+    {
+      "titulo": "De-Dah",
+      "duracion": 293
+    },
+    {
+      "titulo": "Cookin'",
+      "duracion": 197
+    },
+    {
+      "titulo": "You Go to My Head",
+      "duracion": 263
+    },
+    {
+      "titulo": "Carvin' the Rock",
+      "duracion": 239
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710702.ca.archive.org/0/items/mbid-42092682-27d4-4c9d-b3aa-ea7a732b347e/mbid-42092682-27d4-4c9d-b3aa-ea7a732b347e-9330670129_thumb250.jpg",
+  "temasEdicion": "42092682-27d4-4c9d-b3aa-ea7a732b347e"
 }

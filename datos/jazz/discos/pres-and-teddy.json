@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5B2KEv7ZCjj08yHgCfYrbg",
-    "tituloEnSpotify": "Pres & Teddy",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5B2KEv7ZCjj08yHgCfYrbg"
   },
   "id": "pres-and-teddy",
   "titulo": "Pres and Teddy",
@@ -39,25 +37,25 @@
       "musico": "jo-jones",
       "nombre": "Jo Jones",
       "instrumento": "batería",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Gene Ramey",
       "instrumento": "contrabajo",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Teddy Wilson",
       "instrumento": "piano",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": "young",
       "nombre": "Lester Young",
       "instrumento": "saxo tenor",
-      "nota": "temas 1"
+      "nota": "tema 1"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -79,5 +77,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición fa2bba2c-f4d3-4a19-ad45-b46154a2a34a (1957)."
     }
-  ]
+  ],
+  "portada": "https://dn711207.ca.archive.org/0/items/mbid-fa2bba2c-f4d3-4a19-ad45-b46154a2a34a/mbid-fa2bba2c-f4d3-4a19-ad45-b46154a2a34a-14321571447_thumb250.jpg"
 }

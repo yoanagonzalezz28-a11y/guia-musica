@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4qj4LfQdDQUgohrOtYHgVD",
-    "tituloEnSpotify": "Goodbye",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4qj4LfQdDQUgohrOtYHgVD"
   },
   "id": "goodbye",
   "titulo": "Goodbye",
@@ -59,7 +57,7 @@
     "Trío con Paul Motian: melodías de Tim Buckley y Ornette Coleman. Stenson toca el piano en trío con Anders Jormin y Motian, en temas lentos y abiertos. Es uno de los discos que el banco elige para conocer a Bobo Stenson."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "a3724938-02f5-3d1c-ad36-99c2cfe9a98e",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Goodbye_(Bobo_Stenson_album)"
@@ -73,61 +71,63 @@
   ],
   "temas": [
     {
-      "titulo": "Send In The Clowns",
-      "duracion": 255
+      "titulo": "Send In the Clowns",
+      "duracion": 257
     },
     {
       "titulo": "Rowan",
-      "duracion": 362
+      "duracion": 365
     },
     {
       "titulo": "Alfonsina",
-      "duracion": 308
+      "duracion": 311
     },
     {
-      "titulo": "There Comes A Time",
-      "duracion": 398
+      "titulo": "There Comes a Time",
+      "duracion": 403
     },
     {
       "titulo": "Song About Earth",
-      "duracion": 432
+      "duracion": 435
     },
     {
       "titulo": "Seli",
-      "duracion": 525
+      "duracion": 529
     },
     {
       "titulo": "Goodbye",
-      "duracion": 396
+      "duracion": 400
     },
     {
-      "titulo": "Music For A While",
-      "duracion": 314
+      "titulo": "Music for a While",
+      "duracion": 320
     },
     {
-      "titulo": "Allegretto Rubato",
-      "duracion": 323
+      "titulo": "Allegretto rubato",
+      "duracion": 327
     },
     {
-      "titulo": "Jack Of Clubs",
-      "duracion": 176
+      "titulo": "Jack of Clubs",
+      "duracion": 177
     },
     {
       "titulo": "Sudan",
-      "duracion": 155
+      "duracion": 157
     },
     {
       "titulo": "Queer Street",
-      "duracion": 127
+      "duracion": 129
     },
     {
       "titulo": "Triple Play",
-      "duracion": 116
+      "duracion": 122
     },
     {
       "titulo": "Race Face",
       "duracion": 280
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720700.ca.archive.org/0/items/mbid-60de43de-9a25-4f3b-aa4a-3a891da4aa63/mbid-60de43de-9a25-4f3b-aa4a-3a891da4aa63-22522294440_thumb250.jpg",
+  "temasEdicion": "60de43de-9a25-4f3b-aa4a-3a891da4aa63"
 }

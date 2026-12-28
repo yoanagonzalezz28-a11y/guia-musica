@@ -13,9 +13,7 @@
   "lugar": "Bell Sound, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/66O3gYID2IutnCx8mzjeTO",
-    "tituloEnSpotify": "The Black Ark",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/66O3gYID2IutnCx8mzjeTO"
   },
   "id": "the-black-ark",
   "titulo": "The Black Ark",
@@ -98,7 +96,7 @@
   "temas": [
     {
       "titulo": "Domiabra",
-      "duracion": 633
+      "duracion": 631
     },
     {
       "titulo": "Ole Negro",
@@ -106,12 +104,14 @@
     },
     {
       "titulo": "Mount Fuji",
-      "duracion": 932
+      "duracion": 931
     },
     {
       "titulo": "Queen Anne",
-      "duracion": 344
+      "duracion": 343
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721803.ca.archive.org/0/items/mbid-37aff915-91c2-4017-aba4-53b6bced9fcb/mbid-37aff915-91c2-4017-aba4-53b6bced9fcb-39687305500_thumb250.jpg",
+  "temasEdicion": "13e628ff-6402-377d-ba42-0d4fc98ec8ae"
 }

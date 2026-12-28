@@ -14,9 +14,7 @@
   "lugar": "D&D, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/64J8girYqmK86ebqBayrjQ",
-    "tituloEnSpotify": "Jazzmatazz Volume 1",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/64J8girYqmK86ebqBayrjQ"
   },
   "id": "jazzmatazz-vol-1",
   "titulo": "Jazzmatazz, Vol. 1",
@@ -169,7 +167,7 @@
     "En vez de samplear a sus ídolos, Guru los llamó por teléfono. Donald Byrd, Roy Ayers, Lonnie Liston Smith, Branford Marsalis y Courtney Pine tocan sobre bases de hip hop, mientras él rima con esa voz grave y pareja. \"Loungin'\" y \"Trust Me\" son el sonido de una época. Un encuentro de generaciones con mucho estilo."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "cb4db891-330d-394d-af54-3edc37e8416e",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Guru's_Jazzmatazz,_Vol._1"
@@ -184,14 +182,14 @@
   "temas": [
     {
       "titulo": "Introduction",
-      "duracion": 80
+      "duracion": 81
     },
     {
-      "titulo": "Loungin'",
+      "titulo": "Loungin’",
       "duracion": 280
     },
     {
-      "titulo": "When You're Near",
+      "titulo": "When You’re Near",
       "duracion": 243
     },
     {
@@ -199,11 +197,11 @@
       "duracion": 238
     },
     {
-      "titulo": "No Time To Play",
-      "duracion": 294
+      "titulo": "No Time to Play",
+      "duracion": 295
     },
     {
-      "titulo": "Down The Backstreets",
+      "titulo": "Down the Backstreets",
       "duracion": 288
     },
     {
@@ -211,7 +209,7 @@
       "duracion": 54
     },
     {
-      "titulo": "Take A Look (At Yourself)",
+      "titulo": "Take a Look (at Yourself)",
       "duracion": 239
     },
     {
@@ -220,16 +218,18 @@
     },
     {
       "titulo": "Slicker Than Most",
-      "duracion": 157
+      "duracion": 158
     },
     {
-      "titulo": "Le Bien, Le Mal",
+      "titulo": "Le bien, le mal",
       "duracion": 202
     },
     {
-      "titulo": "Sights In The City",
-      "duracion": 311
+      "titulo": "Sights in the City",
+      "duracion": 310
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710803.ca.archive.org/0/items/mbid-b249a0bc-6ca9-476c-94c1-67c272ad7a58/mbid-b249a0bc-6ca9-476c-94c1-67c272ad7a58-39617583622_thumb250.jpg",
+  "temasEdicion": "06ed6334-3705-45b6-b337-d8204ca042a9"
 }

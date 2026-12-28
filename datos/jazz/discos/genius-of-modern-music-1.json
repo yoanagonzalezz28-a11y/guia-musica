@@ -94,8 +94,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3dw9k0UHKn25TfksiJuNGE",
-    "tituloEnSpotify": "Genius Of Modern Music, Vol. 1"
+    "url": "https://open.spotify.com/album/3dw9k0UHKn25TfksiJuNGE"
   },
   "ids": {
     "musicbrainz": "4ef4f9b3-f1e1-35fa-a117-ca9004b2a80c",
@@ -128,60 +127,46 @@
   ],
   "temas": [
     {
-      "titulo": "'Round Midnight",
-      "duracion": 190
+      "titulo": "’Round About Midnight",
+      "duracion": 194
     },
     {
       "titulo": "Off Minor",
-      "duracion": 180
+      "duracion": 182
     },
     {
-      "titulo": "Ruby My Dear",
-      "duracion": 187
+      "titulo": "Ruby, My Dear",
+      "duracion": 189
     },
     {
       "titulo": "I Mean You",
-      "duracion": 165
-    },
-    {
-      "titulo": "April In Paris",
-      "duracion": 201
-    },
-    {
-      "titulo": "In Walked Bud",
-      "duracion": 174
+      "duracion": 168
     },
     {
       "titulo": "Thelonious",
-      "duracion": 179
+      "duracion": 182
     },
     {
       "titulo": "Epistrophy",
-      "duracion": 187
+      "duracion": 189
     },
     {
-      "titulo": "Misterioso",
-      "duracion": 201
+      "titulo": "Well, You Needn’t",
+      "duracion": 181
     },
     {
-      "titulo": "Well You Needn't",
-      "duracion": 177
-    },
-    {
-      "titulo": "Introspection",
-      "duracion": 191
-    },
-    {
-      "titulo": "Humph",
-      "duracion": 171
+      "titulo": "Mysterioso",
+      "duracion": 203
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "recopilacion": {
     "desde": 1947,
     "hasta": 1948
   },
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn710604.ca.archive.org/0/items/mbid-1dd96446-9f54-428a-9939-e9c33208e754/mbid-1dd96446-9f54-428a-9939-e9c33208e754-6434862313_thumb250.jpg",
+  "temasEdicion": "1dd96446-9f54-428a-9939-e9c33208e754"
 }

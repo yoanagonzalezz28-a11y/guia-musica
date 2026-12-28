@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5urtYSzSMFjqHM9n4KQxiq",
-    "tituloEnSpotify": "Unstatic",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5urtYSzSMFjqHM9n4KQxiq"
   },
   "id": "unstatic",
   "titulo": "Unstatic",
@@ -57,7 +55,7 @@
       "musico": null,
       "nombre": "Joel Hierrezuelo Balart",
       "instrumento": "percusión",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
@@ -69,13 +67,13 @@
       "musico": null,
       "nombre": "Abraham Rodriguez Mansfarroll",
       "instrumento": "percusión",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Inor Esteban Solotongo Zapata",
       "instrumento": "percusión",
-      "nota": "temas 1"
+      "nota": "tema 1"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -101,7 +99,7 @@
   "temas": [
     {
       "titulo": "Introducción",
-      "duracion": 141
+      "duracion": 140
     },
     {
       "titulo": "Unstatic",
@@ -109,19 +107,19 @@
     },
     {
       "titulo": "Flame & Co",
-      "duracion": 356
+      "duracion": 355
     },
     {
       "titulo": "City",
-      "duracion": 237
+      "duracion": 236
     },
     {
       "titulo": "Blossom",
-      "duracion": 349
+      "duracion": 348
     },
     {
       "titulo": "Daze Days",
-      "duracion": 274
+      "duracion": 273
     },
     {
       "titulo": "Rolling",
@@ -137,12 +135,14 @@
     },
     {
       "titulo": "Out of Sight",
-      "duracion": 255
+      "duracion": 254
     },
     {
       "titulo": "Presentation",
       "duracion": 199
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710104.ca.archive.org/0/items/mbid-75f1cf31-6111-4ea8-a4b2-babce0553998/mbid-75f1cf31-6111-4ea8-a4b2-babce0553998-14331584879_thumb250.jpg",
+  "temasEdicion": "58bb1d63-76a3-487e-8ae2-2997dcf44c07"
 }

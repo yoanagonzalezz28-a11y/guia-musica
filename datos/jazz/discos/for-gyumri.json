@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6AX7VNiI3gbrxHi4hLrEsv",
-    "tituloEnSpotify": "For Gyumri",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6AX7VNiI3gbrxHi4hLrEsv"
   },
   "id": "for-gyumri",
   "titulo": "For Gyumri",
@@ -49,7 +47,7 @@
     "Piano solo en piezas cortas y melancólicas, inspiradas en canciones armenias. Gyumri es la ciudad armenia donde nació Hamasyan, muy golpeada por el terremoto de 1988. Es uno de los discos que el banco elige para conocer a Tigran Hamasyan."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5f137b71-5caf-46ff-a5a8-afb3257c504a",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -67,7 +65,7 @@
       "duracion": 262
     },
     {
-      "titulo": "Rays of Light",
+      "titulo": "Rays Of Light",
       "duracion": 227
     },
     {
@@ -75,7 +73,7 @@
       "duracion": 394
     },
     {
-      "titulo": "Self - Portrait",
+      "titulo": "Self-Portrait 1",
       "duracion": 168
     },
     {
@@ -83,6 +81,8 @@
       "duracion": 723
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn721900.ca.archive.org/0/items/mbid-e5f81a9b-74ab-4c65-bb63-9c86c7841b6d/mbid-e5f81a9b-74ab-4c65-bb63-9c86c7841b6d-32219108235_thumb250.jpg",
+  "temasEdicion": "6bbd9409-43b6-4526-b778-7ee5b9c24d54"
 }

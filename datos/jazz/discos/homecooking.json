@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5yzzvJinNh6q3305O3RuTQ",
-    "tituloEnSpotify": "HomeCooking",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5yzzvJinNh6q3305O3RuTQ"
   },
   "id": "homecooking",
   "titulo": "HomeCooking",
@@ -119,22 +117,22 @@
   "temas": [
     {
       "titulo": "Every Season",
-      "duracion": 247
+      "duracion": 248
     },
     {
       "titulo": "Home Cooking",
-      "duracion": 284
+      "duracion": 285
     },
     {
-      "titulo": "Woman To Man",
+      "titulo": "Woman to Man",
       "duracion": 288
     },
     {
       "titulo": "Calling",
-      "duracion": 269
+      "duracion": 270
     },
     {
-      "titulo": "Don't Fight",
+      "titulo": "Don’t Fight",
       "duracion": 547
     },
     {
@@ -143,11 +141,11 @@
     },
     {
       "titulo": "Jakelewah",
-      "duracion": 297
+      "duracion": 298
     },
     {
-      "titulo": "What's Your Fashion",
-      "duracion": 309
+      "titulo": "What’s Your Fashion",
+      "duracion": 310
     },
     {
       "titulo": "Crazy Afrobeat",
@@ -155,8 +153,10 @@
     },
     {
       "titulo": "Eparapo",
-      "duracion": 432
+      "duracion": 433
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710908.ca.archive.org/0/items/mbid-942f09f0-0158-4aa7-8e1a-7512cdc4e2d4/mbid-942f09f0-0158-4aa7-8e1a-7512cdc4e2d4-46862206791_thumb250.jpg",
+  "temasEdicion": "942f09f0-0158-4aa7-8e1a-7512cdc4e2d4"
 }

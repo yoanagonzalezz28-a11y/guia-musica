@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6WZaKFh7rb0o1mxLfjJ6jP",
-    "tituloEnSpotify": "Song For Everyone",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6WZaKFh7rb0o1mxLfjJ6jP"
   },
   "id": "song-for-everyone",
   "titulo": "Song for Everyone",
@@ -38,12 +36,12 @@
     {
       "musico": "shankar",
       "nombre": "L. Shankar",
-      "instrumento": "violín, 10-string double violín, batería machine"
+      "instrumento": "violín, violín doble de 10 cuerdas, caja de ritmos"
     },
     {
       "musico": "garbarek",
       "nombre": "Jan Garbarek",
-      "instrumento": "soprano and saxo tenor"
+      "instrumento": "saxos soprano y tenor"
     },
     {
       "musico": "zakir",
@@ -64,7 +62,7 @@
     "Violín con el saxo de Garbarek y la percusión de Zakir Hussain y Trilok Gurtu, en temas largos. Shankar toca su violín de doble mástil, diseñado para tener más registro. Es uno de los discos que el banco elige para conocer a L. Shankar."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "33f14c55-b9c7-3d3f-a427-c6ba08bdb053",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Song_for_Everyone"
@@ -75,5 +73,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Song for Everyone\"."
     }
-  ]
+  ],
+  "portada": "https://dn721604.ca.archive.org/0/items/mbid-1348a94d-a900-4973-a42d-fbaa06c151c3/mbid-1348a94d-a900-4973-a42d-fbaa06c151c3-27665666560_thumb250.jpg"
 }

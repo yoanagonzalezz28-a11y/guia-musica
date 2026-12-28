@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7zjXm5zkxvBMU3JhE7D3ZM",
-    "tituloEnSpotify": "Cannonball Adderley Sextet In New York",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7zjXm5zkxvBMU3JhE7D3ZM"
   },
   "id": "cannonball-adderley-sextet-in-new-york",
   "titulo": "Cannonball Adderley Sextet in New York",
@@ -88,29 +86,35 @@
   ],
   "temas": [
     {
-      "titulo": "Introduction - Gemini",
-      "duracion": 822
+      "titulo": "Introduction",
+      "duracion": 116
+    },
+    {
+      "titulo": "Gemini",
+      "duracion": 696
     },
     {
       "titulo": "Planet Earth",
-      "duracion": 481
+      "duracion": 474
     },
     {
-      "titulo": "Dizzy's Business",
-      "duracion": 421
+      "titulo": "Dizzy’s Business",
+      "duracion": 419
     },
     {
-      "titulo": "Syn-anthesia",
-      "duracion": 424
+      "titulo": "Syn-Anthesia",
+      "duracion": 420
     },
     {
       "titulo": "Scotch and Water",
-      "duracion": 355
+      "duracion": 352
     },
     {
-      "titulo": "Cannon's Theme",
-      "duracion": 197
+      "titulo": "Cannon’s Theme",
+      "duracion": 195
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710907.ca.archive.org/0/items/mbid-70b80cb1-e4de-4fef-8abb-30974cef5f31/mbid-70b80cb1-e4de-4fef-8abb-30974cef5f31-15910071419_thumb250.jpg",
+  "temasEdicion": "70b80cb1-e4de-4fef-8abb-30974cef5f31"
 }

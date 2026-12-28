@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7KL9LRIsBoto6VAfcQjM0D",
-    "tituloEnSpotify": "Salute to the Sun",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7KL9LRIsBoto6VAfcQjM0D"
   },
   "id": "salute-to-the-sun",
   "titulo": "Salute to the Sun",
@@ -88,8 +86,8 @@
   ],
   "temas": [
     {
-      "titulo": "Harmony with Nature",
-      "duracion": 552
+      "titulo": "Harmony With Nature",
+      "duracion": 551
     },
     {
       "titulo": "Joyful Spirits of the Universe",
@@ -97,15 +95,15 @@
     },
     {
       "titulo": "Canopy & Stars",
-      "duracion": 472
+      "duracion": 471
     },
     {
       "titulo": "Mindfulness Meditations",
-      "duracion": 170
+      "duracion": 169
     },
     {
       "titulo": "Tropical Landscapes",
-      "duracion": 508
+      "duracion": 507
     },
     {
       "titulo": "Salute to the Sun",
@@ -116,5 +114,7 @@
       "duracion": 440
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710203.ca.archive.org/0/items/mbid-b4901428-d854-43e5-9006-45a072e16a67/mbid-b4901428-d854-43e5-9006-45a072e16a67-27639531811_thumb250.jpg",
+  "temasEdicion": "3bb54f56-b218-46b1-9003-d80f5ad2d3e1"
 }

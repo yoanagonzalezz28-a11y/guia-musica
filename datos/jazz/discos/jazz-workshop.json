@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5iCD3i6GnZruvUZDzOy3K7",
-    "tituloEnSpotify": "The Jazz Workshop",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5iCD3i6GnZruvUZDzOy3K7"
   },
   "id": "jazz-workshop",
   "titulo": "Jazz Workshop",
@@ -89,7 +87,7 @@
       "musico": "george-russell",
       "nombre": "George Russell",
       "instrumento": "boobam",
-      "nota": "temas 7"
+      "nota": "tema 7"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -111,5 +109,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición 1042198e-37f7-448b-a535-79d22c3a0e56 (1957)."
     }
-  ]
+  ],
+  "portada": "https://dn721905.ca.archive.org/0/items/mbid-1042198e-37f7-448b-a535-79d22c3a0e56/mbid-1042198e-37f7-448b-a535-79d22c3a0e56-32789185419_thumb250.jpg"
 }

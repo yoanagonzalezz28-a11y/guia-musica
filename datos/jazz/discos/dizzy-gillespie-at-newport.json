@@ -13,9 +13,7 @@
   "lugar": "Festival de Newport, Rhode Island",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5fGj14UbUEMl2v8tu7sqi4",
-    "tituloEnSpotify": "Dizzy Gillespie At Newport",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5fGj14UbUEMl2v8tu7sqi4"
   },
   "id": "dizzy-gillespie-at-newport",
   "titulo": "Dizzy Gillespie at Newport",
@@ -170,40 +168,30 @@
   "temas": [
     {
       "titulo": "Dizzy's Blues",
-      "duracion": 711
+      "duracion": 708
     },
     {
       "titulo": "School Days",
-      "duracion": 348
+      "duracion": 346
     },
     {
       "titulo": "Doodlin'",
-      "duracion": 476
+      "duracion": 471
     },
     {
-      "titulo": "Manteca",
-      "duracion": 432
+      "titulo": "Manteca Theme",
+      "duracion": 429
     },
     {
       "titulo": "I Remember Clifford",
-      "duracion": 288
+      "duracion": 286
     },
     {
       "titulo": "Cool Breeze",
-      "duracion": 633
-    },
-    {
-      "titulo": "Selections from \"Zodiac Suite\"",
-      "duracion": 628
-    },
-    {
-      "titulo": "Carioca",
-      "duracion": 223
-    },
-    {
-      "titulo": "A Night In Tunisia",
-      "duracion": 601
+      "duracion": 629
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710109.ca.archive.org/0/items/mbid-686129b5-a1a6-4d33-b234-d251de86ea40/mbid-686129b5-a1a6-4d33-b234-d251de86ea40-33868921187_thumb250.jpg",
+  "temasEdicion": "5cc5fdaa-20c5-4980-a3f8-f288faf8dccb"
 }

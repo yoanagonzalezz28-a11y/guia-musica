@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4Ngkptf4tipkoTOIjoF2kW",
-    "tituloEnSpotify": "Schizophrenia",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4Ngkptf4tipkoTOIjoF2kW"
   },
   "id": "schizophrenia",
   "titulo": "Schizophrenia",
@@ -93,28 +91,30 @@
   "temas": [
     {
       "titulo": "Tom Thumb",
-      "duracion": 377
+      "duracion": 375
     },
     {
       "titulo": "Go",
-      "duracion": 343
+      "duracion": 292
     },
     {
       "titulo": "Schizophrenia",
-      "duracion": 410
+      "duracion": 419
     },
     {
       "titulo": "Kryptonite",
-      "duracion": 390
+      "duracion": 385
     },
     {
       "titulo": "Miyako",
-      "duracion": 301
+      "duracion": 355
     },
     {
       "titulo": "Playground",
       "duracion": 380
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721505.ca.archive.org/0/items/mbid-56f468f8-ee8c-4c55-ab88-badc30a39e1f/mbid-56f468f8-ee8c-4c55-ab88-badc30a39e1f-7758134703_thumb250.jpg",
+  "temasEdicion": "56f468f8-ee8c-4c55-ab88-badc30a39e1f"
 }

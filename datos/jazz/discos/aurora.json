@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2kjUBu5EyRskL5I42nMl3D",
-    "tituloEnSpotify": "Aurora",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2kjUBu5EyRskL5I42nMl3D"
   },
   "id": "aurora",
   "titulo": "Aurora",
@@ -106,7 +104,7 @@
       "duracion": 300
     },
     {
-      "titulo": "It's Been so Long",
+      "titulo": "It's been so long",
       "duracion": 317
     },
     {
@@ -115,11 +113,11 @@
     },
     {
       "titulo": "Still",
-      "duracion": 216
+      "duracion": 215
     },
     {
-      "titulo": "Shir preda",
-      "duracion": 242
+      "titulo": "Shir Preda",
+      "duracion": 243
     },
     {
       "titulo": "Aurora",
@@ -131,8 +129,10 @@
     },
     {
       "titulo": "Noches noches / La luz",
-      "duracion": 441
+      "duracion": 443
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711208.ca.archive.org/0/items/mbid-00d4cf27-5ec2-4e17-be67-e5356c0e47c8/mbid-00d4cf27-5ec2-4e17-be67-e5356c0e47c8-11695400067_thumb250.jpg",
+  "temasEdicion": "00d4cf27-5ec2-4e17-be67-e5356c0e47c8"
 }

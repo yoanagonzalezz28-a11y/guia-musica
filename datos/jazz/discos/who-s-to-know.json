@@ -14,10 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3OMXlAb0CBDAq37LajekYQ",
-    "tituloEnSpotify": "Who's To Know - Indian Classical Music",
-    "via": "api-spotify",
-    "porSimilitud": true
+    "url": "https://open.spotify.com/album/3OMXlAb0CBDAq37LajekYQ"
   },
   "id": "who-s-to-know",
   "titulo": "Who's to Know",
@@ -39,7 +36,7 @@
     {
       "musico": "shankar",
       "nombre": "L. Shankar",
-      "instrumento": "violín, 10-string double violín, tamboura"
+      "instrumento": "violín, violín doble de 10 cuerdas, tamboura"
     },
     {
       "musico": "zakir",
@@ -65,7 +62,7 @@
     "Violín con Zakir Hussain y otros músicos, en un raga largo. Fue su debut en ECM, y Shankar venía de tocar con John McLaughlin en el grupo Shakti. Es el disco clave de L. Shankar en la etapa \"Jazz del mundo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "e62e2d08-15af-3248-8bab-c133d82c0d33",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Who's_to_Know"
@@ -76,5 +73,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Who's to Know\"."
     }
-  ]
+  ],
+  "portada": "https://dn710802.ca.archive.org/0/items/mbid-c6fa8a2a-937e-46c6-ba9b-25cb1fb25b12/mbid-c6fa8a2a-937e-46c6-ba9b-25cb1fb25b12-18640899730_thumb250.jpg"
 }

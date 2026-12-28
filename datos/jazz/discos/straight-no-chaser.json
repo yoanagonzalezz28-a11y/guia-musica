@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1BHwJqnHhuIryphXMZ0PMQ",
-    "tituloEnSpotify": "Straight, No Chaser",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1BHwJqnHhuIryphXMZ0PMQ"
   },
   "id": "straight-no-chaser",
   "titulo": "Straight, No Chaser",
@@ -84,16 +82,16 @@
       "duracion": 400
     },
     {
-      "titulo": "I Didn't Know About You",
-      "duracion": 413
+      "titulo": "I Didn’t Know About You",
+      "duracion": 411
     },
     {
       "titulo": "Straight, No Chaser",
-      "duracion": 689
+      "duracion": 633
     },
     {
       "titulo": "Japanese Folk Song",
-      "duracion": 1003
+      "duracion": 666
     },
     {
       "titulo": "Between the Devil and the Deep Blue Sea",
@@ -101,20 +99,10 @@
     },
     {
       "titulo": "We See",
-      "duracion": 698
-    },
-    {
-      "titulo": "This Is My Story, This Is My Song",
-      "duracion": 102
-    },
-    {
-      "titulo": "I Didn't Know About You - take 1",
-      "duracion": 410
-    },
-    {
-      "titulo": "Green Chimneys",
-      "duracion": 393
+      "duracion": 528
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800808.us.archive.org/6/items/mbid-896dbec2-4d30-465e-a048-34b6b839868c/mbid-896dbec2-4d30-465e-a048-34b6b839868c-7236855297_thumb250.jpg",
+  "temasEdicion": "896dbec2-4d30-465e-a048-34b6b839868c"
 }

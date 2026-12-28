@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3fn7tQJA1sjZuZbxPiqlWF",
-    "tituloEnSpotify": "New Standards Vol. 1",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3fn7tQJA1sjZuZbxPiqlWF"
   },
   "id": "new-standards-vol-1",
   "titulo": "New Standards Vol. 1",
@@ -79,7 +77,7 @@
       "musico": null,
       "nombre": "Michael Mayo",
       "instrumento": "voz",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": "ravi-coltrane",
@@ -97,13 +95,13 @@
       "musico": null,
       "nombre": "Shadrack Oppong",
       "instrumento": "voz",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Dianne Reeves",
       "instrumento": "voz",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
@@ -127,31 +125,31 @@
       "musico": null,
       "nombre": "Melanie Charles",
       "instrumento": "voz",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
       "nombre": "Somi",
       "instrumento": "voz",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
       "nombre": "Samara Joy",
       "instrumento": "voz",
-      "nota": "temas 8"
+      "nota": "tema 8"
     },
     {
       "musico": "akinmusire",
       "nombre": "Ambrose Akinmusire",
       "instrumento": "trompeta",
-      "nota": "temas 11"
+      "nota": "tema 11"
     },
     {
       "musico": null,
       "nombre": "Val Jeanty",
-      "instrumento": "electronic instruments",
-      "nota": "temas 3"
+      "instrumento": "instrumentos electrónicos",
+      "nota": "tema 3"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -216,9 +214,11 @@
       "duracion": 330
     },
     {
-      "titulo": "Rounds (Live)",
+      "titulo": "Rounds (live)",
       "duracion": 483
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721802.ca.archive.org/0/items/mbid-f528f010-f48b-4d54-bacb-ee789a6efdb6/mbid-f528f010-f48b-4d54-bacb-ee789a6efdb6-33582869709_thumb250.jpg",
+  "temasEdicion": "64257aa8-c139-4e05-a9ab-571acb1ed4a4"
 }

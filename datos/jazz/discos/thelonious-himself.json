@@ -13,9 +13,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3NdDvZ47hsduOiAS8rXPM3",
-    "tituloEnSpotify": "Thelonious Himself (Remastered 2025)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3NdDvZ47hsduOiAS8rXPM3"
   },
   "id": "thelonious-himself",
   "titulo": "Thelonious Himself",
@@ -79,37 +77,39 @@
   ],
   "temas": [
     {
-      "titulo": "April In Paris - Remastered 2025",
-      "duracion": 234
+      "titulo": "April in Paris",
+      "duracion": 233
     },
     {
-      "titulo": "(I Don’t Stand) A Ghost Of A Chance - Remastered 2025",
-      "duracion": 264
+      "titulo": "Ghost of a Chance",
+      "duracion": 265
     },
     {
-      "titulo": "Functional - Remastered 2025",
+      "titulo": "Functional",
       "duracion": 562
     },
     {
-      "titulo": "I’m Getting Sentimental Over You - Remastered 2025",
-      "duracion": 246
+      "titulo": "I'm Getting Sentimental Over You",
+      "duracion": 247
     },
     {
-      "titulo": "I Should Care - Remastered 2025",
-      "duracion": 195
+      "titulo": "I Should Care",
+      "duracion": 196
     },
     {
-      "titulo": "Round Midnight - Remastered 2025",
-      "duracion": 404
+      "titulo": "'Round Midnight",
+      "duracion": 403
     },
     {
-      "titulo": "All Alone - Remastered 2025",
-      "duracion": 293
+      "titulo": "All Alone",
+      "duracion": 294
     },
     {
-      "titulo": "Monk’s Mood - Remastered 2025",
-      "duracion": 469
+      "titulo": "Monk's Mood",
+      "duracion": 471
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710701.ca.archive.org/0/items/mbid-60e3ae01-7304-4528-9d30-c03cb1fb5de8/mbid-60e3ae01-7304-4528-9d30-c03cb1fb5de8-20180138703_thumb250.jpg",
+  "temasEdicion": "60e3ae01-7304-4528-9d30-c03cb1fb5de8"
 }

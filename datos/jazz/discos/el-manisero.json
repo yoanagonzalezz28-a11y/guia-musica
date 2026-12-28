@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/35GjYQu1NvqoJz1uXbtddK",
-    "tituloEnSpotify": "El Manisero",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/35GjYQu1NvqoJz1uXbtddK"
   },
   "id": "el-manisero",
   "titulo": "El Manisero",
@@ -62,65 +60,67 @@
   "respaldo": [],
   "temas": [
     {
-      "titulo": "El Manisero - Mambo Son",
+      "titulo": "Manisero (Mambo Son)",
+      "duracion": 160
+    },
+    {
+      "titulo": "Sasauma (Mambo)",
+      "duracion": 172
+    },
+    {
+      "titulo": "Babalu (Afro Chá)",
       "duracion": 157
     },
     {
-      "titulo": "Sasauma - Mambo",
-      "duracion": 170
+      "titulo": "Ita Morreal (Descarga)",
+      "duracion": 159
     },
     {
-      "titulo": "Babalu - Afro Cha",
-      "duracion": 154
+      "titulo": "Cha Cha No. 1 (Chachachá)",
+      "duracion": 209
     },
     {
-      "titulo": "Ita Morreal - Descarga",
-      "duracion": 157
+      "titulo": "Quien Engañes (Danzón)",
+      "duracion": 168
     },
     {
-      "titulo": "Cha Cha No. 1 - Chachacha",
-      "duracion": 207
+      "titulo": "Habana (Chachachá)",
+      "duracion": 141
     },
     {
-      "titulo": "A Quien Engañes - Danzon",
-      "duracion": 165
+      "titulo": "Feria de Los Siglos (Guaracha)",
+      "duracion": 208
     },
     {
-      "titulo": "Habana - Chachacha",
-      "duracion": 138
+      "titulo": "Chamizo (Guaracha)",
+      "duracion": 158
     },
     {
-      "titulo": "La Feria de los Siglos - Guaracha",
-      "duracion": 206
+      "titulo": "Aquellos Ojos Verdes (Bolero)",
+      "duracion": 185
     },
     {
-      "titulo": "Chamizo - Guaracha",
+      "titulo": "Siempre Cantando (Chachachá)",
+      "duracion": 181
+    },
+    {
+      "titulo": "Masa Limpia (Mambo)",
+      "duracion": 175
+    },
+    {
+      "titulo": "Tu Sabes Bien Que Te Quiero (Bolero Mambo)",
       "duracion": 156
     },
     {
-      "titulo": "Aquellos Ojos Verdes - Bolero",
-      "duracion": 183
+      "titulo": "Cha Cha Cha No. 3 (Chachachá)",
+      "duracion": 191
     },
     {
-      "titulo": "Siempre Cantando / Chachacha",
-      "duracion": 179
-    },
-    {
-      "titulo": "Masa Limpia - Mambo",
-      "duracion": 173
-    },
-    {
-      "titulo": "Tu Sabes Bien Que Te Quiro - Bolero Mambo",
-      "duracion": 154
-    },
-    {
-      "titulo": "Cha Cha No. 3 - Chachacha",
-      "duracion": 189
-    },
-    {
-      "titulo": "El Cumbanchero - Rumba",
+      "titulo": "Cumbanchero (Rumba)",
       "duracion": 158
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721608.ca.archive.org/0/items/mbid-13e9a53f-41af-40c8-8bf2-698def749321/mbid-13e9a53f-41af-40c8-8bf2-698def749321-35622850513_thumb250.jpg",
+  "temasEdicion": "13e9a53f-41af-40c8-8bf2-698def749321"
 }

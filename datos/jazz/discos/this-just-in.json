@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1lRaYwq94K1OPHifDQPpBK",
-    "tituloEnSpotify": "This Just In",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1lRaYwq94K1OPHifDQPpBK"
   },
   "id": "this-just-in",
   "titulo": "This Just In",
@@ -80,7 +78,7 @@
   "temas": [
     {
       "titulo": "Above",
-      "duracion": 457
+      "duracion": 458
     },
     {
       "titulo": "Newsflash #1",
@@ -95,15 +93,15 @@
       "duracion": 52
     },
     {
-      "titulo": "The Ghost Of The North",
-      "duracion": 257
+      "titulo": "The Ghost of the North",
+      "duracion": 258
     },
     {
       "titulo": "Newsflash #3",
-      "duracion": 35
+      "duracion": 36
     },
     {
-      "titulo": "March Of The Sad Ones",
+      "titulo": "March of the Sad Ones",
       "duracion": 424
     },
     {
@@ -115,21 +113,23 @@
       "duracion": 479
     },
     {
-      "titulo": "Eye In The Sky",
+      "titulo": "Eye In the Sky",
       "duracion": 303
     },
     {
       "titulo": "Newsflash #5",
-      "duracion": 46
+      "duracion": 44
     },
     {
       "titulo": "Dreamers",
-      "duracion": 350
+      "duracion": 351
     },
     {
       "titulo": "This Just Out",
-      "duracion": 113
+      "duracion": 114
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711107.ca.archive.org/0/items/mbid-75ae605e-e5ee-4f61-b232-5caaa17e19a7/mbid-75ae605e-e5ee-4f61-b232-5caaa17e19a7-25243717832_thumb250.jpg",
+  "temasEdicion": "75ae605e-e5ee-4f61-b232-5caaa17e19a7"
 }

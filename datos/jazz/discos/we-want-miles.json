@@ -13,9 +13,7 @@
   "lugar": "Boston, Nueva York y Tokio",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3hWQ0MixKQvw4zjVzxiwma",
-    "tituloEnSpotify": "We Want Miles (Live - 2022 Remaster)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3hWQ0MixKQvw4zjVzxiwma"
   },
   "id": "we-want-miles",
   "titulo": "We Want Miles",
@@ -93,28 +91,30 @@
   "temas": [
     {
       "titulo": "Jean Pierre",
-      "duracion": 640
+      "duracion": 630
     },
     {
       "titulo": "Back Seat Betty",
-      "duracion": 493
+      "duracion": 490
     },
     {
       "titulo": "Fast Track",
-      "duracion": 914
+      "duracion": 910
     },
     {
       "titulo": "Jean Pierre",
-      "duracion": 237
+      "duracion": 240
     },
     {
-      "titulo": "My Man's Gone Now",
-      "duracion": 1207
+      "titulo": "My Man’s Gone Now",
+      "duracion": 1212
     },
     {
-      "titulo": "Kix",
-      "duracion": 1117
+      "titulo": "KIX",
+      "duracion": 1125
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710903.ca.archive.org/0/items/mbid-c9f0af55-1028-42ea-bf92-a8dcf003d040/mbid-c9f0af55-1028-42ea-bf92-a8dcf003d040-12269204598_thumb250.jpg",
+  "temasEdicion": "c9f0af55-1028-42ea-bf92-a8dcf003d040"
 }

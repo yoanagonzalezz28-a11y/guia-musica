@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6dmq2NJgWAvrzRVrpPwkzv",
-    "tituloEnSpotify": "Belonging",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6dmq2NJgWAvrzRVrpPwkzv"
   },
   "id": "belonging",
   "titulo": "Belonging",
@@ -62,7 +60,7 @@
     "Melodías claras, de aire folclórico, con un saxo de sonido nórdico y una base que flota. Es el primer disco del llamado cuarteto europeo de Jarrett, con Garbarek, Palle Danielsson y Jon Christensen. En la ficha de Jan Garbarek es el disco que representa la etapa \"Con Jarrett: Belonging\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "205aaf21-be0c-312b-aa95-431ef9277c9c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Belonging_(Keith_Jarrett_album)"
@@ -77,14 +75,14 @@
   "temas": [
     {
       "titulo": "Spiral Dance",
-      "duracion": 247
+      "duracion": 248
     },
     {
       "titulo": "Blossom",
-      "duracion": 732
+      "duracion": 738
     },
     {
-      "titulo": "'Long As You Know You're Living Yours",
+      "titulo": "'Long as You Know You're Living Yours",
       "duracion": 371
     },
     {
@@ -93,12 +91,14 @@
     },
     {
       "titulo": "The Windup",
-      "duracion": 503
+      "duracion": 506
     },
     {
       "titulo": "Solstice",
-      "duracion": 793
+      "duracion": 795
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721404.ca.archive.org/0/items/mbid-df66128f-52f8-490b-83ac-5dc377b4bd3f/mbid-df66128f-52f8-490b-83ac-5dc377b4bd3f-5896531342_thumb250.jpg",
+  "temasEdicion": "df66128f-52f8-490b-83ac-5dc377b4bd3f"
 }

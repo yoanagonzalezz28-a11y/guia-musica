@@ -13,9 +13,7 @@
   "lugar": "30th Street, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0xr31or2qYglJpiX6pODjY",
-    "tituloEnSpotify": "A Tribute To Jack Johnson",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0xr31or2qYglJpiX6pODjY"
   },
   "id": "a-tribute-to-jack-johnson",
   "titulo": "A Tribute to Jack Johnson",
@@ -128,12 +126,14 @@
   "temas": [
     {
       "titulo": "Right Off",
-      "duracion": 1613
+      "duracion": 1616
     },
     {
       "titulo": "Yesternow",
       "duracion": 1534
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711303.ca.archive.org/0/items/mbid-127e021c-6d87-4c36-9e2b-17233913de4d/mbid-127e021c-6d87-4c36-9e2b-17233913de4d-18349327187_thumb250.jpg",
+  "temasEdicion": "ac75288b-e9bb-4005-ab0b-cd39923887e0"
 }

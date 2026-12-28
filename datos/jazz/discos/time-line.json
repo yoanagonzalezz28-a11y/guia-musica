@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3y8NC1xJEUkvatMxDAQg2l",
-    "tituloEnSpotify": "Time Line",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3y8NC1xJEUkvatMxDAQg2l"
   },
   "id": "time-line",
   "titulo": "Time Line",
@@ -49,7 +47,7 @@
     "Guitarra solista, entre lo clásico y el jazz. Towner toca la guitarra clásica y de doce cuerdas solo, en temas lentos. Está entre los discos esenciales de Ralph Towner."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "7bad4185-9960-3723-8974-2daefcb58b0a",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Time_Line_(Ralph_Towner_album)"
@@ -71,7 +69,7 @@
       "duracion": 120
     },
     {
-      "titulo": "Always By Your Side",
+      "titulo": "Always by Your Side",
       "duracion": 173
     },
     {
@@ -87,35 +85,35 @@
       "duracion": 278
     },
     {
-      "titulo": "Five Glimpses: I",
+      "titulo": "Five Glimpses I",
       "duracion": 61
     },
     {
-      "titulo": "Five Glimpses: II",
+      "titulo": "Five Glimpses II",
       "duracion": 47
     },
     {
-      "titulo": "Five Glimpses: III",
+      "titulo": "Five Glimpses III",
       "duracion": 51
     },
     {
-      "titulo": "Five Glimpses: IV",
+      "titulo": "Five Glimpses IV",
       "duracion": 49
     },
     {
-      "titulo": "Five Glimpses: V",
+      "titulo": "Five Glimpses V",
       "duracion": 25
     },
     {
-      "titulo": "The Lizards Of Eraclea",
+      "titulo": "The Lizards of Eraclea",
       "duracion": 159
     },
     {
-      "titulo": "Turning Of The Leaves",
+      "titulo": "Turning of the Leaves",
       "duracion": 225
     },
     {
-      "titulo": "Come Rain Or Come Shine",
+      "titulo": "Come Rain or Come Shine",
       "duracion": 254
     },
     {
@@ -123,10 +121,12 @@
       "duracion": 295
     },
     {
-      "titulo": "My Man's Gone Now",
+      "titulo": "My Man’s Gone Now",
       "duracion": 328
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn721708.ca.archive.org/0/items/mbid-e5818e1d-459e-4533-aa28-4145503629e1/mbid-e5818e1d-459e-4533-aa28-4145503629e1-22701146116_thumb250.jpg",
+  "temasEdicion": "e73f29e2-36df-4741-a883-10bb35ca1db9"
 }

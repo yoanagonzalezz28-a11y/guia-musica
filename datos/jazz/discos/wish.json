@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7BgaGSjJZSWv6xyNTWAGij",
-    "tituloEnSpotify": "Wish",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7BgaGSjJZSWv6xyNTWAGij"
   },
   "id": "wish",
   "titulo": "Wish",
@@ -86,7 +84,7 @@
       "duracion": 393
     },
     {
-      "titulo": "Make Sure You're Sure",
+      "titulo": "Make Sure You’re Sure",
       "duracion": 326
     },
     {
@@ -103,20 +101,22 @@
     },
     {
       "titulo": "Tears in Heaven",
-      "duracion": 202
+      "duracion": 204
     },
     {
-      "titulo": "Whittlin'",
+      "titulo": "Whittlin’",
       "duracion": 323
     },
     {
-      "titulo": "Wish - Live",
-      "duracion": 445
+      "titulo": "Wish (live)",
+      "duracion": 444
     },
     {
-      "titulo": "Blues for Pat - Live",
-      "duracion": 727
+      "titulo": "Blues for Pat (live)",
+      "duracion": 728
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711201.ca.archive.org/0/items/mbid-45372402-6302-4131-9356-c2d0dac77c6b/mbid-45372402-6302-4131-9356-c2d0dac77c6b-46712513120_thumb250.jpg",
+  "temasEdicion": "23c798ce-6cc3-4fc7-9fdc-5614eba67921"
 }

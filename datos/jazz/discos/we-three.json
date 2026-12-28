@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2pS1gCeRHj0h0BZFgfqYjU",
-    "tituloEnSpotify": "We Three",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2pS1gCeRHj0h0BZFgfqYjU"
   },
   "id": "we-three",
   "titulo": "We Three",
@@ -74,28 +72,30 @@
   "temas": [
     {
       "titulo": "Reflection",
-      "duracion": 264
+      "duracion": 262
     },
     {
       "titulo": "Sugar Ray",
-      "duracion": 386
+      "duracion": 384
     },
     {
       "titulo": "Solitaire",
-      "duracion": 532
+      "duracion": 530
     },
     {
       "titulo": "After Hours",
       "duracion": 678
     },
     {
-      "titulo": "Sneakin' Around",
-      "duracion": 264
+      "titulo": "Sneakin’ Around",
+      "duracion": 262
     },
     {
       "titulo": "Our Delight",
-      "duracion": 243
+      "duracion": 240
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711105.ca.archive.org/0/items/mbid-8b6162f0-2876-44b2-842c-9b2fe9761e20/mbid-8b6162f0-2876-44b2-842c-9b2fe9761e20-1781289440_thumb250.jpg",
+  "temasEdicion": "8b6162f0-2876-44b2-842c-9b2fe9761e20"
 }

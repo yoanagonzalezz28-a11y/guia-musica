@@ -13,9 +13,7 @@
   "lugar": "Radio Recorders Studio B, Los Ángeles",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7aR2SnBEwHxjZPPWYmNupI",
-    "tituloEnSpotify": "Elmo Hope Trio",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7aR2SnBEwHxjZPPWYmNupI"
   },
   "id": "elmo-hope-trio",
   "titulo": "Elmo Hope Trio",
@@ -77,28 +75,28 @@
   ],
   "temas": [
     {
-      "titulo": "B's a Plenty",
-      "duracion": 339
+      "titulo": "B's A-Plenty",
+      "duracion": 342
     },
     {
       "titulo": "Barfly",
-      "duracion": 371
+      "duracion": 375
     },
     {
       "titulo": "Eejah",
-      "duracion": 231
+      "duracion": 232
     },
     {
       "titulo": "Boa",
-      "duracion": 357
+      "duracion": 358
     },
     {
       "titulo": "Something for Kenny",
-      "duracion": 369
+      "duracion": 385
     },
     {
       "titulo": "Like Someone in Love",
-      "duracion": 444
+      "duracion": 448
     },
     {
       "titulo": "Minor Bertha",
@@ -106,8 +104,10 @@
     },
     {
       "titulo": "Tranquility",
-      "duracion": 175
+      "duracion": 177
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711103.ca.archive.org/0/items/mbid-901cc4e4-481f-4e3b-9b7e-74a89810a08b/mbid-901cc4e4-481f-4e3b-9b7e-74a89810a08b-17692156794_thumb250.jpg",
+  "temasEdicion": "901cc4e4-481f-4e3b-9b7e-74a89810a08b"
 }

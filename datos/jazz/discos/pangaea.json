@@ -18,9 +18,7 @@
   "lugar": "Festival Hall, Osaka",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0lYz13Pd1IYa7kZVoTUlN4",
-    "tituloEnSpotify": "Pangaea",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0lYz13Pd1IYa7kZVoTUlN4"
   },
   "id": "pangaea",
   "titulo": "Pangaea",
@@ -102,13 +100,23 @@
   ],
   "temas": [
     {
-      "titulo": "Zimbabwe",
-      "duracion": 2508
+      "titulo": "Zimbabwe, Part 1",
+      "duracion": 1225
     },
     {
-      "titulo": "Gondwana",
-      "duracion": 2810
+      "titulo": "Zimbabwe, Part 2",
+      "duracion": 1273
+    },
+    {
+      "titulo": "Gondwana, Part 1",
+      "duracion": 1403
+    },
+    {
+      "titulo": "Gondwana, Part 2",
+      "duracion": 1437
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710602.ca.archive.org/0/items/mbid-69b26cae-5dd8-48e9-bb84-b37998940e70/mbid-69b26cae-5dd8-48e9-bb84-b37998940e70-22580406636_thumb250.jpg",
+  "temasEdicion": "69b26cae-5dd8-48e9-bb84-b37998940e70"
 }

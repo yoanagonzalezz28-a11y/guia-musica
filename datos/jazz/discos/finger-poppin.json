@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3buPlC7VvOytPdHoobl8on",
-    "tituloEnSpotify": "Finger Poppin' (The Rudy Van Gelder Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3buPlC7VvOytPdHoobl8on"
   },
   "id": "finger-poppin",
   "titulo": "Finger Poppin'",
@@ -89,7 +87,7 @@
   ],
   "temas": [
     {
-      "titulo": "Finger Poppin'",
+      "titulo": "Finger Poppin’",
       "duracion": 288
     },
     {
@@ -97,7 +95,7 @@
       "duracion": 346
     },
     {
-      "titulo": "Swingin' The Samba",
+      "titulo": "Swingin’ the Samba",
       "duracion": 318
     },
     {
@@ -105,11 +103,11 @@
       "duracion": 333
     },
     {
-      "titulo": "Cookin' At The Continental",
+      "titulo": "Cookin’ at the Continental",
       "duracion": 294
     },
     {
-      "titulo": "Come On Home",
+      "titulo": "Come on Home",
       "duracion": 331
     },
     {
@@ -118,8 +116,10 @@
     },
     {
       "titulo": "Mellow D",
-      "duracion": 337
+      "duracion": 335
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601609.us.archive.org/15/items/mbid-2d5dc301-64b7-4ed0-86d2-383d6ffd78a5/mbid-2d5dc301-64b7-4ed0-86d2-383d6ffd78a5-2888754569_thumb250.jpg",
+  "temasEdicion": "2d5dc301-64b7-4ed0-86d2-383d6ffd78a5"
 }

@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4OVLfcl7i6sXKssJNxzGGV",
-    "tituloEnSpotify": "Third Round",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4OVLfcl7i6sXKssJNxzGGV"
   },
   "id": "third-round",
   "titulo": "Third Round",
@@ -77,7 +75,7 @@
       "duracion": 295
     },
     {
-      "titulo": "Keep On Trippin’",
+      "titulo": "Keep On Trippin'",
       "duracion": 334
     },
     {
@@ -101,7 +99,7 @@
       "duracion": 128
     },
     {
-      "titulo": "Shine And Blue",
+      "titulo": "Shine and Blue",
       "duracion": 293
     },
     {
@@ -109,7 +107,7 @@
       "duracion": 271
     },
     {
-      "titulo": "Flower Skin",
+      "titulo": "Flowerskin",
       "duracion": 263
     },
     {
@@ -117,5 +115,7 @@
       "duracion": 178
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710903.ca.archive.org/0/items/mbid-7127cfb3-077e-47a1-a22e-ecbdacc7ad3d/mbid-7127cfb3-077e-47a1-a22e-ecbdacc7ad3d-836593319_thumb250.jpg",
+  "temasEdicion": "7a2c21f2-ccfd-4fe2-b682-cd5dc90b628a"
 }

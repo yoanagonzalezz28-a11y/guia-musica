@@ -13,8 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7llmJ2ic5oNai8FDVnhcBo",
-    "tituloEnSpotify": "The Sun Of Latin Music (Remastered)"
+    "url": "https://open.spotify.com/album/7llmJ2ic5oNai8FDVnhcBo"
   },
   "id": "sun-of-latin-music",
   "titulo": "The Sun of Latin Music",
@@ -76,29 +75,31 @@
   ],
   "temas": [
     {
-      "titulo": "Nada De Ti - Remastered",
-      "duracion": 389
+      "titulo": "Nada de ti",
+      "duracion": 394
     },
     {
-      "titulo": "Deseo Salvaje - Remastered",
-      "duracion": 219
+      "titulo": "Deseo salvaje",
+      "duracion": 223
     },
     {
-      "titulo": "Una Rosa Española - Remastered",
-      "duracion": 320
+      "titulo": "Una rosa española",
+      "duracion": 322
     },
     {
-      "titulo": "Nunca Contigo - Remastered",
-      "duracion": 230
+      "titulo": "Nunca contigo",
+      "duracion": 231
     },
     {
-      "titulo": "Un Dia Bonito - Piano Solo version FINAL - Remastered (Solo Piano Intro)",
-      "duracion": 596
+      "titulo": "Un día bonito",
+      "duracion": 890
     },
     {
-      "titulo": "Mi Cumbia - Remastered",
-      "duracion": 197
+      "titulo": "Mi cumbia",
+      "duracion": 198
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721802.ca.archive.org/0/items/mbid-e939525a-95af-46e0-bfc7-0b87b7997567/mbid-e939525a-95af-46e0-bfc7-0b87b7997567-46267989794_thumb250.jpg",
+  "temasEdicion": "e939525a-95af-46e0-bfc7-0b87b7997567"
 }

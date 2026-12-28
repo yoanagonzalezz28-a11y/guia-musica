@@ -13,9 +13,7 @@
   "lugar": "Symphony Hall, Boston",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3NksAuGTtVtAo1fYFwhO6D",
-    "tituloEnSpotify": "Satchmo At Symphony Hall",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3NksAuGTtVtAo1fYFwhO6D"
   },
   "id": "satchmo-at-symphony-hall",
   "titulo": "Satchmo at Symphony Hall",
@@ -97,7 +95,7 @@
   ],
   "temas": [
     {
-      "titulo": "Mahogany Hall Stomp",
+      "titulo": "King Porter Stomp",
       "duracion": 234
     },
     {
@@ -110,7 +108,23 @@
     },
     {
       "titulo": "Lover",
-      "duracion": 143
+      "duracion": 142
+    },
+    {
+      "titulo": "Stars Fell on Alabama",
+      "duracion": 318
+    },
+    {
+      "titulo": "I Cried for You",
+      "duracion": 300
+    },
+    {
+      "titulo": "Since I Fell for You",
+      "duracion": 246
+    },
+    {
+      "titulo": "Tea for Two",
+      "duracion": 283
     },
     {
       "titulo": "Body and Soul",
@@ -121,41 +135,39 @@
       "duracion": 376
     },
     {
-      "titulo": "Stars Fell On Alabama",
-      "duracion": 318
-    },
-    {
-      "titulo": "Since I Fell For You",
-      "duracion": 246
-    },
-    {
-      "titulo": "Tea For Two",
-      "duracion": 284
-    },
-    {
       "titulo": "Steak Face",
       "duracion": 430
     },
     {
-      "titulo": "On The Sunny Side Of The Street",
+      "titulo": "On the Sunny Side of the Street",
       "duracion": 409
     },
     {
       "titulo": "High Society",
-      "duracion": 211
-    },
-    {
-      "titulo": "C-Jam Blues",
       "duracion": 210
     },
     {
-      "titulo": "Baby Won't You Please Come Home",
+      "titulo": "That’s My Desire",
+      "duracion": 308
+    },
+    {
+      "titulo": "“C” Jam Blues",
+      "duracion": 210
+    },
+    {
+      "titulo": "Baby, Won’t You Please Come Home",
       "duracion": 169
     },
     {
+      "titulo": "How High the Moon",
+      "duracion": 443
+    },
+    {
       "titulo": "Boff Boff",
-      "duracion": 308
+      "duracion": 307
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710909.ca.archive.org/0/items/mbid-85b1e732-d519-4fcb-a60c-d06e866e20ad/mbid-85b1e732-d519-4fcb-a60c-d06e866e20ad-14255368131_thumb250.jpg",
+  "temasEdicion": "3bc389e9-8128-48b4-9b70-e904276b508d"
 }

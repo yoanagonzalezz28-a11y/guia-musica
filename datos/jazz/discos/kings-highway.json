@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6lenF7EOgaIQ9a1BQZRxac",
-    "tituloEnSpotify": "Kings Highway",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6lenF7EOgaIQ9a1BQZRxac"
   },
   "id": "kings-highway",
   "titulo": "Kings Highway",
@@ -104,7 +102,7 @@
       "duracion": 780
     },
     {
-      "titulo": "Look To The Hills",
+      "titulo": "Look to the Hills",
       "duracion": 261
     },
     {
@@ -116,5 +114,7 @@
       "duracion": 154
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710206.ca.archive.org/0/items/mbid-e462c6c6-4bc9-4153-805f-7c3dadd27003/mbid-e462c6c6-4bc9-4153-805f-7c3dadd27003-36379975916_thumb250.jpg",
+  "temasEdicion": "40d3ed75-f659-49e1-9f01-4dacfc62f6e9"
 }

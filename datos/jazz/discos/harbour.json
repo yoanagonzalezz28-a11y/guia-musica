@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7rzUSG7h8pGwMOCvXAiGai",
-    "tituloEnSpotify": "Harbour",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7rzUSG7h8pGwMOCvXAiGai"
   },
   "id": "harbour",
   "titulo": "Harbour",
@@ -48,7 +46,7 @@
     {
       "musico": "herskedal",
       "nombre": "Daniel Herskedal",
-      "instrumento": "tuba, bajo trompeta"
+      "instrumento": "tuba, trompeta baja"
     },
     {
       "musico": null,
@@ -78,15 +76,15 @@
   ],
   "temas": [
     {
-      "titulo": "The Mariner's Cross",
+      "titulo": "The Mariner’s Cross",
       "duracion": 195
     },
     {
-      "titulo": "Ice-free",
+      "titulo": "Ice‐Free",
       "duracion": 188
     },
     {
-      "titulo": "The Lighthouse On The Horizon",
+      "titulo": "The Lighthouse on the Horizon",
       "duracion": 440
     },
     {
@@ -102,7 +100,7 @@
       "duracion": 356
     },
     {
-      "titulo": "Like A Ship in The Harbour",
+      "titulo": "Like a Ship in the Harbour",
       "duracion": 251
     },
     {
@@ -118,5 +116,7 @@
       "duracion": 311
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720705.ca.archive.org/0/items/mbid-794eb215-9ebb-4368-8051-82e4556c9fdd/mbid-794eb215-9ebb-4368-8051-82e4556c9fdd-32212370618_thumb250.jpg",
+  "temasEdicion": "794eb215-9ebb-4368-8051-82e4556c9fdd"
 }

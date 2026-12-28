@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/63vpVRMhMQQZj4c7SRfP4y",
-    "tituloEnSpotify": "Lush Life",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/63vpVRMhMQQZj4c7SRfP4y"
   },
   "id": "lush-life",
   "titulo": "Lush Life",
@@ -109,25 +107,27 @@
   ],
   "temas": [
     {
-      "titulo": "Like Someone In Love",
+      "titulo": "Like Someone in Love",
       "duracion": 298
     },
     {
-      "titulo": "I Love You - Rudy Van Gelder Remaster",
+      "titulo": "I Love You",
       "duracion": 331
     },
     {
       "titulo": "Trane's Slo Blues",
-      "duracion": 363
-    },
-    {
-      "titulo": "Lush Life - Rudy Van Gelder Remaster 1958",
-      "duracion": 838
-    },
-    {
-      "titulo": "I Hear A Rhapsody",
       "duracion": 362
+    },
+    {
+      "titulo": "Lush Life",
+      "duracion": 835
+    },
+    {
+      "titulo": "I Hear a Rhapsody",
+      "duracion": 360
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711007.ca.archive.org/0/items/mbid-dfc12f85-3baf-41c6-a0e4-8a9802c17a89/mbid-dfc12f85-3baf-41c6-a0e4-8a9802c17a89-11766274515_thumb250.jpg",
+  "temasEdicion": "febbc1b7-bf5f-4845-a159-21068a2bd99b"
 }

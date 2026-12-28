@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4Qk5Ifnki13u4bSvNwXM8Y",
-    "tituloEnSpotify": "Contours",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4Qk5Ifnki13u4bSvNwXM8Y"
   },
   "id": "contours",
   "titulo": "Contours",
@@ -83,25 +81,23 @@
   ],
   "temas": [
     {
-      "titulo": "Point Of Many Returns",
-      "duracion": 564
+      "titulo": "Point of Many Returns",
+      "duracion": 558
     },
     {
-      "titulo": "Dance Of The Tripedal",
-      "duracion": 610
+      "titulo": "Dance of the Tripedal",
+      "duracion": 606
     },
     {
       "titulo": "Euterpe",
-      "duracion": 706
+      "duracion": 702
     },
     {
       "titulo": "Mellifluous Cacophony",
-      "duracion": 541
-    },
-    {
-      "titulo": "Mellifluous Cacophony - Alternate Take",
-      "duracion": 545
+      "duracion": 537
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601409.us.archive.org/32/items/mbid-2458b420-25c6-4810-89f9-0d3a984a503d/mbid-2458b420-25c6-4810-89f9-0d3a984a503d-34258107644_thumb250.jpg",
+  "temasEdicion": "2458b420-25c6-4810-89f9-0d3a984a503d"
 }

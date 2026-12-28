@@ -14,10 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6kKpF48UR3DWYHLwbfvZ3C",
-    "tituloEnSpotify": "Everybody Knows",
-    "via": "api-spotify",
-    "porSimilitud": true
+    "url": "https://open.spotify.com/album/6kKpF48UR3DWYHLwbfvZ3C"
   },
   "id": "everybody-knows-johnny-hodges",
   "titulo": "Everybody Knows Johnny Hodges",
@@ -39,7 +36,7 @@
     {
       "musico": "hodges",
       "nombre": "Johnny Hodges",
-      "instrumento": "alto sax"
+      "instrumento": "saxo alto"
     },
     {
       "musico": null,
@@ -49,7 +46,7 @@
     {
       "musico": null,
       "nombre": "Harold Ashby",
-      "instrumento": "tenor sax"
+      "instrumento": "saxo tenor"
     },
     {
       "musico": null,
@@ -59,7 +56,7 @@
     {
       "musico": null,
       "nombre": "Harry Carney",
-      "instrumento": "baritone sax"
+      "instrumento": "saxo barítono"
     },
     {
       "musico": null,
@@ -79,12 +76,12 @@
     {
       "musico": null,
       "nombre": "Paul Gonsalves",
-      "instrumento": "tenor sax"
+      "instrumento": "saxo tenor"
     },
     {
       "musico": null,
       "nombre": "Jimmy Hamilton",
-      "instrumento": "clarinete, tenor sax"
+      "instrumento": "clarinete, saxo tenor"
     },
     {
       "musico": null,
@@ -114,7 +111,7 @@
     {
       "musico": null,
       "nombre": "Russell Procope",
-      "instrumento": "clarinete, alto sax"
+      "instrumento": "clarinete, saxo alto"
     },
     {
       "musico": null,
@@ -134,17 +131,17 @@
     {
       "musico": null,
       "nombre": "Andy Baltimore",
-      "instrumento": "creative director"
+      "instrumento": "dirección creativa"
     },
     {
       "musico": null,
       "nombre": "Cue Hodges",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": null,
       "nombre": "Billy Strayhorn",
-      "instrumento": "composer"
+      "instrumento": "composición"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -155,7 +152,7 @@
     "Un grupo grande con su gente de siempre: el alto más lírico del swing, ya maduro. Hodges toca el saxo alto con su sonido dulce y sus glissandos largos, con músicos de la orquesta de Ellington. Está entre los discos esenciales de Johnny Hodges."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "b763f295-f67d-394e-8f35-0cdf423c60b4",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Everybody_Knows_Johnny_Hodges"
@@ -166,5 +163,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Everybody Knows Johnny Hodges\"."
     }
-  ]
+  ],
+  "portada": "https://dn711105.ca.archive.org/0/items/mbid-d43a778f-8283-45ef-a1ec-19cabc84963d/mbid-d43a778f-8283-45ef-a1ec-19cabc84963d-20364303958_thumb250.jpg"
 }

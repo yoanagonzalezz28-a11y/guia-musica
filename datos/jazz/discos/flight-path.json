@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7cyFUEiit3tsFfvv3nHzTV",
-    "tituloEnSpotify": "Flight Path",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7cyFUEiit3tsFfvv3nHzTV"
   },
   "id": "flight-path",
   "titulo": "Flight Path",
@@ -64,7 +62,7 @@
     "Hard bop moderno, con el piano de Barron y el saxo de su hermano Bill. Bill era dieciséis años mayor, y el disco junta dos generaciones del jazz de Filadelfia. Está entre los discos esenciales de Kenny Barron."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "29835bf1-4b59-4502-ba6f-fe90f51c3ba3",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Flight_Path_(album)"
@@ -87,14 +85,14 @@
     },
     {
       "titulo": "Flight Path",
-      "duracion": 552
+      "duracion": 551
     },
     {
       "titulo": "Dreams",
       "duracion": 399
     },
     {
-      "titulo": "Pedra Bonita",
+      "titulo": "Podra Bonita",
       "duracion": 252
     },
     {
@@ -103,7 +101,7 @@
     },
     {
       "titulo": "Pent-Up House",
-      "duracion": 568
+      "duracion": 567
     },
     {
       "titulo": "So What",
@@ -114,5 +112,7 @@
       "duracion": 587
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721602.ca.archive.org/0/items/mbid-4f699703-931d-4812-b15d-3d1ed64f61f8/mbid-4f699703-931d-4812-b15d-3d1ed64f61f8-37367391760_thumb250.jpg",
+  "temasEdicion": "4f699703-931d-4812-b15d-3d1ed64f61f8"
 }

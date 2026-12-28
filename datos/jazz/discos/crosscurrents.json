@@ -79,8 +79,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6CXaT8OQIWkktYI16FQFnE",
-    "tituloEnSpotify": "Crosscurrents"
+    "url": "https://open.spotify.com/album/6CXaT8OQIWkktYI16FQFnE"
   },
   "ids": {
     "musicbrainz": "2e8d66bc-a7e8-403d-8def-0260bccdf725",
@@ -102,61 +101,63 @@
   ],
   "temas": [
     {
-      "titulo": "Opus 96",
-      "duracion": 156
+      "titulo": "Wow",
+      "duracion": 202
     },
     {
-      "titulo": "Wov",
-      "duracion": 205
-    },
-    {
-      "titulo": "Crosscurrent",
-      "duracion": 173
+      "titulo": "Cross Current",
+      "duracion": 170
     },
     {
       "titulo": "Yesterdays",
-      "duracion": 171
+      "duracion": 170
     },
     {
       "titulo": "Marionette",
-      "duracion": 188
+      "duracion": 185
     },
     {
       "titulo": "Sax of a Kind",
-      "duracion": 182
+      "duracion": 181
     },
     {
-      "titulo": "Intuitition",
-      "duracion": 149
+      "titulo": "Intuition",
+      "duracion": 150
     },
     {
-      "titulo": "Disgression",
+      "titulo": "Digression",
       "duracion": 187
     },
     {
-      "titulo": "A Bird In Igor's Yard",
-      "duracion": 175
+      "titulo": "A Bird in Igor's Yard",
+      "duracion": 170
     },
     {
-      "titulo": "This Time the Dream's On Me",
-      "duracion": 188
+      "titulo": "This Time the Dream's on Me",
+      "duracion": 185
     },
     {
       "titulo": "Extrovert",
-      "duracion": 178
+      "duracion": 172
     },
     {
-      "titulo": "Good for Nothin' Joe",
-      "duracion": 168
+      "titulo": "Good for Nothing Joe",
+      "duracion": 169
     },
     {
       "titulo": "Aishie",
-      "duracion": 185
+      "duracion": 182
+    },
+    {
+      "titulo": "Opus 96",
+      "duracion": 155
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "recopilacion": {
     "desde": 1949,
     "hasta": 1949
-  }
+  },
+  "portada": "https://dn710708.ca.archive.org/0/items/mbid-7c8f4cc2-8809-498d-82a6-6025b061814c/mbid-7c8f4cc2-8809-498d-82a6-6025b061814c-20604900426_thumb250.jpg",
+  "temasEdicion": "7c8f4cc2-8809-498d-82a6-6025b061814c"
 }

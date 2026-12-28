@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/58NZ6KYoYmPn7nL11F3XuT",
-    "tituloEnSpotify": "The Straight Horn Of Steve Lacy (Remastered)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/58NZ6KYoYmPn7nL11F3XuT"
   },
   "id": "the-straight-horn-of-steve-lacy",
   "titulo": "The Straight Horn of Steve Lacy",
@@ -88,28 +86,30 @@
   "temas": [
     {
       "titulo": "Louise",
-      "duracion": 324
+      "duracion": 327
     },
     {
       "titulo": "Introspection",
-      "duracion": 332
+      "duracion": 334
     },
     {
       "titulo": "Donna Lee",
-      "duracion": 470
+      "duracion": 475
     },
     {
       "titulo": "Played Twice",
-      "duracion": 353
+      "duracion": 354
     },
     {
       "titulo": "Air",
-      "duracion": 398
+      "duracion": 400
     },
     {
       "titulo": "Criss Cross",
-      "duracion": 342
+      "duracion": 346
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801505.us.archive.org/34/items/mbid-e058b9da-aaa5-4611-9c82-0c2795caa341/mbid-e058b9da-aaa5-4611-9c82-0c2795caa341-19229767551_thumb250.jpg",
+  "temasEdicion": "e058b9da-aaa5-4611-9c82-0c2795caa341"
 }

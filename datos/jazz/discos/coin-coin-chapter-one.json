@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0kNc7P4kmG5ZQbCvI44R9B",
-    "tituloEnSpotify": "Coin Coin Chapter One: Gens de Couleur Libres",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0kNc7P4kmG5ZQbCvI44R9B"
   },
   "id": "coin-coin-chapter-one",
   "titulo": "Coin Coin Chapter One: Gens de Couleur Libres",
@@ -162,7 +160,7 @@
       "duracion": 588
     },
     {
-      "titulo": "Lulla / Bye",
+      "titulo": "Lulla/Bye",
       "duracion": 354
     },
     {
@@ -174,5 +172,7 @@
       "duracion": 259
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710603.ca.archive.org/0/items/mbid-8d5e436d-24fc-4252-8f84-c37ab61ab1e8/mbid-8d5e436d-24fc-4252-8f84-c37ab61ab1e8-19124362943_thumb250.jpg",
+  "temasEdicion": "c6ac85d3-df5a-4ac3-85b0-37742bcdb250"
 }

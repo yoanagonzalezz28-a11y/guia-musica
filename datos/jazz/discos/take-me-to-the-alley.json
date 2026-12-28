@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6cjMoruJCG0xsP8yv8ykg2",
-    "tituloEnSpotify": "Take Me To The Alley",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6cjMoruJCG0xsP8yv8ykg2"
   },
   "id": "take-me-to-the-alley",
   "titulo": "Take Me to the Alley",
@@ -84,13 +82,13 @@
       "musico": null,
       "nombre": "Darrell Crooks",
       "instrumento": "guitarra",
-      "nota": "temas 14"
+      "nota": "tema 14"
     },
     {
       "musico": null,
       "nombre": "Lalah Hathaway",
       "instrumento": "voz",
-      "nota": "temas 14"
+      "nota": "tema 14"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -123,7 +121,7 @@
       "duracion": 198
     },
     {
-      "titulo": "Take Me To The Alley",
+      "titulo": "Take Me to the Alley",
       "duracion": 317
     },
     {
@@ -131,7 +129,7 @@
       "duracion": 232
     },
     {
-      "titulo": "Consequence Of Love",
+      "titulo": "Consequence of Love",
       "duracion": 200
     },
     {
@@ -139,7 +137,7 @@
       "duracion": 275
     },
     {
-      "titulo": "More Than A Woman",
+      "titulo": "More Than a Woman",
       "duracion": 211
     },
     {
@@ -151,17 +149,27 @@
       "duracion": 337
     },
     {
-      "titulo": "Don't Be A Fool",
+      "titulo": "Don’t Be a Fool",
       "duracion": 272
     },
     {
-      "titulo": "Fan The Flames",
+      "titulo": "Fan the Flames",
       "duracion": 252
     },
     {
       "titulo": "French African Queen",
       "duracion": 225
+    },
+    {
+      "titulo": "Holding On",
+      "duracion": 255
+    },
+    {
+      "titulo": "Insanity",
+      "duracion": 303
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710704.ca.archive.org/0/items/mbid-3aec0ba1-8f2b-4e0e-95b3-dfa04d4762c8/mbid-3aec0ba1-8f2b-4e0e-95b3-dfa04d4762c8-41240819723_thumb250.jpg",
+  "temasEdicion": "825e4fc4-d0bf-4dda-a4b8-a9c402686f4b"
 }

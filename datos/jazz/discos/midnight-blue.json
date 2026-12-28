@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0hMuKAciHKinu4L3R4Ojjl",
-    "tituloEnSpotify": "Midnight Blue (The Rudy Van Gelder Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0hMuKAciHKinu4L3R4Ojjl"
   },
   "id": "midnight-blue",
   "titulo": "Midnight Blue",
@@ -73,7 +71,7 @@
     "Con Stanley Turrentine y Ray Barretto: blues nocturno, el disco que definió la guitarra soul jazz. Burrell toca la guitarra con un sonido limpio y bluesero, con Turrentine en saxo tenor y la conga de Barretto. En la ficha de Kenny Burrell es el disco que representa la etapa \"Soul jazz\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "88861537-d884-370c-800d-7b4a7aed782c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Midnight_Blue_(Kenny_Burrell_album)"
@@ -88,40 +86,34 @@
   "temas": [
     {
       "titulo": "Chitlins Con Carne",
-      "duracion": 330
+      "duracion": 326
     },
     {
-      "titulo": "Mule - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 417
+      "titulo": "Mule",
+      "duracion": 415
     },
     {
-      "titulo": "Soul Lament - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 164
+      "titulo": "Soul Lament",
+      "duracion": 160
     },
     {
-      "titulo": "Midnight Blue - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 242
+      "titulo": "Midnight Blue",
+      "duracion": 240
     },
     {
-      "titulo": "Wavy Gravy - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 348
+      "titulo": "Wavy Gravy",
+      "duracion": 345
     },
     {
-      "titulo": "Gee Baby, Ain't I Good To You - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 265
+      "titulo": "Gee Baby, Ain't I Good to You",
+      "duracion": 262
     },
     {
-      "titulo": "Saturday Night Blues - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 376
-    },
-    {
-      "titulo": "Kenny's Sound (Take 10) - Take 10 / Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 283
-    },
-    {
-      "titulo": "K Twist (Take 35) - Take 35 / Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 218
+      "titulo": "Saturday Night Blues",
+      "duracion": 375
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711302.ca.archive.org/0/items/mbid-08d4191f-05fe-42d6-aa48-070d4f739a72/mbid-08d4191f-05fe-42d6-aa48-070d4f739a72-46723991183_thumb250.jpg",
+  "temasEdicion": "fad95885-3da7-4dbd-8969-cb7c26be2e4d"
 }

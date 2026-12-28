@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5Pdyuk0PEwXvPUKgAwMP46",
-    "tituloEnSpotify": "Colour Yes (Special Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5Pdyuk0PEwXvPUKgAwMP46"
   },
   "id": "colour-yes",
   "titulo": "Colour Yes",
@@ -96,37 +94,31 @@
   ],
   "temas": [
     {
-      "titulo": "Colour Yes - Special Edition",
-      "duracion": 521
+      "titulo": "Colour Yes",
+      "duracion": 520
     },
     {
-      "titulo": "Together - Special Edition",
-      "duracion": 673
+      "titulo": "Together",
+      "duracion": 669
     },
     {
-      "titulo": "I've Found Joy - Special Edition",
-      "duracion": 339
+      "titulo": "I've Found Joy",
+      "duracion": 337
     },
     {
-      "titulo": "Mudita - Special Edition",
+      "titulo": "Mudita",
       "duracion": 322
     },
     {
-      "titulo": "I've Been Here Before - Special Edition",
-      "duracion": 791
+      "titulo": "I've Been Here Before",
+      "duracion": 789
     },
     {
-      "titulo": "Me and You - Special Edition",
-      "duracion": 404
-    },
-    {
-      "titulo": "It's What We Do (Bonus Track) - Special Edition",
-      "duracion": 463
-    },
-    {
-      "titulo": "Ai (Bonus Track) - Special Edition",
-      "duracion": 506
+      "titulo": "Me and You",
+      "duracion": 403
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710805.ca.archive.org/0/items/mbid-7fcb40d9-1c6d-4e96-821a-1f1c01411263/mbid-7fcb40d9-1c6d-4e96-821a-1f1c01411263-8630356450_thumb250.jpg",
+  "temasEdicion": "7fcb40d9-1c6d-4e96-821a-1f1c01411263"
 }

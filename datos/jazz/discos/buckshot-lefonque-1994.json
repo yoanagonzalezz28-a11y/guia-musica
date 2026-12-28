@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7c2fqypN7hrI0CyYxTFgCZ",
-    "tituloEnSpotify": "Buckshot Lefonque",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7c2fqypN7hrI0CyYxTFgCZ"
   },
   "id": "buckshot-lefonque-1994",
   "titulo": "Buckshot LeFonque",
@@ -203,48 +201,52 @@
   ],
   "temas": [
     {
-      "titulo": "Ladies & Gentlemen, Presenting . . .",
-      "duracion": 73
+      "titulo": "Ladies & Gentlemen, Presenting…",
+      "duracion": 74
     },
     {
       "titulo": "The Blackwidow Blues",
-      "duracion": 368
+      "duracion": 371
     },
     {
       "titulo": "I Know Why The Caged Bird Sings",
-      "duracion": 484
+      "duracion": 485
     },
     {
       "titulo": "Mona Lisas (And Mad Hatters)",
-      "duracion": 288
+      "duracion": 289
     },
     {
       "titulo": "Wonders & Signs",
-      "duracion": 332
+      "duracion": 334
     },
     {
-      "titulo": "Ain't It Funny",
-      "duracion": 402
+      "titulo": "Ain’t It Funny",
+      "duracion": 405
     },
     {
       "titulo": "Some Cow Fonque (More Tea, Vicar?)",
-      "duracion": 310
+      "duracion": 313
     },
     {
       "titulo": "Some Shit @ 78 BPM (The Scratch Opera)",
-      "duracion": 128
+      "duracion": 131
     },
     {
       "titulo": "Hotter Than Hot",
-      "duracion": 258
+      "duracion": 260
     },
     {
-      "titulo": "Blackwidow Blues",
-      "duracion": 384
+      "titulo": "Blackwidow",
+      "duracion": 274
     },
     {
-      "titulo": "Shoot The Piano Player",
-      "duracion": 10
+      "titulo": "Breakfast @ Denny’s",
+      "duracion": 385
+    },
+    {
+      "titulo": "Shoot the Piano Player",
+      "duracion": 11
     },
     {
       "titulo": "No Pain, No Gain",
@@ -252,16 +254,14 @@
     },
     {
       "titulo": "Sorry, Elton",
-      "duracion": 25
+      "duracion": 26
     },
     {
-      "titulo": ". . . And We Out",
-      "duracion": 126
-    },
-    {
-      "titulo": "Breakfast @ Denny's",
-      "duracion": 260
+      "titulo": "…And We Out",
+      "duracion": 127
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711006.ca.archive.org/0/items/mbid-04f9ee33-d824-31fd-857a-e48f92582a76/mbid-04f9ee33-d824-31fd-857a-e48f92582a76-15203022632_thumb250.jpg",
+  "temasEdicion": "7d5932c7-3e0d-49a6-b72b-77109757282c"
 }

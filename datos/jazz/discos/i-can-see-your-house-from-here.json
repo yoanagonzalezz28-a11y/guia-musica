@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6rrp2wRfrtYxuHM6N5Uavb",
-    "tituloEnSpotify": "I Can See Your House From Here",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6rrp2wRfrtYxuHM6N5Uavb"
   },
   "id": "i-can-see-your-house-from-here",
   "titulo": "I Can See Your House from Here",
@@ -38,7 +36,7 @@
     {
       "musico": "metheny",
       "nombre": "Pat Metheny",
-      "instrumento": "guitarra family"
+      "instrumento": "guitarras"
     },
     {
       "musico": "scofield",
@@ -90,11 +88,11 @@
       "duracion": 438
     },
     {
-      "titulo": "Everybody's Party",
+      "titulo": "Everybody’s Party",
       "duracion": 380
     },
     {
-      "titulo": "Message To My Friend",
+      "titulo": "Message to My Friend",
       "duracion": 373
     },
     {
@@ -102,7 +100,7 @@
       "duracion": 441
     },
     {
-      "titulo": "Say The Brother's Name",
+      "titulo": "Say the Brother’s Name",
       "duracion": 442
     },
     {
@@ -114,7 +112,7 @@
       "duracion": 329
     },
     {
-      "titulo": "One Way To Be",
+      "titulo": "One Way to Be",
       "duracion": 349
     },
     {
@@ -122,5 +120,7 @@
       "duracion": 420
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710707.ca.archive.org/0/items/mbid-31494bab-e804-489e-b79b-5fc303c401e3/mbid-31494bab-e804-489e-b79b-5fc303c401e3-14408655625_thumb250.jpg",
+  "temasEdicion": "03e66dfe-e341-4413-841e-3ae88ae445c0"
 }

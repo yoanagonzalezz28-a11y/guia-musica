@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7wnkO3e8Hj7ECrSliO6qQs",
-    "tituloEnSpotify": "La Saboteuse",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7wnkO3e8Hj7ECrSliO6qQs"
   },
   "id": "la-saboteuse",
   "titulo": "La Saboteuse",
@@ -133,23 +131,23 @@
     },
     {
       "titulo": "Misophonia",
-      "duracion": 74
+      "duracion": 73
     },
     {
-      "titulo": "The Space Between the Fish and the Moon",
+      "titulo": "The Space Between The Fish & The Moon",
       "duracion": 302
     },
     {
       "titulo": "La Saboteuse",
-      "duracion": 272
+      "duracion": 271
     },
     {
       "titulo": "Al Emadi",
-      "duracion": 376
+      "duracion": 375
     },
     {
       "titulo": "Inspiration Expiration",
-      "duracion": 62
+      "duracion": 61
     },
     {
       "titulo": "The Lost Pearl",
@@ -157,15 +155,15 @@
     },
     {
       "titulo": "Bloom",
-      "duracion": 308
+      "duracion": 307
     },
     {
       "titulo": "Beleille",
-      "duracion": 443
+      "duracion": 442
     },
     {
       "titulo": "Whirling",
-      "duracion": 43
+      "duracion": 42
     },
     {
       "titulo": "Organ Eternal",
@@ -176,5 +174,7 @@
       "duracion": 86
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711003.ca.archive.org/0/items/mbid-3c30118e-8630-4ec0-96e6-a210e97d5cc5/mbid-3c30118e-8630-4ec0-96e6-a210e97d5cc5-16801550598_thumb250.jpg",
+  "temasEdicion": "3c30118e-8630-4ec0-96e6-a210e97d5cc5"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0tsowrhCb9ezNEbhG7Xy0W",
-    "tituloEnSpotify": "Fuchsia Swing Song",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0tsowrhCb9ezNEbhG7Xy0W"
   },
   "id": "fuchsia-swing-song",
   "titulo": "Fuchsia Swing Song",
@@ -95,12 +93,14 @@
     },
     {
       "titulo": "Beatrice",
-      "duracion": 372
+      "duracion": 373
     },
     {
       "titulo": "Ellipsis",
-      "duracion": 461
+      "duracion": 463
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801801.us.archive.org/11/items/mbid-7665c119-6f02-4ab8-b0ff-96eda5782e6a/mbid-7665c119-6f02-4ab8-b0ff-96eda5782e6a-22211887696_thumb250.jpg",
+  "temasEdicion": "7665c119-6f02-4ab8-b0ff-96eda5782e6a"
 }

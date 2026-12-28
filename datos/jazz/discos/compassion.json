@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6KjStP02djmIgt35hkzUcz",
-    "tituloEnSpotify": "Compassion",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6KjStP02djmIgt35hkzUcz"
   },
   "id": "compassion",
   "titulo": "Compassion",
@@ -117,9 +115,11 @@
       "duracion": 190
     },
     {
-      "titulo": "Free Spirits / Drummer's Song",
+      "titulo": "Free Spirits / Drummer’s Song",
       "duracion": 435
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710108.ca.archive.org/0/items/mbid-31209d08-e5f1-4ee6-9734-4d5db1846abb/mbid-31209d08-e5f1-4ee6-9734-4d5db1846abb-38014813967_thumb250.jpg",
+  "temasEdicion": "31209d08-e5f1-4ee6-9734-4d5db1846abb"
 }

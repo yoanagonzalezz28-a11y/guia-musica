@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/01LjoVd39soQ63i3NKQiZO",
-    "tituloEnSpotify": "The Great American Songbook",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/01LjoVd39soQ63i3NKQiZO"
   },
   "id": "the-great-american-songbook",
   "titulo": "The Great American Songbook",
@@ -38,7 +36,7 @@
     {
       "musico": "carmen-mcrae",
       "nombre": "Carmen McRae",
-      "instrumento": "voz, piano on \"if the moon turns green\" and \"mr ugly\", liner notes"
+      "instrumento": "voz, piano en \"if the moon turns green\" y \"mr ugly\", notas del disco"
     },
     {
       "musico": null,
@@ -69,7 +67,7 @@
     "Estándares en vivo, con humor y mucha conversación con el público. Se grabó en un club de Los Ángeles con Joe Pass en guitarra. Es uno de los discos que el banco elige para conocer a Carmen McRae."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1f9be7b1-6613-3144-8c2a-6e9e45d399e5",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Great_American_Songbook_(Carmen_McRae_album)"
@@ -85,5 +83,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"The Great American Songbook (Carmen McRae album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn710701.ca.archive.org/0/items/mbid-a1dea5d4-5500-4074-8147-34f55d180b6f/mbid-a1dea5d4-5500-4074-8147-34f55d180b6f-10109936408_thumb250.jpg"
 }

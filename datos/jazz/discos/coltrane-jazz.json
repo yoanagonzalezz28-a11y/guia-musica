@@ -13,9 +13,7 @@
   "lugar": "Atlantic Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1rYvimVGwIQgc5IhBwLBuX",
-    "tituloEnSpotify": "Coltrane Jazz",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1rYvimVGwIQgc5IhBwLBuX"
   },
   "id": "coltrane-jazz",
   "titulo": "Coltrane Jazz",
@@ -104,36 +102,38 @@
   "temas": [
     {
       "titulo": "Little Old Lady",
-      "duracion": 268
+      "duracion": 266
     },
     {
       "titulo": "Village Blues",
-      "duracion": 324
+      "duracion": 323
     },
     {
       "titulo": "My Shining Hour",
-      "duracion": 289
+      "duracion": 293
     },
     {
       "titulo": "Fifth House",
-      "duracion": 284
+      "duracion": 282
     },
     {
       "titulo": "Harmonique",
-      "duracion": 254
+      "duracion": 252
     },
     {
       "titulo": "Like Sonny",
-      "duracion": 352
+      "duracion": 354
     },
     {
       "titulo": "I'll Wait and Pray",
-      "duracion": 206
+      "duracion": 216
     },
     {
       "titulo": "Some Other Blues",
-      "duracion": 340
+      "duracion": 336
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710705.ca.archive.org/0/items/mbid-c5c0ea6e-69eb-4bb5-ad12-ce992f61e7f9/mbid-c5c0ea6e-69eb-4bb5-ad12-ce992f61e7f9-11779530284_thumb250.jpg",
+  "temasEdicion": "1388c0db-e0f5-4729-bb4a-9b52e4c192da"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6M0IAJHwQ6dFNtTkFsXCJc",
-    "tituloEnSpotify": "Return To Forever",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6M0IAJHwQ6dFNtTkFsXCJc"
   },
   "id": "return-to-forever",
   "titulo": "Return to Forever",
@@ -84,21 +82,23 @@
   ],
   "temas": [
     {
-      "titulo": "Return To Forever",
-      "duracion": 725
+      "titulo": "Return to Forever",
+      "duracion": 727
     },
     {
       "titulo": "Crystal Silence",
-      "duracion": 415
+      "duracion": 419
     },
     {
       "titulo": "What Game Shall We Play Today",
-      "duracion": 266
+      "duracion": 270
     },
     {
       "titulo": "Sometime Ago / La Fiesta",
       "duracion": 1394
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721704.ca.archive.org/0/items/mbid-2f0ff863-0713-4925-a4eb-73216c612e71/mbid-2f0ff863-0713-4925-a4eb-73216c612e71-7819233195_thumb250.jpg",
+  "temasEdicion": "2f0ff863-0713-4925-a4eb-73216c612e71"
 }

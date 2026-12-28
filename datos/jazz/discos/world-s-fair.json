@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1YlIUjf2RiZfLzvK7Db7mi",
-    "tituloEnSpotify": "World's Fair",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1YlIUjf2RiZfLzvK7Db7mi"
   },
   "id": "world-s-fair",
   "titulo": "World's Fair",
@@ -43,7 +41,7 @@
     {
       "musico": null,
       "nombre": "Matt Munisteri",
-      "instrumento": "producing"
+      "instrumento": "producción"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -68,7 +66,7 @@
   ],
   "temas": [
     {
-      "titulo": "40's",
+      "titulo": "40’s",
       "duracion": 230
     },
     {
@@ -116,5 +114,7 @@
       "duracion": 180
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721604.ca.archive.org/0/items/mbid-2d869fa3-a306-4b77-add7-9b37cd876bcc/mbid-2d869fa3-a306-4b77-add7-9b37cd876bcc-32219129391_thumb250.jpg",
+  "temasEdicion": "094bc8ef-36a5-45fb-b75b-377806ac6632"
 }

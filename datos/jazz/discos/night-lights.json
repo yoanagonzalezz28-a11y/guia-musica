@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1uJ9OJIgmgj4ta8xjq9nEJ",
-    "tituloEnSpotify": "Night Lights (Expanded Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1uJ9OJIgmgj4ta8xjq9nEJ"
   },
   "id": "night-lights",
   "titulo": "Night Lights",
@@ -64,7 +62,7 @@
       "musico": null,
       "nombre": "Gary Mulligan",
       "instrumento": "saxo barítono, piano",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": "jim-hall",
@@ -95,32 +93,30 @@
   "temas": [
     {
       "titulo": "Night Lights",
-      "duracion": 298
+      "duracion": 290
     },
     {
-      "titulo": "Morning Of The Carnival - From \"Black Orpheus\"",
-      "duracion": 331
+      "titulo": "Morning of the Carnival From \" Black Orpheus \"",
+      "duracion": 324
     },
     {
-      "titulo": "In The Wee Small Hours Of The Morning",
-      "duracion": 340
+      "titulo": "Wee Small Hours",
+      "duracion": 334
     },
     {
-      "titulo": "Prelude In E Minor",
-      "duracion": 257
+      "titulo": "Prelude in E Minor",
+      "duracion": 252
     },
     {
-      "titulo": "Festival Minor",
-      "duracion": 411
+      "titulo": "Festive Minor",
+      "duracion": 404
     },
     {
       "titulo": "Tell Me When",
-      "duracion": 250
-    },
-    {
-      "titulo": "Night Lights - 1965 Version",
-      "duracion": 176
+      "duracion": 244
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721606.ca.archive.org/0/items/mbid-49e80539-78e8-4ad4-81b2-0b3e3cb26fbc/mbid-49e80539-78e8-4ad4-81b2-0b3e3cb26fbc-33737624503_thumb250.jpg",
+  "temasEdicion": "49e80539-78e8-4ad4-81b2-0b3e3cb26fbc"
 }

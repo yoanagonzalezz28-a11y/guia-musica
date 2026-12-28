@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0vu5L2gfSjVzOSap7VgJdt",
-    "tituloEnSpotify": "Elegance (Intégrale Romane, vol. 6)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0vu5L2gfSjVzOSap7VgJdt"
   },
   "id": "elegance-stochelo",
   "titulo": "Élégance",
@@ -52,7 +50,7 @@
     "Dúo de guitarras con el francés Romane, otro maestro del estilo. Los dos se reparten solos y acompañamientos en temas propios y del repertorio de Django. Es el primero de varios discos que grabaron juntos."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "13954772-2dec-436c-bb3e-a70305ff2298",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -60,5 +58,6 @@
   "respaldo": [],
   "fuentes": [
     "wp-stochelo-rosenberg"
-  ]
+  ],
+  "portada": "https://dn711301.ca.archive.org/0/items/mbid-4c5fb5aa-f9b0-44a3-aab4-8b1474a06308/mbid-4c5fb5aa-f9b0-44a3-aab4-8b1474a06308-41633324358_thumb250.jpg"
 }

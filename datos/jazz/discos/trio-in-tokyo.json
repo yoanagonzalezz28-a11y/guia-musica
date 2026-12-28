@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4l9563q5rAjwORXyeUauwf",
-    "tituloEnSpotify": "Trio in Tokyo (Live)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4l9563q5rAjwORXyeUauwf"
   },
   "id": "trio-in-tokyo",
   "titulo": "Trio in Tokyo",
@@ -73,37 +71,39 @@
   ],
   "temas": [
     {
-      "titulo": "Training - Live",
-      "duracion": 279
+      "titulo": "Training",
+      "duracion": 280
     },
     {
-      "titulo": "September Second - Live",
+      "titulo": "September Second",
       "duracion": 319
     },
     {
-      "titulo": "Home - Live",
+      "titulo": "Home",
       "duracion": 558
     },
     {
-      "titulo": "Little Peace in C for U - Live",
+      "titulo": "Little Peace in C for U",
       "duracion": 450
     },
     {
-      "titulo": "Love Letter - Live",
+      "titulo": "Love Letter",
       "duracion": 547
     },
     {
-      "titulo": "Cantabile - Live",
+      "titulo": "Cantabile",
       "duracion": 468
     },
     {
-      "titulo": "Colors - Live",
+      "titulo": "Colors",
       "duracion": 649
     },
     {
-      "titulo": "So What - Live",
-      "duracion": 450
+      "titulo": "So What",
+      "duracion": 454
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711109.ca.archive.org/0/items/mbid-ed7b1841-a59c-3a86-8239-ff057cc32dea/mbid-ed7b1841-a59c-3a86-8239-ff057cc32dea-17036720508_thumb250.jpg",
+  "temasEdicion": "b4109b5f-1548-456b-9410-57329eeb5232"
 }

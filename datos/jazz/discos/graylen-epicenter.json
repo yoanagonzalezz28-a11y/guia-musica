@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6KsTMmsLNKpyIE47LvxupN",
-    "tituloEnSpotify": "Graylen Epicenter",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6KsTMmsLNKpyIE47LvxupN"
   },
   "id": "graylen-epicenter",
   "titulo": "Graylen Epicenter",
@@ -131,14 +129,14 @@
   "temas": [
     {
       "titulo": "All of Time",
-      "duracion": 599
+      "duracion": 600
     },
     {
       "titulo": "Graylen Epicenter",
-      "duracion": 755
+      "duracion": 756
     },
     {
-      "titulo": "Equality At Low Levels",
+      "titulo": "Equality at Low Levels",
       "duracion": 502
     },
     {
@@ -166,9 +164,11 @@
       "duracion": 433
     },
     {
-      "titulo": "Waking To Waves",
+      "titulo": "Waking to Waves",
       "duracion": 332
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800707.us.archive.org/28/items/mbid-9d987a85-f03a-4e37-8cbd-56369d947830/mbid-9d987a85-f03a-4e37-8cbd-56369d947830-18454181887_thumb250.jpg",
+  "temasEdicion": "9d987a85-f03a-4e37-8cbd-56369d947830"
 }

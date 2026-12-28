@@ -13,9 +13,7 @@
   "lugar": "Plaza Sound Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/21MwutDKP7rW8alOm5Pl0W",
-    "tituloEnSpotify": "So Much Guitar! [Original Jazz Classics Remasters]",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/21MwutDKP7rW8alOm5Pl0W"
   },
   "id": "so-much-guitar",
   "titulo": "So Much Guitar!",
@@ -88,36 +86,38 @@
   "temas": [
     {
       "titulo": "Twisted Blues",
-      "duracion": 338
+      "duracion": 345
     },
     {
       "titulo": "Cotton Tail",
-      "duracion": 222
+      "duracion": 223
     },
     {
       "titulo": "I Wish I Knew",
-      "duracion": 330
+      "duracion": 332
     },
     {
-      "titulo": "I'm Just A Lucky So And So",
-      "duracion": 357
+      "titulo": "I'm Just a Lucky So and So",
+      "duracion": 359
     },
     {
       "titulo": "Repetition",
-      "duracion": 236
+      "duracion": 241
     },
     {
-      "titulo": "Something Like Bags",
-      "duracion": 289
+      "titulo": "Somethin' Like Bags",
+      "duracion": 291
     },
     {
       "titulo": "While We're Young",
-      "duracion": 138
+      "duracion": 140
     },
     {
-      "titulo": "One For My Baby (And One More For The Road)",
-      "duracion": 464
+      "titulo": "One for My Baby (And One More for the Road)",
+      "duracion": 461
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710601.ca.archive.org/0/items/mbid-ff4571a2-21e2-49ea-8528-1c345f53c693/mbid-ff4571a2-21e2-49ea-8528-1c345f53c693-15179726321_thumb250.jpg",
+  "temasEdicion": "873f4a00-da9e-4c77-ac26-0b4ebce9947e"
 }

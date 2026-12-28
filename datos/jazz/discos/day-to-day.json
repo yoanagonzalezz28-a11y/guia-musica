@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3yHFnO5am00saXw3WPBNpD",
-    "tituloEnSpotify": "Day To Day",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3yHFnO5am00saXw3WPBNpD"
   },
   "id": "day-to-day",
   "titulo": "Day to Day",
@@ -49,7 +47,7 @@
     {
       "musico": "korwar",
       "nombre": "Sarathy Korwar",
-      "instrumento": "batería, electronic instruments, tabla"
+      "instrumento": "batería, instrumentos electrónicos, tabla"
     },
     {
       "musico": null,
@@ -64,14 +62,14 @@
     {
       "musico": null,
       "nombre": "Salim Gulammohammad Sidi",
-      "instrumento": "musical bow, voz",
+      "instrumento": "arco musical, voz",
       "nota": "temas 1, 3"
     },
     {
       "musico": null,
       "nombre": "Jaideep Vaidya",
       "instrumento": "voz",
-      "nota": "temas 5"
+      "nota": "tema 5"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -116,7 +114,7 @@
       "duracion": 229
     },
     {
-      "titulo": "Indefinite Leave To Remain",
+      "titulo": "Indefinite Leave to Remain",
       "duracion": 350
     },
     {
@@ -128,9 +126,11 @@
       "duracion": 73
     },
     {
-      "titulo": "Mawra - Transcendence",
+      "titulo": "Mawra (Transcendence)",
       "duracion": 298
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710301.ca.archive.org/0/items/mbid-e9efed61-f568-42d0-98aa-8d3b801c853f/mbid-e9efed61-f568-42d0-98aa-8d3b801c853f-14141795590_thumb250.jpg",
+  "temasEdicion": "7b0f0fcd-f6a7-40cd-b8ef-e31387384ed5"
 }

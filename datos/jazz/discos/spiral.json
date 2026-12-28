@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1qVEIg5Tpg7evmtSuJei3b",
-    "tituloEnSpotify": "Spiral",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1qVEIg5Tpg7evmtSuJei3b"
   },
   "id": "spiral",
   "titulo": "Spiral",
@@ -64,7 +62,7 @@
     "Piano vertiginoso en temas largos y virtuosos, con Anthony Jackson y Martin Valihora. Jackson toca un bajo eléctrico de seis cuerdas, y el disco incluye una suite en varias partes. Es uno de los discos que el banco elige para conocer a Hiromi."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d9fa90c7-89a1-3058-80bb-e4de88069e02",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Spiral_(Hiromi_album)"
@@ -75,5 +73,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Spiral (Hiromi album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn710308.ca.archive.org/0/items/mbid-1c52ca6f-774b-41cf-b20d-995a009500e1/mbid-1c52ca6f-774b-41cf-b20d-995a009500e1-14121848569_thumb250.jpg"
 }

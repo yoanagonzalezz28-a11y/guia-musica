@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6Kcb6jbhPpCR0snWJCuK5O",
-    "tituloEnSpotify": "Divine Revelation",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6Kcb6jbhPpCR0snWJCuK5O"
   },
   "id": "divine-revelation",
   "titulo": "Divine Revelation",
@@ -44,19 +42,19 @@
       "musico": null,
       "nombre": "Jimmy Vass",
       "instrumento": "flauta, saxo soprano, saxo alto",
-      "nota": "temas track 5, tracks 1 & 3, tracks 4–6"
+      "nota": "temas 5, 1 y 3, 4–6"
     },
     {
       "musico": null,
       "nombre": "Chris White",
       "instrumento": "bajo",
-      "nota": "temas tracks 1 & 3–6"
+      "nota": "temas 1 y 3–6"
     },
     {
       "musico": null,
       "nombre": "Leroy Williams",
       "instrumento": "batería",
-      "nota": "temas tracks 1 & 3–6"
+      "nota": "temas 1 y 3–6"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -82,7 +80,7 @@
   "temas": [
     {
       "titulo": "Snake Hip Waltz",
-      "duracion": 297
+      "duracion": 298
     },
     {
       "titulo": "Here's That Rainy Day",
@@ -98,12 +96,14 @@
     },
     {
       "titulo": "Divine Revelation",
-      "duracion": 1498
+      "duracion": 1499
     },
     {
-      "titulo": "July 10th - Alternate Take",
-      "duracion": 411
+      "titulo": "July 10th (alternative version)",
+      "duracion": 397
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710006.ca.archive.org/0/items/mbid-4bb91cd7-7b8f-4ce2-a94f-e80b84064b37/mbid-4bb91cd7-7b8f-4ce2-a94f-e80b84064b37-33158655943_thumb250.jpg",
+  "temasEdicion": "5c773088-8c0e-466e-891b-17690508c746"
 }

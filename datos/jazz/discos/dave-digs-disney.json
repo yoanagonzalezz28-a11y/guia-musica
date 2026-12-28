@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/48H5vwzJKJ0ljbGrlqLJp5",
-    "tituloEnSpotify": "Dave Digs Disney (Legacy Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/48H5vwzJKJ0ljbGrlqLJp5"
   },
   "id": "dave-digs-disney",
   "titulo": "Dave Digs Disney",
@@ -78,89 +76,31 @@
   ],
   "temas": [
     {
-      "titulo": "Alice in Wonderland - Mono Version",
-      "duracion": 566
+      "titulo": "Alice in Wonderland",
+      "duracion": 569
     },
     {
-      "titulo": "Give a Little Whistle - Mono Version",
-      "duracion": 454
+      "titulo": "Give a Little Whistle",
+      "duracion": 457
     },
     {
-      "titulo": "Heigh-Ho (The Dwarfs' Marching Song) - Mono Version",
-      "duracion": 236
+      "titulo": "Heigh-Ho",
+      "duracion": 239
     },
     {
-      "titulo": "When You Wish Upon a Star - Mono Version",
-      "duracion": 290
+      "titulo": "When You Wish Upon a Star",
+      "duracion": 292
     },
     {
-      "titulo": "Some Day My Prince Will Come - Mono Version",
-      "duracion": 497
+      "titulo": "Someday My Prince Will Come",
+      "duracion": 499
     },
     {
-      "titulo": "One Song - Mono Version",
-      "duracion": 300
-    },
-    {
-      "titulo": "Very Good Advice - Mono Version",
-      "duracion": 332
-    },
-    {
-      "titulo": "So This Is Love - Mono Version",
-      "duracion": 355
-    },
-    {
-      "titulo": "Alice in Wonderland - Stereo Version",
-      "duracion": 565
-    },
-    {
-      "titulo": "Give A Little Whistle - Stereo Version",
-      "duracion": 454
-    },
-    {
-      "titulo": "Heigh-Ho (The Dwarfs' Marching Song) - Stereo Version",
-      "duracion": 262
-    },
-    {
-      "titulo": "When You Wish Upon a Star - Stereo Version",
-      "duracion": 293
-    },
-    {
-      "titulo": "Someday My Prince Will Come - Stereo Version",
-      "duracion": 493
-    },
-    {
-      "titulo": "One Song - Stereo Version",
-      "duracion": 294
-    },
-    {
-      "titulo": "Very Good Advice - Stereo Version",
-      "duracion": 333
-    },
-    {
-      "titulo": "So This Is Love - previously unreleased alternate take",
-      "duracion": 272
-    },
-    {
-      "titulo": "Heigh-Ho (The Dwarfs' Marching Song) - alternate take",
-      "duracion": 256
-    },
-    {
-      "titulo": "When You Wish Upon A Star - alternate take",
-      "duracion": 346
-    },
-    {
-      "titulo": "Someday My Prince Will Come - alternate take",
-      "duracion": 315
-    },
-    {
-      "titulo": "So This Is Love - alternate take",
-      "duracion": 276
-    },
-    {
-      "titulo": "One Song - Mono Version",
-      "duracion": 278
+      "titulo": "One Song",
+      "duracion": 299
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800107.us.archive.org/9/items/mbid-7ae56823-881e-43e9-91dd-9ef49cec1aab/mbid-7ae56823-881e-43e9-91dd-9ef49cec1aab-10807040767_thumb250.jpg",
+  "temasEdicion": "a8262e5f-45d4-49f7-b90c-8bdfde80399a"
 }

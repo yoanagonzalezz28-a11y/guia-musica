@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4st3DsIytNctEzEt9CDBJy",
-    "tituloEnSpotify": "The Pilgrim And The Stars",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4st3DsIytNctEzEt9CDBJy"
   },
   "id": "the-pilgrim-and-the-stars",
   "titulo": "The Pilgrim and the Stars",
@@ -76,7 +74,7 @@
   ],
   "temas": [
     {
-      "titulo": "The Pilgrim And The Stars",
+      "titulo": "The Pilgrim and the Stars",
       "duracion": 583
     },
     {
@@ -88,21 +86,23 @@
       "duracion": 557
     },
     {
-      "titulo": "Pesce Naufrago",
+      "titulo": "Pesce naufrago",
       "duracion": 312
     },
     {
       "titulo": "Surprise Hotel",
-      "duracion": 112
+      "duracion": 111
     },
     {
-      "titulo": "By The Sea",
+      "titulo": "By the Sea",
       "duracion": 286
     },
     {
       "titulo": "Blancasnow",
-      "duracion": 410
+      "duracion": 408
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711307.ca.archive.org/0/items/mbid-a883e0a0-1ab3-4469-ab34-eb0e0780c41a/mbid-a883e0a0-1ab3-4469-ab34-eb0e0780c41a-18287492692_thumb250.jpg",
+  "temasEdicion": "a883e0a0-1ab3-4469-ab34-eb0e0780c41a"
 }

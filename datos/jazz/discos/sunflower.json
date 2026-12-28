@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3f9HIxd5SigGwmRNR2m4JO",
-    "tituloEnSpotify": "Sunflower (CTI Records 40th Anniversary Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3f9HIxd5SigGwmRNR2m4JO"
   },
   "id": "sunflower",
   "titulo": "Sunflower",
@@ -78,7 +76,7 @@
     {
       "musico": null,
       "nombre": "Phil Bodner",
-      "instrumento": "flauta, flauta alto, piccolo, corno inglés",
+      "instrumento": "flauta, flauta alto, flautín, corno inglés",
       "nota": "en \"For Someone I Love\""
     },
     {
@@ -199,24 +197,22 @@
   "temas": [
     {
       "titulo": "For Someone I Love",
-      "duracion": 601
+      "duracion": 608
     },
     {
-      "titulo": "What Are You Doing The Rest Of Your Life?",
-      "duracion": 416
+      "titulo": "What Are You Doing the Rest of Your Life?",
+      "duracion": 415
     },
     {
-      "titulo": "People Make The World Go Round",
-      "duracion": 504
+      "titulo": "People Make the World Go Round",
+      "duracion": 503
     },
     {
       "titulo": "Sunflower",
-      "duracion": 532
-    },
-    {
-      "titulo": "SKJ",
-      "duracion": 407
+      "duracion": 530
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710207.ca.archive.org/0/items/mbid-746ef834-f54d-4996-a9f1-6811eee74796/mbid-746ef834-f54d-4996-a9f1-6811eee74796-30661654990_thumb250.jpg",
+  "temasEdicion": "746ef834-f54d-4996-a9f1-6811eee74796"
 }

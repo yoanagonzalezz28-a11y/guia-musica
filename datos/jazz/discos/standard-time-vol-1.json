@@ -14,10 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6tDA8wJvkFgz3UDVW0pXat",
-    "tituloEnSpotify": "Marsalis Standard Time - Volume I",
-    "via": "api-spotify",
-    "porSimilitud": true
+    "url": "https://open.spotify.com/album/6tDA8wJvkFgz3UDVW0pXat"
   },
   "id": "standard-time-vol-1",
   "titulo": "Standard Time, Vol. 1",
@@ -65,7 +62,7 @@
     "Estándares tocados con un cuarteto de precisión casi clásica. Marsalis toca la trompeta con Marcus Roberts, Bob Hurst y Jeff \"Tain\" Watts, en estándares con arreglos muy cuidados. Es uno de los discos que el banco elige para conocer a Wynton Marsalis."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "f2427193-b934-38e4-9dda-a04046632950",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -76,5 +73,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn710900.ca.archive.org/0/items/mbid-6064b8b6-f4d1-43df-be6e-fa8c092e90d3/mbid-6064b8b6-f4d1-43df-be6e-fa8c092e90d3-12022381497_thumb250.jpg"
 }

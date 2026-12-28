@@ -2,6 +2,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { revisarMapa } from './mapas.mjs';
+import { PORTADA } from './tapas.mjs';
 
 export const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const leer = f => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -21,6 +23,7 @@ export function cargarGenero(id) {
     comparaciones: coleccion(path.join(dir, 'comparaciones')),
     podcasts: coleccion(path.join(dir, 'podcasts')),
     audiovisual: coleccion(path.join(dir, 'audiovisual')),
+    mapas: coleccion(path.join(dir, 'mapas')),
   };
   g.por = {
     corriente: new Map(g.corrientes.map(x => [x.id, x])),
@@ -125,6 +128,7 @@ export function discosRepetidos(discos) {
   }
   return [...pares.values()].map(p => ({ ids: p.ids, motivo: [...p.motivos].join(' y ') }));
 }
+const CAMPOS_SPOTIFY = new Set(['estado', 'url', 'consulta', 'motivo', 'alternativas', 'dentroDe', 'via', 'tituloEnYoutube']);
 const REV = new Set(['borrador', 'revisado']);
 
 export function validar(g, fuentes) {
@@ -211,6 +215,10 @@ export function validar(g, fuentes) {
       if (m.musico) existe(d, g.por.musico, m.musico, 'músico');
       if (!m.nombre || !m.instrumento) aviso(d, 'cada músico necesita nombre e instrumento');
     });
+    if (x.portada && (!PORTADA.test(x.portada) || !x.ids.musicbrainz)) err(d, 'la portada necesita el id de MusicBrainz y una dirección de archive.org');
+    if (x.temas && !(x.temasFuente && x.temas.length && x.temas.every(t => t.titulo))) err(d, 'la lista de temas está incompleta');
+    // De Spotify se guarda solo el link: sus condiciones no dejan guardar datos de su API.
+    for (const k of Object.keys(x.spotify)) if (!CAMPOS_SPOTIFY.has(k)) err(d, `spotify.${k} no va en los datos`);
     if (x.spotify.estado === 'verificado') {
       if (!/^https:\/\/open\.spotify\.com\/album\/[A-Za-z0-9]{22}$/.test(x.spotify.url || '')) err(d, 'link de Spotify con formato inválido');
     } else if (x.spotify.estado === 'busqueda') {
@@ -287,6 +295,9 @@ export function validar(g, fuentes) {
     existe(d, g.por.corriente, c.b, 'corriente');
     c.escuchaParalela.forEach(p => { existe(d, g.por.disco, p.a.disco, 'disco'); existe(d, g.por.disco, p.b.disco, 'disco'); });
   }
+
+  // Mapas de conexiones: frena si dos discos seguidos no comparten ningún músico.
+  g.mapas.forEach(m => errores.push(...revisarMapa(m, g)));
 
   return { errores, avisos };
 }

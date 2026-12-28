@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/21c7ulNJzCSDIelgGBA1QF",
-    "tituloEnSpotify": "Bacchanal",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/21c7ulNJzCSDIelgGBA1QF"
   },
   "id": "bacchanal",
   "titulo": "Bacchanal",
@@ -91,11 +89,11 @@
       "duracion": 259
     },
     {
-      "titulo": "Theme From \"Valley of the Dolls\"",
+      "titulo": "(Theme From) Valley of the Dolls",
       "duracion": 231
     },
     {
-      "titulo": "Bacchanal",
+      "titulo": "Bacchannal",
       "duracion": 298
     },
     {
@@ -115,5 +113,7 @@
       "duracion": 200
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710604.ca.archive.org/0/items/mbid-fa2a6a42-7736-4311-a06c-e6743e5168ed/mbid-fa2a6a42-7736-4311-a06c-e6743e5168ed-13510064845_thumb250.jpg",
+  "temasEdicion": "fa2a6a42-7736-4311-a06c-e6743e5168ed"
 }

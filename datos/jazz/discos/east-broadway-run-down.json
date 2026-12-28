@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6VFSJ5bKlJaZBbJaMPYTXQ",
-    "tituloEnSpotify": "East Broadway Run Down",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6VFSJ5bKlJaZBbJaMPYTXQ"
   },
   "id": "east-broadway-run-down",
   "titulo": "East Broadway Run Down",
@@ -92,13 +90,15 @@
       "duracion": 1225
     },
     {
-      "titulo": "Blessing In Disguise",
-      "duracion": 743
+      "titulo": "Blessing in Disguise",
+      "duracion": 744
     },
     {
-      "titulo": "We Kiss In A Shadow",
-      "duracion": 337
+      "titulo": "We Kiss in a Shadow",
+      "duracion": 335
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721807.ca.archive.org/0/items/mbid-ed1fd9bc-33b0-4cfb-b8c6-f386d09b46b6/mbid-ed1fd9bc-33b0-4cfb-b8c6-f386d09b46b6-32223960535_thumb250.jpg",
+  "temasEdicion": "ed1fd9bc-33b0-4cfb-b8c6-f386d09b46b6"
 }

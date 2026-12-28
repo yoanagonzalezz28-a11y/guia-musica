@@ -13,9 +13,7 @@
   "lugar": "Casa de los Coltrane, Dix Hills, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2zZ8GEFfH3HrIRC5UPyJRy",
-    "tituloEnSpotify": "A Monastic Trio",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2zZ8GEFfH3HrIRC5UPyJRy"
   },
   "id": "a-monastic-trio",
   "titulo": "A Monastic Trio",
@@ -89,41 +87,31 @@
   ],
   "temas": [
     {
-      "titulo": "Lord Help Me To Be",
-      "duracion": 454
-    },
-    {
-      "titulo": "The Sun",
-      "duracion": 245
-    },
-    {
       "titulo": "Ohnedaruth",
-      "duracion": 473
+      "duracion": 475
     },
     {
       "titulo": "Gospel Trane",
+      "duracion": 410
+    },
+    {
+      "titulo": "I Want to See You",
       "duracion": 408
     },
     {
-      "titulo": "I Want To See You",
-      "duracion": 406
-    },
-    {
       "titulo": "Lovely Sky Boat",
-      "duracion": 415
+      "duracion": 417
     },
     {
       "titulo": "Oceanic Beloved",
-      "duracion": 262
+      "duracion": 263
     },
     {
       "titulo": "Atomic Peace",
-      "duracion": 356
-    },
-    {
-      "titulo": "Altruvista",
-      "duracion": 416
+      "duracion": 358
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710708.ca.archive.org/0/items/mbid-bbc39f40-3c81-4af3-bbdb-c662925e69eb/mbid-bbc39f40-3c81-4af3-bbdb-c662925e69eb-18788095699_thumb250.jpg",
+  "temasEdicion": "bbc39f40-3c81-4af3-bbdb-c662925e69eb"
 }

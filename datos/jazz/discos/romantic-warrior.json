@@ -13,8 +13,7 @@
   "lugar": "Caribou Ranch, Colorado",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2mLtPMLV5nWE0rzjVvcEmt",
-    "tituloEnSpotify": "Romantic Warrior"
+    "url": "https://open.spotify.com/album/2mLtPMLV5nWE0rzjVvcEmt"
   },
   "id": "romantic-warrior",
   "titulo": "Romantic Warrior",
@@ -80,29 +79,31 @@
   ],
   "temas": [
     {
-      "titulo": "Medieval Overture - Instrumental",
+      "titulo": "Medieval Overture",
       "duracion": 314
     },
     {
-      "titulo": "Sorceress - Instrumental",
+      "titulo": "Sorceress",
       "duracion": 454
     },
     {
-      "titulo": "The Romantic Warrior - Instrumental",
+      "titulo": "The Romantic Warrior",
       "duracion": 652
     },
     {
-      "titulo": "Majestic Dance - Instrumental",
+      "titulo": "Majestic Dance",
       "duracion": 301
     },
     {
-      "titulo": "The Magician - Instrumental",
+      "titulo": "The Magician",
       "duracion": 329
     },
     {
-      "titulo": "Duel of the Jester and the Tyrant - (Pt. 1 & Pt. 2) [Instrumental]",
-      "duracion": 686
+      "titulo": "Duel of the Jester and the Tyrant, Parts I & II",
+      "duracion": 687
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710201.ca.archive.org/0/items/mbid-667fd7f4-9173-44dc-9713-7a696659f343/mbid-667fd7f4-9173-44dc-9713-7a696659f343-44124537257_thumb250.jpg",
+  "temasEdicion": "545472bb-a394-4101-9a3f-9bb51b11bbc4"
 }

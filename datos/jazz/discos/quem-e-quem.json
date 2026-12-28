@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6GEO5pSp3ojwIm9vZqTtRd",
-    "tituloEnSpotify": "Quem É Quem",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6GEO5pSp3ojwIm9vZqTtRd"
   },
   "id": "quem-e-quem",
   "titulo": "Quem é Quem",
@@ -78,52 +76,54 @@
   "temas": [
     {
       "titulo": "Chorou, Chorou",
-      "duracion": 161
+      "duracion": 165
     },
     {
       "titulo": "Terremoto",
-      "duracion": 148
+      "duracion": 150
     },
     {
-      "titulo": "Amazonas",
+      "titulo": "Amazonas (Keep Talking)",
       "duracion": 130
     },
     {
-      "titulo": "Fim De Sonho",
-      "duracion": 219
+      "titulo": "Fim de Sonho",
+      "duracion": 222
     },
     {
       "titulo": "A Rã",
-      "duracion": 152
+      "duracion": 155
     },
     {
       "titulo": "Ahiê",
-      "duracion": 172
+      "duracion": 235
     },
     {
       "titulo": "Cala Boca Menino",
+      "duracion": 145
+    },
+    {
+      "titulo": "Nana das Águas",
       "duracion": 143
     },
     {
-      "titulo": "Nanã Das Águas",
-      "duracion": 140
-    },
-    {
       "titulo": "Me Deixa",
-      "duracion": 139
+      "duracion": 138
     },
     {
-      "titulo": "Até Quem Sabe",
-      "duracion": 131
+      "titulo": "Até Quem Sabe?",
+      "duracion": 132
     },
     {
       "titulo": "Mentiras",
-      "duracion": 256
+      "duracion": 264
     },
     {
       "titulo": "Cadê Jodel?",
-      "duracion": 121
+      "duracion": 126
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia803109.us.archive.org/19/items/mbid-f68c12c9-461d-4856-ae75-2053e4007d02/mbid-f68c12c9-461d-4856-ae75-2053e4007d02-19352115283_thumb250.jpg",
+  "temasEdicion": "f68c12c9-461d-4856-ae75-2053e4007d02"
 }

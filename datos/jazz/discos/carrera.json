@@ -15,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3qb7sxKyLeOI1ZPz9VAPhY",
-    "tituloEnSpotify": "Carrera",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3qb7sxKyLeOI1ZPz9VAPhY"
   },
   "id": "carrera",
   "titulo": "Carrera",
@@ -65,7 +63,7 @@
     "Su disco más folclórico: zambas y chacareras para big band. Klein escribe para su big band Los Guachos ritmos de folclore argentino con armonía de jazz contemporáneo. Está entre los discos esenciales de Guillermo Klein."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "6fa06ee5-4e8a-4cb5-aa04-0c620e013722",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -111,7 +109,7 @@
       "duracion": 197
     },
     {
-      "titulo": "Piano Sonata Op. 22 (1st Mouvement)",
+      "titulo": "Piano Sonata, op. 22 (first movement)",
       "duracion": 327
     },
     {
@@ -119,5 +117,7 @@
       "duracion": 264
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710202.ca.archive.org/0/items/mbid-c452b77a-84ab-4179-9e03-21e3351a159f/mbid-c452b77a-84ab-4179-9e03-21e3351a159f-37227279532_thumb250.jpg",
+  "temasEdicion": "c452b77a-84ab-4179-9e03-21e3351a159f"
 }

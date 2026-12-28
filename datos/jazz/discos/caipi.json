@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4hGFe2LHZwWoZFGhKmJD9m",
-    "tituloEnSpotify": "Caipi",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4hGFe2LHZwWoZFGhKmJD9m"
   },
   "id": "caipi",
   "titulo": "Caipi",
@@ -44,7 +42,7 @@
       "musico": null,
       "nombre": "Eric Clapton",
       "instrumento": "guitarra",
-      "nota": "temas 8"
+      "nota": "tema 8"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -70,11 +68,11 @@
   "temas": [
     {
       "titulo": "Caipi",
-      "duracion": 237
+      "duracion": 236
     },
     {
       "titulo": "Kama",
-      "duracion": 270
+      "duracion": 269
     },
     {
       "titulo": "Casio Vanguard",
@@ -82,23 +80,23 @@
     },
     {
       "titulo": "Summer Song",
-      "duracion": 302
+      "duracion": 342
     },
     {
       "titulo": "Chromatic B",
-      "duracion": 286
+      "duracion": 285
     },
     {
       "titulo": "Hold On",
-      "duracion": 333
+      "duracion": 332
     },
     {
       "titulo": "Ezra",
-      "duracion": 378
+      "duracion": 377
     },
     {
       "titulo": "Little Dream",
-      "duracion": 304
+      "duracion": 303
     },
     {
       "titulo": "Casio Escher",
@@ -106,12 +104,14 @@
     },
     {
       "titulo": "Interscape",
-      "duracion": 347
+      "duracion": 346
     },
     {
       "titulo": "Little B",
       "duracion": 376
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721908.ca.archive.org/0/items/mbid-2f4b5074-bdc3-43c9-ad78-f92667e53077/mbid-2f4b5074-bdc3-43c9-ad78-f92667e53077-37527714055_thumb250.jpg",
+  "temasEdicion": "0abeb70f-6727-4917-851a-bfb3bd200dbd"
 }

@@ -13,9 +13,7 @@
   "lugar": "Fugazi Hall, San Francisco, sin público",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1057gGpzI3MzGn8OGvvFVR",
-    "tituloEnSpotify": "Thelonious Alone In San Francisco (Remastered 2026)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1057gGpzI3MzGn8OGvvFVR"
   },
   "id": "thelonious-alone-in-san-francisco",
   "titulo": "Thelonious Alone in San Francisco",
@@ -68,44 +66,46 @@
   "temas": [
     {
       "titulo": "Blue Monk",
-      "duracion": 228
-    },
-    {
-      "titulo": "Ruby, My Dear",
-      "duracion": 241
-    },
-    {
-      "titulo": "Round Lights",
       "duracion": 221
     },
     {
-      "titulo": "Everything Happens To Me",
-      "duracion": 340
+      "titulo": "Ruby, My Dear",
+      "duracion": 235
     },
     {
-      "titulo": "You Took The Words Right Out Of My Heart",
-      "duracion": 244
+      "titulo": "Round Lights",
+      "duracion": 213
+    },
+    {
+      "titulo": "Everything Happens to Me",
+      "duracion": 335
+    },
+    {
+      "titulo": "You Took the Words Right Out of My Heart",
+      "duracion": 238
     },
     {
       "titulo": "Bluehawk",
-      "duracion": 219
+      "duracion": 217
     },
     {
       "titulo": "Pannonica",
-      "duracion": 233
+      "duracion": 228
     },
     {
       "titulo": "Remember",
-      "duracion": 165
+      "duracion": 156
     },
     {
-      "titulo": "There's Danger In Your Eyes, Cherie",
-      "duracion": 263
+      "titulo": "There’s Danger in Your Eyes, Cherie",
+      "duracion": 257
     },
     {
       "titulo": "Reflections",
-      "duracion": 309
+      "duracion": 303
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710101.ca.archive.org/0/items/mbid-25910177-91bd-4ec7-9e2e-2e9a9fd8ba86/mbid-25910177-91bd-4ec7-9e2e-2e9a9fd8ba86-20056992405_thumb250.jpg",
+  "temasEdicion": "25910177-91bd-4ec7-9e2e-2e9a9fd8ba86"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/62voq6L1jl1rjwFfqyF1wP",
-    "tituloEnSpotify": "Oscar Peterson & Dizzy Gillespie",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/62voq6L1jl1rjwFfqyF1wP"
   },
   "id": "oscar-peterson-and-dizzy-gillespie",
   "titulo": "Oscar Peterson & Dizzy Gillespie",
@@ -69,36 +67,38 @@
   "temas": [
     {
       "titulo": "Caravan",
-      "duracion": 418
+      "duracion": 424
     },
     {
       "titulo": "Mozambique",
-      "duracion": 426
+      "duracion": 431
     },
     {
       "titulo": "Autumn Leaves",
-      "duracion": 442
+      "duracion": 447
     },
     {
       "titulo": "Close Your Eyes",
-      "duracion": 323
+      "duracion": 327
     },
     {
       "titulo": "Blues for Bird",
-      "duracion": 750
+      "duracion": 755
     },
     {
       "titulo": "Dizzy Atmosphere",
-      "duracion": 291
+      "duracion": 297
     },
     {
       "titulo": "Alone Together",
-      "duracion": 314
+      "duracion": 320
     },
     {
-      "titulo": "Con Alma",
+      "titulo": "Con alma",
       "duracion": 315
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711201.ca.archive.org/0/items/mbid-fb983859-ecb7-3c31-ad81-99d82d319751/mbid-fb983859-ecb7-3c31-ad81-99d82d319751-16305384525_thumb250.jpg",
+  "temasEdicion": "fb983859-ecb7-3c31-ad81-99d82d319751"
 }

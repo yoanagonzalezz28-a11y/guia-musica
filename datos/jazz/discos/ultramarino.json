@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2qLFvYECFLJiV0SAUhOKgs",
-    "tituloEnSpotify": "Ultramarino",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2qLFvYECFLJiV0SAUhOKgs"
   },
   "id": "ultramarino",
   "titulo": "Ultramarino",
@@ -54,7 +47,7 @@
     "Segundo disco del trío, con temas como \"Membrana\", \"Neurology\" y \"Para rumbear mi camino\". Hay más espacio para la improvisación y para el groove eléctrico. Junto con Huella digital, muestra un trío de guitarra que mezcla jazz, funk y candombe."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "37751d13-348c-4ed1-87a8-ead72cce4241",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -66,14 +59,14 @@
   "temas": [
     {
       "titulo": "Membrana",
-      "duracion": 294
+      "duracion": 293
     },
     {
       "titulo": "Komora",
-      "duracion": 239
+      "duracion": 238
     },
     {
-      "titulo": "Otro Mar",
+      "titulo": "Otro mar",
       "duracion": 237
     },
     {
@@ -85,21 +78,22 @@
       "duracion": 226
     },
     {
-      "titulo": "El Zorro",
+      "titulo": "El zorro",
       "duracion": 314
     },
     {
-      "titulo": "Nuevas Cuerdas",
-      "duracion": 201
+      "titulo": "Nuevas cuerdas",
+      "duracion": 200
     },
     {
       "titulo": "Snorkel",
-      "duracion": 310
+      "duracion": 309
     },
     {
-      "titulo": "Para Rumbear Mi Camino",
-      "duracion": 260
+      "titulo": "Para rumbear mi camino",
+      "duracion": 259
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "bf0e2823-13aa-4901-a274-1f94317d164c"
 }

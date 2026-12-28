@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2nJIqQiyvCyZ86LYeGgkMx",
-    "tituloEnSpotify": "Monk's Music (Remastered 2024)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2nJIqQiyvCyZ86LYeGgkMx"
   },
   "id": "monk-s-music",
   "titulo": "Monk's Music",
@@ -38,17 +36,17 @@
     {
       "musico": "monk",
       "nombre": "Thelonious Monk",
-      "instrumento": "piano on tracks 2–6"
+      "instrumento": "piano (temas 2–6)"
     },
     {
       "musico": null,
       "nombre": "Ray Copeland",
-      "instrumento": "trompeta on tracks 1, 2, 4–6"
+      "instrumento": "trompeta (temas 1, 2, 4–6)"
     },
     {
       "musico": null,
       "nombre": "Gigi Gryce",
-      "instrumento": "saxo alto and arreglos on tracks 1, 2, 4–6"
+      "instrumento": "saxo alto y arreglos (temas 1, 2, 4–6)"
     },
     {
       "musico": "hawkins",
@@ -58,17 +56,17 @@
     {
       "musico": "coltrane",
       "nombre": "John Coltrane",
-      "instrumento": "saxo tenor on tracks 1, 2, 4–6"
+      "instrumento": "saxo tenor (temas 1, 2, 4–6)"
     },
     {
       "musico": null,
       "nombre": "Wilbur Ware",
-      "instrumento": "contrabajo on tracks 2–6"
+      "instrumento": "contrabajo (temas 2–6)"
     },
     {
       "musico": "blakey",
       "nombre": "Art Blakey",
-      "instrumento": "batería on tracks 2–6"
+      "instrumento": "batería (temas 2–6)"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -83,7 +81,7 @@
     "Es el principio de la época en que Coltrane tocó con Monk en el Five Spot, una experiencia que, según él, le cambió la forma de pensar la armonía."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1ffc3f4e-0d85-35d0-bb4f-b58f7a576e10",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Monk%27s_Music"
@@ -94,5 +92,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Monk's Music\"."
     }
-  ]
+  ],
+  "portada": "https://dn711009.ca.archive.org/0/items/mbid-1ee17bf0-736b-44e2-bd8f-34a3b9c7d46c/mbid-1ee17bf0-736b-44e2-bd8f-34a3b9c7d46c-14459875507_thumb250.jpg"
 }

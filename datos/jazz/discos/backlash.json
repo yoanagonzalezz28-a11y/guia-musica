@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3pZiA4rrKQQP8ZXDAafgYj",
-    "tituloEnSpotify": "Backlash",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3pZiA4rrKQQP8ZXDAafgYj"
   },
   "id": "backlash",
   "titulo": "Backlash",
@@ -90,28 +88,30 @@
   "temas": [
     {
       "titulo": "Backlash",
-      "duracion": 255
+      "duracion": 250
     },
     {
       "titulo": "The Return of the Prodigal Son",
-      "duracion": 342
+      "duracion": 337
     },
     {
       "titulo": "Little Sunflower",
-      "duracion": 475
+      "duracion": 470
     },
     {
       "titulo": "On the Que-Tee",
-      "duracion": 347
+      "duracion": 343
     },
     {
       "titulo": "Up Jumped Spring",
-      "duracion": 401
+      "duracion": 399
     },
     {
       "titulo": "Echoes of Blue",
-      "duracion": 585
+      "duracion": 584
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601006.us.archive.org/33/items/mbid-84dd4769-f2bc-48ca-925a-7d5b1fcaf7ec/mbid-84dd4769-f2bc-48ca-925a-7d5b1fcaf7ec-8055941603_thumb250.jpg",
+  "temasEdicion": "d71c1414-dd42-4107-acd7-577ae249845e"
 }

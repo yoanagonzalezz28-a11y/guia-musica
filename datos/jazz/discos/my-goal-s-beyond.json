@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3zOgms6p35ToZug0MPmEub",
-    "tituloEnSpotify": "My Goal's Beyond",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3zOgms6p35ToZug0MPmEub"
   },
   "id": "my-goal-s-beyond",
   "titulo": "My Goal's Beyond",
@@ -106,11 +104,11 @@
   "temas": [
     {
       "titulo": "Peace One",
-      "duracion": 438
+      "duracion": 435
     },
     {
       "titulo": "Peace Two",
-      "duracion": 735
+      "duracion": 738
     },
     {
       "titulo": "Goodbye Pork Pie Hat",
@@ -129,7 +127,7 @@
       "duracion": 157
     },
     {
-      "titulo": "Waltz For Bill Evans",
+      "titulo": "Waltz for Bill Evans",
       "duracion": 121
     },
     {
@@ -137,13 +135,15 @@
       "duracion": 199
     },
     {
-      "titulo": "Song For My Mother",
+      "titulo": "Song for My Mother",
       "duracion": 154
     },
     {
-      "titulo": "Blue In Green",
+      "titulo": "Blue in Green",
       "duracion": 158
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710307.ca.archive.org/0/items/mbid-35ffe942-03d8-40f7-b8e9-d27719cd93a5/mbid-35ffe942-03d8-40f7-b8e9-d27719cd93a5-18597980848_thumb250.jpg",
+  "temasEdicion": "35ffe942-03d8-40f7-b8e9-d27719cd93a5"
 }

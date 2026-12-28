@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0b3NB5tsnsCIKRoh2LcSM4",
-    "tituloEnSpotify": "The New Breed",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0b3NB5tsnsCIKRoh2LcSM4"
   },
   "id": "the-new-breed",
   "titulo": "The New Breed",
@@ -126,5 +124,7 @@
       "duracion": 249
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710908.ca.archive.org/0/items/mbid-5b481f12-fd1c-445e-b546-8c736d0e6c64/mbid-5b481f12-fd1c-445e-b546-8c736d0e6c64-34643285888_thumb250.jpg",
+  "temasEdicion": "5b481f12-fd1c-445e-b546-8c736d0e6c64"
 }

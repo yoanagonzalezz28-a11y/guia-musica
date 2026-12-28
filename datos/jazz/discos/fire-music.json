@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1vz97Cr9Jw5A4tJnA7dLNk",
-    "tituloEnSpotify": "Fire Music",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1vz97Cr9Jw5A4tJnA7dLNk"
   },
   "id": "fire-music",
   "titulo": "Fire Music",
@@ -105,28 +103,26 @@
   "temas": [
     {
       "titulo": "Hambone",
-      "duracion": 750
+      "duracion": 751
     },
     {
       "titulo": "Los Olvidados",
-      "duracion": 534
+      "duracion": 537
     },
     {
       "titulo": "Malcolm, Malcolm - Semper Malcolm",
-      "duracion": 288
+      "duracion": 290
     },
     {
-      "titulo": "Prelude To A Kiss",
-      "duracion": 289
+      "titulo": "Prelude to a Kiss",
+      "duracion": 291
     },
     {
       "titulo": "The Girl From Ipanema",
-      "duracion": 514
-    },
-    {
-      "titulo": "Hambone",
-      "duracion": 712
+      "duracion": 513
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710803.ca.archive.org/0/items/mbid-af580203-d207-4d5a-98bd-789bf2c21807/mbid-af580203-d207-4d5a-98bd-789bf2c21807-21666711195_thumb250.jpg",
+  "temasEdicion": "0c801d46-afea-3610-b466-a9e5b813b275"
 }

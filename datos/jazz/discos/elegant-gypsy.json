@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2aZJ2ficY62PipHzQRJ7IK",
-    "tituloEnSpotify": "Elegant Gypsy",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2aZJ2ficY62PipHzQRJ7IK"
   },
   "id": "elegant-gypsy",
   "titulo": "Elegant Gypsy",
@@ -80,7 +78,7 @@
       "musico": null,
       "nombre": "Paco de Lucía",
       "instrumento": "guitarra acústica",
-      "nota": "temas 3"
+      "nota": "tema 3"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -114,10 +112,10 @@
     },
     {
       "titulo": "Mediterranean Sundance",
-      "duracion": 312
+      "duracion": 314
     },
     {
-      "titulo": "Race With Devil On Spanish Highway",
+      "titulo": "Race With Devil on Spanish Highway",
       "duracion": 378
     },
     {
@@ -129,5 +127,7 @@
       "duracion": 556
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710200.ca.archive.org/0/items/mbid-9790449e-e1a2-4199-b5f4-d084fe6f20f6/mbid-9790449e-e1a2-4199-b5f4-d084fe6f20f6-45996935528_thumb250.jpg",
+  "temasEdicion": "3a1b4bbf-246f-441e-a7d9-78329f75904a"
 }

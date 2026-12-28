@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4ZbNIN2qAQz5QIySaY784j",
-    "tituloEnSpotify": "Ten",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4ZbNIN2qAQz5QIySaY784j"
   },
   "id": "ten-malosetti",
   "titulo": "Ten",
@@ -62,49 +55,50 @@
   "respaldo": [],
   "temas": [
     {
-      "titulo": "Disco Inferno (A.K.A \"Blues Inferno\")",
-      "duracion": 343
+      "titulo": "Disco Infierno (A/K/A \"Blues Inferno\")",
+      "duracion": null
     },
     {
-      "titulo": "Memorie del Treno",
-      "duracion": 364
+      "titulo": "Memorie Del Treno",
+      "duracion": null
     },
     {
       "titulo": "El Benja",
-      "duracion": 393
+      "duracion": null
     },
     {
-      "titulo": "Juguicho",
-      "duracion": 403
+      "titulo": "Jeguicho",
+      "duracion": null
     },
     {
-      "titulo": "Abide with Me / Two Rails / Dance of Maya",
-      "duracion": 521
+      "titulo": "Medley:: Abide With Me / Two Rails / Dance Of Maya",
+      "duracion": null
     },
     {
-      "titulo": "Money for Nothing",
-      "duracion": 362
+      "titulo": "Money For Nothing",
+      "duracion": null
     },
     {
       "titulo": "Albie & Ally",
-      "duracion": 312
+      "duracion": null
     },
     {
       "titulo": "Delpo",
-      "duracion": 370
+      "duracion": null
     },
     {
       "titulo": "Maybe I'm Leo",
-      "duracion": 362
+      "duracion": null
     },
     {
       "titulo": "Crazy B.",
-      "duracion": 465
+      "duracion": null
     },
     {
       "titulo": "Flowers Island",
-      "duracion": 190
+      "duracion": null
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "47a5b032-6a21-4ce2-8956-a0e50aebaed5"
 }

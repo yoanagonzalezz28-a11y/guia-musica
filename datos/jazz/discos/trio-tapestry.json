@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5frkvwu4yxiU1d024x89KW",
-    "tituloEnSpotify": "Trio Tapestry",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5frkvwu4yxiU1d024x89KW"
   },
   "id": "trio-tapestry",
   "titulo": "Trio Tapestry",
@@ -59,7 +57,7 @@
     "Saxo tenor con piano y percusión, con mucho silencio entre las notas. Marilyn Crispell viene del free jazz, y Carmen Castaldi toca una percusión suave más que una batería. En la ficha de Joe Lovano es el disco que representa la etapa \"ECM y jazz europeo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "b15b8f99-db57-4cf3-bcdc-27f52c1fbae7",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Trio_Tapestry"
@@ -70,5 +68,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Trio Tapestry\"."
     }
-  ]
+  ],
+  "portada": "https://ia801600.us.archive.org/5/items/mbid-0cb48571-0df2-4092-a6d3-59494dcccf2b/mbid-0cb48571-0df2-4092-a6d3-59494dcccf2b-26999636373_thumb250.jpg"
 }

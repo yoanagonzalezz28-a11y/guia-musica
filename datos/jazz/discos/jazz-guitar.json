@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5RfC4bI1lfV7PFOyVxawiM",
-    "tituloEnSpotify": "Jazz Guitar",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5RfC4bI1lfV7PFOyVxawiM"
   },
   "id": "jazz-guitar",
   "titulo": "Jazz Guitar",
@@ -73,45 +71,47 @@
   ],
   "temas": [
     {
-      "titulo": "Stompin' At The Savoy",
-      "duracion": 281
+      "titulo": "Stompin' at the Savoy",
+      "duracion": 275
     },
     {
-      "titulo": "Things Ain't What They Used To Be",
-      "duracion": 350
+      "titulo": "Things Ain't What They Used to Be",
+      "duracion": 344
     },
     {
       "titulo": "This Is Always",
-      "duracion": 172
+      "duracion": 166
     },
     {
-      "titulo": "Thanks For The Memory",
-      "duracion": 319
+      "titulo": "Thanks for the Memory",
+      "duracion": 312
     },
     {
       "titulo": "Tangerine",
-      "duracion": 273
+      "duracion": 265
     },
     {
-      "titulo": "Stella By Starlight",
-      "duracion": 240
+      "titulo": "Stella by Starlight",
+      "duracion": 294
     },
     {
       "titulo": "9:20 Special",
-      "duracion": 346
+      "duracion": 341
     },
     {
-      "titulo": "Deep In A Dream",
-      "duracion": 276
+      "titulo": "Deep in a Dream",
+      "duracion": 272
     },
     {
-      "titulo": "Look For The Silver Lining",
-      "duracion": 308
+      "titulo": "Look for the Silver Lining",
+      "duracion": 301
     },
     {
       "titulo": "Seven Come Eleven",
-      "duracion": 271
+      "duracion": 265
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710709.ca.archive.org/0/items/mbid-b1f5b26f-1cf0-4a7f-bd6d-875269c88588/mbid-b1f5b26f-1cf0-4a7f-bd6d-875269c88588-15629030018_thumb250.jpg",
+  "temasEdicion": "599033aa-ec8f-4c59-9d25-49feeb3e80db"
 }

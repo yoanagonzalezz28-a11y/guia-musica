@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2hLXa5j81nsOy8KmqM1sSx",
-    "tituloEnSpotify": "Still Life (Talking)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2hLXa5j81nsOy8KmqM1sSx"
   },
   "id": "still-life-talking",
   "titulo": "Still Life (Talking)",
@@ -99,32 +97,34 @@
   "temas": [
     {
       "titulo": "Minuano (Six Eight)",
-      "duracion": 566
+      "duracion": 568
     },
     {
       "titulo": "So May It Secretly Begin",
-      "duracion": 385
+      "duracion": 386
     },
     {
       "titulo": "Last Train Home",
-      "duracion": 338
+      "duracion": 341
     },
     {
       "titulo": "(It's Just) Talk",
-      "duracion": 377
+      "duracion": 378
     },
     {
       "titulo": "Third Wind",
-      "duracion": 513
+      "duracion": 517
     },
     {
       "titulo": "Distance",
-      "duracion": 166
+      "duracion": 165
     },
     {
       "titulo": "In Her Family",
-      "duracion": 199
+      "duracion": 196
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710901.ca.archive.org/0/items/mbid-85a9a3d8-955c-451c-827a-74b6507fb91d/mbid-85a9a3d8-955c-451c-827a-74b6507fb91d-20211355180_thumb250.jpg",
+  "temasEdicion": "01999c93-024e-4bf7-983e-eb4a33e11a9e"
 }

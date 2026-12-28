@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7j4IHmhHe270Rjt9Ndbwv3",
-    "tituloEnSpotify": "Blues Farm",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7j4IHmhHe270Rjt9Ndbwv3"
   },
   "id": "blues-farm",
   "titulo": "Blues Farm",
@@ -75,7 +73,7 @@
       "musico": null,
       "nombre": "Gene Bertoncini",
       "instrumento": "guitarra, guitarra eléctrica",
-      "nota": "temas 5"
+      "nota": "tema 5"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -101,28 +99,30 @@
   "temas": [
     {
       "titulo": "Blues Farm",
-      "duracion": 486
+      "duracion": 482
     },
     {
       "titulo": "A Small Ballad",
-      "duracion": 340
+      "duracion": 341
     },
     {
       "titulo": "Django",
-      "duracion": 331
+      "duracion": 333
     },
     {
       "titulo": "A Hymn for Him",
-      "duracion": 495
+      "duracion": 494
     },
     {
-      "titulo": "Two Beat Johnson",
-      "duracion": 170
+      "titulo": "Two-Beat Johnson",
+      "duracion": 172
     },
     {
       "titulo": "R2, M1",
       "duracion": 367
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710900.ca.archive.org/0/items/mbid-44330293-e7dd-4174-89aa-d2bb811a13a9/mbid-44330293-e7dd-4174-89aa-d2bb811a13a9-13571217223_thumb250.jpg",
+  "temasEdicion": "44330293-e7dd-4174-89aa-d2bb811a13a9"
 }

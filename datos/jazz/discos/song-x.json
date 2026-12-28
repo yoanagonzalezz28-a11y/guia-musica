@@ -13,9 +13,7 @@
   "lugar": "Power Station, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0Y5OP5tQzRnNxqaFMjag1o",
-    "tituloEnSpotify": "Song X",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0Y5OP5tQzRnNxqaFMjag1o"
   },
   "id": "song-x",
   "titulo": "Song X",
@@ -89,19 +87,19 @@
   "temas": [
     {
       "titulo": "Song X",
-      "duracion": 335
+      "duracion": 336
     },
     {
       "titulo": "Mob Job",
-      "duracion": 252
+      "duracion": 247
     },
     {
       "titulo": "Endangered Species",
-      "duracion": 799
+      "duracion": 796
     },
     {
       "titulo": "Video Games",
-      "duracion": 321
+      "duracion": 317
     },
     {
       "titulo": "Kathelin Gray",
@@ -109,16 +107,18 @@
     },
     {
       "titulo": "Trigonometry",
-      "duracion": 306
+      "duracion": 308
     },
     {
       "titulo": "Song X Duo",
-      "duracion": 188
+      "duracion": 190
     },
     {
       "titulo": "Long Time No See",
-      "duracion": 456
+      "duracion": 459
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721603.ca.archive.org/0/items/mbid-f60b685f-fdbc-4345-89ab-af58fbee1874/mbid-f60b685f-fdbc-4345-89ab-af58fbee1874-26709843634_thumb250.jpg",
+  "temasEdicion": "64600ec4-1594-4252-b0be-844bcb41dd7c"
 }

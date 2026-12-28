@@ -13,9 +13,7 @@
   "lugar": "Generation Sound, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/67NWUIljAITfKFsdpI3Bsl",
-    "tituloEnSpotify": "Trance",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/67NWUIljAITfKFsdpI3Bsl"
   },
   "id": "trance-steve-kuhn",
   "titulo": "Trance",
@@ -83,11 +81,11 @@
   "temas": [
     {
       "titulo": "Trance",
-      "duracion": 360
+      "duracion": 354
     },
     {
-      "titulo": "A Change Of Face",
-      "duracion": 299
+      "titulo": "A Change of Face",
+      "duracion": 296
     },
     {
       "titulo": "Squirt",
@@ -95,11 +93,11 @@
     },
     {
       "titulo": "The Sandhouse",
-      "duracion": 227
+      "duracion": 225
     },
     {
       "titulo": "Something Everywhere",
-      "duracion": 469
+      "duracion": 467
     },
     {
       "titulo": "Silver",
@@ -107,12 +105,14 @@
     },
     {
       "titulo": "The Young Blade",
-      "duracion": 377
+      "duracion": 375
     },
     {
       "titulo": "Life's Backward Glance",
-      "duracion": 190
+      "duracion": 188
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720705.ca.archive.org/0/items/mbid-6326bef1-613a-45b4-a2c4-3a86d727ee36/mbid-6326bef1-613a-45b4-a2c4-3a86d727ee36-7819479119_thumb250.jpg",
+  "temasEdicion": "81300fe0-b709-43b9-9aaf-6454a872f168"
 }

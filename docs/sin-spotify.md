@@ -1,41 +1,14 @@
 # Discos sin link exacto de Spotify
 
-Actualizado el 2026-11-15 con `npm run spotify` (búsqueda en la API de Spotify).
+Actualizado el 2026-11-15 con `npm run spotify`.
 
-- **Encontrados y aplicados con la API:** 654, de los cuales 55 se aplicaron por similitud.
 - **Dudosos, para revisar:** 0 (0 alta, 0 media, 0 baja). No se aplicaron.
 - **Sin aparecer:** 162 (49 alta, 112 media, 1 baja).
 - **En YouTube, en el canal oficial del sello (YouTube Music):** 17. Son discos de importancia alta que no están en Spotify; el botón dice "YouTube".
 
-Cómo se buscó: por artista y título, con variantes (sin subtítulo, sin "Vol.", con el título original, sin los agregados de reedición o edición ampliada) y con el nombre del líder cuando el crédito es de un grupo. Desde el 10/11/2026 se aplica directo si coincide el artista y el título es muy parecido (sin importar subtítulos, "Remastered", "Deluxe", "Vol.", tildes, mayúsculas ni el orden de las palabras), incluidas las reediciones y versiones ampliadas. Esos casos quedan marcados en los datos como `porSimilitud`; el sitio no lo muestra. Un simple solo se acepta si el disco del banco es anterior a 1950.
+Cómo se buscó: por artista y título, con variantes (sin subtítulo, con el título original, sin los agregados de las reediciones) y con el nombre del líder cuando el crédito es de un grupo.
 
 Importancia: **alta**, disco para empezar una época o disco clave de una etapa de un músico; **media**, entre los esenciales de un músico; **baja**, completa la discografía.
-
-## Aplicados por similitud: muestra para revisar
-
-Son 55. Esta es una muestra de 19, repartida por épocas. Si alguno está mal, alcanza con decir cuál.
-
-| Título en el banco | Artista | Año | Quedó en Spotify como |
-|---|---|---|---|
-| Tiger Rag | Original Dixieland Jass Band | 1918 | [Tiger Rag (Century Edition)](https://open.spotify.com/album/11FFfMAIdvvE2wzY4GEir3) |
-| Bix Beiderbecke and the Wolverines | Bix Beiderbecke | 1924 | [Bix Beiderbecke and the Wolverines 1924-1925 (feat. Sioux City Six and Rhythm Jugglers)](https://open.spotify.com/album/5QsdLXsVPrif1i2x5btY8u) |
-| Black Bottom Stomp | Jelly Roll Morton | 1926 | [Black Bottom Stomp](https://open.spotify.com/album/1IwGyAJu5sLWH7FgRffOOL) |
-| Wild Man Blues (Louis Armstrong) | Johnny Dodds | 1927 | [Wild Man Blues](https://open.spotify.com/album/00i9T4SXDqA4sNLJ5XIKrM) |
-| Stompin' at the Savoy | Chick Webb | 1934 | [Stompin' At The Savoy](https://open.spotify.com/album/1vvXsHZXPQyMafzrCSIJug) |
-| Lester Leaps In | Lester Young | 1939 | [Lester Leaps In](https://open.spotify.com/album/1LtIvwJX12tEex2JTHrbX9) |
-| Ain't Misbehavin': The Best of Fats Waller | Fats Waller | 1943 | [Ain't Misbehavin'](https://open.spotify.com/album/5RYNGRkTsWggVORQEK296D) |
-| The Original James P. Johnson | James P. Johnson | 1945 | [The Original James P. Johnson](https://open.spotify.com/album/1k0c3oACTEHHlNQc1Ohci3) |
-| Ellington at Newport | Duke Ellington and His Orchestra | 1956 | [Ellington at Newport 1956 (Complete)](https://open.spotify.com/album/0t41BkcZayaAsa0FdRelfz) |
-| Ella in Berlin: Mack the Knife | Ella Fitzgerald | 1960 | [The Complete Ella In Berlin: Mack The Knife (Live)](https://open.spotify.com/album/5R53NoBwIqJDgNWMhu1Due) |
-| At the Five Spot, Vol. 1 | Eric Dolphy | 1961 | [Eric Dolphy At the Five Spot, Vol. 1](https://open.spotify.com/album/4bdTqyrsSqv8II3iNmYKnW) |
-| The New Tristano | Lennie Tristano | 1962 | [Lennie Tristano / The New Tristano](https://open.spotify.com/album/1NONihvQGQ4aVVV956pGH9) |
-| Everybody Knows Johnny Hodges | Johnny Hodges | 1965 | [Everybody Knows](https://open.spotify.com/album/6kKpF48UR3DWYHLwbfvZ3C) |
-| Seeds on the Ground | Airto Moreira | 1971 | [Seeds On the Ground - The Natural Sounds of Airto](https://open.spotify.com/album/5TzdgZC2mY61Mt39zLmHCR) |
-| Who's to Know | L. Shankar | 1980 | [Who's To Know - Indian Classical Music](https://open.spotify.com/album/3OMXlAb0CBDAq37LajekYQ) |
-| Standard Time, Vol. 1 | Wynton Marsalis | 1987 | [Marsalis Standard Time - Volume I](https://open.spotify.com/album/6tDA8wJvkFgz3UDVW0pXat) |
-| Litania | Tomasz Stańko | 1997 | [Litania - Music Of Krzysztof Komeda](https://open.spotify.com/album/5WOyMS8xjRwcFoSn63u9dg) |
-| Éthiopiques, Vol. 7: Erè Mèla Mèla | Mahmoud Ahmed | 1999 | [Ethiopiques, Vol. 7: Erè mèla mèla 1975-1978](https://open.spotify.com/album/0SCNMJwzqp2yEji1HJkGbn) |
-| We're New Again | Makaya McCraven | 2020 | [We're New Again - A Reimagining by Makaya McCraven](https://open.spotify.com/album/6KyrXenbN00HrJscGWCsf0) |
 
 ## Dudosos: revisar el link candidato
 

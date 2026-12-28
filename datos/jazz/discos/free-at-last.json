@@ -19,9 +19,7 @@
   "lugar": "Bauer, Ludwigsburg",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2xvrZMVQThaResDHhYBT9q",
-    "tituloEnSpotify": "Free At Last",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2xvrZMVQThaResDHhYBT9q"
   },
   "id": "free-at-last",
   "titulo": "Free at Last",
@@ -84,7 +82,7 @@
   "temas": [
     {
       "titulo": "Rat Now",
-      "duracion": 614
+      "duracion": 613
     },
     {
       "titulo": "Balladina",
@@ -96,10 +94,10 @@
     },
     {
       "titulo": "Rock My Soul",
-      "duracion": 680
+      "duracion": 679
     },
     {
-      "titulo": "Willow Weep For Me",
+      "titulo": "Willow Weep for Me",
       "duracion": 450
     },
     {
@@ -107,5 +105,7 @@
       "duracion": 205
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710703.ca.archive.org/0/items/mbid-4b519251-2983-40d4-9cca-0d958f4f55e3/mbid-4b519251-2983-40d4-9cca-0d958f4f55e3-3493939568_thumb250.jpg",
+  "temasEdicion": "4b519251-2983-40d4-9cca-0d958f4f55e3"
 }

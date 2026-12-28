@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/04GADPFrfT9vbAMsgXXX3Z",
-    "tituloEnSpotify": "This Here Is Bobby Timmons",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/04GADPFrfT9vbAMsgXXX3Z"
   },
   "id": "this-here-is-bobby-timmons",
   "titulo": "This Here Is Bobby Timmons",
@@ -76,40 +74,42 @@
   "temas": [
     {
       "titulo": "This Here",
-      "duracion": 205
+      "duracion": 214
     },
     {
       "titulo": "Moanin'",
-      "duracion": 302
+      "duracion": 309
     },
     {
       "titulo": "Lush Life",
-      "duracion": 141
+      "duracion": 151
     },
     {
       "titulo": "The Party's Over",
-      "duracion": 249
+      "duracion": 254
     },
     {
-      "titulo": "Prelude To A Kiss",
-      "duracion": 199
+      "titulo": "Prelude to a Kiss",
+      "duracion": 203
     },
     {
       "titulo": "Dat Dere",
-      "duracion": 321
+      "duracion": 326
     },
     {
       "titulo": "My Funny Valentine",
-      "duracion": 303
+      "duracion": 308
     },
     {
-      "titulo": "Come Rain Or Come Shine",
-      "duracion": 268
+      "titulo": "Come Rain or Come Shine",
+      "duracion": 273
     },
     {
       "titulo": "Joy Ride",
-      "duracion": 237
+      "duracion": 238
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710103.ca.archive.org/0/items/mbid-ad8c1d08-8896-48b9-9deb-ce7a97208b23/mbid-ad8c1d08-8896-48b9-9deb-ce7a97208b23-40660736082_thumb250.jpg",
+  "temasEdicion": "ad8c1d08-8896-48b9-9deb-ce7a97208b23"
 }

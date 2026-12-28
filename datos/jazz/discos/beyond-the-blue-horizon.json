@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0Sp25QcfNyU57bHOxrFkUc",
-    "tituloEnSpotify": "Beyond The Blue Horizon",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0Sp25QcfNyU57bHOxrFkUc"
   },
   "id": "beyond-the-blue-horizon",
   "titulo": "Beyond the Blue Horizon",
@@ -92,37 +90,27 @@
   ],
   "temas": [
     {
-      "titulo": "So What",
-      "duracion": 558
+      "titulo": "So What?",
+      "duracion": 545
     },
     {
       "titulo": "The Gentle Rain",
-      "duracion": 552
+      "duracion": 545
     },
     {
       "titulo": "All Clear",
-      "duracion": 327
+      "duracion": 315
     },
     {
       "titulo": "Ode to a Kudu",
       "duracion": 225
     },
     {
-      "titulo": "Somewhere In the East",
-      "duracion": 369
-    },
-    {
-      "titulo": "All Clear - Alternate Take",
-      "duracion": 345
-    },
-    {
-      "titulo": "Ode to a Kudu - Alternate Take",
-      "duracion": 279
-    },
-    {
-      "titulo": "Somewhere In the East - Alternate Take",
-      "duracion": 586
+      "titulo": "Somewhere in the East",
+      "duracion": 365
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710907.ca.archive.org/0/items/mbid-6b687216-085c-4587-a74e-b1dcaead899f/mbid-6b687216-085c-4587-a74e-b1dcaead899f-7546707964_thumb250.jpg",
+  "temasEdicion": "6b687216-085c-4587-a74e-b1dcaead899f"
 }

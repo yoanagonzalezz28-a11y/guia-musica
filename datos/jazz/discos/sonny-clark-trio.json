@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0dSFSlppCQph48h0RE52iH",
-    "tituloEnSpotify": "Sonny Clark Trio (Remastered 2001/Rudy Van Gelder Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0dSFSlppCQph48h0RE52iH"
   },
   "id": "sonny-clark-trio",
   "titulo": "Sonny Clark Trio",
@@ -80,41 +78,31 @@
   ],
   "temas": [
     {
-      "titulo": "Be-Bop - Remastered 2001/Rudy Van Gelder Edition",
-      "duracion": 594
+      "titulo": "Be-Bop",
+      "duracion": 593
     },
     {
-      "titulo": "I Didn't Know What Time It Was - Remastered 2001/Rudy Van Gelder Edition",
-      "duracion": 263
+      "titulo": "I Didn't Know What Time It Was",
+      "duracion": 260
     },
     {
-      "titulo": "Two Bass Hit - Remastered 2001/Rudy Van Gelder Edition",
-      "duracion": 225
+      "titulo": "Two Bass Hit",
+      "duracion": 224
     },
     {
-      "titulo": "Tadd's Delight - Remastered 2001/Rudy Van Gelder Edition",
-      "duracion": 362
+      "titulo": "Tadd's Delight",
+      "duracion": 361
     },
     {
-      "titulo": "Softly As In A Morning Sunrise - Remastered 2001/Rudy Van Gelder Edition",
-      "duracion": 394
+      "titulo": "Softly as in a Morning Sunrise",
+      "duracion": 392
     },
     {
-      "titulo": "I'll Remember April - Remastered 2001/Rudy Van Gelder Edition",
-      "duracion": 295
-    },
-    {
-      "titulo": "I Didn't Know What Time It Was - Alternate Take / Remastered 2001/Rudy Van Gelder Edition",
-      "duracion": 261
-    },
-    {
-      "titulo": "Two Bass Hit - Alternate Take / Remastered 2001/Rudy Van Gelder Edition",
-      "duracion": 241
-    },
-    {
-      "titulo": "Tadd's Delight - Alternate Take / Remastered 2001/Rudy Van Gelder Edition",
-      "duracion": 302
+      "titulo": "I'll Remember April",
+      "duracion": 294
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711208.ca.archive.org/0/items/mbid-3d6c499d-e714-4518-80b4-4145b5e629d2/mbid-3d6c499d-e714-4518-80b4-4145b5e629d2-3663936080_thumb250.jpg",
+  "temasEdicion": "3d6c499d-e714-4518-80b4-4145b5e629d2"
 }

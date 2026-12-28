@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2tzJagRYnAeB9j65wJx2j3",
-    "tituloEnSpotify": "The Bad Plus Joshua Redman",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2tzJagRYnAeB9j65wJx2j3"
   },
   "id": "the-bad-plus-joshua-redman",
   "titulo": "The Bad Plus Joshua Redman",
@@ -107,7 +105,7 @@
       "duracion": 198
     },
     {
-      "titulo": "Lack the Faith But Not the Wine",
+      "titulo": "Lack the Faith but Not the Wine",
       "duracion": 433
     },
     {
@@ -119,5 +117,7 @@
       "duracion": 811
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711404.ca.archive.org/0/items/mbid-ee3bcf1a-03d9-427a-a1c5-c531cb9be9fd/mbid-ee3bcf1a-03d9-427a-a1c5-c531cb9be9fd-22903649075_thumb250.jpg",
+  "temasEdicion": "ee3bcf1a-03d9-427a-a1c5-c531cb9be9fd"
 }

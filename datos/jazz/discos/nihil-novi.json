@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/08CH8BUTCnuJD9kKIptkDh",
-    "tituloEnSpotify": "Nihil Novi",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/08CH8BUTCnuJD9kKIptkDh"
   },
   "id": "nihil-novi",
   "titulo": "Nihil Novi",
@@ -144,35 +142,35 @@
     },
     {
       "titulo": "Talking Loud",
-      "duracion": 272
+      "duracion": 271
     },
     {
       "titulo": "Alive",
-      "duracion": 339
+      "duracion": 320
     },
     {
       "titulo": "Sissoko's Voyage",
-      "duracion": 279
+      "duracion": 278
     },
     {
       "titulo": "Mantra",
-      "duracion": 79
+      "duracion": 78
     },
     {
       "titulo": "Cycle",
-      "duracion": 256
+      "duracion": 247
     },
     {
       "titulo": "Inevitable",
-      "duracion": 297
+      "duracion": 295
     },
     {
       "titulo": "Drive",
-      "duracion": 225
+      "duracion": 217
     },
     {
       "titulo": "Cherish Family",
-      "duracion": 42
+      "duracion": 41
     },
     {
       "titulo": "Celestelude",
@@ -184,12 +182,14 @@
     },
     {
       "titulo": "Truth",
-      "duracion": 276
+      "duracion": 275
     },
     {
       "titulo": "Mirrors",
       "duracion": 368
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710703.ca.archive.org/0/items/mbid-e5d16d04-ff61-45f2-8629-4267340a3357/mbid-e5d16d04-ff61-45f2-8629-4267340a3357-13872282091_thumb250.jpg",
+  "temasEdicion": "e5d16d04-ff61-45f2-8629-4267340a3357"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4eomOt6YKFtZhFPyoSwrSC",
-    "tituloEnSpotify": "Squint",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4eomOt6YKFtZhFPyoSwrSC"
   },
   "id": "squint",
   "titulo": "Squint",
@@ -77,7 +75,7 @@
       "duracion": 147
     },
     {
-      "titulo": "Boo's Blues",
+      "titulo": "Boo’s Blues",
       "duracion": 205
     },
     {
@@ -101,7 +99,7 @@
       "duracion": 195
     },
     {
-      "titulo": "Quiet Like A Fuse",
+      "titulo": "Quiet Like a Fuse",
       "duracion": 413
     },
     {
@@ -113,9 +111,11 @@
       "duracion": 258
     },
     {
-      "titulo": "Call Of The Canyon",
+      "titulo": "Call of the Canyon",
       "duracion": 192
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721606.ca.archive.org/0/items/mbid-45055db7-0f80-4c62-b840-9ddaa48d457b/mbid-45055db7-0f80-4c62-b840-9ddaa48d457b-29582737181_thumb250.jpg",
+  "temasEdicion": "0e2d8d50-b2aa-4268-9d9a-eaf04b56c1bf"
 }

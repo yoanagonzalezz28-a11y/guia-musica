@@ -14,9 +14,7 @@
   "lugar": "Aoi Studio, Tokio",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1Q3FJEZYSI4buotOtguvGN",
-    "tituloEnSpotify": "峰",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1Q3FJEZYSI4buotOtguvGN"
   },
   "id": "mine-kosuke-mine",
   "titulo": "Mine",
@@ -84,20 +82,22 @@
   "temas": [
     {
       "titulo": "Morning Tide",
-      "duracion": 794
+      "duracion": 795
     },
     {
       "titulo": "Isotope",
-      "duracion": 743
+      "duracion": 742
     },
     {
       "titulo": "Dream Eyes",
-      "duracion": 840
+      "duracion": 842
     },
     {
-      "titulo": "Work 1",
-      "duracion": 552
+      "titulo": "Work I",
+      "duracion": 550
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710601.ca.archive.org/0/items/mbid-2a1a4c60-0eda-4038-8051-8f116a71d54b/mbid-2a1a4c60-0eda-4038-8051-8f116a71d54b-11573624422_thumb250.jpg",
+  "temasEdicion": "2a1a4c60-0eda-4038-8051-8f116a71d54b"
 }

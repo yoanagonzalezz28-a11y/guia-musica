@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6wXtsn2h8lfvfbH2EXSNCI",
-    "tituloEnSpotify": "Tuskegee Experiments",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6wXtsn2h8lfvfbH2EXSNCI"
   },
   "id": "tuskegee-experiments",
   "titulo": "Tuskegee Experiments",
@@ -123,41 +121,43 @@
   ],
   "temas": [
     {
-      "titulo": "Waltz for Ellen",
-      "duracion": 190
+      "titulo": "Waltz For Ellen",
+      "duracion": 185
     },
     {
       "titulo": "Tuskegee Strutter's Ball",
-      "duracion": 496
+      "duracion": 488
     },
     {
       "titulo": "In Memoriam: Uncle Dan",
-      "duracion": 327
+      "duracion": 320
     },
     {
       "titulo": "Next Love",
-      "duracion": 597
+      "duracion": 590
     },
     {
       "titulo": "Tears",
-      "duracion": 498
+      "duracion": 492
     },
     {
-      "titulo": "Main Stem",
-      "duracion": 453
+      "titulo": "Mainstem",
+      "duracion": 446
     },
     {
       "titulo": "Diego Rivera",
-      "duracion": 567
+      "duracion": 563
     },
     {
       "titulo": "Tuskegee Experiment",
-      "duracion": 391
+      "duracion": 387
     },
     {
-      "titulo": "Auf einer Burg",
-      "duracion": 210
+      "titulo": "\"Auf Einer Burg\"",
+      "duracion": 208
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800408.us.archive.org/27/items/mbid-fc2025fa-4993-40d4-8b7d-689efafdae09/mbid-fc2025fa-4993-40d4-8b7d-689efafdae09-25676302624_thumb250.jpg",
+  "temasEdicion": "cb39fc1c-d96a-4b7a-8bc4-080f822b28f6"
 }

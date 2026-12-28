@@ -14,9 +14,7 @@
   "lugar": "Épalinges, cerca de Lausana, y Kleiner Sendesaal, Bremen",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2CMCLp7kOI8Be6rPaYyHeZ",
-    "tituloEnSpotify": "Solo-Concerts Bremen / Lausanne (Live)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2CMCLp7kOI8Be6rPaYyHeZ"
   },
   "id": "solo-concerts-bremen-lausanne",
   "titulo": "Solo Concerts: Bremen/Lausanne",
@@ -63,18 +61,36 @@
   ],
   "temas": [
     {
-      "titulo": "Bremen, July 12, 1973, Part I",
-      "duracion": 1083
+      "titulo": "Bremen, July 12, 1973 Part I",
+      "duracion": 1085
     },
     {
-      "titulo": "Bremen, July 12, 1973, Part II",
-      "duracion": 2709
+      "titulo": "Bremen, July 12, 1973 Part IIa",
+      "duracion": 1180
     },
     {
-      "titulo": "Lausanne, March 20, 1973",
-      "duracion": 3894
+      "titulo": "Bremen, July 12, 1973 Part IIb",
+      "duracion": 1575
+    },
+    {
+      "titulo": "Lausanne, March 20, 1973 Part Ia",
+      "duracion": 1370
+    },
+    {
+      "titulo": "Lausanne, March 20, 1973 Part Ib",
+      "duracion": 440
+    },
+    {
+      "titulo": "Lausanne, March 20, 1973 Part IIa",
+      "duracion": 754
+    },
+    {
+      "titulo": "Lausanne, March 20, 1973 Part IIb",
+      "duracion": 1355
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn710203.ca.archive.org/0/items/mbid-d24ca3fb-4d0b-4e18-97bd-bb61a898667a/mbid-d24ca3fb-4d0b-4e18-97bd-bb61a898667a-44182802722_thumb250.jpg",
+  "temasEdicion": "7a6e665f-5aab-453a-9957-23cfbe4cb000"
 }

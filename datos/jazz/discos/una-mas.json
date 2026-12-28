@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/478lLfwrnUMDKIgaLCPTIy",
-    "tituloEnSpotify": "Una Mas",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/478lLfwrnUMDKIgaLCPTIy"
   },
   "id": "una-mas",
   "titulo": "Una Mas",
@@ -83,21 +81,19 @@
   ],
   "temas": [
     {
-      "titulo": "Una Mas (One More Time) - Remasted 1998/ Rudy Van Gelder Edition",
+      "titulo": "Una más (One More Time)",
       "duracion": 920
     },
     {
-      "titulo": "Straight Ahead - Remasted 1998/ Rudy Van Gelder Edition",
-      "duracion": 539
+      "titulo": "Straight Ahead",
+      "duracion": 540
     },
     {
-      "titulo": "Sao Paulo - Remastered",
-      "duracion": 440
-    },
-    {
-      "titulo": "If Ever I Would Leave You - Remasted 1998/ Rudy Van Gelder Edition",
-      "duracion": 309
+      "titulo": "Sao Paulo",
+      "duracion": 439
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710706.ca.archive.org/0/items/mbid-0f3951ff-eb77-45c9-ab6e-6935fe212028/mbid-0f3951ff-eb77-45c9-ab6e-6935fe212028-2654654145_thumb250.jpg",
+  "temasEdicion": "320a19cb-17e1-4d4a-8246-06d19e3791e2"
 }

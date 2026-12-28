@@ -13,9 +13,7 @@
   "lugar": "Sound Ideas Studio, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7EGz7v8SAhX2bo857Np3oJ",
-    "tituloEnSpotify": "Afternoon Of A Georgia Faun",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7EGz7v8SAhX2bo857Np3oJ"
   },
   "id": "afternoon-of-a-georgia-faun",
   "titulo": "Afternoon of a Georgia Faun",
@@ -120,13 +118,15 @@
   ],
   "temas": [
     {
-      "titulo": "Afternoon Of A Georgia Faun",
-      "duracion": 1021
+      "titulo": "Afternoon of a Georgia Faun",
+      "duracion": 1025
     },
     {
       "titulo": "Djinji's Corner",
-      "duracion": 1083
+      "duracion": 1082
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720806.ca.archive.org/0/items/mbid-7c14a68c-550b-43ac-b10e-c7e9b57c423b/mbid-7c14a68c-550b-43ac-b10e-c7e9b57c423b-44570841974_thumb250.jpg",
+  "temasEdicion": "7c14a68c-550b-43ac-b10e-c7e9b57c423b"
 }

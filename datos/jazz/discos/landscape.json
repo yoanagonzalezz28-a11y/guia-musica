@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1UbY9TYunp4N3Lzao0DmIW",
-    "tituloEnSpotify": "Landscape",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1UbY9TYunp4N3Lzao0DmIW"
   },
   "id": "landscape",
   "titulo": "Landscape",
@@ -59,7 +57,7 @@
     "Trío de una claridad perfecta. Barron toca el piano en trío con un toque claro y elegante. En la ficha de Kenny Barron es el disco que representa la etapa \"Hard bop\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "24b81ee0-288e-4e1d-a4ed-d1a827d7d033",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Landscape_(Kenny_Barron_album)"
@@ -73,33 +71,35 @@
   ],
   "temas": [
     {
-      "titulo": "Hush-a-Bye",
-      "duracion": 457
+      "titulo": "Hush-A-Bye",
+      "duracion": null
     },
     {
       "titulo": "Spring Is Here",
-      "duracion": 488
+      "duracion": null
     },
     {
       "titulo": "Kojo No Tsuki",
-      "duracion": 518
+      "duracion": null
     },
     {
       "titulo": "Ringo Oiwake",
-      "duracion": 360
+      "duracion": null
     },
     {
       "titulo": "Calypso",
-      "duracion": 277
+      "duracion": null
     },
     {
       "titulo": "Dear Old Stockholm",
-      "duracion": 358
+      "duracion": null
     },
     {
       "titulo": "Sunset",
-      "duracion": 356
+      "duracion": null
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710303.ca.archive.org/0/items/mbid-f0765bb0-f4f1-4965-b226-2f5652194150/mbid-f0765bb0-f4f1-4965-b226-2f5652194150-8117411946_thumb250.jpg",
+  "temasEdicion": "39891e4c-bc6a-4178-8d0f-c84880538edc"
 }

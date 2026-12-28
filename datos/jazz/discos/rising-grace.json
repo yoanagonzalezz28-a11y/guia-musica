@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3OXEbM4AHZQyquxS452avo",
-    "tituloEnSpotify": "Rising Grace",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3OXEbM4AHZQyquxS452avo"
   },
   "id": "rising-grace",
   "titulo": "Rising Grace",
@@ -86,19 +84,19 @@
     },
     {
       "titulo": "Intensive Care",
-      "duracion": 618
+      "duracion": 617
     },
     {
       "titulo": "Triad Song",
       "duracion": 484
     },
     {
-      "titulo": "Father And Sun",
+      "titulo": "Father and Sun",
       "duracion": 494
     },
     {
-      "titulo": "Wolfgang's Waltz",
-      "duracion": 482
+      "titulo": "Wolfgang’s Waltz",
+      "duracion": 481
     },
     {
       "titulo": "Superonny",
@@ -106,7 +104,7 @@
     },
     {
       "titulo": "Boogaloo",
-      "duracion": 450
+      "duracion": 453
     },
     {
       "titulo": "Den Wheeler, Den Kenny",
@@ -118,8 +116,10 @@
     },
     {
       "titulo": "Oak",
-      "duracion": 275
+      "duracion": 274
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710609.ca.archive.org/0/items/mbid-1d89c623-3a95-41fa-879d-25bc0bb9caf6/mbid-1d89c623-3a95-41fa-879d-25bc0bb9caf6-15352274449_thumb250.jpg",
+  "temasEdicion": "cc9f8260-7f8e-49f2-b71b-b9443c8d010d"
 }

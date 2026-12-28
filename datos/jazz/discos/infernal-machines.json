@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/00XtL1ISA7cIgZOWk9CAFA",
-    "tituloEnSpotify": "Infernal Machines",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/00XtL1ISA7cIgZOWk9CAFA"
   },
   "id": "infernal-machines",
   "titulo": "Infernal Machines",
@@ -158,15 +156,15 @@
   "temas": [
     {
       "titulo": "Phobos",
-      "duracion": 662
+      "duracion": 663
     },
     {
       "titulo": "Zeno",
-      "duracion": 434
+      "duracion": 435
     },
     {
       "titulo": "Transit",
-      "duracion": 421
+      "duracion": 422
     },
     {
       "titulo": "Redeye",
@@ -174,16 +172,18 @@
     },
     {
       "titulo": "Jacobin Club",
-      "duracion": 655
+      "duracion": 656
     },
     {
-      "titulo": "Habeas Corpus",
-      "duracion": 657
+      "titulo": "Habeas Corpus (for Maher Arar)",
+      "duracion": 659
     },
     {
       "titulo": "Obsidian Flow",
       "duracion": 580
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710600.ca.archive.org/0/items/mbid-20c2f29f-31d9-318c-ab13-8918e2817bc7/mbid-20c2f29f-31d9-318c-ab13-8918e2817bc7-2081767714_thumb250.jpg",
+  "temasEdicion": "0908af88-0fab-4994-927a-e6cabccf29b4"
 }

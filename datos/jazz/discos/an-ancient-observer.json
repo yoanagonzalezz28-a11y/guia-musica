@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4BEcvKnTOi20mm1foxleMQ",
-    "tituloEnSpotify": "An Ancient Observer",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4BEcvKnTOi20mm1foxleMQ"
   },
   "id": "an-ancient-observer",
   "titulo": "An Ancient Observer",
@@ -105,9 +103,11 @@
     },
     {
       "titulo": "Ancient Observer",
-      "duracion": 358
+      "duracion": 357
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn710003.ca.archive.org/0/items/mbid-0522d5eb-6fde-45ff-b162-8a2b94c1db05/mbid-0522d5eb-6fde-45ff-b162-8a2b94c1db05-25993533179_thumb250.jpg",
+  "temasEdicion": "0522d5eb-6fde-45ff-b162-8a2b94c1db05"
 }

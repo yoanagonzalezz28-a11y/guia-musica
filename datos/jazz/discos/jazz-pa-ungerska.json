@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/10pX9CKWP4SicNMlpJMNqb",
-    "tituloEnSpotify": "Jazz på ungerska",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/10pX9CKWP4SicNMlpJMNqb"
   },
   "id": "jazz-pa-ungerska",
   "titulo": "Jazz på ungerska",
@@ -69,7 +67,7 @@
     "Melodías del folclore húngaro con un swing suave, en un quinteto con el violín de Svend Asmussen. Johansson era sueco, y antes había hecho lo mismo con el folclore de su país en *Jazz på svenska*. Es el disco clave de Jan Johansson en la etapa \"Jazz del mundo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "c1cd68fb-a159-4aeb-9da3-6eff279db227",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -80,5 +78,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn710604.ca.archive.org/0/items/mbid-655b7d65-ab15-4087-88f3-931aad8a7459/mbid-655b7d65-ab15-4087-88f3-931aad8a7459-40828422405_thumb250.jpg"
 }

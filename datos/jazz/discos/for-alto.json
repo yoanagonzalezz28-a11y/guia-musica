@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5cZjM0N9SoWsieFsJQ1AWH",
-    "tituloEnSpotify": "For Alto",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5cZjM0N9SoWsieFsJQ1AWH"
   },
   "id": "for-alto",
   "titulo": "For Alto",
@@ -64,19 +62,19 @@
   "temas": [
     {
       "titulo": "Dedicated to Multi-Instrumentalist Jack Gell",
-      "duracion": 43
+      "duracion": 42
     },
     {
       "titulo": "To Composer John Cage",
-      "duracion": 571
+      "duracion": 570
     },
     {
       "titulo": "To Artist Murray De Pillars",
-      "duracion": 258
+      "duracion": 257
     },
     {
       "titulo": "To Pianist Cecil Taylor",
-      "duracion": 319
+      "duracion": 318
     },
     {
       "titulo": "Dedicated to Ann and Peter Allen",
@@ -87,7 +85,7 @@
       "duracion": 624
     },
     {
-      "titulo": "To My Friend Kenny Mckenny",
+      "titulo": "To My Friend Kenny McKenny",
       "duracion": 606
     },
     {
@@ -95,6 +93,8 @@
       "duracion": 1187
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn721802.ca.archive.org/0/items/mbid-fbd69275-7e9d-41cd-9939-225742e21a80/mbid-fbd69275-7e9d-41cd-9939-225742e21a80-19611124972_thumb250.jpg",
+  "temasEdicion": "fbd69275-7e9d-41cd-9939-225742e21a80"
 }

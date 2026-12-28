@@ -13,9 +13,7 @@
   "lugar": "Fantasy Studios, Berkeley, California",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3aRkeXqWFdxFNumHJe0hDc",
-    "tituloEnSpotify": "The Tony Bennett / Bill Evans Album",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3aRkeXqWFdxFNumHJe0hDc"
   },
   "id": "the-tony-bennett-bill-evans-album",
   "titulo": "The Tony Bennett / Bill Evans Album",
@@ -72,41 +70,43 @@
   ],
   "temas": [
     {
-      "titulo": "Young And Foolish",
+      "titulo": "Young and Foolish",
+      "duracion": 230
+    },
+    {
+      "titulo": "The Touch of Your Lips",
       "duracion": 234
     },
     {
-      "titulo": "The Touch Of Your Lips",
-      "duracion": 237
-    },
-    {
       "titulo": "Some Other Time",
-      "duracion": 283
+      "duracion": 280
     },
     {
-      "titulo": "When In Rome",
-      "duracion": 175
+      "titulo": "When in Rome",
+      "duracion": 173
     },
     {
-      "titulo": "We'll Be Together Again",
-      "duracion": 279
+      "titulo": "We’ll Be Together Again",
+      "duracion": 276
     },
     {
       "titulo": "My Foolish Heart",
-      "duracion": 289
+      "duracion": 287
     },
     {
-      "titulo": "Waltz For Debby",
-      "duracion": 245
+      "titulo": "Waltz for Debby",
+      "duracion": 260
     },
     {
       "titulo": "But Beautiful",
-      "duracion": 216
+      "duracion": 214
     },
     {
-      "titulo": "Days Of Wine And Roses",
-      "duracion": 143
+      "titulo": "Days of Wine and Roses",
+      "duracion": 140
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711002.ca.archive.org/0/items/mbid-1c8755e2-2828-406b-b602-8b927d05e0f0/mbid-1c8755e2-2828-406b-b602-8b927d05e0f0-4431354997_thumb250.jpg",
+  "temasEdicion": "1c8755e2-2828-406b-b602-8b927d05e0f0"
 }

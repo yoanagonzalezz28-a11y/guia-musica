@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3YDZkr9mlzIMNId8YmQGHr",
-    "tituloEnSpotify": "Sylva",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3YDZkr9mlzIMNId8YmQGHr"
   },
   "id": "sylva",
   "titulo": "Sylva",
@@ -75,29 +73,31 @@
   ],
   "temas": [
     {
-      "titulo": "Sintra - Live From Dordrecht, Het Energiehuis / 2014",
+      "titulo": "Sintra",
       "duracion": 212
     },
     {
-      "titulo": "Flight - Live From Dordrecht, Het Energiehuis / 2014",
+      "titulo": "Flight",
       "duracion": 363
     },
     {
-      "titulo": "Atchafalaya - Live From Dordrecht, Het Energiehuis / 2014",
+      "titulo": "Atchafalaya",
       "duracion": 364
     },
     {
-      "titulo": "The Curtain - Live From Dordrecht, Het Energiehuis / 2014",
+      "titulo": "The Curtain",
       "duracion": 909
     },
     {
-      "titulo": "Gretel - Live From Dordrecht, Het Energiehuis / 2014",
+      "titulo": "Gretel",
       "duracion": 261
     },
     {
-      "titulo": "The Clearing - Live From Dordrecht, Het Energiehuis / 2014",
+      "titulo": "The Clearing",
       "duracion": 1163
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710901.ca.archive.org/0/items/mbid-9a657918-214d-4b7d-927a-e00ba8e77fda/mbid-9a657918-214d-4b7d-927a-e00ba8e77fda-10264945064_thumb250.jpg",
+  "temasEdicion": "a1b22c27-8d96-45fa-bf42-c4f7f00efa55"
 }

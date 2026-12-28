@@ -14,9 +14,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3xTvTulNR8Ba1uk0oDaQbs",
-    "tituloEnSpotify": "The Big Beat (The Rudy Van Gelder Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3xTvTulNR8Ba1uk0oDaQbs"
   },
   "id": "the-big-beat",
   "titulo": "The Big Beat",
@@ -69,7 +67,7 @@
     "Hard bop con sabor a iglesia y a blues, empujado por los redobles de Blakey. Bobby Timmons trae \"Dat Dere\" y Wayne Shorter, \"Lester Left Town\", su homenaje a Lester Young. Es el quinteto de Morgan y Shorter en pleno arranque, uno de los mejores que tuvieron los Messengers."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "65d350f3-04d0-3724-a896-34c0b3098f86",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Big_Beat_(Art_Blakey_album)"
@@ -83,33 +81,31 @@
   ],
   "temas": [
     {
-      "titulo": "The Chess Players - Remastered 2005",
-      "duracion": 572
+      "titulo": "The Chess Players",
+      "duracion": 573
     },
     {
-      "titulo": "Sakeena's Vision - Remastered 2005",
-      "duracion": 364
+      "titulo": "Sakeena's Vision",
+      "duracion": 362
     },
     {
-      "titulo": "Politely - Remastered 2005",
-      "duracion": 365
+      "titulo": "Politely",
+      "duracion": 362
     },
     {
-      "titulo": "Dat Dere - Remastered 2005",
-      "duracion": 527
+      "titulo": "Dat Dere",
+      "duracion": 523
     },
     {
-      "titulo": "Lester Left Town - Remastered 2005",
-      "duracion": 386
+      "titulo": "Lester Left Town",
+      "duracion": 382
     },
     {
-      "titulo": "It's Only A Paper Moon - Remastered 2005",
+      "titulo": "It's Only a Paper Moon",
       "duracion": 398
-    },
-    {
-      "titulo": "It's Only A Paper Moon (Alternate Take) - Remastered",
-      "duracion": 379
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710608.ca.archive.org/0/items/mbid-0d9a85f7-0e80-4378-bbce-e4261de3c51f/mbid-0d9a85f7-0e80-4378-bbce-e4261de3c51f-9798626891_thumb250.jpg",
+  "temasEdicion": "0d9a85f7-0e80-4378-bbce-e4261de3c51f"
 }

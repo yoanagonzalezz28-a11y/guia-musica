@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2Q83d5cwwIIyQMZtQWBLVY",
-    "tituloEnSpotify": "Clásicos",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2Q83d5cwwIIyQMZtQWBLVY"
   },
   "id": "clasicos-maslia",
   "titulo": "Clásicos",
@@ -54,7 +47,7 @@
     "Maslíah al piano en un repertorio que no respeta fronteras: cuentos infantiles como \"Caperucita roja\" y \"Pulgarcito\", \"Donna Lee\" de Charlie Parker y la sonata K 545 de Mozart. El humor está en la elección y en cómo junta todo, pero el piano va en serio. Muestra su costado de intérprete, entre lo clásico y el jazz."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "a9b11442-e541-4aae-98d6-aa7d3f65f5b2",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -65,7 +58,7 @@
   ],
   "temas": [
     {
-      "titulo": "Riquete el del Copete",
+      "titulo": "Riquete el del copete",
       "duracion": 103
     },
     {
@@ -73,19 +66,19 @@
       "duracion": 85
     },
     {
-      "titulo": "Caperucita Roja",
+      "titulo": "Caperucita roja",
       "duracion": 145
     },
     {
-      "titulo": "La Bella Durmiente",
+      "titulo": "La bella durmiente",
       "duracion": 277
     },
     {
-      "titulo": "El Cascanueces",
+      "titulo": "El cascanueces",
       "duracion": 328
     },
     {
-      "titulo": "La Voz del Medio",
+      "titulo": "La voz del medio",
       "duracion": 269
     },
     {
@@ -93,11 +86,11 @@
       "duracion": 117
     },
     {
-      "titulo": "El Cuervo",
+      "titulo": "El cuervo",
       "duracion": 481
     },
     {
-      "titulo": "El Intruso",
+      "titulo": "El intruso",
       "duracion": 132
     },
     {
@@ -105,15 +98,15 @@
       "duracion": 108
     },
     {
-      "titulo": "Sonata K 545 1er Movimiento",
+      "titulo": "Sonata en Do Mayor K545 de Mozart, primer movimiento",
       "duracion": 129
     },
     {
-      "titulo": "Sonata K 545 2do Movimiento",
+      "titulo": "Sonata en Do Mayor K545 de Mozart, segundo movimiento",
       "duracion": 215
     },
     {
-      "titulo": "Sonata K 545 3er Movimiento",
+      "titulo": "Sonata en Do Mayor K545 de Mozart, tercer movimiento",
       "duracion": 72
     },
     {
@@ -122,8 +115,10 @@
     },
     {
       "titulo": "Jonathan Harker",
-      "duracion": 162
+      "duracion": 161
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711106.ca.archive.org/0/items/mbid-dbbd01d1-51d8-4dce-8024-2737b10a3ca0/mbid-dbbd01d1-51d8-4dce-8024-2737b10a3ca0-11660383685_thumb250.jpg",
+  "temasEdicion": "dbbd01d1-51d8-4dce-8024-2737b10a3ca0"
 }

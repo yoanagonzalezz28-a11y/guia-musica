@@ -13,8 +13,7 @@
   "lugar": "RCA, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/04sSPjO9MQFQ6fG4lpBI3G",
-    "tituloEnSpotify": "Karma"
+    "url": "https://open.spotify.com/album/04sSPjO9MQFQ6fG4lpBI3G"
   },
   "id": "karma",
   "titulo": "Karma",
@@ -106,13 +105,19 @@
   ],
   "temas": [
     {
-      "titulo": "The Creator Has A Master Plan",
-      "duracion": 1967
+      "titulo": "The Creator Has a Master Plan, Part I",
+      "duracion": 1165
+    },
+    {
+      "titulo": "The Creator Has a Master Plan, Part II",
+      "duracion": 821
     },
     {
       "titulo": "Colors",
-      "duracion": 338
+      "duracion": 341
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721300.ca.archive.org/0/items/mbid-df151c91-79cf-49a6-9bab-374dec6a1812/mbid-df151c91-79cf-49a6-9bab-374dec6a1812-8654400318_thumb250.jpg",
+  "temasEdicion": "df151c91-79cf-49a6-9bab-374dec6a1812"
 }

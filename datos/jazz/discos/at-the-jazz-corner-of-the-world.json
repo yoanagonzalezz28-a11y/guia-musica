@@ -13,9 +13,7 @@
   "lugar": "Birdland, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6n8t2kQCO0kUzelAz6xXKK",
-    "tituloEnSpotify": "At The Jazz Corner Of The World",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6n8t2kQCO0kUzelAz6xXKK"
   },
   "id": "at-the-jazz-corner-of-the-world",
   "titulo": "At the Jazz Corner of the World",
@@ -88,44 +86,26 @@
   "temas": [
     {
       "titulo": "Hipsippy Blues",
-      "duracion": 566
+      "duracion": null
     },
     {
       "titulo": "Justice",
-      "duracion": 457
+      "duracion": null
     },
     {
       "titulo": "The Theme",
-      "duracion": 138
+      "duracion": null
     },
     {
       "titulo": "Close Your Eyes",
-      "duracion": 658
+      "duracion": null
     },
     {
       "titulo": "Just Coolin'",
-      "duracion": 492
-    },
-    {
-      "titulo": "Chicken An' Dumplings",
-      "duracion": 446
-    },
-    {
-      "titulo": "M & M",
-      "duracion": 401
-    },
-    {
-      "titulo": "Hi-Fly",
-      "duracion": 480
-    },
-    {
-      "titulo": "The Theme",
-      "duracion": 553
-    },
-    {
-      "titulo": "Art's Revelation",
-      "duracion": 493
+      "duracion": null
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721901.ca.archive.org/0/items/mbid-114150f6-d610-474a-bb7d-c55a7d04145d/mbid-114150f6-d610-474a-bb7d-c55a7d04145d-46893579786_thumb250.jpg",
+  "temasEdicion": "114150f6-d610-474a-bb7d-c55a7d04145d"
 }

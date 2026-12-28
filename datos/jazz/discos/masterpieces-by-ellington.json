@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4knin4mUVXdOknjQ3DtVvt",
-    "tituloEnSpotify": "Masterpieces By Ellington (Uncut Concert Arrangements)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4knin4mUVXdOknjQ3DtVvt"
   },
   "id": "masterpieces-by-ellington",
   "titulo": "Masterpieces by Ellington",
@@ -158,20 +156,22 @@
   "temas": [
     {
       "titulo": "Mood Indigo",
-      "duracion": 926
+      "duracion": 928
     },
     {
       "titulo": "Sophisticated Lady",
-      "duracion": 688
+      "duracion": 689
     },
     {
       "titulo": "The Tattooed Bride",
-      "duracion": 701
+      "duracion": 704
     },
     {
       "titulo": "Solitude",
       "duracion": 505
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721609.ca.archive.org/0/items/mbid-6f9ec7ad-914c-4577-8f24-9a0d06581792/mbid-6f9ec7ad-914c-4577-8f24-9a0d06581792-25841219422_thumb250.jpg",
+  "temasEdicion": "db260f6e-d99c-49e4-b4c8-7af07f611463"
 }

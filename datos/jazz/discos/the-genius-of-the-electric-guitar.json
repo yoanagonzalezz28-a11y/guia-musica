@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4QIxeBZfEtZpUWFbOrMrjV",
-    "tituloEnSpotify": "The Genius Of The Electric Guitar",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4QIxeBZfEtZpUWFbOrMrjV"
   },
   "id": "the-genius-of-the-electric-guitar",
   "titulo": "The Genius of the Electric Guitar",
@@ -207,68 +205,70 @@
   "temas": [
     {
       "titulo": "Rose Room",
-      "duracion": 165
+      "duracion": 168
     },
     {
-      "titulo": "Seven Come Eleven (feat. Benny Goodman & Charlie Christian)",
-      "duracion": 164
+      "titulo": "Seven Come Eleven",
+      "duracion": 167
     },
     {
-      "titulo": "Till Tom Special (feat. Benny Goodman & Charlie Christian)",
-      "duracion": 180
+      "titulo": "Till Tom Special",
+      "duracion": 183
     },
     {
-      "titulo": "Gone With \"What\" Wind",
-      "duracion": 193
+      "titulo": "Gone With “What” Wind",
+      "duracion": 196
     },
     {
       "titulo": "Grand Slam",
-      "duracion": 169
+      "duracion": 172
     },
     {
-      "titulo": "Six Appeal (My Daddy Rocks Me) (feat. Benny Goodman & Charlie Christian)",
-      "duracion": 198
-    },
-    {
-      "titulo": "Wholly Cats",
-      "duracion": 179
-    },
-    {
-      "titulo": "Royal Garden Blues (feat. Benny Goodman & Charlie Christian)",
-      "duracion": 180
-    },
-    {
-      "titulo": "As Long as I Live (feat. Benny Goodman & Charlie Christian)",
+      "titulo": "Six Appeal",
       "duracion": 201
     },
     {
-      "titulo": "Benny's Bugle (feat. Benny Goodman & Charlie Christian)",
-      "duracion": 185
+      "titulo": "Wholly Cats",
+      "duracion": 182
+    },
+    {
+      "titulo": "Royal Garden Blues",
+      "duracion": 183
+    },
+    {
+      "titulo": "As Long as I Live",
+      "duracion": 204
+    },
+    {
+      "titulo": "Benny’s Bugle",
+      "duracion": 188
     },
     {
       "titulo": "Breakfast Feud",
-      "duracion": 184
+      "duracion": 187
     },
     {
       "titulo": "I Found a New Baby",
-      "duracion": 175
+      "duracion": 178
     },
     {
       "titulo": "Solo Flight",
-      "duracion": 165
+      "duracion": 168
     },
     {
-      "titulo": "Blues In B",
-      "duracion": 103
+      "titulo": "Blues in B",
+      "duracion": 106
     },
     {
-      "titulo": "Waiting For Benny",
-      "duracion": 305
+      "titulo": "Waiting for Benny",
+      "duracion": 308
     },
     {
       "titulo": "Air Mail Special",
       "duracion": 200
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800606.us.archive.org/16/items/mbid-3d3e4490-d411-4012-9262-5f7cd5e51f5c/mbid-3d3e4490-d411-4012-9262-5f7cd5e51f5c-1294683947_thumb250.jpg",
+  "temasEdicion": "2d328cc9-89e6-4957-9543-f35b3795d0c9"
 }

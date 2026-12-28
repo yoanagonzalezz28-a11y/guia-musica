@@ -14,9 +14,7 @@
   "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7JJjXLVOKnpL94UVRIKksn",
-    "tituloEnSpotify": "Volume Two",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7JJjXLVOKnpL94UVRIKksn"
   },
   "id": "sonny-rollins-vol-2",
   "titulo": "Sonny Rollins, Vol. 2",
@@ -77,7 +75,7 @@
     "La lista de invitados parece inventada: Monk, Horace Silver, J. J. Johnson, Paul Chambers y Art Blakey. En \"Misterioso\" los dos pianistas se turnan en el mismo piano, y en \"Reflections\" Monk y Rollins quedan casi a solas y bajan la voz. El resto es hard bop a todo vapor. Hasta la tapa se volvió un clásico: Joe Jackson la copió en 1984."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "265895b3-7d23-3924-b254-a4ce301bb891",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Sonny_Rollins,_Vol._2"
@@ -107,13 +105,15 @@
       "duracion": 423
     },
     {
-      "titulo": "You Stepped Out Of A Dream",
-      "duracion": 384
+      "titulo": "You Stepped Out of a Dream",
+      "duracion": 385
     },
     {
       "titulo": "Poor Butterfly",
       "duracion": 366
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711005.ca.archive.org/0/items/mbid-5b5b0de5-b419-499e-9989-c770168534f8/mbid-5b5b0de5-b419-499e-9989-c770168534f8-19711651192_thumb250.jpg",
+  "temasEdicion": "5b5b0de5-b419-499e-9989-c770168534f8"
 }

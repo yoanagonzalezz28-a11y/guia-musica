@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/439SsuO2Esw1G67Xuw1HPS",
-    "tituloEnSpotify": "Know What I Mean?",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/439SsuO2Esw1G67Xuw1HPS"
   },
   "id": "know-what-i-mean",
   "titulo": "Know What I Mean?",
@@ -78,45 +76,39 @@
   ],
   "temas": [
     {
-      "titulo": "Waltz For Debby",
-      "duracion": 312
-    },
-    {
-      "titulo": "Goodbye",
-      "duracion": 374
-    },
-    {
-      "titulo": "Who Cares? - Take 5",
-      "duracion": 356
-    },
-    {
-      "titulo": "Who Cares? - (Take 4)",
-      "duracion": 356
-    },
-    {
-      "titulo": "Venice",
-      "duracion": 173
-    },
-    {
-      "titulo": "Toy",
+      "titulo": "Waltz for Debby",
       "duracion": 307
     },
     {
+      "titulo": "Goodbye",
+      "duracion": 372
+    },
+    {
+      "titulo": "Who Cares?",
+      "duracion": 353
+    },
+    {
+      "titulo": "Venice",
+      "duracion": 171
+    },
+    {
+      "titulo": "Toy",
+      "duracion": 305
+    },
+    {
       "titulo": "Elsa",
-      "duracion": 350
+      "duracion": 351
     },
     {
-      "titulo": "Nancy (With The Laughing Face)",
-      "duracion": 245
+      "titulo": "Nancy (with the Laughing Face)",
+      "duracion": 244
     },
     {
-      "titulo": "Know What I Mean? - Re-take 7",
-      "duracion": 293
-    },
-    {
-      "titulo": "Know What I Mean? - (Take 12)",
-      "duracion": 422
+      "titulo": "Know What I Mean?",
+      "duracion": 291
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710905.ca.archive.org/0/items/mbid-65f70482-0511-44c6-bde2-d65c1e64ad23/mbid-65f70482-0511-44c6-bde2-d65c1e64ad23-15905043506_thumb250.jpg",
+  "temasEdicion": "2e3c8e95-71fd-4947-96fa-94fb5620449e"
 }

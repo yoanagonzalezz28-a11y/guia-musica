@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2jutpmWgWgnoYm6wgy1I2Z",
-    "tituloEnSpotify": "New Soil",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2jutpmWgWgnoYm6wgy1I2Z"
   },
   "id": "new-soil",
   "titulo": "New Soil",
@@ -88,28 +86,26 @@
   "temas": [
     {
       "titulo": "Hip Strut",
-      "duracion": 680
+      "duracion": 677
     },
     {
       "titulo": "Minor Apprehension",
-      "duracion": 454
+      "duracion": 451
     },
     {
       "titulo": "Greasy",
-      "duracion": 445
+      "duracion": 443
     },
     {
       "titulo": "Sweet Cakes",
-      "duracion": 406
+      "duracion": 404
     },
     {
       "titulo": "Davis Cup",
-      "duracion": 329
-    },
-    {
-      "titulo": "Formidable",
-      "duracion": 373
+      "duracion": 325
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710705.ca.archive.org/0/items/mbid-7b9ebeb3-e800-447b-8110-8694db6971cf/mbid-7b9ebeb3-e800-447b-8110-8694db6971cf-2139339826_thumb250.jpg",
+  "temasEdicion": "7b9ebeb3-e800-447b-8110-8694db6971cf"
 }

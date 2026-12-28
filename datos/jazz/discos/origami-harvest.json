@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5i65fkPmv06tmr6a1oPsxg",
-    "tituloEnSpotify": "Origami Harvest",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5i65fkPmv06tmr6a1oPsxg"
   },
   "id": "origami-harvest",
   "titulo": "Origami Harvest",
@@ -39,7 +37,7 @@
       "musico": null,
       "nombre": "Michael Aalberg",
       "instrumento": "teclados",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": "akinmusire",
@@ -87,13 +85,13 @@
       "musico": null,
       "nombre": "Walter Smith III",
       "instrumento": "saxo tenor, efectos",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "LmbrJck_T",
       "instrumento": "voz",
-      "nota": "temas 4"
+      "nota": "tema 4"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -118,7 +116,7 @@
   ],
   "temas": [
     {
-      "titulo": "a blooming bloodfruit in a hoodie",
+      "titulo": "a blooming bloodfruit in a hoodle",
       "duracion": 777
     },
     {
@@ -127,7 +125,7 @@
     },
     {
       "titulo": "Americana / the garden waits for you to match her wilderness",
-      "duracion": 641
+      "duracion": 640
     },
     {
       "titulo": "particle / spectra",
@@ -138,9 +136,11 @@
       "duracion": 186
     },
     {
-      "titulo": "the lingering velocity of the dead's ambitions",
-      "duracion": 595
+      "titulo": "the lingering velocity of the dead’s ambitions",
+      "duracion": 594
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711106.ca.archive.org/0/items/mbid-3f6a4d66-17f2-4f06-9814-1718de06781b/mbid-3f6a4d66-17f2-4f06-9814-1718de06781b-21658125418_thumb250.jpg",
+  "temasEdicion": "3f6a4d66-17f2-4f06-9814-1718de06781b"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/186WD7asPEHmL9JtYmw8mA",
-    "tituloEnSpotify": "El Grito - Suite para Orquesta de Jazz",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/186WD7asPEHmL9JtYmw8mA"
   },
   "id": "el-grito",
   "titulo": "El Grito",
@@ -134,25 +132,27 @@
   ],
   "temas": [
     {
-      "titulo": "El Grito",
-      "duracion": 377
+      "titulo": "El grito",
+      "duracion": 372
     },
     {
-      "titulo": "M.A.B. = Amor",
-      "duracion": 471
+      "titulo": "M.A.B. - Amor",
+      "duracion": 465
     },
     {
-      "titulo": "Hasta el Cielo, Sin Nubes, Con Todas las Estrellas",
-      "duracion": 236
+      "titulo": "Todas las estrellas",
+      "duracion": 225
     },
     {
-      "titulo": "Tendré el Mundo",
-      "duracion": 253
+      "titulo": "Tendre el mundo",
+      "duracion": 250
     },
     {
-      "titulo": "De Nuevo el Grito",
-      "duracion": 463
+      "titulo": "De nuevo el grito",
+      "duracion": 465
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710207.ca.archive.org/0/items/mbid-385bbd26-9a61-49a1-8578-38c9ccb304b2/mbid-385bbd26-9a61-49a1-8578-38c9ccb304b2-29225565070_thumb250.jpg",
+  "temasEdicion": "385bbd26-9a61-49a1-8578-38c9ccb304b2"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/45U4Gua4LkarltHh5VZs2R",
-    "tituloEnSpotify": "The Road to Ithaca",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/45U4Gua4LkarltHh5VZs2R"
   },
   "id": "the-road-to-ithaca",
   "titulo": "The Road to Ithaca",
@@ -113,5 +111,7 @@
       "duracion": 218
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711108.ca.archive.org/0/items/mbid-248351a5-9223-4945-92cd-5718ba12ab90/mbid-248351a5-9223-4945-92cd-5718ba12ab90-10771223856_thumb250.jpg",
+  "temasEdicion": "248351a5-9223-4945-92cd-5718ba12ab90"
 }

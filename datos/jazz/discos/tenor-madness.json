@@ -14,8 +14,6 @@
   "spotify": {
     "estado": "verificado",
     "url": "https://open.spotify.com/album/7g5uGrswxrTP6gfiLxIxaj",
-    "tituloEnSpotify": "The Complete Prestige Recordings",
-    "via": "api-spotify",
     "dentroDe": true
   },
   "id": "tenor-madness",
@@ -94,7 +92,7 @@
     },
     {
       "titulo": "When Your Lover Has Gone",
-      "duracion": 371
+      "duracion": 373
     },
     {
       "titulo": "Paul's Pal",
@@ -106,8 +104,10 @@
     },
     {
       "titulo": "The Most Beautiful Girl in the World",
-      "duracion": 337
+      "duracion": 334
     }
   ],
-  "temasFuente": "Wikipedia"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600603.us.archive.org/16/items/mbid-5fc8fe03-e5aa-4b93-a273-194cdf5b0c1e/mbid-5fc8fe03-e5aa-4b93-a273-194cdf5b0c1e-3491887868_thumb250.jpg",
+  "temasEdicion": "5fc8fe03-e5aa-4b93-a273-194cdf5b0c1e"
 }

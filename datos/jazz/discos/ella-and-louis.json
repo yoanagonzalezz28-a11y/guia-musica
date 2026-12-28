@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3kfnwa4p4uYiTOP8K8ooSE",
-    "tituloEnSpotify": "Ella and Louis",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3kfnwa4p4uYiTOP8K8ooSE"
   },
   "id": "ella-and-louis",
   "titulo": "Ella and Louis",
@@ -74,7 +72,7 @@
     "Dúos con Ella Fitzgerald y el trío de Oscar Peterson: dos voces opuestas que se encuentran. Fitzgerald y Armstrong cantan a dúo estándares, con Armstrong también en trompeta. En la ficha de Louis Armstrong es el disco que representa la etapa \"Los All Stars y los discos con Ella\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "6a8ec885-544e-3b31-859a-a73289a01421",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Ella_and_Louis"
@@ -88,49 +86,51 @@
   ],
   "temas": [
     {
-      "titulo": "Can't We Be Friends?",
+      "titulo": "Can’t We Be Friends",
       "duracion": 227
     },
     {
-      "titulo": "Isn't This A Lovely Day?",
+      "titulo": "Isn’t This a Lovely Day",
       "duracion": 377
     },
     {
-      "titulo": "Moonlight In Vermont",
-      "duracion": 223
+      "titulo": "Moonlight in Vermont",
+      "duracion": 222
     },
     {
-      "titulo": "They Can't Take That Away From Me",
+      "titulo": "They Can’t Take That Away From Me",
       "duracion": 280
     },
     {
-      "titulo": "Under A Blanket Of Blue",
+      "titulo": "Under a Blanket of Blue",
       "duracion": 258
     },
     {
       "titulo": "Tenderly",
-      "duracion": 311
+      "duracion": 309
     },
     {
       "titulo": "A Foggy Day",
       "duracion": 273
     },
     {
-      "titulo": "Stars Fell On Alabama",
+      "titulo": "Stars Fell on Alabama",
       "duracion": 214
     },
     {
-      "titulo": "Cheek To Cheek",
-      "duracion": 353
+      "titulo": "Cheek to Cheek",
+      "duracion": 354
     },
     {
-      "titulo": "The Nearness Of You",
+      "titulo": "The Nearness of You",
       "duracion": 342
     },
     {
-      "titulo": "April In Paris",
+      "titulo": "April in Paris",
       "duracion": 393
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711307.ca.archive.org/0/items/mbid-52486b56-5406-4e57-8a63-ec5b15b8f10b/mbid-52486b56-5406-4e57-8a63-ec5b15b8f10b-14316324035_thumb250.jpg",
+  "temasEdicion": "3f1385f1-2cea-4902-bbb9-57564298d11e"
 }

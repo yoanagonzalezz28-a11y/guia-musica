@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0QUdOL7nXJMML9L81NYryh",
-    "tituloEnSpotify": "Top percussion (Mono Version)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0QUdOL7nXJMML9L81NYryh"
   },
   "id": "top-percussion",
   "titulo": "Top Percussion",
@@ -94,7 +92,7 @@
     "Casi solo tambores y voces: la raíz ritual de su música. Puente toca timbales con un grupo de percusión y voces, en temas de raíz afrocubana. Es uno de los discos que el banco elige para conocer a Tito Puente."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "19e784fc-d2e4-3db0-aeda-577dcba1dcd5",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -105,5 +103,6 @@
       "acceso": "completa",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn711006.ca.archive.org/0/items/mbid-e7be394f-ae77-4a55-8b9c-b6c31df4ec47/mbid-e7be394f-ae77-4a55-8b9c-b6c31df4ec47-13331746792_thumb250.jpg"
 }

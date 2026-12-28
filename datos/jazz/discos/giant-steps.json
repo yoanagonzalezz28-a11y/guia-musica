@@ -13,9 +13,7 @@
   "lugar": "Atlantic Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7MBQWjukLxXZYvQ8vzEH7t",
-    "tituloEnSpotify": "Giant Steps (Mono)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7MBQWjukLxXZYvQ8vzEH7t"
   },
   "id": "giant-steps",
   "titulo": "Giant Steps",
@@ -101,33 +99,35 @@
   ],
   "temas": [
     {
-      "titulo": "Giant Steps - Mono",
-      "duracion": 288
+      "titulo": "Giant Steps",
+      "duracion": 283
     },
     {
-      "titulo": "Cousin Mary - Mono",
-      "duracion": 350
+      "titulo": "Cousin Mary",
+      "duracion": 345
     },
     {
-      "titulo": "Countdown - Mono",
-      "duracion": 145
+      "titulo": "Countdown",
+      "duracion": 141
     },
     {
-      "titulo": "Spiral - Mono",
-      "duracion": 361
+      "titulo": "Spiral",
+      "duracion": 356
     },
     {
-      "titulo": "Syeeda's Song Flute - Mono",
-      "duracion": 426
+      "titulo": "Syeeda’s Song Flute",
+      "duracion": 420
     },
     {
-      "titulo": "Naima - Mono",
-      "duracion": 265
+      "titulo": "Naima",
+      "duracion": 261
     },
     {
-      "titulo": "Mr. P.C. - Mono",
-      "duracion": 418
+      "titulo": "Mr. P.C.",
+      "duracion": 417
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600707.us.archive.org/25/items/mbid-aeeb97ce-e509-4afd-87b9-9538bb252e10/mbid-aeeb97ce-e509-4afd-87b9-9538bb252e10-1304628409_thumb250.jpg",
+  "temasEdicion": "22689758-ffc1-450f-bb48-52b577077dba"
 }

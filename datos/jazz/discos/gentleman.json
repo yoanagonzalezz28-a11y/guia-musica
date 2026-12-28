@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4apkW58D5z7xaxlbcxFtx0",
-    "tituloEnSpotify": "Gentleman",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4apkW58D5z7xaxlbcxFtx0"
   },
   "id": "gentleman",
   "titulo": "Gentleman",
@@ -44,12 +42,12 @@
       "musico": null,
       "nombre": "Igo Chico",
       "instrumento": "saxo tenor",
-      "nota": "temas tracks 2, 3"
+      "nota": "temas 2, 3"
     },
     {
       "musico": null,
       "nombre": "Fela Ransome-Kuti",
-      "instrumento": "saxo alto, arreglos, piano eléctrico, production, saxo tenor, voz"
+      "instrumento": "saxo alto, arreglos, piano eléctrico, producción, saxo tenor, voz"
     },
     {
       "musico": null,
@@ -65,7 +63,7 @@
     "Un largo groove con saxo y voz, contra la imitación de lo europeo. Fela canta y toca el saxo en un tema largo que se burla de los africanos que imitan las costumbres europeas. Es uno de los discos que el banco elige para conocer a Fela Kuti."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d23c4512-1ef6-3adb-8c4d-f4c13ed096e2",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Gentleman_(Fela_Kuti_album)"
@@ -76,5 +74,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Gentleman (Fela Kuti album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn711102.ca.archive.org/0/items/mbid-33070b96-2f7a-4ed0-88f8-48761370a3fc/mbid-33070b96-2f7a-4ed0-88f8-48761370a3fc-9236233224_thumb250.jpg"
 }

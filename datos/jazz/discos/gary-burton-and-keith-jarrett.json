@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5GDwSHSoNH4MYvfrajFOsQ",
-    "tituloEnSpotify": "Gary Burton & Keith Jarrett",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5GDwSHSoNH4MYvfrajFOsQ"
   },
   "id": "gary-burton-and-keith-jarrett",
   "titulo": "Gary Burton & Keith Jarrett",
@@ -84,24 +82,26 @@
   "temas": [
     {
       "titulo": "Grow Your Own",
-      "duracion": 294
+      "duracion": 291
     },
     {
-      "titulo": "Moonchild / In Your Quiet Place",
-      "duracion": 443
+      "titulo": "Moon Child / In Your Quiet Place",
+      "duracion": 439
     },
     {
-      "titulo": "Como En Vietnam",
-      "duracion": 424
+      "titulo": "Como en Vietnam",
+      "duracion": 422
     },
     {
       "titulo": "Fortune Smiles",
-      "duracion": 507
+      "duracion": 508
     },
     {
       "titulo": "The Raven Speaks",
-      "duracion": 499
+      "duracion": 495
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800806.us.archive.org/1/items/mbid-7976d508-8979-471a-88ef-fab2e93b861e/mbid-7976d508-8979-471a-88ef-fab2e93b861e-5433010217_thumb250.jpg",
+  "temasEdicion": "7976d508-8979-471a-88ef-fab2e93b861e"
 }

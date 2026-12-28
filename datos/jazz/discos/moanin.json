@@ -59,8 +59,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5PzlTnVafjgt5RtjTdIKoC",
-    "tituloEnSpotify": "Moanin' (Expanded Edition)"
+    "url": "https://open.spotify.com/album/5PzlTnVafjgt5RtjTdIKoC"
   },
   "ids": {
     "musicbrainz": "e809b0f3-5683-3248-b39a-e7ee8e86d2d9",
@@ -93,40 +92,34 @@
   ],
   "temas": [
     {
-      "titulo": "Warm-Up / Dialogue Between Lee Morgan And Rudy Van Gelder - Remastered 1998/Rudy Van Gelder Edition",
-      "duracion": 36
+      "titulo": "Moanin’",
+      "duracion": 575
     },
     {
-      "titulo": "Moanin'",
-      "duracion": 571
-    },
-    {
-      "titulo": "Are You Real",
-      "duracion": 287
+      "titulo": "Are You Real?",
+      "duracion": 290
     },
     {
       "titulo": "Along Came Betty",
-      "duracion": 369
+      "duracion": 371
     },
     {
       "titulo": "The Drum Thunder Suite",
-      "duracion": 451
+      "duracion": 455
     },
     {
       "titulo": "Blues March",
-      "duracion": 373
+      "duracion": 377
     },
     {
-      "titulo": "Come Rain Or Come Shine",
-      "duracion": 345
-    },
-    {
-      "titulo": "Moanin' (Alternate Take)",
-      "duracion": 559
+      "titulo": "Come Rain or Come Shine",
+      "duracion": 347
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://ia803205.us.archive.org/29/items/mbid-68cf83c9-3f68-4af2-9edd-37f22d5da600/mbid-68cf83c9-3f68-4af2-9edd-37f22d5da600-3416860049_thumb250.jpg",
+  "temasEdicion": "68cf83c9-3f68-4af2-9edd-37f22d5da600"
 }

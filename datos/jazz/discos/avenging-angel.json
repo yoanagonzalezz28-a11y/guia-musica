@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/59tqiI8OnbxsXlDp6dHeQ8",
-    "tituloEnSpotify": "Avenging Angel",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/59tqiI8OnbxsXlDp6dHeQ8"
   },
   "id": "avenging-angel",
   "titulo": "Avenging Angel",
@@ -64,7 +62,7 @@
   "temas": [
     {
       "titulo": "The Broad Day King",
-      "duracion": 377
+      "duracion": 376
     },
     {
       "titulo": "Glossolalia",
@@ -80,7 +78,7 @@
     },
     {
       "titulo": "This Voice Says So",
-      "duracion": 583
+      "duracion": 584
     },
     {
       "titulo": "Neverland",
@@ -88,11 +86,11 @@
     },
     {
       "titulo": "True Life Near",
-      "duracion": 269
+      "duracion": 270
     },
     {
-      "titulo": "Gift Horse / Over The Water",
-      "duracion": 458
+      "titulo": "Gift Horse / Over the Water",
+      "duracion": 457
     },
     {
       "titulo": "A Difficult Thing Said Simply",
@@ -115,6 +113,8 @@
       "duracion": 303
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn721804.ca.archive.org/0/items/mbid-b512ea4d-01fa-41b4-a5cb-15653148ac48/mbid-b512ea4d-01fa-41b4-a5cb-15653148ac48-4348917823_thumb250.jpg",
+  "temasEdicion": "b512ea4d-01fa-41b4-a5cb-15653148ac48"
 }

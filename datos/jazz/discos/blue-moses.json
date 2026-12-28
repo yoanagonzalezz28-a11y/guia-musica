@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4MsO3wVrnKJcLTniobYVsI",
-    "tituloEnSpotify": "Blue Moses (CTI Records 40th Anniversary Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4MsO3wVrnKJcLTniobYVsI"
   },
   "id": "blue-moses",
   "titulo": "Blue Moses",
@@ -183,11 +181,11 @@
   "temas": [
     {
       "titulo": "Ifrane",
-      "duracion": 316
+      "duracion": 317
     },
     {
       "titulo": "Ganawa (Blue Moses)",
-      "duracion": 754
+      "duracion": 750
     },
     {
       "titulo": "Night in Medina",
@@ -195,8 +193,10 @@
     },
     {
       "titulo": "Marrakesh Blues",
-      "duracion": 739
+      "duracion": 737
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710203.ca.archive.org/0/items/mbid-4574c14e-5570-4d16-8250-18a7f8f7de1a/mbid-4574c14e-5570-4d16-8250-18a7f8f7de1a-28871252462_thumb250.jpg",
+  "temasEdicion": "4574c14e-5570-4d16-8250-18a7f8f7de1a"
 }

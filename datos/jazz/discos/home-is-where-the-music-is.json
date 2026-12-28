@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7qfqgYcxCsLhu2xIRWKOdD",
-    "tituloEnSpotify": "Home Is Where The Music Is",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7qfqgYcxCsLhu2xIRWKOdD"
   },
   "id": "home-is-where-the-music-is",
   "titulo": "Home Is Where the Music Is",
@@ -43,7 +41,7 @@
     {
       "musico": null,
       "nombre": "Larry Willis",
-      "instrumento": "acoustic and piano eléctrico"
+      "instrumento": "piano acústico y eléctrico"
     },
     {
       "musico": "pukwana",
@@ -69,7 +67,7 @@
     "Trompeta y fliscorno con el saxo de Dudu Pukwana, en temas que mezclan jazz con música sudafricana. Los dos eran sudafricanos exiliados, y Masekela venía de un éxito pop con \"Grazing in the Grass\". Es uno de los discos que el banco elige para conocer a Hugh Masekela."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "59f4a254-b66c-438d-adaa-d72feafaa6d6",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Home_Is_Where_the_Music_Is"
@@ -80,5 +78,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Home Is Where the Music Is\"."
     }
-  ]
+  ],
+  "portada": "https://ia800500.us.archive.org/2/items/mbid-e861029a-c365-49d3-9995-37a5f614633c/mbid-e861029a-c365-49d3-9995-37a5f614633c-23131233897_thumb250.jpg"
 }

@@ -13,9 +13,7 @@
   "lugar": "Universal, Chicago, y Capitol, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1jV2R4bM1fSsKAnqja1YPk",
-    "tituloEnSpotify": "Chairman Of The Board",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1jV2R4bM1fSsKAnqja1YPk"
   },
   "id": "chairman-of-the-board",
   "titulo": "Chairman of the Board",
@@ -151,7 +149,7 @@
       "duracion": 193
     },
     {
-      "titulo": "H.R.H (Her Royal Highness)",
+      "titulo": "H.R.H. (Her Royal Highness)",
       "duracion": 160
     },
     {
@@ -167,11 +165,11 @@
       "duracion": 208
     },
     {
-      "titulo": "T.V. Time",
+      "titulo": "TV Time",
       "duracion": 196
     },
     {
-      "titulo": "Who Me",
+      "titulo": "Who, Me?",
       "duracion": 314
     },
     {
@@ -183,9 +181,19 @@
       "duracion": 206
     },
     {
-      "titulo": "Mutt and Jeff",
+      "titulo": "Mutt & Jeff",
       "duracion": 219
+    },
+    {
+      "titulo": "Fair and Warmer",
+      "duracion": 215
+    },
+    {
+      "titulo": "Moten Swing",
+      "duracion": 292
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601908.us.archive.org/25/items/mbid-af0d994c-e9a6-4e98-aabf-4ef37e3f969e/mbid-af0d994c-e9a6-4e98-aabf-4ef37e3f969e-26518229912_thumb250.jpg",
+  "temasEdicion": "af0d994c-e9a6-4e98-aabf-4ef37e3f969e"
 }

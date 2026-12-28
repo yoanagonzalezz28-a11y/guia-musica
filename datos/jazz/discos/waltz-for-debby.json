@@ -13,9 +13,7 @@
   "lugar": "Village Vanguard, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3FDOSApjGJ9lcFZv21mbnN",
-    "tituloEnSpotify": "Waltz For Debby (Live At The Village Vanguard / 1961)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3FDOSApjGJ9lcFZv21mbnN"
   },
   "id": "waltz-for-debby",
   "titulo": "Waltz for Debby",
@@ -77,29 +75,31 @@
   ],
   "temas": [
     {
-      "titulo": "My Foolish Heart - Live At The Village Vanguard / 1961",
-      "duracion": 299
+      "titulo": "My Foolish Heart",
+      "duracion": 296
     },
     {
-      "titulo": "Waltz For Debby - Take 2 / Live At The Village Vanguard / 1961",
-      "duracion": 418
+      "titulo": "Waltz for Debby",
+      "duracion": 410
     },
     {
-      "titulo": "Detour Ahead - Take 2 / Live At The Village Vanguard / 1961",
-      "duracion": 459
-    },
-    {
-      "titulo": "My Romance - Take 1 / Live At The Village Vanguard / 1961",
+      "titulo": "Detour Ahead",
       "duracion": 434
     },
     {
-      "titulo": "Some Other Time - Live At The Village Vanguard / 1961",
-      "duracion": 309
+      "titulo": "My Romance",
+      "duracion": 435
     },
     {
-      "titulo": "Milestones - Live At The Village Vanguard / 1961",
-      "duracion": 392
+      "titulo": "Some Other Time",
+      "duracion": 307
+    },
+    {
+      "titulo": "Milestones",
+      "duracion": 395
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711004.ca.archive.org/0/items/mbid-ec2c6ebc-7ef7-45e9-9a50-d59854daa88c/mbid-ec2c6ebc-7ef7-45e9-9a50-d59854daa88c-15299156967_thumb250.jpg",
+  "temasEdicion": "b866e6df-abc3-48cd-9ecd-62acf6da47de"
 }

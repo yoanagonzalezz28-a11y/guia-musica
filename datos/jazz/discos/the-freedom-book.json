@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7c8zJcvT3E8aYwsvdznRIr",
-    "tituloEnSpotify": "The Freedom Book",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7c8zJcvT3E8aYwsvdznRIr"
   },
   "id": "the-freedom-book",
   "titulo": "The Freedom Book",
@@ -88,24 +86,26 @@
   "temas": [
     {
       "titulo": "A Lunar Tune",
-      "duracion": 465
+      "duracion": 468
     },
     {
       "titulo": "Cry Me Not",
-      "duracion": 290
+      "duracion": 292
     },
     {
-      "titulo": "Grants Stand",
-      "duracion": 477
+      "titulo": "Grant's Stand",
+      "duracion": 480
     },
     {
-      "titulo": "A Day To Mourn",
-      "duracion": 568
+      "titulo": "A Day to Mourn",
+      "duracion": 572
     },
     {
       "titulo": "Al's In",
-      "duracion": 587
+      "duracion": 590
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721809.ca.archive.org/0/items/mbid-cf430d65-9cbe-4149-81bb-f5c5e659937c/mbid-cf430d65-9cbe-4149-81bb-f5c5e659937c-22775116479_thumb250.jpg",
+  "temasEdicion": "d0d68fff-7555-4352-9147-1f23dd9dd480"
 }

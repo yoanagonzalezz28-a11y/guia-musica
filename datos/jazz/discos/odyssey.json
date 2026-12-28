@@ -14,8 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1ZoZu4AeEVIKybGiGgOYdd",
-    "via": "musicbrainz"
+    "url": "https://open.spotify.com/album/1ZoZu4AeEVIKybGiGgOYdd"
   },
   "id": "odyssey",
   "titulo": "Odyssey",
@@ -61,26 +60,26 @@
     },
     {
       "musico": null,
-      "nombre": "Strings",
-      "instrumento": "chineke! orquesta"
+      "nombre": "Chineke! Orchestra",
+      "instrumento": "cuerdas"
     },
     {
       "musico": "esperanza",
       "nombre": "Esperanza Spalding",
       "instrumento": "voz",
-      "nota": "temas track 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Richie",
       "instrumento": "voz",
-      "nota": "temas track 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
       "nombre": "Georgia Anne Muldrow",
       "instrumento": "voz",
-      "nota": "temas track 7"
+      "nota": "tema 7"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -91,7 +90,7 @@
     "El saxo tenor de Garcia con orquesta de cuerdas y voces invitadas, en temas largos. Es su segundo disco largo, después de *Source* (2020), y el más ambicioso. Está entre los discos esenciales de Nubya Garcia."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "65419bdb-d620-458e-9f68-4226cf0f3105",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Odyssey_(Nubya_Garcia_album)"
@@ -102,5 +101,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Odyssey (Nubya Garcia album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn710204.ca.archive.org/0/items/mbid-58e982b8-e8d3-4e1d-9211-9de6a26c8370/mbid-58e982b8-e8d3-4e1d-9211-9de6a26c8370-39930800807_thumb250.jpg"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/52f8OH2v1jtqemCOI4VFvt",
-    "tituloEnSpotify": "Liberetto II",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/52f8OH2v1jtqemCOI4VFvt"
   },
   "id": "liberetto-ii",
   "titulo": "Liberetto II",
@@ -48,7 +46,7 @@
     {
       "musico": null,
       "nombre": "Magnus Öström",
-      "instrumento": "batería, electronic instruments, percusión"
+      "instrumento": "batería, instrumentos electrónicos, percusión"
     },
     {
       "musico": null,
@@ -65,19 +63,19 @@
       "musico": null,
       "nombre": "Dominic Miller",
       "instrumento": "guitarra",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "זוהר פרסקו",
       "instrumento": "percusión, voz",
-      "nota": "temas 9"
+      "nota": "tema 9"
     },
     {
       "musico": null,
       "nombre": "Cæcilie Norby",
       "instrumento": "voz",
-      "nota": "temas 12"
+      "nota": "tema 12"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -150,5 +148,7 @@
       "duracion": 206
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721902.ca.archive.org/0/items/mbid-646af802-3e63-4bbe-94a8-792adbbbefcc/mbid-646af802-3e63-4bbe-94a8-792adbbbefcc-33943382216_thumb250.jpg",
+  "temasEdicion": "646af802-3e63-4bbe-94a8-792adbbbefcc"
 }

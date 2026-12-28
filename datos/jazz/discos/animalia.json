@@ -13,9 +13,7 @@
   "lugar": "Mánchester",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5yelbd379vJVsYZH2A9yYF",
-    "tituloEnSpotify": "Animalia",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5yelbd379vJVsYZH2A9yYF"
   },
   "id": "animalia",
   "titulo": "Animalia",
@@ -90,7 +88,7 @@
     },
     {
       "titulo": "Spinning the Wheel",
-      "duracion": 277
+      "duracion": 278
     },
     {
       "titulo": "Bustle",
@@ -109,5 +107,7 @@
       "duracion": 467
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710608.ca.archive.org/0/items/mbid-0d1f5f0e-a46b-455c-b518-1e9b79aab3db/mbid-0d1f5f0e-a46b-455c-b518-1e9b79aab3db-8033025698_thumb250.jpg",
+  "temasEdicion": "0d1f5f0e-a46b-455c-b518-1e9b79aab3db"
 }

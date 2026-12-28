@@ -13,9 +13,7 @@
   "lugar": "Los Ángeles",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/051AdKfsuNyfiUc81mkJIR",
-    "tituloEnSpotify": "Clap Hands, Here Comes Charlie! (Expanded Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/051AdKfsuNyfiUc81mkJIR"
   },
   "id": "clap-hands-here-comes-charlie",
   "titulo": "Clap Hands, Here Comes Charlie!",
@@ -87,11 +85,11 @@
   ],
   "temas": [
     {
-      "titulo": "A Night In Tunisia",
-      "duracion": 251
+      "titulo": "Night in Tunisia",
+      "duracion": 250
     },
     {
-      "titulo": "You're My Thrill",
+      "titulo": "You’re My Thrill",
       "duracion": 219
     },
     {
@@ -99,49 +97,35 @@
       "duracion": 200
     },
     {
-      "titulo": "Stella By Starlight",
+      "titulo": "Stella by Starlight",
       "duracion": 201
-    },
-    {
-      "titulo": "'Round Midnight",
-      "duracion": 212
     },
     {
       "titulo": "Jersey Bounce",
       "duracion": 216
     },
     {
-      "titulo": "Signing Off",
-      "duracion": 229
-    },
-    {
-      "titulo": "Cry Me A River",
+      "titulo": "Cry Me a River",
       "duracion": 257
-    },
-    {
-      "titulo": "This Year's Kisses",
-      "duracion": 138
     },
     {
       "titulo": "Good Morning Heartache",
       "duracion": 261
     },
     {
-      "titulo": "(I Was) Born To Be Blue",
+      "titulo": "Born to Be Blue",
       "duracion": 165
     },
     {
-      "titulo": "Clap Hands, Here Comes Charlie!",
-      "duracion": 166
+      "titulo": "Spring Can Really Hang You Up the Most",
+      "duracion": 376
     },
     {
-      "titulo": "Spring Can Really Hang You Up The Most",
-      "duracion": 377
-    },
-    {
-      "titulo": "Music Goes Round And Around",
+      "titulo": "The Music Goes ’round and Around",
       "duracion": 151
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710407.ca.archive.org/0/items/mbid-ac2a0fd9-89b1-445f-8f51-bc044a75ee65/mbid-ac2a0fd9-89b1-445f-8f51-bc044a75ee65-47022749890_thumb250.jpg",
+  "temasEdicion": "95e3f55c-013c-45b9-b7de-5eb35cfd01c6"
 }

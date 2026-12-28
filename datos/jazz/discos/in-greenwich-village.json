@@ -13,9 +13,7 @@
   "lugar": "Village Vanguard y Village Theatre, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/48cwGSrcgHlUSezWHxrTW7",
-    "tituloEnSpotify": "In Greenwich Village",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/48cwGSrcgHlUSezWHxrTW7"
   },
   "id": "in-greenwich-village",
   "titulo": "Albert Ayler in Greenwich Village",
@@ -112,16 +110,18 @@
     },
     {
       "titulo": "Change Has Come",
-      "duracion": 384
+      "duracion": 385
     },
     {
-      "titulo": "Truth Is Marching In",
-      "duracion": 763
+      "titulo": "Truth Is Marchin' In",
+      "duracion": 758
     },
     {
       "titulo": "Our Prayer",
-      "duracion": 284
+      "duracion": 283
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710207.ca.archive.org/0/items/mbid-7b25c70a-1185-498b-a423-dfe1c56324d0/mbid-7b25c70a-1185-498b-a423-dfe1c56324d0-33782842855_thumb250.jpg",
+  "temasEdicion": "5eb44b0f-f691-4f5f-83fb-69f8a2c77ab1"
 }

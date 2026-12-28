@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3eshODPVedUsJMYIWB91Bq",
-    "tituloEnSpotify": "Varech",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3eshODPVedUsJMYIWB91Bq"
   },
   "id": "varech",
   "titulo": "Varech",
@@ -47,7 +45,7 @@
     "Texier toca él solo todos los instrumentos y los graba uno sobre otro: contrabajo, laúd árabe, flauta, percusión y hasta una bombarda, un instrumento de viento bretón. En la ficha de Henri Texier es el disco que representa la etapa \"Jazz del mundo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "8a002433-cdb1-4fe3-a67a-9000ccd68773",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -62,41 +60,43 @@
   "temas": [
     {
       "titulo": "Les \"Là-bas\"",
-      "duracion": 184
+      "duracion": 181
     },
     {
       "titulo": "Quand le blues s'en ira",
-      "duracion": 212
+      "duracion": 208
     },
     {
-      "titulo": "L'éléphant",
-      "duracion": 194
+      "titulo": "L'Éléphant",
+      "duracion": 192
     },
     {
-      "titulo": "Terre-basse",
-      "duracion": 411
+      "titulo": "Terre-Basse",
+      "duracion": 408
     },
     {
       "titulo": "Varech",
-      "duracion": 251
+      "duracion": 253
     },
     {
       "titulo": "Mr Donald Cerise",
-      "duracion": 246
+      "duracion": 244
     },
     {
       "titulo": "Angèle",
-      "duracion": 105
+      "duracion": 103
     },
     {
-      "titulo": "L'écluse",
-      "duracion": 152
+      "titulo": "L'Écluse",
+      "duracion": 148
     },
     {
-      "titulo": "L'ultime danse",
-      "duracion": 187
+      "titulo": "L'Ultime Danse",
+      "duracion": 189
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn710707.ca.archive.org/0/items/mbid-1fa0d391-bfc1-48c1-83ad-33df8f1481a7/mbid-1fa0d391-bfc1-48c1-83ad-33df8f1481a7-6899984206_thumb250.jpg",
+  "temasEdicion": "1fa0d391-bfc1-48c1-83ad-33df8f1481a7"
 }

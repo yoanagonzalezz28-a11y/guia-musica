@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0wVkwyXwehVFZRv87c1DoE",
-    "tituloEnSpotify": "African Piano (Live At Jazzhus Montmartre, Copenhagen / 1969)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0wVkwyXwehVFZRv87c1DoE"
   },
   "id": "african-piano",
   "titulo": "African Piano",
@@ -49,7 +47,7 @@
     "Piano solo en Copenhague: ritmo repetitivo y melodías africanas. Ibrahim repite figuras de la mano izquierda una y otra vez, como un trance, y sobre ellas canta melodías sencillas de raíz sudafricana. Está entre los discos esenciales de Abdullah Ibrahim."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "e2c298c7-70e2-329d-b46b-e90e3994de31",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "African_Piano"
@@ -61,5 +59,6 @@
       "aporta": "Personal de la página \"African Piano\"."
     }
   ],
-  "solista": true
+  "solista": true,
+  "portada": "https://dn711009.ca.archive.org/0/items/mbid-2fc586f9-fa73-4b23-9448-a8a1c398f4c1/mbid-2fc586f9-fa73-4b23-9448-a8a1c398f4c1-6989311434_thumb250.jpg"
 }

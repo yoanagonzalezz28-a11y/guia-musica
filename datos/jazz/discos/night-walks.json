@@ -19,9 +19,7 @@
   "lugar": "Edimburgo y Londres",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4DwxRXDRcAhWpmrTxVlvZ8",
-    "tituloEnSpotify": "Night Walks",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4DwxRXDRcAhWpmrTxVlvZ8"
   },
   "id": "night-walks",
   "titulo": "Night Walks",
@@ -117,7 +115,7 @@
   "temas": [
     {
       "titulo": "Antiphon",
-      "duracion": 368
+      "duracion": 366
     },
     {
       "titulo": "Footsteps",
@@ -145,7 +143,7 @@
     },
     {
       "titulo": "Stammer",
-      "duracion": 388
+      "duracion": 387
     },
     {
       "titulo": "Strange",
@@ -153,8 +151,10 @@
     },
     {
       "titulo": "Undergrowth",
-      "duracion": 367
+      "duracion": 366
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800902.us.archive.org/0/items/mbid-89682c44-2ec2-4cd4-8892-1cba84146590/mbid-89682c44-2ec2-4cd4-8892-1cba84146590-37937127470_thumb250.jpg",
+  "temasEdicion": "5957ee49-5bc2-4c08-838a-18dc4a18f6bb"
 }

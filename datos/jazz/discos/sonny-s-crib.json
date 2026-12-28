@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/469Y1IVCrttWSp2qQYzioA",
-    "tituloEnSpotify": "Sonny's Crib",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/469Y1IVCrttWSp2qQYzioA"
   },
   "id": "sonny-s-crib",
   "titulo": "Sonny's Crib",
@@ -88,37 +86,27 @@
   ],
   "temas": [
     {
-      "titulo": "With A Song In My Heart - Remastered 1998",
+      "titulo": "With a Song in My Heart",
       "duracion": 475
     },
     {
-      "titulo": "Speak Low - Remastered 1998",
+      "titulo": "Speak Low",
       "duracion": 411
     },
     {
-      "titulo": "Come Rain Or Come Shine - Remastered 1998",
+      "titulo": "Come Rain or Come Shine",
       "duracion": 449
     },
     {
-      "titulo": "Sonny's Crib - Remastered 1998",
+      "titulo": "Sonny's Crib",
       "duracion": 811
     },
     {
-      "titulo": "News For Lulu - Remastered 1998",
+      "titulo": "News for Lulu",
       "duracion": 515
-    },
-    {
-      "titulo": "With A Song in My Heart - Alternate Take / Remastered 1998",
-      "duracion": 528
-    },
-    {
-      "titulo": "Speak Low - Remastered",
-      "duracion": 418
-    },
-    {
-      "titulo": "Sonny's Crib - Alternate Take / Remastered 1998",
-      "duracion": 593
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721909.ca.archive.org/0/items/mbid-4d74f9dc-9ec0-412a-ae00-ce3ec1e7bc49/mbid-4d74f9dc-9ec0-412a-ae00-ce3ec1e7bc49-3663820942_thumb250.jpg",
+  "temasEdicion": "4d74f9dc-9ec0-412a-ae00-ce3ec1e7bc49"
 }

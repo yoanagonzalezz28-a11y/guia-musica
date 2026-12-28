@@ -13,9 +13,7 @@
   "lugar": "Talent Studio, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/35dCqaXt9CiiRnLW5ypKG9",
-    "tituloEnSpotify": "New Directions",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/35dCqaXt9CiiRnLW5ypKG9"
   },
   "id": "new-directions",
   "titulo": "New Directions",
@@ -86,8 +84,8 @@
       "duracion": 520
     },
     {
-      "titulo": "Where Or Wayne",
-      "duracion": 746
+      "titulo": "Where or Wayne",
+      "duracion": 747
     },
     {
       "titulo": "Dream Stalker",
@@ -99,8 +97,10 @@
     },
     {
       "titulo": "Silver Hollow",
-      "duracion": 507
+      "duracion": 503
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711006.ca.archive.org/0/items/mbid-670a1fe8-33a5-4361-bad1-f1a14ef79f15/mbid-670a1fe8-33a5-4361-bad1-f1a14ef79f15-15997850593_thumb250.jpg",
+  "temasEdicion": "670a1fe8-33a5-4361-bad1-f1a14ef79f15"
 }

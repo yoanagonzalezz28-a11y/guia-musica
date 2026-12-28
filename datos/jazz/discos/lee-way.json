@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4tTGVQBdu5emlYtvf5ru9N",
-    "tituloEnSpotify": "Lee-Way (Rudy Van Gelder Edition / 2002 Remaster)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4tTGVQBdu5emlYtvf5ru9N"
   },
   "id": "lee-way",
   "titulo": "Lee-Way",
@@ -69,7 +67,7 @@
     "Con Jackie McLean: hard bop clásico. Morgan toca la trompeta con McLean, Bobby Timmons, Paul Chambers y Art Blakey. Está entre los discos esenciales de Lee Morgan."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "2d24efd9-94e0-320e-8107-a0dd3cf9a981",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Lee-Way"
@@ -83,21 +81,23 @@
   ],
   "temas": [
     {
-      "titulo": "These Are Soulful Days - Rudy Van Gelder Edition / 2002 Remaster",
+      "titulo": "These Are the Soulful Days",
       "duracion": 565
     },
     {
-      "titulo": "The Lion And The Wolf - Rudy Van Gelder Edition / 2002 Remaster",
+      "titulo": "The Lion & the Wolff",
       "duracion": 581
     },
     {
-      "titulo": "Midtown Blues - Rudy Van Gelder Edition / 2002 Remaster",
+      "titulo": "Midtown Blues",
       "duracion": 730
     },
     {
-      "titulo": "Nakatini Suite - Rudy Van Gelder Edition / 2002 Remaster",
+      "titulo": "Nakatini Suite",
       "duracion": 490
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711102.ca.archive.org/0/items/mbid-d0e1afda-72fe-4c72-9cd1-5391293fa186/mbid-d0e1afda-72fe-4c72-9cd1-5391293fa186-1703518918_thumb250.jpg",
+  "temasEdicion": "d0e1afda-72fe-4c72-9cd1-5391293fa186"
 }

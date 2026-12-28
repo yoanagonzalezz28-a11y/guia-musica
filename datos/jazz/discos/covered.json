@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/77g5kcDy0ZiKzH2dWHbvK9",
-    "tituloEnSpotify": "Covered (The Robert Glasper Trio Recorded Live At Capitol Studios)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/77g5kcDy0ZiKzH2dWHbvK9"
   },
   "id": "covered",
   "titulo": "Covered",
@@ -57,13 +55,13 @@
       "musico": null,
       "nombre": "Musiq Soulchild",
       "instrumento": "voz",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
       "nombre": "Harry Belafonte",
       "instrumento": "voz",
-      "nota": "temas 11"
+      "nota": "tema 11"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -88,53 +86,55 @@
   ],
   "temas": [
     {
-      "titulo": "Intro - Live At Capitol Studios / 2014",
-      "duracion": 133
+      "titulo": "Introduction",
+      "duracion": 135
     },
     {
-      "titulo": "I Don't Even Care - Live At Capitol Studios / 2014",
+      "titulo": "I Don’t Even Care (Robert Glasper / Macy Gray / Jean Grae)",
+      "duracion": 464
+    },
+    {
+      "titulo": "Reckoner (Radiohead)",
+      "duracion": 309
+    },
+    {
+      "titulo": "Barangrill (Joni Mitchell)",
+      "duracion": 429
+    },
+    {
+      "titulo": "In Case You Forgot (Robert Glasper)",
+      "duracion": 783
+    },
+    {
+      "titulo": "So Beautiful (Musiq Soulchild)",
       "duracion": 462
     },
     {
-      "titulo": "Reckoner - Live At Capitol Studios / 2014",
-      "duracion": 307
+      "titulo": "The Worst (Jhené Aiko)",
+      "duracion": 324
     },
     {
-      "titulo": "Barangrill - Live At Capitol Studios / 2014",
-      "duracion": 427
+      "titulo": "Good Morning (John Legend)",
+      "duracion": 293
     },
     {
-      "titulo": "In Case You Forgot - Live At Capitol Studios / 2014",
-      "duracion": 781
+      "titulo": "Stella By Starlight (Victor Young)",
+      "duracion": 280
     },
     {
-      "titulo": "So Beautiful - Live At Capitol Studios / 2014",
+      "titulo": "Levels (Bilal)",
       "duracion": 460
     },
     {
-      "titulo": "The Worst - Live At Capitol Studios / 2014",
-      "duracion": 322
+      "titulo": "Got Over Ft. Harry Belafonte (Robert Glasper / Harry Belafonte)",
+      "duracion": 130
     },
     {
-      "titulo": "Good Morning - Live At Capitol Studios / 2014",
-      "duracion": 291
-    },
-    {
-      "titulo": "Stella By Starlight - Live At Capitol Studios / 2014",
-      "duracion": 278
-    },
-    {
-      "titulo": "Levels - Live At Capitol Studios / 2014",
-      "duracion": 458
-    },
-    {
-      "titulo": "Got Over - Live At Capitol Studios / 2014",
-      "duracion": 128
-    },
-    {
-      "titulo": "I'm Dying Of Thirst - Live At Capitol Studios / 2014",
+      "titulo": "I’m Dying Of Thirst (Kendrick Lamar)",
       "duracion": 273
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710809.ca.archive.org/0/items/mbid-bc0bc4a0-ce71-4368-a9ee-d35c8a5179ff/mbid-bc0bc4a0-ce71-4368-a9ee-d35c8a5179ff-10641328561_thumb250.jpg",
+  "temasEdicion": "bc0bc4a0-ce71-4368-a9ee-d35c8a5179ff"
 }

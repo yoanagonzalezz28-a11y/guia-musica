@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4jV2RWMwMjRfIoxYNqpTAZ",
-    "tituloEnSpotify": "Fast Future (feat. Jason Lindner, Tim Lefebvre & Mark Guiliana)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4jV2RWMwMjRfIoxYNqpTAZ"
   },
   "id": "fast-future",
   "titulo": "Fast Future",
@@ -98,7 +96,7 @@
     },
     {
       "titulo": "No Eyes",
-      "duracion": 356
+      "duracion": 355
     },
     {
       "titulo": "Love and Living",
@@ -106,19 +104,19 @@
     },
     {
       "titulo": "Midnight Light",
-      "duracion": 399
+      "duracion": 398
     },
     {
       "titulo": "54 Cymru Beats",
       "duracion": 136
     },
     {
-      "titulo": "Love What is Mortal",
-      "duracion": 357
+      "titulo": "Love What Is Mortal",
+      "duracion": 356
     },
     {
       "titulo": "Underground City",
-      "duracion": 419
+      "duracion": 418
     },
     {
       "titulo": "This Side of Sunrise",
@@ -130,8 +128,10 @@
     },
     {
       "titulo": "Squeeze Through",
-      "duracion": 383
+      "duracion": 384
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710708.ca.archive.org/0/items/mbid-cda3026c-9d2d-4c4c-baa2-52af0f5fd5a6/mbid-cda3026c-9d2d-4c4c-baa2-52af0f5fd5a6-11607649031_thumb250.jpg",
+  "temasEdicion": "b6cc25a9-b1a7-4e03-8e47-1cf3b6a5925f"
 }

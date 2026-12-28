@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2jTvEM76ioutKODSdPllkr",
-    "tituloEnSpotify": "The Cape Verdean Blues",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2jTvEM76ioutKODSdPllkr"
   },
   "id": "the-cape-verdean-blues",
   "titulo": "The Cape Verdean Blues",
@@ -89,15 +87,15 @@
   ],
   "temas": [
     {
-      "titulo": "The Cape Verdean Blues - Rudy Van Gelder Edition / 2003 Remastered",
+      "titulo": "The Cape Verdean Blues",
       "duracion": 300
     },
     {
-      "titulo": "The African Queen - Rudy Van Gelder Edition / 2003 Remastered",
+      "titulo": "The African Queen",
       "duracion": 577
     },
     {
-      "titulo": "Pretty Eyes - Rudy Van Gelder Edition / 2003 Remastered",
+      "titulo": "Pretty Eyes",
       "duracion": 451
     },
     {
@@ -105,13 +103,15 @@
       "duracion": 435
     },
     {
-      "titulo": "Bonita - Rudy Van Gelder Edition / 2003 Remastered",
+      "titulo": "Bonita",
       "duracion": 518
     },
     {
-      "titulo": "Mo' Joe - Rudy Van Gelder Edition / 2003 Remastered",
-      "duracion": 346
+      "titulo": "Mo’ Joe",
+      "duracion": 344
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721602.ca.archive.org/0/items/mbid-06401339-315f-4752-a0f7-ffb686a03dae/mbid-06401339-315f-4752-a0f7-ffb686a03dae-34506109731_thumb250.jpg",
+  "temasEdicion": "06401339-315f-4752-a0f7-ffb686a03dae"
 }

@@ -13,9 +13,7 @@
   "lugar": "Hollywood",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4zWqQOob980K9drUrUGM8M",
-    "tituloEnSpotify": "Ella And Louis Again",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4zWqQOob980K9drUrUGM8M"
   },
   "id": "ella-and-louis-again",
   "titulo": "Ella and Louis Again",
@@ -94,81 +92,43 @@
   ],
   "temas": [
     {
-      "titulo": "Don't Be That Way",
-      "duracion": 300
+      "titulo": "Don’t Be That Way",
+      "duracion": 231
     },
     {
-      "titulo": "Makin' Whoopee",
-      "duracion": 237
+      "titulo": "Makin’ Whoopee",
+      "duracion": null
     },
     {
       "titulo": "They All Laughed",
-      "duracion": 226
+      "duracion": null
     },
     {
       "titulo": "Comes Love",
-      "duracion": 146
+      "duracion": 148
     },
     {
-      "titulo": "Autumn In New York",
-      "duracion": 357
+      "titulo": "Autumn in New York",
+      "duracion": null
     },
     {
-      "titulo": "Let's Do It (Let's Fall In Love)",
-      "duracion": 521
+      "titulo": "Let’s Do It (Let’s Fall in Love)",
+      "duracion": null
     },
     {
-      "titulo": "Stompin' At The Savoy",
-      "duracion": 312
+      "titulo": "Stompin’ at the Savoy",
+      "duracion": null
     },
     {
-      "titulo": "I Won't Dance",
-      "duracion": 284
+      "titulo": "I Won’t Dance",
+      "duracion": 215
     },
     {
-      "titulo": "Gee, Baby, Ain't I Good To You?",
-      "duracion": 252
-    },
-    {
-      "titulo": "Let's Call The Whole Thing Off",
-      "duracion": 252
-    },
-    {
-      "titulo": "These Foolish Things (Remind Me Of You)",
-      "duracion": 456
-    },
-    {
-      "titulo": "I've Got My Love To Keep Me Warm",
-      "duracion": 189
-    },
-    {
-      "titulo": "Willow Weep For Me",
-      "duracion": 259
-    },
-    {
-      "titulo": "I'm Puttin' All My Eggs In One Basket",
-      "duracion": 206
-    },
-    {
-      "titulo": "A Fine Romance",
-      "duracion": 235
-    },
-    {
-      "titulo": "Ill Wind",
-      "duracion": 221
-    },
-    {
-      "titulo": "Love Is Here To Stay",
-      "duracion": 238
-    },
-    {
-      "titulo": "I Get A Kick Out Of You",
-      "duracion": 257
-    },
-    {
-      "titulo": "Learnin' The Blues",
-      "duracion": 431
+      "titulo": "Gee Baby Ain’t I Good to You",
+      "duracion": null
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800708.us.archive.org/13/items/mbid-f53e7809-168f-4d9f-8be3-a476626f956d/mbid-f53e7809-168f-4d9f-8be3-a476626f956d-46996429872_thumb250.jpg",
+  "temasEdicion": "8d98ae18-e5cf-46d5-b877-f2daf18e247b"
 }

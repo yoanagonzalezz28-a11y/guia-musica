@@ -13,9 +13,7 @@
   "lugar": "IBC, Londres; en vivo en Croydon y Birmingham",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7bJytEOVzTT0TIYfL18hU9",
-    "tituloEnSpotify": "Third",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7bJytEOVzTT0TIYfL18hU9"
   },
   "id": "third-soft-machine",
   "titulo": "Third",
@@ -111,17 +109,19 @@
       "duracion": 1126
     },
     {
-      "titulo": "Slightly All The Time",
-      "duracion": 1092
+      "titulo": "Slightly All the Time",
+      "duracion": 1093
     },
     {
-      "titulo": "Moon In June",
-      "duracion": 1147
+      "titulo": "Moon in June",
+      "duracion": 1148
     },
     {
       "titulo": "Out-Bloody-Rageous",
       "duracion": 1154
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721709.ca.archive.org/0/items/mbid-f74a5d98-213c-43f2-b87b-54f3fb3c4cb7/mbid-f74a5d98-213c-43f2-b87b-54f3fb3c4cb7-4138243916_thumb250.jpg",
+  "temasEdicion": "f74a5d98-213c-43f2-b87b-54f3fb3c4cb7"
 }

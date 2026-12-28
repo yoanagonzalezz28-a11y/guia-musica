@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "reino-unido"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3RQRVi9a7LGpkFu9Tz83KP",
-    "tituloEnSpotify": "Devotion",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3RQRVi9a7LGpkFu9Tz83KP"
   },
   "id": "devotion",
   "titulo": "Devotion",
@@ -30,12 +23,12 @@
     "courtney-pine"
   ],
   "grabacion": {
-    "desde": 2004,
-    "hasta": 2004,
+    "desde": 2003,
+    "hasta": 2003,
     "detalle": null
   },
   "edicion": {
-    "anio": 2004,
+    "anio": 2003,
     "detalle": null
   },
   "sello": null,
@@ -62,7 +55,7 @@
   "respaldo": [],
   "temas": [
     {
-      "titulo": "Into: Release",
+      "titulo": "Intro - Release",
       "duracion": 50
     },
     {
@@ -74,11 +67,11 @@
       "duracion": 378
     },
     {
-      "titulo": "Bless the Weather",
+      "titulo": "Bless The Weather with David McAlmont",
       "duracion": 283
     },
     {
-      "titulo": "Interlude: The Saxophone Song",
+      "titulo": "Interlude - Saxophone Song",
       "duracion": 52
     },
     {
@@ -90,25 +83,27 @@
       "duracion": 300
     },
     {
-      "titulo": "U.K.",
+      "titulo": "UK",
       "duracion": 276
     },
     {
-      "titulo": "Interlude: Karma",
+      "titulo": "Interlude -Karma ( with respect to Pharaoh Sanders )",
       "duracion": 79
     },
     {
-      "titulo": "When the World Turns Blue",
+      "titulo": "When The World Turns Blue with Carleen Anderson",
       "duracion": 298
     },
     {
-      "titulo": "Everyday is Everyday",
+      "titulo": "Everyday Is Everyday (Malak-I remix)",
       "duracion": 276
     },
     {
-      "titulo": "Outro: With All My Love",
+      "titulo": "Outro - With All My Love ...",
       "duracion": 146
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710006.ca.archive.org/0/items/mbid-fe42fb72-cf06-4706-ba7b-5e6d0b6ca1ab/mbid-fe42fb72-cf06-4706-ba7b-5e6d0b6ca1ab-39945114374_thumb250.jpg",
+  "temasEdicion": "edf98876-f325-4e83-9bbb-627c88f43ac1"
 }

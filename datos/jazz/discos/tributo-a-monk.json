@@ -14,9 +14,7 @@
   "lugar": "Buenos Aires",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6fOkHtDAKjsj3sthSFu66L",
-    "tituloEnSpotify": "Tributo a Monk",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6fOkHtDAKjsj3sthSFu66L"
   },
   "id": "tributo-a-monk",
   "titulo": "Tributo a Monk",
@@ -73,25 +71,27 @@
   ],
   "temas": [
     {
-      "titulo": "Tributo a Monk: Bemsha Swing / Round 'Bout Midnight / Blue Monk",
-      "duracion": 1179
+      "titulo": "Tributo a Monk",
+      "duracion": 1178
     },
     {
       "titulo": "It Is Only a Paper Moon",
-      "duracion": 221
+      "duracion": 218
     },
     {
       "titulo": "Charmaine",
-      "duracion": 254
+      "duracion": 251
     },
     {
-      "titulo": "It Might As Well Be Spring",
-      "duracion": 348
+      "titulo": "It Might as Well Be Spring",
+      "duracion": 344
     },
     {
       "titulo": "Saint Thomas",
-      "duracion": 251
+      "duracion": 250
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721805.ca.archive.org/0/items/mbid-e08f550e-b750-43fc-98cd-fc23bfaa5845/mbid-e08f550e-b750-43fc-98cd-fc23bfaa5845-5750740741_thumb250.jpg",
+  "temasEdicion": "e08f550e-b750-43fc-98cd-fc23bfaa5845"
 }

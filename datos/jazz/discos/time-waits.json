@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4GxQznOnt2L9ZgyBJXaqGH",
-    "tituloEnSpotify": "Time Waits: The Amazing Bud Powell, Vol. 4",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4GxQznOnt2L9ZgyBJXaqGH"
   },
   "id": "time-waits",
   "titulo": "Time Waits",
@@ -78,32 +76,38 @@
   "temas": [
     {
       "titulo": "Buster Rides Again",
-      "duracion": 334
+      "duracion": 331
     },
     {
       "titulo": "Sub City",
-      "duracion": 277
+      "duracion": 274
     },
     {
       "titulo": "Time Waits",
-      "duracion": 310
+      "duracion": 306
     },
     {
       "titulo": "Marmalade",
-      "duracion": 272
+      "duracion": 271
     },
     {
       "titulo": "Monopoly",
-      "duracion": 292
+      "duracion": 290
     },
     {
       "titulo": "John's Abbey",
-      "duracion": 341
+      "duracion": 339
     },
     {
       "titulo": "Dry Soul",
-      "duracion": 406
+      "duracion": 403
+    },
+    {
+      "titulo": "Sub City (alternate take)",
+      "duracion": 153
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710700.ca.archive.org/0/items/mbid-b18fc319-7a66-45d4-8b89-eda237aab73a/mbid-b18fc319-7a66-45d4-8b89-eda237aab73a-3541167495_thumb250.jpg",
+  "temasEdicion": "b18fc319-7a66-45d4-8b89-eda237aab73a"
 }

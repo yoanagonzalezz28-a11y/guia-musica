@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0rhiNKKlceuv2UKA51SfLv",
-    "tituloEnSpotify": "Silver Pony",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0rhiNKKlceuv2UKA51SfLv"
   },
   "id": "silver-pony",
   "titulo": "Silver Pony",
@@ -68,38 +66,38 @@
     {
       "musico": "cassandra",
       "nombre": "Cassandra Wilson",
-      "instrumento": "voz, sintetizador, bajo batería",
+      "instrumento": "voz, sintetizador, bombo",
       "nota": "temas 1, 2, 4, 5, 6, 7, 8, 9, 10, 11"
     },
     {
       "musico": "ravi-coltrane",
       "nombre": "Ravi Coltrane",
       "instrumento": "saxo tenor",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
       "nombre": "Helen Gillet",
       "instrumento": "violonchelo, vielle",
-      "nota": "temas 11"
+      "nota": "tema 11"
     },
     {
       "musico": null,
       "nombre": "Luke Laird",
       "instrumento": "guitarra acústica",
-      "nota": "temas 11"
+      "nota": "tema 11"
     },
     {
       "musico": null,
       "nombre": "John Legend",
       "instrumento": "piano, voz",
-      "nota": "temas 11"
+      "nota": "tema 11"
     },
     {
       "musico": null,
       "nombre": "Brandon Ross",
       "instrumento": "guitarra acústica",
-      "nota": "temas 11"
+      "nota": "tema 11"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -124,19 +122,19 @@
   ],
   "temas": [
     {
-      "titulo": "Lover Come Back To Me",
-      "duracion": 411
+      "titulo": "Lover Come Back to Me",
+      "duracion": 412
     },
     {
-      "titulo": "Went Down To St. James Infirmary",
-      "duracion": 432
+      "titulo": "Went Down to St. James Infirmary",
+      "duracion": 435
     },
     {
-      "titulo": "A Night In Seville",
+      "titulo": "A Night in Seville",
       "duracion": 180
     },
     {
-      "titulo": "Beneath A Silver Moon",
+      "titulo": "Beneath a Silver Moon",
       "duracion": 399
     },
     {
@@ -144,29 +142,31 @@
       "duracion": 572
     },
     {
-      "titulo": "If It's Magic",
+      "titulo": "If It’s Magic",
       "duracion": 274
     },
     {
-      "titulo": "Forty Days And Forty Nights",
-      "duracion": 298
+      "titulo": "Forty Days and Forty Nights",
+      "duracion": 300
     },
     {
       "titulo": "Silver Pony",
       "duracion": 37
     },
     {
-      "titulo": "A Day In The Life Of A Fool",
+      "titulo": "A Day in the Life of a Fool",
       "duracion": 456
     },
     {
       "titulo": "Blackbird",
-      "duracion": 401
+      "duracion": 406
     },
     {
-      "titulo": "Watch The Sunrise",
-      "duracion": 212
+      "titulo": "Watch the Sunrise",
+      "duracion": 211
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710800.ca.archive.org/0/items/mbid-5b3d9917-5b13-446e-9260-46cd90dcd536/mbid-5b3d9917-5b13-446e-9260-46cd90dcd536-7341623976_thumb250.jpg",
+  "temasEdicion": "5b3d9917-5b13-446e-9260-46cd90dcd536"
 }

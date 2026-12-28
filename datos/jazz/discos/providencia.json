@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1Hs8NpKEKWDT9q4raFaByq",
-    "tituloEnSpotify": "Providencia",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1Hs8NpKEKWDT9q4raFaByq"
   },
   "id": "providencia",
   "titulo": "Providencia",
@@ -48,7 +46,7 @@
     {
       "musico": null,
       "nombre": "Adam Cruz",
-      "instrumento": "batería, steelpan"
+      "instrumento": "batería, steel pan"
     },
     {
       "musico": null,
@@ -105,7 +103,7 @@
       "duracion": 277
     },
     {
-      "titulo": "Bridge of Life, Part I",
+      "titulo": "Bridge of Life, Part 1",
       "duracion": 222
     },
     {
@@ -137,5 +135,7 @@
       "duracion": 85
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710600.ca.archive.org/0/items/mbid-122b6d9f-46fe-40d7-b6c0-a42b63d32a6a/mbid-122b6d9f-46fe-40d7-b6c0-a42b63d32a6a-37107289916_thumb250.jpg",
+  "temasEdicion": "122b6d9f-46fe-40d7-b6c0-a42b63d32a6a"
 }

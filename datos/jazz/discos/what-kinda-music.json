@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6iOCv7oGL5sGi2aVnRz2BI",
-    "tituloEnSpotify": "What Kinda Music",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6iOCv7oGL5sGi2aVnRz2BI"
   },
   "id": "what-kinda-music",
   "titulo": "What Kinda Music",
@@ -73,13 +71,13 @@
       "musico": null,
       "nombre": "Freddie Gibbs",
       "instrumento": "voz",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Jordan Rakei",
       "instrumento": "voz",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
@@ -91,31 +89,31 @@
       "musico": null,
       "nombre": "Joel Culpepper",
       "instrumento": "voz",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
       "nombre": "Vula",
       "instrumento": "voz",
-      "nota": "temas 9"
+      "nota": "tema 9"
     },
     {
       "musico": null,
       "nombre": "Dave Dayes",
       "instrumento": "voz",
-      "nota": "temas 11"
+      "nota": "tema 11"
     },
     {
       "musico": null,
       "nombre": "Kareem Dayes",
       "instrumento": "voz",
-      "nota": "temas 11"
+      "nota": "tema 11"
     },
     {
       "musico": null,
       "nombre": "Peter Misch",
       "instrumento": "voz",
-      "nota": "temas 11"
+      "nota": "tema 11"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -168,7 +166,7 @@
       "duracion": 319
     },
     {
-      "titulo": "I Did It For You",
+      "titulo": "I Did It for You",
       "duracion": 242
     },
     {
@@ -184,9 +182,11 @@
       "duracion": 197
     },
     {
-      "titulo": "Storm Before The Calm",
+      "titulo": "Storm Before the Calm",
       "duracion": 186
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721601.ca.archive.org/0/items/mbid-b7a23761-a951-46a0-b2cc-e377c5d19d92/mbid-b7a23761-a951-46a0-b2cc-e377c5d19d92-33183124401_thumb250.jpg",
+  "temasEdicion": "00e26978-8fdc-4e1d-9275-c7a403037296"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2QRwrphvHfO8bfdGBJqfS4",
-    "tituloEnSpotify": "The Stone Skipper",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2QRwrphvHfO8bfdGBJqfS4"
   },
   "id": "the-stone-skipper",
   "titulo": "The Stone Skipper",
@@ -133,7 +131,7 @@
       "duracion": 213
     },
     {
-      "titulo": "Spirit - For Anat",
+      "titulo": "Spirit (For Anat)",
       "duracion": 247
     },
     {
@@ -155,11 +153,9 @@
     {
       "titulo": "Epilogue",
       "duracion": 201
-    },
-    {
-      "titulo": "Luiza",
-      "duracion": 207
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia803206.us.archive.org/25/items/mbid-21e3aa3b-ce48-4a77-b478-b708d60d6567/mbid-21e3aa3b-ce48-4a77-b478-b708d60d6567-15196882387_thumb250.jpg",
+  "temasEdicion": "4010a93b-55d1-40f8-bf15-f232bb59fb59"
 }

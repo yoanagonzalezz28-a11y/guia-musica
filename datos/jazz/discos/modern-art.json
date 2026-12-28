@@ -13,9 +13,7 @@
   "lugar": "Nola's Penthouse, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/35GC6fz2v6ZoXcVlKf6BA6",
-    "tituloEnSpotify": "Modern Art",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/35GC6fz2v6ZoXcVlKf6BA6"
   },
   "id": "modern-art",
   "titulo": "Modern Art",
@@ -88,36 +86,38 @@
   "temas": [
     {
       "titulo": "Mox Nix",
-      "duracion": 281
+      "duracion": 280
     },
     {
       "titulo": "Fair Weather",
-      "duracion": 344
+      "duracion": 343
     },
     {
       "titulo": "Darn That Dream",
-      "duracion": 239
+      "duracion": 237
     },
     {
-      "titulo": "The Touch Of Your Lips",
-      "duracion": 295
+      "titulo": "The Touch of Your Lips",
+      "duracion": 293
     },
     {
       "titulo": "Jubilation",
-      "duracion": 257
+      "duracion": 255
     },
     {
-      "titulo": "Like Someone In Love",
-      "duracion": 357
+      "titulo": "Like Someone in Love",
+      "duracion": 355
     },
     {
       "titulo": "I Love You",
-      "duracion": 421
+      "duracion": 419
     },
     {
       "titulo": "Cold Breeze",
       "duracion": 233
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721305.ca.archive.org/0/items/mbid-b8d31e9a-2bbd-4658-9df9-fc42ccac15c4/mbid-b8d31e9a-2bbd-4658-9df9-fc42ccac15c4-1902193061_thumb250.jpg",
+  "temasEdicion": "b8d31e9a-2bbd-4658-9df9-fc42ccac15c4"
 }

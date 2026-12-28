@@ -13,9 +13,7 @@
   "lugar": "Rainbow Studio, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3RTSDbGvIXDmjKEuJyBapF",
-    "tituloEnSpotify": "North Story",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3RTSDbGvIXDmjKEuJyBapF"
   },
   "id": "north-story",
   "titulo": "North Story",
@@ -96,7 +94,7 @@
     },
     {
       "titulo": "Ironical Evening",
-      "duracion": 483
+      "duracion": 486
     },
     {
       "titulo": "Alone",
@@ -104,7 +102,7 @@
     },
     {
       "titulo": "Afternoon",
-      "duracion": 560
+      "duracion": 562
     },
     {
       "titulo": "Psalm No. 2",
@@ -112,16 +110,18 @@
     },
     {
       "titulo": "North Story",
-      "duracion": 326
+      "duracion": 327
     },
     {
       "titulo": "Etude",
-      "duracion": 391
+      "duracion": 395
     },
     {
-      "titulo": "Kristi-Blodsdraper (Fucsia)",
-      "duracion": 276
+      "titulo": "Kristi Blodsdråper (Fucsia)",
+      "duracion": 275
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601408.us.archive.org/28/items/mbid-f3a0efce-1942-4188-8015-6f526d95cfe6/mbid-f3a0efce-1942-4188-8015-6f526d95cfe6-7116103551_thumb250.jpg",
+  "temasEdicion": "f3a0efce-1942-4188-8015-6f526d95cfe6"
 }

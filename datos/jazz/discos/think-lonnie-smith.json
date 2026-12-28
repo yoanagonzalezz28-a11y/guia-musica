@@ -13,9 +13,7 @@
   "lugar": "A&R, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/21eUwnlf1zXWOipHFiQRHR",
-    "tituloEnSpotify": "Think (Remastered 2003/Rudy Van Gelder Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/21eUwnlf1zXWOipHFiQRHR"
   },
   "id": "think-lonnie-smith",
   "titulo": "Think!",
@@ -105,25 +103,27 @@
   ],
   "temas": [
     {
-      "titulo": "Son Of Ice Bag",
-      "duracion": 675
+      "titulo": "Son of Ice Bag",
+      "duracion": 677
     },
     {
-      "titulo": "The Call Of The Wild",
-      "duracion": 751
+      "titulo": "The Call of the Wild",
+      "duracion": 755
     },
     {
       "titulo": "Think",
-      "duracion": 287
+      "duracion": 288
     },
     {
       "titulo": "Three Blind Mice",
-      "duracion": 390
+      "duracion": 391
     },
     {
       "titulo": "Slouchin'",
-      "duracion": 413
+      "duracion": 414
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710008.ca.archive.org/0/items/mbid-cfed8758-7a62-48e9-97a2-32a4879adcbc/mbid-cfed8758-7a62-48e9-97a2-32a4879adcbc-38514412413_thumb250.jpg",
+  "temasEdicion": "cfed8758-7a62-48e9-97a2-32a4879adcbc"
 }

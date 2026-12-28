@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/43UCKQPN2pDxnqmrI8XxGR",
-    "tituloEnSpotify": "Street Of Dreams (Remastered)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/43UCKQPN2pDxnqmrI8XxGR"
   },
   "id": "street-of-dreams",
   "titulo": "Street of Dreams",
@@ -83,21 +81,23 @@
   ],
   "temas": [
     {
-      "titulo": "I Wish You Love - Rudy Van Gelder Edition / Remastered 2009",
+      "titulo": "I Wish You Love",
       "duracion": 526
     },
     {
-      "titulo": "Lazy Afternoon - Rudy Van Gelder Edition / Remastered 2009",
-      "duracion": 464
+      "titulo": "Lazy Afternoon",
+      "duracion": 466
     },
     {
-      "titulo": "Street Of Dreams - Rudy Van Gelder Edition / Remastered 2009",
-      "duracion": 543
+      "titulo": "Street of Dreams",
+      "duracion": 545
     },
     {
-      "titulo": "Somewhere In The Night - Rudy Van Gelder Edition / Remastered 2009",
+      "titulo": "Somewhere in the Night",
       "duracion": 481
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710600.ca.archive.org/0/items/mbid-938894e9-261b-45da-8feb-f5d8ca10c012/mbid-938894e9-261b-45da-8feb-f5d8ca10c012-14487802659_thumb250.jpg",
+  "temasEdicion": "938894e9-261b-45da-8feb-f5d8ca10c012"
 }

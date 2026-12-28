@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3UK3AuuDGFk46w0323tb23",
-    "tituloEnSpotify": "Lullaby",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3UK3AuuDGFk46w0323tb23"
   },
   "id": "lullaby",
   "titulo": "Lullaby",
@@ -64,7 +62,7 @@
     "Cuarteto nuevo con Kristjan Randalu: melodías que se toman su tiempo. Eick toca la trompeta con su cuarteto, en temas lentos y melódicos. Es uno de los discos que el banco elige para conocer a Mathias Eick."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "0bb30dd4-0a74-494a-9258-421083e3f4d5",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -75,5 +73,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn710702.ca.archive.org/0/items/mbid-06b9d3b0-28e8-4b1f-866c-7e46efd1a007/mbid-06b9d3b0-28e8-4b1f-866c-7e46efd1a007-41398286625_thumb250.jpg"
 }

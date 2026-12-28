@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7HzP4w4TIlGa9I6xEAklBc",
-    "tituloEnSpotify": "West of 5th",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7HzP4w4TIlGa9I6xEAklBc"
   },
   "id": "west-of-5th",
   "titulo": "West of 5th",
@@ -114,8 +112,10 @@
     },
     {
       "titulo": "Eleanor",
-      "duracion": 290
+      "duracion": 289
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710903.ca.archive.org/0/items/mbid-c4f2bd76-76c0-40a9-85f1-78d213cfa930/mbid-c4f2bd76-76c0-40a9-85f1-78d213cfa930-38452387702_thumb250.jpg",
+  "temasEdicion": "c4f2bd76-76c0-40a9-85f1-78d213cfa930"
 }

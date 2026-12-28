@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1ADe5AyVKt7jMBSo58SjyR",
-    "tituloEnSpotify": "The Soothsayer (Remastered)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1ADe5AyVKt7jMBSo58SjyR"
   },
   "id": "the-soothsayer",
   "titulo": "The Soothsayer",
@@ -93,7 +91,7 @@
   "temas": [
     {
       "titulo": "Lost",
-      "duracion": 436
+      "duracion": 438
     },
     {
       "titulo": "Angola",
@@ -101,24 +99,22 @@
     },
     {
       "titulo": "The Big Push",
-      "duracion": 501
+      "duracion": 502
     },
     {
       "titulo": "The Soothsayer",
-      "duracion": 577
+      "duracion": 579
     },
     {
       "titulo": "Lady Day",
-      "duracion": 333
+      "duracion": 335
     },
     {
       "titulo": "Valse Triste",
-      "duracion": 463
-    },
-    {
-      "titulo": "Angola - Alternate Take",
-      "duracion": 401
+      "duracion": 461
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720709.ca.archive.org/0/items/mbid-f6675cd3-6edf-428e-9bbc-692c804761b4/mbid-f6675cd3-6edf-428e-9bbc-692c804761b4-8189741988_thumb250.jpg",
+  "temasEdicion": "f6675cd3-6edf-428e-9bbc-692c804761b4"
 }

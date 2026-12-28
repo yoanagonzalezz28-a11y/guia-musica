@@ -14,9 +14,7 @@
   "lugar": "BMG Recording Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5hrMaqrOtNiHewGCItWPNf",
-    "tituloEnSpotify": "Diamond In The Rough",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5hrMaqrOtNiHewGCItWPNf"
   },
   "id": "diamond-rough",
   "titulo": "Diamond in the Rough",
@@ -135,7 +133,7 @@
       "duracion": 348
     },
     {
-      "titulo": "Easy To Remember",
+      "titulo": "Easy to Remember",
       "duracion": 371
     },
     {
@@ -151,5 +149,7 @@
       "duracion": 249
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710203.ca.archive.org/0/items/mbid-09afeea7-2b52-4340-8fe6-7cac81e16012/mbid-09afeea7-2b52-4340-8fe6-7cac81e16012-27451043010_thumb250.jpg",
+  "temasEdicion": "09afeea7-2b52-4340-8fe6-7cac81e16012"
 }

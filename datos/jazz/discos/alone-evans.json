@@ -18,9 +18,7 @@
   "lugar": "Webster Hall, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2zb18USoZqTMgyGQkoHhv2",
-    "tituloEnSpotify": "Alone",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2zb18USoZqTMgyGQkoHhv2"
   },
   "id": "alone-evans",
   "titulo": "Alone",
@@ -73,33 +71,27 @@
   "temas": [
     {
       "titulo": "Here's That Rainy Day",
-      "duracion": 321
+      "duracion": 300
     },
     {
-      "titulo": "A Time For Love",
-      "duracion": 306
+      "titulo": "A Time for Love",
+      "duracion": 303
     },
     {
       "titulo": "Midnight Mood",
-      "duracion": 320
+      "duracion": 319
     },
     {
-      "titulo": "On A Clear Day (You Can See Forever)",
-      "duracion": 289
+      "titulo": "On a Clear Day (You Can See Forever)",
+      "duracion": 285
     },
     {
       "titulo": "Never Let Me Go",
       "duracion": 872
-    },
-    {
-      "titulo": "Medley: All The Things You Are / Midnight Mood",
-      "duracion": 252
-    },
-    {
-      "titulo": "A Time For Love - Live At Webster Hall/1968 / Alternate Take",
-      "duracion": 416
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://ia601405.us.archive.org/27/items/mbid-0d9b1fa1-2f28-4cb5-8dd2-ae3896b28cda/mbid-0d9b1fa1-2f28-4cb5-8dd2-ae3896b28cda-34204352328_thumb250.jpg",
+  "temasEdicion": "869ca18c-597b-4d94-9005-848d6ee64bcd"
 }

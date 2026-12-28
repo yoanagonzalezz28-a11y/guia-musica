@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/61ZMZem0tvxv63NqN8mesY",
-    "tituloEnSpotify": "Newk's Time",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/61ZMZem0tvxv63NqN8mesY"
   },
   "id": "newk-s-time",
   "titulo": "Newk's Time",
@@ -96,11 +94,11 @@
       "duracion": 360
     },
     {
-      "titulo": "The Surrey With The Fringe On Top",
+      "titulo": "The Surrey With the Fringe on Top",
       "duracion": 392
     },
     {
-      "titulo": "Blues For Philly Joe",
+      "titulo": "Blues for Philly Joe",
       "duracion": 404
     },
     {
@@ -108,5 +106,7 @@
       "duracion": 198
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710309.ca.archive.org/0/items/mbid-f574d1c1-25fa-423e-92fb-231ca9db968a/mbid-f574d1c1-25fa-423e-92fb-231ca9db968a-15724166166_thumb250.jpg",
+  "temasEdicion": "f574d1c1-25fa-423e-92fb-231ca9db968a"
 }

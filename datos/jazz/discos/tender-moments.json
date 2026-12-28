@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/47T9Kj8G4Pmt4K8wSXk32P",
-    "tituloEnSpotify": "Tender Moments (Remastered)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/47T9Kj8G4Pmt4K8wSXk32P"
   },
   "id": "tender-moments",
   "titulo": "Tender Moments",
@@ -112,29 +110,31 @@
   ],
   "temas": [
     {
-      "titulo": "Mode To John",
-      "duracion": 341
+      "titulo": "Mode to John",
+      "duracion": 344
     },
     {
       "titulo": "Man From Tanganyika",
-      "duracion": 412
+      "duracion": 416
     },
     {
       "titulo": "The High Priest",
-      "duracion": 366
+      "duracion": 370
     },
     {
       "titulo": "Utopia",
-      "duracion": 451
+      "duracion": 459
     },
     {
       "titulo": "All My Yesterdays",
-      "duracion": 362
+      "duracion": 366
     },
     {
       "titulo": "Lee Plus Three",
-      "duracion": 336
+      "duracion": 338
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721906.ca.archive.org/0/items/mbid-b464b42f-4ec7-4c61-bbf3-baa2ed946065/mbid-b464b42f-4ec7-4c61-bbf3-baa2ed946065-32243404880_thumb250.jpg",
+  "temasEdicion": "89559588-694f-4647-a3e3-b47cb710267d"
 }

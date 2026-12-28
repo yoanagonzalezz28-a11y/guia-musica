@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/66CAtljsOdCUxSiEtiNy9h",
-    "tituloEnSpotify": "Stick Up!",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/66CAtljsOdCUxSiEtiNy9h"
   },
   "id": "stick-up",
   "titulo": "Stick-Up!",
@@ -84,29 +82,31 @@
   ],
   "temas": [
     {
-      "titulo": "Una Muy Bonita",
-      "duracion": 388
+      "titulo": "Una muy bonita",
+      "duracion": 385
     },
     {
       "titulo": "8/4 Beat",
-      "duracion": 419
+      "duracion": 415
     },
     {
       "titulo": "Summer Nights",
-      "duracion": 420
+      "duracion": 415
     },
     {
       "titulo": "Black Circle",
-      "duracion": 417
+      "duracion": 416
     },
     {
       "titulo": "Verse",
-      "duracion": 573
+      "duracion": 570
     },
     {
       "titulo": "Blues Mind Matter",
       "duracion": 212
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721404.ca.archive.org/0/items/mbid-25d3a8a4-e39c-421b-a927-56e714fbfa62/mbid-25d3a8a4-e39c-421b-a927-56e714fbfa62-41987005508_thumb250.jpg",
+  "temasEdicion": "25d3a8a4-e39c-421b-a927-56e714fbfa62"
 }

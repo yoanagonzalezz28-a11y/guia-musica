@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4N4dY3g7Sm4mMNKwXC3ieT",
-    "tituloEnSpotify": "The All Seeing Eye (The Rudy Van Gelder Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4N4dY3g7Sm4mMNKwXC3ieT"
   },
   "id": "the-all-seeing-eye",
   "titulo": "The All Seeing Eye",
@@ -115,13 +113,15 @@
       "duracion": 415
     },
     {
-      "titulo": "Face Of The Deep",
+      "titulo": "Face of the Deep",
       "duracion": 330
     },
     {
       "titulo": "Mephistopheles",
-      "duracion": 582
+      "duracion": 579
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721607.ca.archive.org/0/items/mbid-55bca2db-8787-47db-86ea-f80f79330f0d/mbid-55bca2db-8787-47db-86ea-f80f79330f0d-32260174799_thumb250.jpg",
+  "temasEdicion": "0ffa5f83-ce4d-4f80-987c-fefa6f574988"
 }

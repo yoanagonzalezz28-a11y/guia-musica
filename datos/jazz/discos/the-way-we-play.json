@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3pFKxM3wR5SetOqbWxpAvF",
-    "tituloEnSpotify": "The Way We Play",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3pFKxM3wR5SetOqbWxpAvF"
   },
   "id": "the-way-we-play",
   "titulo": "The Way We Play",
@@ -118,12 +116,12 @@
   ],
   "temas": [
     {
-      "titulo": "Welcome / Sirius (Bull's Theme)",
-      "duracion": 106
+      "titulo": "Welcome / Sirius (Bull’s Theme)",
+      "duracion": 107
     },
     {
-      "titulo": "The Way We Play / Minority",
-      "duracion": 373
+      "titulo": "Medley: The Way We Play / Minority",
+      "duracion": 374
     },
     {
       "titulo": "Prelude",
@@ -131,23 +129,23 @@
     },
     {
       "titulo": "Moon Rays",
-      "duracion": 331
+      "duracion": 333
     },
     {
       "titulo": "My Foolish Heart",
-      "duracion": 270
+      "duracion": 271
     },
     {
-      "titulo": "Polka Dots And Moonbeams",
+      "titulo": "Polka Dots and Moonbeams",
       "duracion": 125
     },
     {
       "titulo": "Fly Little Bird Fly",
-      "duracion": 351
+      "duracion": 353
     },
     {
       "titulo": "Maiden Voyage",
-      "duracion": 210
+      "duracion": 212
     },
     {
       "titulo": "Straight, No Chaser",
@@ -155,7 +153,7 @@
     },
     {
       "titulo": "Beep Durple",
-      "duracion": 356
+      "duracion": 358
     },
     {
       "titulo": "Juan's Interlude",
@@ -166,5 +164,7 @@
       "duracion": 322
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710704.ca.archive.org/0/items/mbid-a12d5881-84d0-4a7d-af57-6cfab984c639/mbid-a12d5881-84d0-4a7d-af57-6cfab984c639-25469583406_thumb250.jpg",
+  "temasEdicion": "19f08cdc-9163-4a84-be17-b26a9cfbb5f3"
 }

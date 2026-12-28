@@ -13,9 +13,7 @@
   "lugar": "Arne Bendiksen Studio, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0jH3hTgFooAIJ1FRFeRLhY",
-    "tituloEnSpotify": "What Comes After",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0jH3hTgFooAIJ1FRFeRLhY"
   },
   "id": "what-comes-after",
   "titulo": "What Comes After",
@@ -88,28 +86,30 @@
   "temas": [
     {
       "titulo": "Bend It",
-      "duracion": 596
+      "duracion": 600
     },
     {
       "titulo": "Yearning",
-      "duracion": 203
+      "duracion": 207
     },
     {
       "titulo": "Icing",
-      "duracion": 471
+      "duracion": 475
     },
     {
       "titulo": "What Comes After",
-      "duracion": 659
+      "duracion": 663
     },
     {
       "titulo": "Séjours",
-      "duracion": 231
+      "duracion": 235
     },
     {
-      "titulo": "Back Of J.",
+      "titulo": "Back of J.",
       "duracion": 258
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721909.ca.archive.org/0/items/mbid-befedca5-62f9-45b2-8f46-d787d687f99d/mbid-befedca5-62f9-45b2-8f46-d787d687f99d-28106304438_thumb250.jpg",
+  "temasEdicion": "befedca5-62f9-45b2-8f46-d787d687f99d"
 }

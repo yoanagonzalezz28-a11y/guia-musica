@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3iiXriAL04UEj7IjHa2J72",
-    "tituloEnSpotify": "Royal Flush",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3iiXriAL04UEj7IjHa2J72"
   },
   "id": "royal-flush",
   "titulo": "Royal Flush",
@@ -83,29 +81,31 @@
   ],
   "temas": [
     {
-      "titulo": "Hush - Remastered 2006",
-      "duracion": 382
+      "titulo": "Hush",
+      "duracion": 387
     },
     {
-      "titulo": "I'm A Fool To Want You - Remastered 2006",
-      "duracion": 373
+      "titulo": "I’m a Fool to Want You",
+      "duracion": 380
     },
     {
-      "titulo": "Jorgie's - Remastered 2006",
-      "duracion": 488
+      "titulo": "Jorgie’s",
+      "duracion": 492
     },
     {
-      "titulo": "Shangri-la - Remastered 2006",
+      "titulo": "Shangri‐La",
+      "duracion": 401
+    },
+    {
+      "titulo": "6 M’s",
       "duracion": 394
     },
     {
-      "titulo": "6 M's - Remastered 2006",
-      "duracion": 388
-    },
-    {
-      "titulo": "Requiem - Remastered 2006",
-      "duracion": 427
+      "titulo": "Requiem",
+      "duracion": 431
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721605.ca.archive.org/0/items/mbid-eae40598-4d4e-4059-a090-ba0a5bf901e3/mbid-eae40598-4d4e-4059-a090-ba0a5bf901e3-1727615812_thumb250.jpg",
+  "temasEdicion": "eae40598-4d4e-4059-a090-ba0a5bf901e3"
 }

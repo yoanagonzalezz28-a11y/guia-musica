@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6NU2QVQoxMneX6Z7uhTwzm",
-    "tituloEnSpotify": "Jazz Poet",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6NU2QVQoxMneX6Z7uhTwzm"
   },
   "id": "jazz-poet",
   "titulo": "Jazz Poet",
@@ -81,7 +79,7 @@
       "duracion": 310
     },
     {
-      "titulo": "Willow Weep For Me",
+      "titulo": "Willow Weep for Me",
       "duracion": 365
     },
     {
@@ -89,16 +87,16 @@
       "duracion": 384
     },
     {
-      "titulo": "That TIred Routine Called Love",
+      "titulo": "That Tired Routine Called Love",
       "duracion": 410
     },
     {
-      "titulo": "Glad To Be Happy",
+      "titulo": "Glad to Be Unhappy",
       "duracion": 288
     },
     {
       "titulo": "St. Louis Blues",
-      "duracion": 395
+      "duracion": 396
     },
     {
       "titulo": "Mean Streets",
@@ -106,12 +104,14 @@
     },
     {
       "titulo": "I'm Old Fashioned",
-      "duracion": 343
+      "duracion": 344
     },
     {
       "titulo": "Voce Abuso",
-      "duracion": 292
+      "duracion": 288
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710701.ca.archive.org/0/items/mbid-3e9a6f37-9ae5-4eb3-a83c-e5fa59fe2708/mbid-3e9a6f37-9ae5-4eb3-a83c-e5fa59fe2708-14489263889_thumb250.jpg",
+  "temasEdicion": "3e9a6f37-9ae5-4eb3-a83c-e5fa59fe2708"
 }

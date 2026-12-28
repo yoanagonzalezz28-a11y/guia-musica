@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0ol3jylUp505C8JqRLxiWv",
-    "tituloEnSpotify": "Minor Blues",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0ol3jylUp505C8JqRLxiWv"
   },
   "id": "minor-blues",
   "titulo": "Minor Blues",
@@ -74,44 +72,46 @@
   "temas": [
     {
       "titulo": "Minor Blues",
-      "duracion": 395
+      "duracion": 389
     },
     {
       "titulo": "Beautiful Love",
-      "duracion": 417
-    },
-    {
-      "titulo": "Emily",
       "duracion": 415
     },
     {
-      "titulo": "For Heaven's Sake",
-      "duracion": 543
+      "titulo": "Emily",
+      "duracion": 411
     },
     {
-      "titulo": "How Deep Is The Ocean",
-      "duracion": 500
+      "titulo": "For Heaven's Sake",
+      "duracion": 540
+    },
+    {
+      "titulo": "How Deep Is the Ocean",
+      "duracion": 496
     },
     {
       "titulo": "Too Late Now",
-      "duracion": 517
+      "duracion": 514
     },
     {
       "titulo": "Don't Explain",
-      "duracion": 393
+      "duracion": 390
     },
     {
-      "titulo": "Hush - A - Bye",
-      "duracion": 385
+      "titulo": "Hush-A-Bye",
+      "duracion": 382
     },
     {
-      "titulo": "I've Never Been In Love Before",
-      "duracion": 412
+      "titulo": "I've Never Been in Love Before",
+      "duracion": 409
     },
     {
       "titulo": "My Ideal",
-      "duracion": 398
+      "duracion": 397
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711002.ca.archive.org/0/items/mbid-ff33af5e-0f7d-4b6a-9f22-55cb602a920f/mbid-ff33af5e-0f7d-4b6a-9f22-55cb602a920f-10094585604_thumb250.jpg",
+  "temasEdicion": "ff33af5e-0f7d-4b6a-9f22-55cb602a920f"
 }

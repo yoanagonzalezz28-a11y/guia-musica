@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5uW4ZHAMy1pvyoYa04JgiB",
-    "tituloEnSpotify": "Balladeering",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5uW4ZHAMy1pvyoYa04JgiB"
   },
   "id": "balladeering",
   "titulo": "Balladeering",
@@ -69,7 +67,7 @@
     "Con Lee Konitz, Bill Frisell y Paul Motian: baladas de una calma enorme. Bro escribe melodías lentas para un grupo de grandes improvisadores que tocan casi sin subir el volumen. Es el disco clave de Jakob Bro en la etapa \"ECM y jazz europeo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "e7d427ee-587d-46fe-8703-d22234298a33",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Balladeering_(album)"
@@ -95,8 +93,8 @@
       "duracion": 435
     },
     {
-      "titulo": "Starting Point / Acoustic Version",
-      "duracion": 259
+      "titulo": "Starting Point (acoustic version)",
+      "duracion": 260
     },
     {
       "titulo": "Greenland",
@@ -111,9 +109,11 @@
       "duracion": 240
     },
     {
-      "titulo": "Starting Point / Electric Version",
-      "duracion": 367
+      "titulo": "Starting Point (electric version)",
+      "duracion": 368
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710702.ca.archive.org/0/items/mbid-2e54cbc7-f378-425b-a60a-80abeec92709/mbid-2e54cbc7-f378-425b-a60a-80abeec92709-5900963701_thumb250.jpg",
+  "temasEdicion": "2e54cbc7-f378-425b-a60a-80abeec92709"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0ywH1xIEZYFlvO3cSQbNbv",
-    "tituloEnSpotify": "Conversations With Myself",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0ywH1xIEZYFlvO3cSQbNbv"
   },
   "id": "conversations-with-myself",
   "titulo": "Conversations with Myself",
@@ -63,46 +61,40 @@
   ],
   "temas": [
     {
-      "titulo": "'Round Midnight",
+      "titulo": "’Round Midnight",
       "duracion": 393
     },
     {
       "titulo": "How About You?",
-      "duracion": 168
+      "duracion": 170
     },
     {
-      "titulo": "Love Theme From 'Spartacus'",
-      "duracion": 308
+      "titulo": "Spartacus Love Theme",
+      "duracion": 311
     },
     {
       "titulo": "Blue Monk",
-      "duracion": 272
+      "duracion": 274
     },
     {
-      "titulo": "Stella By Starlight",
-      "duracion": 290
+      "titulo": "Stella by Starlight",
+      "duracion": 294
     },
     {
-      "titulo": "Hey There",
-      "duracion": 269
+      "titulo": "Hey, There",
+      "duracion": 270
     },
     {
-      "titulo": "N.Y.C.'s No Lark",
-      "duracion": 334
+      "titulo": "N.Y.C.’s No Lark",
+      "duracion": 335
     },
     {
       "titulo": "Just You, Just Me",
-      "duracion": 156
-    },
-    {
-      "titulo": "Bemsha Swing",
-      "duracion": 175
-    },
-    {
-      "titulo": "A Sleeping Bee",
-      "duracion": 251
+      "duracion": 154
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn710001.ca.archive.org/0/items/mbid-0ba96782-2003-408a-a923-d2a34853172f/mbid-0ba96782-2003-408a-a923-d2a34853172f-15460510072_thumb250.jpg",
+  "temasEdicion": "0ba96782-2003-408a-a923-d2a34853172f"
 }

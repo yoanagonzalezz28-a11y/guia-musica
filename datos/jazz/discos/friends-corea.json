@@ -13,9 +13,7 @@
   "lugar": "Kendun Recorders, Burbank, California",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0f9RFJqcfmvBjSbSRbQ6GK",
-    "tituloEnSpotify": "Friends",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0f9RFJqcfmvBjSbSRbQ6GK"
   },
   "id": "friends-corea",
   "titulo": "Friends",
@@ -83,36 +81,38 @@
   "temas": [
     {
       "titulo": "The One Step",
-      "duracion": 366
+      "duracion": 369
     },
     {
-      "titulo": "Waltse For Dave",
-      "duracion": 458
+      "titulo": "Waltse for Dave",
+      "duracion": 461
     },
     {
-      "titulo": "Children's Song: No. 5",
-      "duracion": 76
+      "titulo": "Children's Song #5",
+      "duracion": 80
     },
     {
       "titulo": "Samba Song",
-      "duracion": 610
+      "duracion": 614
     },
     {
       "titulo": "Friends",
-      "duracion": 568
+      "duracion": 570
     },
     {
       "titulo": "Sicily",
-      "duracion": 380
+      "duracion": 381
     },
     {
-      "titulo": "Children's Song: No. 15",
-      "duracion": 74
+      "titulo": "Children's Song #15",
+      "duracion": 75
     },
     {
       "titulo": "Cappucino",
       "duracion": 523
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710004.ca.archive.org/0/items/mbid-923d942a-a60e-4d4f-a8a7-bda8d380d914/mbid-923d942a-a60e-4d4f-a8a7-bda8d380d914-7879934355_thumb250.jpg",
+  "temasEdicion": "923d942a-a60e-4d4f-a8a7-bda8d380d914"
 }

@@ -13,9 +13,7 @@
   "lugar": "Mad Hatter, Los Ángeles",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3MIOYuA2uqGXFiwDbBK9Fc",
-    "tituloEnSpotify": "The Art of the Trio, Vol. 1",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3MIOYuA2uqGXFiwDbBK9Fc"
   },
   "id": "the-art-of-the-trio-volume-one",
   "titulo": "The Art of the Trio, Volume One",
@@ -90,7 +88,7 @@
     },
     {
       "titulo": "Blackbird",
-      "duracion": 299
+      "duracion": 300
     },
     {
       "titulo": "Lament for Linus",
@@ -106,12 +104,14 @@
     },
     {
       "titulo": "Lucid",
-      "duracion": 343
+      "duracion": 344
     },
     {
       "titulo": "Nobody Else but Me",
       "duracion": 456
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia803208.us.archive.org/16/items/mbid-78eace67-e96a-412e-9d0d-438f6fbb4e31/mbid-78eace67-e96a-412e-9d0d-438f6fbb4e31-14761458715_thumb250.jpg",
+  "temasEdicion": "78eace67-e96a-412e-9d0d-438f6fbb4e31"
 }

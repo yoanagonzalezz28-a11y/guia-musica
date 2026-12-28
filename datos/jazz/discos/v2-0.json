@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0ZvyleSEIlDbklGZ995APl",
-    "tituloEnSpotify": "v2.0",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0ZvyleSEIlDbklGZ995APl"
   },
   "id": "v2-0",
   "titulo": "v2.0",
@@ -116,7 +114,21 @@
     {
       "titulo": "Hopopono",
       "duracion": 235
+    },
+    {
+      "titulo": "Break",
+      "duracion": 269
+    },
+    {
+      "titulo": "In Amber",
+      "duracion": 344
+    },
+    {
+      "titulo": "Wash",
+      "duracion": 213
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710803.ca.archive.org/0/items/mbid-5422a5bb-c430-40ad-9a59-09fe31f9f973/mbid-5422a5bb-c430-40ad-9a59-09fe31f9f973-6953988926_thumb250.jpg",
+  "temasEdicion": "8db11a1f-77a8-4752-82d4-b614d62e0e17"
 }

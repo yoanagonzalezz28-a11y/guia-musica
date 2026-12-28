@@ -5,3 +5,7 @@ fuentes/
 
 .env
 .spotify-sesion.json
+.avance/
+# Datos de la API de Spotify: quedan solo en esta computadora.
+datos/spotify-busqueda.json
+datos/spotify-playlists.json

@@ -13,9 +13,7 @@
   "lugar": "Power Station, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2JmaVWONJhR1O37mawKX2s",
-    "tituloEnSpotify": "First Circle",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2JmaVWONJhR1O37mawKX2s"
   },
   "id": "first-circle",
   "titulo": "First Circle",
@@ -88,36 +86,38 @@
   "temas": [
     {
       "titulo": "Forward March",
-      "duracion": 169
+      "duracion": 170
     },
     {
       "titulo": "Yolanda, You Learn",
-      "duracion": 286
+      "duracion": 289
     },
     {
       "titulo": "The First Circle",
-      "duracion": 552
+      "duracion": 556
     },
     {
       "titulo": "If I Could",
-      "duracion": 415
+      "duracion": 421
     },
     {
       "titulo": "Tell It All",
-      "duracion": 477
+      "duracion": 480
     },
     {
-      "titulo": "End Of The Game",
-      "duracion": 479
+      "titulo": "End of the Game",
+      "duracion": 483
     },
     {
-      "titulo": "Mas Alla (Beyond)",
-      "duracion": 340
+      "titulo": "Más Allá (Beyond)",
+      "duracion": 341
     },
     {
       "titulo": "Praise",
       "duracion": 258
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711206.ca.archive.org/0/items/mbid-3e23424d-0c43-4112-863b-462c91a76921/mbid-3e23424d-0c43-4112-863b-462c91a76921-8489562999_thumb250.jpg",
+  "temasEdicion": "1095fab2-8acf-40c1-9d30-dd955500d6d4"
 }

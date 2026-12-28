@@ -56,12 +56,10 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2LVi8aaFt3oL0213Vz7QXa",
-    "tituloEnSpotify": "Irakere en Vivo",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2LVi8aaFt3oL0213Vz7QXa"
   },
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "f296a22c-2132-445c-a5c6-49ad20e09ab3",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -87,5 +85,6 @@
       "acceso": "completa",
       "aporta": "Latin Jazz Network: Irakere marcó un antes y un después en el jazz latino."
     }
-  ]
+  ],
+  "portada": "https://dn721902.ca.archive.org/0/items/mbid-036ee08b-bbe1-3011-85a8-91e8df943206/mbid-036ee08b-bbe1-3011-85a8-91e8df943206-30345936565_thumb250.jpg"
 }

@@ -13,9 +13,7 @@
   "lugar": "Universidades de Míchigan y Cincinnati, y Oberlin College",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2UpxSPIkDs4h0VQ2A2eFzC",
-    "tituloEnSpotify": "Jazz Goes To College",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2UpxSPIkDs4h0VQ2A2eFzC"
   },
   "id": "jazz-goes-to-college",
   "titulo": "Jazz Goes to College",
@@ -87,7 +85,7 @@
     },
     {
       "titulo": "Out of Nowhere",
-      "duracion": 484
+      "duracion": 485
     },
     {
       "titulo": "Le Souk",
@@ -95,20 +93,22 @@
     },
     {
       "titulo": "Take the \"A\" Train",
-      "duracion": 371
+      "duracion": 370
     },
     {
       "titulo": "The Song Is You",
-      "duracion": 338
+      "duracion": 339
     },
     {
-      "titulo": "Don't Worry 'Bout Me",
-      "duracion": 527
+      "titulo": "Don't Worry 'bout Me",
+      "duracion": 526
     },
     {
       "titulo": "I Want to Be Happy",
-      "duracion": 396
+      "duracion": 397
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710300.ca.archive.org/0/items/mbid-00b91b7a-c4d5-4ac2-b648-8045ea7c1ef1/mbid-00b91b7a-c4d5-4ac2-b648-8045ea7c1ef1-8849928583_thumb250.jpg",
+  "temasEdicion": "00b91b7a-c4d5-4ac2-b648-8045ea7c1ef1"
 }

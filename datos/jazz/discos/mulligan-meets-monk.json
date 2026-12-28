@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2EYonPndhL002BYijXEsH5",
-    "tituloEnSpotify": "Mulligan Meets Monk [Original Jazz Classics Remasters]",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2EYonPndhL002BYijXEsH5"
   },
   "id": "mulligan-meets-monk",
   "titulo": "Mulligan Meets Monk",
@@ -78,45 +76,31 @@
   ],
   "temas": [
     {
-      "titulo": "'Round Midnight",
-      "duracion": 508
+      "titulo": "’Round Midnight",
+      "duracion": 509
     },
     {
       "titulo": "Rhythm-a-ning",
-      "duracion": 319
+      "duracion": 320
     },
     {
-      "titulo": "Sweet And Lovely",
-      "duracion": 438
+      "titulo": "Sweet and Lovely",
+      "duracion": 437
     },
     {
-      "titulo": "Decidedly (Take 4)",
-      "duracion": 355
+      "titulo": "Decidedly",
+      "duracion": 354
     },
     {
-      "titulo": "Straight, No Chaser (Take 3)",
-      "duracion": 419
+      "titulo": "Straight, No Chaser",
+      "duracion": 420
     },
     {
-      "titulo": "I Mean You (Take 4)",
-      "duracion": 414
-    },
-    {
-      "titulo": "Decidedly (Take 5, Alternate)",
-      "duracion": 399
-    },
-    {
-      "titulo": "Straight, No Chaser (Take 1, Alternate)",
-      "duracion": 330
-    },
-    {
-      "titulo": "I Mean You (Take 1, Alternate)",
-      "duracion": 385
-    },
-    {
-      "titulo": "I Mean You (Take 2, Alternate)",
-      "duracion": 391
+      "titulo": "I Mean You",
+      "duracion": 413
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711109.ca.archive.org/0/items/mbid-5cf64d06-a221-46d0-9756-1cb8266e4a47/mbid-5cf64d06-a221-46d0-9756-1cb8266e4a47-20056989216_thumb250.jpg",
+  "temasEdicion": "5cf64d06-a221-46d0-9756-1cb8266e4a47"
 }

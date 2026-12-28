@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0bknidHHnplpPqM0nsJpDp",
-    "tituloEnSpotify": "Characters",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0bknidHHnplpPqM0nsJpDp"
   },
   "id": "characters",
   "titulo": "Characters",
@@ -49,7 +47,7 @@
     "Guitarra sola, a veces con efectos, en piezas cortas que parecen retratos. Está entre los discos esenciales de John Abercrombie."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "43f7a7d0-51ec-40ab-b490-0fc8cea1faee",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Characters_(John_Abercrombie_album)"
@@ -61,5 +59,6 @@
       "aporta": "Personal de la página \"Characters (John Abercrombie album)\"."
     }
   ],
-  "solista": true
+  "solista": true,
+  "portada": "https://dn710804.ca.archive.org/0/items/mbid-69b2639a-9698-47a9-a1c6-17180dd0b8d1/mbid-69b2639a-9698-47a9-a1c6-17180dd0b8d1-15996534591_thumb250.jpg"
 }

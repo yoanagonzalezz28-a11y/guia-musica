@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3Y2Gvmeg7lM8r22Zp53sZJ",
-    "tituloEnSpotify": "Extended Circle",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3Y2Gvmeg7lM8r22Zp53sZJ"
   },
   "id": "extended-circle",
   "titulo": "Extended Circle",
@@ -64,7 +62,7 @@
     "Cuarteto con Tore Brunborg: lo religioso noruego en clave de jazz. El cuarteto de Gustavsen toca melodías lentas, con el saxo de Brunborg y una base que respira. Está entre los discos esenciales de Tord Gustavsen."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "cae3b82c-17cc-4821-8fec-ec2d77a4631a",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Extended_Circle"
@@ -79,39 +77,39 @@
   "temas": [
     {
       "titulo": "Right There",
-      "duracion": 174
+      "duracion": 175
     },
     {
       "titulo": "Eg Veit I Himmerik Ei Borg",
-      "duracion": 339
+      "duracion": 341
     },
     {
       "titulo": "Entrance",
-      "duracion": 172
+      "duracion": 174
     },
     {
       "titulo": "The Gift",
-      "duracion": 380
+      "duracion": 382
     },
     {
       "titulo": "Staying There",
-      "duracion": 292
+      "duracion": 294
     },
     {
       "titulo": "Silent Spaces",
-      "duracion": 212
+      "duracion": 213
     },
     {
-      "titulo": "Entrance - Var.",
-      "duracion": 166
+      "titulo": "Entrance, var.",
+      "duracion": 170
     },
     {
       "titulo": "Devotion",
-      "duracion": 275
+      "duracion": 278
     },
     {
       "titulo": "The Embrace",
-      "duracion": 299
+      "duracion": 302
     },
     {
       "titulo": "Bass Transition",
@@ -119,12 +117,14 @@
     },
     {
       "titulo": "Glow",
-      "duracion": 311
+      "duracion": 314
     },
     {
       "titulo": "The Prodigal Song",
       "duracion": 383
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710807.ca.archive.org/0/items/mbid-1225ae5a-d4e5-460a-b836-911d826176df/mbid-1225ae5a-d4e5-460a-b836-911d826176df-16388073183_thumb250.jpg",
+  "temasEdicion": "1225ae5a-d4e5-460a-b836-911d826176df"
 }

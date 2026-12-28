@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/02y5z1G9EuN0BJRtdqbJRt",
-    "tituloEnSpotify": "The Other Side",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/02y5z1G9EuN0BJRtdqbJRt"
   },
   "id": "the-other-side",
   "titulo": "The Other Side",
@@ -38,7 +36,7 @@
     {
       "musico": "gustavsen",
       "nombre": "Tord Gustavsen",
-      "instrumento": "electronic instruments, piano"
+      "instrumento": "instrumentos electrónicos, piano"
     },
     {
       "musico": null,
@@ -89,11 +87,11 @@
       "duracion": 277
     },
     {
-      "titulo": "Ingen vinner frem til den evige ro",
+      "titulo": "Ingen Vinner Frem Til Den Evige Ro",
       "duracion": 234
     },
     {
-      "titulo": "Taste And See",
+      "titulo": "Taste and See",
       "duracion": 195
     },
     {
@@ -113,13 +111,15 @@
       "duracion": 214
     },
     {
-      "titulo": "Left Over Lullaby No. 4",
-      "duracion": 148
+      "titulo": "Left Over Lullaby No.4",
+      "duracion": 149
     },
     {
       "titulo": "Curves",
       "duracion": 380
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711001.ca.archive.org/0/items/mbid-d957b746-8f02-4247-bf98-c0860ff54929/mbid-d957b746-8f02-4247-bf98-c0860ff54929-21138792305_thumb250.jpg",
+  "temasEdicion": "7f11432e-a49b-47a6-92bc-189063511135"
 }

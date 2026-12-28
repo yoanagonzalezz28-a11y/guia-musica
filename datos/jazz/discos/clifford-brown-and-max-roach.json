@@ -59,8 +59,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2EKn6vs5MXWjMubeBhqgKG",
-    "tituloEnSpotify": "Clifford Brown And Max Roach (Expanded Edition)"
+    "url": "https://open.spotify.com/album/2EKn6vs5MXWjMubeBhqgKG"
   },
   "ids": {
     "musicbrainz": "492e9fb1-5992-3efb-99ca-fda9c713fa8b",
@@ -106,8 +105,12 @@
       "duracion": 439
     },
     {
+      "titulo": "The Blues Walk",
+      "duracion": 407
+    },
+    {
       "titulo": "Daahoud",
-      "duracion": 245
+      "duracion": 244
     },
     {
       "titulo": "Joy Spring",
@@ -115,35 +118,17 @@
     },
     {
       "titulo": "Jordu",
-      "duracion": 470
+      "duracion": 244
     },
     {
-      "titulo": "The Blues Walk - Alternate Take",
-      "duracion": 407
-    },
-    {
-      "titulo": "What Am I Here For?",
-      "duracion": 191
-    },
-    {
-      "titulo": "These Foolish Things",
-      "duracion": 229
-    },
-    {
-      "titulo": "The Blues Walk",
-      "duracion": 414
-    },
-    {
-      "titulo": "Daahoud - Alternate Take",
-      "duracion": 249
-    },
-    {
-      "titulo": "Joy Spring - Alternate Take",
-      "duracion": 404
+      "titulo": "What Am I Here For",
+      "duracion": 189
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn710909.ca.archive.org/0/items/mbid-eb4142e0-eba7-49a5-8814-d0a74a341a49/mbid-eb4142e0-eba7-49a5-8814-d0a74a341a49-3680971338_thumb250.jpg",
+  "temasEdicion": "cfb0b10d-ef62-4c15-b423-04498e940cf8"
 }

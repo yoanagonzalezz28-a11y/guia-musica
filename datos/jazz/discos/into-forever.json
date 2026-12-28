@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7klGigU0pxgmHH3cgru6Hk",
-    "tituloEnSpotify": "Into Forever",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7klGigU0pxgmHH3cgru6Hk"
   },
   "id": "into-forever",
   "titulo": "Into Forever",
@@ -138,5 +136,7 @@
       "duracion": 214
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711109.ca.archive.org/0/items/mbid-cf1d5d47-42da-441e-b12e-6d190db6d972/mbid-cf1d5d47-42da-441e-b12e-6d190db6d972-11655734535_thumb250.jpg",
+  "temasEdicion": "cf1d5d47-42da-441e-b12e-6d190db6d972"
 }

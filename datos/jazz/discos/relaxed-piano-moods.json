@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5EihTFOWSY10vtga00UR6n",
-    "tituloEnSpotify": "Relaxed Piano Moods",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5EihTFOWSY10vtga00UR6n"
   },
   "id": "relaxed-piano-moods",
   "titulo": "Relaxed Piano Moods",
@@ -58,7 +56,7 @@
     "Piano en trío, con Charles Mingus en contrabajo y Max Roach en batería, en estándares tocados con un toque clásico y mucho swing. Salió por Debut, el sello de Mingus y Roach, y es su disco de jazz más recordado. Es el disco clave de Hazel Scott en la etapa \"Bebop\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "e29cc95b-fc9a-3a1b-a9cb-8f5a3bf3524d",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -74,5 +72,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn711006.ca.archive.org/0/items/mbid-deeeb860-cf8a-4b6b-ab87-a08a00171b13/mbid-deeeb860-cf8a-4b6b-ab87-a08a00171b13-6302270872_thumb250.jpg"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/04l5TDoVZFNPvExGNdVjOj",
-    "tituloEnSpotify": "Boss Tenor (RVG Remasters / Remastered 2006)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/04l5TDoVZFNPvExGNdVjOj"
   },
   "id": "boss-tenor",
   "titulo": "Boss Tenor",
@@ -88,33 +86,35 @@
   ],
   "temas": [
     {
-      "titulo": "Hittin' The Jug - Remastered 2006",
-      "duracion": 508
+      "titulo": "Hittin' the Jug",
+      "duracion": 510
     },
     {
-      "titulo": "Close Your Eyes - Remastered 2006",
-      "duracion": 224
+      "titulo": "Close Your Eyes",
+      "duracion": 226
     },
     {
-      "titulo": "My Romance - Remastered 2006",
-      "duracion": 253
+      "titulo": "My Romance",
+      "duracion": 256
     },
     {
-      "titulo": "Canadian Sunset - Remastered 2006",
-      "duracion": 323
+      "titulo": "Canadian Sunset",
+      "duracion": 325
     },
     {
-      "titulo": "Blue Ammons - Remastered 2006",
-      "duracion": 295
+      "titulo": "Blue Ammons",
+      "duracion": 298
     },
     {
-      "titulo": "Confirmation - Remastered 2006",
-      "duracion": 322
+      "titulo": "Confirmation",
+      "duracion": 325
     },
     {
-      "titulo": "Stompin' At The Savoy - Remastered 2006",
-      "duracion": 212
+      "titulo": "Savoy",
+      "duracion": 211
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800808.us.archive.org/21/items/mbid-e0896536-aabe-4817-9a2d-0ce2fea1a82e/mbid-e0896536-aabe-4817-9a2d-0ce2fea1a82e-37289263450_thumb250.jpg",
+  "temasEdicion": "e0896536-aabe-4817-9a2d-0ce2fea1a82e"
 }

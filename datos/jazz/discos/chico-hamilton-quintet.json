@@ -18,9 +18,7 @@
   "lugar": "The Strollers, Long Beach, y Radio Recorders, Hollywood",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4NaOJ8yv6B2KJYFQiQUTtT",
-    "tituloEnSpotify": "Chico Hamilton Quintet",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4NaOJ8yv6B2KJYFQiQUTtT"
   },
   "id": "chico-hamilton-quintet",
   "titulo": "Chico Hamilton Quintet featuring Buddy Collette",
@@ -92,45 +90,47 @@
   ],
   "temas": [
     {
-      "titulo": "A Nice Day",
-      "duracion": 177
-    },
-    {
-      "titulo": "My Funny Valentine",
-      "duracion": 262
-    },
-    {
-      "titulo": "Blue Sands",
-      "duracion": 397
-    },
-    {
-      "titulo": "The Sage",
-      "duracion": 218
-    },
-    {
-      "titulo": "The Morning After",
-      "duracion": 133
-    },
-    {
-      "titulo": "I Want To Be Happy",
-      "duracion": 133
+      "titulo": "I Want to Be Happy",
+      "duracion": 125
     },
     {
       "titulo": "Spectacular",
-      "duracion": 319
+      "duracion": 304
     },
     {
       "titulo": "Free Form",
-      "duracion": 305
+      "duracion": 297
     },
     {
       "titulo": "Walking Carson Blues",
-      "duracion": 375
+      "duracion": 362
     },
     {
       "titulo": "Buddy Boo",
-      "duracion": 318
+      "duracion": 307
+    },
+    {
+      "titulo": "A Nice Day",
+      "duracion": 170
+    },
+    {
+      "titulo": "Funny Valentine",
+      "duracion": 255
+    },
+    {
+      "titulo": "Blue Sands",
+      "duracion": 390
+    },
+    {
+      "titulo": "The Sage",
+      "duracion": 214
+    },
+    {
+      "titulo": "The Morning After",
+      "duracion": 125
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710907.ca.archive.org/0/items/mbid-400bd0b0-355f-4a92-8c23-f097ae3dbdf3/mbid-400bd0b0-355f-4a92-8c23-f097ae3dbdf3-16629769961_thumb250.jpg",
+  "temasEdicion": "934279e8-e7c5-4527-89cf-c2977052ce4f"
 }

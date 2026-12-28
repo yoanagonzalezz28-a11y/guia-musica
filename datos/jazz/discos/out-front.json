@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2ZgkswAuDNA4VEj6HgV5jl",
-    "tituloEnSpotify": "Out Front",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2ZgkswAuDNA4VEj6HgV5jl"
   },
   "id": "out-front",
   "titulo": "Out Front",
@@ -100,26 +98,26 @@
   "temas": [
     {
       "titulo": "We Speak",
-      "duracion": 406
+      "duracion": 407
     },
     {
       "titulo": "Strength and Sanity",
-      "duracion": 377
+      "duracion": 378
     },
     {
-      "titulo": "Quiet Please",
+      "titulo": "Quiet, Please",
       "duracion": 491
     },
     {
       "titulo": "Moods in Free Time",
-      "duracion": 344
+      "duracion": 345
     },
     {
       "titulo": "Man of Words",
-      "duracion": 291
+      "duracion": 292
     },
     {
-      "titulo": "Hazy Blues",
+      "titulo": "Hazy Hues",
       "duracion": 402
     },
     {
@@ -127,5 +125,7 @@
       "duracion": 331
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721902.ca.archive.org/0/items/mbid-2267e593-8439-4902-9201-fa587f6855ca/mbid-2267e593-8439-4902-9201-fa587f6855ca-26680530777_thumb250.jpg",
+  "temasEdicion": "2267e593-8439-4902-9201-fa587f6855ca"
 }

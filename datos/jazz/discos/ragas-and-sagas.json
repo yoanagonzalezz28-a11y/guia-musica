@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/46dm3YXKh4xXUT3jydzzjj",
-    "tituloEnSpotify": "Ragas And Sagas",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/46dm3YXKh4xXUT3jydzzjj"
   },
   "id": "ragas-and-sagas",
   "titulo": "Ragas and Sagas",
@@ -49,18 +47,18 @@
       "musico": null,
       "nombre": "بڑے فتح علی خان",
       "instrumento": "voz",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": "katche",
       "nombre": "Manu Katché",
       "instrumento": "batería",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Ustad Nazim Ali Khan",
-      "instrumento": "sarangi, bowed string instruments"
+      "instrumento": "sarangi, cuerdas con arco"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -85,25 +83,27 @@
   ],
   "temas": [
     {
-      "titulo": "Raga 1",
-      "duracion": 520
+      "titulo": "Raga I",
+      "duracion": 524
     },
     {
       "titulo": "Saga",
-      "duracion": 326
+      "duracion": 328
     },
     {
-      "titulo": "Raga 2",
-      "duracion": 785
+      "titulo": "Raga II",
+      "duracion": 788
     },
     {
-      "titulo": "Raga 3",
-      "duracion": 714
+      "titulo": "Raga III",
+      "duracion": 716
     },
     {
-      "titulo": "Raga 4",
+      "titulo": "Raga IV",
       "duracion": 777
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721509.ca.archive.org/0/items/mbid-b29884db-5213-444f-87d7-3ac6bf427ca9/mbid-b29884db-5213-444f-87d7-3ac6bf427ca9-10192188484_thumb250.jpg",
+  "temasEdicion": "b29884db-5213-444f-87d7-3ac6bf427ca9"
 }

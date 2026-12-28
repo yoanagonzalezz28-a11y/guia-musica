@@ -14,8 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5risYG7klZCSLMNxB9dZhf",
-    "via": "musicbrainz"
+    "url": "https://open.spotify.com/album/5risYG7klZCSLMNxB9dZhf"
   },
   "id": "clube-da-esquina",
   "titulo": "Clube da Esquina",
@@ -93,29 +92,29 @@
       "musico": null,
       "nombre": "Paulinho Braga",
       "instrumento": "percusión",
-      "nota": "temas 9"
+      "nota": "tema 9"
     },
     {
       "musico": null,
       "nombre": "Luiz Gonzaga Jr.",
       "instrumento": "coros",
-      "nota": "temas 10"
+      "nota": "tema 10"
     },
     {
       "musico": null,
       "nombre": "Alaide Costa",
       "instrumento": "voz",
-      "nota": "temas 13"
+      "nota": "tema 13"
     },
     {
       "musico": null,
       "nombre": "Paulo Moura",
-      "instrumento": "conducting"
+      "instrumento": "dirección"
     },
     {
       "musico": null,
       "nombre": "Lindolfo Gaya",
-      "instrumento": "musical direction"
+      "instrumento": "dirección musical"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -126,7 +125,7 @@
     "Con Lô Borges: MPB, rock y jazz de Minas Gerais, uno de los discos más importantes de Brasil. Nascimento y Lô Borges arman un disco doble de canciones con guitarras, cuerdas y armonías que vienen del jazz y de los Beatles. Es el disco clave de Milton Nascimento en la etapa \"Jazz brasileño\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "b29e94e7-0b0b-3a66-ab06-e02f8fa5054f",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Clube_da_Esquina_(album)"
@@ -137,5 +136,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Clube da Esquina (album)\"."
     }
-  ]
+  ],
+  "portada": "https://ia801004.us.archive.org/30/items/mbid-b934e4e6-a053-491d-bb43-d4ddbeb205fb/mbid-b934e4e6-a053-491d-bb43-d4ddbeb205fb-43259229058_thumb250.jpg"
 }

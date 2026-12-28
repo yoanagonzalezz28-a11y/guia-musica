@@ -13,9 +13,7 @@
   "lugar": "Studio 69, Toronto",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5wAGlQICfKYQfaBppnUbmP",
-    "tituloEnSpotify": "IV",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5wAGlQICfKYQfaBppnUbmP"
   },
   "id": "iv-badbadnotgood",
   "titulo": "IV",
@@ -130,7 +128,7 @@
       "duracion": 274
     },
     {
-      "titulo": "Confessions Pt. II",
+      "titulo": "Confessions, Pt. II",
       "duracion": 385
     },
     {
@@ -138,7 +136,7 @@
       "duracion": 200
     },
     {
-      "titulo": "Chompy's Paradise",
+      "titulo": "Chompy’s Paradise",
       "duracion": 232
     },
     {
@@ -162,5 +160,7 @@
       "duracion": 287
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721505.ca.archive.org/0/items/mbid-7021ae4b-5c89-4de2-89ef-523301569721/mbid-7021ae4b-5c89-4de2-89ef-523301569721-15375010350_thumb250.jpg",
+  "temasEdicion": "15f05d7b-8c54-424f-abf9-2ce907602383"
 }

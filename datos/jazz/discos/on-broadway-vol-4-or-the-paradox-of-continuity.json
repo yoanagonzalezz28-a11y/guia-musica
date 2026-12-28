@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1krBoEyffLMXuGqGkpKEhw",
-    "tituloEnSpotify": "On Broadway Vol. 4 or the Paradox of Continuity",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1krBoEyffLMXuGqGkpKEhw"
   },
   "id": "on-broadway-vol-4-or-the-paradox-of-continuity",
   "titulo": "On Broadway Vol. 4 or The Paradox of Continuity",
@@ -97,11 +95,11 @@
       "duracion": 188
     },
     {
-      "titulo": "1. Never Let Me Go",
+      "titulo": "Never Let Me Go",
       "duracion": 428
     },
     {
-      "titulo": "2. Never Let Me Go",
+      "titulo": "Never Let Me Go",
       "duracion": 298
     },
     {
@@ -118,7 +116,7 @@
     },
     {
       "titulo": "Born to Be Blue",
-      "duracion": 337
+      "duracion": 338
     },
     {
       "titulo": "Brother Can You Spare a Dime",
@@ -129,7 +127,7 @@
       "duracion": 491
     },
     {
-      "titulo": "You're Getting to Be a Habit with Me",
+      "titulo": "You're Getting to Be a Habit With Me",
       "duracion": 234
     },
     {
@@ -137,5 +135,7 @@
       "duracion": 244
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721505.ca.archive.org/0/items/mbid-5e391eaf-f3d5-439b-ab96-8d1cd5206e19/mbid-5e391eaf-f3d5-439b-ab96-8d1cd5206e19-31839161914_thumb250.jpg",
+  "temasEdicion": "11586010-d6f7-458b-a438-1f3c0c4c3fbf"
 }

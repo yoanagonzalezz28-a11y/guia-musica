@@ -13,9 +13,7 @@
   "lugar": "BMG Recording Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/46Nud1h9wn7KUqRKGtI0MP",
-    "tituloEnSpotify": "You Gotta Pay The Band",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/46Nud1h9wn7KUqRKGtI0MP"
   },
   "id": "you-gotta-pay-the-band",
   "titulo": "You Gotta Pay the Band",
@@ -94,44 +92,46 @@
   "temas": [
     {
       "titulo": "Bird Alone",
-      "duracion": 513
+      "duracion": 514
     },
     {
-      "titulo": "I'm In Love",
-      "duracion": 371
+      "titulo": "I’m in Love",
+      "duracion": 374
     },
     {
-      "titulo": "You Gotta Pay The Band",
-      "duracion": 287
+      "titulo": "You Gotta Pay the Band",
+      "duracion": 291
     },
     {
-      "titulo": "Brother? Can You Spare A Dime?",
-      "duracion": 405
+      "titulo": "Brother, Can You Spare a Dime?",
+      "duracion": 411
     },
     {
       "titulo": "You Made Me Funny",
       "duracion": 183
     },
     {
-      "titulo": "And How I Hoped For Your Love",
-      "duracion": 216
+      "titulo": "And How I Hoped for Your Love",
+      "duracion": 219
     },
     {
-      "titulo": "When I'm Called Home",
-      "duracion": 324
+      "titulo": "When I’m Called Home",
+      "duracion": 328
     },
     {
       "titulo": "Summer Wishes, Winter Dreams",
-      "duracion": 386
+      "duracion": 390
     },
     {
       "titulo": "Up Jumped Spring",
-      "duracion": 276
+      "duracion": 281
     },
     {
-      "titulo": "A Time For Love",
+      "titulo": "A Time for Love",
       "duracion": 520
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721704.ca.archive.org/0/items/mbid-d9071bc4-19d5-4016-9cb1-1431b7f706d5/mbid-d9071bc4-19d5-4016-9cb1-1431b7f706d5-3541567088_thumb250.jpg",
+  "temasEdicion": "d9071bc4-19d5-4016-9cb1-1431b7f706d5"
 }

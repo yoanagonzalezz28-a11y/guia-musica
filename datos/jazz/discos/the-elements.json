@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5scM63daLyb9s6htJUk2pe",
-    "tituloEnSpotify": "The Elements",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5scM63daLyb9s6htJUk2pe"
   },
   "id": "the-elements",
   "titulo": "The Elements",
@@ -49,7 +47,7 @@
     {
       "musico": "alice",
       "nombre": "Alice Coltrane",
-      "instrumento": "harmonium, arpa, piano, tambura"
+      "instrumento": "armonio, arpa, piano, tambura"
     },
     {
       "musico": "haden",
@@ -90,11 +88,11 @@
   "temas": [
     {
       "titulo": "Fire",
-      "duracion": 668
+      "duracion": 667
     },
     {
       "titulo": "Air",
-      "duracion": 598
+      "duracion": 593
     },
     {
       "titulo": "Water",
@@ -102,8 +100,10 @@
     },
     {
       "titulo": "Earth",
-      "duracion": 794
+      "duracion": 795
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711205.ca.archive.org/0/items/mbid-22ad193e-f7b4-48b8-8bdc-ff01243a1867/mbid-22ad193e-f7b4-48b8-8bdc-ff01243a1867-12289615108_thumb250.jpg",
+  "temasEdicion": "bbdeefea-c27d-4941-bb6e-1a0bd1fa0090"
 }

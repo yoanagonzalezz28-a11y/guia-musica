@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7s6ExEC25Hy8JirFPrghQY",
-    "tituloEnSpotify": "Romaria",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7s6ExEC25Hy8JirFPrghQY"
   },
   "id": "romaria",
   "titulo": "Romaria",
@@ -78,7 +76,7 @@
   ],
   "temas": [
     {
-      "titulo": "And A Day ...",
+      "titulo": "And a Day …",
       "duracion": 486
     },
     {
@@ -94,7 +92,7 @@
       "duracion": 261
     },
     {
-      "titulo": "They Came From The North",
+      "titulo": "They Came From the North",
       "duracion": 356
     },
     {
@@ -106,9 +104,11 @@
       "duracion": 427
     },
     {
-      "titulo": "Forever ...",
+      "titulo": "Forever …",
       "duracion": 402
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710304.ca.archive.org/0/items/mbid-47074dda-716f-41e3-b95a-d38d09666ad1/mbid-47074dda-716f-41e3-b95a-d38d09666ad1-19392308124_thumb250.jpg",
+  "temasEdicion": "125aef90-7594-46f8-bf1a-3b3e52b322b3"
 }

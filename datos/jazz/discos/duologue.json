@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0mx69uTzexLrWTxdA5zcTF",
-    "tituloEnSpotify": "Duologue",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0mx69uTzexLrWTxdA5zcTF"
   },
   "id": "duologue",
   "titulo": "Duologue",
@@ -54,7 +52,7 @@
     "Dúo con el percusionista Pedrito Martínez. Rodríguez toca el piano y Martínez la percusión y la voz, en un dúo de jazz cubano. Es el disco clave de Alfredo Rodríguez en la etapa \"Jazz latino\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "6c13c282-467c-432d-b12c-d0a6f22f4841",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -65,5 +63,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn710707.ca.archive.org/0/items/mbid-d243ebc3-0b11-40cb-9714-2a6985703868/mbid-d243ebc3-0b11-40cb-9714-2a6985703868-25789536119_thumb250.jpg"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0sTCOTNTXhgAxUvwCnyIK2",
-    "tituloEnSpotify": "Gettin' To It",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0sTCOTNTXhgAxUvwCnyIK2"
   },
   "id": "gettin-to-it",
   "titulo": "Gettin' to It",
@@ -74,13 +72,13 @@
       "musico": null,
       "nombre": "Ray Brown",
       "instrumento": "contrabajo",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "Milt Hinton",
       "instrumento": "contrabajo",
-      "nota": "temas 5"
+      "nota": "tema 5"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -105,31 +103,31 @@
   ],
   "temas": [
     {
-      "titulo": "In A Hurry",
+      "titulo": "In a Hurry",
       "duracion": 275
     },
     {
-      "titulo": "The Shade Of The Cedar Tree",
+      "titulo": "The Shade of the Cedar Tree",
       "duracion": 459
     },
     {
-      "titulo": "Too Close For Comfort",
+      "titulo": "Too Close for Comfort",
       "duracion": 350
     },
     {
-      "titulo": "Sitting On A Cloud",
-      "duracion": 347
+      "titulo": "Sitting on a Cloud",
+      "duracion": 346
     },
     {
       "titulo": "Splanky",
-      "duracion": 255
+      "duracion": 254
     },
     {
-      "titulo": "Gettin' To It",
-      "duracion": 331
+      "titulo": "Gettin' to It",
+      "duracion": 330
     },
     {
-      "titulo": "Stars Fell On Alabama",
+      "titulo": "Stars Fell on Alabama",
       "duracion": 323
     },
     {
@@ -137,13 +135,15 @@
       "duracion": 318
     },
     {
-      "titulo": "King Freddie Of Hubbard",
+      "titulo": "King Freddie of Hubbard",
       "duracion": 459
     },
     {
       "titulo": "Night Train",
-      "duracion": 219
+      "duracion": 218
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721803.ca.archive.org/0/items/mbid-454c852d-527f-42b5-8b36-320e0c279768/mbid-454c852d-527f-42b5-8b36-320e0c279768-42982695878_thumb250.jpg",
+  "temasEdicion": "454c852d-527f-42b5-8b36-320e0c279768"
 }

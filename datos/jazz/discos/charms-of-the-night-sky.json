@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/66cHTiZMR1LVvv0fa3uf0z",
-    "tituloEnSpotify": "Charms of the Night Sky",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/66cHTiZMR1LVvv0fa3uf0z"
   },
   "id": "charms-of-the-night-sky",
   "titulo": "Charms of the Night Sky",
@@ -98,7 +96,7 @@
       "duracion": 266
     },
     {
-      "titulo": "Dance in Thy Soul",
+      "titulo": "Dance in Thy Soul (for Charlie Haden)",
       "duracion": 489
     },
     {
@@ -106,15 +104,15 @@
       "duracion": 256
     },
     {
-      "titulo": "Wild Coffee",
+      "titulo": "Mug Shots: Wild Coffee",
       "duracion": 75
     },
     {
-      "titulo": "The Girl with the Rose Hips",
+      "titulo": "Mug Shots: The Girl With the Rose Hips",
       "duracion": 172
     },
     {
-      "titulo": "Decafinata",
+      "titulo": "Mug Shots: Decafinata",
       "duracion": 152
     },
     {
@@ -134,5 +132,7 @@
       "duracion": 174
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710804.ca.archive.org/0/items/mbid-f3ad474c-83b1-4f96-93d0-678dc09dbbc0/mbid-f3ad474c-83b1-4f96-93d0-678dc09dbbc0-41659082975_thumb250.jpg",
+  "temasEdicion": "f3ad474c-83b1-4f96-93d0-678dc09dbbc0"
 }

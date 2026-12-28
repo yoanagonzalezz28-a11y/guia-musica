@@ -14,9 +14,7 @@
   "lugar": "Fantasy, San Francisco",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2XnNY3GEkbWHor5kyvXLu4",
-    "tituloEnSpotify": "A Charlie Brown Christmas [2012 Remastered & Expanded Edition]",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2XnNY3GEkbWHor5kyvXLu4"
   },
   "id": "a-charlie-brown-christmas",
   "titulo": "A Charlie Brown Christmas",
@@ -71,7 +69,7 @@
     "Trío de piano suave y juguetón, con villancicos convertidos en jazz y una melancolía leve de fondo. Es la música del especial de televisión de Snoopy, con \"Linus and Lucy\" y \"Christmas Time Is Here\". Es uno de los discos de jazz más vendidos, y se disfruta en cualquier época del año."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "b6b1c43f-71be-4865-8472-3a55a1d9fb9b",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "A_Charlie_Brown_Christmas_(soundtrack)"
@@ -85,61 +83,51 @@
   ],
   "temas": [
     {
-      "titulo": "O Tannenbaum - Remastered 2012",
-      "duracion": 309
+      "titulo": "O Tannenbaum",
+      "duracion": 303
     },
     {
-      "titulo": "What Child Is This - Remastered 2012",
-      "duracion": 145
+      "titulo": "What Child Is This",
+      "duracion": 140
     },
     {
-      "titulo": "My Little Drum - Remastered 2012",
-      "duracion": 192
+      "titulo": "My Little Drum",
+      "duracion": 195
     },
     {
-      "titulo": "Linus And Lucy - Remastered 2012",
-      "duracion": 185
+      "titulo": "Linus and Lucy",
+      "duracion": 183
     },
     {
-      "titulo": "Christmas Time Is Here - Instrumental",
+      "titulo": "Christmas Time Is Here (instrumental)",
       "duracion": 366
     },
     {
-      "titulo": "Christmas Time Is Here - Vocal",
-      "duracion": 166
+      "titulo": "Christmas Time Is Here (vocal)",
+      "duracion": 164
     },
     {
-      "titulo": "Skating - Remastered 2012",
-      "duracion": 146
+      "titulo": "Skating",
+      "duracion": 144
     },
     {
-      "titulo": "Hark, The Herald Angels Sing - Remastered 2012",
+      "titulo": "Hark, the Herald Angels Sing",
       "duracion": 115
     },
     {
-      "titulo": "Christmas Is Coming - Remastered 2012",
-      "duracion": 205
+      "titulo": "Christmas Is Coming",
+      "duracion": 202
     },
     {
-      "titulo": "Fur Elise - Remastered 2012",
-      "duracion": 66
+      "titulo": "Für Elise",
+      "duracion": 62
     },
     {
-      "titulo": "The Christmas Song - Remastered 2012",
-      "duracion": 197
-    },
-    {
-      "titulo": "Greensleeves",
-      "duracion": 329
-    },
-    {
-      "titulo": "Great Pumpkin Waltz",
-      "duracion": 149
-    },
-    {
-      "titulo": "Thanksgiving Theme",
-      "duracion": 120
+      "titulo": "The Christmas Song",
+      "duracion": 195
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710608.ca.archive.org/0/items/mbid-91d61889-a70d-4694-a303-128ce10bc17d/mbid-91d61889-a70d-4694-a303-128ce10bc17d-9106803405_thumb250.jpg",
+  "temasEdicion": "197300c5-078b-4c9b-a9e8-e1a84ace7f83"
 }

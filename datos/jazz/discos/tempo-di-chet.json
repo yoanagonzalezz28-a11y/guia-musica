@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3Pj04LF6C6giZdzHYoSyLL",
-    "tituloEnSpotify": "Tempo Di Chet",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3Pj04LF6C6giZdzHYoSyLL"
   },
   "id": "tempo-di-chet",
   "titulo": "Tempo di Chet",
@@ -78,7 +76,7 @@
   "temas": [
     {
       "titulo": "But Not for Me",
-      "duracion": 297
+      "duracion": 296
     },
     {
       "titulo": "The Silence of Your Heart",
@@ -86,7 +84,7 @@
     },
     {
       "titulo": "Palfium",
-      "duracion": 196
+      "duracion": 195
     },
     {
       "titulo": "Postcard from Home",
@@ -94,11 +92,11 @@
     },
     {
       "titulo": "The Beatniks",
-      "duracion": 271
+      "duracion": 270
     },
     {
       "titulo": "Fresing",
-      "duracion": 217
+      "duracion": 216
     },
     {
       "titulo": "Everything Happens to Me",
@@ -106,7 +104,7 @@
     },
     {
       "titulo": "Chat with Chet",
-      "duracion": 277
+      "duracion": 276
     },
     {
       "titulo": "Hotel universo",
@@ -114,15 +112,15 @@
     },
     {
       "titulo": "My Funny Valentine",
-      "duracion": 305
+      "duracion": 304
     },
     {
       "titulo": "Hermosa Beach",
-      "duracion": 342
+      "duracion": 341
     },
     {
       "titulo": "Jetrium",
-      "duracion": 208
+      "duracion": 207
     },
     {
       "titulo": "Catalina",
@@ -133,5 +131,7 @@
       "duracion": 329
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710708.ca.archive.org/0/items/mbid-905ff4fa-3eef-4ed7-9932-12da65f76783/mbid-905ff4fa-3eef-4ed7-9932-12da65f76783-21745633098_thumb250.jpg",
+  "temasEdicion": "905ff4fa-3eef-4ed7-9932-12da65f76783"
 }

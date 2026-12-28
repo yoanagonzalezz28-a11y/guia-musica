@@ -14,9 +14,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/45DLTe6rsDA8TVpFn6aZYF",
-    "tituloEnSpotify": "New Bottle Old Wine",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/45DLTe6rsDA8TVpFn6aZYF"
   },
   "id": "new-bottle-old-wine",
   "titulo": "New Bottle Old Wine",
@@ -142,7 +140,7 @@
     "La historia del jazz en ocho temas, de W. C. Handy y Jelly Roll Morton a Charlie Parker, vestida de nuevo por Gil Evans. Cannonball Adderley es el solista y toca como en un concierto para saxo alto. Si te gusta lo que Evans hizo con Miles Davis, este es el siguiente paso."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "f568e18f-fff5-4276-b366-b9e9759a79a6",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "New_Bottle_Old_Wine"
@@ -157,36 +155,38 @@
   "temas": [
     {
       "titulo": "St. Louis Blues",
-      "duracion": 321
+      "duracion": 326
     },
     {
       "titulo": "King Porter Stomp",
-      "duracion": 198
+      "duracion": 200
     },
     {
       "titulo": "Willow Tree",
-      "duracion": 277
+      "duracion": 280
     },
     {
-      "titulo": "Struttin' With Some Barbecue",
+      "titulo": "Struttin’ With Some Barbeque",
       "duracion": 272
     },
     {
       "titulo": "Lester Leaps In",
-      "duracion": 255
+      "duracion": 259
     },
     {
-      "titulo": "'Round Midnight",
-      "duracion": 245
+      "titulo": "’Round About Midnight",
+      "duracion": 248
     },
     {
-      "titulo": "Manteca",
-      "duracion": 315
+      "titulo": "Manteca!",
+      "duracion": 319
     },
     {
       "titulo": "Bird Feathers",
-      "duracion": 413
+      "duracion": 414
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710009.ca.archive.org/0/items/mbid-5c703c56-2671-4fc3-88ac-a5890919ff72/mbid-5c703c56-2671-4fc3-88ac-a5890919ff72-37360142310_thumb250.jpg",
+  "temasEdicion": "2709380e-69fe-4f20-b215-b9ce99f53750"
 }

@@ -13,9 +13,7 @@
   "lugar": "Village Gate, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6CPk8vCQBxUtcPBQgnVvJv",
-    "tituloEnSpotify": "Doin' The Thing: The Horace Silver Quintet At The Village Gate (Remastered 2006/Rudy Van Gelder Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6CPk8vCQBxUtcPBQgnVvJv"
   },
   "id": "doin-the-thing",
   "titulo": "Doin' the Thing",
@@ -91,17 +89,19 @@
       "duracion": 662
     },
     {
-      "titulo": "Doin' The Thing",
-      "duracion": 676
+      "titulo": "Doin' the Thing",
+      "duracion": 656
     },
     {
       "titulo": "Kiss Me Right",
       "duracion": 559
     },
     {
-      "titulo": "The Gringo/The Theme: Cool Eyes",
-      "duracion": 721
+      "titulo": "The Gringo / The Theme: Cool Eyes",
+      "duracion": 723
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia903109.us.archive.org/31/items/mbid-be6924d6-c816-43fb-911e-7c3234c8ae41/mbid-be6924d6-c816-43fb-911e-7c3234c8ae41-24718483579_thumb250.jpg",
+  "temasEdicion": "9cf7f9a8-d3ee-40fe-8f65-f3aee9fe6c6a"
 }

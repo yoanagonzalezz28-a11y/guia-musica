@@ -13,9 +13,7 @@
   "lugar": "Village Vanguard, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4EXNLdBIHvX40boSdW7dc5",
-    "tituloEnSpotify": "Live At The Village Vanguard",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4EXNLdBIHvX40boSdW7dc5"
   },
   "id": "coltrane-live-at-the-village-vanguard",
   "titulo": "Coltrane \"Live\" at the Village Vanguard",
@@ -97,16 +95,18 @@
   "temas": [
     {
       "titulo": "Spiritual",
-      "duracion": 830
+      "duracion": 810
     },
     {
-      "titulo": "Softly As In A Morning Sunrise",
-      "duracion": 400
+      "titulo": "Softly as in a Morning Sunrise",
+      "duracion": 385
     },
     {
-      "titulo": "Chasin' The Trane",
-      "duracion": 971
+      "titulo": "Chasin’ the Trane",
+      "duracion": 955
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710600.ca.archive.org/0/items/mbid-a93d726e-f58f-4a40-912a-7541e32d503b/mbid-a93d726e-f58f-4a40-912a-7541e32d503b-24209696345_thumb250.jpg",
+  "temasEdicion": "3b195ef8-dd02-39b1-a403-87a884673958"
 }

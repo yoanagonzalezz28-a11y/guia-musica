@@ -59,8 +59,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3158RZskTkHMhPvQICUeQ1",
-    "tituloEnSpotify": "Study In Brown"
+    "url": "https://open.spotify.com/album/3158RZskTkHMhPvQICUeQ1"
   },
   "ids": {
     "musicbrainz": "ecdf91a1-9e2a-44db-83f2-7f6c9ff82c10",
@@ -89,43 +88,45 @@
   "temas": [
     {
       "titulo": "Cherokee",
-      "duracion": 344
+      "duracion": 341
     },
     {
       "titulo": "Jacqui",
-      "duracion": 311
+      "duracion": 308
     },
     {
-      "titulo": "Swingin'",
-      "duracion": 173
+      "titulo": "Swingin’",
+      "duracion": 170
     },
     {
       "titulo": "Lands End",
-      "duracion": 298
+      "duracion": 294
     },
     {
-      "titulo": "George's Dilemma",
-      "duracion": 336
+      "titulo": "George’s Dilemma",
+      "duracion": 333
     },
     {
       "titulo": "Sandu",
-      "duracion": 297
+      "duracion": 294
     },
     {
-      "titulo": "Gerkin For Perkin",
-      "duracion": 177
+      "titulo": "Gerkin for Perkin",
+      "duracion": 174
     },
     {
       "titulo": "If I Love Again",
-      "duracion": 204
+      "duracion": 201
     },
     {
-      "titulo": "Take The \"A\" Train",
+      "titulo": "Take the “A” Train",
       "duracion": 256
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn710308.ca.archive.org/0/items/mbid-928c547b-c0cb-420c-8233-a4b3df2b5727/mbid-928c547b-c0cb-420c-8233-a4b3df2b5727-3682570077_thumb250.jpg",
+  "temasEdicion": "928c547b-c0cb-420c-8233-a4b3df2b5727"
 }

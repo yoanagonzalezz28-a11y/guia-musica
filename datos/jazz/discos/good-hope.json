@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0Lx4v896QuUIV7yd5aeI4Y",
-    "tituloEnSpotify": "Good Hope",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0Lx4v896QuUIV7yd5aeI4Y"
   },
   "id": "good-hope",
   "titulo": "Good Hope",
@@ -87,11 +85,11 @@
     },
     {
       "titulo": "Lucky Seven",
-      "duracion": 647
+      "duracion": 646
     },
     {
       "titulo": "Suvarna",
-      "duracion": 482
+      "duracion": 481
     },
     {
       "titulo": "Island Feeling",
@@ -99,16 +97,18 @@
     },
     {
       "titulo": "Bedouin Trail",
-      "duracion": 463
+      "duracion": 462
     },
     {
       "titulo": "Good Hope",
-      "duracion": 501
+      "duracion": 500
     },
     {
       "titulo": "Mazad",
-      "duracion": 520
+      "duracion": 519
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721900.ca.archive.org/0/items/mbid-b22d1354-e45d-4567-929b-d9cd5e1ef9d4/mbid-b22d1354-e45d-4567-929b-d9cd5e1ef9d4-38039397508_thumb250.jpg",
+  "temasEdicion": "b2c66c5c-936e-4a2c-a20d-214758f67663"
 }

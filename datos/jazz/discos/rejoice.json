@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3pfynOJzm6LDQMyt03g0Up",
-    "tituloEnSpotify": "Rejoice (Special Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3pfynOJzm6LDQMyt03g0Up"
   },
   "id": "rejoice",
   "titulo": "Rejoice",
@@ -89,7 +87,7 @@
     "Con Hugh Masekela, grabado años antes y editado tras la muerte del trompetista. Allen y Masekela tocan batería y trompeta en temas que mezclan afrobeat y jazz sudafricano. Es uno de los discos que el banco elige para conocer a Tony Allen."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d4f97406-c231-446f-a8eb-0766ff11bc2f",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -103,16 +101,16 @@
   ],
   "temas": [
     {
-      "titulo": "Robbers, Thugs and Muggers (O'Galajani)",
+      "titulo": "Robbers, Thugs and Muggers (O’Galajani)",
       "duracion": 275
     },
     {
       "titulo": "Agbada Bougou",
-      "duracion": 327
+      "duracion": 326
     },
     {
       "titulo": "Coconut Jam",
-      "duracion": 212
+      "duracion": 211
     },
     {
       "titulo": "Never (Lagos Never Gonna Be the Same)",
@@ -131,41 +129,11 @@
       "duracion": 280
     },
     {
-      "titulo": "We've Landed",
-      "duracion": 278
-    },
-    {
-      "titulo": "Robbers, Thugs and Muggers (O'Galajani) (Cool Cats Mix)",
-      "duracion": 284
-    },
-    {
-      "titulo": "Agbada Bougou (Cool Cats Mix)",
-      "duracion": 305
-    },
-    {
-      "titulo": "Coconut Jam (Cool Cats Mix)",
-      "duracion": 197
-    },
-    {
-      "titulo": "Never (Lagos Never Gonna Be the Same) (Cool Cats Mix)",
-      "duracion": 205
-    },
-    {
-      "titulo": "Slow Bones (Cool Cats Mix)",
-      "duracion": 347
-    },
-    {
-      "titulo": "Jabulani (Rejoice, Here Comes Tony) (Cool Cats Mix)",
-      "duracion": 294
-    },
-    {
-      "titulo": "Obama Shuffle Strut Blues (Cool Cats Mix)",
-      "duracion": 230
-    },
-    {
-      "titulo": "We've Landed (Cool Cats Mix)",
+      "titulo": "We’ve Landed",
       "duracion": 278
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721602.ca.archive.org/0/items/mbid-6ac5ae2f-889b-475e-b8d0-08c12132b6fd/mbid-6ac5ae2f-889b-475e-b8d0-08c12132b6fd-26054545866_thumb250.jpg",
+  "temasEdicion": "6ac5ae2f-889b-475e-b8d0-08c12132b6fd"
 }

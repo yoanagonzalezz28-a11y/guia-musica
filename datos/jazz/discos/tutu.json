@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0toDuabaPv8Pa2KGI88eB7",
-    "tituloEnSpotify": "Tutu",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0toDuabaPv8Pa2KGI88eB7"
   },
   "id": "tutu",
   "titulo": "Tutu",
@@ -121,19 +119,19 @@
   "temas": [
     {
       "titulo": "Tutu",
-      "duracion": 317
+      "duracion": 316
     },
     {
       "titulo": "Tomaas",
-      "duracion": 336
+      "duracion": 338
     },
     {
       "titulo": "Portia",
-      "duracion": 380
+      "duracion": 379
     },
     {
       "titulo": "Splatch",
-      "duracion": 284
+      "duracion": 287
     },
     {
       "titulo": "Backyard Ritual",
@@ -144,13 +142,15 @@
       "duracion": 275
     },
     {
-      "titulo": "Don't Lose Your Mind",
-      "duracion": 349
+      "titulo": "Don’t Lose Your Mind",
+      "duracion": 350
     },
     {
       "titulo": "Full Nelson",
       "duracion": 307
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711000.ca.archive.org/0/items/mbid-fa17202b-eebc-4f30-bc1f-63e3800ec9de/mbid-fa17202b-eebc-4f30-bc1f-63e3800ec9de-10298900298_thumb250.jpg",
+  "temasEdicion": "06218c01-82aa-48c7-ad94-4e94c389b12c"
 }

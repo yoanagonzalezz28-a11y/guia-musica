@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3cAo0MxC6MwqpQX76cfPwN",
-    "tituloEnSpotify": "Overseas",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3cAo0MxC6MwqpQX76cfPwN"
   },
   "id": "overseas",
   "titulo": "Overseas",
@@ -78,41 +76,43 @@
   ],
   "temas": [
     {
-      "titulo": "Relaxin' At Camarillo",
-      "duracion": 198
+      "titulo": "Relaxin' at Camarillo",
+      "duracion": 200
     },
     {
       "titulo": "Chelsea Bridge",
-      "duracion": 227
+      "duracion": 225
     },
     {
       "titulo": "Eclypso",
-      "duracion": 378
+      "duracion": 360
     },
     {
-      "titulo": "Beats Up",
-      "duracion": 262
+      "titulo": "Beat's Up",
+      "duracion": 260
     },
     {
       "titulo": "Skal Brothers",
-      "duracion": 153
+      "duracion": 150
     },
     {
       "titulo": "Little Rock",
-      "duracion": 425
+      "duracion": 420
     },
     {
       "titulo": "Verdandi",
-      "duracion": 134
+      "duracion": 130
     },
     {
-      "titulo": "Dalarna",
-      "duracion": 280
+      "titulo": "Delarna",
+      "duracion": 275
     },
     {
-      "titulo": "Willow Weep For Me",
-      "duracion": 382
+      "titulo": "Willow Weep for Me",
+      "duracion": 380
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710001.ca.archive.org/0/items/mbid-81fe89b3-6bba-423e-bf8f-9e4497b5739f/mbid-81fe89b3-6bba-423e-bf8f-9e4497b5739f-29463144028_thumb250.jpg",
+  "temasEdicion": "81fe89b3-6bba-423e-bf8f-9e4497b5739f"
 }

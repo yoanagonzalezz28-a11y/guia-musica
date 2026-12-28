@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7dHPKWU9VSx7rQIUa5C4iO",
-    "tituloEnSpotify": "Whistle Stop (Remastered 2014)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7dHPKWU9VSx7rQIUa5C4iO"
   },
   "id": "whistle-stop",
   "titulo": "Whistle Stop",
@@ -87,33 +85,35 @@
   ],
   "temas": [
     {
-      "titulo": "Philly Twist",
-      "duracion": 338
+      "titulo": "\"Philly\" Twist",
+      "duracion": 340
     },
     {
       "titulo": "Buffalo",
-      "duracion": 459
+      "duracion": 463
     },
     {
       "titulo": "Sunset",
-      "duracion": 379
+      "duracion": 378
     },
     {
       "titulo": "Whistle Stop",
-      "duracion": 355
+      "duracion": 357
     },
     {
-      "titulo": "Sunrise In Mexico",
-      "duracion": 338
+      "titulo": "Sunrise in Mexico",
+      "duracion": 340
     },
     {
       "titulo": "Windmill",
-      "duracion": 376
+      "duracion": 379
     },
     {
       "titulo": "Dorham's Epitaph",
       "duracion": 69
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800103.us.archive.org/19/items/mbid-df363c44-21d5-4e4a-8924-43fbdf7d5075/mbid-df363c44-21d5-4e4a-8924-43fbdf7d5075-2670999927_thumb250.jpg",
+  "temasEdicion": "9b1bd852-fcb7-4ea2-ab29-fa0a7b21840d"
 }

@@ -13,9 +13,7 @@
   "lugar": "Record Plant, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0ddNu3IWO5iEHoBe9qOr5L",
-    "tituloEnSpotify": "Hymn Of The Seventh Galaxy",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0ddNu3IWO5iEHoBe9qOr5L"
   },
   "id": "hymn-of-the-seventh-galaxy",
   "titulo": "Hymn of the Seventh Galaxy",
@@ -82,29 +80,35 @@
   ],
   "temas": [
     {
-      "titulo": "Hymn Of The 7th Galaxy",
-      "duracion": 212
+      "titulo": "Hymn of the Seventh Galaxy",
+      "duracion": 205
     },
     {
-      "titulo": "After The Cosmic Rain",
-      "duracion": 505
+      "titulo": "After the Cosmic Rain",
+      "duracion": 513
     },
     {
       "titulo": "Captain Señor Mouse",
-      "duracion": 541
+      "duracion": 536
     },
     {
-      "titulo": "Theme To The Mothership",
-      "duracion": 529
+      "titulo": "Theme to the Mothership",
+      "duracion": 502
     },
     {
-      "titulo": "Space Circus",
-      "duracion": 342
+      "titulo": "Space Circus, Part I",
+      "duracion": 88
+    },
+    {
+      "titulo": "Space Circus, Part II",
+      "duracion": 248
     },
     {
       "titulo": "The Game Maker",
-      "duracion": 407
+      "duracion": 404
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711008.ca.archive.org/0/items/mbid-531a6660-747b-4311-8ef0-3f4e4a0f9e27/mbid-531a6660-747b-4311-8ef0-3f4e4a0f9e27-14735340542_thumb250.jpg",
+  "temasEdicion": "0e526863-e129-4879-8c64-7d92a042d801"
 }

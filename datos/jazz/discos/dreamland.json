@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/30ZwPC97W0KRA7GKxRogKL",
-    "tituloEnSpotify": "Dreamland",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/30ZwPC97W0KRA7GKxRogKL"
   },
   "id": "dreamland",
   "titulo": "Dreamland",
@@ -56,7 +54,7 @@
       "musico": null,
       "nombre": "Chuck Findley",
       "instrumento": "trompeta",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
@@ -80,7 +78,7 @@
       "musico": null,
       "nombre": "Bobby McFerrin",
       "instrumento": "percusión, voz",
-      "nota": "temas 3"
+      "nota": "tema 3"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -121,11 +119,11 @@
       "duracion": 393
     },
     {
-      "titulo": "A Walk in the Park",
+      "titulo": "A Walk In The Park",
       "duracion": 323
     },
     {
-      "titulo": "Turn in Time",
+      "titulo": "Turn In Time",
       "duracion": 307
     },
     {
@@ -133,7 +131,7 @@
       "duracion": 286
     },
     {
-      "titulo": "New Lullaby - For Gabriela",
+      "titulo": "New Lullaby (for Gabriela)",
       "duracion": 272
     },
     {
@@ -145,5 +143,7 @@
       "duracion": 271
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711206.ca.archive.org/0/items/mbid-aadb29d8-6b85-444a-a885-5063a3fe90ea/mbid-aadb29d8-6b85-444a-a885-5063a3fe90ea-5575029207_thumb250.jpg",
+  "temasEdicion": "2557fbb4-2655-4690-8772-a4d6f14689c1"
 }

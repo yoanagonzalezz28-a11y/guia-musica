@@ -18,9 +18,7 @@
   "lugar": "The Sound Factory, Hollywood",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1zCeavwN7ZhPIGR5phKxJv",
-    "tituloEnSpotify": "Blacks And Blues",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1zCeavwN7ZhPIGR5phKxJv"
   },
   "id": "blacks-and-blues",
   "titulo": "Blacks and Blues",
@@ -133,28 +131,30 @@
   "temas": [
     {
       "titulo": "Chicago, Damn",
-      "duracion": 393
+      "duracion": 404
     },
     {
       "titulo": "Harlem River Drive",
-      "duracion": 471
+      "duracion": 444
     },
     {
-      "titulo": "Just A Love Child",
-      "duracion": 395
+      "titulo": "Just a Love Child",
+      "duracion": 501
     },
     {
-      "titulo": "Blacks And Blues",
-      "duracion": 279
+      "titulo": "Blacks and Blues",
+      "duracion": 270
     },
     {
       "titulo": "Jasper Country Man",
       "duracion": 316
     },
     {
-      "titulo": "Baby's Gone",
-      "duracion": 529
+      "titulo": "Baby’s Gone",
+      "duracion": 527
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720709.ca.archive.org/0/items/mbid-e649a86b-a0b7-3811-a415-fc7b50c4d383/mbid-e649a86b-a0b7-3811-a415-fc7b50c4d383-2637262508_thumb250.jpg",
+  "temasEdicion": "e649a86b-a0b7-3811-a415-fc7b50c4d383"
 }

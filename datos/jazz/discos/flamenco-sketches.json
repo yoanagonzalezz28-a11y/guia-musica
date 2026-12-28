@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1VUdsgwh9tgYdTKX7LHYcS",
-    "tituloEnSpotify": "Flamenco Sketches",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1VUdsgwh9tgYdTKX7LHYcS"
   },
   "id": "flamenco-sketches",
   "titulo": "Flamenco Sketches",
@@ -89,7 +87,7 @@
       "duracion": 573
     },
     {
-      "titulo": "Blue In Green",
+      "titulo": "Blue in Green",
       "duracion": 489
     },
     {
@@ -105,9 +103,11 @@
       "duracion": 546
     },
     {
-      "titulo": "Serpent's Tooth",
+      "titulo": "Serpent’s Tooth",
       "duracion": 219
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711205.ca.archive.org/0/items/mbid-b47704f5-46e5-4caf-b8b7-1cc3ed40b2dd/mbid-b47704f5-46e5-4caf-b8b7-1cc3ed40b2dd-17324895074_thumb250.jpg",
+  "temasEdicion": "fe6ff429-692a-4b0c-b506-43a92b62aeb2"
 }

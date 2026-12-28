@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6kUoUAgKcAmspwLowHzHu9",
-    "tituloEnSpotify": "En Finlandia (Remasterizado)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6kUoUAgKcAmspwLowHzHu9"
   },
   "id": "en-finlandia",
   "titulo": "En Finlandia",
@@ -62,25 +60,26 @@
   "respaldo": [],
   "temas": [
     {
-      "titulo": "Hasta siempre - Remasterizado",
+      "titulo": "Hasta siempre (Remasterizado)",
       "duracion": 581
     },
     {
-      "titulo": "I want... - Remasterizado",
+      "titulo": "I want… (Remasterizado)",
       "duracion": 499
     },
     {
-      "titulo": "Mi pequeña Anna - Remasterizado",
+      "titulo": "Mi pequeña Anna (Remasterizado)",
       "duracion": 461
     },
     {
-      "titulo": "Stella by starlight - Remasterizado",
+      "titulo": "Stella by starlight (Remasterizado)",
       "duracion": 269
     },
     {
-      "titulo": "La canción de los niños - Remasterizado",
+      "titulo": "La canción de los niños (Remasterizado)",
       "duracion": 375
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "05ebba3f-d997-4d70-9eb6-544a07a8f17b"
 }

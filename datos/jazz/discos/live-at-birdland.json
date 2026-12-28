@@ -13,9 +13,7 @@
   "lugar": "Birdland, Nueva York, y Van Gelder, Englewood Cliffs",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3bFxBCBwFQ8WGRghgoUxaU",
-    "tituloEnSpotify": "Live At Birdland",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3bFxBCBwFQ8WGRghgoUxaU"
   },
   "id": "live-at-birdland",
   "titulo": "Live at Birdland",
@@ -82,25 +80,27 @@
   ],
   "temas": [
     {
-      "titulo": "Afro-Blue",
-      "duracion": 649
+      "titulo": "Afro Blue",
+      "duracion": 650
     },
     {
-      "titulo": "I Want To Talk About You",
-      "duracion": 491
+      "titulo": "I Want to Talk About You",
+      "duracion": 492
     },
     {
       "titulo": "The Promise",
-      "duracion": 488
+      "duracion": 492
     },
     {
       "titulo": "Alabama",
-      "duracion": 309
+      "duracion": 312
     },
     {
       "titulo": "Your Lady",
       "duracion": 398
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710705.ca.archive.org/0/items/mbid-ffe69867-6cce-3bd4-b01f-256b2f7a0ccd/mbid-ffe69867-6cce-3bd4-b01f-256b2f7a0ccd-18788395154_thumb250.jpg",
+  "temasEdicion": "03bcc776-4cea-48ce-8faf-379ef1cfd80c"
 }

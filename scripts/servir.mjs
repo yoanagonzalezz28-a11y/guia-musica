@@ -8,7 +8,7 @@ const arg = n => { const i = process.argv.indexOf(n); return i > -1 ? process.ar
 const base = arg('--base') || '/';
 const puerto = Number(arg('--puerto')) || 4321;
 const DIST = path.join(RAIZ, 'dist');
-const TIPOS = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json' };
+const TIPOS = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml' };
 
 http.createServer((req, res) => {
   const ruta = decodeURIComponent(new URL(req.url, 'http://x').pathname);

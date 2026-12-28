@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "cuba"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/66ddMl9jBOyoSeM9WLQgjh",
-    "tituloEnSpotify": "Transparency",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/66ddMl9jBOyoSeM9WLQgjh"
   },
   "id": "transparency",
   "titulo": "Transparency",
@@ -68,7 +61,7 @@
     {
       "musico": null,
       "nombre": "Johannes Weidenmüller",
-      "instrumento": "bajo eléctrico, contrabajo guitarra"
+      "instrumento": "bajo eléctrico, bajo acústico"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -93,11 +86,11 @@
   ],
   "temas": [
     {
-      "titulo": "Amanecer Contigo",
+      "titulo": "Amanecer contigo",
       "duracion": 381
     },
     {
-      "titulo": "No Es Facil",
+      "titulo": "No es fácil",
       "duracion": 504
     },
     {
@@ -105,11 +98,11 @@
       "duracion": 462
     },
     {
-      "titulo": "Con Alma",
+      "titulo": "Con alma",
       "duracion": 541
     },
     {
-      "titulo": "Cry with Me",
+      "titulo": "Cry With Me",
       "duracion": 414
     },
     {
@@ -129,5 +122,6 @@
       "duracion": 201
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "c1c380f3-bb86-43b2-b150-e2d1cde062fa"
 }

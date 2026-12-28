@@ -55,8 +55,10 @@ Lo que se escribe a mano va en un solo sentido. El resto se calcula al construir
 | `noEsRepetidoDe` | Ids de discos parecidos que no son el mismo | La construcción avisa si dos discos comparten link de Spotify, o título y líder; esto declara los casos correctos, como dos LP que Spotify junta en un álbum |
 | `corrientes`, `corrienteNota`, `regiones` | Clasificación y por qué | Algunas ubicaciones son provisorias y conviene decirlo |
 | `comentario` | Reseña propia de dos o tres frases: cómo suena, qué tiene de particular y por qué está en el banco | |
-| `spotify` | `verificado` con link, `busqueda` con consulta, o `fuera` con `motivo` y `alternativas` | Nunca se inventa un link. `dentroDe: true` marca un tema que se escucha dentro de una recopilación oficial (la ficha lo aclara). `fuera` con `via: "youtube-music"` es un disco que no está en Spotify y va a su álbum en el canal oficial "Topic" de YouTube Music; el botón dice "YouTube" |
-| `ids` | MusicBrainz, Discogs, Wikidata, Wikipedia | Permite volver a verificar la ficha |
+| `spotify` | `verificado` con link, `busqueda` con consulta, o `fuera` con `motivo` y `alternativas` | Nunca se inventa un link y no se guarda nada más de Spotify (la construcción lo frena). `dentroDe: true` marca un tema que se escucha dentro de una recopilación. `fuera` con `via: "youtube-music"` es un disco que va a su álbum en el canal oficial "Topic" de YouTube Music; el botón dice "YouTube" |
+| `portada` | Dirección final de la imagen de 250 px en Internet Archive | Sale del Cover Art Archive con `ids.musicbrainz`. Guardar la final evita dos redirecciones; la de 500 px se arma cambiando el número. Sin este campo se ve la tapa tipográfica |
+| `temas`, `temasFuente`, `temasEdicion` | Lista de temas, `"MusicBrainz"` y el id de la edición de donde salió | La ficha enlaza esa edición, porque otras pueden tener más temas |
+| `ids` | MusicBrainz (el *release-group*, que junta todas las ediciones), Discogs, Wikidata, Wikipedia | Permite volver a verificar la ficha y encontrar la portada y los temas |
 | `discrepancias` | Dónde no coinciden las fuentes | Se muestra en la ficha |
 | `respaldo` | `fuente`, `acceso` y `aporta` | Alcanza con una fuente (ver más abajo) |
 | `verificacion` | `sin-verificar` si tiene una sola fuente | No se nota en el sitio; sirve para saber qué falta reforzar |
@@ -92,6 +94,22 @@ Datos básicos (`nombre`, `apodo`, `nacimiento`, `muerte`, `instrumentos`, `corr
 ### Comparación
 
 `a`, `b`, `tintaCruce`, `intro`, `ejes` (`eje`, `a`, `b`) y `escuchaParalela` (dos temas y una consigna).
+
+### Mapa de conexiones
+
+Un archivo por mapa en `datos/<género>/mapas/`. Sirve para un músico, un sello o cualquier recorrido.
+
+| Campo | Qué es |
+|---|---|
+| `id` | Igual al nombre del archivo. |
+| `titulo` | El nombre del mapa (se usa en el buscador). |
+| `musico` | Si está, el mapa vive en la ficha de ese músico, en `#mapa`. Si falta, tiene página propia: `jazz/mapas/<id>/`. |
+| `inicio` | `disco`, `etiqueta` y `texto` del disco por el que se empieza. |
+| `lineas` | Lista de líneas, cada una con `nombre` y sus `discos` en orden. |
+
+Cada disco de una línea lleva `disco` (id), `musicos` (nombres completos de quienes lo unen con el anterior), `frase` (propia, hasta 12 palabras) y, si hace falta, `rotulo` (los mismos músicos con el nombre corto: "Kelly y Chambers").
+
+La construcción frena si dos discos seguidos no comparten ningún músico, si alguno de los nombrados no toca en los dos, si la frase pasa de 12 palabras, si un disco no existe o se repite, o si hay más de 20 discos.
 
 ## Fuentes
 
@@ -206,6 +224,8 @@ El sitio no se construye si:
 - una referencia apunta a una ficha que no existe;
 - un texto cita una fuente inexistente;
 - una grabación o una época termina antes de empezar, o un disco se edita antes de grabarse;
+- una portada no es una dirección de Internet Archive, o una lista de temas no es de MusicBrainz;
+- la ficha guarda de Spotify algo más que el link;
 - un link de Spotify de un disco no tiene el formato de un álbum, o un link de YouTube no es de un canal registrado;
 - el `id` no coincide con el nombre del archivo;
 - un id publicado desapareció sin figurar en `renombres.json`.

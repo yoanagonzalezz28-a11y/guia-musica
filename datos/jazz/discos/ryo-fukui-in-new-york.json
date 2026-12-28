@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4kW1D6GgDZjTXGSnpO31o0",
-    "tituloEnSpotify": "Ryo Fukui in New York",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4kW1D6GgDZjTXGSnpO31o0"
   },
   "id": "ryo-fukui-in-new-york",
   "titulo": "Ryo Fukui in New York",
@@ -59,7 +57,7 @@
     "Grabado en Nueva York con músicos de allá. Fukui toca el piano en trío con músicos neoyorquinos, en estándares. Es el disco clave de Ryo Fukui en la etapa \"Jazz del mundo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5f80a815-77a6-4aaa-8400-eaa868f0b0ff",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -70,5 +68,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721206.ca.archive.org/0/items/mbid-d524f277-8585-4958-9bf3-0d1f15167a59/mbid-d524f277-8585-4958-9bf3-0d1f15167a59-23741678600_thumb250.jpg"
 }

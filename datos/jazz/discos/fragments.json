@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2QfvRltklv7ydh5KV78JLT",
-    "tituloEnSpotify": "Fragments",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2QfvRltklv7ydh5KV78JLT"
   },
   "id": "fragments",
   "titulo": "Fragments",
@@ -79,40 +77,42 @@
   "temas": [
     {
       "titulo": "Memories",
-      "duracion": 443
+      "duracion": 446
     },
     {
       "titulo": "Monica Jane",
-      "duracion": 423
-    },
-    {
-      "titulo": "Line Down",
       "duracion": 429
     },
     {
+      "titulo": "Line Down",
+      "duracion": 438
+    },
+    {
       "titulo": "Seven",
-      "duracion": 336
+      "duracion": 344
     },
     {
       "titulo": "Closer",
-      "duracion": 301
+      "duracion": 309
     },
     {
-      "titulo": "Once Around The Park",
-      "duracion": 394
+      "titulo": "Once Around the Park",
+      "duracion": 400
     },
     {
       "titulo": "Hand Dance",
-      "duracion": 167
+      "duracion": 175
     },
     {
-      "titulo": "For The Love Of Sarah",
-      "duracion": 336
+      "titulo": "For the Love of Sarah",
+      "duracion": 346
     },
     {
       "titulo": "Nothing Ever Was, Anyway",
       "duracion": 362
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711202.ca.archive.org/0/items/mbid-b9a7574b-9f50-44f4-99ac-4c533ebd69b9/mbid-b9a7574b-9f50-44f4-99ac-4c533ebd69b9-3573186431_thumb250.jpg",
+  "temasEdicion": "b9a7574b-9f50-44f4-99ac-4c533ebd69b9"
 }

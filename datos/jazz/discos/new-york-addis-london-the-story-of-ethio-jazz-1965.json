@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3MHdUsf9wX9WffvOP59RBz",
-    "tituloEnSpotify": "New York - Addis - London: The Story of Ethio Jazz 1965-1975",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3MHdUsf9wX9WffvOP59RBz"
   },
   "id": "new-york-addis-london-the-story-of-ethio-jazz-1965",
   "titulo": "New York – Addis – London: The Story of Ethio Jazz 1965–1975",
@@ -49,7 +47,7 @@
     "Vibráfono y teclados, del latin jazz al etiojazz. Recopila grabaciones de Nueva York y Adís Abeba entre 1965 y 1975, de antes de que *Éthiopiques* lo diera a conocer. Es uno de los discos que el banco elige para conocer a Mulatu Astatke."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "8bd54c84-6479-4685-9ad7-3aee670866cd",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -58,5 +56,6 @@
   "recopilacion": {
     "desde": 1965,
     "hasta": 1975
-  }
+  },
+  "portada": "https://ia803200.us.archive.org/13/items/mbid-6007fd40-7ee7-4c73-aaf0-18df77eeefa7/mbid-6007fd40-7ee7-4c73-aaf0-18df77eeefa7-4058420196_thumb250.jpg"
 }

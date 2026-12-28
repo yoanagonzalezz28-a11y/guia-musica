@@ -14,9 +14,7 @@
   "lugar": "Nippon Columbia, Tokio",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7DIXqjTX8IlgSKRR7DrhB9",
-    "tituloEnSpotify": "キャット",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7DIXqjTX8IlgSKRR7DrhB9"
   },
   "id": "cat-hiroshi-suzuki",
   "titulo": "Cat",
@@ -80,28 +78,5 @@
       "acceso": "completa",
       "aporta": "Personal del disco."
     }
-  ],
-  "temas": [
-    {
-      "titulo": "Shrimp Dance",
-      "duracion": 422
-    },
-    {
-      "titulo": "Kuro to Shiro",
-      "duracion": 703
-    },
-    {
-      "titulo": "Walk Tall",
-      "duracion": 614
-    },
-    {
-      "titulo": "Cat",
-      "duracion": 327
-    },
-    {
-      "titulo": "Romance",
-      "duracion": 353
-    }
-  ],
-  "temasFuente": "Spotify"
+  ]
 }

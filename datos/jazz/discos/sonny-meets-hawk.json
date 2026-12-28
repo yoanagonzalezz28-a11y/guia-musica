@@ -13,9 +13,7 @@
   "lugar": "RCA Victor Studio B, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/76BlSKL6qv5jWmI7azfJqF",
-    "tituloEnSpotify": "Sonny Meets Hawk!",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/76BlSKL6qv5jWmI7azfJqF"
   },
   "id": "sonny-meets-hawk",
   "titulo": "Sonny Meets Hawk!",
@@ -96,7 +94,7 @@
   "temas": [
     {
       "titulo": "Yesterdays",
-      "duracion": 311
+      "duracion": 314
     },
     {
       "titulo": "All the Things You Are",
@@ -115,9 +113,11 @@
       "duracion": 535
     },
     {
-      "titulo": "At McKie's",
-      "duracion": 424
+      "titulo": "At McKie’s",
+      "duracion": 421
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711001.ca.archive.org/0/items/mbid-fd19b00d-8235-4e53-a915-d139de9146ef/mbid-fd19b00d-8235-4e53-a915-d139de9146ef-4092037288_thumb250.jpg",
+  "temasEdicion": "fd19b00d-8235-4e53-a915-d139de9146ef"
 }

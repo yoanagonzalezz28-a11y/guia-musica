@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6uxqHM6i0as9PVB5S0TcUP",
-    "tituloEnSpotify": "Inventions And Dimensions (Expanded Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6uxqHM6i0as9PVB5S0TcUP"
   },
   "id": "inventions-and-dimensions",
   "titulo": "Inventions & Dimensions",
@@ -84,24 +82,26 @@
   "temas": [
     {
       "titulo": "Succotash",
-      "duracion": 461
+      "duracion": 463
     },
     {
       "titulo": "Triangle",
-      "duracion": 662
+      "duracion": 665
     },
     {
       "titulo": "Jack Rabbit",
-      "duracion": 358
+      "duracion": 361
     },
     {
       "titulo": "Mimosa",
-      "duracion": 519
+      "duracion": 521
     },
     {
       "titulo": "A Jump Ahead",
-      "duracion": 394
+      "duracion": 396
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720704.ca.archive.org/0/items/mbid-f697d604-c29d-409d-835c-47553ef3c08f/mbid-f697d604-c29d-409d-835c-47553ef3c08f-13511912301_thumb250.jpg",
+  "temasEdicion": "f8663cb8-4aa7-4cfa-9548-b27c64266a6c"
 }

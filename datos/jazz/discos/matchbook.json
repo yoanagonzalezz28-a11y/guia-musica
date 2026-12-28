@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7oUoulYqzkM0qmB2usjPwj",
-    "tituloEnSpotify": "Matchbook",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7oUoulYqzkM0qmB2usjPwj"
   },
   "id": "matchbook",
   "titulo": "Matchbook",
@@ -69,7 +67,7 @@
   "temas": [
     {
       "titulo": "Drifting Petals",
-      "duracion": 317
+      "duracion": 320
     },
     {
       "titulo": "Some Other Time",
@@ -81,19 +79,19 @@
     },
     {
       "titulo": "Icarus",
-      "duracion": 353
+      "duracion": 354
     },
     {
-      "titulo": "Song For A Friend",
-      "duracion": 311
+      "titulo": "Song for a Friend",
+      "duracion": 310
     },
     {
       "titulo": "Matchbook",
       "duracion": 274
     },
     {
-      "titulo": "1 x 6",
-      "duracion": 58
+      "titulo": "1x6",
+      "duracion": 57
     },
     {
       "titulo": "Aurora",
@@ -101,8 +99,10 @@
     },
     {
       "titulo": "Goodbye Pork Pie Hat",
-      "duracion": 266
+      "duracion": 261
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710306.ca.archive.org/0/items/mbid-8e0a8e6e-2a88-40c1-b3c2-08e12e2f0b53/mbid-8e0a8e6e-2a88-40c1-b3c2-08e12e2f0b53-44777017720_thumb250.jpg",
+  "temasEdicion": "36ecb598-0c22-489f-9d78-54ea425af2c3"
 }

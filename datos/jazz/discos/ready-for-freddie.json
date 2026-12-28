@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1WW55eOxlZCvPWJDYmhZXD",
-    "tituloEnSpotify": "Ready For Freddie (Rudy Van Gelder Remaster Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1WW55eOxlZCvPWJDYmhZXD"
   },
   "id": "ready-for-freddie",
   "titulo": "Ready for Freddie",
@@ -92,33 +90,27 @@
   ],
   "temas": [
     {
-      "titulo": "Arietis - Remastered 2003/Rudy Van Gelder Edition",
+      "titulo": "Arietis",
       "duracion": 402
     },
     {
-      "titulo": "Weaver Of Dreams - Remastered 2003/Rudy Van Gelder Edition",
+      "titulo": "Weaver of Dreams",
       "duracion": 396
     },
     {
-      "titulo": "Marie Antoinette - Remastered 2003/Rudy Van Gelder Edition",
+      "titulo": "Marie Antoinette",
       "duracion": 399
     },
     {
-      "titulo": "Birdlike - Remastered 2004/Rudy Van Gelder Edition",
+      "titulo": "Birdlike",
       "duracion": 615
     },
     {
-      "titulo": "Crisis - Remastered",
+      "titulo": "Crisis",
       "duracion": 694
-    },
-    {
-      "titulo": "Arietis - Alternate Take/Remastered",
-      "duracion": 351
-    },
-    {
-      "titulo": "Marie Antoinette - Alternate Take / Remastered 2004/Rudy Van Gelder Edition",
-      "duracion": 374
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710705.ca.archive.org/0/items/mbid-f6e8e4d7-5043-4feb-b784-39c73e580abd/mbid-f6e8e4d7-5043-4feb-b784-39c73e580abd-4521865808_thumb250.jpg",
+  "temasEdicion": "f6e8e4d7-5043-4feb-b784-39c73e580abd"
 }

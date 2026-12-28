@@ -13,9 +13,7 @@
   "lugar": "Columbia 52nd Street, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2lmGOFtczCsoZCzmWORyWt",
-    "tituloEnSpotify": "Miles in the Sky",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2lmGOFtczCsoZCzmWORyWt"
   },
   "id": "miles-in-the-sky",
   "titulo": "Miles in the Sky",
@@ -94,20 +92,22 @@
   "temas": [
     {
       "titulo": "Stuff",
-      "duracion": 1022
+      "duracion": 1023
     },
     {
       "titulo": "Paraphernalia",
-      "duracion": 761
+      "duracion": 762
     },
     {
       "titulo": "Black Comedy",
-      "duracion": 451
+      "duracion": 450
     },
     {
       "titulo": "Country Son",
-      "duracion": 831
+      "duracion": 830
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600807.us.archive.org/16/items/mbid-3e79b5fa-8223-4177-b5b0-9917b4283836/mbid-3e79b5fa-8223-4177-b5b0-9917b4283836-32940293034_thumb250.jpg",
+  "temasEdicion": "0883ead0-94b8-44cd-a85d-b3c0897d16d6"
 }

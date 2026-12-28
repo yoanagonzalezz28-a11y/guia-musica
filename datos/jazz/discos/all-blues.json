@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5nEZ3hlaqqiQ9MQ4lFl16c",
-    "tituloEnSpotify": "All Blues (CTI Records 40th Anniversary Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5nEZ3hlaqqiQ9MQ4lFl16c"
   },
   "id": "all-blues",
   "titulo": "All Blues",
@@ -59,7 +57,7 @@
       "musico": null,
       "nombre": "Richard Tee",
       "instrumento": "piano eléctrico",
-      "nota": "temas 3"
+      "nota": "tema 3"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -85,15 +83,15 @@
   "temas": [
     {
       "titulo": "A Feeling",
-      "duracion": 201
+      "duracion": 200
     },
     {
       "titulo": "Light Blue",
-      "duracion": 404
+      "duracion": 405
     },
     {
       "titulo": "117 Special",
-      "duracion": 423
+      "duracion": 425
     },
     {
       "titulo": "Rufus",
@@ -101,12 +99,14 @@
     },
     {
       "titulo": "All Blues",
-      "duracion": 572
+      "duracion": 575
     },
     {
       "titulo": "Will You Still Be Mine",
-      "duracion": 237
+      "duracion": 238
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711100.ca.archive.org/0/items/mbid-ab4f9e6b-9e0a-4a5a-be2d-1fa03741dc36/mbid-ab4f9e6b-9e0a-4a5a-be2d-1fa03741dc36-8159298804_thumb250.jpg",
+  "temasEdicion": "ab4f9e6b-9e0a-4a5a-be2d-1fa03741dc36"
 }

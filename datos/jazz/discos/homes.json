@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4nL9nYWG8k53BwCMM8hCsr",
-    "tituloEnSpotify": "Homes",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4nL9nYWG8k53BwCMM8hCsr"
   },
   "id": "homes",
   "titulo": "Homes",
@@ -111,7 +109,7 @@
       "duracion": 340
     },
     {
-      "titulo": "Samba Em Prelùdio",
+      "titulo": "Samba em Prelúdio",
       "duracion": 432
     },
     {
@@ -127,5 +125,7 @@
       "duracion": 105
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721800.ca.archive.org/0/items/mbid-6f7c32f7-85cd-48bf-8cdd-4ab61db527e5/mbid-6f7c32f7-85cd-48bf-8cdd-4ab61db527e5-33170536527_thumb250.jpg",
+  "temasEdicion": "f112adb6-3e24-417a-b7c3-1fe66bc3f143"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4kHHWOwd6G2RHJiGDzkfIK",
-    "tituloEnSpotify": "Canvas",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4kHHWOwd6G2RHJiGDzkfIK"
   },
   "id": "canvas",
   "titulo": "Canvas",
@@ -85,7 +83,7 @@
   ],
   "temas": [
     {
-      "titulo": "Rise And Shine",
+      "titulo": "Rise and Shine",
       "duracion": 460
     },
     {
@@ -93,7 +91,7 @@
       "duracion": 600
     },
     {
-      "titulo": "Portrait Of An Angel",
+      "titulo": "Portrait of an Angel",
       "duracion": 327
     },
     {
@@ -101,7 +99,7 @@
       "duracion": 495
     },
     {
-      "titulo": "Centelude",
+      "titulo": "Centerlude",
       "duracion": 68
     },
     {
@@ -125,5 +123,7 @@
       "duracion": 359
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721903.ca.archive.org/0/items/mbid-43309354-6869-4340-a726-1870f8d869ac/mbid-43309354-6869-4340-a726-1870f8d869ac-36146323636_thumb250.jpg",
+  "temasEdicion": "a55229ce-b94c-47ea-8566-0db7d57e5bb6"
 }

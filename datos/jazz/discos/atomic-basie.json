@@ -18,8 +18,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/03M3VID0s2wANlxJIJBWKb",
-    "tituloEnSpotify": "The Atomic Mr Basie"
+    "url": "https://open.spotify.com/album/03M3VID0s2wANlxJIJBWKb"
   },
   "id": "atomic-basie",
   "titulo": "The Atomic Mr. Basie",
@@ -112,49 +111,43 @@
   ],
   "temas": [
     {
-      "titulo": "The Kid from Red Bank",
-      "duracion": 162
+      "titulo": "Kid From Red Bank",
+      "duracion": 158
     },
     {
       "titulo": "Duet",
-      "duracion": 253
+      "duracion": 249
     },
     {
       "titulo": "After Supper",
-      "duracion": 205
+      "duracion": 243
     },
     {
       "titulo": "Flight of the Foo Birds",
-      "duracion": 205
-    },
-    {
-      "titulo": "Double-O",
-      "duracion": 168
+      "duracion": 200
     },
     {
       "titulo": "Teddy the Toad",
-      "duracion": 201
+      "duracion": 197
     },
     {
-      "titulo": "Whirly-Bird",
-      "duracion": 232
-    },
-    {
-      "titulo": "Midnite Blue",
+      "titulo": "Whirlybird",
       "duracion": 269
     },
     {
       "titulo": "Splanky",
-      "duracion": 217
+      "duracion": 214
     },
     {
       "titulo": "Fantail",
-      "duracion": 177
+      "duracion": 214
     },
     {
-      "titulo": "Lil' Darlin'",
-      "duracion": 288
+      "titulo": "Lil’ Darlin’",
+      "duracion": 328
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710004.ca.archive.org/0/items/mbid-72a63b67-f00d-44e4-b19e-b723aa59233b/mbid-72a63b67-f00d-44e4-b19e-b723aa59233b-42507979529_thumb250.jpg",
+  "temasEdicion": "fbde24d2-219c-4bca-8d3a-999b5591f3d9"
 }

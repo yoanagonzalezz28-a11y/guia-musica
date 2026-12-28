@@ -14,8 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/67ozWVPE4AkGAVZEa3Fibt",
-    "via": "musicbrainz"
+    "url": "https://open.spotify.com/album/67ozWVPE4AkGAVZEa3Fibt"
   },
   "id": "songs-from-home",
   "titulo": "Songs from Home",
@@ -48,7 +47,7 @@
     "Grabado en casa durante la pandemia. Hersch toca el piano solo en su casa, en canciones de Joni Mitchell, los Beatles y estándares. Es uno de los discos que el banco elige para conocer a Fred Hersch."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "841dc1b0-286a-4cc9-8a43-5760fc584db1",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -60,5 +59,6 @@
       "aporta": "Es un disco solista."
     }
   ],
-  "solista": true
+  "solista": true,
+  "portada": "https://dn721609.ca.archive.org/0/items/mbid-1e890175-3d67-4fc1-a8af-3120619d671d/mbid-1e890175-3d67-4fc1-a8af-3120619d671d-32212611984_thumb250.jpg"
 }

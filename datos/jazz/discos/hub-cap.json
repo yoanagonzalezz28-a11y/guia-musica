@@ -18,9 +18,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0VVkpIr057thY4lfRG827X",
-    "tituloEnSpotify": "Hub Cap",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0VVkpIr057thY4lfRG827X"
   },
   "id": "hub-cap",
   "titulo": "Hub Cap",
@@ -119,11 +117,9 @@
     {
       "titulo": "Earmon Jr.",
       "duracion": 377
-    },
-    {
-      "titulo": "Plexus - Alternate Take",
-      "duracion": 550
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710702.ca.archive.org/0/items/mbid-8b52cb06-1825-4f32-8fdb-650121ad818b/mbid-8b52cb06-1825-4f32-8fdb-650121ad818b-8051316762_thumb250.jpg",
+  "temasEdicion": "8b52cb06-1825-4f32-8fdb-650121ad818b"
 }

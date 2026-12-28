@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2y5N5FEb9giR3d1BP9wX9n",
-    "tituloEnSpotify": "Culcha Vulcha",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2y5N5FEb9giR3d1BP9wX9n"
   },
   "id": "culcha-vulcha",
   "titulo": "Culcha Vulcha",
@@ -77,12 +75,12 @@
     {
       "musico": null,
       "nombre": "Michael League",
-      "instrumento": "bajo sintetizado, bajo eléctrico, Moog, guitarra clásica, guitarra eléctrica, Mellotron, bajo, ukulele, baritone guitarra, palmas, sintetizador"
+      "instrumento": "bajo sintetizado, bajo eléctrico, Moog, guitarra clásica, guitarra eléctrica, Mellotron, bajo, ukulele, guitarra barítono, palmas, sintetizador"
     },
     {
       "musico": null,
       "nombre": "Mark Lettieri",
-      "instrumento": "baritone guitarra, guitarra, guitarra eléctrica",
+      "instrumento": "guitarra barítono, guitarra, guitarra eléctrica",
       "nota": "temas 1, 3, 4, 5, 6, 7, 8, 9"
     },
     {
@@ -94,7 +92,7 @@
     {
       "musico": null,
       "nombre": "小川慶太",
-      "instrumento": "kanjira, repinique, timbales, caixa, congas, talking batería, palmas, mbira",
+      "instrumento": "kanjira, repinique, timbales, caixa, congas, tambor parlante, palmas, mbira",
       "nota": "temas 1, 2, 6, 7, 8, 9"
     },
     {
@@ -118,7 +116,7 @@
     {
       "musico": null,
       "nombre": "Justin Stanton",
-      "instrumento": "piano, piano eléctrico Rhodes, analog sintetizador, sintetizador, Moog"
+      "instrumento": "piano, piano eléctrico Rhodes, sintetizador analógico, sintetizador, Moog"
     },
     {
       "musico": null,
@@ -129,7 +127,7 @@
     {
       "musico": null,
       "nombre": "Nate Werth",
-      "instrumento": "batería, tom-tom, caixa, chimes, cencerro, pandereta, congas, percusión, caxixi, angklung, platillos, palmas, shakers"
+      "instrumento": "batería, tom-tom, caixa, campanillas, cencerro, pandereta, congas, percusión, caxixi, angklung, platillos, palmas, shakers"
     },
     {
       "musico": null,
@@ -147,7 +145,7 @@
       "musico": null,
       "nombre": "Chris McQueen",
       "instrumento": "guitarra",
-      "nota": "temas 6"
+      "nota": "tema 6"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -192,7 +190,7 @@
       "duracion": 241
     },
     {
-      "titulo": "GØ",
+      "titulo": "Gø",
       "duracion": 533
     },
     {
@@ -206,11 +204,9 @@
     {
       "titulo": "Big Ugly",
       "duracion": 550
-    },
-    {
-      "titulo": "Jefe",
-      "duracion": 531
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801401.us.archive.org/1/items/mbid-2ef8f3b8-0327-4221-9dc9-284d571f6c9f/mbid-2ef8f3b8-0327-4221-9dc9-284d571f6c9f-41237405282_thumb250.jpg",
+  "temasEdicion": "3bb4ccc3-9211-4379-8b1e-fb2bbadc8a7f"
 }

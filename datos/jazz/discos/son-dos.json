@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4HOdms8urlVRxKfdd9flql",
-    "tituloEnSpotify": "Son Dos",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4HOdms8urlVRxKfdd9flql"
   },
   "id": "son-dos",
   "titulo": "Son dos",
@@ -76,19 +69,19 @@
       "musico": null,
       "nombre": "Ana Corrado",
       "instrumento": "viola",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Hernán Cupeta",
       "instrumento": "violín",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Adrian Felizia",
       "instrumento": "violín",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
@@ -100,7 +93,7 @@
       "musico": null,
       "nombre": "Mariano Malamud",
       "instrumento": "viola",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
@@ -112,19 +105,19 @@
       "musico": null,
       "nombre": "Gloria Pankaeva",
       "instrumento": "violonchelo",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Mariano Sívori",
       "instrumento": "contrabajo",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Chao Xu",
       "instrumento": "violonchelo",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
@@ -135,20 +128,20 @@
     {
       "musico": null,
       "nombre": "Mariano Otero",
-      "instrumento": "contrabajo guitarra",
-      "nota": "temas 4"
+      "instrumento": "bajo acústico",
+      "nota": "tema 4"
     },
     {
       "musico": null,
       "nombre": "Pedro Rossi",
       "instrumento": "guitarra clásica",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
       "nombre": "Ayelén Zuker",
       "instrumento": "voz",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
@@ -159,8 +152,8 @@
     {
       "musico": null,
       "nombre": "Pablo Paz",
-      "instrumento": "electronic instruments, teclados",
-      "nota": "temas 9"
+      "instrumento": "instrumentos electrónicos, teclados",
+      "nota": "tema 9"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -197,7 +190,7 @@
       "duracion": 287
     },
     {
-      "titulo": "Son Dos",
+      "titulo": "Son dos",
       "duracion": 241
     },
     {
@@ -209,7 +202,7 @@
       "duracion": 510
     },
     {
-      "titulo": "Segundo Acto",
+      "titulo": "Segundo acto",
       "duracion": 191
     },
     {
@@ -221,5 +214,7 @@
       "duracion": 380
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710705.ca.archive.org/0/items/mbid-80d8643c-ea78-4a16-9443-36d04973ecdb/mbid-80d8643c-ea78-4a16-9443-36d04973ecdb-15667401941_thumb250.jpg",
+  "temasEdicion": "80d8643c-ea78-4a16-9443-36d04973ecdb"
 }

@@ -13,9 +13,7 @@
   "lugar": "Columbia 52nd Street, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/66ubx5B6Q0Vgl7vbvGWP9h",
-    "tituloEnSpotify": "Big Fun (2022 Remaster)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/66ubx5B6Q0Vgl7vbvGWP9h"
   },
   "id": "big-fun",
   "titulo": "Big Fun",
@@ -218,36 +216,22 @@
   "temas": [
     {
       "titulo": "Great Expectations",
-      "duracion": 1645
+      "duracion": 1654
     },
     {
       "titulo": "Ife",
-      "duracion": 1295
-    },
-    {
-      "titulo": "Recollections",
-      "duracion": 1138
-    },
-    {
-      "titulo": "Trevere",
-      "duracion": 355
+      "duracion": 1293
     },
     {
       "titulo": "Go Ahead John",
-      "duracion": 1707
+      "duracion": 1706
     },
     {
       "titulo": "Lonely Fire",
       "duracion": 1281
-    },
-    {
-      "titulo": "The Little Blue Frog",
-      "duracion": 551
-    },
-    {
-      "titulo": "Yaphet",
-      "duracion": 580
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710309.ca.archive.org/0/items/mbid-a693e5f2-42c8-4f59-a670-f3aff6586fe5/mbid-a693e5f2-42c8-4f59-a670-f3aff6586fe5-13486638538_thumb250.jpg",
+  "temasEdicion": "c084457b-cbb4-4dd9-a933-4b36b8d011ed"
 }

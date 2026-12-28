@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5QiGr55TcjGpxVZCcsNKNr",
-    "tituloEnSpotify": "Far Cry",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5QiGr55TcjGpxVZCcsNKNr"
   },
   "id": "far-cry-dolphy",
   "titulo": "Far Cry",
@@ -92,8 +90,8 @@
   ],
   "temas": [
     {
-      "titulo": "Mrs. Parker of K. C. (Bird's Mother)",
-      "duracion": 482
+      "titulo": "Mrs. Parker of K.C. (Bird’s Mother)",
+      "duracion": 480
     },
     {
       "titulo": "Ode to Charlie Parker",
@@ -101,24 +99,26 @@
     },
     {
       "titulo": "Far Cry",
-      "duracion": 235
+      "duracion": 230
     },
     {
       "titulo": "Miss Ann",
-      "duracion": 257
+      "duracion": 255
     },
     {
       "titulo": "Left Alone",
-      "duracion": 402
+      "duracion": 400
     },
     {
       "titulo": "Tenderly",
-      "duracion": 260
+      "duracion": 255
     },
     {
-      "titulo": "It's Magic",
-      "duracion": 339
+      "titulo": "It’s Magic",
+      "duracion": 335
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721902.ca.archive.org/0/items/mbid-88d688e6-9a6f-4370-8614-70384cc4a4a1/mbid-88d688e6-9a6f-4370-8614-70384cc4a4a1-30127486884_thumb250.jpg",
+  "temasEdicion": "c081bbb4-fc60-452b-a0a4-c3243b85656d"
 }

@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1OdH3hpXv0x8knorEF0Y8u",
-    "tituloEnSpotify": "Flint",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1OdH3hpXv0x8knorEF0Y8u"
   },
   "id": "flint",
   "titulo": "Flint",
@@ -148,12 +146,12 @@
   ],
   "temas": [
     {
-      "titulo": "Never-Ending City",
-      "duracion": 269
+      "titulo": "Neverending City",
+      "duracion": 268
     },
     {
       "titulo": "Money in the Desert",
-      "duracion": 357
+      "duracion": 356
     },
     {
       "titulo": "Flint",
@@ -161,15 +159,15 @@
     },
     {
       "titulo": "Swag Times",
-      "duracion": 351
+      "duracion": 350
     },
     {
       "titulo": "The Good Things",
-      "duracion": 414
+      "duracion": 413
     },
     {
       "titulo": "Chia",
-      "duracion": 265
+      "duracion": 264
     },
     {
       "titulo": "Smokers Castle",
@@ -181,12 +179,14 @@
     },
     {
       "titulo": "Ready Wednesday",
-      "duracion": 579
+      "duracion": 578
     },
     {
       "titulo": "Audrey",
-      "duracion": 179
+      "duracion": 178
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710301.ca.archive.org/0/items/mbid-7a4a2e6c-2987-445d-b934-319da64f2e49/mbid-7a4a2e6c-2987-445d-b934-319da64f2e49-8687882091_thumb250.jpg",
+  "temasEdicion": "425114f4-7fc9-4f09-9f6e-24427c1ca898"
 }

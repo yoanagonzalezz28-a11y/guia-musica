@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7jpT0LDZ8j5iv7Rg6cT8jC",
-    "tituloEnSpotify": "Ana",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7jpT0LDZ8j5iv7Rg6cT8jC"
   },
   "id": "ana",
   "titulo": "Ana",
@@ -49,7 +47,7 @@
     "Guitarra clásica sola, con piezas que suenan escritas aunque en parte son improvisadas. Towner estudió guitarra clásica en Viena, y esa formación se nota en cada pieza. Está entre los discos esenciales de Ralph Towner."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5a6792a0-93df-31ba-8d3f-793120a4a128",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Ana_(Ralph_Towner_album)"
@@ -64,61 +62,62 @@
   "temas": [
     {
       "titulo": "The Reluctant Bride",
-      "duracion": 269
+      "duracion": 272
     },
     {
-      "titulo": "Tale Of Saverio",
+      "titulo": "Tale of Saverio",
       "duracion": 314
     },
     {
       "titulo": "Joyful Departure",
-      "duracion": 238
+      "duracion": 242
     },
     {
-      "titulo": "Green And Golden",
-      "duracion": 306
+      "titulo": "Green and Golden",
+      "duracion": 310
     },
     {
       "titulo": "I Knew It Was You",
-      "duracion": 243
+      "duracion": 247
     },
     {
       "titulo": "Les Douzilles",
-      "duracion": 409
+      "duracion": 413
     },
     {
       "titulo": "Veldt",
       "duracion": 142
     },
     {
-      "titulo": "Seven Pieces For Twelve Strings: Between The Clouds",
-      "duracion": 67
+      "titulo": "Seven Pieces for Twelve Strings: Between the Clouds",
+      "duracion": 69
     },
     {
-      "titulo": "Seven Pieces For Twelve Strings: Child On The Porch",
-      "duracion": 96
+      "titulo": "Seven Pieces for Twelve Strings: Child on the Porch",
+      "duracion": 100
     },
     {
-      "titulo": "Seven Pieces For Twelve Strings: Carib Crib (1)",
+      "titulo": "Seven Pieces for Twelve Strings: Carib Crib (1)",
       "duracion": 116
     },
     {
-      "titulo": "Seven Pieces For Twelve Strings: Slavic Mood",
+      "titulo": "Seven Pieces for Twelve Strings: Slavic Mood",
       "duracion": 104
     },
     {
-      "titulo": "Seven Pieces For Twelve Strings: Carib Crib (2)",
-      "duracion": 113
+      "titulo": "Seven Pieces for Twelve Strings: Carib Crib (2)",
+      "duracion": 116
     },
     {
-      "titulo": "Seven Pieces For Twelve Strings: Toru",
-      "duracion": 205
+      "titulo": "Seven Pieces for Twelve Strings: Toru",
+      "duracion": 206
     },
     {
-      "titulo": "Seven Pieces For Twelve Strings: Sage Brush Rider",
+      "titulo": "Seven Pieces for Twelve Strings: Sage Brush Rider",
       "duracion": 244
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "temasEdicion": "4806c431-652a-4b17-85c8-33e3b6ab3ab6"
 }

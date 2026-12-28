@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6ga60ZhJrOpJVRDu0ENrst",
-    "tituloEnSpotify": "The Remedy (Live at the Village Vanguard)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6ga60ZhJrOpJVRDu0ENrst"
   },
   "id": "the-remedy",
   "titulo": "The Remedy",
@@ -64,7 +62,7 @@
     "En vivo en el Village Vanguard: largo y expansivo. Rosenwinkel toca la guitarra en vivo con Turner, Aaron Goldberg, Joe Martin y Eric Harland, en temas largos. Está entre los discos esenciales de Kurt Rosenwinkel."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "a02a5f0f-9011-38bb-9be9-d890881e1da4",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Remedy_(Kurt_Rosenwinkel_album)"
@@ -78,37 +76,39 @@
   ],
   "temas": [
     {
-      "titulo": "Chords (Live)",
+      "titulo": "Chords",
       "duracion": 981
     },
     {
-      "titulo": "The Remedy (Live)",
+      "titulo": "The Remedy",
       "duracion": 697
     },
     {
-      "titulo": "Flute (Live)",
-      "duracion": 864
+      "titulo": "Flute",
+      "duracion": 863
     },
     {
-      "titulo": "A Life Unfolds (Live)",
+      "titulo": "A Life Unfolds",
       "duracion": 1072
     },
     {
-      "titulo": "View from Moscow (Live)",
+      "titulo": "View From Moscow",
       "duracion": 771
     },
     {
-      "titulo": "Terra Nova (Live)",
-      "duracion": 703
+      "titulo": "Terra Nova",
+      "duracion": 702
     },
     {
-      "titulo": "Safe Corners (Live)",
+      "titulo": "Safe Corners",
       "duracion": 1032
     },
     {
-      "titulo": "Myron's World (Live)",
+      "titulo": "Myron's World",
       "duracion": 1153
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720704.ca.archive.org/0/items/mbid-099045c8-e83f-4f84-ad6e-75fa9dd25588/mbid-099045c8-e83f-4f84-ad6e-75fa9dd25588-43255948253_thumb250.jpg",
+  "temasEdicion": "099045c8-e83f-4f84-ad6e-75fa9dd25588"
 }

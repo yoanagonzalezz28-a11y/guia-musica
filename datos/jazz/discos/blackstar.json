@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0vxg8oJKDu3i0bXQu7vEpi",
-    "tituloEnSpotify": "Blackstar",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0vxg8oJKDu3i0bXQu7vEpi"
   },
   "id": "blackstar",
   "titulo": "Blackstar",
@@ -36,27 +34,22 @@
     {
       "musico": "guiliana",
       "nombre": "Mark Guiliana",
-      "instrumento": "batería"
+      "instrumento": "batería, percusión"
     },
     {
       "musico": null,
-      "nombre": "David Bowie&nbsp;– vocals",
-      "instrumento": "guitarra acústica, fender guitarra, armónica, string arrangement"
+      "nombre": "David Bowie",
+      "instrumento": "voz, guitarra acústica, guitarra Fender, armónica, arreglos de cuerdas"
     },
     {
       "musico": null,
-      "nombre": "Donny McCaslin&nbsp;– tenor saxophone",
-      "instrumento": "flauta"
+      "nombre": "Donny McCaslin",
+      "instrumento": "saxo tenor, flauta"
     },
     {
       "musico": null,
-      "nombre": "Jason Lindner&nbsp;– piano, Wurlitzer organ",
-      "instrumento": "teclados"
-    },
-    {
-      "musico": null,
-      "nombre": "Mark Guiliana&nbsp;– drums",
-      "instrumento": "percusión"
+      "nombre": "Jason Lindner",
+      "instrumento": "piano, órgano Wurlitzer, teclados"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -67,7 +60,7 @@
     "Jazz eléctrico y rock experimental, con la batería de Guiliana muy al frente. Fue el último disco de David Bowie, que lo grabó con el grupo de Donny McCaslin y murió dos días después de su salida. Es uno de los discos que el banco elige para conocer a Mark Guiliana."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1fd18f5b-9a92-41fd-a590-da6b5cc60d85",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Blackstar_(album)"
@@ -78,5 +71,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Blackstar (album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn721805.ca.archive.org/0/items/mbid-3e981b41-4400-4a51-97c6-4c17fc762982/mbid-3e981b41-4400-4a51-97c6-4c17fc762982-22635538251_thumb250.jpg"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/70lCSSUGTZBvhpBjj8XlEZ",
-    "tituloEnSpotify": "Birds Requiem",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/70lCSSUGTZBvhpBjj8XlEZ"
   },
   "id": "birds-requiem",
   "titulo": "Birds Requiem",
@@ -48,7 +46,7 @@
     {
       "musico": null,
       "nombre": "Aytaç Doğan",
-      "instrumento": "kanun"
+      "instrumento": "kanún"
     },
     {
       "musico": "molvaer",
@@ -80,7 +78,7 @@
     "Oud y voz con Nils Petter Molvær y otros: un réquiem lento y aéreo. Youssef canta en un registro muy agudo y la trompeta con efectos de Molvær le suma un aire nórdico y frío. Es uno de los discos que el banco elige para conocer a Dhafer Youssef."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d3326b04-bf18-4478-a44a-0577dbc61af8",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -102,7 +100,7 @@
       "duracion": 364
     },
     {
-      "titulo": "Blending Souls & Shades (To Shiraz)",
+      "titulo": "Blending Souls & Shades (to Shiraz)",
       "duracion": 570
     },
     {
@@ -114,11 +112,11 @@
       "duracion": 259
     },
     {
-      "titulo": "Khira \"Indicium Divinum\" Elegy for My Mother",
+      "titulo": "Khira \"Indicium Divinum\" (Elegy for My Mother)",
       "duracion": 236
     },
     {
-      "titulo": "39th Gülay (To Istanbul)",
+      "titulo": "39th Gülay (to Istanbul)",
       "duracion": 409
     },
     {
@@ -126,7 +124,7 @@
       "duracion": 180
     },
     {
-      "titulo": "Sevdah (To Jon Hassell)",
+      "titulo": "Sevdah (to Jon Hassell)",
       "duracion": 480
     },
     {
@@ -138,5 +136,7 @@
       "duracion": 286
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711105.ca.archive.org/0/items/mbid-99e3f810-5f0c-4a14-a5bc-6e24cb7a68f7/mbid-99e3f810-5f0c-4a14-a5bc-6e24cb7a68f7-6544774258_thumb250.jpg",
+  "temasEdicion": "99e3f810-5f0c-4a14-a5bc-6e24cb7a68f7"
 }

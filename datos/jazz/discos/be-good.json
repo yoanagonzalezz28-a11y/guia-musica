@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/69ZmeBUgHg0EWmeHCgIxlN",
-    "tituloEnSpotify": "Be Good",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/69ZmeBUgHg0EWmeHCgIxlN"
   },
   "id": "be-good",
   "titulo": "Be Good",
@@ -44,7 +42,7 @@
       "musico": null,
       "nombre": "Chip Crawford",
       "instrumento": "piano",
-      "nota": "temas all tracks, except 12"
+      "nota": "todos los temas salvo el 12"
     },
     {
       "musico": null,
@@ -62,25 +60,25 @@
       "musico": null,
       "nombre": "Yosuke Sato",
       "instrumento": "saxo alto",
-      "nota": "temas 2, 3, 6, 8&ndash;11"
+      "nota": "temas 2, 3, 6, 8–11"
     },
     {
       "musico": null,
       "nombre": "Tivon Pennicott",
       "instrumento": "saxo tenor",
-      "nota": "temas 2&ndash;4, 8, 10, 11"
+      "nota": "temas 2–4, 8, 10, 11"
     },
     {
       "musico": null,
       "nombre": "Keyon Harrold",
       "instrumento": "trompeta",
-      "nota": "temas 2&ndash;4, 8, 10, 11"
+      "nota": "temas 2–4, 8, 10, 11"
     },
     {
       "musico": null,
       "nombre": "Kamau Kenyatta",
-      "instrumento": "corno arreglos",
-      "nota": "temas 2&ndash;4, 8, 11"
+      "instrumento": "arreglos de vientos",
+      "nota": "temas 2–4, 8, 11"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -91,7 +89,7 @@
     "Con \"Be Good (Lion's Song)\": su segundo disco. Porter canta con un quinteto de jazz canciones propias que vienen del soul, con una voz grave y cálida. Es uno de los discos que el banco elige para conocer a Gregory Porter."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5206b0a9-51d6-4d4f-8f51-349abd2a780c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Be_Good_(Gregory_Porter_album)"
@@ -102,5 +100,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Be Good (Gregory Porter album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn711005.ca.archive.org/0/items/mbid-878c3446-8e87-43fa-a94e-e31efd3c0ff1/mbid-878c3446-8e87-43fa-a94e-e31efd3c0ff1-14719383215_thumb250.jpg"
 }

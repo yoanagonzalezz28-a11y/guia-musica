@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/752AJr22BFy9yubj4XJauv",
-    "tituloEnSpotify": "Ella And Basie",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/752AJr22BFy9yubj4XJauv"
   },
   "id": "ella-and-basie",
   "titulo": "Ella and Basie!",
@@ -134,76 +132,54 @@
   "temas": [
     {
       "titulo": "Honeysuckle Rose",
-      "duracion": 161
-    },
-    {
-      "titulo": "'Deed I Do",
       "duracion": 163
     },
     {
+      "titulo": "’Deed I Do",
+      "duracion": 164
+    },
+    {
       "titulo": "Into Each Life Some Rain Must Fall",
-      "duracion": 199
+      "duracion": 202
     },
     {
       "titulo": "Them There Eyes",
-      "duracion": 306
+      "duracion": 308
     },
     {
-      "titulo": "Dream A Little Dream Of Me",
-      "duracion": 246
+      "titulo": "Dream a Little Dream of Me",
+      "duracion": 247
     },
     {
-      "titulo": "Tea For Two",
-      "duracion": 196
+      "titulo": "Tea for Two",
+      "duracion": 198
     },
     {
       "titulo": "Satin Doll",
-      "duracion": 195
+      "duracion": 199
     },
     {
-      "titulo": "I'm Beginning To See The Light",
-      "duracion": 244
+      "titulo": "I’m Beginning to See the Light",
+      "duracion": 247
     },
     {
       "titulo": "Shiny Stockings",
-      "duracion": 213
-    },
-    {
-      "titulo": "My Last Affair",
-      "duracion": 196
-    },
-    {
-      "titulo": "Ain't Misbehavin'",
-      "duracion": 193
-    },
-    {
-      "titulo": "On The Sunny Side Of The Street",
-      "duracion": 185
+      "duracion": 215
     },
     {
       "titulo": "My Last Affair",
       "duracion": 198
     },
     {
-      "titulo": "My Last Affair",
-      "duracion": 202
+      "titulo": "Ain’t Misbehavin’",
+      "duracion": 195
     },
     {
-      "titulo": "Robbin's Nest (Breakdown)",
-      "duracion": 71
-    },
-    {
-      "titulo": "Robbin's Nest (Complete Take 1)",
-      "duracion": 204
-    },
-    {
-      "titulo": "Robbin's Nest (Complete Take 2)",
-      "duracion": 181
-    },
-    {
-      "titulo": "Robbin's Nest (Complete Take 3)",
-      "duracion": 176
+      "titulo": "On the Sunny Side of the Street",
+      "duracion": 224
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711108.ca.archive.org/0/items/mbid-e820ae5e-32e7-4361-9e92-6bed58b03f7b/mbid-e820ae5e-32e7-4361-9e92-6bed58b03f7b-21122427683_thumb250.jpg",
+  "temasEdicion": "e820ae5e-32e7-4361-9e92-6bed58b03f7b"
 }

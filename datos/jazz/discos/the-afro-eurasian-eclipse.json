@@ -13,9 +13,7 @@
   "lugar": "National Recording Studio, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5xPMXlIf0QxtGi47SsL3lu",
-    "tituloEnSpotify": "The Afro-Eurasian Eclipse",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5xPMXlIf0QxtGi47SsL3lu"
   },
   "id": "the-afro-eurasian-eclipse",
   "titulo": "The Afro-Eurasian Eclipse",
@@ -138,36 +136,38 @@
   "temas": [
     {
       "titulo": "Chinoiserie",
-      "duracion": 492
+      "duracion": 497
     },
     {
       "titulo": "Didjeridoo",
-      "duracion": 217
+      "duracion": 221
     },
     {
       "titulo": "Afrique",
-      "duracion": 324
+      "duracion": 328
     },
     {
       "titulo": "Acht O'Clock Rock",
-      "duracion": 184
+      "duracion": 185
     },
     {
       "titulo": "Gong",
-      "duracion": 283
+      "duracion": 290
     },
     {
       "titulo": "Tang",
-      "duracion": 287
+      "duracion": 289
     },
     {
       "titulo": "True",
-      "duracion": 216
+      "duracion": 221
     },
     {
       "titulo": "Hard Way",
       "duracion": 250
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia903107.us.archive.org/11/items/mbid-057014ed-034f-33c1-be66-67402aef5864/mbid-057014ed-034f-33c1-be66-67402aef5864-20655869084_thumb250.jpg",
+  "temasEdicion": "7a0067dd-3645-49cc-a7ba-4ce904f4e797"
 }

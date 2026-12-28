@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/18xHxAVtVopdKwtRJusyHB",
-    "tituloEnSpotify": "De Cuba y de Panamá",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/18xHxAVtVopdKwtRJusyHB"
   },
   "id": "de-cuba-y-de-panama",
   "titulo": "De Cuba y de Panamá",
@@ -43,7 +41,7 @@
     {
       "musico": null,
       "nombre": "Alejandro Albar",
-      "instrumento": "steel guitarra, tres, voz, guitarra clásica"
+      "instrumento": "guitarra steel, tres, voz, guitarra clásica"
     },
     {
       "musico": null,
@@ -115,11 +113,11 @@
       "duracion": 379
     },
     {
-      "titulo": "Decir Asere",
+      "titulo": "Decir asere",
       "duracion": 531
     },
     {
-      "titulo": "Hoja, Ontoño y Flor",
+      "titulo": "Hoja, otoño y flor",
       "duracion": 610
     },
     {
@@ -127,9 +125,11 @@
       "duracion": 417
     },
     {
-      "titulo": "Cuando Existe Amor",
+      "titulo": "Cuando existe amor (llorando muchas están)",
       "duracion": 309
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710209.ca.archive.org/0/items/mbid-0068cb85-7831-4d25-a211-108c0e2ffb25/mbid-0068cb85-7831-4d25-a211-108c0e2ffb25-27035458075_thumb250.jpg",
+  "temasEdicion": "cd8ae3ea-e077-4781-bb9c-07d2bbb2c7da"
 }

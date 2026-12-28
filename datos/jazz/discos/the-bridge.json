@@ -60,8 +60,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4IUPjc5q4g3MlRC2TFHHOJ",
-    "tituloEnSpotify": "The Bridge"
+    "url": "https://open.spotify.com/album/4IUPjc5q4g3MlRC2TFHHOJ"
   },
   "ids": {
     "musicbrainz": "8e98c716-6fb8-3dc2-aea6-2be48f804e6d",
@@ -89,32 +88,34 @@
   ],
   "temas": [
     {
-      "titulo": "Without a Song - Remastered",
+      "titulo": "Without a Song",
       "duracion": 449
     },
     {
-      "titulo": "Where Are You - Remastered",
-      "duracion": 311
+      "titulo": "Where Are You",
+      "duracion": 312
     },
     {
-      "titulo": "John S. - Remastered",
-      "duracion": 466
+      "titulo": "John S.",
+      "duracion": 464
     },
     {
-      "titulo": "The Bridge - Remastered",
-      "duracion": 359
+      "titulo": "The Bridge",
+      "duracion": 360
     },
     {
       "titulo": "God Bless the Child",
-      "duracion": 449
+      "duracion": 450
     },
     {
-      "titulo": "You Do Something to Me - Remastered",
-      "duracion": 409
+      "titulo": "You Do Something to Me",
+      "duracion": 407
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn721909.ca.archive.org/0/items/mbid-54145342-9724-381d-9542-0b094b6c9527/mbid-54145342-9724-381d-9542-0b094b6c9527-36858154850_thumb250.jpg",
+  "temasEdicion": "4a0db4a8-dad5-3af3-a1f3-aa678b0456b4"
 }

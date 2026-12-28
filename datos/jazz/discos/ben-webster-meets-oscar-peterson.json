@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/52vxvueV32JO6tZHaSojRZ",
-    "tituloEnSpotify": "Ben Webster Meets Oscar Peterson",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/52vxvueV32JO6tZHaSojRZ"
   },
   "id": "ben-webster-meets-oscar-peterson",
   "titulo": "Ben Webster Meets Oscar Peterson",
@@ -78,33 +76,35 @@
   ],
   "temas": [
     {
-      "titulo": "The Touch Of Your Lips",
-      "duracion": 377
+      "titulo": "The Touch of Your Lips",
+      "duracion": 379
     },
     {
       "titulo": "When Your Lover Has Gone",
-      "duracion": 237
+      "duracion": 239
     },
     {
-      "titulo": "Bye Bye Blackbird",
-      "duracion": 403
+      "titulo": "Bye-Bye, Blackbird",
+      "duracion": 404
     },
     {
-      "titulo": "How Deep Is The Ocean (How High Is The Sky)",
-      "duracion": 153
+      "titulo": "How Deep Is the Ocean?",
+      "duracion": 155
     },
     {
-      "titulo": "In The Wee Small Hours Of The Morning",
-      "duracion": 191
+      "titulo": "In the Wee, Small Hours of the Morning",
+      "duracion": 192
     },
     {
       "titulo": "Sunday",
-      "duracion": 235
+      "duracion": 237
     },
     {
-      "titulo": "This Can't Be Love",
-      "duracion": 591
+      "titulo": "This Can’t Be Love",
+      "duracion": 590
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710303.ca.archive.org/0/items/mbid-23e90f48-e2e4-4e83-a86c-f86f98265e88/mbid-23e90f48-e2e4-4e83-a86c-f86f98265e88-28803164219_thumb250.jpg",
+  "temasEdicion": "23e90f48-e2e4-4e83-a86c-f86f98265e88"
 }

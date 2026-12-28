@@ -13,9 +13,7 @@
   "lugar": "Reeves, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5WqkiRiXHyiML0QkLjqooy",
-    "tituloEnSpotify": "Thelonious Monk with John Coltrane (OJC Remaster)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5WqkiRiXHyiML0QkLjqooy"
   },
   "id": "thelonious-monk-with-john-coltrane",
   "titulo": "Thelonious Monk with John Coltrane",
@@ -111,32 +109,30 @@
   "temas": [
     {
       "titulo": "Ruby, My Dear",
-      "duracion": 382
+      "duracion": 377
     },
     {
       "titulo": "Trinkle, Tinkle",
-      "duracion": 400
+      "duracion": 397
     },
     {
-      "titulo": "Off Minor - Take 4",
-      "duracion": 316
+      "titulo": "Off Minor",
+      "duracion": 310
     },
     {
       "titulo": "Nutty",
-      "duracion": 398
+      "duracion": 395
     },
     {
-      "titulo": "Epistrophy - Alternate Take",
-      "duracion": 190
+      "titulo": "Epistrophy",
+      "duracion": 187
     },
     {
-      "titulo": "Functional - Alternate Take 1",
+      "titulo": "Functional",
       "duracion": 586
-    },
-    {
-      "titulo": "Monk's Mood",
-      "duracion": 471
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710609.ca.archive.org/0/items/mbid-4f1b80df-2f09-47ef-828a-e609332653ca/mbid-4f1b80df-2f09-47ef-828a-e609332653ca-20056980642_thumb250.jpg",
+  "temasEdicion": "4f1b80df-2f09-47ef-828a-e609332653ca"
 }

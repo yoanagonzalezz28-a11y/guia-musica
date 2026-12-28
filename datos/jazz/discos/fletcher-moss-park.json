@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0uEEiR66gvpTpcjJ5GagPU",
-    "tituloEnSpotify": "Fletcher Moss Park",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0uEEiR66gvpTpcjJ5GagPU"
   },
   "id": "fletcher-moss-park",
   "titulo": "Fletcher Moss Park",
@@ -97,7 +95,7 @@
       "musico": null,
       "nombre": "Lisa Mallett",
       "instrumento": "flauta",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
@@ -140,7 +138,7 @@
       "duracion": 397
     },
     {
-      "titulo": "Sailing out to Sea",
+      "titulo": "Sailing Out to Sea",
       "duracion": 90
     },
     {
@@ -156,5 +154,7 @@
       "duracion": 497
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721506.ca.archive.org/0/items/mbid-ad2c9832-c5f0-4fbc-bbf4-b148df98aa7f/mbid-ad2c9832-c5f0-4fbc-bbf4-b148df98aa7f-2788166292_thumb250.jpg",
+  "temasEdicion": "ad2c9832-c5f0-4fbc-bbf4-b148df98aa7f"
 }

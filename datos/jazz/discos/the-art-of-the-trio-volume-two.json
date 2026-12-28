@@ -13,9 +13,7 @@
   "lugar": "Village Vanguard, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3gAmnTrafv3RJ8UcIvTKfe",
-    "tituloEnSpotify": "The Art of the Trio, Vol. 2: Live at the Village Vanguard",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3gAmnTrafv3RJ8UcIvTKfe"
   },
   "id": "the-art-of-the-trio-volume-two",
   "titulo": "The Art of the Trio, Volume Two: Live at the Village Vanguard",
@@ -77,7 +75,7 @@
   ],
   "temas": [
     {
-      "titulo": "It's All Right With Me",
+      "titulo": "It's Alright With Me",
       "duracion": 759
     },
     {
@@ -98,8 +96,10 @@
     },
     {
       "titulo": "Countdown",
-      "duracion": 760
+      "duracion": 761
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710701.ca.archive.org/0/items/mbid-d0d26c67-7ce7-42ab-b28a-f4536dcf18e5/mbid-d0d26c67-7ce7-42ab-b28a-f4536dcf18e5-14760351978_thumb250.jpg",
+  "temasEdicion": "58b7150d-7519-4d6a-8476-c5657e7ec22a"
 }

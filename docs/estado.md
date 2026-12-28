@@ -1,19 +1,15 @@
 # Estado del proyecto
 
-Actualizado el 27 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
+Actualizado el 28 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-## Playlists de Spotify
+## Playlists de Spotify: en pausa
 
-`npm run playlists` crea y actualiza en la cuenta de Spotify de Yoana "Banco de música · Recorrido completo" (un tema de cada disco con link de Spotify, por año de grabación) y una "Banco de música · <época>" por época, con el mismo tema de cada disco.
+En la cuenta de Yoana hay 19 playlists públicas: "Banco de música · Recorrido completo" (1414 temas) y una por época. Se armaron en noviembre de 2026 con `npm run playlists`, con un tema de cada disco.
 
-- **Cómo se elige el tema:** el que nombra la reseña entre comillas (sin contar nombres de épocas ni de regiones); si no nombra ninguno, el primer resultado de la búsqueda de temas de Spotify para ese álbum. La API ya no da la popularidad (`popularity` no viene y "temas más escuchados" da 403), pero la búsqueda ordena en buena parte por ella. Si la búsqueda no sirve, el tema que se llama como el disco o el primero del álbum. Los temas sueltos enlazados dentro de una recopilación (`dentroDe`) usan el tema del título.
-- **Lo elegido no cambia:** queda en `datos/spotify-playlists.json` (se sube a GitHub). Al volver a correr, solo se eligen los discos nuevos o los que cambiaron de álbum, y cada playlist se reescribe en orden si falta o sobra algo. Los cambios hechos a mano en la playlist se pisan.
-- **Autorización:** flujo "authorization code" con la Redirect URI `http://127.0.0.1:8080/callback` y los permisos de playlists. El token queda en `.spotify-sesion.json`, que está en `.gitignore`. Para volver a autorizar: `npm run playlists -- --autorizar`.
-- **Límites de Spotify (22/11/2026):** corta por cantidad, no por velocidad, y cada tipo de consulta por separado. La búsqueda y la consulta de álbumes se bloquearon después de unas 1000 consultas, con esperas de 8 a 24 horas. El script va a una consulta por segundo, casi siempre resuelve un disco con una sola búsqueda, aplaza los que necesitan la lista completa del álbum cuando esa consulta está bloqueada y guarda el avance. Si todo se bloquea, dice hasta qué hora esperar.
-- **Visibilidad:** Spotify crea las playlists públicas aunque se pida que sean privadas, y la API responde bien al pedido de cambiarlas a privadas pero no cambia nada. Se cambian a mano en la app. Los botones del sitio ("Escuchar esta época en Spotify" en cada época y "Escuchar el recorrido completo en Spotify" en la portada del jazz) aparecen solo después de `npm run playlists -- --publicar`.
-- **Terminado el 25/11/2026:** 1414 de 1422 discos con tema, sin temas repetidos: 1238 por la búsqueda, 145 por la reseña, 22 primer tema del álbum, 6 tema del título y 3 dentro de una recopilación. Las 19 playlists están creadas y al día; la del recorrido completo tiene 1414 temas.
-- **8 discos sin tema**, porque el link del banco lleva a una edición que Spotify no deja escuchar en Uruguay (todos los temas con la restricción "market"): *Afrodeezia* y *Laid Black* (Marcus Miller), *An Ordinary Day in an Unusual Place* (Us3), *Gratitude* (Chris Potter), *Light Blue* (Ernesto Jodos), *Rosemary's Baby* (Komeda), *Silver Pony* (Cassandra Wilson) y *Tempo feliz* (Baden Powell). Se vuelven a intentar en cada corrida. Para incluirlos, habría que cambiar el link del disco por una edición disponible.
-- **Botones prendidos el 25/11/2026** con `npm run playlists -- --publicar`: "Escuchar esta época en Spotify" en las 18 épocas y "Escuchar el recorrido completo en Spotify" en la portada del jazz, debajo de "El camino del jazz". Las playlists siguen públicas.
+- **No correr el script ni borrar las playlists.** Unos 408 discos con link, casi todos de la etapa previa, no están incluidos. La forma de sumarlos sin guardar datos de la API está propuesta y la decide Yoana.
+- **Botones del sitio:** "Escuchar esta época en Spotify" en las 18 épocas y "Escuchar el recorrido completo en Spotify" en la portada del jazz. Salen de `datos/playlists.json`, que tiene solo los links.
+- **Datos de la API:** `datos/spotify-playlists.json` (el tema elegido de cada disco) y `datos/spotify-busqueda.json` quedaron solo en la computadora de Yoana, en `.gitignore`. Siguen en el historial de Git, que no se reescribió.
+- **Visibilidad:** Spotify crea las playlists públicas aunque se pidan privadas; se cambia a mano en la app.
 
 ## Cuenta y respaldos
 
@@ -30,15 +26,11 @@ Actualizado el 27 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz
 - **Arreglo de la sincronización:** si la fila de la cuenta falta en Supabase (tabla recreada, fila perdida), el navegador lo trata como un primer ingreso y combina. Antes lo tomaba como que se había borrado todo, borraba las marcas ya sincronizadas y subía la lista vacía. `npm run probar:sincronizar` lo comprueba (5 casos).
 - **Para restaurar en el sitio:** después de restaurar una copia, en cada dispositivo hay que ir a "Mis marcas" → Salir → Entrar con Google, para que el navegador combine la copia con lo suyo.
 
-## Búsqueda de Spotify: terminada
+## Links de Spotify
 
-El 10/11 se terminó la búsqueda en la API: se buscaron los 477 discos que faltaban, sin nuevos límites de Spotify. Se aplicaron 329 links seguros; 54 quedaron dudosos y 194 no aparecen. El detalle está en [sin-spotify.md](sin-spotify.md).
+Los links a los álbumes se buscaron en noviembre de 2026. Los que faltan están en [sin-spotify.md](sin-spotify.md). En las fichas se guarda **solo el link**: ni el título que da Spotify, ni temas, ni portadas.
 
-El 15/11 se volvió a buscar con un criterio más amplio (se aplica si coincide el artista y el título es muy parecido; quedan marcados `porSimilitud` en los datos). Quedaron 56 aplicados por similitud y 186 discos sin candidato (72 de importancia alta). Una primera tanda había dejado pasar discos equivocados (otro volumen, otro disco con título parecido, una versión para piano) por un error en la regla de los números; se corrigió la regla, se endureció (títulos completos, años, palabras del nombre del artista) y esos links se deshicieron. Cada corrida vuelve a juzgar los aplicados por similitud con el criterio vigente.
-
-Para buscar discos nuevos, `npm run spotify` retoma solo los que no tienen link exacto. Si Spotify limita por más de dos minutos, guarda el avance, avisa hasta qué hora hay que esperar y termina.
-
-Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`). `.env` está en `.gitignore` y nunca entró al repositorio. La API acepta como máximo 10 resultados por búsqueda; el script hace una consulta por segundo.
+Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`), que nunca entró al repositorio.
 
 ## Qué está hecho
 
@@ -51,7 +43,8 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 | Músicos y grupos | 523 (378 con link de artista en Spotify) |
 | Discos | 2028 (54 recopilaciones) |
 | Discos con link exacto de Spotify | 1816 |
-| Discos con lista de temas | 905 |
+| Discos con portada real | 1801 |
+| Discos con lista de temas (MusicBrainz) | 863 |
 | Reseñas extensas | 19 |
 | Redescubrimientos | 18 |
 | Comparaciones | 3: bebop y hard bop, cool y hard bop, modal y free |
@@ -93,8 +86,25 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Personal:** quedan 210 discos con el grupo incompleto ([personal-incompleto.md](personal-incompleto.md)).
 - **Sin verificar:** 1556 discos tienen menos de dos fuentes de personal (campo `verificacion`); en el sitio no se muestra.
 - **Homónimos:** se distinguen con una aclaración en el nombre, por ejemplo Steve Davis (contrabajista) y Steve Davis (trombonista).
-- **Pendiente:** correr `npm run playlists` para sumar los discos nuevos a las playlists de Spotify.
-- **Lo que sigue:** climas en jazz, diseño, post-rock y mapa general.
+- **Lo que sigue:** post-rock (cuando Yoana lo pida), los mapas siguientes del jazz y al final el mapa general. Los climas están cancelados por ahora, en jazz y en post-rock.
+
+### Etapa de diseño (publicada el 28/12/2026)
+
+- **Portadas reales:** salen del Cover Art Archive (coverartarchive.org, con las imágenes en Internet Archive). 1801 discos tienen portada real y 227 llevan tapa tipográfica (144 sin id de MusicBrainz y 83 con id pero sin imagen).
+  - **Qué se guarda:** solo la dirección final de la imagen de 250 px (campo `portada`); la de 500 px se arma cambiando el número. Las imágenes no se bajan ni se copian.
+  - **Por qué la dirección final:** la de coverartarchive.org pasa por dos redirecciones que sumaban unos 3 segundos. Si Internet Archive mueve el archivo, el navegador prueba con la dirección permanente (`sitio/portadas.js`). Para actualizar todas: `npm run musicbrainz -- portadas aplicar --de-nuevo`.
+  - **Mientras carga, o si no hay,** se ve la tapa tipográfica. Las que no son cuadradas se muestran enteras, sin nada encima.
+- **Listas de temas:** salen de MusicBrainz, de la edición más antigua con la cantidad de temas habitual de su época, para no sumar los agregados de las reediciones. La ficha enlaza la edición. 863 discos tienen lista; 42 que mostraban la de Spotify se quedaron sin ella.
+- **Ids de MusicBrainz:** 1884 de 2028 discos. De los 617 que faltaban se encontraron 474; se corrigieron además 7 ids equivocados, casi todos de simples o recopilaciones en lugar del disco (*After You've Gone* quedó sin id). 29 quedaron dudosos y 115 no aparecen. Los dudosos y los que no aparecen están en [sin-musicbrainz.md](sin-musicbrainz.md).
+- **Spotify queda solo como link:** "Escuchar en Spotify", los links a los álbumes y los botones de las playlists. El sitio no carga ni muestra nada más de Spotify.
+- **Mapa de conexiones:** pieza reutilizable; cada mapa es un archivo en `datos/<género>/mapas/` (formato en [modelo-de-datos.md](modelo-de-datos.md)). El primero es el de Miles Davis, dentro de su ficha (`jazz/musicos/miles/#mapa`). Solo un mapa sin ficha donde ir tiene página propia.
+- **Discos clave:** cada etapa de la carrera de un músico muestra la portada al lado del texto.
+- **Privacidad:** página `privacidad/`, escrita en `scripts/legales.mjs` y enlazada al pie, con el contacto bancodemusica31@gmail.com. No hay página de términos: la pedía Spotify por mostrar su contenido, y ya no se muestra.
+- **Créditos en español:** se tradujeron los restos en inglés del personal de 389 discos y se arreglaron los que tenían nombre e instrumento mezclados.
+- **Línea de tiempo:** en cada época, los discos por año con sus portadas, para deslizar.
+- **Pruebas:** `npm run probar:mapas`. Las de navegador están en `previo/pruebas/` (fuera de GitHub), con Internet Archive simulado.
+- **Artista en las tapas tipográficas:** las personas van por el apellido y los grupos, enteros o con una forma corta escrita a mano ("O.D.J.B."), en `scripts/nombres-cortos.mjs`. Al sumar un grupo de nombre largo, agregarlo ahí.
+- **Los mapas siguientes del jazz quedan para después del post-rock:** John Coltrane, Bill Evans, Herbie Hancock, Charles Mingus, Blue Note y ECM. Primero se proponen los discos y las líneas; se arman con la aprobación de Yoana.
 
 ### Cambios del 17/11/2026
 
@@ -129,7 +139,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 ## Decisiones de diseño
 
-- **Dirección visual:** tapas y contratapas de un sello de jazz. Base crema y negro, rojo de acento, grano de impresión suave y mucho espacio vacío. Sin fotos de músicos ni logos reales de sellos.
+- **Dirección visual:** tapas y contratapas de un sello de jazz. Base crema y negro, rojo de acento, grano de impresión suave y mucho espacio vacío. Se muestran las portadas reales de los discos, del Cover Art Archive; si no hay, una tapa tipográfica con el color de la época. Sin fotos sueltas de músicos ni logos reales de sellos.
 - **Tipografías:** League Gothic para títulos y Archivo, de ancho variable, para el resto. Las dos son libres.
 - **Color por época:** un color plano por época (azul profundo, naranja, violeta, rojo, verde oscuro y mostaza), con contraste comprobado en modo claro y oscuro. El nombre de la época va siempre escrito junto al color, nunca solo el color.
 - **Portada del género:** "Jazz" y "El camino del jazz", con las épocas como tapas de disco agrupadas por década de inicio; las que conviven quedan una al lado de la otra.
@@ -149,7 +159,8 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Qué es jazz.** El rock y la canción quedan afuera aunque sean rioplatenses: salieron Jaime Roos y Los Shakers, y El Kinto no entra. El jazz vocal no es una época sino un filtro por instrumento.
 - **Podcasts:** solo episodios con link exacto de Spotify o de YouTube.
 - **YouTube:** solo canales oficiales o con permiso, comprobados con el oEmbed de YouTube. Jazz Casual y Jazz Icons no tienen canal oficial: figuran como DVD, sin link.
-- **Spotify:** se aplican coincidencias seguras y, desde el 15/11, las muy parecidas (mismo artista, título casi igual, mismos números de volumen y años). La muestra para revisar está en sin-spotify.md.
+- **Spotify:** solo links. No se guarda ni se muestra nada más de Spotify.
+- **MusicBrainz:** si hay duda entre dos discos, la ficha queda sin id y se anota en sin-musicbrainz.md.
 
 ## Los archivos de `fuentes/`
 
@@ -164,7 +175,8 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
 
 ## Qué falta
 
-1. **Revisar la muestra de Spotify por similitud** en [sin-spotify.md](sin-spotify.md) (55 aplicados).
+1. **Discos sin id de MusicBrainz:** elegir entre los candidatos de los dudosos en [sin-musicbrainz.md](sin-musicbrainz.md). Cada uno que se aprueba puede sumar portada y temas.
+   - 30 discos, casi todos rioplatenses, tienen el año tomado de Spotify porque no aparecen en MusicBrainz, y 24 tienen el personal tomado a mano de los créditos de Spotify. La ficha lo dice; conviene buscarles otra fuente.
 2. **Los que no aparecen en Spotify:** 162 (49 de importancia alta, que tampoco están en YouTube Music). Los de importancia media y baja quedan con la búsqueda de Spotify.
 3. **Terminar de pulir las reseñas:**
    - Quedan unas 174 con una repetición más leve entre la primera y la segunda frase. Algunas todavía repiten, como *We Three* o *Plenty, Plenty Soul*, y otras están bien.
@@ -178,7 +190,7 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
 7. **Otros géneros:** música clásica y post-rock están previstos en la portada pero sin contenido.
 8. **Cuentas con sincronización:** la etapa 1 (entrar con Google y sincronizar) está hecha y probada con una cuenta real. Falta:
    - Después de la prueba del 21/11: borrar el usuario de prueba en Supabase, desactivar el proveedor Email (estaba activo y permitía crear cuentas con contraseña por la API) y sacar `SUPABASE_PRUEBA_EMAIL` y `SUPABASE_PRUEBA_CLAVE` de `.env`.
-   - Etapa 2: página de privacidad y opción para borrar la cuenta. La página tiene que decir que las marcas quedan en los respaldos semanales hasta 12 semanas y en el historial del repositorio de respaldos.
+   - Etapa 2: opción para borrar la cuenta desde el sitio. Por ahora se pide por mail, como dice la página de privacidad. Borrar los datos también de las copias viejas del repositorio de respaldos es un trabajo manual.
    - El ingreso con link por mail queda para más adelante.
 9. **Opcional:** sumar las pruebas de Playwright al repositorio y a la publicación, para que el sitio solo se publique si pasan.
 
@@ -189,9 +201,11 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
 | `npm run construir` | Valida los datos y genera el sitio en `dist/`. |
 | `npm run servir:pages` | Construye y sirve el sitio en local con la misma ruta que GitHub Pages. |
 | `npm run auditar` | Lista los avisos que no frenan la construcción, como fuentes faltantes. |
-| `npm run spotify` | Busca en la API de Spotify los discos sin link exacto, aplica los seguros y actualiza `docs/sin-spotify.md`. |
+| `npm run musicbrainz -- ids temas portadas aplicar` | Busca en MusicBrainz y en el Cover Art Archive los ids, las listas de temas y las portadas que faltan, y los pasa a las fichas. Cada paso se puede correr solo y retomar. |
+| `npm run spotify` | Busca en Spotify los discos sin link exacto. Guarda en las fichas solo el link. |
 | `npm run verificar` | Compara cada disco con las fuentes externas (MusicBrainz) y reporta lo que no coincide, sin modificar los datos. |
 | `npm run verificar:podcasts` | Comprueba los links de los podcasts. |
 | `npm run probar:cuenta` | Prueba la tabla `marcas` y sus reglas contra el Supabase real. Sin usuario de prueba en `.env`, hace solo la primera comprobación. |
 | `npm run probar:sincronizar` | Prueba la regla de sincronización con un navegador simulado. |
-| `npm run playlists` | Elige un tema por disco y crea o actualiza las playlists del banco en Spotify. `-- --publicar` muestra los botones en el sitio; `-- --autorizar` vuelve a pedir permiso. |
+| `npm run probar:mapas` | Prueba las reglas de los mapas de conexiones y las tapas. |
+| `npm run playlists` | **En pausa: no correr.** Crea o actualiza las playlists del banco en Spotify. |

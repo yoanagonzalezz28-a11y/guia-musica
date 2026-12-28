@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0NSRgubfAJoYv2kvVAcRKy",
-    "tituloEnSpotify": "Both Directions At Once: The Lost Album (Deluxe Version)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0NSRgubfAJoYv2kvVAcRKy"
   },
   "id": "both-directions-at-once",
   "titulo": "Both Directions at Once: The Lost Album",
@@ -82,7 +80,7 @@
   ],
   "temas": [
     {
-      "titulo": "Untitled Original 11383",
+      "titulo": "Untitled Original 11383 (take 1)",
       "duracion": 341
     },
     {
@@ -94,21 +92,51 @@
       "duracion": 523
     },
     {
-      "titulo": "Vilia",
-      "duracion": 333
+      "titulo": "Vilia (take 3)",
+      "duracion": 332
     },
     {
-      "titulo": "Impressions",
+      "titulo": "Impressions (take 3)",
       "duracion": 276
     },
     {
       "titulo": "Slow Blues",
-      "duracion": 689
+      "duracion": 688
     },
     {
-      "titulo": "One Up, One Down",
-      "duracion": 482
+      "titulo": "One Up, One Down (take 1)",
+      "duracion": 481
+    },
+    {
+      "titulo": "Vilia (take 5)",
+      "duracion": 277
+    },
+    {
+      "titulo": "Impressions (take 1)",
+      "duracion": 246
+    },
+    {
+      "titulo": "Impressions (take 2)",
+      "duracion": 277
+    },
+    {
+      "titulo": "Impressions (take 4)",
+      "duracion": 220
+    },
+    {
+      "titulo": "Untitled Original 11386 (take 2)",
+      "duracion": 521
+    },
+    {
+      "titulo": "Untitled Original 11386 (take 5)",
+      "duracion": 503
+    },
+    {
+      "titulo": "One Up, One Down (take 6)",
+      "duracion": 437
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710804.ca.archive.org/0/items/mbid-d0ab1b5b-16b4-4126-a3a1-bf239472ed13/mbid-d0ab1b5b-16b4-4126-a3a1-bf239472ed13-24708332627_thumb250.jpg",
+  "temasEdicion": "10b14a51-9b55-4698-91f1-94e9161dab94"
 }

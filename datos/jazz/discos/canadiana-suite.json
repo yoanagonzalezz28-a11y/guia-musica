@@ -13,9 +13,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3AoJEPBlAWRTXG7i7GYGck",
-    "tituloEnSpotify": "Canadiana Suite",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3AoJEPBlAWRTXG7i7GYGck"
   },
   "id": "canadiana-suite",
   "titulo": "Canadiana Suite",
@@ -77,12 +75,12 @@
   ],
   "temas": [
     {
-      "titulo": "Ballad To The East",
+      "titulo": "Ballad to the East",
       "duracion": 248
     },
     {
       "titulo": "Laurentide Waltz",
-      "duracion": 320
+      "duracion": 321
     },
     {
       "titulo": "Place St. Henri",
@@ -93,21 +91,23 @@
       "duracion": 221
     },
     {
-      "titulo": "Blues Of The Prairies",
+      "titulo": "Blues of the Prairies",
       "duracion": 300
     },
     {
       "titulo": "Wheatland",
-      "duracion": 331
+      "duracion": 332
     },
     {
       "titulo": "March Past",
-      "duracion": 205
+      "duracion": 206
     },
     {
-      "titulo": "Land Of The Misty Giants",
-      "duracion": 251
+      "titulo": "Land of the Misty Giants",
+      "duracion": 253
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800608.us.archive.org/34/items/mbid-60e41b23-f632-44e7-9d74-6bbe2ff7faaf/mbid-60e41b23-f632-44e7-9d74-6bbe2ff7faaf-14323619297_thumb250.jpg",
+  "temasEdicion": "60e41b23-f632-44e7-9d74-6bbe2ff7faaf"
 }

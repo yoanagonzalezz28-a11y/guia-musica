@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4hNJjYCJn8I1EhW3rILSYs",
-    "tituloEnSpotify": "Sketches Of Dreams",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4hNJjYCJn8I1EhW3rILSYs"
   },
   "id": "sketches-of-dreams",
   "titulo": "Sketches of Dreams",
@@ -39,31 +37,31 @@
       "musico": null,
       "nombre": "Larry Grenadier",
       "instrumento": "contrabajo",
-      "nota": "temas 7"
+      "nota": "tema 7"
     },
     {
       "musico": "hargrove",
       "nombre": "Roy Hargrove",
       "instrumento": "trompeta",
-      "nota": "temas 7"
+      "nota": "tema 7"
     },
     {
       "musico": null,
       "nombre": "Leon Parker",
       "instrumento": "claves, batería",
-      "nota": "temas 7"
+      "nota": "tema 7"
     },
     {
       "musico": "danilo-perez",
       "nombre": "Danilo Pérez",
       "instrumento": "piano",
-      "nota": "temas 7"
+      "nota": "tema 7"
     },
     {
       "musico": "david-sanchez",
       "nombre": "David Sánchez",
       "instrumento": "saxo tenor",
-      "nota": "temas 7"
+      "nota": "tema 7"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -85,5 +83,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición b6722b1a-a192-4bd4-a8a8-b423d159dc27 (1995-04-11)."
     }
-  ]
+  ],
+  "portada": "https://ia801504.us.archive.org/0/items/mbid-b6722b1a-a192-4bd4-a8a8-b423d159dc27/mbid-b6722b1a-a192-4bd4-a8a8-b423d159dc27-12413808603_thumb250.jpg"
 }

@@ -19,9 +19,7 @@
   "lugar": "WOR Studios, Nueva York, y Van Gelder Studio, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4TxTaew1OPodAmKE1ICoIC",
-    "tituloEnSpotify": "The Eminent J.J. Johnson",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4TxTaew1OPodAmKE1ICoIC"
   },
   "id": "the-eminent-jay-jay-johnson",
   "titulo": "The Eminent Jay Jay Johnson, Vols. 1 & 2",
@@ -119,7 +117,7 @@
     "El trombón parecía demasiado lento para el bebop, hasta que llegó J. J. Johnson. Acá toca con limpieza y velocidad, rodeado de futuros gigantes: Clifford Brown en 1953, Hank Mobley y Horace Silver en 1955. La primera sesión lo encontró casi retirado, trabajando como inspector de planos."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "84668b7b-46ab-4ea4-9ad7-3cc8d062e410",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Eminent_Jay_Jay_Johnson,_Vols._1_&_2"
@@ -133,41 +131,47 @@
   ],
   "temas": [
     {
-      "titulo": "Capri",
-      "duracion": 221
+      "titulo": "Turnpike",
+      "duracion": 256
     },
     {
       "titulo": "Lover Man",
-      "duracion": 235
-    },
-    {
-      "titulo": "Turnpike",
-      "duracion": 259
-    },
-    {
-      "titulo": "Sketch One",
-      "duracion": 265
-    },
-    {
-      "titulo": "It Could Happen To You",
-      "duracion": 286
-    },
-    {
-      "titulo": "Get Happy",
-      "duracion": 291
-    },
-    {
-      "titulo": "Capri - Alternate Take",
       "duracion": 231
     },
     {
-      "titulo": "Turnpike - Alternate Take",
-      "duracion": 253
+      "titulo": "Get Happy",
+      "duracion": 288
     },
     {
-      "titulo": "Get Happy - Alternate Take",
-      "duracion": 252
+      "titulo": "Sketch 1",
+      "duracion": 263
+    },
+    {
+      "titulo": "Capri",
+      "duracion": 218
+    },
+    {
+      "titulo": "Jay",
+      "duracion": 221
+    },
+    {
+      "titulo": "Old Devil Moon",
+      "duracion": 232
+    },
+    {
+      "titulo": "It's You or No One",
+      "duracion": 245
+    },
+    {
+      "titulo": "Too Marvelous for Words",
+      "duracion": 213
+    },
+    {
+      "titulo": "Coffee Pot",
+      "duracion": 248
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710900.ca.archive.org/0/items/mbid-f7ce74d8-dd04-4693-bb29-cc5db8dcff3b/mbid-f7ce74d8-dd04-4693-bb29-cc5db8dcff3b-1846902367_thumb250.jpg",
+  "temasEdicion": "f7ce74d8-dd04-4693-bb29-cc5db8dcff3b"
 }

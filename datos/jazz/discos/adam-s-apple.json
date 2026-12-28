@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4sxvTow8IffB0lisGJWb6Z",
-    "tituloEnSpotify": "Adam's Apple (Rudy Van Gelder Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4sxvTow8IffB0lisGJWb6Z"
   },
   "id": "adam-s-apple",
   "titulo": "Adam's Apple",
@@ -82,33 +80,31 @@
   ],
   "temas": [
     {
-      "titulo": "Adam's Apple",
-      "duracion": 410
+      "titulo": "Adam’s Apple",
+      "duracion": 400
     },
     {
-      "titulo": "502 Blues (Drinkin' And Drivin')",
-      "duracion": 394
-    },
-    {
-      "titulo": "El Gaucho",
+      "titulo": "502 Blues (Drinkin’ and Drivin’)",
       "duracion": 390
     },
     {
+      "titulo": "El gaucho",
+      "duracion": 385
+    },
+    {
       "titulo": "Footprints",
-      "duracion": 450
+      "duracion": 445
     },
     {
       "titulo": "Teru",
-      "duracion": 373
+      "duracion": 370
     },
     {
       "titulo": "Chief Crazy Horse",
-      "duracion": 454
-    },
-    {
-      "titulo": "The Collector",
-      "duracion": 414
+      "duracion": 450
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721907.ca.archive.org/0/items/mbid-4edb0647-e195-4101-b496-0f949e14983b/mbid-4edb0647-e195-4101-b496-0f949e14983b-32177355178_thumb250.jpg",
+  "temasEdicion": "4edb0647-e195-4101-b496-0f949e14983b"
 }

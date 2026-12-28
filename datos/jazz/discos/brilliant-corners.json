@@ -69,8 +69,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5gWF47eGSbv4BOfxoFcQtd",
-    "tituloEnSpotify": "Brilliant Corners"
+    "url": "https://open.spotify.com/album/5gWF47eGSbv4BOfxoFcQtd"
   },
   "ids": {
     "musicbrainz": "764d0d9e-68b1-39fe-b1d1-eda104926777",
@@ -99,11 +98,11 @@
   "temas": [
     {
       "titulo": "Brilliant Corners",
-      "duracion": 464
+      "duracion": 465
     },
     {
-      "titulo": "Ba-Lue Bolivar Ba-Lues-Are",
-      "duracion": 788
+      "titulo": "Ba-lue Bolivar Ba-lues-are",
+      "duracion": 787
     },
     {
       "titulo": "Pannonica",
@@ -111,15 +110,17 @@
     },
     {
       "titulo": "I Surrender, Dear",
-      "duracion": 326
+      "duracion": 327
     },
     {
       "titulo": "Bemsha Swing",
-      "duracion": 463
+      "duracion": 461
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://ia800706.us.archive.org/24/items/mbid-4efb0872-1bb1-375d-bae7-7a39f5f52018/mbid-4efb0872-1bb1-375d-bae7-7a39f5f52018-20465318440_thumb250.jpg",
+  "temasEdicion": "4efb0872-1bb1-375d-bae7-7a39f5f52018"
 }

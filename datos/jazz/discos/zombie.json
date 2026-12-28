@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5daEPaHfFiOSpKJLMraH9D",
-    "tituloEnSpotify": "Zombie",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5daEPaHfFiOSpKJLMraH9D"
   },
   "id": "zombie",
   "titulo": "Zombie",
@@ -54,7 +52,7 @@
     "El afrobeat no es jazz, pero salió en parte de él: Fela empezó tocando jazz y highlife, y a Tony Allen, su baterista, Brian Eno lo llamó \"perhaps the greatest drummer who has ever lived\". El disco critica al gobierno militar nigeriano. La respuesta del gobierno militar fue brutal: se cree que provocó el ataque en el que murió la madre de Fela y fue destruida su comuna. Christgau lo llamó \"real fusion music\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "517cbfb2-2279-4af9-8ca7-1c4c1a444925",
     "discogsMaster": null,
     "wikidata": "Q643431",
     "wikipedia": "Zombie_(album)"
@@ -70,5 +68,6 @@
       "acceso": "completa",
       "aporta": "Fela: \"without Tony Allen, there would be no Afrobeat\"."
     }
-  ]
+  ],
+  "portada": "https://dn721603.ca.archive.org/0/items/mbid-59ae7960-4dbc-44dc-a149-75cf3cd1664c/mbid-59ae7960-4dbc-44dc-a149-75cf3cd1664c-28112803046_thumb250.jpg"
 }

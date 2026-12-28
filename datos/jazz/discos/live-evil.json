@@ -13,9 +13,7 @@
   "lugar": "The Cellar Door, Washington, y Columbia Studio B, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4eK5DQxLCshZCUk6D5a8Q1",
-    "tituloEnSpotify": "Live - Evil",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4eK5DQxLCshZCUk6D5a8Q1"
   },
   "id": "live-evil",
   "titulo": "Live-Evil",
@@ -176,14 +174,14 @@
     },
     {
       "titulo": "Medley: Gemini / Double Image",
-      "duracion": 354
+      "duracion": 356
     },
     {
       "titulo": "What I Say",
-      "duracion": 1272
+      "duracion": 1273
     },
     {
-      "titulo": "Nem um Talvez",
+      "titulo": "Nem Um Talvez",
       "duracion": 243
     },
     {
@@ -192,12 +190,14 @@
     },
     {
       "titulo": "Funky Tonk",
-      "duracion": 1408
+      "duracion": 1409
     },
     {
-      "titulo": "Inamorata and Narration By Conrad Roberts",
-      "duracion": 1589
+      "titulo": "Inamorata and Narration by Conrad Roberts",
+      "duracion": 1590
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia803205.us.archive.org/26/items/mbid-8ae1e92b-6f42-46fe-ad87-ea90e565ef9b/mbid-8ae1e92b-6f42-46fe-ad87-ea90e565ef9b-24265701178_thumb250.jpg",
+  "temasEdicion": "34c2052d-254e-4bd2-85db-e39e2363c772"
 }

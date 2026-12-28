@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5QHJekOFJ2xsZZZp2jwxhL",
-    "tituloEnSpotify": "Etudes",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5QHJekOFJ2xsZZZp2jwxhL"
   },
   "id": "etudes",
   "titulo": "Etudes",
@@ -79,11 +77,11 @@
   "temas": [
     {
       "titulo": "Last Resort",
-      "duracion": 452
+      "duracion": 449
     },
     {
       "titulo": "Bottoms Up",
-      "duracion": 380
+      "duracion": 378
     },
     {
       "titulo": "Arboretum",
@@ -91,16 +89,18 @@
     },
     {
       "titulo": "Rufus",
-      "duracion": 317
+      "duracion": 312
     },
     {
-      "titulo": "Echos",
-      "duracion": 252
+      "titulo": "Echoes",
+      "duracion": 250
     },
     {
-      "titulo": "Doctor's Row",
-      "duracion": 492
+      "titulo": "Doctors’ Row",
+      "duracion": 491
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710706.ca.archive.org/0/items/mbid-a6dee77e-83e1-4842-837d-e169ac26c4a9/mbid-a6dee77e-83e1-4842-837d-e169ac26c4a9-8176945356_thumb250.jpg",
+  "temasEdicion": "837c056d-8101-49a3-a78a-801c14e72066"
 }

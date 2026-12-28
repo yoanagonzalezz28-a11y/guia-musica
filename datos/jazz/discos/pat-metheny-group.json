@@ -18,9 +18,7 @@
   "lugar": "Talent, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4TC69U5HGclykFldzvsIao",
-    "tituloEnSpotify": "Pat Metheny Group",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4TC69U5HGclykFldzvsIao"
   },
   "id": "pat-metheny-group",
   "titulo": "Pat Metheny Group",
@@ -88,15 +86,15 @@
   "temas": [
     {
       "titulo": "San Lorenzo",
-      "duracion": 613
+      "duracion": 617
     },
     {
       "titulo": "Phase Dance",
-      "duracion": 499
+      "duracion": 505
     },
     {
       "titulo": "Jaco",
-      "duracion": 337
+      "duracion": 341
     },
     {
       "titulo": "Aprilwind",
@@ -104,12 +102,14 @@
     },
     {
       "titulo": "April Joy",
-      "duracion": 493
+      "duracion": 495
     },
     {
       "titulo": "Lone Jack",
-      "duracion": 403
+      "duracion": 404
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710005.ca.archive.org/0/items/mbid-f995420d-a65c-4f22-bd60-bfa532d9898f/mbid-f995420d-a65c-4f22-bd60-bfa532d9898f-35673645070_thumb250.jpg",
+  "temasEdicion": "f995420d-a65c-4f22-bd60-bfa532d9898f"
 }

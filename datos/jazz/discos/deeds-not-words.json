@@ -13,9 +13,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0a81WtPyViBpY159DiXZXI",
-    "tituloEnSpotify": "Deeds, Not Words (Mono Mix)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0a81WtPyViBpY159DiXZXI"
   },
   "id": "deeds-not-words",
   "titulo": "Deeds, Not Words",
@@ -91,33 +89,35 @@
   ],
   "temas": [
     {
-      "titulo": "You Stepped Out Of A Dream",
-      "duracion": 469
+      "titulo": "You Stepped Out of a Dream",
+      "duracion": 465
     },
     {
-      "titulo": "Filidé",
-      "duracion": 430
+      "titulo": "Filide",
+      "duracion": 426
     },
     {
-      "titulo": "It's You Or No One",
-      "duracion": 258
+      "titulo": "It's You or No One",
+      "duracion": 252
     },
     {
       "titulo": "Jodie's Cha-Cha",
-      "duracion": 300
+      "duracion": 296
     },
     {
       "titulo": "Deeds, Not Words",
-      "duracion": 278
+      "duracion": 272
     },
     {
       "titulo": "Larry-Larue",
-      "duracion": 315
+      "duracion": 311
     },
     {
       "titulo": "Conversation",
-      "duracion": 230
+      "duracion": 227
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710600.ca.archive.org/0/items/mbid-962c2cd4-6680-3a5e-8434-86035664108e/mbid-962c2cd4-6680-3a5e-8434-86035664108e-25671045713_thumb250.jpg",
+  "temasEdicion": "4e429cf7-bfe9-31c3-8320-24f52bcf3095"
 }

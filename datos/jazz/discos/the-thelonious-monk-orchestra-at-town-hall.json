@@ -13,9 +13,7 @@
   "lugar": "Town Hall, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7CEWhK9lqg6Dh77eycneEs",
-    "tituloEnSpotify": "The Thelonious Monk Orchestra At Town Hall",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7CEWhK9lqg6Dh77eycneEs"
   },
   "id": "the-thelonious-monk-orchestra-at-town-hall",
   "titulo": "The Thelonious Monk Orchestra at Town Hall",
@@ -118,28 +116,30 @@
   "temas": [
     {
       "titulo": "Thelonious",
-      "duracion": 184
+      "duracion": 56
     },
     {
       "titulo": "Friday the 13th",
-      "duracion": 573
+      "duracion": 562
     },
     {
       "titulo": "Monk's Mood",
-      "duracion": 628
+      "duracion": 615
     },
     {
       "titulo": "Little Rootie Tootie",
-      "duracion": 536
+      "duracion": 525
     },
     {
       "titulo": "Off Minor",
-      "duracion": 476
+      "duracion": 467
     },
     {
       "titulo": "Crepuscule With Nellie",
-      "duracion": 293
+      "duracion": 282
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710802.ca.archive.org/0/items/mbid-fc4b0cc1-c76a-43de-ae6c-b9c54fac5924/mbid-fc4b0cc1-c76a-43de-ae6c-b9c54fac5924-14296464660_thumb250.jpg",
+  "temasEdicion": "fc4b0cc1-c76a-43de-ae6c-b9c54fac5924"
 }

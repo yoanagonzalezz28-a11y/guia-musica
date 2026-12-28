@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/09Cqpp4cQW3BaJcGFnru5C",
-    "tituloEnSpotify": "Timba a la Americana",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/09Cqpp4cQW3BaJcGFnru5C"
   },
   "id": "timba-a-la-americana",
   "titulo": "Timba a la Americana",
@@ -74,7 +72,7 @@
     "La timba, la música bailable cubana de los 90, tocada por un grupo de jazz con armónica. Fue su primer disco para Blue Note, producido por Michael League, de Snarky Puppy, con Grégoire Maret en armónica. Es el disco clave de Harold López-Nussa en la etapa \"Jazz de hoy\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "b8f7c9ce-f561-4bce-adf5-a8037e34d953",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -90,5 +88,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721603.ca.archive.org/0/items/mbid-78e444dc-451d-40aa-b816-5a1fd36edb01/mbid-78e444dc-451d-40aa-b816-5a1fd36edb01-36557649828_thumb250.jpg"
 }

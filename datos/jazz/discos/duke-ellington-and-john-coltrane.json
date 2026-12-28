@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1OvmilWKtrabJGEpPRlgK5",
-    "tituloEnSpotify": "Duke Ellington & John Coltrane",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1OvmilWKtrabJGEpPRlgK5"
   },
   "id": "duke-ellington-and-john-coltrane",
   "titulo": "Duke Ellington & John Coltrane",
@@ -92,20 +90,20 @@
   ],
   "temas": [
     {
-      "titulo": "In A Sentimental Mood",
-      "duracion": 255
+      "titulo": "In a Sentimental Mood",
+      "duracion": 252
     },
     {
-      "titulo": "Take The Coltrane",
-      "duracion": 283
+      "titulo": "Take the Coltrane",
+      "duracion": 280
     },
     {
       "titulo": "Big Nick",
-      "duracion": 267
+      "duracion": 265
     },
     {
       "titulo": "Stevie",
-      "duracion": 263
+      "duracion": 260
     },
     {
       "titulo": "My Little Brown Book",
@@ -113,12 +111,14 @@
     },
     {
       "titulo": "Angelica",
-      "duracion": 354
+      "duracion": 356
     },
     {
-      "titulo": "The Feeling Of Jazz",
+      "titulo": "The Feeling of Jazz",
       "duracion": 330
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801909.us.archive.org/31/items/mbid-6bd0a8ee-bd3f-43af-bdba-bf6e2f1328e2/mbid-6bd0a8ee-bd3f-43af-bdba-bf6e2f1328e2-4341994504_thumb250.jpg",
+  "temasEdicion": "362ec441-b593-48c6-a569-808c3a6b29dd"
 }

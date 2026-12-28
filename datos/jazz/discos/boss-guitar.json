@@ -13,9 +13,7 @@
   "lugar": "Plaza Sound Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2YgfyXCWDPhCQH3VmBk9dH",
-    "tituloEnSpotify": "Boss Guitar (Remastered 2025)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2YgfyXCWDPhCQH3VmBk9dH"
   },
   "id": "boss-guitar",
   "titulo": "Boss Guitar",
@@ -85,8 +83,8 @@
       "duracion": 292
     },
     {
-      "titulo": "Days Of Wine And Roses",
-      "duracion": 229
+      "titulo": "Days of Wine and Roses",
+      "duracion": 230
     },
     {
       "titulo": "The Trick Bag",
@@ -98,16 +96,18 @@
     },
     {
       "titulo": "Fried Pies",
-      "duracion": 407
+      "duracion": 405
     },
     {
-      "titulo": "The Breeze And I",
+      "titulo": "The Breeze and I",
       "duracion": 251
     },
     {
       "titulo": "For Heaven's Sake",
-      "duracion": 280
+      "duracion": 279
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721801.ca.archive.org/0/items/mbid-8815987b-425e-4b17-bd29-b0e07abc34cf/mbid-8815987b-425e-4b17-bd29-b0e07abc34cf-22256150421_thumb250.jpg",
+  "temasEdicion": "3d792799-64a3-4241-84a4-54d20135850c"
 }

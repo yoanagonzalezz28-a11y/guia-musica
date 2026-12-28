@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "medio-oriente"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2dJaduFbec6caQ5s4JtJGK",
-    "tituloEnSpotify": "Downhill From Here",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2dJaduFbec6caQ5s4JtJGK"
   },
   "id": "downhill-from-here",
   "titulo": "Downhill from Here",
@@ -78,7 +71,7 @@
   ],
   "temas": [
     {
-      "titulo": "Downhill From Here",
+      "titulo": "Downhill from Here",
       "duracion": 353
     },
     {
@@ -106,9 +99,11 @@
       "duracion": 338
     },
     {
-      "titulo": "Like A Wildflower",
+      "titulo": "Like a Wildflower",
       "duracion": 210
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721908.ca.archive.org/0/items/mbid-b9032367-1427-4bb3-8954-4e5e435fa020/mbid-b9032367-1427-4bb3-8954-4e5e435fa020-42652437891_thumb250.jpg",
+  "temasEdicion": "b9032367-1427-4bb3-8954-4e5e435fa020"
 }

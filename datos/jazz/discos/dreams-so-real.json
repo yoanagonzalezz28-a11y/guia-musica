@@ -13,9 +13,7 @@
   "lugar": "Bauer, Ludwigsburg",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3XPRp7E4Ku7V4M3sWXV45q",
-    "tituloEnSpotify": "Dreams So Real - Music Of Carla Bley",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3XPRp7E4Ku7V4M3sWXV45q"
   },
   "id": "dreams-so-real",
   "titulo": "Dreams So Real",
@@ -88,28 +86,30 @@
   "temas": [
     {
       "titulo": "Dreams So Real",
-      "duracion": 380
+      "duracion": 386
     },
     {
-      "titulo": "Ictus - Syndrome - Wrong Key Donkey",
-      "duracion": 624
+      "titulo": "Ictus / Syndrome",
+      "duracion": 628
     },
     {
       "titulo": "Jesus Maria",
-      "duracion": 225
+      "duracion": 230
     },
     {
       "titulo": "Vox Humana",
-      "duracion": 421
+      "duracion": 425
     },
     {
       "titulo": "Doctor",
-      "duracion": 253
+      "duracion": 257
     },
     {
       "titulo": "Intermission Music",
       "duracion": 390
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721702.ca.archive.org/0/items/mbid-e6ed899b-fdea-4898-a2be-5650962f934f/mbid-e6ed899b-fdea-4898-a2be-5650962f934f-8930573216_thumb250.jpg",
+  "temasEdicion": "b19e6cc4-d9d2-30c6-a86a-21b1c33df38c"
 }

@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7KLwxAG5safFwMgxd0XlH3",
-    "tituloEnSpotify": "Now’s The Time: The Genius Of Charlie Parker #3",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7KLwxAG5safFwMgxd0XlH3"
   },
   "id": "now-s-the-time-parker",
   "titulo": "Now's the Time",
@@ -102,56 +100,46 @@
   "temas": [
     {
       "titulo": "The Song Is You",
-      "duracion": 179
+      "duracion": 175
     },
     {
       "titulo": "Laird Baird",
-      "duracion": 167
+      "duracion": 165
     },
     {
       "titulo": "Kim",
-      "duracion": 180
+      "duracion": 190
     },
     {
-      "titulo": "Kim - Alternate Take",
-      "duracion": 180
+      "titulo": "Kim (alternate take)",
+      "duracion": 171
     },
     {
       "titulo": "Cosmic Rays",
-      "duracion": 186
+      "duracion": 175
     },
     {
-      "titulo": "Cosmic Rays - Alternate Take",
-      "duracion": 197
-    },
-    {
-      "titulo": "Chi-Chi (toma 1)",
-      "duracion": 188
-    },
-    {
-      "titulo": "Chi-Chi (toma 3)",
-      "duracion": 163
-    },
-    {
-      "titulo": "Chi-Chi (toma 4)",
-      "duracion": 159
-    },
-    {
-      "titulo": "Chi-Chi",
+      "titulo": "Chi Chi",
       "duracion": 184
     },
     {
-      "titulo": "I Remember You",
-      "duracion": 185
+      "titulo": "Chi Chi (alternate take)",
+      "duracion": 155
     },
     {
-      "titulo": "Now's The Time",
-      "duracion": 182
+      "titulo": "I Remember You",
+      "duracion": 180
+    },
+    {
+      "titulo": "Now’s the Time",
+      "duracion": 178
     },
     {
       "titulo": "Confirmation",
-      "duracion": 179
+      "duracion": 175
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601804.us.archive.org/16/items/mbid-3c225e88-13b2-43d6-9ae5-071a68014c65/mbid-3c225e88-13b2-43d6-9ae5-071a68014c65-46671837640_thumb250.jpg",
+  "temasEdicion": "3c225e88-13b2-43d6-9ae5-071a68014c65"
 }

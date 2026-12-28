@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3hSNlSnQb74uUIAFwKZ2uZ",
-    "tituloEnSpotify": "When the World Was One (Special Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3hSNlSnQb74uUIAFwKZ2uZ"
   },
   "id": "when-the-world-was-one",
   "titulo": "When the World Was One",
@@ -98,12 +96,12 @@
   ],
   "temas": [
     {
-      "titulo": "When the World Was One",
-      "duracion": 456
+      "titulo": "When The World Was One",
+      "duracion": 455
     },
     {
       "titulo": "A Far Away Place",
-      "duracion": 470
+      "duracion": 469
     },
     {
       "titulo": "Falling Water",
@@ -111,7 +109,7 @@
     },
     {
       "titulo": "Patterns",
-      "duracion": 500
+      "duracion": 499
     },
     {
       "titulo": "Kiyomizu-Dera",
@@ -122,17 +120,11 @@
       "duracion": 632
     },
     {
-      "titulo": "Tribute to Alice Coltrane",
+      "titulo": "Tribute To Alice Coltrane",
       "duracion": 766
-    },
-    {
-      "titulo": "Jura - Bonus Track",
-      "duracion": 488
-    },
-    {
-      "titulo": "Tribute to Alice Coltrane (Alternate Take) - Bonus Track",
-      "duracion": 578
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia902802.us.archive.org/6/items/mbid-c2dda8ee-672c-446d-8375-7318c547de36/mbid-c2dda8ee-672c-446d-8375-7318c547de36-8476224786_thumb250.jpg",
+  "temasEdicion": "99fd19ca-69f2-4501-b636-556e71a90711"
 }

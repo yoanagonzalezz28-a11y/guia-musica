@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3MfRfzHErnaUPzpfQPrZ2i",
-    "tituloEnSpotify": "Bronca Buenos Aires",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3MfRfzHErnaUPzpfQPrZ2i"
   },
   "id": "bronca-buenos-aires",
   "titulo": "Bronca Buenos Aires",
@@ -108,21 +106,23 @@
   ],
   "temas": [
     {
-      "titulo": "La Ciudad Vacia (Primer movimiento)",
+      "titulo": "La Ciudad Vacía",
       "duracion": 548
     },
     {
-      "titulo": "Relatos (Segundo movimiento)",
-      "duracion": 497
+      "titulo": "Relatos",
+      "duracion": 502
     },
     {
-      "titulo": "Amor Buenos Aires (Tercer movimiento)",
-      "duracion": 526
+      "titulo": "Amor Buenos Aires",
+      "duracion": 547
     },
     {
-      "titulo": "Bronca Buenos Aires (Cuarto movimiento)",
-      "duracion": 444
+      "titulo": "Bronca Buenos Aires",
+      "duracion": 464
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711005.ca.archive.org/0/items/mbid-3274a755-00a7-4210-a81f-40967879dcd5/mbid-3274a755-00a7-4210-a81f-40967879dcd5-41100016447_thumb250.jpg",
+  "temasEdicion": "3274a755-00a7-4210-a81f-40967879dcd5"
 }

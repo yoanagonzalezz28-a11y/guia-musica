@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/05dECqC2jTJKERNKAOykqk",
-    "tituloEnSpotify": "Blues Walk",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/05dECqC2jTJKERNKAOykqk"
   },
   "id": "blues-walk",
   "titulo": "Blues Walk",
@@ -96,16 +94,18 @@
     },
     {
       "titulo": "Play Ray",
-      "duracion": 331
+      "duracion": 332
     },
     {
       "titulo": "Autumn Nocturne",
-      "duracion": 295
+      "duracion": 294
     },
     {
       "titulo": "Callin' All Cats",
       "duracion": 314
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710306.ca.archive.org/0/items/mbid-c0600ea4-822e-4b89-af49-d577fb099af9/mbid-c0600ea4-822e-4b89-af49-d577fb099af9-1789635271_thumb250.jpg",
+  "temasEdicion": "c0600ea4-822e-4b89-af49-d577fb099af9"
 }

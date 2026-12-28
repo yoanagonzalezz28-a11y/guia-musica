@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2VWBVfXpQ6RPHRwrcAjkOo",
-    "tituloEnSpotify": "The Beginning And The End",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2VWBVfXpQ6RPHRwrcAjkOo"
   },
   "id": "the-beginning-and-the-end",
   "titulo": "The Beginning and the End",
@@ -104,7 +102,7 @@
       "musico": null,
       "nombre": "Mel Vines",
       "instrumento": "saxo tenor",
-      "nota": "temas 3"
+      "nota": "tema 3"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -138,16 +136,18 @@
     },
     {
       "titulo": "Walkin'",
-      "duracion": 696
+      "duracion": 697
     },
     {
-      "titulo": "Night In Tunisia",
+      "titulo": "Night in Tunisia",
       "duracion": 660
     },
     {
       "titulo": "Donna Lee",
-      "duracion": 430
+      "duracion": 431
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710203.ca.archive.org/0/items/mbid-cecc9617-eb3e-4dc4-a31f-e9a32c7ea8ca/mbid-cecc9617-eb3e-4dc4-a31f-e9a32c7ea8ca-34997476112_thumb250.jpg",
+  "temasEdicion": "cecc9617-eb3e-4dc4-a31f-e9a32c7ea8ca"
 }

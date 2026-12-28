@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7nvLTFlxFJJKQwCfasoUAa",
-    "tituloEnSpotify": "Los Sueños de los Otros",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7nvLTFlxFJJKQwCfasoUAa"
   },
   "id": "los-suenos-de-los-otros",
   "titulo": "Los sueños de los otros",
@@ -52,7 +45,7 @@
     "Diez temas de Mariano Gallardo Pahlen, entre \"Las mañanas\" y \"Vagabundo Hi-Fi\". El disco está en Spotify en dos ediciones del mismo año; acá se usa la primera. Es parte de la escena uruguaya reciente que el banco suma desde la discoteca de Yoana."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "8676a8f7-4e73-473a-850a-1311f57c153c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -60,7 +53,7 @@
   "respaldo": [],
   "temas": [
     {
-      "titulo": "Las Mañanas",
+      "titulo": "Las mañanas",
       "duracion": 307
     },
     {
@@ -68,37 +61,39 @@
       "duracion": 299
     },
     {
-      "titulo": "Marina (Es Tan Fácil)",
-      "duracion": 212
+      "titulo": "Marina (Es tan fácil)",
+      "duracion": 213
     },
     {
-      "titulo": "La Flor Que Alumbra",
+      "titulo": "La flor que alumbra",
       "duracion": 251
     },
     {
-      "titulo": "Mistery Decís",
+      "titulo": "Mistery decís",
       "duracion": 382
     },
     {
-      "titulo": "Nuevas Luciérnagas",
+      "titulo": "Nuevas luciérnagas",
       "duracion": 196
     },
     {
-      "titulo": "Los Sueños de los Otros",
+      "titulo": "Los sueños de los otros",
       "duracion": 359
     },
     {
-      "titulo": "Será Que Es Así",
-      "duracion": 315
+      "titulo": "Será que es así",
+      "duracion": 316
     },
     {
-      "titulo": "Lo Que Va a Venir",
-      "duracion": 299
+      "titulo": "Lo que va a venir",
+      "duracion": 300
     },
     {
-      "titulo": "Vagabundo Hi-Fi",
+      "titulo": "Vagabundo hi-fi",
       "duracion": 406
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721803.ca.archive.org/0/items/mbid-6deafe38-d52f-4185-aba8-160fa9d66799/mbid-6deafe38-d52f-4185-aba8-160fa9d66799-46645294842_thumb250.jpg",
+  "temasEdicion": "6deafe38-d52f-4185-aba8-160fa9d66799"
 }

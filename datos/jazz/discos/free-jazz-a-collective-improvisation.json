@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3racVIt6FlCRRz3IGTLAOG",
-    "tituloEnSpotify": "Free Jazz: A Collective Improvisation (Remastered 2014)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3racVIt6FlCRRz3IGTLAOG"
   },
   "id": "free-jazz-a-collective-improvisation",
   "titulo": "Free Jazz: A Collective Improvisation",
@@ -43,7 +41,7 @@
     {
       "musico": "cherry",
       "nombre": "Don Cherry",
-      "instrumento": "pocket corneta"
+      "instrumento": "corneta de bolsillo"
     },
     {
       "musico": null,
@@ -84,7 +82,7 @@
     "Dos cuartetos al mismo tiempo, improvisando 37 minutos: le dio nombre al estilo. Cada cuarteto suena en un canal del estéreo, y los solistas, entre ellos Dolphy, Cherry y Hubbard, improvisan mientras los otros comentan. Es el disco clave de Ornette Coleman en la etapa \"Free Jazz (1961)\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "8e921fc1-a775-3875-9f0e-55260c5f835e",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Free_Jazz:_A_Collective_Improvisation"
@@ -95,5 +93,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Free Jazz: A Collective Improvisation\"."
     }
-  ]
+  ],
+  "portada": "https://dn710204.ca.archive.org/0/items/mbid-48cec5c0-4d5d-4d77-b232-7d490e42172e/mbid-48cec5c0-4d5d-4d77-b232-7d490e42172e-26158102005_thumb250.jpg"
 }

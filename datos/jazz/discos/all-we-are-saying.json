@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4NVlIW7uOVhJH9LEhV4fmi",
-    "tituloEnSpotify": "All We Are Saying...",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4NVlIW7uOVhJH9LEhV4fmi"
   },
   "id": "all-we-are-saying",
   "titulo": "All We Are Saying",
@@ -43,7 +41,7 @@
     {
       "musico": null,
       "nombre": "Greg Leisz",
-      "instrumento": "guitarra acústica, steel guitarra"
+      "instrumento": "guitarra acústica, guitarra steel"
     },
     {
       "musico": null,
@@ -83,7 +81,7 @@
   ],
   "temas": [
     {
-      "titulo": "Across The Universe",
+      "titulo": "Across the Universe",
       "duracion": 354
     },
     {
@@ -103,11 +101,11 @@
       "duracion": 127
     },
     {
-      "titulo": "You've Got To Hide Your Love Away",
+      "titulo": "You’ve Got to Hide Your Love Away",
       "duracion": 311
     },
     {
-      "titulo": "Hold On (Hold On John)",
+      "titulo": "Hold On",
       "duracion": 236
     },
     {
@@ -127,7 +125,7 @@
       "duracion": 261
     },
     {
-      "titulo": "Number 9 Dreams (#9 Dreams)",
+      "titulo": "Number 9 Dreams",
       "duracion": 222
     },
     {
@@ -143,9 +141,11 @@
       "duracion": 413
     },
     {
-      "titulo": "Give Peace A Chance",
+      "titulo": "Give Peace a Chance",
       "duracion": 218
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710702.ca.archive.org/0/items/mbid-5481a2e0-306a-4332-b6b5-3f332a5f7921/mbid-5481a2e0-306a-4332-b6b5-3f332a5f7921-39241771787_thumb250.jpg",
+  "temasEdicion": "0fb938d0-da68-49ea-8120-2750c3f22fb7"
 }

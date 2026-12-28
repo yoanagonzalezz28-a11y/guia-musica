@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1RaM2rT7g77qN4s0T5OOv1",
-    "tituloEnSpotify": "Dear John C.",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1RaM2rT7g77qN4s0T5OOv1"
   },
   "id": "dear-john-c",
   "titulo": "Dear John C.",
@@ -59,7 +57,7 @@
     {
       "musico": "hank-jones",
       "nombre": "Hank Jones",
-      "instrumento": "piano acordeón",
+      "instrumento": "acordeón a piano",
       "nota": "temas 4, 5, 7"
     }
   ],
@@ -86,44 +84,42 @@
   "temas": [
     {
       "titulo": "Dear John C.",
-      "duracion": 236
-    },
-    {
-      "titulo": "Ballade",
-      "duracion": 323
-    },
-    {
-      "titulo": "Love Bird",
-      "duracion": 230
-    },
-    {
-      "titulo": "Everything Happens To Me",
-      "duracion": 355
+      "duracion": 234
     },
     {
       "titulo": "Smoke Rings",
-      "duracion": 222
+      "duracion": 221
     },
     {
-      "titulo": "This Love Of Mine",
-      "duracion": 264
-    },
-    {
-      "titulo": "Anthropology",
-      "duracion": 252
+      "titulo": "Love Bird",
+      "duracion": 229
     },
     {
       "titulo": "Feeling Good",
-      "duracion": 249
+      "duracion": 247
+    },
+    {
+      "titulo": "Anthropology",
+      "duracion": 251
+    },
+    {
+      "titulo": "This Love of Mine",
+      "duracion": 261
     },
     {
       "titulo": "Fantazm",
-      "duracion": 239
+      "duracion": 237
     },
     {
-      "titulo": "That Five-Four Bag",
-      "duracion": 188
+      "titulo": "Ballade",
+      "duracion": 319
+    },
+    {
+      "titulo": "Everything Happens to Me",
+      "duracion": 349
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600106.us.archive.org/14/items/mbid-3326f9bc-c7ab-4958-b70a-83cd1312e809/mbid-3326f9bc-c7ab-4958-b70a-83cd1312e809-44341115271_thumb250.jpg",
+  "temasEdicion": "4f006ff9-af25-3b34-bd27-4992e129e51a"
 }

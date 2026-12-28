@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4zVSolem7qvt6njlVAOXMz",
-    "tituloEnSpotify": "Soul Makossa",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4zVSolem7qvt6njlVAOXMz"
   },
   "id": "soul-makossa",
   "titulo": "Soul Makossa",
@@ -116,33 +114,35 @@
   ],
   "temas": [
     {
-      "titulo": "Soul Makossa",
-      "duracion": 272
-    },
-    {
-      "titulo": "Lily",
-      "duracion": 185
-    },
-    {
-      "titulo": "Dangwa (Three Points)",
-      "duracion": 363
-    },
-    {
-      "titulo": "O Boso",
-      "duracion": 324
-    },
-    {
-      "titulo": "New-Bell (Hard Pulsation)",
+      "titulo": "New Bell",
       "duracion": 411
     },
     {
-      "titulo": "Nights In Zeralda",
+      "titulo": "Nights in Zeralda",
       "duracion": 278
     },
     {
       "titulo": "Hibiscus",
-      "duracion": 377
+      "duracion": 383
+    },
+    {
+      "titulo": "Dangwa",
+      "duracion": 360
+    },
+    {
+      "titulo": "Lily",
+      "duracion": 182
+    },
+    {
+      "titulo": "Soul Makossa",
+      "duracion": 270
+    },
+    {
+      "titulo": "Oboso",
+      "duracion": 323
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600606.us.archive.org/9/items/mbid-1980ea21-61cd-4881-82bb-a1c0e428f432/mbid-1980ea21-61cd-4881-82bb-a1c0e428f432-15244647137_thumb250.jpg",
+  "temasEdicion": "1980ea21-61cd-4881-82bb-a1c0e428f432"
 }

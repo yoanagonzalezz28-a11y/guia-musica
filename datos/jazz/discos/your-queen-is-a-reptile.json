@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4pxnDGBdoGu88h8ZInX5f5",
-    "tituloEnSpotify": "Your Queen Is A Reptile",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4pxnDGBdoGu88h8ZInX5f5"
   },
   "id": "your-queen-is-a-reptile",
   "titulo": "Your Queen Is a Reptile",
@@ -67,7 +65,7 @@
       "musico": null,
       "nombre": "Congo Natty",
       "instrumento": "voz",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": "moses-boyd",
@@ -85,13 +83,13 @@
       "musico": null,
       "nombre": "Pete Wareham",
       "instrumento": "saxo",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": "nubya",
       "nombre": "Nubya Garcia",
       "instrumento": "saxo",
-      "nota": "temas 7"
+      "nota": "tema 7"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -117,40 +115,42 @@
   "temas": [
     {
       "titulo": "My Queen Is Ada Eastman",
-      "duracion": 400
+      "duracion": 401
     },
     {
       "titulo": "My Queen Is Mamie Phipps Clark",
-      "duracion": 330
+      "duracion": 331
     },
     {
       "titulo": "My Queen Is Harriet Tubman",
-      "duracion": 338
+      "duracion": 340
     },
     {
       "titulo": "My Queen Is Anna Julia Cooper",
-      "duracion": 305
+      "duracion": 307
     },
     {
       "titulo": "My Queen Is Angela Davis",
-      "duracion": 394
+      "duracion": 395
     },
     {
-      "titulo": "My Queen Is Nanny Of The Maroons",
-      "duracion": 402
+      "titulo": "My Queen Is Nanny of the Maroons",
+      "duracion": 404
     },
     {
       "titulo": "My Queen Is Yaa Asantewaa",
-      "duracion": 422
+      "duracion": 424
     },
     {
       "titulo": "My Queen Is Albertina Sisulu",
-      "duracion": 315
+      "duracion": 319
     },
     {
       "titulo": "My Queen Is Doreen Lawrence",
-      "duracion": 408
+      "duracion": 407
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721800.ca.archive.org/0/items/mbid-7ac02e18-decf-4003-8b79-c035ae1a8fb8/mbid-7ac02e18-decf-4003-8b79-c035ae1a8fb8-19544207848_thumb250.jpg",
+  "temasEdicion": "0e164f6b-92c6-44ae-8402-7f64105cfa80"
 }

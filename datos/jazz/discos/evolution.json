@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4lybhjIqqPtLb5xV8sXg3x",
-    "tituloEnSpotify": "Evolution (Remastered)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4lybhjIqqPtLb5xV8sXg3x"
   },
   "id": "evolution",
   "titulo": "Evolution",
@@ -98,20 +96,22 @@
   "temas": [
     {
       "titulo": "Air Raid",
-      "duracion": 560
+      "duracion": 555
     },
     {
       "titulo": "Evolution",
-      "duracion": 744
+      "duracion": 740
     },
     {
       "titulo": "The Coaster",
-      "duracion": 700
+      "duracion": 696
     },
     {
-      "titulo": "Monk In Wonderland",
+      "titulo": "Monk in Wonderland",
       "duracion": 474
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601508.us.archive.org/25/items/mbid-3a9f7bbe-bb61-47ce-866c-ac28f26ca23c/mbid-3a9f7bbe-bb61-47ce-866c-ac28f26ca23c-15728160827_thumb250.jpg",
+  "temasEdicion": "2259f646-6156-4682-8975-c3f1f50ce52a"
 }

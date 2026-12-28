@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/46VoobaZCtFPReElOHFEqq",
-    "tituloEnSpotify": "JuJu",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/46VoobaZCtFPReElOHFEqq"
   },
   "id": "juju",
   "titulo": "JuJu",
@@ -88,36 +86,30 @@
   "temas": [
     {
       "titulo": "Juju",
-      "duracion": 516
+      "duracion": 512
     },
     {
       "titulo": "Deluge",
-      "duracion": 414
+      "duracion": 412
     },
     {
-      "titulo": "House Of Jade",
-      "duracion": 414
+      "titulo": "House of Jade",
+      "duracion": 412
     },
     {
       "titulo": "Mahjong",
       "duracion": 464
     },
     {
-      "titulo": "Yes Or No",
-      "duracion": 399
+      "titulo": "Yes or No",
+      "duracion": 398
     },
     {
-      "titulo": "Twelve More Bars To Go",
-      "duracion": 331
-    },
-    {
-      "titulo": "Juju - Alternate Take",
-      "duracion": 471
-    },
-    {
-      "titulo": "House Of Jade - Alternate Take",
-      "duracion": 399
+      "titulo": "Twelve More Bars to Go",
+      "duracion": 329
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711203.ca.archive.org/0/items/mbid-6212044d-287e-4740-a50a-7f589856a818/mbid-6212044d-287e-4740-a50a-7f589856a818-15724302888_thumb250.jpg",
+  "temasEdicion": "6212044d-287e-4740-a50a-7f589856a818"
 }

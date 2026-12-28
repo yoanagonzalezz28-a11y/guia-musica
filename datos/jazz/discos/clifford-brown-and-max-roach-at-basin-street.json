@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6PuVuJwyxyBZXMz73teSoV",
-    "tituloEnSpotify": "Clifford Brown And Max Roach At Basin Street (Expanded Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6PuVuJwyxyBZXMz73teSoV"
   },
   "id": "clifford-brown-and-max-roach-at-basin-street",
   "titulo": "Clifford Brown and Max Roach at Basin Street",
@@ -94,20 +92,24 @@
   ],
   "temas": [
     {
-      "titulo": "What Is This Thing Called Love",
-      "duracion": 453
+      "titulo": "What Is This Thing Called Love?",
+      "duracion": 454
     },
     {
-      "titulo": "Love Is A Many Splendored Thing",
+      "titulo": "Love Is a Many Splendored Thing",
       "duracion": 254
     },
     {
       "titulo": "I'll Remember April",
-      "duracion": 553
+      "duracion": 551
+    },
+    {
+      "titulo": "Step Lightly",
+      "duracion": 212
     },
     {
       "titulo": "Powell's Prances",
-      "duracion": 208
+      "duracion": 207
     },
     {
       "titulo": "Time",
@@ -115,12 +117,10 @@
     },
     {
       "titulo": "The Scene Is Clean",
-      "duracion": 365
-    },
-    {
-      "titulo": "Gertrude's Bounce",
-      "duracion": 249
+      "duracion": 364
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711306.ca.archive.org/0/items/mbid-819fb2ac-5327-4001-b0d7-2fa0e91e67b7/mbid-819fb2ac-5327-4001-b0d7-2fa0e91e67b7-15658644470_thumb250.jpg",
+  "temasEdicion": "819fb2ac-5327-4001-b0d7-2fa0e91e67b7"
 }

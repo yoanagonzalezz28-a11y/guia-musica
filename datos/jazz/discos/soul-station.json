@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/731OW49heGHCMrMOREHYlY",
-    "tituloEnSpotify": "Soul Station",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/731OW49heGHCMrMOREHYlY"
   },
   "id": "soul-station",
   "titulo": "Soul Station",
@@ -78,29 +76,31 @@
   ],
   "temas": [
     {
-      "titulo": "Remember - 1999/ Remastered",
-      "duracion": 342
+      "titulo": "Remember",
+      "duracion": 337
     },
     {
-      "titulo": "This I Dig Of You - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 386
+      "titulo": "This I Dig of You",
+      "duracion": 392
     },
     {
-      "titulo": "Dig Dis - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 369
+      "titulo": "Dig Dis",
+      "duracion": 368
     },
     {
-      "titulo": "Split Feelin's - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 296
+      "titulo": "Split Feelin’s",
+      "duracion": 292
     },
     {
-      "titulo": "Soul Station - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 547
+      "titulo": "Soul Station",
+      "duracion": 543
     },
     {
-      "titulo": "If I Should Lose You - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 311
+      "titulo": "If I Should Lose You",
+      "duracion": 306
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720004.ca.archive.org/0/items/mbid-2e487662-a72b-4d4d-938d-c43de201b52a/mbid-2e487662-a72b-4d4d-938d-c43de201b52a-44322087238_thumb250.jpg",
+  "temasEdicion": "836eaf00-4501-426b-b195-29c1f7e33e25"
 }

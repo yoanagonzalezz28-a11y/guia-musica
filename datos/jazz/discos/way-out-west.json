@@ -48,8 +48,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/329FlHJbEbhUKkv0TmOULH",
-    "tituloEnSpotify": "Way Out West"
+    "url": "https://open.spotify.com/album/329FlHJbEbhUKkv0TmOULH"
   },
   "ids": {
     "musicbrainz": "2e0a64d0-4788-3951-abac-7c42f53fca6f",
@@ -82,44 +81,34 @@
   ],
   "temas": [
     {
-      "titulo": "I'm An Old Cowhand",
-      "duracion": 339
-    },
-    {
-      "titulo": "I'm An Old Cowhand - Alternate Take",
-      "duracion": 609
+      "titulo": "I'm an Old Cowhand",
+      "duracion": 343
     },
     {
       "titulo": "Solitude",
-      "duracion": 470
+      "duracion": 472
     },
     {
       "titulo": "Come, Gone",
-      "duracion": 469
-    },
-    {
-      "titulo": "Come, Gone - Alternate Take",
-      "duracion": 628
+      "duracion": 471
     },
     {
       "titulo": "Wagon Wheels",
-      "duracion": 609
+      "duracion": 610
     },
     {
       "titulo": "There Is No Greater Love",
-      "duracion": 314
+      "duracion": 316
     },
     {
       "titulo": "Way Out West",
-      "duracion": 388
-    },
-    {
-      "titulo": "Way Out West - Alternate Take",
-      "duracion": 398
+      "duracion": 389
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn710700.ca.archive.org/0/items/mbid-2d92e86b-2c10-4d3a-8984-9987a76b7a84/mbid-2d92e86b-2c10-4d3a-8984-9987a76b7a84-4875273481_thumb250.jpg",
+  "temasEdicion": "2d92e86b-2c10-4d3a-8984-9987a76b7a84"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3oeavlFnbsS7L17R8Irxyv",
-    "tituloEnSpotify": "Not So Dukish",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3oeavlFnbsS7L17R8Irxyv"
   },
   "id": "not-so-dukish",
   "titulo": "Not So Dukish",
@@ -103,37 +101,39 @@
   ],
   "temas": [
     {
-      "titulo": "M. H. R.",
-      "duracion": 359
+      "titulo": "M.H.R.",
+      "duracion": 368
     },
     {
       "titulo": "Broadway Babe",
-      "duracion": 164
+      "duracion": 169
     },
     {
-      "titulo": "Three And Six",
-      "duracion": 142
+      "titulo": "Three and Six",
+      "duracion": 148
     },
     {
       "titulo": "Not So Dukish",
-      "duracion": 473
+      "duracion": 485
     },
     {
       "titulo": "Central Park Swing",
-      "duracion": 205
+      "duracion": 209
     },
     {
       "titulo": "Preacher Blues",
-      "duracion": 504
+      "duracion": 520
     },
     {
       "titulo": "Jeep Bounced Back",
-      "duracion": 216
+      "duracion": 223
     },
     {
       "titulo": "The Last Time I Saw Paris",
-      "duracion": 175
+      "duracion": 182
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711203.ca.archive.org/0/items/mbid-e05f4be2-efde-438e-917c-09c92f14a26f/mbid-e05f4be2-efde-438e-917c-09c92f14a26f-5719280700_thumb250.jpg",
+  "temasEdicion": "e05f4be2-efde-438e-917c-09c92f14a26f"
 }

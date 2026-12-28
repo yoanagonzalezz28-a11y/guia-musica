@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4PdHoVfinDBf2HIyQbpHQG",
-    "tituloEnSpotify": "Black Voices",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4PdHoVfinDBf2HIyQbpHQG"
   },
   "id": "black-voices",
   "titulo": "Black Voices",
@@ -45,13 +43,13 @@
       "musico": null,
       "nombre": "Gary “Mudbone” Cooper",
       "instrumento": "voz",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Loïc Dury",
       "instrumento": "batería",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
@@ -63,7 +61,7 @@
       "musico": null,
       "nombre": "Doctor L",
       "instrumento": "percusión",
-      "nota": "temas 5"
+      "nota": "tema 5"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -96,7 +94,7 @@
       "duracion": 355
     },
     {
-      "titulo": "Black Voices - Wawwp Mix",
+      "titulo": "Black Voices (We Are What We Play mix)",
       "duracion": 455
     },
     {
@@ -104,7 +102,7 @@
       "duracion": 492
     },
     {
-      "titulo": "Asiko - In A Silent Mix",
+      "titulo": "Asiko: In a Silent Mix",
       "duracion": 569
     },
     {
@@ -112,9 +110,11 @@
       "duracion": 349
     },
     {
-      "titulo": "Ariya",
+      "titulo": "Ariya (psychejuju mix)",
       "duracion": 422
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711103.ca.archive.org/0/items/mbid-e7a90c9c-4a03-48d4-ab57-dfac11effc9c/mbid-e7a90c9c-4a03-48d4-ab57-dfac11effc9c-45606544564_thumb250.jpg",
+  "temasEdicion": "e7a90c9c-4a03-48d4-ab57-dfac11effc9c"
 }

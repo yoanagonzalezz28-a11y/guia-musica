@@ -13,8 +13,7 @@
   "lugar": "A & R, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3JvFflPIx7bB6lJ4qId2Er",
-    "tituloEnSpotify": "Getz / Gilberto"
+    "url": "https://open.spotify.com/album/3JvFflPIx7bB6lJ4qId2Er"
   },
   "id": "getz-gilberto",
   "titulo": "Getz/Gilberto",
@@ -70,7 +69,7 @@
     "El disco que llevó la bossa nova al mundo. Astrud Gilberto canta en inglés \"The Girl from Ipanema\", que ganó el Grammy a la grabación del año. El disco ganó el Grammy al álbum del año, y fue apenas la segunda vez que lo lograba un disco de jazz. La bossa nova no salió del jazz, como a veces se dice: la guitarra de João Gilberto viene del samba, aunque los dos mundos se encontraron enseguida."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "b248d212-aace-3c3e-a23d-e13aaac1f87a",
     "discogsMaster": null,
     "wikidata": "Q1010134",
     "wikipedia": "Getz/Gilberto"
@@ -89,45 +88,39 @@
   ],
   "temas": [
     {
-      "titulo": "The Girl From Ipanema",
-      "duracion": 325
+      "titulo": "The Girl from Ipanema",
+      "duracion": 316
     },
     {
       "titulo": "Doralice",
       "duracion": 166
     },
     {
-      "titulo": "Para Machuchar Meu Coracao",
+      "titulo": "Para machucar meu coração",
       "duracion": 306
     },
     {
       "titulo": "Desafinado",
-      "duracion": 256
+      "duracion": 244
     },
     {
-      "titulo": "Corcovado (Quiet Nights Of Quiet Stars)",
+      "titulo": "Corcovado",
       "duracion": 257
     },
     {
-      "titulo": "Só Danço Samba",
-      "duracion": 226
+      "titulo": "Só danço samba",
+      "duracion": 214
     },
     {
-      "titulo": "O Grande Amor",
+      "titulo": "O grande amor",
       "duracion": 327
     },
     {
-      "titulo": "Vivo Sonhando",
-      "duracion": 184
-    },
-    {
-      "titulo": "The Girl From Ipanema - Single Version",
-      "duracion": 175
-    },
-    {
-      "titulo": "Corcovado (Quiet Nights Of Quiet Stars) - Single Version",
-      "duracion": 141
+      "titulo": "Vivo sonhando",
+      "duracion": 173
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710700.ca.archive.org/0/items/mbid-3dbe8250-a4e4-4bc4-a32c-db0e3a88375d/mbid-3dbe8250-a4e4-4bc4-a32c-db0e3a88375d-3742799884_thumb250.jpg",
+  "temasEdicion": "3dbe8250-a4e4-4bc4-a32c-db0e3a88375d"
 }

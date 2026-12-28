@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7Jv86LD9UZnn4qK9NlEPMP",
-    "tituloEnSpotify": "Marsalis Plays Monk - Standard Time Vol. 4",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7Jv86LD9UZnn4qK9NlEPMP"
   },
   "id": "marsalis-plays-monk-standard-time-vol-4",
   "titulo": "Marsalis Plays Monk: Standard Time Vol. 4",
@@ -89,7 +87,7 @@
     "Temas de Monk para septeto, con arreglos llenos de humor. Es parte de la serie *Standard Time*, en la que Marsalis revisa el repertorio clásico del jazz. En la ficha de Wynton Marsalis es el disco que representa la etapa \"Neotradicionalismo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "eb4023cd-d25b-33e0-a8cc-bb1cd5d0714c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Standard_Time,_Vol._4:_Marsalis_Plays_Monk"
@@ -104,60 +102,62 @@
   "temas": [
     {
       "titulo": "Thelonious",
-      "duracion": 291
+      "duracion": 295
     },
     {
       "titulo": "Evidence",
-      "duracion": 266
+      "duracion": 270
     },
     {
       "titulo": "We See",
-      "duracion": 200
+      "duracion": 204
     },
     {
       "titulo": "Monk's Mood",
-      "duracion": 182
+      "duracion": 185
     },
     {
       "titulo": "Worry Later",
-      "duracion": 375
+      "duracion": 380
     },
     {
-      "titulo": "Four In One",
-      "duracion": 349
+      "titulo": "Four in One",
+      "duracion": 353
     },
     {
       "titulo": "Reflections",
-      "duracion": 375
+      "duracion": 379
     },
     {
       "titulo": "In Walked Monk",
-      "duracion": 263
+      "duracion": 267
     },
     {
       "titulo": "Hackensack",
-      "duracion": 184
+      "duracion": 188
     },
     {
       "titulo": "Let's Cool One",
-      "duracion": 251
+      "duracion": 256
     },
     {
       "titulo": "Brilliant Corners",
-      "duracion": 290
+      "duracion": 294
     },
     {
       "titulo": "Brake's Sake",
-      "duracion": 419
+      "duracion": 423
     },
     {
       "titulo": "Ugly Beauty",
-      "duracion": 158
+      "duracion": 163
     },
     {
       "titulo": "Green Chimneys",
       "duracion": 282
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710005.ca.archive.org/0/items/mbid-8606b2bf-61ff-452d-bf10-ec423c0ad940/mbid-8606b2bf-61ff-452d-bf10-ec423c0ad940-34557344334_thumb250.jpg",
+  "temasEdicion": "b07e08ca-4d14-4a1f-89ed-512928fc3705"
 }

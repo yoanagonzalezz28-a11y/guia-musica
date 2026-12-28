@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/42pF6nEEpl7Y9WbDNlrtst",
-    "tituloEnSpotify": "Soul Español",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/42pF6nEEpl7Y9WbDNlrtst"
   },
   "id": "soul-espanol",
   "titulo": "Soul Español",
@@ -78,11 +76,11 @@
   ],
   "temas": [
     {
-      "titulo": "Mas Que Nada",
+      "titulo": "Mas que nada",
       "duracion": 148
     },
     {
-      "titulo": "Manha De Carnaval",
+      "titulo": "Manhã de carnaval",
       "duracion": 225
     },
     {
@@ -102,7 +100,7 @@
       "duracion": 145
     },
     {
-      "titulo": "Amanha",
+      "titulo": "Amanhã (Tomorrow)",
       "duracion": 262
     },
     {
@@ -114,9 +112,11 @@
       "duracion": 200
     },
     {
-      "titulo": "Samba De Orfeu",
+      "titulo": "Samba de Orfeu",
       "duracion": 231
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711003.ca.archive.org/0/items/mbid-75105e67-f317-47c7-8f56-846d67474bdb/mbid-75105e67-f317-47c7-8f56-846d67474bdb-22297754799_thumb250.jpg",
+  "temasEdicion": "75105e67-f317-47c7-8f56-846d67474bdb"
 }

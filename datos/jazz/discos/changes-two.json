@@ -13,9 +13,7 @@
   "lugar": "Atlantic Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7o9hJ8konXzGt6nKLy3MuX",
-    "tituloEnSpotify": "Changes Two",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7o9hJ8konXzGt6nKLy3MuX"
   },
   "id": "changes-two",
   "titulo": "Changes Two",
@@ -106,11 +104,11 @@
   "temas": [
     {
       "titulo": "Free Cell Block F, 'Tis Nazi U.S.A.",
-      "duracion": 413
+      "duracion": 416
     },
     {
       "titulo": "Orange Was the Color of Her Dress, Then Silk Blue",
-      "duracion": 1049
+      "duracion": 1052
     },
     {
       "titulo": "Black Bats and Poles",
@@ -118,12 +116,14 @@
     },
     {
       "titulo": "Duke Ellington's Sound of Love",
-      "duracion": 253
+      "duracion": 255
     },
     {
       "titulo": "For Harry Carney",
-      "duracion": 480
+      "duracion": 479
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia903209.us.archive.org/20/items/mbid-62a15b52-d1b3-4e68-9185-139214f01031/mbid-62a15b52-d1b3-4e68-9185-139214f01031-26383442313_thumb250.jpg",
+  "temasEdicion": "62a15b52-d1b3-4e68-9185-139214f01031"
 }

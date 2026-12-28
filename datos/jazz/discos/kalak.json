@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1vcrQSGBQbL5wGeUrNaZAw",
-    "tituloEnSpotify": "KALAK",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1vcrQSGBQbL5wGeUrNaZAw"
   },
   "id": "kalak",
   "titulo": "KALAK",
@@ -69,7 +67,7 @@
     "Batería y tabla con electrónica, en temas de ritmos superpuestos. Korwar se crió en India y vive en Londres, y el disco piensa el presente y el futuro desde esa diáspora. Es el disco clave de Sarathy Korwar en la etapa \"Jazz del mundo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "e725f103-4782-42e2-87f1-268657445967",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -80,5 +78,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn710204.ca.archive.org/0/items/mbid-87e34299-ad9a-4a79-80ed-b433c5c92189/mbid-87e34299-ad9a-4a79-80ed-b433c5c92189-33935562709_thumb250.jpg"
 }

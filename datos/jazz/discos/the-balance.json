@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7wV98ytkf55BxvrzQIbzNg",
-    "tituloEnSpotify": "The Balance",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7wV98ytkf55BxvrzQIbzNg"
   },
   "id": "the-balance",
   "titulo": "The Balance",
@@ -82,7 +80,7 @@
       "musico": null,
       "nombre": "Adam Glasser",
       "instrumento": "armónica",
-      "nota": "temas 10"
+      "nota": "tema 10"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -127,7 +125,7 @@
       "duracion": 213
     },
     {
-      "titulo": "Song For Sathima",
+      "titulo": "Song for Sathima",
       "duracion": 251
     },
     {
@@ -147,5 +145,7 @@
       "duracion": 184
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721902.ca.archive.org/0/items/mbid-6b77ac06-d043-4611-8944-9deee26ebb12/mbid-6b77ac06-d043-4611-8944-9deee26ebb12-31120636329_thumb250.jpg",
+  "temasEdicion": "6b77ac06-d043-4611-8944-9deee26ebb12"
 }

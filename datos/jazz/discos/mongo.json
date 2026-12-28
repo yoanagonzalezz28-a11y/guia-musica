@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/78CXHLaurGAbMI4meikErD",
-    "tituloEnSpotify": "Mongo",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/78CXHLaurGAbMI4meikErD"
   },
   "id": "mongo",
   "titulo": "Mongo",
@@ -104,7 +102,7 @@
     "La primera grabación de \"Afro Blue\". Santamaría toca la conga con un grupo de percusión y jazz, en temas de rumba y jazz latino. Es el disco clave de Mongo Santamaría en la etapa \"Jazz latino\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "c7aa0cbf-9870-3ce2-8517-6a18d93ae2d5",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -115,5 +113,6 @@
       "acceso": "completa",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn710200.ca.archive.org/0/items/mbid-b0898864-6120-49b1-b06a-a6d0cea23cd3/mbid-b0898864-6120-49b1-b06a-a6d0cea23cd3-39976639197_thumb250.jpg"
 }

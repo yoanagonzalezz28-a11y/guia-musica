@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5HCi1WVOT9SGks2deeceFu",
-    "tituloEnSpotify": "Empyrean Isles (Expanded Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5HCi1WVOT9SGks2deeceFu"
   },
   "id": "empyrean-isles",
   "titulo": "Empyrean Isles",
@@ -78,29 +76,23 @@
   ],
   "temas": [
     {
-      "titulo": "One Finger Snap - Remastered",
-      "duracion": 441
+      "titulo": "One Finger Snap",
+      "duracion": 442
     },
     {
-      "titulo": "Oliloqui Valley - Remastered",
+      "titulo": "Oliloqui Valley",
       "duracion": 511
     },
     {
-      "titulo": "Cantaloupe Island - Remastered 1999/Rudy Van Gelder Edition",
+      "titulo": "Cantaloupe Island",
       "duracion": 334
     },
     {
-      "titulo": "The Egg - Remastered",
+      "titulo": "The Egg",
       "duracion": 841
-    },
-    {
-      "titulo": "One Finger Snap - Alternate Take / Remastered",
-      "duracion": 457
-    },
-    {
-      "titulo": "Oliloqui Valley - Alternate Take / Remastered",
-      "duracion": 647
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710205.ca.archive.org/0/items/mbid-8ba768fb-aaf5-45e3-8b20-cd0a42a49bfb/mbid-8ba768fb-aaf5-45e3-8b20-cd0a42a49bfb-32382371165_thumb250.jpg",
+  "temasEdicion": "3796e346-e40b-4334-b306-b8cf96dafcd2"
 }

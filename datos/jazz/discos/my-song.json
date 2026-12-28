@@ -14,9 +14,7 @@
   "lugar": "Talent, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6ID17PzjagQlFsc1KFha5v",
-    "tituloEnSpotify": "My Song",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6ID17PzjagQlFsc1KFha5v"
   },
   "id": "my-song",
   "titulo": "My Song",
@@ -84,7 +82,7 @@
   "temas": [
     {
       "titulo": "Questar",
-      "duracion": 550
+      "duracion": 551
     },
     {
       "titulo": "My Song",
@@ -92,11 +90,11 @@
     },
     {
       "titulo": "Tabarka",
-      "duracion": 551
+      "duracion": 552
     },
     {
       "titulo": "Country",
-      "duracion": 301
+      "duracion": 300
     },
     {
       "titulo": "Mandala",
@@ -104,8 +102,10 @@
     },
     {
       "titulo": "The Journey Home",
-      "duracion": 634
+      "duracion": 637
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710303.ca.archive.org/0/items/mbid-1206aebc-1f05-4157-b26c-d69eb3f9b9c7/mbid-1206aebc-1f05-4157-b26c-d69eb3f9b9c7-2467575292_thumb250.jpg",
+  "temasEdicion": "1206aebc-1f05-4157-b26c-d69eb3f9b9c7"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7DOxP9bCymrwtsE3sXZ2rp",
-    "tituloEnSpotify": "Oscar Peterson Trio Plus One",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7DOxP9bCymrwtsE3sXZ2rp"
   },
   "id": "oscar-peterson-trio-plus-one",
   "titulo": "Oscar Peterson Trio Plus One",
@@ -64,7 +62,7 @@
     "Con el trompetista Clark Terry, que además canta en \"Mumbles\": swing alegre y lleno de humor. Peterson toca con su trío y Terry en trompeta y voz, con mucho swing. Está entre los discos esenciales de Oscar Peterson."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1a06ee47-42ec-332c-bc4b-d1120b2d8496",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -78,45 +76,47 @@
   ],
   "temas": [
     {
-      "titulo": "Brotherhood Of Man",
-      "duracion": 215
+      "titulo": "Brotherhood of Man",
+      "duracion": 236
     },
     {
       "titulo": "Jim",
-      "duracion": 181
+      "duracion": 184
     },
     {
-      "titulo": "Blues For Smedley",
-      "duracion": 414
+      "titulo": "Blues for Smedley",
+      "duracion": 422
     },
     {
       "titulo": "Roundalay",
-      "duracion": 235
+      "duracion": 239
     },
     {
       "titulo": "Mumbles",
-      "duracion": 120
+      "duracion": 121
     },
     {
-      "titulo": "Mack The Knife",
-      "duracion": 316
+      "titulo": "Mack the Knife",
+      "duracion": 308
     },
     {
-      "titulo": "They Didn't Believe Me",
-      "duracion": 258
+      "titulo": "They Didn’t Believe Me",
+      "duracion": 265
     },
     {
-      "titulo": "Squeaky's Blues",
-      "duracion": 208
+      "titulo": "Squeaky’s Blues",
+      "duracion": 213
     },
     {
-      "titulo": "I Want A Little Girl",
-      "duracion": 309
+      "titulo": "I Want a Little Girl",
+      "duracion": 315
     },
     {
       "titulo": "Incoherent Blues",
-      "duracion": 162
+      "duracion": 165
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721605.ca.archive.org/0/items/mbid-bd88e85d-51c2-4af2-a355-21df04c77b48/mbid-bd88e85d-51c2-4af2-a355-21df04c77b48-26464503727_thumb250.jpg",
+  "temasEdicion": "bd36938e-9aad-4c11-a51c-f59408af1b48"
 }

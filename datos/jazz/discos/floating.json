@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1t59MaIbC4hOUyu4XqK9b4",
-    "tituloEnSpotify": "Floating",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1t59MaIbC4hOUyu4XqK9b4"
   },
   "id": "floating",
   "titulo": "Floating",
@@ -73,7 +71,7 @@
   ],
   "temas": [
     {
-      "titulo": "You & The Night & The Music",
+      "titulo": "You & the Night & the Music",
       "duracion": 342
     },
     {
@@ -81,27 +79,27 @@
       "duracion": 349
     },
     {
-      "titulo": "West Virginia Rose",
+      "titulo": "West Virginia Rose (for Florette & Roslyn)",
       "duracion": 122
     },
     {
-      "titulo": "Home Fries",
+      "titulo": "Home Fries (for John Hébert)",
       "duracion": 352
     },
     {
-      "titulo": "Far Away",
+      "titulo": "Far Away (for Shimrit)",
       "duracion": 395
     },
     {
-      "titulo": "Arcata",
+      "titulo": "Arcata (for Esperanza)",
       "duracion": 387
     },
     {
-      "titulo": "A Speech to the Sea",
+      "titulo": "A Speech to the Sea (for Maaria)",
       "duracion": 424
     },
     {
-      "titulo": "Autumn Haze",
+      "titulo": "Autumn Haze (for Kevin Hays)",
       "duracion": 366
     },
     {
@@ -113,5 +111,6 @@
       "duracion": 410
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "23298136-4811-44e1-a29f-67be868f6f14"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2bJ8DLdnxhvfGf0W4myuVr",
-    "tituloEnSpotify": "Warne Marsh",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2bJ8DLdnxhvfGf0W4myuVr"
   },
   "id": "warne-marsh",
   "titulo": "Warne Marsh",
@@ -44,7 +42,7 @@
       "musico": null,
       "nombre": "Ronnie Ball",
       "instrumento": "piano",
-      "nota": "temas tracks 1, 3"
+      "nota": "temas 1, 3"
     },
     {
       "musico": "chambers",
@@ -65,7 +63,7 @@
     "Un tenor sutil, de líneas largas y frías, sobre una sección rítmica de hard bop. Lo acompañan Ronnie Ball, Paul Chambers y Philly Joe Jones, y el contraste entre la escuela de Tristano y esa base es lo más interesante. En la ficha de Warne Marsh es el disco que representa la etapa \"Cool\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "db9e18c4-9dbb-4c29-a99a-8910c8a4f418",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Warne_Marsh_(album)"
@@ -76,5 +74,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Warne Marsh (album)\"."
     }
-  ]
+  ],
+  "portada": "https://ia601907.us.archive.org/7/items/mbid-b8423dc3-738b-4eca-bf4f-21505d5f7541/mbid-b8423dc3-738b-4eca-bf4f-21505d5f7541-26101921280_thumb250.jpg"
 }

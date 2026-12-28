@@ -169,16 +169,6 @@ for (const [id, r] of Object.entries(res)) {
   else if (aceptable(d, r.titulo, r.anio)) res[id] = { ...r, estado: 'similitud', criterio: 2 };
   else delete res[id];
 }
-// Los aplicados por similitud se vuelven a juzgar con el criterio vigente. Si ya no pasan, el disco vuelve al link
-// de búsqueda y se busca de nuevo (el 15/11/2026 así se corrigieron los que había dejado pasar un error en la regla de números).
-for (const f of fs.readdirSync(`${J}/discos`)) {
-  const d = leer(`${J}/discos/${f}`);
-  if (!d.spotify.porSimilitud || aceptable(d, d.spotify.tituloEnSpotify, res[d.id]?.anio)) continue;
-  console.log(`Se deshace por similitud: ${d.titulo} → ${d.spotify.tituloEnSpotify}`);
-  d.spotify = { estado: 'busqueda', consulta: `${d.titulo} ${d.credito}` };
-  fs.writeFileSync(`${J}/discos/${f}`, JSON.stringify(d, null, 2) + '\n');
-  delete res[d.id];
-}
 // Los que no aparecieron con el criterio viejo se vuelven a buscar una vez con el nuevo.
 for (const [id, r] of Object.entries(res)) if (r.estado === 'no' && r.criterio !== 2) delete res[id];
 
@@ -212,16 +202,15 @@ try {
 guardar();
 
 // ---------- Aplicar y escribir la lista ----------
-let aplicados = 0; const dudosos = [], sin = [], pendientes = [], similitud = [];
+let aplicados = 0; const dudosos = [], sin = [], pendientes = [];
 for (const d of discos()) {
   if (['verificado', 'fuera'].includes(d.spotify.estado)) continue;
   const r = res[d.id];
   const x = { d, importancia: importanciaDe(d), motivo: esencial.get(d.id) || clave.get(d.id) || cinco.get(d.id) || (d.corrientes[0] ? `discografía de ${nombreC[d.corrientes[0]]}` : ''), r };
   if (r?.estado === 'seguro' || r?.estado === 'similitud') {
-    // "porSimilitud" queda solo en los datos: el sitio no lo muestra.
-    d.spotify = { estado: 'verificado', url: r.url, tituloEnSpotify: r.titulo, via: 'api-spotify', ...(r.estado === 'similitud' ? { porSimilitud: true } : {}) };
+    // En la ficha queda solo el link: las condiciones de Spotify no dejan guardar datos de su API.
+    d.spotify = { estado: 'verificado', url: r.url };
     fs.writeFileSync(`${J}/discos/${d.id}.json`, JSON.stringify(d, null, 2) + '\n'); aplicados++;
-    if (r.estado === 'similitud') similitud.push(x);
   } else if (r?.estado === 'dudoso') dudosos.push(x);
   else if (r?.estado === 'no') sin.push(x);
   else pendientes.push(x);
@@ -232,32 +221,17 @@ const cuenta = (l, k) => l.filter(x => x.importancia === k).length;
 const resumen = l => `${l.length} (${cuenta(l, 'Alta')} alta, ${cuenta(l, 'Media')} media, ${cuenta(l, 'Baja')} baja)`;
 const limpio = s => String(s).replace(/\|/g, '/');
 const fila = x => `| ${limpio(x.d.titulo)} | ${limpio(x.d.credito)} | ${x.d.edicion.anio} | ${x.importancia} | ${x.motivo} |`;
-const totalApi = discos().filter(d => d.spotify.via === 'api-spotify').length;
-const totalSimilitud = discos().filter(d => d.spotify.porSimilitud).length;
-// Muestra para revisar: uno de cada tantos, para que entren unos veinte.
-const todosSimilitud = discos().filter(d => d.spotify.porSimilitud).sort((a, b) => a.edicion.anio - b.edicion.anio);
-const paso = Math.max(1, Math.ceil(todosSimilitud.length / 20));
-const muestra = todosSimilitud.filter((_, i) => i % paso === 0);
 fs.writeFileSync(DOC, `# Discos sin link exacto de Spotify
 
 Actualizado el ${new Date().toISOString().slice(0, 10)} con \`npm run spotify\` (búsqueda en la API de Spotify).
 
-- **Encontrados y aplicados con la API:** ${totalApi}, de los cuales ${totalSimilitud} se aplicaron por similitud.
 - **Dudosos, para revisar:** ${resumen(dudosos)}. No se aplicaron.
 - **Sin aparecer:** ${resumen(sin)}.
 - **En YouTube, en el canal oficial del sello (YouTube Music):** ${discos().filter(d => d.spotify.via === 'youtube-music').length}. Son discos de importancia alta que no están en Spotify; el botón dice "YouTube".${pendientes.length ? `\n- **Todavía sin buscar:** ${pendientes.length}. Spotify limitó las consultas; hay que volver a correr \`npm run spotify\`${limitado ? ` después del ${limitado}` : ''}.` : ''}
 
-Cómo se buscó: por artista y título, con variantes (sin subtítulo, sin "Vol.", con el título original, sin los agregados de reedición o edición ampliada) y con el nombre del líder cuando el crédito es de un grupo. Desde el 10/11/2026 se aplica directo si coincide el artista y el título es muy parecido (sin importar subtítulos, "Remastered", "Deluxe", "Vol.", tildes, mayúsculas ni el orden de las palabras), incluidas las reediciones y versiones ampliadas. Esos casos quedan marcados en los datos como \`porSimilitud\`; el sitio no lo muestra. Un simple solo se acepta si el disco del banco es anterior a 1950.
+Cómo se buscó: por artista y título, con variantes (sin subtítulo, sin "Vol.", con el título original, sin los agregados de reedición o edición ampliada) y con el nombre del líder cuando el crédito es de un grupo. Se aplica directo si coincide el artista y el título es muy parecido. Un simple solo se acepta si el disco del banco es anterior a 1950.
 
 Importancia: **alta**, disco para empezar una época o disco clave de una etapa de un músico; **media**, entre los esenciales de un músico; **baja**, completa la discografía.
-
-## Aplicados por similitud: muestra para revisar
-
-Son ${totalSimilitud}. Esta es una muestra de ${muestra.length}, repartida por épocas. Si alguno está mal, alcanza con decir cuál.
-
-| Título en el banco | Artista | Año | Quedó en Spotify como |
-|---|---|---|---|
-${muestra.map(d => `| ${limpio(d.titulo)} | ${limpio(d.credito)} | ${d.edicion.anio} | [${limpio(d.spotify.tituloEnSpotify)}](${d.spotify.url}) |`).join('\n')}
 
 ## Dudosos: revisar el link candidato
 
@@ -265,7 +239,7 @@ Para aprobar uno, alcanza con decir cuál. El motivo explica por qué no se apli
 
 | Título | Artista | Año | Importancia | Candidato en Spotify | Motivo |
 |---|---|---|---|---|---|
-${dudosos.map(x => `| ${limpio(x.d.titulo)} | ${limpio(x.d.credito)} | ${x.d.edicion.anio} | ${x.importancia} | [${limpio(x.r.titulo)} (${limpio(x.r.artistas)}, ${x.r.anio})](${x.r.url}) | ${x.r.motivo} |`).join('\n')}
+${dudosos.map(x => `| ${limpio(x.d.titulo)} | ${limpio(x.d.credito)} | ${x.d.edicion.anio} | ${x.importancia} | [Abrir](${x.r.url}) | ${x.r.motivo} |`).join('\n')}
 
 ## Sin aparecer en Spotify
 

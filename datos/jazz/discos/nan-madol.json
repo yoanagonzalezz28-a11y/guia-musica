@@ -13,9 +13,7 @@
   "lugar": "Alppi Studio, Helsinki",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0N7Ru7YZ5wyfGfwEWT7KHX",
-    "tituloEnSpotify": "Nan Madol",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0N7Ru7YZ5wyfGfwEWT7KHX"
   },
   "id": "nan-madol",
   "titulo": "Nan Madol",
@@ -128,28 +126,29 @@
   "temas": [
     {
       "titulo": "Nan Madol",
-      "duracion": 362
+      "duracion": 367
     },
     {
-      "titulo": "Love For Living",
-      "duracion": 228
+      "titulo": "Love for Living",
+      "duracion": 234
     },
     {
-      "titulo": "Call From The See",
-      "duracion": 119
+      "titulo": "Call From the Sea",
+      "duracion": 124
     },
     {
-      "titulo": "The Way Of....",
-      "duracion": 729
+      "titulo": "The Way of...",
+      "duracion": 734
     },
     {
       "titulo": "Areous Vlor Ta",
-      "duracion": 759
+      "duracion": 764
     },
     {
       "titulo": "The Wind",
-      "duracion": 563
+      "duracion": 562
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "e61f3a89-7bfc-33ee-b410-0d20ec1bbea3"
 }

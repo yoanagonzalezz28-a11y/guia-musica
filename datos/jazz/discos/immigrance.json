@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6a1HtLhd3zNccXRNUZ23ge",
-    "tituloEnSpotify": "Immigrance",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6a1HtLhd3zNccXRNUZ23ge"
   },
   "id": "immigrance",
   "titulo": "Immigrance",
@@ -58,7 +56,7 @@
     {
       "musico": null,
       "nombre": "Chris Bullock",
-      "instrumento": "tenor and soprano saxos, clarinete bajo, flauta, flauta alto, bansuri, metal pife"
+      "instrumento": "saxos tenor y soprano, clarinete bajo, flauta, flauta alto, bansuri, pífano de metal"
     },
     {
       "musico": null,
@@ -83,12 +81,12 @@
     {
       "musico": null,
       "nombre": "Bobby Sparks",
-      "instrumento": "hammond b3 órgano, clavinet, Minimoog, teclados"
+      "instrumento": "órgano Hammond B3, clavinet, Minimoog, teclados"
     },
     {
       "musico": null,
       "nombre": "Justin Stanton",
-      "instrumento": "piano eléctrico Rhodes, prophet 6, teclados, trompeta"
+      "instrumento": "piano eléctrico Rhodes, Prophet-6, teclados, trompeta"
     },
     {
       "musico": null,
@@ -178,11 +176,11 @@
       "duracion": 571
     },
     {
-      "titulo": "While We're Young",
+      "titulo": "While We’re Young",
       "duracion": 162
     },
     {
-      "titulo": "Bad Kids To The Back",
+      "titulo": "Bad Kids to the Back",
       "duracion": 346
     },
     {
@@ -190,5 +188,7 @@
       "duracion": 464
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721502.ca.archive.org/0/items/mbid-c9ddba41-3436-4356-998b-a2e526c02651/mbid-c9ddba41-3436-4356-998b-a2e526c02651-30945661220_thumb250.jpg",
+  "temasEdicion": "b99f08aa-4547-47a8-b6e7-48d4c7896bc8"
 }

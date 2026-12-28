@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0Jm4WmRMz3UrUxr4llIcrK",
-    "tituloEnSpotify": "Envés",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0Jm4WmRMz3UrUxr4llIcrK"
   },
   "id": "enves",
   "titulo": "Envés",
@@ -30,12 +23,12 @@
     "malosetti"
   ],
   "grabacion": {
-    "desde": 2014,
-    "hasta": 2014,
+    "desde": 2012,
+    "hasta": 2012,
     "detalle": null
   },
   "edicion": {
-    "anio": 2014,
+    "anio": 2012,
     "detalle": null
   },
   "sello": null,
@@ -63,80 +56,81 @@
   "temas": [
     {
       "titulo": "Ginger Tea",
-      "duracion": 386
+      "duracion": null
     },
     {
       "titulo": "Disco Inferno",
-      "duracion": 314
+      "duracion": null
     },
     {
       "titulo": "Maybe I'm Leo",
-      "duracion": 378
+      "duracion": null
     },
     {
       "titulo": "Kevorkian",
-      "duracion": 317
+      "duracion": null
     },
     {
-      "titulo": "Benja",
-      "duracion": 398
+      "titulo": "El Benja",
+      "duracion": null
     },
     {
       "titulo": "Two Rails",
-      "duracion": 363
+      "duracion": null
     },
     {
-      "titulo": "Dance of Maya",
-      "duracion": 132
+      "titulo": "Dance Of Maya",
+      "duracion": null
     },
     {
       "titulo": "Vendy's Blues",
-      "duracion": 158
+      "duracion": null
     },
     {
       "titulo": "Acampantes",
-      "duracion": 441
+      "duracion": null
     },
     {
-      "titulo": "Puerta de los Dos",
-      "duracion": 173
+      "titulo": "Puerta De Los Dos",
+      "duracion": null
     },
     {
       "titulo": "Delpo",
-      "duracion": 492
+      "duracion": null
     },
     {
-      "titulo": "Money for Nothing",
-      "duracion": 366
+      "titulo": "Money For Nothing",
+      "duracion": null
     },
     {
-      "titulo": "Retour a la maison des Oiseaux",
-      "duracion": 117
+      "titulo": "Retour A la Maison Des Oiseaux",
+      "duracion": null
     },
     {
       "titulo": "Dirty Hi-Tec",
-      "duracion": 377
+      "duracion": null
     },
     {
-      "titulo": "Haz & Enves",
-      "duracion": 373
+      "titulo": "Haz G Envés",
+      "duracion": null
     },
     {
       "titulo": "Hope",
-      "duracion": 387
+      "duracion": null
     },
     {
       "titulo": "Coltán",
-      "duracion": 219
+      "duracion": null
     },
     {
       "titulo": "Primavera Cero",
-      "duracion": 176
+      "duracion": null
     },
     {
       "titulo": "Credulidad",
-      "duracion": 189
+      "duracion": null
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "42dee14a-9eeb-4a8e-9eed-15e0c168a670"
 }

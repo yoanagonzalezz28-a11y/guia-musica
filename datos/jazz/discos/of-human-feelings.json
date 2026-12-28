@@ -13,9 +13,7 @@
   "lugar": "CBS Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1VIFVF6TOsptlOxvAIA6Jj",
-    "tituloEnSpotify": "Of Human Feelings",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1VIFVF6TOsptlOxvAIA6Jj"
   },
   "id": "of-human-feelings",
   "titulo": "Of Human Feelings",
@@ -100,7 +98,7 @@
       "duracion": 264
     },
     {
-      "titulo": "Him And Her",
+      "titulo": "Him and Her",
       "duracion": 260
     },
     {
@@ -108,7 +106,7 @@
       "duracion": 371
     },
     {
-      "titulo": "What Is The Name Of That Song?",
+      "titulo": "What Is the Name of That Song?",
       "duracion": 239
     },
     {
@@ -121,8 +119,10 @@
     },
     {
       "titulo": "Times Square",
-      "duracion": 363
+      "duracion": 362
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710707.ca.archive.org/0/items/mbid-59b59bd6-1ff1-4a38-94bc-3d4c22649da4/mbid-59b59bd6-1ff1-4a38-94bc-3d4c22649da4-29183125061_thumb250.jpg",
+  "temasEdicion": "91faa5b9-5430-4614-b7ba-5f376c7be4a4"
 }

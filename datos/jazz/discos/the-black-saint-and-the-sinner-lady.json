@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6Sts4Yh7KsDFwq2yTWrGGV",
-    "tituloEnSpotify": "The Black Saint And The Sinner Lady",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6Sts4Yh7KsDFwq2yTWrGGV"
   },
   "id": "the-black-saint-and-the-sinner-lady",
   "titulo": "The Black Saint and the Sinner Lady",
@@ -116,21 +114,23 @@
   ],
   "temas": [
     {
-      "titulo": "Track A- Solo Dancer",
+      "titulo": "Track A: Solo Dancer",
       "duracion": 399
     },
     {
-      "titulo": "Track B- Duete Solo Dancers",
+      "titulo": "Track B: Duet Solo Dancers",
       "duracion": 405
     },
     {
-      "titulo": "Track C-Group Dancers",
+      "titulo": "Track C: Group Dancers",
       "duracion": 442
     },
     {
-      "titulo": "Medley: Mode D-Trio and Group Dancers/Mode E- Single solos and Group Dance/ModeF-Group and Solo Dance",
+      "titulo": "Mode D: Trio and Group Dancers / Mode E: Single Solos and Group Dance / Mode F: Group and Solo Dance",
       "duracion": 1119
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710706.ca.archive.org/0/items/mbid-0d9f09ba-9e32-3d63-822a-a67935dc05d4/mbid-0d9f09ba-9e32-3d63-822a-a67935dc05d4-8878785226_thumb250.jpg",
+  "temasEdicion": "b5a96b06-e26d-4ed0-b858-71a0810d7a4c"
 }

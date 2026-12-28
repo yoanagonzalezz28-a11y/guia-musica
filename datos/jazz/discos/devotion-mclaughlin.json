@@ -14,9 +14,7 @@
   "lugar": "Record Plant, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3E5LpcFLXQyr9eSMXHXCre",
-    "tituloEnSpotify": "Devotion",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3E5LpcFLXQyr9eSMXHXCre"
   },
   "id": "devotion-mclaughlin",
   "titulo": "Devotion",
@@ -78,12 +76,20 @@
   ],
   "temas": [
     {
+      "titulo": "Devotion",
+      "duracion": 684
+    },
+    {
+      "titulo": "Dragon Song",
+      "duracion": 252
+    },
+    {
       "titulo": "Marbles",
-      "duracion": 254
+      "duracion": 251
     },
     {
       "titulo": "Siren",
-      "duracion": 337
+      "duracion": 340
     },
     {
       "titulo": "Don't Let the Dragon Eat Your Mother",
@@ -92,15 +98,9 @@
     {
       "titulo": "Purpose of When",
       "duracion": 282
-    },
-    {
-      "titulo": "Dragon Song",
-      "duracion": 252
-    },
-    {
-      "titulo": "Devotion",
-      "duracion": 682
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710703.ca.archive.org/0/items/mbid-76d299e8-97c9-3808-a2e2-4c3e26f0cc21/mbid-76d299e8-97c9-3808-a2e2-4c3e26f0cc21-18625758164_thumb250.jpg",
+  "temasEdicion": "76d299e8-97c9-3808-a2e2-4c3e26f0cc21"
 }

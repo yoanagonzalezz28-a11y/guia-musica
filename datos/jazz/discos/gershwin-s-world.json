@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6IySeurw1LfTolgz9EjUSG",
-    "tituloEnSpotify": "Gershwin's World",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6IySeurw1LfTolgz9EjUSG"
   },
   "id": "gershwin-s-world",
   "titulo": "Gershwin's World",
@@ -201,19 +199,19 @@
     },
     {
       "titulo": "It Ain't Necessarily So",
-      "duracion": 286
+      "duracion": 287
     },
     {
       "titulo": "The Man I Love",
-      "duracion": 356
+      "duracion": 357
     },
     {
-      "titulo": "Here Come De Honey Man",
+      "titulo": "Here Come de Honey Man",
       "duracion": 239
     },
     {
       "titulo": "St. Louis Blues",
-      "duracion": 349
+      "duracion": 350
     },
     {
       "titulo": "Lullaby",
@@ -221,15 +219,15 @@
     },
     {
       "titulo": "Blueberry Rhyme",
-      "duracion": 209
+      "duracion": 211
     },
     {
-      "titulo": "It Ain't Necessarily So, Interlude",
-      "duracion": 84
+      "titulo": "It Ain't Necessarily So (interlude)",
+      "duracion": 85
     },
     {
       "titulo": "Cotton Tail",
-      "duracion": 283
+      "duracion": 284
     },
     {
       "titulo": "Summertime",
@@ -240,11 +238,11 @@
       "duracion": 116
     },
     {
-      "titulo": "Prelude In C# Minor",
-      "duracion": 282
+      "titulo": "Prelude in C# minor",
+      "duracion": 286
     },
     {
-      "titulo": "Concerto For Piano And Orchestra In G, Second Movement",
+      "titulo": "Concerto for Piano and Orchestra in G, 2nd Movement",
       "duracion": 552
     },
     {
@@ -252,5 +250,7 @@
       "duracion": 278
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710201.ca.archive.org/0/items/mbid-ec4db5ab-243a-46e7-991e-5b73a0e9f77a/mbid-ec4db5ab-243a-46e7-991e-5b73a0e9f77a-29798717931_thumb250.jpg",
+  "temasEdicion": "3db8139b-34f1-3a2d-bce5-c946f7838b74"
 }

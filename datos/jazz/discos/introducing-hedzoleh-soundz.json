@@ -14,10 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0sqQZFW64x8wVzEu1jE6za",
-    "tituloEnSpotify": "Masekela Introducing Hedzoleh Soundz",
-    "via": "api-spotify",
-    "porSimilitud": true
+    "url": "https://open.spotify.com/album/0sqQZFW64x8wVzEu1jE6za"
   },
   "id": "introducing-hedzoleh-soundz",
   "titulo": "Introducing Hedzoleh Soundz",
@@ -43,28 +40,33 @@
     },
     {
       "musico": null,
-      "nombre": "Congas",
-      "instrumento": "voz, james kwaku morton, flauta, nat \"leepuma\" hammond"
+      "nombre": "James Kwaku Morton",
+      "instrumento": "congas, voz"
     },
     {
       "musico": null,
-      "nombre": "Electric bass",
-      "instrumento": "voz, stanley kwesi todd"
+      "nombre": "Nat \"Leepuma\" Hammond",
+      "instrumento": "congas, flauta, voz"
     },
     {
       "musico": null,
-      "nombre": "Percussion",
-      "instrumento": "voz, samuel nortey"
+      "nombre": "Stanley Kwesi Todd",
+      "instrumento": "bajo eléctrico, voz"
     },
     {
       "musico": null,
-      "nombre": "Talking drum",
-      "instrumento": "voz, percusión, isaac asante"
+      "nombre": "Samuel Nortey",
+      "instrumento": "percusión, voz"
     },
     {
       "musico": null,
-      "nombre": "Guitar",
-      "instrumento": "richard neesai \"jagger\" botchway"
+      "nombre": "Isaac Asante",
+      "instrumento": "tambor parlante, percusión, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Neesai \"Jagger\" Botchway",
+      "instrumento": "guitarra"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -75,7 +77,7 @@
     "Grabado en Ghana con músicos de highlife: afro-jazz con mucho groove. Masekela toca la trompeta con un grupo ghanés, mezclando jazz con highlife y afrobeat. Está entre los discos esenciales de Hugh Masekela."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5a80658a-7926-43cc-aca3-799a2e20dff1",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Introducing_Hedzoleh_Soundz"
@@ -86,5 +88,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Introducing Hedzoleh Soundz\"."
     }
-  ]
+  ],
+  "portada": "https://dn711206.ca.archive.org/0/items/mbid-673f8857-8be7-4265-8e41-3c0d1db3c517/mbid-673f8857-8be7-4265-8e41-3c0d1db3c517-14288851497_thumb250.jpg"
 }

@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0HqPIE7ibxMmUwyihFGZsK",
-    "tituloEnSpotify": "Organic Music Society",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0HqPIE7ibxMmUwyihFGZsK"
   },
   "id": "organic-music-society",
   "titulo": "Organic Music Society",
@@ -129,56 +127,54 @@
   "temas": [
     {
       "titulo": "North Brazilian Ceremonial Hymn",
-      "duracion": 745
+      "duracion": 740
     },
     {
       "titulo": "Elixir",
-      "duracion": 369
+      "duracion": 360
     },
     {
       "titulo": "Manusha Raga Kamboji",
-      "duracion": 139
+      "duracion": 135
     },
     {
-      "titulo": "Relativity Suite: Pt. I",
-      "duracion": 412
+      "titulo": "Relativity Suite: Part One / Part Two",
+      "duracion": 1120
     },
     {
-      "titulo": "Relativity Suite: Pt. II",
-      "duracion": 719
-    },
-    {
-      "titulo": "Terry's Tune",
-      "duracion": 116
+      "titulo": "Terry’s Tune",
+      "duracion": 120
     },
     {
       "titulo": "Hope",
-      "duracion": 608
+      "duracion": 600
     },
     {
       "titulo": "The Creator Has a Master Plan",
-      "duracion": 388
+      "duracion": 395
     },
     {
       "titulo": "Sidhartha",
-      "duracion": 119
+      "duracion": 115
     },
     {
-      "titulo": "Utopia and Visions",
-      "duracion": 393
+      "titulo": "Utopia & Visions",
+      "duracion": 390
     },
     {
-      "titulo": "Bra Joe from Kilimanjaro",
-      "duracion": 153
+      "titulo": "Bra Joe From Kilimanjaro",
+      "duracion": 150
     },
     {
-      "titulo": "Terry's Tune",
+      "titulo": "Terry’s Tune",
       "duracion": 310
     },
     {
       "titulo": "Resa",
-      "duracion": 341
+      "duracion": 340
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710701.ca.archive.org/0/items/mbid-85687b4b-a54a-474f-a896-d12e0b29f277/mbid-85687b4b-a54a-474f-a896-d12e0b29f277-33009740985_thumb250.jpg",
+  "temasEdicion": "2ebe91f3-4d78-44c0-b9b7-748ab56cd514"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7wOosKPp2hjtrdmbn7aBQS",
-    "tituloEnSpotify": "Finding Gabriel",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7wOosKPp2hjtrdmbn7aBQS"
   },
   "id": "finding-gabriel",
   "titulo": "Finding Gabriel",
@@ -56,13 +54,13 @@
     {
       "musico": "guiliana",
       "nombre": "Mark Guiliana",
-      "instrumento": "batería, electronic batería",
+      "instrumento": "batería, batería electrónica",
       "nota": "temas 1, 3, 5, 6, 7, 8, 9"
     },
     {
       "musico": "mehldau",
       "nombre": "Brad Mehldau",
-      "instrumento": "piano, sintetizador, voz, batería, upright piano, piano eléctrico Rhodes, piano eléctrico, celesta, percusión, xilófono, órgano, órgano Hammond, palmas, Mellotron, shakers"
+      "instrumento": "piano, sintetizador, voz, batería, piano vertical, piano eléctrico Rhodes, piano eléctrico, celesta, percusión, xilófono, órgano, órgano Hammond, palmas, Mellotron, shakers"
     },
     {
       "musico": null,
@@ -116,13 +114,13 @@
       "musico": null,
       "nombre": "Aaron Nevezie",
       "instrumento": "sintetizador",
-      "nota": "temas 9"
+      "nota": "tema 9"
     },
     {
       "musico": null,
       "nombre": "Snorts Malibu",
       "instrumento": "voz",
-      "nota": "temas 9"
+      "nota": "tema 9"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -167,7 +165,7 @@
       "duracion": 380
     },
     {
-      "titulo": "The Prophet is a Fool",
+      "titulo": "The Prophet Is a Fool",
       "duracion": 408
     },
     {
@@ -187,5 +185,7 @@
       "duracion": 426
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710701.ca.archive.org/0/items/mbid-550ccf13-b78c-4f61-ac3d-a06c26dc348d/mbid-550ccf13-b78c-4f61-ac3d-a06c26dc348d-25914334803_thumb250.jpg",
+  "temasEdicion": "53d84b24-4844-47a6-89e2-44fe9d497f6e"
 }

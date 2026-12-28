@@ -15,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/05YzfZS57MYDGO7xdYkBsW",
-    "tituloEnSpotify": "Bolivia",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/05YzfZS57MYDGO7xdYkBsW"
   },
   "id": "bolivia",
   "titulo": "Bolivia",
@@ -62,7 +60,7 @@
       "musico": null,
       "nombre": "Bernard “Pretty” Purdie",
       "instrumento": "batería",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": "lonnie-liston-smith",
@@ -79,13 +77,13 @@
       "musico": null,
       "nombre": "Gene Golden",
       "instrumento": "congas",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "James Mtume",
       "instrumento": "congas",
-      "nota": "temas 2"
+      "nota": "tema 2"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -107,5 +105,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición f926df95-f3cb-4255-9088-6aabaefa6cd7 (1994)."
     }
-  ]
+  ],
+  "portada": "https://ia803204.us.archive.org/20/items/mbid-f926df95-f3cb-4255-9088-6aabaefa6cd7/mbid-f926df95-f3cb-4255-9088-6aabaefa6cd7-27195785613_thumb250.jpg"
 }

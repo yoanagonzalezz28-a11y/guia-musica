@@ -14,8 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/69TYdq2UOhXr1OpIN9kdwJ",
-    "via": "musicbrainz"
+    "url": "https://open.spotify.com/album/69TYdq2UOhXr1OpIN9kdwJ"
   },
   "id": "ghost-song",
   "titulo": "Ghost Song",
@@ -37,7 +36,7 @@
     {
       "musico": "salvant",
       "nombre": "Cécile McLorin Salvant",
-      "instrumento": "composing, producing, voz"
+      "instrumento": "composición, producción, voz"
     },
     {
       "musico": null,
@@ -82,12 +81,12 @@
     {
       "musico": null,
       "nombre": "Sullivan Fortner",
-      "instrumento": "piano, producing"
+      "instrumento": "piano, producción"
     },
     {
       "musico": null,
       "nombre": "Daniel Swenberg",
-      "instrumento": "lute, theorbo"
+      "instrumento": "laúd, tiorba"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -98,7 +97,7 @@
     "Canciones propias y de Kate Bush: su disco más personal. Salvant canta con un grupo variado temas propios y versiones, con arreglos que van del folk al jazz. Es uno de los discos que el banco elige para conocer a Cécile McLorin Salvant."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "fae3e024-cef1-4ba1-9654-02033dc684be",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Ghost_Song_(album)"
@@ -109,5 +108,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Ghost Song (album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn721800.ca.archive.org/0/items/mbid-29fd4e9d-1ea7-4227-a91e-e0612e9ac89f/mbid-29fd4e9d-1ea7-4227-a91e-e0612e9ac89f-31898243300_thumb250.jpg"
 }

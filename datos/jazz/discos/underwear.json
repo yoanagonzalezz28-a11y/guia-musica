@@ -13,9 +13,7 @@
   "lugar": "Arne Bendiksen Studio, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/11sigvTbeMSzA1VZWNvgva",
-    "tituloEnSpotify": "Underwear",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/11sigvTbeMSzA1VZWNvgva"
   },
   "id": "underwear",
   "titulo": "Underwear",
@@ -78,28 +76,30 @@
   "temas": [
     {
       "titulo": "Underwear",
-      "duracion": 458
+      "duracion": 465
     },
     {
       "titulo": "Luberon",
-      "duracion": 556
+      "duracion": 560
     },
     {
       "titulo": "Test",
-      "duracion": 215
+      "duracion": 210
     },
     {
       "titulo": "Tant W.",
-      "duracion": 532
+      "duracion": 530
     },
     {
       "titulo": "Untitled",
-      "duracion": 234
+      "duracion": 235
     },
     {
       "titulo": "Rudolf",
-      "duracion": 373
+      "duracion": 370
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721503.ca.archive.org/0/items/mbid-e1df7812-538e-4d64-ae9e-b035dfee3838/mbid-e1df7812-538e-4d64-ae9e-b035dfee3838-7756356756_thumb250.jpg",
+  "temasEdicion": "e1df7812-538e-4d64-ae9e-b035dfee3838"
 }

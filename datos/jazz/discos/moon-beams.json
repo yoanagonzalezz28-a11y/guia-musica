@@ -13,9 +13,7 @@
   "lugar": "Sound Makers, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1qls3z8DYxSbFlJzvL8GFa",
-    "tituloEnSpotify": "Moon Beams (Remastered 2025)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1qls3z8DYxSbFlJzvL8GFa"
   },
   "id": "moon-beams",
   "titulo": "Moon Beams",
@@ -77,37 +75,39 @@
   ],
   "temas": [
     {
-      "titulo": "Re: Person I Knew - Remastered 2025",
-      "duracion": 346
+      "titulo": "Re: Person I Knew",
+      "duracion": 349
     },
     {
-      "titulo": "Polka Dots And Moonbeams - Remastered 2025",
-      "duracion": 301
+      "titulo": "Polka Dots and Moonbeams",
+      "duracion": 305
     },
     {
-      "titulo": "I Fall In Love Too Easily - Remastered 2025",
-      "duracion": 163
+      "titulo": "I Fall in Love Too Easily",
+      "duracion": 165
     },
     {
-      "titulo": "Stairway To The Stars - Remastered 2025",
-      "duracion": 292
+      "titulo": "Stairway to the Stars",
+      "duracion": 295
     },
     {
-      "titulo": "If You Could See Me Now - Remastered 2025",
-      "duracion": 270
+      "titulo": "If You Could See Me Now",
+      "duracion": 272
     },
     {
-      "titulo": "It Might As Well Be Spring - Remastered 2025",
-      "duracion": 365
+      "titulo": "It Might as Well Be Spring",
+      "duracion": 369
     },
     {
-      "titulo": "In Love In Vain - Remastered 2025",
-      "duracion": 301
-    },
-    {
-      "titulo": "Very Early - Remastered 2025",
+      "titulo": "In Love in Vain",
       "duracion": 303
+    },
+    {
+      "titulo": "Very Early",
+      "duracion": 305
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720709.ca.archive.org/0/items/mbid-91525d24-7d3f-428f-ba80-4d4c659adb40/mbid-91525d24-7d3f-428f-ba80-4d4c659adb40-42272893139_thumb250.jpg",
+  "temasEdicion": "eac876d6-e637-43a3-858c-a8048069988c"
 }

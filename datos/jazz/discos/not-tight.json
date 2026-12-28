@@ -18,9 +18,7 @@
   "lugar": "Larrabee Sound Studios, North Hollywood, y estudio propio",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6cXQ0dxd2pWCTFhZ8RIg2j",
-    "tituloEnSpotify": "NOT TiGHT",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6cXQ0dxd2pWCTFhZ8RIg2j"
   },
   "id": "not-tight",
   "titulo": "Not Tight",
@@ -155,7 +153,7 @@
   ],
   "temas": [
     {
-      "titulo": "LOUNA'S iNTRO",
+      "titulo": "LOUNA’S iNTRO",
       "duracion": 61
     },
     {
@@ -179,7 +177,7 @@
       "duracion": 186
     },
     {
-      "titulo": "U DON'T HAVE TO ROB ME",
+      "titulo": "U DON’T HAVE TO ROB ME",
       "duracion": 162
     },
     {
@@ -215,5 +213,7 @@
       "duracion": 45
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720704.ca.archive.org/0/items/mbid-4ddd3e6b-3844-472b-8ea4-0dc43cffc5b2/mbid-4ddd3e6b-3844-472b-8ea4-0dc43cffc5b2-44640062632_thumb250.jpg",
+  "temasEdicion": "12c75888-1977-415f-b9be-5f6e6d530e69"
 }

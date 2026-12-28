@@ -13,9 +13,7 @@
   "lugar": "Systems Two, Brooklyn",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7rPdZr6OPrShZWy3aob80V",
-    "tituloEnSpotify": "Modernistic",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7rPdZr6OPrShZWy3aob80V"
   },
   "id": "modernistic",
   "titulo": "Modernistic",
@@ -67,11 +65,11 @@
   ],
   "temas": [
     {
-      "titulo": "You've Got To Be Modernistic",
+      "titulo": "You've Got to Be Modernistic",
       "duracion": 348
     },
     {
-      "titulo": "Body And Soul",
+      "titulo": "Body and Soul",
       "duracion": 226
     },
     {
@@ -87,7 +85,7 @@
       "duracion": 201
     },
     {
-      "titulo": "Gangsterism On Irons",
+      "titulo": "Gangsterism on Irons",
       "duracion": 214
     },
     {
@@ -99,11 +97,11 @@
       "duracion": 210
     },
     {
-      "titulo": "Gangsterism On A Lunchtable",
+      "titulo": "Gangsterism on a Lunchtable",
       "duracion": 167
     },
     {
-      "titulo": "Auf Einer Burg/In A Fortress",
+      "titulo": "Auf Einer Burg / In a Fortress",
       "duracion": 259
     },
     {
@@ -111,6 +109,7 @@
       "duracion": 211
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "temasEdicion": "1a6aa4a7-b270-4afb-85fa-cadd0fe060aa"
 }

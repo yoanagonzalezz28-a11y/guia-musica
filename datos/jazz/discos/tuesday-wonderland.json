@@ -13,9 +13,7 @@
   "lugar": "Bohus Sound, Gotemburgo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1FXFyWXLIdOVgjR0MaRa9y",
-    "tituloEnSpotify": "Tuesday Wonderland",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1FXFyWXLIdOVgjR0MaRa9y"
   },
   "id": "tuesday-wonderland",
   "titulo": "Tuesday Wonderland",
@@ -93,7 +91,7 @@
       "duracion": 503
     },
     {
-      "titulo": "Beggar's Blanket",
+      "titulo": "Beggar’s Blanket",
       "duracion": 176
     },
     {
@@ -117,9 +115,11 @@
       "duracion": 277
     },
     {
-      "titulo": "Fading Maid Postludium",
+      "titulo": "Fading Maid Postludium / At the End of a Day",
       "duracion": 749
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721609.ca.archive.org/0/items/mbid-ec7c1ab2-df55-4b1e-811d-d79ba5427c1a/mbid-ec7c1ab2-df55-4b1e-811d-d79ba5427c1a-33428229265_thumb250.jpg",
+  "temasEdicion": "ec7c1ab2-df55-4b1e-811d-d79ba5427c1a"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3NoP1ifIejWkGSDsO9T2xH",
-    "tituloEnSpotify": "The Nat King Cole Story",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3NoP1ifIejWkGSDsO9T2xH"
   },
   "id": "the-nat-king-cole-story",
   "titulo": "The Nat King Cole Story",
@@ -38,8 +36,8 @@
     {
       "musico": "nat-cole",
       "nombre": "Nat King Cole",
-      "instrumento": "voz, piano, choir arreglos, arreglos",
-      "nota": "temas 1.01–05, 1.08, 1.11, 1.15, 1.18, 2.09, 2.12, 2.15, lead on 1.06-07, 1.09–10, 1.12–14, 1.16–17, 2.01–08, 2.11, 2.13–14, 2.16–18; temas 1.01-05, 2.16, 2.10"
+      "instrumento": "voz, piano, arreglos de coro, arreglos",
+      "nota": "temas 1.01–05, 1.08, 1.11, 1.15, 1.18, 2.09, 2.12, 2.15, voz principal en 1.06-07, 1.09–10, 1.12–14, 1.16–17, 2.01–08, 2.11, 2.13–14, 2.16–18; temas 1.01-05, 2.16, 2.10"
     },
     {
       "musico": null,
@@ -80,7 +78,7 @@
     {
       "musico": null,
       "nombre": "Joe Comfort",
-      "instrumento": "bajo played by",
+      "instrumento": "bajo",
       "nota": "temas 1.08–09, 1.11, 1.15, 1.17–18, 2.07–09, 2.14"
     },
     {
@@ -98,7 +96,7 @@
     {
       "musico": null,
       "nombre": "Charlie Harris",
-      "instrumento": "bajo played by",
+      "instrumento": "bajo",
       "nota": "temas 1.01–07, 1.10, 1.12–14, 1.16, 2.01–04, 2.06, 2.12, 2.15, 2.17–18"
     },
     {
@@ -140,7 +138,7 @@
     {
       "musico": null,
       "nombre": "Red Mitchell",
-      "instrumento": "bajo played by",
+      "instrumento": "bajo",
       "nota": "temas 1.11"
     },
     {
@@ -176,7 +174,7 @@
     {
       "musico": null,
       "nombre": "Sylvia Telles",
-      "instrumento": "additional voz",
+      "instrumento": "voz adicional",
       "nota": "temas 2.17"
     },
     {
@@ -200,7 +198,7 @@
     {
       "musico": null,
       "nombre": "Gordon Jenkins",
-      "instrumento": "music arreglos, orquesta dirección, choir arreglos, choir dirección",
+      "instrumento": "arreglos, dirección de orquesta, arreglos de coro, dirección de coro",
       "nota": "temas 2.15, 2.16"
     },
     {
@@ -236,7 +234,7 @@
     "Sus grandes canciones, regrabadas. Cole canta con orquesta sus temas más famosos, con una voz suave. Es uno de los discos que el banco elige para conocer a Nat King Cole."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "944f173e-653f-39f6-8e10-d02f5eb30eec",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Nat_King_Cole_Story"
@@ -247,5 +245,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"The Nat King Cole Story\"."
     }
-  ]
+  ],
+  "portada": "https://dn711005.ca.archive.org/0/items/mbid-bbf90cee-44c9-4528-ace4-4f378186b9bb/mbid-bbf90cee-44c9-4528-ace4-4f378186b9bb-44969909031_thumb250.jpg"
 }

@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3tIhcV0uXpRHT0e7MukA53",
-    "tituloEnSpotify": "Further Chaos",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3tIhcV0uXpRHT0e7MukA53"
   },
   "id": "further-chaos",
   "titulo": "Further Chaos",
@@ -75,15 +73,15 @@
   "temas": [
     {
       "titulo": "Seoul Crushing",
-      "duracion": 478
+      "duracion": 477
     },
     {
       "titulo": "Toe Stepping Waltz",
-      "duracion": 375
+      "duracion": 374
     },
     {
       "titulo": "The Hunting",
-      "duracion": 332
+      "duracion": 331
     },
     {
       "titulo": "A Part of the View",
@@ -91,12 +89,14 @@
     },
     {
       "titulo": "Teen Town",
-      "duracion": 351
+      "duracion": 350
     },
     {
       "titulo": "Body and Soul",
       "duracion": 378
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721808.ca.archive.org/0/items/mbid-2087a97e-0be9-4522-b584-a4dbd31ce27a/mbid-2087a97e-0be9-4522-b584-a4dbd31ce27a-33170477868_thumb250.jpg",
+  "temasEdicion": "2087a97e-0be9-4522-b584-a4dbd31ce27a"
 }

@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0zVWcCYxijtR8JcX5bBJfZ",
-    "tituloEnSpotify": "Heartcore",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0zVWcCYxijtR8JcX5bBJfZ"
   },
   "id": "heartcore",
   "titulo": "Heartcore",
@@ -104,15 +102,15 @@
   "temas": [
     {
       "titulo": "Heartcore",
-      "duracion": 517
+      "duracion": 516
     },
     {
       "titulo": "Blue Line",
       "duracion": 371
     },
     {
-      "titulo": "All The Way To Rajasthan",
-      "duracion": 419
+      "titulo": "All the Way to Rajasthan",
+      "duracion": 418
     },
     {
       "titulo": "Your Vision",
@@ -120,7 +118,7 @@
     },
     {
       "titulo": "Interlude",
-      "duracion": 165
+      "duracion": 164
     },
     {
       "titulo": "Our Secret World",
@@ -128,11 +126,11 @@
     },
     {
       "titulo": "Dream/Memory?",
-      "duracion": 206
+      "duracion": 205
     },
     {
-      "titulo": "Love In The Modern World",
-      "duracion": 495
+      "titulo": "Love in the Modern World",
+      "duracion": 494
     },
     {
       "titulo": "dcba//>>",
@@ -140,12 +138,14 @@
     },
     {
       "titulo": "Thought About You",
-      "duracion": 344
+      "duracion": 343
     },
     {
       "titulo": "Tone Poem",
       "duracion": 187
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721907.ca.archive.org/0/items/mbid-edb8e30a-e8b9-4ff5-8729-92dd90b8bbd3/mbid-edb8e30a-e8b9-4ff5-8729-92dd90b8bbd3-35977877799_thumb250.jpg",
+  "temasEdicion": "edb8e30a-e8b9-4ff5-8729-92dd90b8bbd3"
 }

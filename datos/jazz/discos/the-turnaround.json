@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2FR2NZXhXDbCTCeUUdHEJr",
-    "tituloEnSpotify": "The Turnaround",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2FR2NZXhXDbCTCeUUdHEJr"
   },
   "id": "the-turnaround",
   "titulo": "The Turnaround!",
@@ -111,29 +109,31 @@
   ],
   "temas": [
     {
-      "titulo": "The Turnaround - Remastered 2000/Rudy Van Gelder Edition",
+      "titulo": "The Turnaround",
       "duracion": 496
     },
     {
-      "titulo": "East Of The Village - Remastered 2000/Rudy Van Gelder Edition",
+      "titulo": "East of the Village",
       "duracion": 404
     },
     {
-      "titulo": "The Good Life - Remastered 2000/Rudy Van Gelder Edition",
+      "titulo": "The Good Life",
       "duracion": 309
     },
     {
-      "titulo": "Straight Ahead - Remastered 2000/Rudy Van Gelder Edition",
+      "titulo": "Straight Ahead",
       "duracion": 423
     },
     {
-      "titulo": "My Sin - Remastered 2000/Rudy Van Gelder Edition",
+      "titulo": "My Sin",
       "duracion": 413
     },
     {
-      "titulo": "Pat 'N Chat - Remastered 2000/Rudy Van Gelder Edition",
-      "duracion": 389
+      "titulo": "Pat 'N' Chat",
+      "duracion": 387
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711007.ca.archive.org/0/items/mbid-eb9080e2-9080-4537-87df-fa7b70cb71d0/mbid-eb9080e2-9080-4537-87df-fa7b70cb71d0-8039909167_thumb250.jpg",
+  "temasEdicion": "44784f10-0a03-4686-860a-9557d70fd9aa"
 }

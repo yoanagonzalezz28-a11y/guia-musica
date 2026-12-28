@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1RJMeWrkh0kfcRDojS5rdL",
-    "tituloEnSpotify": "Mambo Diablo",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1RJMeWrkh0kfcRDojS5rdL"
   },
   "id": "mambo-diablo",
   "titulo": "Mambo Diablo",
@@ -65,7 +63,7 @@
     "Timbales, vientos y piano en mambo y jazz, con George Shearing como invitado. Shearing había llevado el jazz latino a su quinteto en los 50, y acá se encuentra con Puente en el sello Concord. Está entre los discos esenciales de Tito Puente."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "f25faa4d-78d6-3610-b277-401f612356fe",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -76,5 +74,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721804.ca.archive.org/0/items/mbid-b487ace7-bde2-4965-a74d-307fccc337aa/mbid-b487ace7-bde2-4965-a74d-307fccc337aa-19205483404_thumb250.jpg"
 }

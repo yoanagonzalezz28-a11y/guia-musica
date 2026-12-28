@@ -13,9 +13,7 @@
   "lugar": "Festival Hall, Osaka",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7ACMLIVtCkZP7EzxzsZISW",
-    "tituloEnSpotify": "Agharta",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7ACMLIVtCkZP7EzxzsZISW"
   },
   "id": "agharta",
   "titulo": "Agharta",
@@ -97,25 +95,23 @@
   ],
   "temas": [
     {
-      "titulo": "Prelude (Part I)",
-      "duracion": 1561
+      "titulo": "Prelude (Part 1)",
+      "duracion": 1334
     },
     {
-      "titulo": "Prelude, Pt. 2",
-      "duracion": 394
-    },
-    {
-      "titulo": "Maiysha",
-      "duracion": 740
+      "titulo": "Prelude (Part 2) / Maiysha",
+      "duracion": 1381
     },
     {
       "titulo": "Interlude",
-      "duracion": 1580
+      "duracion": 1577
     },
     {
       "titulo": "Theme From Jack Johnson",
-      "duracion": 1531
+      "duracion": 1559
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710308.ca.archive.org/0/items/mbid-40572cf9-e308-41c6-ab93-5ffe09c90495/mbid-40572cf9-e308-41c6-ab93-5ffe09c90495-22558666802_thumb250.jpg",
+  "temasEdicion": "328eabf3-3679-4458-bf14-a3ea172a6edc"
 }

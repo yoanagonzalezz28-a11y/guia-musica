@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1OqHwHtEmQ7zPdndGdRwzh",
-    "tituloEnSpotify": "Yellow Fields",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1OqHwHtEmQ7zPdndGdRwzh"
   },
   "id": "yellow-fields",
   "titulo": "Yellow Fields",
@@ -77,11 +75,11 @@
   "temas": [
     {
       "titulo": "Touch",
-      "duracion": 300
+      "duracion": 298
     },
     {
       "titulo": "Sand-Glass",
-      "duracion": 931
+      "duracion": 940
     },
     {
       "titulo": "Yellow Fields",
@@ -89,8 +87,10 @@
     },
     {
       "titulo": "Left Lane",
-      "duracion": 817
+      "duracion": 815
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720709.ca.archive.org/0/items/mbid-82987cab-f3e9-3607-982a-8973da0f6047/mbid-82987cab-f3e9-3607-982a-8973da0f6047-5422582394_thumb250.jpg",
+  "temasEdicion": "40521d7b-dfde-43c6-aa72-b671a77e2347"
 }

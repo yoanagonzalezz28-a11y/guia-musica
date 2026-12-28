@@ -63,8 +63,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0ROzOHhkPnjLnHFLJ49Xco",
-    "tituloEnSpotify": "Mosaic (The Rudy Van Gelder Edition)"
+    "url": "https://open.spotify.com/album/0ROzOHhkPnjLnHFLJ49Xco"
   },
   "ids": {
     "musicbrainz": "aac05e6c-4c7e-31da-ba7e-e5b70d288ef3",
@@ -102,28 +101,30 @@
   ],
   "temas": [
     {
-      "titulo": "Mosaic - 2005 Remaster",
+      "titulo": "Mosaic (2005 remaster)",
       "duracion": 493
     },
     {
-      "titulo": "Down Under - Remastered 2005",
+      "titulo": "Down Under (remastered 2005)",
       "duracion": 329
     },
     {
-      "titulo": "Children Of The Night - 2005 Remaster",
+      "titulo": "Children of the Night (2005 remaster)",
       "duracion": 532
     },
     {
-      "titulo": "Arabia - 2005 Remaster",
+      "titulo": "Arabia (2005 remaster)",
       "duracion": 550
     },
     {
-      "titulo": "Crisis - Remastered 2005",
+      "titulo": "Crisis (remastered 2005)",
       "duracion": 514
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn721908.ca.archive.org/0/items/mbid-2a393658-faec-4126-96b1-7af66cf0c9ae/mbid-2a393658-faec-4126-96b1-7af66cf0c9ae-45207053482_thumb250.jpg",
+  "temasEdicion": "2a393658-faec-4126-96b1-7af66cf0c9ae"
 }

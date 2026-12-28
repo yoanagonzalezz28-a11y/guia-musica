@@ -57,8 +57,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/24XyFtHMmecxawtvXfc27y",
-    "tituloEnSpotify": "Jazz At Oberlin"
+    "url": "https://open.spotify.com/album/24XyFtHMmecxawtvXfc27y"
   },
   "ids": {
     "musicbrainz": "d215f81c-8957-3a84-86c0-a0669d8cea1f",
@@ -75,25 +74,27 @@
   ],
   "temas": [
     {
-      "titulo": "These Foolish Things - Live",
-      "duracion": 393
+      "titulo": "These Foolish Things",
+      "duracion": 395
     },
     {
-      "titulo": "Perdido - Live",
-      "duracion": 471
+      "titulo": "Perdido",
+      "duracion": 473
     },
     {
-      "titulo": "Stardust - Live At Finney Chapel / 1953",
-      "duracion": 390
+      "titulo": "Stardust",
+      "duracion": 392
     },
     {
-      "titulo": "The Way You Look Tonight - Live",
-      "duracion": 463
+      "titulo": "The Way You Look Tonight",
+      "duracion": 465
     },
     {
-      "titulo": "How High The Moon - Live",
+      "titulo": "How High the Moon",
       "duracion": 542
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710302.ca.archive.org/0/items/mbid-bcdace39-4d65-4166-b4fd-6f427a164c2b/mbid-bcdace39-4d65-4166-b4fd-6f427a164c2b-10582774101_thumb250.jpg",
+  "temasEdicion": "92485616-606b-331c-af8e-b66304893aac"
 }

@@ -14,9 +14,7 @@
   "lugar": "The Bunker Studio, Brooklyn",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2P1rH4p36uo10nJbxE2ajR",
-    "tituloEnSpotify": "Jersey",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2P1rH4p36uo10nJbxE2ajR"
   },
   "id": "jersey-guiliana",
   "titulo": "Jersey",
@@ -110,9 +108,11 @@
       "duracion": 409
     },
     {
-      "titulo": "Where Are We Now?",
+      "titulo": "Where Are We Now",
       "duracion": 510
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710703.ca.archive.org/0/items/mbid-ac6081ba-6d56-43c1-a1be-dce962f7b8eb/mbid-ac6081ba-6d56-43c1-a1be-dce962f7b8eb-18485745733_thumb250.jpg",
+  "temasEdicion": "215b6cd8-52e4-4e6e-bd85-3563b76f4feb"
 }

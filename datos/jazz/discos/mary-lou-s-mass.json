@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1KuLMVUjXCTb8hArSPa9S4",
-    "tituloEnSpotify": "Mary Lou's Mass",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1KuLMVUjXCTb8hArSPa9S4"
   },
   "id": "mary-lou-s-mass",
   "titulo": "Mary Lou's Mass",
@@ -69,7 +67,7 @@
     "Una misa con coro, grupo de jazz y piano, entre el jazz y el gospel. Williams se había convertido al catolicismo, y el coreógrafo Alvin Ailey usó esta misa para una obra de danza. Es uno de los discos que el banco elige para conocer a Mary Lou Williams."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5cd70778-a58b-45b8-a898-84352908c0c0",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -131,7 +129,7 @@
       "duracion": 143
     },
     {
-      "titulo": "Credo - Instrumental",
+      "titulo": "Credo (instrumental)",
       "duracion": 352
     },
     {
@@ -167,7 +165,7 @@
       "duracion": 239
     },
     {
-      "titulo": "Jesus is the Best",
+      "titulo": "Jesus Is the Best",
       "duracion": 178
     },
     {
@@ -179,5 +177,7 @@
       "duracion": 119
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710301.ca.archive.org/0/items/mbid-d9a46ff0-81e3-429c-81df-b8fd3344d1d2/mbid-d9a46ff0-81e3-429c-81df-b8fd3344d1d2-9404090138_thumb250.jpg",
+  "temasEdicion": "d9a46ff0-81e3-429c-81df-b8fd3344d1d2"
 }

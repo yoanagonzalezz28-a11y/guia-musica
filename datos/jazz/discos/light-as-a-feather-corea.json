@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2wkmxijYToqAr0ATgcNSsn",
-    "tituloEnSpotify": "Light As A Feather (Deluxe Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2wkmxijYToqAr0ATgcNSsn"
   },
   "id": "light-as-a-feather-corea",
   "titulo": "Light as a Feather",
@@ -84,19 +82,19 @@
   "temas": [
     {
       "titulo": "You're Everything",
-      "duracion": 311
+      "duracion": 310
     },
     {
-      "titulo": "Light As A Feather",
-      "duracion": 655
+      "titulo": "Light as a Feather",
+      "duracion": 660
     },
     {
       "titulo": "Captain Marvel",
-      "duracion": 292
+      "duracion": 295
     },
     {
       "titulo": "500 Miles High",
-      "duracion": 545
+      "duracion": 546
     },
     {
       "titulo": "Children's Song",
@@ -104,48 +102,10 @@
     },
     {
       "titulo": "Spain",
-      "duracion": 589
-    },
-    {
-      "titulo": "Matrix",
-      "duracion": 490
-    },
-    {
-      "titulo": "Light As A Feather - Alternative Take",
-      "duracion": 646
-    },
-    {
-      "titulo": "500 Miles High - Alternative Take",
-      "duracion": 632
-    },
-    {
-      "titulo": "Children's Song - Alternative Take",
-      "duracion": 238
-    },
-    {
-      "titulo": "Spain - Composite Alternative Take",
-      "duracion": 334
-    },
-    {
-      "titulo": "Spain - Alternative Take",
-      "duracion": 542
-    },
-    {
-      "titulo": "What Games Shall We Play Today?",
-      "duracion": 232
-    },
-    {
-      "titulo": "What Game Shall We Play Today? - Alternative Take 1",
-      "duracion": 246
-    },
-    {
-      "titulo": "What Game Shall We Play Today? - Alternative Take 2",
-      "duracion": 227
-    },
-    {
-      "titulo": "What Game Shall We Play Today? - Alternative Take 3",
-      "duracion": 229
+      "duracion": 595
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia802802.us.archive.org/30/items/mbid-e3d62cbe-36ba-430f-9676-9b6614f2ea8f/mbid-e3d62cbe-36ba-430f-9676-9b6614f2ea8f-9975426138_thumb250.jpg",
+  "temasEdicion": "9a940a56-59eb-4f36-9ec8-326059cff32f"
 }

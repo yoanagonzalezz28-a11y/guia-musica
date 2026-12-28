@@ -14,8 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/10LpNn6t8QZbbOIWqGTiEN",
-    "via": "musicbrainz"
+    "url": "https://open.spotify.com/album/10LpNn6t8QZbbOIWqGTiEN"
   },
   "id": "the-sound-of-listening",
   "titulo": "The Sound of Listening",
@@ -47,7 +46,7 @@
     {
       "musico": "maestro",
       "nombre": "Shai Maestro",
-      "instrumento": "piano, piano eléctrico, mellotron"
+      "instrumento": "piano, piano eléctrico, Mellotron"
     },
     {
       "musico": null,
@@ -63,7 +62,7 @@
     "Guiliana toca la batería en un cuarteto acústico, con Jason Rigby en saxo, en temas propios. Es el tercer disco de su Jazz Quartet, después de *Family First* y *Jersey*. En la ficha de Mark Guiliana es el disco que representa la etapa \"Jazz de hoy\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "3f084f7d-585f-4d30-aa3e-388f0c70879a",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -74,5 +73,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721603.ca.archive.org/0/items/mbid-b1f34fe3-fdd6-4a65-a385-7ce03600b80f/mbid-b1f34fe3-fdd6-4a65-a385-7ce03600b80f-33142110371_thumb250.jpg"
 }

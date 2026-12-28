@@ -13,9 +13,7 @@
   "lugar": "Carnegie Hall, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4My0KPjdtzCUfFjToOCiPh",
-    "tituloEnSpotify": "At Carnegie Hall",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4My0KPjdtzCUfFjToOCiPh"
   },
   "id": "at-carnegie-hall-brubeck",
   "titulo": "At Carnegie Hall",
@@ -83,7 +81,7 @@
   "temas": [
     {
       "titulo": "St. Louis Blues",
-      "duracion": 719
+      "duracion": 720
     },
     {
       "titulo": "Bossa Nova U.S.A.",
@@ -102,7 +100,7 @@
       "duracion": 435
     },
     {
-      "titulo": "Three To Get Ready",
+      "titulo": "Three to Get Ready",
       "duracion": 405
     },
     {
@@ -110,19 +108,19 @@
       "duracion": 261
     },
     {
+      "titulo": "King for a Day",
+      "duracion": 376
+    },
+    {
+      "titulo": "Castillan Drums",
+      "duracion": 862
+    },
+    {
       "titulo": "It's a Raggy Waltz",
       "duracion": 434
     },
     {
-      "titulo": "King For A Day",
-      "duracion": 376
-    },
-    {
-      "titulo": "Castilian Drums",
-      "duracion": 862
-    },
-    {
-      "titulo": "Blue Rondo A La Turk",
+      "titulo": "Blue Rondo a la Turk",
       "duracion": 762
     },
     {
@@ -130,5 +128,7 @@
       "duracion": 437
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601904.us.archive.org/27/items/mbid-49c0f16f-3696-41c3-a15f-f678b69c9cc0/mbid-49c0f16f-3696-41c3-a15f-f678b69c9cc0-3754812801_thumb250.jpg",
+  "temasEdicion": "0542d434-fa19-35a0-b877-e69000ca04d8"
 }

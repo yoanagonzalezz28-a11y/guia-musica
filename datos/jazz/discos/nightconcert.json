@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/784DdGI83hMQqhFsfjwf96",
-    "tituloEnSpotify": "Nightconcert",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/784DdGI83hMQqhFsfjwf96"
   },
   "id": "nightconcert",
   "titulo": "Nightconcert",
@@ -74,7 +72,7 @@
   "temas": [
     {
       "titulo": "Where or When",
-      "duracion": 258
+      "duracion": 259
     },
     {
       "titulo": "Easy to Love",
@@ -85,7 +83,7 @@
       "duracion": 288
     },
     {
-      "titulo": "Theme from \"A New Kind of Love\" (All Yours)",
+      "titulo": "Theme from “A New Kind of Love” (All Yours)",
       "duracion": 338
     },
     {
@@ -107,35 +105,9 @@
     {
       "titulo": "That Amsterdam Swing",
       "duracion": 368
-    },
-    {
-      "titulo": "Over the Rainbow",
-      "duracion": 300
-    },
-    {
-      "titulo": "What is This Thing Called Love",
-      "duracion": 286
-    },
-    {
-      "titulo": "Laura",
-      "duracion": 321
-    },
-    {
-      "titulo": "When Your Lover Has Gone",
-      "duracion": 277
-    },
-    {
-      "titulo": "No More Shadows",
-      "duracion": 334
-    },
-    {
-      "titulo": "'S Wonderful",
-      "duracion": 256
-    },
-    {
-      "titulo": "Thanks for the Memory",
-      "duracion": 54
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710809.ca.archive.org/0/items/mbid-78305f3c-7c0e-4f74-bdc6-83028549a91d/mbid-78305f3c-7c0e-4f74-bdc6-83028549a91d-20585199677_thumb250.jpg",
+  "temasEdicion": "5afe6117-92de-423e-9f02-82895608756a"
 }

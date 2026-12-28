@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1KnvMsGgQMeB24GK75i2GL",
-    "tituloEnSpotify": "The Call Within",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1KnvMsGgQMeB24GK75i2GL"
   },
   "id": "the-call-within",
   "titulo": "The Call Within",
@@ -38,7 +36,7 @@
     {
       "musico": "tigran",
       "nombre": "Tigran Hamasyan",
-      "instrumento": "piano, teclados, voz, whistling, synthesisers, efectos, electronic batería"
+      "instrumento": "piano, teclados, voz, silbido, sintetizadores, efectos, batería electrónica"
     },
     {
       "musico": null,
@@ -59,7 +57,7 @@
     "Hamasyan toca el piano en trío, con riffs pesados y compases muy complejos que vienen del metal. Hamasyan creció escuchando metal además de música armenia, y acá las dos cosas se cruzan. Está entre los discos esenciales de Tigran Hamasyan."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d1438e6e-4eb4-4f34-b903-bbd632b695e7",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Call_Within"
@@ -74,15 +72,15 @@
   "temas": [
     {
       "titulo": "Levitation 21",
-      "duracion": 306
+      "duracion": 305
     },
     {
-      "titulo": "Our Film (feat. Areni Aghbabian and Artyom Manukyan)",
+      "titulo": "Our Film",
       "duracion": 313
     },
     {
       "titulo": "Ara Resurrected",
-      "duracion": 503
+      "duracion": 502
     },
     {
       "titulo": "At a Post-Historic Seashore",
@@ -90,18 +88,18 @@
     },
     {
       "titulo": "Space of Your Existence",
-      "duracion": 283
+      "duracion": 282
     },
     {
       "titulo": "The Dream Voyager",
-      "duracion": 306
+      "duracion": 305
     },
     {
-      "titulo": "Old Maps (feat. Varduhi Art School Children's Choir)",
+      "titulo": "Old Maps",
       "duracion": 150
     },
     {
-      "titulo": "Vortex (feat. Tosin Abasi)",
+      "titulo": "Vortex",
       "duracion": 319
     },
     {
@@ -113,5 +111,7 @@
       "duracion": 377
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721902.ca.archive.org/0/items/mbid-daafdf8b-a725-4ab8-a57b-4ecd5244492b/mbid-daafdf8b-a725-4ab8-a57b-4ecd5244492b-39217103471_thumb250.jpg",
+  "temasEdicion": "c789c3e2-09b4-461c-96e6-2556e31caa31"
 }

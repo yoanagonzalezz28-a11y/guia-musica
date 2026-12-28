@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1G3jdGqZNUrC8ZDesZB8xp",
-    "tituloEnSpotify": "Crescent",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1G3jdGqZNUrC8ZDesZB8xp"
   },
   "id": "crescent",
   "titulo": "Crescent",
@@ -99,8 +97,10 @@
     },
     {
       "titulo": "The Drum Thing",
-      "duracion": 443
+      "duracion": 442
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721901.ca.archive.org/0/items/mbid-af4bd748-9941-47bb-a1fe-eb7225be27bc/mbid-af4bd748-9941-47bb-a1fe-eb7225be27bc-18782155942_thumb250.jpg",
+  "temasEdicion": "af4bd748-9941-47bb-a1fe-eb7225be27bc"
 }

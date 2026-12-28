@@ -64,8 +64,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3be6v8Wu6hcP8NKhWwNrAm",
-    "tituloEnSpotify": "Metaphysics: The Lost Atlantic Album"
+    "url": "https://open.spotify.com/album/3be6v8Wu6hcP8NKhWwNrAm"
   },
   "ids": {
     "musicbrainz": "888f6fb0-16a3-4e62-89b7-4326e5c5b989",
@@ -120,17 +119,19 @@
       "duracion": 662
     },
     {
-      "titulo": "True Train (Short Version)",
+      "titulo": "True Train (short version)",
       "duracion": 364
     },
     {
-      "titulo": "Viceroy (Short Version)",
+      "titulo": "Viceroy (short version)",
       "duracion": 328
     },
     {
-      "titulo": "Atlantic Ones (Short Version)",
+      "titulo": "Atlantic Ones (short version)",
       "duracion": 285
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721807.ca.archive.org/0/items/mbid-68b5f85d-aace-4f74-af55-f23b92062acb/mbid-68b5f85d-aace-4f74-af55-f23b92062acb-29294462593_thumb250.jpg",
+  "temasEdicion": "68b5f85d-aace-4f74-af55-f23b92062acb"
 }

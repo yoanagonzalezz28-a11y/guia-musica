@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5jPFmoFsEJ6uGbIAxG3BqX",
-    "tituloEnSpotify": "Latin Tinge",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5jPFmoFsEJ6uGbIAxG3BqX"
   },
   "id": "latin-tinge",
   "titulo": "Latin Tinge",
@@ -97,7 +95,7 @@
       "duracion": 391
     },
     {
-      "titulo": "Besame Mucho",
+      "titulo": "Bésame Mucho",
       "duracion": 476
     },
     {
@@ -109,5 +107,7 @@
       "duracion": 233
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721908.ca.archive.org/0/items/mbid-2171d2ab-6352-4b77-947e-3a095b3af4a1/mbid-2171d2ab-6352-4b77-947e-3a095b3af4a1-38872442244_thumb250.jpg",
+  "temasEdicion": "2171d2ab-6352-4b77-947e-3a095b3af4a1"
 }

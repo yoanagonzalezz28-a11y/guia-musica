@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5wLnZJTEtiARMcmF36pt7i",
-    "tituloEnSpotify": "Out Of The Woods",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5wLnZJTEtiARMcmF36pt7i"
   },
   "id": "out-of-the-woods",
   "titulo": "Out of the Woods",
@@ -79,15 +77,15 @@
   "temas": [
     {
       "titulo": "Yellow Bell",
-      "duracion": 426
+      "duracion": 423
     },
     {
       "titulo": "Fall 77",
-      "duracion": 268
+      "duracion": 267
     },
     {
       "titulo": "Reprise",
-      "duracion": 63
+      "duracion": 62
     },
     {
       "titulo": "Cane Fields",
@@ -95,24 +93,26 @@
     },
     {
       "titulo": "Dance to the Morning Star",
-      "duracion": 341
+      "duracion": 336
     },
     {
       "titulo": "Vision of a Dancer",
-      "duracion": 246
+      "duracion": 243
     },
     {
       "titulo": "Story Telling",
-      "duracion": 64
+      "duracion": 63
     },
     {
       "titulo": "Waterwheel",
-      "duracion": 390
+      "duracion": 387
     },
     {
       "titulo": "Witchi-Tai-To",
-      "duracion": 504
+      "duracion": 501
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710706.ca.archive.org/0/items/mbid-8950b412-3974-42e5-806a-b48f7279dee1/mbid-8950b412-3974-42e5-806a-b48f7279dee1-14460963822_thumb250.jpg",
+  "temasEdicion": "8950b412-3974-42e5-806a-b48f7279dee1"
 }

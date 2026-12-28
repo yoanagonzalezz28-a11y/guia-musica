@@ -13,9 +13,7 @@
   "lugar": "Festival de Montreux, Suiza",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1eN8Ogfikd5371WLvEBrks",
-    "tituloEnSpotify": "Enlightenment",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1eN8Ogfikd5371WLvEBrks"
   },
   "id": "enlightenment",
   "titulo": "Enlightenment",
@@ -82,33 +80,39 @@
   ],
   "temas": [
     {
-      "titulo": "Presenting The McCoy Tyner Quartet",
-      "duracion": 79
+      "titulo": "Presenting the McCoy Tyner Quartet",
+      "duracion": 78
     },
     {
       "titulo": "Enlightenment Suite, Part 1: Genesis",
-      "duracion": 602
+      "duracion": 604
     },
     {
       "titulo": "Enlightenment Suite, Part 2: The Offering",
-      "duracion": 239
+      "duracion": 258
     },
     {
       "titulo": "Enlightenment Suite, Part 3: Inner Glimpse",
-      "duracion": 601
+      "duracion": 636
     },
     {
       "titulo": "Presence",
-      "duracion": 633
+      "duracion": 631
     },
     {
       "titulo": "Nebula",
-      "duracion": 580
+      "duracion": 516
+    },
+    {
+      "titulo": "Walk Spirit, Talk Spirit (Introduction)",
+      "duracion": 396
     },
     {
       "titulo": "Walk Spirit, Talk Spirit",
-      "duracion": 1445
+      "duracion": 1122
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710001.ca.archive.org/0/items/mbid-cbf2e353-11c0-3ef7-a577-9f6ca332ad0d/mbid-cbf2e353-11c0-3ef7-a577-9f6ca332ad0d-27705184752_thumb250.jpg",
+  "temasEdicion": "01977d5f-b2ce-487b-a94d-bb0dfa369815"
 }

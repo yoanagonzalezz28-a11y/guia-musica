@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2zdmAZybFyUmIMPDok4y6A",
-    "tituloEnSpotify": "Intercontinental",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2zdmAZybFyUmIMPDok4y6A"
   },
   "id": "intercontinental",
   "titulo": "Intercontinental",
@@ -74,44 +72,46 @@
   "temas": [
     {
       "titulo": "Chloe",
-      "duracion": 322
+      "duracion": 325
     },
     {
       "titulo": "Meditation",
-      "duracion": 324
+      "duracion": 326
     },
     {
       "titulo": "I Cover the Waterfront",
-      "duracion": 254
+      "duracion": 256
     },
     {
       "titulo": "I Love You",
-      "duracion": 298
+      "duracion": 301
     },
     {
-      "titulo": "Stompin at the Savoy",
-      "duracion": 260
+      "titulo": "Stompin’ at the Savoy",
+      "duracion": 262
     },
     {
       "titulo": "Watch What Happens",
-      "duracion": 321
+      "duracion": 325
     },
     {
-      "titulo": "Joe's Blues",
-      "duracion": 358
+      "titulo": "Joe’s Blues",
+      "duracion": 360
     },
     {
       "titulo": "El Gento",
-      "duracion": 240
+      "duracion": 243
     },
     {
       "titulo": "Ode to Billy Joe",
-      "duracion": 208
+      "duracion": 210
     },
     {
-      "titulo": "Lil' Darlin'",
+      "titulo": "Lil’ Darling",
       "duracion": 225
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710609.ca.archive.org/0/items/mbid-01fd5333-dca6-4664-bb50-8736b2a2ea2a/mbid-01fd5333-dca6-4664-bb50-8736b2a2ea2a-5802706500_thumb250.jpg",
+  "temasEdicion": "01fd5333-dca6-4664-bb50-8736b2a2ea2a"
 }

@@ -19,9 +19,7 @@
   "lugar": "Chappell Studios, Londres",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5XU8fek73VlbEE1sus8oQS",
-    "tituloEnSpotify": "Parisian Thoroughfare",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5XU8fek73VlbEE1sus8oQS"
   },
   "id": "parisian-thoroughfare",
   "titulo": "Parisian Thoroughfare",
@@ -83,7 +81,7 @@
   ],
   "temas": [
     {
-      "titulo": "Love For Sale",
+      "titulo": "Love for Sale",
       "duracion": 338
     },
     {
@@ -115,7 +113,7 @@
       "duracion": 317
     },
     {
-      "titulo": "Improvisation On Prelude In E Minor",
+      "titulo": "Improvisation on \"Prelude in E Minor\"",
       "duracion": 305
     },
     {
@@ -127,5 +125,6 @@
       "duracion": 297
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "0eb74a82-7f12-4975-9ee0-8e7174ec0454"
 }

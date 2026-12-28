@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6nWNBeeFpGrFEu9CDeZJbH",
-    "tituloEnSpotify": "Spectrum",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6nWNBeeFpGrFEu9CDeZJbH"
   },
   "id": "spectrum-hiromi",
   "titulo": "Spectrum",
@@ -49,7 +47,7 @@
     "Piano solo con una velocidad y una técnica deslumbrantes. El repertorio va de \"Blackbird\", de los Beatles, a una versión larga de la *Rhapsody in Blue* de Gershwin. Está entre los discos esenciales de Hiromi."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1f0cee5c-80ca-46e8-a9f1-873f37f65987",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Spectrum_(Hiromi_album)"
@@ -61,5 +59,6 @@
       "aporta": "Personal de la página \"Spectrum (Hiromi album)\"."
     }
   ],
-  "solista": true
+  "solista": true,
+  "portada": "https://dn711301.ca.archive.org/0/items/mbid-8a3e1a91-9542-48d0-b763-e168402a0951/mbid-8a3e1a91-9542-48d0-b763-e168402a0951-41651676305_thumb250.jpg"
 }

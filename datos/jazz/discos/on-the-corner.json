@@ -13,9 +13,7 @@
   "lugar": "Columbia 52nd Street, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4K7w2LiKZz0CyHXl6OtkOu",
-    "tituloEnSpotify": "On The Corner",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4K7w2LiKZz0CyHXl6OtkOu"
   },
   "id": "on-the-corner",
   "titulo": "On the Corner",
@@ -167,7 +165,7 @@
   ],
   "temas": [
     {
-      "titulo": "On the Corner / New York Girl / Thinkin' of One Thing and Doin' Another / Vote for Miles",
+      "titulo": "On the Corner / New York Girl / Thinkin’ of One Thing and Doin’ Another / Vote for Miles",
       "duracion": 1199
     },
     {
@@ -183,5 +181,7 @@
       "duracion": 1398
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710305.ca.archive.org/0/items/mbid-4a10b3a4-4c2d-37f7-8eb5-472ea6bfff2d/mbid-4a10b3a4-4c2d-37f7-8eb5-472ea6bfff2d-15959429311_thumb250.jpg",
+  "temasEdicion": "31c2f5c6-c9f4-4186-a135-19b75156453d"
 }

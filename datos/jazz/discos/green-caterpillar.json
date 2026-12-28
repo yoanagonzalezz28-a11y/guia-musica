@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4aiG0EfhoUvteeQ34q51kU",
-    "tituloEnSpotify": "グリーン・キャタピラー",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4aiG0EfhoUvteeQ34q51kU"
   },
   "id": "green-caterpillar",
   "titulo": "Green Caterpillar",
@@ -88,11 +86,11 @@
   "temas": [
     {
       "titulo": "A Green Caterpillar",
-      "duracion": 686
+      "duracion": 684
     },
     {
       "titulo": "Straight Flash",
-      "duracion": 633
+      "duracion": 629
     },
     {
       "titulo": "Blue Impulse",
@@ -100,8 +98,10 @@
     },
     {
       "titulo": "Spanish Flower",
-      "duracion": 677
+      "duracion": 684
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721304.ca.archive.org/0/items/mbid-e95056ec-2990-41a1-99df-97530986ac83/mbid-e95056ec-2990-41a1-99df-97530986ac83-20242231743_thumb250.jpg",
+  "temasEdicion": "262d9c10-4d93-4f6f-95c6-877b5b469346"
 }

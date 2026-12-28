@@ -13,9 +13,7 @@
   "lugar": "Tonstudio Bauer, Ludwigsburg, Alemania",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0JNpF1NDNcc6ooasq7DYCB",
-    "tituloEnSpotify": "Arbour Zena",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0JNpF1NDNcc6ooasq7DYCB"
   },
   "id": "arbour-zena",
   "titulo": "Arbour Zena",
@@ -87,17 +85,19 @@
   ],
   "temas": [
     {
-      "titulo": "Runes (Dedicated To The Unknown)",
-      "duracion": 920
+      "titulo": "Runes (Dedicated to the Unknown)",
+      "duracion": 924
     },
     {
-      "titulo": "Solara March (Dedicated To Pablo Casals And The Sun)",
-      "duracion": 581
+      "titulo": "Solara March (Dedicated to Pablo Casals and the Sun)",
+      "duracion": 589
     },
     {
-      "titulo": "Mirrors (Dedicated To My Teachers)",
+      "titulo": "Mirrors (Dedicated to My Teachers)",
       "duracion": 1667
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721904.ca.archive.org/0/items/mbid-f1737fc1-be5b-4eae-a7c1-b070a358075e/mbid-f1737fc1-be5b-4eae-a7c1-b070a358075e-37160143495_thumb250.jpg",
+  "temasEdicion": "17bacc9d-f95e-4510-b6cd-ea99dc0f885d"
 }

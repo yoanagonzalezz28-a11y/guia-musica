@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/46bdYP6NPIqWkzN2roUXxA",
-    "tituloEnSpotify": "Journey to the Mountain of Forever",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/46bdYP6NPIqWkzN2roUXxA"
   },
   "id": "journey-to-the-mountain-of-forever",
   "titulo": "Journey to the Mountain of Forever",
@@ -83,7 +81,7 @@
     "Un disco doble que pasa del dúo de saxo y batería a la improvisación colectiva, más libre y espiritual. Entre los invitados está Evan Parker, figura central de la improvisación libre británica desde los años 60. Es el disco clave de Binker and Moses en la etapa \"Free jazz\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "b20db2bd-6f6d-4079-9b75-41c7f274dcbe",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -94,5 +92,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721800.ca.archive.org/0/items/mbid-cba40c07-a312-4644-aa0f-4b342db5f6fc/mbid-cba40c07-a312-4644-aa0f-4b342db5f6fc-33170998488_thumb250.jpg"
 }

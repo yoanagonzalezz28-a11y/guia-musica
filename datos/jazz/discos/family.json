@@ -15,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2IO0hnGQwsgLU9INxaRPeU",
-    "tituloEnSpotify": "Family",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2IO0hnGQwsgLU9INxaRPeU"
   },
   "id": "family",
   "titulo": "Family",
@@ -87,19 +85,19 @@
       "musico": null,
       "nombre": "Ronnie Mathews",
       "instrumento": "piano",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": "mcbride",
       "nombre": "Christian McBride",
       "instrumento": "bajo",
-      "nota": "temas 7"
+      "nota": "tema 7"
     },
     {
       "musico": null,
       "nombre": "John Hicks",
       "instrumento": "piano",
-      "nota": "temas 8"
+      "nota": "tema 8"
     },
     {
       "musico": null,
@@ -111,25 +109,25 @@
       "musico": null,
       "nombre": "Larry Willis",
       "instrumento": "piano",
-      "nota": "temas 9"
+      "nota": "tema 9"
     },
     {
       "musico": null,
       "nombre": "Karriem Riggins",
       "instrumento": "batería",
-      "nota": "temas 10"
+      "nota": "tema 10"
     },
     {
       "musico": "marsalis",
       "nombre": "Wynton Marsalis",
       "instrumento": "trompeta",
-      "nota": "temas 12"
+      "nota": "tema 12"
     },
     {
       "musico": null,
       "nombre": "Lewis Nash",
       "instrumento": "batería",
-      "nota": "temas 14"
+      "nota": "tema 14"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -154,23 +152,23 @@
   ],
   "temas": [
     {
-      "titulo": "Velera",
+      "titulo": "Trilogy: 1. Velera",
       "duracion": 142
     },
     {
-      "titulo": "Roy Allan",
+      "titulo": "Trilogy: 2. Roy Allan",
       "duracion": 228
     },
     {
-      "titulo": "Brian's Bounce",
+      "titulo": "Trilogy: 3. Brian’s Bounce",
       "duracion": 297
     },
     {
-      "titulo": "The Nearness Of You",
+      "titulo": "The Nearness of You",
       "duracion": 424
     },
     {
-      "titulo": "Lament For Love",
+      "titulo": "Lament for Love",
       "duracion": 241
     },
     {
@@ -178,15 +176,15 @@
       "duracion": 384
     },
     {
-      "titulo": "A Dream Of You",
+      "titulo": "A Dream of You",
       "duracion": 372
     },
     {
-      "titulo": "Pas De Trois",
+      "titulo": "Pas de Trois",
       "duracion": 519
     },
     {
-      "titulo": "Polka Dots And Moonbeams",
+      "titulo": "Polka Dots and Moonbeams",
       "duracion": 336
     },
     {
@@ -202,7 +200,7 @@
       "duracion": 360
     },
     {
-      "titulo": "Thirteenth Floor",
+      "titulo": "The Thirteenth Floor",
       "duracion": 357
     },
     {
@@ -214,5 +212,7 @@
       "duracion": 218
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601900.us.archive.org/13/items/mbid-7454302b-fa4b-439f-97a6-28f698b2e01f/mbid-7454302b-fa4b-439f-97a6-28f698b2e01f-5836908987_thumb250.jpg",
+  "temasEdicion": "6b0fb98b-d0e4-4e79-8bc3-4027a3f0ec7b"
 }

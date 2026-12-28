@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3qwngFIA2IpAJKb8qXicAO",
-    "tituloEnSpotify": "About the Monks",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3qwngFIA2IpAJKb8qXicAO"
   },
   "id": "about-the-monks",
   "titulo": "About the Monks",
@@ -89,7 +87,7 @@
   ],
   "temas": [
     {
-      "titulo": "About the Monks",
+      "titulo": "About The Monks",
       "duracion": 323
     },
     {
@@ -105,7 +103,7 @@
       "duracion": 485
     },
     {
-      "titulo": "On and On",
+      "titulo": "On And On",
       "duracion": 492
     },
     {
@@ -121,9 +119,10 @@
       "duracion": 397
     },
     {
-      "titulo": "Conga en Ti",
+      "titulo": "Conga En Ti",
       "duracion": 213
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "b0d88c72-9e72-4b22-94c9-494cd2ea22d3"
 }

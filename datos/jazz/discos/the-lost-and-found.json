@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0zf7XCW761Gswh5sxQBduz",
-    "tituloEnSpotify": "The Lost and Found",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0zf7XCW761Gswh5sxQBduz"
   },
   "id": "the-lost-and-found",
   "titulo": "The Lost and Found",
@@ -105,7 +103,7 @@
   ],
   "temas": [
     {
-      "titulo": "Holding Back The Years",
+      "titulo": "Holding Back the Years",
       "duracion": 227
     },
     {
@@ -129,7 +127,7 @@
       "duracion": 374
     },
     {
-      "titulo": "Alô, Alô",
+      "titulo": "Alô, alô",
       "duracion": 114
     },
     {
@@ -141,7 +139,7 @@
       "duracion": 297
     },
     {
-      "titulo": "In A Dream Remix",
+      "titulo": "In a Dream (remix)",
       "duracion": 105
     },
     {
@@ -153,7 +151,7 @@
       "duracion": 203
     },
     {
-      "titulo": "Blue In Green",
+      "titulo": "Blue in Green",
       "duracion": 252
     },
     {
@@ -161,9 +159,11 @@
       "duracion": 280
     },
     {
-      "titulo": "Without A Sound",
+      "titulo": "Without a Sound",
       "duracion": 200
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710605.ca.archive.org/0/items/mbid-1acef7b2-e717-4cad-bdb1-abdf02048547/mbid-1acef7b2-e717-4cad-bdb1-abdf02048547-19407095559_thumb250.jpg",
+  "temasEdicion": "1acef7b2-e717-4cad-bdb1-abdf02048547"
 }

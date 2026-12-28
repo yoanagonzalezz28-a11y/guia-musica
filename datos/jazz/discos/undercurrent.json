@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3b2s2A8DPISbaQNxhrEsGQ",
-    "tituloEnSpotify": "Undercurrent",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3b2s2A8DPISbaQNxhrEsGQ"
   },
   "id": "undercurrent",
   "titulo": "Undercurrent",
@@ -63,44 +61,30 @@
   "temas": [
     {
       "titulo": "My Funny Valentine",
-      "duracion": 324
+      "duracion": 320
     },
     {
-      "titulo": "I Hear A Rhapsody",
-      "duracion": 280
+      "titulo": "I Hear a Rhapsody",
+      "duracion": 277
     },
     {
       "titulo": "Dream Gypsy",
-      "duracion": 275
+      "duracion": 273
     },
     {
       "titulo": "Romain",
-      "duracion": 324
+      "duracion": 320
     },
     {
-      "titulo": "Skating In Central Park",
-      "duracion": 324
+      "titulo": "Skating in Central Park",
+      "duracion": 319
     },
     {
       "titulo": "Darn That Dream",
-      "duracion": 310
-    },
-    {
-      "titulo": "Stairway To The Stars",
-      "duracion": 341
-    },
-    {
-      "titulo": "I'm Gettin' Sentimental Over You",
-      "duracion": 257
-    },
-    {
-      "titulo": "My Funny Valentine - Alt. Take",
-      "duracion": 417
-    },
-    {
-      "titulo": "Romain - Alt. Take",
-      "duracion": 325
+      "duracion": 308
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711005.ca.archive.org/0/items/mbid-2810f503-c196-44e6-80f0-e5f494c411a7/mbid-2810f503-c196-44e6-80f0-e5f494c411a7-15298594525_thumb250.jpg",
+  "temasEdicion": "1fa12977-773b-4ee8-84a1-87d4a27dbdd9"
 }

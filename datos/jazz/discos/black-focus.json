@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0CAXEcXpruvyGKSTjyLDNu",
-    "tituloEnSpotify": "Black Focus",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0CAXEcXpruvyGKSTjyLDNu"
   },
   "id": "black-focus",
   "titulo": "Black Focus",
@@ -51,7 +49,7 @@
       "musico": "hutchings",
       "nombre": "Shabaka Hutchings",
       "instrumento": "saxo tenor",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
@@ -69,7 +67,7 @@
       "musico": null,
       "nombre": "Kareem Dayes",
       "instrumento": "bajo eléctrico",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
@@ -111,11 +109,11 @@
     },
     {
       "titulo": "Strings of Light",
-      "duracion": 509
+      "duracion": 508
     },
     {
       "titulo": "Remembrance",
-      "duracion": 541
+      "duracion": 540
     },
     {
       "titulo": "Yo Chavez",
@@ -127,24 +125,26 @@
     },
     {
       "titulo": "O.G.",
-      "duracion": 47
+      "duracion": 46
     },
     {
       "titulo": "Lowrider",
       "duracion": 268
     },
     {
-      "titulo": "Mansur's Message",
+      "titulo": "Mansur’s Message",
       "duracion": 126
     },
     {
       "titulo": "WingTai Drums",
-      "duracion": 77
+      "duracion": 76
     },
     {
       "titulo": "Joint 17",
       "duracion": 499
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia903205.us.archive.org/31/items/mbid-1c06b236-d48a-4ff8-b047-7629b732f628/mbid-1c06b236-d48a-4ff8-b047-7629b732f628-15300671018_thumb250.jpg",
+  "temasEdicion": "1c06b236-d48a-4ff8-b047-7629b732f628"
 }

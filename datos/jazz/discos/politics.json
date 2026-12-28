@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4mZ16qZUVePasEQG6C8YS3",
-    "tituloEnSpotify": "Politics",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4mZ16qZUVePasEQG6C8YS3"
   },
   "id": "politics",
   "titulo": "Politics",
@@ -72,7 +70,7 @@
     {
       "musico": null,
       "nombre": "Steve Croes",
-      "instrumento": "synclavier"
+      "instrumento": "Synclavier"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -94,5 +92,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición 95976e73-0e0b-47ed-a1b3-af4a221b920d (1988)."
     }
-  ]
+  ],
+  "portada": "https://dn721308.ca.archive.org/0/items/mbid-95976e73-0e0b-47ed-a1b3-af4a221b920d/mbid-95976e73-0e0b-47ed-a1b3-af4a221b920d-23870996948_thumb250.jpg"
 }

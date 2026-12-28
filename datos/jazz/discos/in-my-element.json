@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7M4DuL9Z6JqcNapcOUTPNS",
-    "tituloEnSpotify": "In My Element",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7M4DuL9Z6JqcNapcOUTPNS"
   },
   "id": "in-my-element",
   "titulo": "In My Element",
@@ -73,49 +71,51 @@
   ],
   "temas": [
     {
-      "titulo": "G&B",
-      "duracion": 510
+      "titulo": "G & B",
+      "duracion": 512
     },
     {
-      "titulo": "Of Dreams To Come",
-      "duracion": 491
+      "titulo": "Of Dreams to Come",
+      "duracion": 493
     },
     {
       "titulo": "F.T.B.",
-      "duracion": 357
+      "duracion": 359
     },
     {
-      "titulo": "Y'Outta Praise Him Intro",
-      "duracion": 216
+      "titulo": "Y'Outta Praise Him (intro)",
+      "duracion": 218
     },
     {
       "titulo": "Y'Outta Praise Him",
-      "duracion": 406
+      "duracion": 408
     },
     {
       "titulo": "Beatrice",
-      "duracion": 537
+      "duracion": 539
     },
     {
-      "titulo": "Maiden Voyage / Everything In Its Right Place",
-      "duracion": 524
+      "titulo": "Maiden Voyage / Everything in Its Right Place",
+      "duracion": 526
     },
     {
       "titulo": "J Dillalude",
-      "duracion": 267
+      "duracion": 269
     },
     {
       "titulo": "Silly Rabbit",
-      "duracion": 440
+      "duracion": 442
     },
     {
-      "titulo": "One For 'Grew (For Mulgrew Miller)",
-      "duracion": 394
+      "titulo": "One for 'Grew",
+      "duracion": 396
     },
     {
       "titulo": "Tribute",
       "duracion": 223
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721607.ca.archive.org/0/items/mbid-6d42d664-4c78-4d9b-abcd-403e420fee2a/mbid-6d42d664-4c78-4d9b-abcd-403e420fee2a-30341397667_thumb250.jpg",
+  "temasEdicion": "6d42d664-4c78-4d9b-abcd-403e420fee2a"
 }

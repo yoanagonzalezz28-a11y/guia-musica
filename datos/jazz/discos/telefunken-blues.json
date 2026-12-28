@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7ut3jTgFo6oaRoGCRcIp5a",
-    "tituloEnSpotify": "Telefunken Blues",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7ut3jTgFo6oaRoGCRcIp5a"
   },
   "id": "telefunken-blues",
   "titulo": "Telefunken Blues",
@@ -44,61 +42,61 @@
       "musico": "milt-jackson",
       "nombre": "Milt Jackson",
       "instrumento": "vibráfono, piano",
-      "nota": "temas tracks 1–4, tracks 5–8"
+      "nota": "temas 1–4, 5–8"
     },
     {
       "musico": null,
       "nombre": "Henry Coker",
       "instrumento": "trombón",
-      "nota": "temas tracks 5–8"
+      "nota": "temas 5–8"
     },
     {
       "musico": null,
       "nombre": "Frank Morgan",
       "instrumento": "saxo alto",
-      "nota": "temas tracks 1–4"
+      "nota": "temas 1–4"
     },
     {
       "musico": null,
       "nombre": "Walter Benton",
       "instrumento": "saxo tenor",
-      "nota": "temas tracks 1–4"
+      "nota": "temas 1–4"
     },
     {
       "musico": null,
       "nombre": "Frank Wess",
       "instrumento": "saxo tenor, flauta",
-      "nota": "temas tracks 5–8"
+      "nota": "temas 5–8"
     },
     {
       "musico": null,
       "nombre": "Charlie Fowlkes",
       "instrumento": "saxo barítono",
-      "nota": "temas tracks 5–8"
+      "nota": "temas 5–8"
     },
     {
       "musico": null,
       "nombre": "Gerald Wiggins",
       "instrumento": "piano",
-      "nota": "temas tracks 1–4"
+      "nota": "temas 1–4"
     },
     {
       "musico": null,
       "nombre": "Percy Heath",
       "instrumento": "bajo",
-      "nota": "temas tracks 1–4"
+      "nota": "temas 1–4"
     },
     {
       "musico": null,
       "nombre": "Eddie Jones",
       "instrumento": "bajo",
-      "nota": "temas tracks 5–8"
+      "nota": "temas 5–8"
     },
     {
       "musico": null,
       "nombre": "Ernie Wilkins",
       "instrumento": "arreglos",
-      "nota": "temas tracks 5–8"
+      "nota": "temas 5–8"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -109,7 +107,7 @@
     "Bebop con saxo y vibráfono, con Milt Jackson entre los solistas. Clarke fue uno de los inventores de la batería del bebop, y acá toca con Frank Morgan, un saxofonista joven que después pasó décadas lejos de la escena. Es uno de los discos que el banco elige para conocer a Kenny Clarke."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "064bf0b0-0429-440e-970c-97d75d309d9c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Telefunken_Blues"
@@ -120,5 +118,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Telefunken Blues\"."
     }
-  ]
+  ],
+  "portada": "https://dn711405.ca.archive.org/0/items/mbid-be25a06f-137a-4841-839e-5b6533491032/mbid-be25a06f-137a-4841-839e-5b6533491032-18572658351_thumb250.jpg"
 }

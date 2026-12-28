@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3O8l62XajhWhcMTnqFbKSo",
-    "tituloEnSpotify": "Where The River Goes",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3O8l62XajhWhcMTnqFbKSo"
   },
   "id": "where-the-river-goes",
   "titulo": "Where the River Goes",
@@ -81,16 +79,16 @@
   ],
   "temas": [
     {
-      "titulo": "Where The River Goes",
-      "duracion": 463
+      "titulo": "Where the River Goes",
+      "duracion": 462
     },
     {
       "titulo": "For Django",
-      "duracion": 436
+      "duracion": 435
     },
     {
       "titulo": "Descendants",
-      "duracion": 333
+      "duracion": 332
     },
     {
       "titulo": "Clearing",
@@ -98,7 +96,7 @@
     },
     {
       "titulo": "Buenos Aires",
-      "duracion": 218
+      "duracion": 217
     },
     {
       "titulo": "One Day My Prince Was Gone",
@@ -110,8 +108,10 @@
     },
     {
       "titulo": "Panorama",
-      "duracion": 208
+      "duracion": 207
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710601.ca.archive.org/0/items/mbid-485162f2-f705-4712-ad40-dfd588f72688/mbid-485162f2-f705-4712-ad40-dfd588f72688-31540754867_thumb250.jpg",
+  "temasEdicion": "3907b014-dd55-4283-9a2e-76961fa70ff3"
 }

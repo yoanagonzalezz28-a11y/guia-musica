@@ -13,9 +13,7 @@
   "lugar": "Atlantic Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/37i2cYpaPCjBVKQX8xszqv",
-    "tituloEnSpotify": "Coltrane Plays the Blues",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/37i2cYpaPCjBVKQX8xszqv"
   },
   "id": "coltrane-plays-the-blues",
   "titulo": "Coltrane Plays the Blues",
@@ -85,7 +83,7 @@
   "temas": [
     {
       "titulo": "Blues to Elvin",
-      "duracion": 471
+      "duracion": 472
     },
     {
       "titulo": "Blues to Bechet",
@@ -93,20 +91,22 @@
     },
     {
       "titulo": "Blues to You",
-      "duracion": 387
+      "duracion": 385
     },
     {
       "titulo": "Mr. Day",
-      "duracion": 474
+      "duracion": 476
     },
     {
       "titulo": "Mr. Syms",
-      "duracion": 320
+      "duracion": 319
     },
     {
       "titulo": "Mr. Knight",
-      "duracion": 451
+      "duracion": 450
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711303.ca.archive.org/0/items/mbid-eac11336-aac5-4733-961d-fe11bd53cfc7/mbid-eac11336-aac5-4733-961d-fe11bd53cfc7-5164588965_thumb250.jpg",
+  "temasEdicion": "8fb8407c-9266-4de7-a605-3b4d59abf796"
 }

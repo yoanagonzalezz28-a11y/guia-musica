@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/050UV2ogLh4kipN8eAk48O",
-    "tituloEnSpotify": "Anything But Grey",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/050UV2ogLh4kipN8eAk48O"
   },
   "id": "anything-but-grey",
   "titulo": "Anything But Grey",
@@ -70,7 +68,7 @@
     "Trompeta y orquesta en un disco ambicioso de su madurez. Mikkelborg combina su trompeta con arreglos orquestales largos y atmosféricos, cerca del sonido de ECM. Es el disco clave de Palle Mikkelborg en la etapa \"ECM y jazz europeo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "bb141011-e24f-354d-bf99-b4bc09c876ef",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -81,5 +79,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://ia800508.us.archive.org/16/items/mbid-f5ca14f2-4093-405d-8506-e63f19761fef/mbid-f5ca14f2-4093-405d-8506-e63f19761fef-10240743234_thumb250.jpg"
 }

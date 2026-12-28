@@ -13,9 +13,7 @@
   "lugar": "RCA Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7laBCZIJjIhFFJIGFF1AiR",
-    "tituloEnSpotify": "Crazy People Music",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7laBCZIJjIhFFJIGFF1AiR"
   },
   "id": "crazy-people-music",
   "titulo": "Crazy People Music",
@@ -83,32 +81,34 @@
   "temas": [
     {
       "titulo": "Spartacus",
-      "duracion": 516
+      "duracion": 517
     },
     {
       "titulo": "The Dark Knight",
-      "duracion": 768
+      "duracion": 770
     },
     {
       "titulo": "Wolverine",
-      "duracion": 639
+      "duracion": 640
     },
     {
-      "titulo": "Mr. Steepe",
+      "titulo": "Mr. Steepee",
       "duracion": 379
     },
     {
       "titulo": "Rose Petals",
-      "duracion": 670
+      "duracion": 671
     },
     {
-      "titulo": "Random Abstract(Diddle-It)",
-      "duracion": 559
+      "titulo": "Random Abstract (Diddle-It)",
+      "duracion": 560
     },
     {
-      "titulo": "The Ballad Of Chet Kincaid",
+      "titulo": "The Ballad of Chet Kincaid",
       "duracion": 341
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721306.ca.archive.org/0/items/mbid-8f453a2d-092b-4756-a427-fb9e0c66d616/mbid-8f453a2d-092b-4756-a427-fb9e0c66d616-40747559341_thumb250.jpg",
+  "temasEdicion": "8f453a2d-092b-4756-a427-fb9e0c66d616"
 }

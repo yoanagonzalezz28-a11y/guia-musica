@@ -14,8 +14,6 @@
   "spotify": {
     "estado": "verificado",
     "url": "https://open.spotify.com/album/5GAlJcapheEZDKdlCUGOFq",
-    "tituloEnSpotify": "Haunted Heart: The Legendary Riverside Studio Recordings (Remastered 2025)",
-    "via": "api-spotify",
     "dentroDe": true
   },
   "id": "explorations",
@@ -78,37 +76,39 @@
   ],
   "temas": [
     {
-      "titulo": "Israel - Remastered Stereo 2025",
-      "duracion": 372
+      "titulo": "Israel",
+      "duracion": 368
     },
     {
-      "titulo": "Haunted Heart - Remastered Stereo 2025",
-      "duracion": 208
+      "titulo": "Haunted Heart",
+      "duracion": 205
     },
     {
-      "titulo": "Beautiful Love - Remastered Stereo 2025",
-      "duracion": 307
+      "titulo": "Beautiful Love",
+      "duracion": 303
     },
     {
-      "titulo": "Elsa - Remastered Stereo 2025",
-      "duracion": 312
+      "titulo": "Elsa",
+      "duracion": 305
     },
     {
-      "titulo": "Nardis - Remastered Stereo 2025",
-      "duracion": 351
+      "titulo": "Nardis",
+      "duracion": 348
     },
     {
-      "titulo": "How Deep Is The Ocean? - Remastered Stereo 2025",
-      "duracion": 214
+      "titulo": "How Deep Is the Ocean",
+      "duracion": 210
     },
     {
-      "titulo": "I Wish I Knew - Remastered Stereo 2025",
-      "duracion": 281
+      "titulo": "I Wish I Knew",
+      "duracion": 279
     },
     {
-      "titulo": "Sweet And Lovely - Remastered Stereo 2025",
-      "duracion": 357
+      "titulo": "Sweet & Lovely",
+      "duracion": 350
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710700.ca.archive.org/0/items/mbid-03a16344-efb3-48f8-baa6-2ec53cb53782/mbid-03a16344-efb3-48f8-baa6-2ec53cb53782-10892707215_thumb250.jpg",
+  "temasEdicion": "03a16344-efb3-48f8-baa6-2ec53cb53782"
 }

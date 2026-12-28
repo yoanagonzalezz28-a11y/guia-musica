@@ -18,9 +18,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7iu0XNbN4a9pNdPhPcOieF",
-    "tituloEnSpotify": "The Prisoner",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7iu0XNbN4a9pNdPhPcOieF"
   },
   "id": "the-prisoner",
   "titulo": "The Prisoner",
@@ -127,25 +125,27 @@
   ],
   "temas": [
     {
-      "titulo": "I Have A Dream",
-      "duracion": 658
+      "titulo": "I Have a Dream",
+      "duracion": 660
     },
     {
       "titulo": "The Prisoner",
-      "duracion": 477
+      "duracion": 479
     },
     {
       "titulo": "Firewater",
-      "duracion": 453
+      "duracion": 455
     },
     {
-      "titulo": "He Who Lives In Fear",
-      "duracion": 412
+      "titulo": "He Who Lives in Fear",
+      "duracion": 414
     },
     {
-      "titulo": "Promise Of The Sun",
-      "duracion": 477
+      "titulo": "Promise of the Sun",
+      "duracion": 476
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710608.ca.archive.org/0/items/mbid-ee4e6809-ea70-4641-9ded-a984c4974f9c/mbid-ee4e6809-ea70-4641-9ded-a984c4974f9c-6312191513_thumb250.jpg",
+  "temasEdicion": "658b6295-f842-4729-a6db-8f102e898f54"
 }

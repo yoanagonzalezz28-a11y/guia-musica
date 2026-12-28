@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7mRUsJqMx3abxYEVch43bI",
-    "tituloEnSpotify": "Stellar Regions (Expanded Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7mRUsJqMx3abxYEVch43bI"
   },
   "id": "stellar-regions",
   "titulo": "Stellar Regions",
@@ -91,7 +89,7 @@
       "duracion": 368
     },
     {
-      "titulo": "Stellar Regions (Venus)",
+      "titulo": "Stellar Regions",
       "duracion": 215
     },
     {
@@ -113,7 +111,21 @@
     {
       "titulo": "Tranesonic",
       "duracion": 257
+    },
+    {
+      "titulo": "Stellar Regions (alternate take)",
+      "duracion": 280
+    },
+    {
+      "titulo": "Sun Star (alternate take)",
+      "duracion": 486
+    },
+    {
+      "titulo": "Tranesonic (alternate take)",
+      "duracion": 168
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721702.ca.archive.org/0/items/mbid-422f531b-70d5-4823-96ac-eda4d85be88d/mbid-422f531b-70d5-4823-96ac-eda4d85be88d-23866169483_thumb250.jpg",
+  "temasEdicion": "596917e3-3698-4999-957e-b7398f1b65f2"
 }

@@ -13,9 +13,7 @@
   "lugar": "Philharmonie, Múnich",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5rQaZGSxnTBpFvj5V2fp7P",
-    "tituloEnSpotify": "Still Live",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5rQaZGSxnTBpFvj5V2fp7P"
   },
   "id": "still-live",
   "titulo": "Still Live",
@@ -85,7 +83,7 @@
       "duracion": 624
     },
     {
-      "titulo": "When I Fall In Love",
+      "titulo": "When I Fall in Love",
       "duracion": 503
     },
     {
@@ -93,7 +91,7 @@
       "duracion": 1053
     },
     {
-      "titulo": "Come Rain Or Come Shine",
+      "titulo": "Come Rain or Come Shine",
       "duracion": 606
     },
     {
@@ -101,7 +99,7 @@
       "duracion": 520
     },
     {
-      "titulo": "You And The Night And The Music / Extension / Intro / Someday My Prince Will Come",
+      "titulo": "You and the Night and the Music / Extension / Intro / Someday My Prince Will Come",
       "duracion": 1148
     },
     {
@@ -113,5 +111,7 @@
       "duracion": 241
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710809.ca.archive.org/0/items/mbid-2760c336-eae9-4937-8ab7-4effe158b025/mbid-2760c336-eae9-4937-8ab7-4effe158b025-21365230778_thumb250.jpg",
+  "temasEdicion": "7421c2c7-56fc-4838-8c85-a78a81c0fffb"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1yIRhTdZCAX8ZIU8DF7I0s",
-    "tituloEnSpotify": "Tribute",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1yIRhTdZCAX8ZIU8DF7I0s"
   },
   "id": "tribute",
   "titulo": "Tribute",
@@ -48,7 +46,7 @@
     {
       "musico": null,
       "nombre": "Sam Brown",
-      "instrumento": "acoustic and electric guitarras"
+      "instrumento": "guitarras acústica y eléctrica"
     },
     {
       "musico": null,
@@ -69,7 +67,7 @@
     "Con Carlos Ward y Sam Brown: música abierta y tranquila. Motian toca la batería con Ward en saxo y Brown en guitarra, en temas lentos. En la ficha de Paul Motian es el disco que representa la etapa \"ECM y jazz europeo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "eec35933-4bbe-4caf-85be-93b0fb8e2046",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Tribute_(Paul_Motian_album)"
@@ -88,20 +86,22 @@
     },
     {
       "titulo": "Tuesday Ends Saturday",
-      "duracion": 398
+      "duracion": 399
     },
     {
       "titulo": "War Orphans",
-      "duracion": 447
+      "duracion": 448
     },
     {
       "titulo": "Sod House",
       "duracion": 591
     },
     {
-      "titulo": "Song For Ché",
+      "titulo": "Song for Ché",
       "duracion": 513
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800404.us.archive.org/14/items/mbid-d624aa67-2f84-466f-a85b-96e6748107db/mbid-d624aa67-2f84-466f-a85b-96e6748107db-2122508881_thumb250.jpg",
+  "temasEdicion": "12970926-33e6-48b2-a78c-4822bbea03ec"
 }

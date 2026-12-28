@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3VDnE0TjzK2PdfMzWyR65X",
-    "tituloEnSpotify": "Chet Baker & Crew (Expanded Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3VDnE0TjzK2PdfMzWyR65X"
   },
   "id": "chet-baker-and-crew",
   "titulo": "Chet Baker & Crew",
@@ -89,61 +87,39 @@
   ],
   "temas": [
     {
-      "titulo": "To Mickey's Memory",
-      "duracion": 315
+      "titulo": "To Mickey’s Memory",
+      "duracion": 226
     },
     {
       "titulo": "Slightly Above Moderate",
-      "duracion": 421
+      "duracion": 417
     },
     {
       "titulo": "Halema",
-      "duracion": 233
+      "duracion": 274
     },
     {
       "titulo": "Revelation",
-      "duracion": 240
+      "duracion": 237
     },
     {
-      "titulo": "Something For Liza",
-      "duracion": 248
+      "titulo": "Something for Liza",
+      "duracion": 243
     },
     {
       "titulo": "Lucius Lu",
-      "duracion": 337
+      "duracion": 334
     },
     {
-      "titulo": "Worrying The Life Out Of Me",
-      "duracion": 181
+      "titulo": "Worrying the Life Out of Me",
+      "duracion": 180
     },
     {
       "titulo": "Medium Rock",
-      "duracion": 333
-    },
-    {
-      "titulo": "To Mickey's Memory - Alternate Take",
-      "duracion": 326
-    },
-    {
-      "titulo": "Jumpin' Off A Clef",
-      "duracion": 298
-    },
-    {
-      "titulo": "Chippyin'",
-      "duracion": 202
-    },
-    {
-      "titulo": "Pawnee Junction",
-      "duracion": 242
-    },
-    {
-      "titulo": "Music To Dance By",
-      "duracion": 277
-    },
-    {
-      "titulo": "Line For Lyons",
-      "duracion": 169
+      "duracion": 330
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710305.ca.archive.org/0/items/mbid-dc6e4fdb-7664-48e7-8656-ce5df226fd4c/mbid-dc6e4fdb-7664-48e7-8656-ce5df226fd4c-4617959396_thumb250.jpg",
+  "temasEdicion": "dbb02c72-d77e-44ed-bab1-df24b1a11114"
 }

@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1LHHyL7XxEDFBAJXzALvL6",
-    "tituloEnSpotify": "Somewhere Different",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1LHHyL7XxEDFBAJXzALvL6"
   },
   "id": "somewhere-different",
   "titulo": "Somewhere Different",
@@ -69,7 +67,7 @@
     "Arpa con un grupo de jazz y soul, en temas propios cálidos y de mucho groove. Fue su debut en Impulse!, el sello de Alice Coltrane, una de sus grandes influencias. Es el disco clave de Brandee Younger en la etapa \"Jazz de hoy\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5e82b429-be83-443e-bad4-d5497f66271f",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -85,5 +83,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721904.ca.archive.org/0/items/mbid-79da3e18-4c45-49ff-891a-fb05e976b7b7/mbid-79da3e18-4c45-49ff-891a-fb05e976b7b7-30154062045_thumb250.jpg"
 }

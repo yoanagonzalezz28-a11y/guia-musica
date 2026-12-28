@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0E5Eav4abwpcMJfCYKUrxJ",
-    "tituloEnSpotify": "Stoa",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0E5Eav4abwpcMJfCYKUrxJ"
   },
   "id": "stoa",
   "titulo": "Stoa",
@@ -41,12 +39,12 @@
     {
       "musico": null,
       "nombre": "Sha",
-      "instrumento": "clarinete bajo, contrabass clarinete"
+      "instrumento": "clarinete bajo, clarinete contrabajo"
     },
     {
       "musico": null,
       "nombre": "Björn Meyer",
-      "instrumento": "6-contrabajo"
+      "instrumento": "bajo de 6 cuerdas"
     },
     {
       "musico": null,
@@ -101,5 +99,7 @@
       "duracion": 750
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721908.ca.archive.org/0/items/mbid-09b85590-131a-4329-a037-a1fc5e7dd92c/mbid-09b85590-131a-4329-a037-a1fc5e7dd92c-28865469296_thumb250.jpg",
+  "temasEdicion": "09b85590-131a-4329-a037-a1fc5e7dd92c"
 }

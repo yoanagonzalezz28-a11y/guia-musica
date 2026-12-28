@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/108uNBYGawRo3aQiaA7lQY",
-    "tituloEnSpotify": "Future Shock",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/108uNBYGawRo3aQiaA7lQY"
   },
   "id": "future-shock",
   "titulo": "Future Shock",
@@ -57,7 +55,7 @@
       "musico": null,
       "nombre": "Pete Cosey",
       "instrumento": "guitarra",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
@@ -75,19 +73,19 @@
       "musico": null,
       "nombre": "Nicky Skopelitis",
       "instrumento": "voz",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
       "nombre": "Roger Trilling",
       "instrumento": "voz",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
       "nombre": "DXT",
       "instrumento": "músico",
-      "nota": "temas 1"
+      "nota": "tema 1"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -121,11 +119,11 @@
     },
     {
       "titulo": "TFS",
-      "duracion": 346
+      "duracion": 347
     },
     {
       "titulo": "Earth Beat",
-      "duracion": 313
+      "duracion": 314
     },
     {
       "titulo": "Autodrive",
@@ -133,12 +131,10 @@
     },
     {
       "titulo": "Rough",
-      "duracion": 420
-    },
-    {
-      "titulo": "Mega Mix (Includes: Rockit, Autodrive, Future Shock, TFS, Rough, & Chameleon)",
-      "duracion": 378
+      "duracion": 418
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711209.ca.archive.org/0/items/mbid-53f8961c-2efd-424d-bd93-6413f852a3cc/mbid-53f8961c-2efd-424d-bd93-6413f852a3cc-1260637806_thumb250.jpg",
+  "temasEdicion": "dce34741-c297-4c1e-8b81-40f12a82bca5"
 }

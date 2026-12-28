@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6MIK88yegzaV7eT2yr1IaR",
-    "tituloEnSpotify": "Percussion Bitter Sweet",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6MIK88yegzaV7eT2yr1IaR"
   },
   "id": "percussion-bitter-sweet",
   "titulo": "Percussion Bitter Sweet",
@@ -116,28 +114,30 @@
   "temas": [
     {
       "titulo": "Garvey's Ghost",
-      "duracion": 472
+      "duracion": 474
     },
     {
       "titulo": "Mama",
-      "duracion": 289
+      "duracion": 291
     },
     {
       "titulo": "Tender Warriors",
-      "duracion": 412
+      "duracion": 414
     },
     {
-      "titulo": "Praise For A Martyr",
-      "duracion": 429
+      "titulo": "Praise for a Martyr",
+      "duracion": 430
     },
     {
       "titulo": "Mendacity",
-      "duracion": 533
+      "duracion": 535
     },
     {
       "titulo": "Man From South Africa",
       "duracion": 313
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710606.ca.archive.org/0/items/mbid-947f821b-15c1-4869-8b5f-157168691b2c/mbid-947f821b-15c1-4869-8b5f-157168691b2c-3682815566_thumb250.jpg",
+  "temasEdicion": "03afaaa8-600d-37de-a43a-b2beb8acfbce"
 }

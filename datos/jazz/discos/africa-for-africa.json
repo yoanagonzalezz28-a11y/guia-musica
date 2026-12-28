@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/40reZ5jPHvLMMF0A02Ppq1",
-    "tituloEnSpotify": "Africa For Africa",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/40reZ5jPHvLMMF0A02Ppq1"
   },
   "id": "africa-for-africa",
   "titulo": "Africa for Africa",
@@ -42,18 +40,18 @@
     },
     {
       "musico": null,
-      "nombre": "Femi Anikulapo-Kuti &ndash; composer",
-      "instrumento": "órgano, saxo, trompeta, voz"
+      "nombre": "Femi Anikulapo-Kuti",
+      "instrumento": "composición, órgano, saxo, trompeta, voz"
     },
     {
       "musico": null,
-      "nombre": "Opeyemi Awomolo &ndash; guitar",
-      "instrumento": "dirección"
+      "nombre": "Opeyemi Awomolo",
+      "instrumento": "guitarra, dirección"
     },
     {
       "musico": null,
-      "nombre": "Adekunle Osunniran &ndash; percussion",
-      "instrumento": "sekere"
+      "nombre": "Adekunle Osunniran",
+      "instrumento": "percusión, sekere"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -64,7 +62,7 @@
     "Afrobeat con Positive Force, su banda, en temas largos con letras sobre la política africana. Fue nominado a un Grammy al mejor disco de músicas del mundo. Es uno de los discos que el banco elige para conocer a Femi Kuti."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "3667a519-02cf-43b7-ab75-a33e1e6eb6a3",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Africa_for_Africa"
@@ -80,5 +78,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Africa for Africa\"."
     }
-  ]
+  ],
+  "portada": "https://dn711507.ca.archive.org/0/items/mbid-bc7de95c-1c21-46ea-ad91-de3225f89715/mbid-bc7de95c-1c21-46ea-ad91-de3225f89715-45555718292_thumb250.jpg"
 }

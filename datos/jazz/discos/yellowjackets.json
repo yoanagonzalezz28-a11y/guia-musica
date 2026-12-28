@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/654nTxrBmHTUHlR2QaVhrI",
-    "tituloEnSpotify": "Yellowjackets",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/654nTxrBmHTUHlR2QaVhrI"
   },
   "id": "yellowjackets",
   "titulo": "Yellowjackets",
@@ -95,7 +93,7 @@
       "musico": null,
       "nombre": "Ernie Watts",
       "instrumento": "saxo tenor",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
@@ -106,13 +104,13 @@
       "musico": null,
       "nombre": "Roland Bautista",
       "instrumento": "guitarra",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Bobby Lyle",
       "instrumento": "piano",
-      "nota": "temas 3"
+      "nota": "tema 3"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -138,32 +136,34 @@
   "temas": [
     {
       "titulo": "Matinee Idol",
-      "duracion": 312
+      "duracion": 308
     },
     {
       "titulo": "Imperial Strut",
-      "duracion": 330
+      "duracion": 325
     },
     {
-      "titulo": "Sittin' in It",
-      "duracion": 312
+      "titulo": "Sittin' In It",
+      "duracion": 306
     },
     {
       "titulo": "Rush Hour",
-      "duracion": 318
+      "duracion": 313
     },
     {
       "titulo": "The Hornet",
-      "duracion": 335
+      "duracion": 329
     },
     {
       "titulo": "Priscilla",
-      "duracion": 317
+      "duracion": 311
     },
     {
       "titulo": "It's Almost Gone",
       "duracion": 360
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710706.ca.archive.org/0/items/mbid-9452fcc3-7189-4d42-a71c-18d9abe36193/mbid-9452fcc3-7189-4d42-a71c-18d9abe36193-4706776407_thumb250.jpg",
+  "temasEdicion": "9452fcc3-7189-4d42-a71c-18d9abe36193"
 }

@@ -14,8 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/014Yi62dTNyZsmXlTsU4zj",
-    "via": "musicbrainz"
+    "url": "https://open.spotify.com/album/014Yi62dTNyZsmXlTsU4zj"
   },
   "id": "wanton-spirit",
   "titulo": "Wanton Spirit",
@@ -43,13 +42,13 @@
       "musico": "haden",
       "nombre": "Charlie Haden",
       "instrumento": "bajo",
-      "nota": "temas except 9"
+      "nota": "todos los temas salvo el 9"
     },
     {
       "musico": "haynes",
       "nombre": "Roy Haynes",
       "instrumento": "batería",
-      "nota": "temas except 9"
+      "nota": "todos los temas salvo el 9"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -60,7 +59,7 @@
     "Piano en trío, en estándares y temas propios. Charlie Haden y Roy Haynes lo acompañan; Haynes tenía casi setenta años y había tocado con Charlie Parker. Es uno de los discos que el banco elige para conocer a Kenny Barron."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5f314b9e-ee70-3e3b-9e14-50631b0996f9",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Wanton_Spirit"
@@ -71,5 +70,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Wanton Spirit\"."
     }
-  ]
+  ],
+  "portada": "https://dn721801.ca.archive.org/0/items/mbid-8e196961-aaaf-44f5-9c45-6ce13f236d16/mbid-8e196961-aaaf-44f5-9c45-6ce13f236d16-37644086576_thumb250.jpg"
 }

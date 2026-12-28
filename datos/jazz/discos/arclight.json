@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5ptwV5wz6Ft0oQDRuZnXV8",
-    "tituloEnSpotify": "Arclight",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5ptwV5wz6Ft0oQDRuZnXV8"
   },
   "id": "arclight",
   "titulo": "Arclight",
@@ -53,7 +51,7 @@
     {
       "musico": null,
       "nombre": "Willard Robison",
-      "instrumento": "music arreglos"
+      "instrumento": "arreglos"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -64,7 +62,7 @@
     "Guitarra eléctrica Telecaster con un sonido limpio, en temas propios y canciones de los años 20 y 30. Fue su primer disco en trío con guitarra eléctrica, con Scott Colley en contrabajo y Kenny Wollesen en batería. Está entre los discos esenciales de Julian Lage."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1174f1e2-9d57-487c-a025-5194f97f0320",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Arclight_(album)"
@@ -75,5 +73,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Arclight (album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn710802.ca.archive.org/0/items/mbid-db4bdc93-babe-4eba-9a17-1ed59e482f9d/mbid-db4bdc93-babe-4eba-9a17-1ed59e482f9d-13045027052_thumb250.jpg"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1BccOo8tXgypvha5tJlHS7",
-    "tituloEnSpotify": "Pictures",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1BccOo8tXgypvha5tJlHS7"
   },
   "id": "pictures",
   "titulo": "Pictures",
@@ -74,7 +72,7 @@
     },
     {
       "titulo": "Picture 2",
-      "duracion": 478
+      "duracion": 477
     },
     {
       "titulo": "Picture 3",
@@ -82,7 +80,7 @@
     },
     {
       "titulo": "Picture 4",
-      "duracion": 322
+      "duracion": 321
     },
     {
       "titulo": "Picture 5",
@@ -93,5 +91,7 @@
       "duracion": 472
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601808.us.archive.org/28/items/mbid-15f6c61b-d09a-4e2d-935b-94725967c117/mbid-15f6c61b-d09a-4e2d-935b-94725967c117-16042610826_thumb250.jpg",
+  "temasEdicion": "15f6c61b-d09a-4e2d-935b-94725967c117"
 }

@@ -13,9 +13,7 @@
   "lugar": "Connecticut Recording, Bridgeport",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/007uXtoywb3mFmunAfpa76",
-    "tituloEnSpotify": "Sweetnighter",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/007uXtoywb3mFmunAfpa76"
   },
   "id": "sweetnighter",
   "titulo": "Sweetnighter",
@@ -107,28 +105,30 @@
   "temas": [
     {
       "titulo": "Boogie Woogie Waltz",
-      "duracion": 783
+      "duracion": 785
     },
     {
       "titulo": "Manolete",
-      "duracion": 355
+      "duracion": 358
     },
     {
       "titulo": "Adios",
-      "duracion": 178
+      "duracion": 181
     },
     {
       "titulo": "125th Street Congress",
-      "duracion": 733
+      "duracion": 735
     },
     {
       "titulo": "Will",
-      "duracion": 378
+      "duracion": 380
     },
     {
       "titulo": "Non-Stop Home",
-      "duracion": 231
+      "duracion": 238
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710709.ca.archive.org/0/items/mbid-6f38c9a5-0b6d-4927-b902-95df3f562283/mbid-6f38c9a5-0b6d-4927-b902-95df3f562283-16604007421_thumb250.jpg",
+  "temasEdicion": "43081fc1-7316-4708-8a42-b8b43cac8686"
 }

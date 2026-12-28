@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0uZt1xe1sLvt4ZAOLHj3fY",
-    "tituloEnSpotify": "January",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0uZt1xe1sLvt4ZAOLHj3fY"
   },
   "id": "january",
   "titulo": "January",
@@ -78,15 +76,15 @@
     },
     {
       "titulo": "Vignette",
-      "duracion": 485
+      "duracion": 488
     },
     {
       "titulo": "Cinema Paradiso",
-      "duracion": 510
+      "duracion": 513
     },
     {
-      "titulo": "Diamonds And Pearls",
-      "duracion": 346
+      "titulo": "Diamonds and Pearls",
+      "duracion": 349
     },
     {
       "titulo": "Balladyna",
@@ -105,13 +103,15 @@
       "duracion": 518
     },
     {
-      "titulo": "The Young And Cinema",
-      "duracion": 548
+      "titulo": "The Young and Cinema",
+      "duracion": 550
     },
     {
       "titulo": "New York 2007",
       "duracion": 166
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721809.ca.archive.org/0/items/mbid-cc728324-926b-45f2-8364-57694ebea5d3/mbid-cc728324-926b-45f2-8364-57694ebea5d3-24719450103_thumb250.jpg",
+  "temasEdicion": "cc728324-926b-45f2-8364-57694ebea5d3"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6Nyc37jV5GlyqeGJ9EN75j",
-    "tituloEnSpotify": "The Dreamer Is The Dream",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6Nyc37jV5GlyqeGJ9EN75j"
   },
   "id": "the-dreamer-is-the-dream",
   "titulo": "The Dreamer Is the Dream",
@@ -78,29 +76,31 @@
   ],
   "temas": [
     {
-      "titulo": "Heart In Hand",
-      "duracion": 500
-    },
-    {
-      "titulo": "Ilimba",
-      "duracion": 593
-    },
-    {
-      "titulo": "The Dreamer Is The Dream",
+      "titulo": "Heart in Hand",
       "duracion": 499
     },
     {
-      "titulo": "Memory And Desire",
-      "duracion": 473
+      "titulo": "Ilimba",
+      "duracion": 592
+    },
+    {
+      "titulo": "The Dreamer Is the Dream",
+      "duracion": 498
+    },
+    {
+      "titulo": "Memory and Desire",
+      "duracion": 472
     },
     {
       "titulo": "Yasodhara",
-      "duracion": 608
+      "duracion": 607
     },
     {
       "titulo": "Sonic Anomaly",
-      "duracion": 335
+      "duracion": 334
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710703.ca.archive.org/0/items/mbid-c0dbcadf-416e-440a-bec8-721728bd35ea/mbid-c0dbcadf-416e-440a-bec8-721728bd35ea-25794704240_thumb250.jpg",
+  "temasEdicion": "c0dbcadf-416e-440a-bec8-721728bd35ea"
 }

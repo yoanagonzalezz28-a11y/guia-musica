@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0vFPcvzSwDcyRueMX0pftk",
-    "tituloEnSpotify": "War Orphans",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0vFPcvzSwDcyRueMX0pftk"
   },
   "id": "war-orphans",
   "titulo": "War Orphans",
@@ -59,7 +57,7 @@
     "Trío con Anders Jormin y Jon Christensen: piano sueco abierto, de mucha libertad. Stenson toca el piano con Jormin y Christensen, en temas de Ornette Coleman y propios. Está entre los discos esenciales de Jon Christensen."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "877478fa-d4a6-3647-9479-96c8cdd0bb96",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "War_Orphans"
@@ -73,37 +71,39 @@
   ],
   "temas": [
     {
-      "titulo": "Oleo De Mujer Con Sombrero",
-      "duracion": 511
+      "titulo": "Oleo de mujer con sombrero",
+      "duracion": 513
     },
     {
       "titulo": "Natt",
-      "duracion": 488
+      "duracion": 490
     },
     {
       "titulo": "All My Life",
-      "duracion": 385
+      "duracion": 386
     },
     {
-      "titulo": "Eleventh Of January",
-      "duracion": 355
+      "titulo": "Eleventh of January",
+      "duracion": 358
     },
     {
       "titulo": "War Orphans",
-      "duracion": 376
+      "duracion": 378
     },
     {
       "titulo": "Sediment",
-      "duracion": 321
+      "duracion": 322
     },
     {
       "titulo": "Bengali Blue",
-      "duracion": 497
+      "duracion": 499
     },
     {
       "titulo": "Melancholia",
       "duracion": 329
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710200.ca.archive.org/0/items/mbid-eb9fca10-e331-499d-a0b4-b22fdc6dbfac/mbid-eb9fca10-e331-499d-a0b4-b22fdc6dbfac-34482742037_thumb250.jpg",
+  "temasEdicion": "eb9fca10-e331-499d-a0b4-b22fdc6dbfac"
 }

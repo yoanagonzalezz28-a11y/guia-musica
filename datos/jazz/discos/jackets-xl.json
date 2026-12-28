@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3OeeKfK9hNDe57rF9FVI7u",
-    "tituloEnSpotify": "Jackets XL",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3OeeKfK9hNDe57rF9FVI7u"
   },
   "id": "jackets-xl",
   "titulo": "Jackets XL",
@@ -74,7 +72,7 @@
     "Los Yellowjackets tocan su repertorio con una big band completa, que suma una sección grande de vientos a sus temas eléctricos. La WDR Big Band es la orquesta de jazz de la radio pública de Colonia, en Alemania. Está entre los discos esenciales de Yellowjackets."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d3f82da0-0a94-446d-8b16-8e31074bc676",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -128,5 +126,7 @@
       "duracion": 381
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710001.ca.archive.org/0/items/mbid-0ff65744-770a-49aa-ba13-7bca99dbabec/mbid-0ff65744-770a-49aa-ba13-7bca99dbabec-33437603870_thumb250.jpg",
+  "temasEdicion": "08092300-fedd-49dc-8345-ad682d122d94"
 }

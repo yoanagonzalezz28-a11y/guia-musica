@@ -13,9 +13,7 @@
   "lugar": "Atlantic, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/254OYgcNQJIccVL79HIWxr",
-    "tituloEnSpotify": "Changes One",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/254OYgcNQJIccVL79HIWxr"
   },
   "id": "changes-one",
   "titulo": "Changes One",
@@ -88,20 +86,22 @@
   "temas": [
     {
       "titulo": "Remember Rockefeller at Attica",
-      "duracion": 356
+      "duracion": 358
     },
     {
       "titulo": "Sue's Changes",
-      "duracion": 1025
+      "duracion": 1027
     },
     {
       "titulo": "Devil Blues",
-      "duracion": 563
+      "duracion": 567
     },
     {
       "titulo": "Duke Ellington's Sound of Love",
       "duracion": 731
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710002.ca.archive.org/0/items/mbid-69af009e-1e38-447e-a43b-203fa5f5095f/mbid-69af009e-1e38-447e-a43b-203fa5f5095f-26383423810_thumb250.jpg",
+  "temasEdicion": "69af009e-1e38-447e-a43b-203fa5f5095f"
 }

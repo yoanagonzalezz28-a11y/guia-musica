@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3pXS2PajJ2HXkgTMhTZlh9",
-    "tituloEnSpotify": "Steppin' With",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3pXS2PajJ2HXkgTMhTZlh9"
   },
   "id": "steppin",
   "titulo": "Steppin' with the World Saxophone Quartet",
@@ -82,29 +80,31 @@
   ],
   "temas": [
     {
-      "titulo": "Steppin'",
-      "duracion": 548
+      "titulo": "Steppin’",
+      "duracion": 551
     },
     {
-      "titulo": "Ra-ta-ta",
-      "duracion": 327
+      "titulo": "Ra-Ta-Ta",
+      "duracion": 325
     },
     {
       "titulo": "Dream Scheme",
-      "duracion": 439
+      "duracion": 438
     },
     {
-      "titulo": "P. O. In Cairo",
-      "duracion": 648
+      "titulo": "P.O. in Cairo",
+      "duracion": 645
     },
     {
       "titulo": "Hearts",
-      "duracion": 181
+      "duracion": 180
     },
     {
-      "titulo": "R & B",
-      "duracion": 521
+      "titulo": "R&B",
+      "duracion": 541
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710604.ca.archive.org/0/items/mbid-52ec9600-be4a-4bf4-95b4-65533075aee7/mbid-52ec9600-be4a-4bf4-95b4-65533075aee7-18409455769_thumb250.jpg",
+  "temasEdicion": "52ec9600-be4a-4bf4-95b4-65533075aee7"
 }

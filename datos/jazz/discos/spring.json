@@ -14,9 +14,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7IikPqlk47jXyUaXYJmM10",
-    "tituloEnSpotify": "Spring (Remastered)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7IikPqlk47jXyUaXYJmM10"
   },
   "id": "spring",
   "titulo": "Spring",
@@ -73,7 +71,7 @@
     "Tony Williams tenía 19 años, tocaba con Miles Davis y en sus ratos libres hacía esto. Junta a dos tenores muy distintos, Wayne Shorter y Sam Rivers, y los deja buscarse sin apuro en una música abierta y llena de aire. \"Echo\" es él solo con la batería, y \"Love Song\" muestra que también sabía ser tierno."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "4cb87f2f-96f2-32cb-bace-455db195f71d",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Spring_(Tony_Williams_album)"
@@ -88,15 +86,15 @@
   "temas": [
     {
       "titulo": "Extras",
-      "duracion": 490
+      "duracion": 489
     },
     {
       "titulo": "Echo",
-      "duracion": 301
+      "duracion": 303
     },
     {
       "titulo": "From Before",
-      "duracion": 412
+      "duracion": 411
     },
     {
       "titulo": "Love Song",
@@ -104,8 +102,10 @@
     },
     {
       "titulo": "Tee",
-      "duracion": 629
+      "duracion": 628
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710603.ca.archive.org/0/items/mbid-f50fe3a6-3802-4af5-930d-44e0072e520b/mbid-f50fe3a6-3802-4af5-930d-44e0072e520b-6200250379_thumb250.jpg",
+  "temasEdicion": "f50fe3a6-3802-4af5-930d-44e0072e520b"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6xryZq7zr0ukHTMLRgGLoS",
-    "tituloEnSpotify": "Spark Of Life",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6xryZq7zr0ukHTMLRgGLoS"
   },
   "id": "spark-of-life",
   "titulo": "Spark of Life",
@@ -54,7 +52,7 @@
       "musico": null,
       "nombre": "Joakim Milder",
       "instrumento": "saxo tenor",
-      "nota": "temas tracks 2–4, 6 & 8"
+      "nota": "temas 2–4, 6 y 8"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -65,7 +63,7 @@
     "Trío de piano en temas propios y versiones, con el saxo de Joakim Milder en algunos temas. El trío polaco toca junto desde los años 90 y antes había sido la base del grupo de Tomasz Stańko. Está entre los discos esenciales de Marcin Wasilewski."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "ecd5d9a2-a1a3-4cfd-900e-a17c2df55fe3",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Spark_of_Life_(album)"
@@ -76,5 +74,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Spark of Life (album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn721905.ca.archive.org/0/items/mbid-dff792b4-5e99-48e9-b038-54b209648627/mbid-dff792b4-5e99-48e9-b038-54b209648627-32212280814_thumb250.jpg"
 }

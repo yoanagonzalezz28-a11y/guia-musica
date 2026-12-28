@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5iSo2hENZvQYHAacvECbbZ",
-    "tituloEnSpotify": "Alhambra",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5iSo2hENZvQYHAacvECbbZ"
   },
   "id": "alhambra",
   "titulo": "Alhambra",
@@ -74,44 +72,46 @@
   "temas": [
     {
       "titulo": "We Kiss in a Shadow",
-      "duracion": 300
+      "duracion": 304
     },
     {
       "titulo": "Sweet and Lovely",
-      "duracion": 246
+      "duracion": 241
     },
     {
       "titulo": "The Party's Over",
-      "duracion": 241
+      "duracion": 239
     },
     {
       "titulo": "Love for Sale",
-      "duracion": 245
+      "duracion": 242
     },
     {
       "titulo": "Snow Fall",
-      "duracion": 156
+      "duracion": 155
     },
     {
       "titulo": "Broadway",
-      "duracion": 469
+      "duracion": 468
     },
     {
       "titulo": "Willow Weep for Me",
-      "duracion": 241
+      "duracion": 239
     },
     {
       "titulo": "Autumn Leaves",
-      "duracion": 231
+      "duracion": 232
     },
     {
       "titulo": "Isn't It Romantic",
-      "duracion": 269
+      "duracion": 267
     },
     {
       "titulo": "The Breeze and I",
-      "duracion": 140
+      "duracion": 144
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710709.ca.archive.org/0/items/mbid-0e48888a-d7f4-4d61-b9a5-00e023411dac/mbid-0e48888a-d7f4-4d61-b9a5-00e023411dac-41440748682_thumb250.jpg",
+  "temasEdicion": "6012d81a-6066-47b3-8d78-216fea605d71"
 }

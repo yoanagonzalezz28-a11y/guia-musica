@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6OxJmexn8RZI1fi8RDDKG8",
-    "tituloEnSpotify": "Exiled",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6OxJmexn8RZI1fi8RDDKG8"
   },
   "id": "exiled-ntuli",
   "titulo": "Exiled",
@@ -49,7 +47,7 @@
     "Su segundo disco, con un grupo más grande y temas largos. El título pone el exilio, una experiencia central en la historia del jazz sudafricano, en el centro. Es el disco que sigue a The Offering en la discografía catalogada."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "0b126544-bc62-4aa1-831e-67da1b137fd6",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -57,5 +55,6 @@
   "respaldo": [],
   "fuentes": [
     "mb-thandi-ntuli"
-  ]
+  ],
+  "portada": "https://dn711001.ca.archive.org/0/items/mbid-02e152cf-1afd-465f-b4a8-ffff39509fb4/mbid-02e152cf-1afd-465f-b4a8-ffff39509fb4-20147451031_thumb250.jpg"
 }

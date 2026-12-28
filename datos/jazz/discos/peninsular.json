@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1wr5DWVH7Yiw8ves9LqR5y",
-    "tituloEnSpotify": "Peninsular",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1wr5DWVH7Yiw8ves9LqR5y"
   },
   "id": "peninsular",
   "titulo": "Peninsular",
@@ -74,7 +72,7 @@
     "Yamani lleva los ritmos del Golfo Pérsico al trío de jazz. Las métricas son poco comunes y el piano las recorre con mucha libertad. Es su disco más reconocido fuera del mundo árabe."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "7e447c34-ccd0-4c46-b1db-9f822e30cbfc",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -88,5 +86,6 @@
   ],
   "fuentes": [
     "mb-tarek-yamani"
-  ]
+  ],
+  "portada": "https://dn720702.ca.archive.org/0/items/mbid-b12c36b2-bcc2-4e13-90b0-4a471dc22cbd/mbid-b12c36b2-bcc2-4e13-90b0-4a471dc22cbd-22073390394_thumb250.jpg"
 }

@@ -14,9 +14,7 @@
   "lugar": "Talent, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1Z7F0qEhrmM1VvwyjJ3cR0",
-    "tituloEnSpotify": "80/81",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1Z7F0qEhrmM1VvwyjJ3cR0"
   },
   "id": "80-81",
   "titulo": "80/81",
@@ -71,7 +69,7 @@
     "Metheny deja los teclados en casa y se junta con dos hombres de Ornette Coleman, un baterista enorme y dos saxos tenores. \"Two Folk Songs\" arranca rasgueando como un cantor folk hasta que Michael Brecker lo prende fuego. \"Every Day (I Thank You)\" es una balada de las que se guardan para siempre."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "64a01eb3-4ec4-3329-a065-88c562028c00",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "80/81"
@@ -85,37 +83,31 @@
   ],
   "temas": [
     {
-      "titulo": "Two Folk Songs",
-      "duracion": 1246
-    },
-    {
-      "titulo": "80/81",
-      "duracion": 447
-    },
-    {
-      "titulo": "The Bat",
-      "duracion": 358
-    },
-    {
-      "titulo": "Turnaround",
-      "duracion": 425
-    },
-    {
-      "titulo": "Open",
-      "duracion": 866
-    },
-    {
-      "titulo": "Pretty Scattered",
-      "duracion": 417
+      "titulo": "Two Folk Songs (1st, 2nd)",
+      "duracion": 1245
     },
     {
       "titulo": "Every Day (I Thank You)",
-      "duracion": 796
+      "duracion": 801
     },
     {
-      "titulo": "Goin' Ahead",
-      "duracion": 231
+      "titulo": "Goin’ Ahead",
+      "duracion": 243
+    },
+    {
+      "titulo": "80/81",
+      "duracion": 454
+    },
+    {
+      "titulo": "The Bat",
+      "duracion": 365
+    },
+    {
+      "titulo": "Turnaround",
+      "duracion": 424
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721603.ca.archive.org/0/items/mbid-f45c05a8-13fb-449a-bdfc-8a4dcbc938ec/mbid-f45c05a8-13fb-449a-bdfc-8a4dcbc938ec-38580091206_thumb250.jpg",
+  "temasEdicion": "437855b4-c65f-445f-a572-e0d0ce3b948c"
 }

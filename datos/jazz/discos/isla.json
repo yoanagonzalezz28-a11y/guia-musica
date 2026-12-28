@@ -13,9 +13,7 @@
   "lugar": "Abbey Road, Londres",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2JtNvZDxlCZYb1mmoH4PQe",
-    "tituloEnSpotify": "Isla",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2JtNvZDxlCZYb1mmoH4PQe"
   },
   "id": "isla",
   "titulo": "Isla",
@@ -118,7 +116,7 @@
       "duracion": 449
     },
     {
-      "titulo": "Life Mask - Interlude",
+      "titulo": "Life Mask (Interlude)",
       "duracion": 75
     },
     {
@@ -134,13 +132,15 @@
       "duracion": 309
     },
     {
-      "titulo": "Shed Song - Improv No 1",
+      "titulo": "Shed Song (Improv. No.1)",
       "duracion": 503
     },
     {
-      "titulo": "Su-Bo's Mental Meltdown",
+      "titulo": "Subo's Mental Meltdown",
       "duracion": 347
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711005.ca.archive.org/0/items/mbid-f89c1b85-e2da-44ae-9159-5b2aa9c9bc4b/mbid-f89c1b85-e2da-44ae-9159-5b2aa9c9bc4b-4199689875_thumb250.jpg",
+  "temasEdicion": "26be5af3-9ba8-4bdb-9e4b-3fb87f3c6f8f"
 }

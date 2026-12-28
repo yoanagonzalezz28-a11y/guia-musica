@@ -18,9 +18,7 @@
   "lugar": "Systems Two y Brooklyn Recording, Brooklyn",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4VWTfhCRysym3Ge7fE0i7F",
-    "tituloEnSpotify": "Double Booked",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4VWTfhCRysym3Ge7fE0i7F"
   },
   "id": "double-booked",
   "titulo": "Double-Booked",
@@ -133,7 +131,7 @@
       "duracion": 426
     },
     {
-      "titulo": "Yes I'm Country (And That's OK)",
+      "titulo": "Yes I’m Country (and That’s OK)",
       "duracion": 486
     },
     {
@@ -141,11 +139,11 @@
       "duracion": 322
     },
     {
-      "titulo": "South",
+      "titulo": "59 South",
       "duracion": 371
     },
     {
-      "titulo": "Think Of One",
+      "titulo": "Think of One",
       "duracion": 552
     },
     {
@@ -173,5 +171,7 @@
       "duracion": 515
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710200.ca.archive.org/0/items/mbid-2b7d63a2-4b4d-4d1b-a0f3-84539ec69985/mbid-2b7d63a2-4b4d-4d1b-a0f3-84539ec69985-44913351864_thumb250.jpg",
+  "temasEdicion": "2b7d63a2-4b4d-4d1b-a0f3-84539ec69985"
 }

@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0FtIewM1GnwwX2ZrYK6qtl",
-    "tituloEnSpotify": "The New Quartet",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0FtIewM1GnwwX2ZrYK6qtl"
   },
   "id": "the-new-quartet",
   "titulo": "The New Quartet",
@@ -83,7 +81,7 @@
   "temas": [
     {
       "titulo": "Open Your Eyes, You Can Fly",
-      "duracion": 408
+      "duracion": 403
     },
     {
       "titulo": "Coral",
@@ -99,20 +97,22 @@
     },
     {
       "titulo": "Olhos De Gato",
-      "duracion": 341
+      "duracion": 340
     },
     {
       "titulo": "Mallet Man",
-      "duracion": 434
+      "duracion": 433
     },
     {
-      "titulo": "Four Or Less",
+      "titulo": "Four or Less",
       "duracion": 373
     },
     {
       "titulo": "Nonsequence",
-      "duracion": 271
+      "duracion": 270
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720700.ca.archive.org/0/items/mbid-6b939ccc-7b0c-315f-a2f7-644c0a484604/mbid-6b939ccc-7b0c-315f-a2f7-644c0a484604-16605479997_thumb250.jpg",
+  "temasEdicion": "6b939ccc-7b0c-315f-a2f7-644c0a484604"
 }

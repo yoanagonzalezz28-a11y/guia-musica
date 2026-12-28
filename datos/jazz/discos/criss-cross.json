@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0QTVbs5gj4pbv3Je4fJ3VI",
-    "tituloEnSpotify": "Criss-Cross (Expanded Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0QTVbs5gj4pbv3Je4fJ3VI"
   },
   "id": "criss-cross",
   "titulo": "Criss-Cross",
@@ -64,7 +62,7 @@
     "Temas angulares con un swing relajado, con el saxo de Charlie Rouse sobre el piano disonante. Es de sus años en Columbia, cuando Monk ya era famoso y llegó a la tapa de la revista *Time*. Es uno de los discos que el banco elige para conocer a Thelonious Monk."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "7dfc2379-6873-34d8-9be7-04e1ac64c2cf",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Criss-Cross_(album)"
@@ -79,52 +77,38 @@
   "temas": [
     {
       "titulo": "Hackensack",
-      "duracion": 253
+      "duracion": 259
     },
     {
       "titulo": "Tea for Two",
-      "duracion": 227
+      "duracion": 232
     },
     {
-      "titulo": "Criss Cross",
-      "duracion": 281
+      "titulo": "Criss-Cross",
+      "duracion": 287
     },
     {
       "titulo": "Eronel",
-      "duracion": 270
+      "duracion": 275
     },
     {
-      "titulo": "Rhythm-A-Ning",
-      "duracion": 233
+      "titulo": "Rhythm-a-ning",
+      "duracion": 238
     },
     {
-      "titulo": "Don't Blame Me (Retake 1)",
-      "duracion": 425
+      "titulo": "Don’t Blame Me",
+      "duracion": 431
     },
     {
       "titulo": "Think of One",
-      "duracion": 365
+      "duracion": 323
     },
     {
-      "titulo": "Crepuscule with Nellie",
+      "titulo": "Crepuscule With Nellie",
       "duracion": 166
-    },
-    {
-      "titulo": "Pannonica",
-      "duracion": 405
-    },
-    {
-      "titulo": "Coming On the Hudson",
-      "duracion": 451
-    },
-    {
-      "titulo": "Tea For Two (Take 9)",
-      "duracion": 312
-    },
-    {
-      "titulo": "Eronel (Take 3)",
-      "duracion": 359
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711309.ca.archive.org/0/items/mbid-4dd228fc-889f-41b4-8efa-8f68a950c67c/mbid-4dd228fc-889f-41b4-8efa-8f68a950c67c-20465262649_thumb250.jpg",
+  "temasEdicion": "4dd228fc-889f-41b4-8efa-8f68a950c67c"
 }

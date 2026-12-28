@@ -13,9 +13,7 @@
   "lugar": "Sound Studios, Chicago",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2PWrWz8WH6fNokAkT4Ssk0",
-    "tituloEnSpotify": "Roscoe Mitchell Sextet - Sound",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2PWrWz8WH6fNokAkT4Ssk0"
   },
   "id": "sound-roscoe-mitchell",
   "titulo": "Sound",
@@ -93,24 +91,18 @@
   "temas": [
     {
       "titulo": "Ornette",
-      "duracion": 326
+      "duracion": 322
     },
     {
-      "titulo": "The Little Suite",
-      "duracion": 626
+      "titulo": "One Little Suite",
+      "duracion": 620
     },
     {
       "titulo": "Sound",
-      "duracion": 1326
-    },
-    {
-      "titulo": "Ornette (Alternate)",
-      "duracion": 343
-    },
-    {
-      "titulo": "Sound (Take 1)",
-      "duracion": 1591
+      "duracion": 1290
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721905.ca.archive.org/0/items/mbid-39873b37-251b-4ed6-9d52-ab068f3e3fd3/mbid-39873b37-251b-4ed6-9d52-ab068f3e3fd3-31697053552_thumb250.jpg",
+  "temasEdicion": "344db9e5-8dd4-42d4-905f-ab4d33f85727"
 }

@@ -13,9 +13,7 @@
   "lugar": "CBS 30th Street, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0Hs3BomCdwIWRhgT57x22T",
-    "tituloEnSpotify": "In A Silent Way",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0Hs3BomCdwIWRhgT57x22T"
   },
   "id": "in-a-silent-way",
   "titulo": "In a Silent Way",
@@ -103,12 +101,14 @@
   "temas": [
     {
       "titulo": "Shhh / Peaceful",
-      "duracion": 1098
+      "duracion": 1099
     },
     {
-      "titulo": "In a Silent Way",
-      "duracion": 1193
+      "titulo": "In a Silent Way / It’s About That Time",
+      "duracion": 1194
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721808.ca.archive.org/0/items/mbid-47873c43-4337-4d3b-9bf2-959f85a7cec1/mbid-47873c43-4337-4d3b-9bf2-959f85a7cec1-23109799066_thumb250.jpg",
+  "temasEdicion": "47873c43-4337-4d3b-9bf2-959f85a7cec1"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4X5jPAbEzFmD2r0HS3lIbk",
-    "tituloEnSpotify": "Sleeping Beauty",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4X5jPAbEzFmD2r0HS3lIbk"
   },
   "id": "sleeping-beauty",
   "titulo": "Sleeping Beauty",
@@ -144,16 +142,18 @@
   "temas": [
     {
       "titulo": "Springtime Again",
-      "duracion": 561
+      "duracion": 557
     },
     {
-      "titulo": "Door Of The Cosmos",
-      "duracion": 543
+      "titulo": "Door of the Cosmos",
+      "duracion": 539
     },
     {
       "titulo": "Sleeping Beauty",
-      "duracion": 710
+      "duracion": 711
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721906.ca.archive.org/0/items/mbid-b44c4717-9eba-473e-9f60-705c35c10609/mbid-b44c4717-9eba-473e-9f60-705c35c10609-19797950597_thumb250.jpg",
+  "temasEdicion": "b44c4717-9eba-473e-9f60-705c35c10609"
 }

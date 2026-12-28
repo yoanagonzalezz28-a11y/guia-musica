@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0jLBhbB0VVgS1BznKRNPBz",
-    "tituloEnSpotify": "Family First",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0jLBhbB0VVgS1BznKRNPBz"
   },
   "id": "family-first",
   "titulo": "Family First",
@@ -64,7 +62,7 @@
     "Un cuarteto acústico de saxo, piano, contrabajo y batería, más cerca del jazz tradicional que los proyectos eléctricos de Guiliana. Es el debut de su Jazz Quartet, con Jason Rigby en saxo y Shai Maestro en piano. Es uno de los discos que el banco elige para conocer a Mark Guiliana."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "2c52affa-018f-45f6-ab57-77a52c4b39d8",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -114,5 +112,7 @@
       "duracion": 382
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710906.ca.archive.org/0/items/mbid-5df693ba-e472-4d9e-8cbc-c00489c091fe/mbid-5df693ba-e472-4d9e-8cbc-c00489c091fe-11231670546_thumb250.jpg",
+  "temasEdicion": "5df693ba-e472-4d9e-8cbc-c00489c091fe"
 }

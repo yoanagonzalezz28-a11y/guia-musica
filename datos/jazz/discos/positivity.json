@@ -14,8 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/45BNZeFrf7HSGAogA2CZ5M",
-    "via": "musicbrainz"
+    "url": "https://open.spotify.com/album/45BNZeFrf7HSGAogA2CZ5M"
   },
   "id": "positivity",
   "titulo": "Positivity",
@@ -52,12 +51,12 @@
     {
       "musico": null,
       "nombre": "Graham Harvey",
-      "instrumento": "teclados, vocoder teclados, bajo sintetizado"
+      "instrumento": "teclados, teclados con vocoder, bajo sintetizado"
     },
     {
       "musico": null,
       "nombre": "Jean-Paul \"Bluey\" Maunick",
-      "instrumento": "teclados, vocoder voz, guitarras, batería and percusión programación"
+      "instrumento": "teclados, voz con vocoder, guitarras, programación de batería y percusión"
     },
     {
       "musico": null,
@@ -102,7 +101,7 @@
     {
       "musico": null,
       "nombre": "Richard Bull",
-      "instrumento": "teclados, guitarras, bajo programación, batería and percusión programación, recording",
+      "instrumento": "teclados, guitarras, programación de bajo, programación de batería y percusión, grabación",
       "nota": null
     },
     {
@@ -114,20 +113,20 @@
     {
       "musico": null,
       "nombre": "Max Beesley",
-      "instrumento": "additional teclados",
-      "nota": "temas 5"
+      "instrumento": "teclados adicionales",
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "Ray Hayden",
-      "instrumento": "bajo programación, batería and percusión programación, coros, recording",
+      "instrumento": "programación de bajo, programación de batería y percusión, coros, grabación",
       "nota": "temas 10, 13; temas 4, 10, 13"
     },
     {
       "musico": null,
       "nombre": "Paul \"Tubbs\" Williams",
       "instrumento": "bajo",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
@@ -137,7 +136,7 @@
     {
       "musico": "gilles-peterson",
       "nombre": "Gilles Peterson",
-      "instrumento": "a&r direction"
+      "instrumento": "dirección artística"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -148,7 +147,7 @@
     "Funk y soul con vientos cálidos y voces, con un groove muy bailable. La cantante Maysa Leak es la voz principal en varios temas. Está entre los discos esenciales de Incognito."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5e96d633-99cf-313d-8724-5a7ba978e498",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Positivity_(album)"
@@ -159,5 +158,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Positivity (album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn710209.ca.archive.org/0/items/mbid-e8d04c20-960d-3a99-afd8-6a9feb8bf201/mbid-e8d04c20-960d-3a99-afd8-6a9feb8bf201-12837774039_thumb250.jpg"
 }

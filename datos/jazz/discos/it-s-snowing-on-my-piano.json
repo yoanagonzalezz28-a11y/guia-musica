@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4oqLAHTr9n7g4sGj63Dcte",
-    "tituloEnSpotify": "It's Snowing on My Piano (Streaming Version)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4oqLAHTr9n7g4sGj63Dcte"
   },
   "id": "it-s-snowing-on-my-piano",
   "titulo": "It's Snowing on My Piano",
@@ -49,7 +47,7 @@
     "Wesseltoft toca el piano solo, lento y suave, en canciones de Navidad noruegas. Fue su disco más vendido, y queda muy lejos del jazz electrónico por el que se lo conoce. Está entre los discos esenciales de Bugge Wesseltoft."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "23f370bf-0cc1-31c6-abfa-58127c94748a",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "It's_Snowing_on_My_Piano"
@@ -61,5 +59,6 @@
       "aporta": "Personal de la página \"It's Snowing on My Piano\"."
     }
   ],
-  "solista": true
+  "solista": true,
+  "portada": "https://dn721601.ca.archive.org/0/items/mbid-915de163-31ab-4c0b-8166-1abb44fda134/mbid-915de163-31ab-4c0b-8166-1abb44fda134-38120014810_thumb250.jpg"
 }

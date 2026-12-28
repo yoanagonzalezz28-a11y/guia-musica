@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0G0HYSDx02OthwWPCDU7xR",
-    "tituloEnSpotify": "A Blowing Session (Remastered 2009)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0G0HYSDx02OthwWPCDU7xR"
   },
   "id": "a-blowin-session",
   "titulo": "A Blowin' Session",
@@ -102,25 +100,23 @@
   ],
   "temas": [
     {
-      "titulo": "The Way You Look Tonight - Remastered 2009",
-      "duracion": 581
+      "titulo": "The Way You Look Tonight",
+      "duracion": 580
     },
     {
-      "titulo": "Ball Bearing - Remastered 2009",
-      "duracion": 491
+      "titulo": "Ball Bearing",
+      "duracion": 490
     },
     {
-      "titulo": "All The Things You Are - Remastered 2009",
-      "duracion": 615
-    },
-    {
-      "titulo": "Smoke Stack - Remastered 2009",
+      "titulo": "All the Things You Are",
       "duracion": 614
     },
     {
-      "titulo": "Smoke Stack - Alternate Take / Remastered 2009",
-      "duracion": 660
+      "titulo": "Smoke Stack",
+      "duracion": 613
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710304.ca.archive.org/0/items/mbid-105fca40-1874-4148-b8f4-207650477b58/mbid-105fca40-1874-4148-b8f4-207650477b58-1693871412_thumb250.jpg",
+  "temasEdicion": "105fca40-1874-4148-b8f4-207650477b58"
 }

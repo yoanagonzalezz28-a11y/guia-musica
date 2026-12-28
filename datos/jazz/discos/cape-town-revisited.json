@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2sZDbhndCdkIvyA9dltUUT",
-    "tituloEnSpotify": "Cape Town Revisited",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2sZDbhndCdkIvyA9dltUUT"
   },
   "id": "cape-town-revisited",
   "titulo": "Cape Town Revisited",
@@ -87,19 +85,19 @@
       "duracion": 286
     },
     {
-      "titulo": "Cape Town To Congo Square 1: African Street Parade",
+      "titulo": "Cape Town to Congo Square - 1st Movement - African Street Parade",
       "duracion": 456
     },
     {
-      "titulo": "Cape Town To Congo Square 2: District Six Carnival",
+      "titulo": "Cape Town to Congo Square - 2nd Movement - District Six Carnival",
       "duracion": 124
     },
     {
-      "titulo": "Song For Sathima",
+      "titulo": "Song for Sathima",
       "duracion": 207
     },
     {
-      "titulo": "Cape Town To Congo Square 3: Too-Kah",
+      "titulo": "Cape Town to Congo Square - 3rd Movement - Too-Kah",
       "duracion": 120
     },
     {
@@ -115,11 +113,11 @@
       "duracion": 236
     },
     {
-      "titulo": "Water From An Ancient Well",
+      "titulo": "Water From an Ancient Well",
       "duracion": 342
     },
     {
-      "titulo": "Tsakwe / Royal Blue",
+      "titulo": "Tsakwe - Royal Blue",
       "duracion": 200
     },
     {
@@ -139,5 +137,7 @@
       "duracion": 181
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711101.ca.archive.org/0/items/mbid-f5cc473d-4c64-4efb-a414-b8685b87171e/mbid-f5cc473d-4c64-4efb-a414-b8685b87171e-16223486920_thumb250.jpg",
+  "temasEdicion": "f5cc473d-4c64-4efb-a414-b8685b87171e"
 }

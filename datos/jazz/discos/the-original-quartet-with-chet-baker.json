@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7r5zWHLMNah1gedwI4S9AA",
-    "tituloEnSpotify": "The Original Quartet With Chet Baker",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7r5zWHLMNah1gedwI4S9AA"
   },
   "id": "the-original-quartet-with-chet-baker",
   "titulo": "The Original Quartet with Chet Baker",
@@ -94,11 +92,11 @@
   ],
   "temas": [
     {
-      "titulo": "Get Happy (June 1952)",
+      "titulo": "Get Happy",
       "duracion": 154
     },
     {
-      "titulo": "'S Wonderful",
+      "titulo": "’s Wonderful",
       "duracion": 215
     },
     {
@@ -110,15 +108,15 @@
       "duracion": 179
     },
     {
-      "titulo": "She Didn't Say Yes, She Didn't Say No",
+      "titulo": "She Didn’t Say Yes, She Didn’t Say No",
       "duracion": 155
     },
     {
-      "titulo": "Bernie's Tune",
+      "titulo": "Bernie’s Tune",
       "duracion": 174
     },
     {
-      "titulo": "Lullaby Of The Leaves",
+      "titulo": "Lullaby of the Leaves",
       "duracion": 195
     },
     {
@@ -126,7 +124,7 @@
       "duracion": 36
     },
     {
-      "titulo": "Aren't You Glad You're You",
+      "titulo": "Aren’t You Glad You’re You",
       "duracion": 173
     },
     {
@@ -134,7 +132,7 @@
       "duracion": 191
     },
     {
-      "titulo": "Nights At The Turnstable",
+      "titulo": "Nights at the Turntable",
       "duracion": 174
     },
     {
@@ -146,27 +144,27 @@
       "duracion": 160
     },
     {
-      "titulo": "Walkin' Shoes",
+      "titulo": "Walking Shoes",
       "duracion": 194
     },
     {
-      "titulo": "Aren't You Glad You're You",
+      "titulo": "Aren’t You Glad You’re You (live)",
       "duracion": 220
     },
     {
-      "titulo": "Get Happy",
+      "titulo": "Get Happy (live)",
       "duracion": 352
     },
     {
-      "titulo": "Poinciana (Song Of The Trees)",
+      "titulo": "Poinciana (live)",
       "duracion": 232
     },
     {
-      "titulo": "Godchild",
+      "titulo": "Godchild (live)",
       "duracion": 239
     },
     {
-      "titulo": "Makin' Whoopee",
+      "titulo": "Makin’ Whoopee",
       "duracion": 209
     },
     {
@@ -186,19 +184,19 @@
       "duracion": 194
     },
     {
-      "titulo": "Love Me Or Leave Me - Alternate Take",
+      "titulo": "Love Me or Leave Me (alternate take)",
       "duracion": 170
     },
     {
-      "titulo": "Love Me Or Leave Me",
+      "titulo": "Love Me or Leave Me",
       "duracion": 164
     },
     {
-      "titulo": "Swinghouse - 10\" LP Take",
+      "titulo": "Swinghouse (10″ LP take)",
       "duracion": 176
     },
     {
-      "titulo": "Swinghouse - 12\" LP Take",
+      "titulo": "Swinghouse (12″ LP take)",
       "duracion": 178
     },
     {
@@ -214,31 +212,31 @@
       "duracion": 231
     },
     {
-      "titulo": "Darn That Dream - Alternate Take",
+      "titulo": "Darn That Dream (alternate take)",
       "duracion": 203
     },
     {
-      "titulo": "I May Be Wrong - 12\" LP Take",
+      "titulo": "I May Be Wrong (12″ LP take)",
       "duracion": 181
     },
     {
-      "titulo": "I May Be Wrong - 10\" LP Take",
+      "titulo": "I May Be Wrong (10″ LP take)",
       "duracion": 173
     },
     {
-      "titulo": "I'm Beginning To See The Light - 10\" LP Take",
+      "titulo": "I’m Beginning to See the Light (10″ LP take)",
       "duracion": 218
     },
     {
-      "titulo": "I'm Beginning To See The Light - 12\" LP Take",
+      "titulo": "I’m Beginning to See the Light (12″ LP take)",
       "duracion": 189
     },
     {
-      "titulo": "The Nearness Of You",
+      "titulo": "The Nearness of You",
       "duracion": 174
     },
     {
-      "titulo": "Tea For Two",
+      "titulo": "Tea for Two",
       "duracion": 170
     },
     {
@@ -246,11 +244,11 @@
       "duracion": 181
     },
     {
-      "titulo": "I Can't Get Started",
+      "titulo": "I Can’t Get Started",
       "duracion": 244
     },
     {
-      "titulo": "Ide's Side",
+      "titulo": "Ide’s Side",
       "duracion": 264
     },
     {
@@ -262,5 +260,7 @@
       "duracion": 312
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721604.ca.archive.org/0/items/mbid-c0bf30e5-7933-4e04-b112-09d6ed1f104f/mbid-c0bf30e5-7933-4e04-b112-09d6ed1f104f-37887939101_thumb250.jpg",
+  "temasEdicion": "c0bf30e5-7933-4e04-b112-09d6ed1f104f"
 }

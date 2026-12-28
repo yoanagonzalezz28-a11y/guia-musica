@@ -13,8 +13,7 @@
   "lugar": "Estudio Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0r5r2I85kt2eH4EtmcuNdr",
-    "tituloEnSpotify": "Hip Twist"
+    "url": "https://open.spotify.com/album/0r5r2I85kt2eH4EtmcuNdr"
   },
   "id": "hip-twist",
   "titulo": "Hip Twist",
@@ -82,32 +81,33 @@
   "temas": [
     {
       "titulo": "Hip Twist",
-      "duracion": 317
+      "duracion": null
     },
     {
       "titulo": "At Last",
-      "duracion": 328
+      "duracion": null
     },
     {
       "titulo": "Rippin' An' Runnin'",
-      "duracion": 320
+      "duracion": null
     },
     {
       "titulo": "The Very Thought Of You",
-      "duracion": 229
+      "duracion": null
     },
     {
       "titulo": "Violent Blues",
-      "duracion": 373
+      "duracion": null
     },
     {
       "titulo": "That's All",
-      "duracion": 378
+      "duracion": null
     },
     {
       "titulo": "All Tore Down",
-      "duracion": 332
+      "duracion": null
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "b0fdf08b-fe1c-4ce9-95b1-e1bce97ce3da"
 }

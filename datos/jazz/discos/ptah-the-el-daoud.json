@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6XyhwP7a50E4u83H9aM8sD",
-    "tituloEnSpotify": "Ptah The El Daoud",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6XyhwP7a50E4u83H9aM8sD"
   },
   "id": "ptah-the-el-daoud",
   "titulo": "Ptah, the El Daoud",
@@ -85,21 +83,23 @@
   ],
   "temas": [
     {
-      "titulo": "Ptah, The El Daoud",
-      "duracion": 839
+      "titulo": "Ptah, the El Daoud",
+      "duracion": 838
     },
     {
-      "titulo": "Turiya & Ramakrishna",
-      "duracion": 498
+      "titulo": "Turiya and Ramakrishna",
+      "duracion": 499
     },
     {
       "titulo": "Blue Nile",
-      "duracion": 422
+      "duracion": 418
     },
     {
       "titulo": "Mantra",
-      "duracion": 996
+      "duracion": 993
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710901.ca.archive.org/0/items/mbid-5c18f9b1-f3c2-4458-ae19-685c6bc0879f/mbid-5c18f9b1-f3c2-4458-ae19-685c6bc0879f-15659075653_thumb250.jpg",
+  "temasEdicion": "2680af96-0043-404b-8502-565194d55fed"
 }

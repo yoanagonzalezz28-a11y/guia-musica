@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1CQAiDPmHs7reitQkz4P7E",
-    "tituloEnSpotify": "Satch Plays Fats",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1CQAiDPmHs7reitQkz4P7E"
   },
   "id": "satch-plays-fats",
   "titulo": "Satch Plays Fats",
@@ -99,40 +97,42 @@
   "temas": [
     {
       "titulo": "Honeysuckle Rose",
-      "duracion": 181
+      "duracion": 173
     },
     {
       "titulo": "Blue Turning Grey Over You",
-      "duracion": 299
+      "duracion": 293
     },
     {
       "titulo": "I'm Crazy 'Bout My Baby",
-      "duracion": 272
+      "duracion": 266
     },
     {
       "titulo": "Squeeze Me",
-      "duracion": 310
+      "duracion": 304
     },
     {
       "titulo": "Keepin' Out of Mischief Now",
-      "duracion": 205
+      "duracion": 200
     },
     {
-      "titulo": "All That Meat And No Potatoes",
-      "duracion": 319
+      "titulo": "All That Meat and No Potatoes",
+      "duracion": 314
     },
     {
       "titulo": "I've Got a Feeling I'm Falling",
-      "duracion": 195
+      "duracion": 190
     },
     {
-      "titulo": "(What Did I Do To Be So) Black And Blue - Shorter Version",
-      "duracion": 282
+      "titulo": "(What Did I Do to Be So) Black and Blue",
+      "duracion": 277
     },
     {
       "titulo": "Ain't Misbehavin'",
       "duracion": 239
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710608.ca.archive.org/0/items/mbid-b2b5122f-ba16-48be-81b4-d8eb16f09caa/mbid-b2b5122f-ba16-48be-81b4-d8eb16f09caa-19775620961_thumb250.jpg",
+  "temasEdicion": "3719c8b4-43cb-486c-92fd-858bca2d475b"
 }

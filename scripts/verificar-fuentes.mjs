@@ -46,7 +46,7 @@ for (const d of g.discos) {
   if (d.spotify.estado === 'verificado') {
     const sp = await json(`https://open.spotify.com/oembed?url=${encodeURIComponent(d.spotify.url)}`);
     if (sp._estado) avisar(d, `Spotify respondió ${sp._estado}`);
-    else if (sp.title !== d.spotify.tituloEnSpotify) avisar(d, `el título en Spotify es "${sp.title}", la ficha dice "${d.spotify.tituloEnSpotify}"`);
+    else if (!d.spotify.dentroDe && !coincide(sp.title, d.titulo) && !coincide(sp.title, d.tituloOriginal)) avisar(d, `el título en Spotify es "${sp.title}"`);
   }
 }
 

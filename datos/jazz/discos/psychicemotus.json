@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4UqqaK6LJahK6O4dbSTEKP",
-    "tituloEnSpotify": "Psychicemotus",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4UqqaK6LJahK6O4dbSTEKP"
   },
   "id": "psychicemotus",
   "titulo": "Psychicemotus",
@@ -87,36 +85,38 @@
   "temas": [
     {
       "titulo": "Psychicemotus",
-      "duracion": 304
+      "duracion": 305
     },
     {
       "titulo": "Bamboo Flute Blues",
-      "duracion": 239
+      "duracion": 242
     },
     {
       "titulo": "Semiocto",
-      "duracion": 269
+      "duracion": 271
     },
     {
       "titulo": "Why Do I Love You?",
-      "duracion": 389
-    },
-    {
-      "titulo": "First Gymnopedie",
-      "duracion": 207
-    },
-    {
-      "titulo": "Medula Sonata",
       "duracion": 392
     },
     {
-      "titulo": "I'll Always Be In Love With You",
-      "duracion": 280
+      "titulo": "First Gymnopédie",
+      "duracion": 209
     },
     {
-      "titulo": "Ain't Misbehavin'",
-      "duracion": 286
+      "titulo": "Medula Sonata",
+      "duracion": 395
+    },
+    {
+      "titulo": "I’ll Always Be in Love With You",
+      "duracion": 282
+    },
+    {
+      "titulo": "Ain’t Misbehavin’",
+      "duracion": 284
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721400.ca.archive.org/0/items/mbid-fa444910-6ab2-305c-9bc3-abbd87d0ec03/mbid-fa444910-6ab2-305c-9bc3-abbd87d0ec03-42215002326_thumb250.jpg",
+  "temasEdicion": "66ae106b-41a0-43f8-bda0-1e817b6bd217"
 }

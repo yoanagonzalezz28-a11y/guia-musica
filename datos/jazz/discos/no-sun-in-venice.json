@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2hmig4JwNhNm6bkAcJaZIC",
-    "tituloEnSpotify": "No Sun In Venice",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2hmig4JwNhNm6bkAcJaZIC"
   },
   "id": "no-sun-in-venice",
   "titulo": "No Sun in Venice",
@@ -88,24 +86,26 @@
     },
     {
       "titulo": "One Never Knows",
-      "duracion": 552
+      "duracion": 551
     },
     {
-      "titulo": "The Rose Truc",
-      "duracion": 298
+      "titulo": "The Rose",
+      "duracion": 297
     },
     {
       "titulo": "Cortege",
-      "duracion": 450
+      "duracion": 449
     },
     {
       "titulo": "Venice",
-      "duracion": 269
+      "duracion": 268
     },
     {
       "titulo": "Three Windows",
       "duracion": 404
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710309.ca.archive.org/0/items/mbid-8c6f4f0a-02d6-45c5-97ab-78a8bd8db64a/mbid-8c6f4f0a-02d6-45c5-97ab-78a8bd8db64a-2264418573_thumb250.jpg",
+  "temasEdicion": "8c6f4f0a-02d6-45c5-97ab-78a8bd8db64a"
 }

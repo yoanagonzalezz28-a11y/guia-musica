@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4sSWjcH8lSwrBXOGdDRbA9",
-    "tituloEnSpotify": "Dance of the Elders",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4sSWjcH8lSwrBXOGdDRbA9"
   },
   "id": "dance-of-the-elders",
   "titulo": "Dance of the Elders",
@@ -57,7 +55,7 @@
     "Guitarra en trío, en temas propios lentos y contemplativos. Scott Colley reemplaza a Larry Grenadier en el contrabajo, y Brian Blade sigue en la batería. Es uno de los discos que el banco elige para conocer a Wolfgang Muthspiel."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "9a0c2b40-af71-498b-8d01-23299a459e07",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -96,8 +94,10 @@
     },
     {
       "titulo": "Amelia",
-      "duracion": 423
+      "duracion": 422
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710004.ca.archive.org/0/items/mbid-3cb97cd1-323a-46a5-a5c5-02276b9e6bd5/mbid-3cb97cd1-323a-46a5-a5c5-02276b9e6bd5-36845493078_thumb250.jpg",
+  "temasEdicion": "3cb97cd1-323a-46a5-a5c5-02276b9e6bd5"
 }

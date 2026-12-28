@@ -1,0 +1,172 @@
+{
+  "id": "miles-davis",
+  "titulo": "Miles Davis",
+  "musico": "miles",
+  "inicio": {
+    "disco": "kind-of-blue",
+    "etiqueta": "Empezá por acá",
+    "texto": "De esta banda salen los cuatro caminos. Tocá un disco para escucharlo."
+  },
+  "lineas": [
+    {
+      "nombre": "La línea de Coltrane",
+      "discos": [
+        {
+          "disco": "giant-steps",
+          "musicos": [
+            "John Coltrane",
+            "Paul Chambers",
+            "Wynton Kelly",
+            "Jimmy Cobb"
+          ],
+          "rotulo": "Coltrane, Chambers, Kelly y Cobb",
+          "frase": "El mismo año graba lo suyo, con Chambers en contrabajo."
+        },
+        {
+          "disco": "my-favorite-things",
+          "musicos": [
+            "John Coltrane"
+          ],
+          "frase": "Banda nueva, con Tyner y Elvin Jones, y saxo soprano."
+        },
+        {
+          "disco": "love-supreme",
+          "musicos": [
+            "John Coltrane",
+            "McCoy Tyner",
+            "Elvin Jones"
+          ],
+          "rotulo": "Coltrane, Tyner y Elvin Jones",
+          "frase": "Siguen los tres. Entra Jimmy Garrison en contrabajo."
+        },
+        {
+          "disco": "the-real-mccoy",
+          "musicos": [
+            "McCoy Tyner",
+            "Elvin Jones"
+          ],
+          "frase": "El pianista al frente, con Elvin en la batería."
+        }
+      ]
+    },
+    {
+      "nombre": "La línea de la rítmica",
+      "discos": [
+        {
+          "disco": "kelly-blue",
+          "musicos": [
+            "Wynton Kelly",
+            "Paul Chambers",
+            "Jimmy Cobb"
+          ],
+          "rotulo": "Kelly, Chambers y Cobb",
+          "frase": "El trío que acompaña a Miles, en el disco del pianista."
+        },
+        {
+          "disco": "workout",
+          "musicos": [
+            "Wynton Kelly",
+            "Paul Chambers"
+          ],
+          "rotulo": "Kelly y Chambers",
+          "frase": "Los dos acompañan a Hank Mobley, con Grant Green."
+        },
+        {
+          "disco": "full-house",
+          "musicos": [
+            "Wynton Kelly",
+            "Paul Chambers"
+          ],
+          "rotulo": "Kelly y Chambers",
+          "frase": "Vuelve Cobb. Adelante, la guitarra de Wes Montgomery."
+        },
+        {
+          "disco": "smokin-at-the-half-note",
+          "musicos": [
+            "Wes Montgomery",
+            "Wynton Kelly",
+            "Paul Chambers",
+            "Jimmy Cobb"
+          ],
+          "rotulo": "Wes, Kelly, Chambers y Cobb",
+          "frase": "Los mismos cuatro, tres años después."
+        }
+      ]
+    },
+    {
+      "nombre": "La línea de Bill Evans y Jim Hall",
+      "discos": [
+        {
+          "disco": "waltz-for-debby",
+          "musicos": [
+            "Bill Evans"
+          ],
+          "frase": "El pianista de Kind of Blue con su propio trío."
+        },
+        {
+          "disco": "undercurrent",
+          "musicos": [
+            "Bill Evans"
+          ],
+          "frase": "Piano y guitarra solos: entra Jim Hall."
+        },
+        {
+          "disco": "the-bridge",
+          "musicos": [
+            "Jim Hall"
+          ],
+          "frase": "El guitarrista pasa al cuarteto de Sonny Rollins."
+        },
+        {
+          "disco": "concierto",
+          "musicos": [
+            "Jim Hall"
+          ],
+          "frase": "Hall reúne a Chet Baker, Paul Desmond y Ron Carter."
+        }
+      ]
+    },
+    {
+      "nombre": "La línea de Miles",
+      "discos": [
+        {
+          "disco": "nefertiti",
+          "musicos": [
+            "Miles Davis"
+          ],
+          "frase": "Otro quinteto: Shorter, Hancock, Carter y Williams."
+        },
+        {
+          "disco": "in-a-silent-way",
+          "musicos": [
+            "Miles Davis",
+            "Wayne Shorter",
+            "Herbie Hancock",
+            "Tony Williams"
+          ],
+          "rotulo": "Miles, Shorter, Hancock y Williams",
+          "frase": "Se suman más teclados y la guitarra de McLaughlin."
+        },
+        {
+          "disco": "bitches-brew",
+          "musicos": [
+            "Miles Davis",
+            "Wayne Shorter",
+            "Chick Corea",
+            "Joe Zawinul"
+          ],
+          "rotulo": "Miles, Shorter, Corea y Zawinul",
+          "frase": "Siguen los teclados y entran varios bateristas."
+        },
+        {
+          "disco": "heavy-weather",
+          "musicos": [
+            "Wayne Shorter",
+            "Joe Zawinul"
+          ],
+          "frase": "Los dos lideran Weather Report, con Jaco Pastorius."
+        }
+      ]
+    }
+  ]
+}

@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6WZ1VdrNQVrYfPq7eu45yu",
-    "tituloEnSpotify": "Aventurine",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6WZ1VdrNQVrYfPq7eu45yu"
   },
   "id": "aventurine",
   "titulo": "Aventurine",
@@ -83,7 +81,7 @@
     "Contrabajo con un cuarteto de jazz y un cuarteto de cuerdas, en temas propios de mucha escritura. Oh es contrabajista de Pat Metheny y de Vijay Iyer, y acá muestra su lado de compositora. Es el disco clave de Linda May Han Oh en la etapa \"Jazz de hoy\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "6c6ab56b-f95d-40b0-b6c2-d244901ac416",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -99,5 +97,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721604.ca.archive.org/0/items/mbid-6f4fd0a0-bf2b-491e-a4a6-dc6963cda38e/mbid-6f4fd0a0-bf2b-491e-a4a6-dc6963cda38e-28863708288_thumb250.jpg"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0zY1rkYkwCiUKPCQxqAAb9",
-    "tituloEnSpotify": "Art of Song",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0zY1rkYkwCiUKPCQxqAAb9"
   },
   "id": "art-of-song",
   "titulo": "Art of Song",
@@ -57,36 +55,8 @@
   "respaldo": [],
   "temas": [
     {
-      "titulo": "Love",
-      "duracion": 211
-    },
-    {
-      "titulo": "Minstrel Man",
-      "duracion": 217
-    },
-    {
-      "titulo": "The Birds",
-      "duracion": 194
-    },
-    {
-      "titulo": "Elsewhere",
-      "duracion": 199
-    },
-    {
-      "titulo": "En visa från Roslagen",
-      "duracion": 157
-    },
-    {
       "titulo": "Akvarell",
       "duracion": 191
-    },
-    {
-      "titulo": "Ferry Me Across the Water",
-      "duracion": 192
-    },
-    {
-      "titulo": "Omar's Lament",
-      "duracion": 252
     },
     {
       "titulo": "An Epitaph",
@@ -94,16 +64,45 @@
     },
     {
       "titulo": "Canción de Cuna Para Dormir a un Negrito",
-      "duracion": 355
+      "duracion": 356
+    },
+    {
+      "titulo": "Elsewhere",
+      "duracion": 200
+    },
+    {
+      "titulo": "En visa från Roslagen",
+      "duracion": 157
+    },
+    {
+      "titulo": "Ferry Me Across the Water",
+      "duracion": 192
+    },
+    {
+      "titulo": "Love",
+      "duracion": 212
+    },
+    {
+      "titulo": "Minstrel Man",
+      "duracion": 217
     },
     {
       "titulo": "Nana",
       "duracion": 153
     },
     {
+      "titulo": "Omar's Lament",
+      "duracion": 252
+    },
+    {
       "titulo": "Sov",
       "duracion": 318
+    },
+    {
+      "titulo": "The Birds",
+      "duracion": 194
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "9d264a24-2546-4a81-9676-f8b5fcbbdf3b"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4RDtTAyYRJAKACSEGMgrqD",
-    "tituloEnSpotify": "Stan Getz And The Oscar Peterson Trio",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4RDtTAyYRJAKACSEGMgrqD"
   },
   "id": "stan-getz-and-the-oscar-peterson-trio",
   "titulo": "Stan Getz and the Oscar Peterson Trio",
@@ -64,7 +62,7 @@
     "Getz y el trío de Peterson sin batería: baladas y swing con su sonido más tibio. Getz toca el saxo tenor con Peterson, Herb Ellis y Ray Brown, con un swing relajado. Está entre los discos esenciales de Stan Getz."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "dd46e67f-6a0f-3a16-9455-ed3d614de89a",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Stan_Getz_and_the_Oscar_Peterson_Trio"
@@ -78,33 +76,35 @@
   ],
   "temas": [
     {
-      "titulo": "I Want To Be Happy",
+      "titulo": "I Want to Be Happy",
       "duracion": 455
     },
     {
       "titulo": "Pennies From Heaven",
-      "duracion": 312
+      "duracion": 313
     },
     {
-      "titulo": "Ballad Medley",
-      "duracion": 608
+      "titulo": "Ballad Medley: Bewitched, Bothered, and Bewildered / I Don't Know Why I Just Do / How Long Has This Been Going On / I Can't Get Started / Polka Dots and Moonbeams",
+      "duracion": 609
     },
     {
       "titulo": "I'm Glad There Is You",
-      "duracion": 278
+      "duracion": 277
     },
     {
-      "titulo": "Tour's End",
+      "titulo": "Tour’s End",
       "duracion": 294
     },
     {
       "titulo": "I Was Doing All Right",
-      "duracion": 247
+      "duracion": 246
     },
     {
       "titulo": "Bronx Blues",
-      "duracion": 331
+      "duracion": 330
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710201.ca.archive.org/0/items/mbid-e2cceef2-5707-4c91-b298-92e602d8a3e7/mbid-e2cceef2-5707-4c91-b298-92e602d8a3e7-36062044402_thumb250.jpg",
+  "temasEdicion": "e2cceef2-5707-4c91-b298-92e602d8a3e7"
 }

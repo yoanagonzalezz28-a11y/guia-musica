@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/23UBD7JIZA3av7B9XRxWCw",
-    "tituloEnSpotify": "Reaching Fourth",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/23UBD7JIZA3av7B9XRxWCw"
   },
   "id": "reaching-fourth",
   "titulo": "Reaching Fourth",
@@ -74,28 +72,30 @@
   "temas": [
     {
       "titulo": "Reaching Fourth",
-      "duracion": 262
+      "duracion": 258
     },
     {
       "titulo": "Goodbye",
-      "duracion": 346
+      "duracion": 342
     },
     {
-      "titulo": "Theme For Ernie",
-      "duracion": 361
+      "titulo": "Theme for Ernie",
+      "duracion": 357
     },
     {
       "titulo": "Blues Back",
-      "duracion": 415
+      "duracion": 413
     },
     {
-      "titulo": "Old Devil Moon - From Finian's Rainbow",
-      "duracion": 450
+      "titulo": "Old Devil Moon",
+      "duracion": 446
     },
     {
-      "titulo": "Have You Met Miss Jones",
-      "duracion": 227
+      "titulo": "Have You Met Miss Jones?",
+      "duracion": 226
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721904.ca.archive.org/0/items/mbid-69b91f69-49fe-4391-883d-16645d210b6e/mbid-69b91f69-49fe-4391-883d-16645d210b6e-44089533368_thumb250.jpg",
+  "temasEdicion": "a2eabfc9-babc-34ba-8618-cb15e3df8d8d"
 }

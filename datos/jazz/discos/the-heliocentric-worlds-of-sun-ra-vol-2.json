@@ -14,9 +14,7 @@
   "lugar": "Studio RLA, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/12bWr7LDBsooJDPrNgmVjz",
-    "tituloEnSpotify": "The Heliocentric Worlds of Sun Ra, vol. 2",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/12bWr7LDBsooJDPrNgmVjz"
   },
   "id": "the-heliocentric-worlds-of-sun-ra-vol-2",
   "titulo": "The Heliocentric Worlds of Sun Ra, Volume Two",
@@ -43,7 +41,7 @@
     {
       "musico": null,
       "nombre": "Marshall Allen",
-      "instrumento": "saxo alto, piccolo, flauta"
+      "instrumento": "saxo alto, flautín, flauta"
     },
     {
       "musico": null,
@@ -84,7 +82,7 @@
     "El primer volumen eran viñetas; este son viajes largos con menos gente. \"The Sun Myth\" crece desde el contrabajo tocado con arco de Ronnie Boykins, que gime debajo de un teclado electrónico. En \"Cosmic Chaos\" el nombre engaña: parece que cada uno sopla lo que quiere, pero hay alguien dirigiendo. Para escuchar de noche y sin apuro."
   ],
   "ids": {
-    "musicbrainz": "ff5ca1e7-cdbc-4f51-8ba5-b25944ff68de",
+    "musicbrainz": "beb00f38-0792-3b34-9834-9cc5abc990bd",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Heliocentric_Worlds_of_Sun_Ra,_Volume_Two"
@@ -99,16 +97,18 @@
   "temas": [
     {
       "titulo": "The Sun Myth",
-      "duracion": 1071
+      "duracion": 1040
     },
     {
       "titulo": "A House of Beauty",
-      "duracion": 288
+      "duracion": 310
     },
     {
       "titulo": "Cosmic Chaos",
-      "duracion": 888
+      "duracion": 855
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "9afa8236-9636-38f3-a16d-e429418934af",
+  "portada": "https://ia800108.us.archive.org/29/items/mbid-40d05f36-89b4-4a8f-a61c-7be3d7371c42/mbid-40d05f36-89b4-4a8f-a61c-7be3d7371c42-5961822932_thumb250.jpg"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0oZscxw9EwwZFojHvMGRGg",
-    "tituloEnSpotify": "Blue's Moods (Remastered 2024)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0oZscxw9EwwZFojHvMGRGg"
   },
   "id": "blue-s-moods",
   "titulo": "Blue's Moods",
@@ -78,37 +76,39 @@
   ],
   "temas": [
     {
-      "titulo": "I'll Close My Eyes - Remastered 2024",
+      "titulo": "I’ll Close My Eyes",
       "duracion": 356
     },
     {
-      "titulo": "Avars - Remastered 2024",
+      "titulo": "Avars",
       "duracion": 248
     },
     {
-      "titulo": "Scrapple From The Apple - Remastered 2024",
+      "titulo": "Scrapple From the Apple",
       "duracion": 240
     },
     {
-      "titulo": "Kinda Vague - Remastered 2024",
-      "duracion": 378
+      "titulo": "Kinda Vague",
+      "duracion": 388
     },
     {
-      "titulo": "Sir John - Remastered 2024",
-      "duracion": 366
+      "titulo": "Sir John",
+      "duracion": 367
     },
     {
-      "titulo": "When I Fall In Love - Remastered 2024",
+      "titulo": "When I Fall in Love",
       "duracion": 342
     },
     {
-      "titulo": "Sweet Pumpkin - Remastered 2024",
-      "duracion": 259
+      "titulo": "Sweet Pumpkin",
+      "duracion": 260
     },
     {
-      "titulo": "I Wish I Knew - Remastered 2024",
-      "duracion": 266
+      "titulo": "I Wish I Knew",
+      "duracion": 267
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710102.ca.archive.org/0/items/mbid-9cb424b0-9911-4edc-b46b-b9aec6c60e5b/mbid-9cb424b0-9911-4edc-b46b-b9aec6c60e5b-40640664715_thumb250.jpg",
+  "temasEdicion": "9cb424b0-9911-4edc-b46b-b9aec6c60e5b"
 }

@@ -14,9 +14,7 @@
   "lugar": "RCA Hollywood, Los Ángeles",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6URIqk1y6x60pUh5RZx03O",
-    "tituloEnSpotify": "The Popular Duke Ellington",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6URIqk1y6x60pUh5RZx03O"
   },
   "id": "the-popular-duke-ellington",
   "titulo": "The Popular Duke Ellington",
@@ -119,7 +117,7 @@
     "Los éxitos de siempre, grabados otra vez en 1966 con la orquesta madura y buen sonido. Podría ser un trámite y no lo es: Cootie Williams gruñe con la trompeta en temas que conocía desde los años veinte y Hodges estira cada nota como si fuera la última. Si buscás una sola puerta de entrada a Ellington, esta es de las más cómodas."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "68ead2d5-adac-4918-b247-6c0da5c9f948",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Popular_Duke_Ellington"
@@ -133,49 +131,51 @@
   ],
   "temas": [
     {
-      "titulo": "Take the \"A\" Train",
-      "duracion": 280
+      "titulo": "Take The \"A\" Train",
+      "duracion": 274
     },
     {
-      "titulo": "I Got It Bad (And That Ain't Good)",
-      "duracion": 158
+      "titulo": "I Got It Bad And That Ain't Good",
+      "duracion": 154
     },
     {
       "titulo": "Perdido",
-      "duracion": 194
+      "duracion": 188
     },
     {
       "titulo": "Mood Indigo",
-      "duracion": 311
+      "duracion": 303
     },
     {
-      "titulo": "Black and Tan Fantasy",
-      "duracion": 312
+      "titulo": "Black And Tan Fantasy",
+      "duracion": 305
     },
     {
       "titulo": "The Twitch",
-      "duracion": 191
+      "duracion": 185
     },
     {
       "titulo": "Solitude",
-      "duracion": 217
+      "duracion": 210
     },
     {
-      "titulo": "Do Nothin' Till You Hear from Me",
-      "duracion": 116
+      "titulo": "Do Nothin' Till You Hear From Me",
+      "duracion": 111
     },
     {
       "titulo": "The Mooche",
-      "duracion": 337
+      "duracion": 330
     },
     {
       "titulo": "Sophisticated Lady",
-      "duracion": 183
+      "duracion": 178
     },
     {
       "titulo": "Creole Love Call",
-      "duracion": 235
+      "duracion": 237
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710305.ca.archive.org/0/items/mbid-ce35918e-99ed-4e5d-b849-005e8baada9d/mbid-ce35918e-99ed-4e5d-b849-005e8baada9d-6562659477_thumb250.jpg",
+  "temasEdicion": "ce35918e-99ed-4e5d-b849-005e8baada9d"
 }

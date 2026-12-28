@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4GhDb60eJfeVCHJQdHWooc",
-    "tituloEnSpotify": "BLUE GIANT (オリジナル・サウンドトラック)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4GhDb60eJfeVCHJQdHWooc"
   },
   "id": "blue-giant",
   "titulo": "Blue Giant",
@@ -101,7 +99,7 @@
       "duracion": 157
     },
     {
-      "titulo": "BLUE GIANT - Cello & Piano",
+      "titulo": "BLUE GIANT ～Cello & Piano～",
       "duracion": 76
     },
     {
@@ -197,5 +195,7 @@
       "duracion": 219
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721609.ca.archive.org/0/items/mbid-02e54a43-8ce0-48d5-a30d-bfb37b72dadd/mbid-02e54a43-8ce0-48d5-a30d-bfb37b72dadd-34903301698_thumb250.jpg",
+  "temasEdicion": "02e54a43-8ce0-48d5-a30d-bfb37b72dadd"
 }

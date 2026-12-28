@@ -19,9 +19,7 @@
   "lugar": "Blues Alley, Washington",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1LPznJ8gbsnXp3kWdMm9wd",
-    "tituloEnSpotify": "The Wynton Marsalis Quartet Live At Blues Alley",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1LPznJ8gbsnXp3kWdMm9wd"
   },
   "id": "live-at-blues-alley",
   "titulo": "Live at Blues Alley",
@@ -84,14 +82,14 @@
   "temas": [
     {
       "titulo": "Knozz-Moe-King",
-      "duracion": 364
+      "duracion": 363
     },
     {
       "titulo": "Just Friends",
       "duracion": 502
     },
     {
-      "titulo": "Knozz-Moe-King - Interlude 1",
+      "titulo": "Knozz-Moe-King (Interlude)",
       "duracion": 233
     },
     {
@@ -112,18 +110,18 @@
     },
     {
       "titulo": "Juan (E Mustaad)",
-      "duracion": 177
+      "duracion": 176
     },
     {
       "titulo": "Au Privave",
       "duracion": 876
     },
     {
-      "titulo": "Knozz-Moe-King - Interlude 2",
+      "titulo": "Knozz-Moe-King (Interlude)",
       "duracion": 158
     },
     {
-      "titulo": "Do You Know What It Means to Miss New Orleans?",
+      "titulo": "Do You Know What It Means to Miss New Orleans",
       "duracion": 691
     },
     {
@@ -135,7 +133,7 @@
       "duracion": 582
     },
     {
-      "titulo": "Knozz-Moe-King - Interlude 3",
+      "titulo": "Knozz-Moe-King (Interlude)",
       "duracion": 228
     },
     {
@@ -147,5 +145,7 @@
       "duracion": 376
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710200.ca.archive.org/0/items/mbid-3985e165-b441-489c-a6ee-1eb6e4e97555/mbid-3985e165-b441-489c-a6ee-1eb6e4e97555-27015092700_thumb250.jpg",
+  "temasEdicion": "13f0b1d6-4ac2-4278-bb71-5e31d2b29068"
 }

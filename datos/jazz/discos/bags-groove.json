@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3rs2Wq1755vGmXxIioU7Xo",
-    "tituloEnSpotify": "Bags' Groove (Rudy Van Gelder 2008 Remaster)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3rs2Wq1755vGmXxIioU7Xo"
   },
   "id": "bags-groove",
   "titulo": "Bags' Groove",
@@ -96,33 +94,35 @@
   ],
   "temas": [
     {
-      "titulo": "Bags' Groove - Take 1 / RVG Remastered 2008",
-      "duracion": 675
+      "titulo": "Bags’ Groove (take 1)",
+      "duracion": 670
     },
     {
-      "titulo": "Bags' Groove - Take 2 / RVG Remastered 2008",
-      "duracion": 562
+      "titulo": "Bags’ Groove (take 2)",
+      "duracion": 559
     },
     {
-      "titulo": "Airegin - RVG Remastered 2008",
-      "duracion": 300
+      "titulo": "Airegin",
+      "duracion": 299
     },
     {
-      "titulo": "Oleo - RVG Remastered 2008",
+      "titulo": "Oleo",
       "duracion": 312
     },
     {
-      "titulo": "But Not For Me - Take 1 / RVG Remastered 2008",
+      "titulo": "But Not for Me (take 2)",
       "duracion": 277
     },
     {
-      "titulo": "Doxy - RVG Remastered 2008",
-      "duracion": 294
+      "titulo": "Doxy",
+      "duracion": 293
     },
     {
-      "titulo": "But Not For Me - Take 2 / RVG Remastered 2008",
-      "duracion": 344
+      "titulo": "But Not for Me (take 1)",
+      "duracion": 340
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710700.ca.archive.org/0/items/mbid-e619fbd9-5432-4b25-a825-86e3d647cf84/mbid-e619fbd9-5432-4b25-a825-86e3d647cf84-17695475719_thumb250.jpg",
+  "temasEdicion": "e619fbd9-5432-4b25-a825-86e3d647cf84"
 }

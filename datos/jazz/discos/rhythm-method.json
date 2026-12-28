@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6TfmmqYTZwQIalWfuQxcqa",
-    "tituloEnSpotify": "Rhythm Method",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6TfmmqYTZwQIalWfuQxcqa"
   },
   "id": "rhythm-method",
   "titulo": "Rhythm Method",
@@ -77,19 +75,19 @@
       "musico": null,
       "nombre": "Julian Argüelles",
       "instrumento": "saxo barítono",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "Ashley Slater",
       "instrumento": "trombón",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "Jerry Underwood",
       "instrumento": "saxo tenor",
-      "nota": "temas 5"
+      "nota": "tema 5"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -111,5 +109,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición cc8b87af-7170-4cb7-9d1e-b253e0c79e41 (1993)."
     }
-  ]
+  ],
+  "portada": "https://dn711009.ca.archive.org/0/items/mbid-cc8b87af-7170-4cb7-9d1e-b253e0c79e41/mbid-cc8b87af-7170-4cb7-9d1e-b253e0c79e41-3165907206_thumb250.jpg"
 }

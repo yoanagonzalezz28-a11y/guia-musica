@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4O3nk9VY0eisrO7ElPQguX",
-    "tituloEnSpotify": "Summerwind",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4O3nk9VY0eisrO7ElPQguX"
   },
   "id": "summerwind",
   "titulo": "Summerwind",
@@ -54,7 +52,7 @@
     "La trompeta de Fresu y el contrabajo de Danielsson tocan canciones lentas, con mucho aire entre los dos. Fresu es italiano y Danielsson sueco, y el dúo sin batería deja oír cada detalle del sonido. Es uno de los discos que el banco elige para conocer a Lars Danielsson."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "9e8328c0-3ca3-462b-a609-07ef91271903",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -76,11 +74,11 @@
       "duracion": 175
     },
     {
-      "titulo": "Le matin",
+      "titulo": "Le Matin",
       "duracion": 201
     },
     {
-      "titulo": "Stilla Storm",
+      "titulo": "Stilla storm",
       "duracion": 176
     },
     {
@@ -88,7 +86,7 @@
       "duracion": 245
     },
     {
-      "titulo": "Un Vestido y un Amor",
+      "titulo": "Un vestido y un amor",
       "duracion": 233
     },
     {
@@ -128,5 +126,7 @@
       "duracion": 154
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710108.ca.archive.org/0/items/mbid-38873a4e-150d-4426-8289-a3101b9fd867/mbid-38873a4e-150d-4426-8289-a3101b9fd867-34401554073_thumb250.jpg",
+  "temasEdicion": "38873a4e-150d-4426-8289-a3101b9fd867"
 }

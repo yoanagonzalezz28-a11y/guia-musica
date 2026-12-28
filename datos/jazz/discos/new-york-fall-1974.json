@@ -13,9 +13,7 @@
   "lugar": "Generation Sound, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3ra5BJuCFVkZGt7CVcwa2m",
-    "tituloEnSpotify": "New York, Fall 1974",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3ra5BJuCFVkZGt7CVcwa2m"
   },
   "id": "new-york-fall-1974",
   "titulo": "New York, Fall 1974",
@@ -115,29 +113,31 @@
   ],
   "temas": [
     {
-      "titulo": "6-77AR-36K (Opus 23B)",
+      "titulo": "Side One, Cut One",
       "duracion": 532
     },
     {
-      "titulo": "MDD-3/63D (Opus 23C)",
-      "duracion": 192
+      "titulo": "Side One, Cut Two",
+      "duracion": 191
     },
     {
-      "titulo": "RBHM (Opus 23D)",
-      "duracion": 425
+      "titulo": "Side One, Cut Three",
+      "duracion": 424
     },
     {
-      "titulo": "N-WH-70 (Opus 38A)",
-      "duracion": 387
+      "titulo": "Side Two, Cut One",
+      "duracion": 389
     },
     {
-      "titulo": "30-EGN (Opus 37)",
-      "duracion": 498
+      "titulo": "Side Two, Cut Two",
+      "duracion": 499
     },
     {
-      "titulo": "KA-47 (Opus 23A)",
-      "duracion": 330
+      "titulo": "Side Two, Cut Three",
+      "duracion": 329
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711100.ca.archive.org/0/items/mbid-9c1c3908-d079-4d3f-b96e-cbed93530929/mbid-9c1c3908-d079-4d3f-b96e-cbed93530929-3565078000_thumb250.jpg",
+  "temasEdicion": "9c1c3908-d079-4d3f-b96e-cbed93530929"
 }

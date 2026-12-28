@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/501A8Dtg4ryRJOj2aF93gU",
-    "tituloEnSpotify": "Sugar",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/501A8Dtg4ryRJOj2aF93gU"
   },
   "id": "sugar",
   "titulo": "Sugar",
@@ -111,20 +109,18 @@
   "temas": [
     {
       "titulo": "Sugar",
-      "duracion": 605
+      "duracion": 600
     },
     {
       "titulo": "Sunshine Alley",
-      "duracion": 646
+      "duracion": 660
     },
     {
       "titulo": "Impressions",
-      "duracion": 851
-    },
-    {
-      "titulo": "Sugar - Live",
-      "duracion": 870
+      "duracion": 930
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710109.ca.archive.org/0/items/mbid-fa671d53-2b05-4978-a56b-06dad6b70033/mbid-fa671d53-2b05-4978-a56b-06dad6b70033-7807821523_thumb250.jpg",
+  "temasEdicion": "fa671d53-2b05-4978-a56b-06dad6b70033"
 }

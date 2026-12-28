@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6ihMlZakvIbQ9U44iHOKbx",
-    "tituloEnSpotify": "Extensions",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6ihMlZakvIbQ9U44iHOKbx"
   },
   "id": "extensions",
   "titulo": "Extensions",
@@ -89,21 +87,23 @@
   ],
   "temas": [
     {
-      "titulo": "Message From The Nile",
+      "titulo": "Message From the Nile",
       "duracion": 743
     },
     {
-      "titulo": "The Wanderer - Remastered 1996",
+      "titulo": "The Wanderer",
       "duracion": 464
     },
     {
-      "titulo": "Survival Blues - Remastered 1996",
+      "titulo": "Survival Blues",
       "duracion": 796
     },
     {
-      "titulo": "His Blessings - Remastered 1996",
+      "titulo": "His Blessings",
       "duracion": 411
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710202.ca.archive.org/0/items/mbid-9a2f8c51-2321-4bdd-8d5b-2984a121f967/mbid-9a2f8c51-2321-4bdd-8d5b-2984a121f967-27704936421_thumb250.jpg",
+  "temasEdicion": "9a2f8c51-2321-4bdd-8d5b-2984a121f967"
 }

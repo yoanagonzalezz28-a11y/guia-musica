@@ -19,9 +19,7 @@
   "lugar": "80 Hertz Studios, Mánchester",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/62rUr720cpe9cWhfnC3gBc",
-    "tituloEnSpotify": "Shadow Work",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/62rUr720cpe9cWhfnC3gBc"
   },
   "id": "shadow-work",
   "titulo": "Shadow Work",
@@ -106,17 +104,19 @@
       "duracion": 104
     },
     {
-      "titulo": "Straight up Raining",
+      "titulo": "Straight Up Raining",
       "duracion": 333
     },
     {
       "titulo": "Transfixed",
-      "duracion": 463
+      "duracion": 462
     },
     {
       "titulo": "Being Here",
-      "duracion": 87
+      "duracion": 88
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721904.ca.archive.org/0/items/mbid-1df6c0c1-68bc-4084-9755-0b20d4287029/mbid-1df6c0c1-68bc-4084-9755-0b20d4287029-18296493993_thumb250.jpg",
+  "temasEdicion": "1df6c0c1-68bc-4084-9755-0b20d4287029"
 }

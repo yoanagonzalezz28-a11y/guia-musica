@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1e2GBOtPyLu7iuNm4EvFKG",
-    "tituloEnSpotify": "Tocororo",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1e2GBOtPyLu7iuNm4EvFKG"
   },
   "id": "tocororo",
   "titulo": "Tocororo",
@@ -38,37 +36,37 @@
     {
       "musico": null,
       "nombre": "Richard Bona",
-      "instrumento": "bajo, featured artist, voz"
+      "instrumento": "bajo, artista invitado, voz"
     },
     {
       "musico": null,
       "nombre": "Ariel Bringuez",
-      "instrumento": "clarinete, flauta, sax, sax"
+      "instrumento": "clarinete, flauta, saxo"
     },
     {
       "musico": null,
       "nombre": "Ganavya Doraiswamy",
-      "instrumento": "featured artist, voz"
+      "instrumento": "artista invitado, voz"
     },
     {
       "musico": null,
       "nombre": "Ibeyi",
-      "instrumento": "featured artist, voz"
+      "instrumento": "artista invitado, voz"
     },
     {
       "musico": null,
       "nombre": "Randall Kennedy",
-      "instrumento": "creative director"
+      "instrumento": "dirección creativa"
     },
     {
       "musico": null,
       "nombre": "Antonio Lizana",
-      "instrumento": "arreglos, featured artist, voz"
+      "instrumento": "arreglos, artista invitado, voz"
     },
     {
       "musico": "maalouf",
       "nombre": "Ibrahim Maalouf",
-      "instrumento": "featured artist, trompeta"
+      "instrumento": "artista invitado, trompeta"
     },
     {
       "musico": null,
@@ -78,12 +76,12 @@
     {
       "musico": "piazzolla",
       "nombre": "Astor Piazzolla",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": "alfredo-rodriguez",
       "nombre": "Alfredo Rodríguez",
-      "instrumento": "arreglos, composer, melodion, piano, primary artist, sintetizador, voz"
+      "instrumento": "arreglos, composición, melódica, piano, sintetizador, voz"
     },
     {
       "musico": null,
@@ -93,52 +91,52 @@
     {
       "musico": null,
       "nombre": "Johann Sebastian Bach",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": null,
       "nombre": "Georges Coulonges",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": null,
       "nombre": "Eliseo Grenet",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": null,
       "nombre": "Simon Helpert",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": null,
       "nombre": "Albert Lasry",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": null,
       "nombre": "Ernesto Lecuona",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": null,
       "nombre": "Gerardo Alfonso Morejón",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": null,
       "nombre": "Francisco Repilado",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": null,
       "nombre": "Silvio Rodríguez",
-      "instrumento": "composer"
+      "instrumento": "composición"
     },
     {
       "musico": null,
       "nombre": "Ben Soussan",
-      "instrumento": "composer"
+      "instrumento": "composición"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -167,11 +165,11 @@
       "duracion": 130
     },
     {
-      "titulo": "Yemaya",
+      "titulo": "Yemayá",
       "duracion": 223
     },
     {
-      "titulo": "Raices (Roots)",
+      "titulo": "Raíces (Roots)",
       "duracion": 268
     },
     {
@@ -183,19 +181,19 @@
       "duracion": 304
     },
     {
-      "titulo": "Venga la Esperanza",
+      "titulo": "Venga la esperanza",
       "duracion": 265
     },
     {
-      "titulo": "Ay, Mamá Inés",
+      "titulo": "Ay, mamá Inés",
       "duracion": 195
     },
     {
-      "titulo": "Sabanas Blancas",
+      "titulo": "Sabanas blancas",
       "duracion": 247
     },
     {
-      "titulo": "Jesu, Joy of Man's Desiring",
+      "titulo": "Jesu, Joy of Man’s Desiring",
       "duracion": 195
     },
     {
@@ -211,9 +209,11 @@
       "duracion": 204
     },
     {
-      "titulo": "Ay, Mamá Inés (Remix)",
-      "duracion": 159
+      "titulo": "Ay, mamá Inés (remix)",
+      "duracion": 158
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710901.ca.archive.org/0/items/mbid-f4082fc9-36e7-4d00-8ede-dfb4d7a2ca4a/mbid-f4082fc9-36e7-4d00-8ede-dfb4d7a2ca4a-13619695547_thumb250.jpg",
+  "temasEdicion": "f4082fc9-36e7-4d00-8ede-dfb4d7a2ca4a"
 }

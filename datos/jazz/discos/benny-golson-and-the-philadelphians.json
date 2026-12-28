@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7JqSmqGSI3bvPAh7XKBr7h",
-    "tituloEnSpotify": "Benny Golson And The Philadelphians",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7JqSmqGSI3bvPAh7XKBr7h"
   },
   "id": "benny-golson-and-the-philadelphians",
   "titulo": "Benny Golson and the Philadelphians",
@@ -115,7 +113,7 @@
       "duracion": 261
     },
     {
-      "titulo": "Blues On My Mind",
+      "titulo": "Blues on My Mind",
       "duracion": 450
     },
     {
@@ -127,7 +125,7 @@
       "duracion": 458
     },
     {
-      "titulo": "Afternoon In Paris",
+      "titulo": "Afternoon in Paris",
       "duracion": 414
     },
     {
@@ -147,9 +145,11 @@
       "duracion": 367
     },
     {
-      "titulo": "Stablemates - Second Version",
+      "titulo": "Stablemates (second version)",
       "duracion": 488
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710102.ca.archive.org/0/items/mbid-bd11bc28-9f62-4c0f-80ee-a41be6381b01/mbid-bd11bc28-9f62-4c0f-80ee-a41be6381b01-46243987830_thumb250.jpg",
+  "temasEdicion": "5caa4d67-c25a-4b0a-ad5e-7c3b5aa97829"
 }

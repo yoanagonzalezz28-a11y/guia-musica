@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5Z6DQMOjrC5DK1pQ3RBdZ5",
-    "tituloEnSpotify": "A Day In The Life",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5Z6DQMOjrC5DK1pQ3RBdZ5"
   },
   "id": "a-day-in-the-life",
   "titulo": "A Day in the Life",
@@ -42,13 +40,13 @@
     },
     {
       "musico": null,
-      "nombre": "Stanley Webb&nbsp;– flute",
-      "instrumento": "vientos de madera"
+      "nombre": "Stanley Webb",
+      "instrumento": "flauta, vientos de madera"
     },
     {
       "musico": null,
-      "nombre": "Don Sebesky&nbsp;– arranger",
-      "instrumento": "dirección"
+      "nombre": "Don Sebesky",
+      "instrumento": "arreglos, dirección"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -59,7 +57,7 @@
     "Producido por Creed Taylor: versiones de los Beatles con cuerdas, su gran éxito comercial. Wes toca las melodías en octavas, con su sonido redondo, y las cuerdas y vientos de Don Sebesky le dan un brillo de música pop. En la ficha de Wes Montgomery es el disco que representa la etapa \"Soul jazz\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "c9a599ba-766a-3198-8191-02d9f0862bf4",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "A_Day_in_the_Life_(Wes_Montgomery_album)"
@@ -73,45 +71,47 @@
   ],
   "temas": [
     {
-      "titulo": "A Day In The Life",
-      "duracion": 350
+      "titulo": "A Day in the Life",
+      "duracion": 330
     },
     {
       "titulo": "Watch What Happens",
-      "duracion": 165
+      "duracion": 157
     },
     {
-      "titulo": "When A Man Loves A Woman",
-      "duracion": 175
+      "titulo": "When a Man Loves a Woman",
+      "duracion": 168
     },
     {
       "titulo": "California Nights",
-      "duracion": 152
+      "duracion": 155
     },
     {
       "titulo": "Angel",
-      "duracion": 169
+      "duracion": 166
     },
     {
       "titulo": "Eleanor Rigby",
-      "duracion": 188
+      "duracion": 180
     },
     {
-      "titulo": "Willow Weep For Me",
+      "titulo": "Willow Weep for Me",
       "duracion": 275
     },
     {
       "titulo": "Windy",
-      "duracion": 143
+      "duracion": 140
     },
     {
-      "titulo": "Trust In Me",
-      "duracion": 268
+      "titulo": "Trust in Me",
+      "duracion": 263
     },
     {
       "titulo": "The Joker",
-      "duracion": 206
+      "duracion": 180
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721600.ca.archive.org/0/items/mbid-fc737dbf-8ef0-46f7-8574-8976eeba489a/mbid-fc737dbf-8ef0-46f7-8574-8976eeba489a-35758949445_thumb250.jpg",
+  "temasEdicion": "fc737dbf-8ef0-46f7-8574-8976eeba489a"
 }

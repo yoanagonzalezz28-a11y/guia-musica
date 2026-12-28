@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/66kiWj82pS3nk9D2uzoeZq",
-    "tituloEnSpotify": "In Between",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/66kiWj82pS3nk9D2uzoeZq"
   },
   "id": "in-between",
   "titulo": "In Between",
@@ -160,7 +158,7 @@
   ],
   "temas": [
     {
-      "titulo": "L.O.V.E. And You And I",
+      "titulo": "L.O.V.E. and You & I",
       "duracion": 468
     },
     {
@@ -168,7 +166,7 @@
       "duracion": 251
     },
     {
-      "titulo": "The One-Tet",
+      "titulo": "The One‐Tet",
       "duracion": 231
     },
     {
@@ -204,11 +202,11 @@
       "duracion": 276
     },
     {
-      "titulo": "Dance The Dance",
+      "titulo": "Dance the Dance",
       "duracion": 503
     },
     {
-      "titulo": "Sub - Atlantic",
+      "titulo": "Sub‐Atlantic",
       "duracion": 38
     },
     {
@@ -216,11 +214,11 @@
       "duracion": 351
     },
     {
-      "titulo": "E-Ovation",
+      "titulo": "E‐Ovation",
       "duracion": 20
     },
     {
-      "titulo": "Takes You Back - Unexpected Dub",
+      "titulo": "Takes You Back (Unexpected dub)",
       "duracion": 336
     },
     {
@@ -228,5 +226,7 @@
       "duracion": 229
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710203.ca.archive.org/0/items/mbid-ecf57d42-5fd4-48db-a611-b945be1165d9/mbid-ecf57d42-5fd4-48db-a611-b945be1165d9-38512384842_thumb250.jpg",
+  "temasEdicion": "ecf57d42-5fd4-48db-a611-b945be1165d9"
 }

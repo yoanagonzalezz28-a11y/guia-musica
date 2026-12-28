@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0BGAUeMqPNNKG5jIN9DEWl",
-    "tituloEnSpotify": "Promenade With Duke",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0BGAUeMqPNNKG5jIN9DEWl"
   },
   "id": "promenade-with-duke",
   "titulo": "Promenade with Duke",
@@ -47,7 +45,7 @@
     "Petrucciani toca solo, sin grupo, con la mano izquierda llevando el ritmo y la melodía siempre al frente. Es un homenaje a Duke Ellington: todo el repertorio son temas de Ellington y de Billy Strayhorn. Está entre los discos esenciales de Michel Petrucciani."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "2a4e21e7-41dd-36e2-bc16-0c3970aa032c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -59,5 +57,6 @@
       "aporta": "Es un disco solista."
     }
   ],
-  "solista": true
+  "solista": true,
+  "portada": "https://dn711107.ca.archive.org/0/items/mbid-e0dd6281-bb68-49d4-968f-717a23f08a73/mbid-e0dd6281-bb68-49d4-968f-717a23f08a73-23680479771_thumb250.jpg"
 }

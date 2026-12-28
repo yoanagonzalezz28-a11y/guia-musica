@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2Yvf8IhTvyc8CdQek3M1Jb",
-    "tituloEnSpotify": "Seven Seas",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2Yvf8IhTvyc8CdQek3M1Jb"
   },
   "id": "seven-seas",
   "titulo": "Seven Seas",
@@ -80,7 +78,7 @@
       "musico": null,
       "nombre": "Jenny Nilsson",
       "instrumento": "voz",
-      "nota": "temas 2"
+      "nota": "tema 2"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -106,19 +104,19 @@
   "temas": [
     {
       "titulo": "Dreaming",
-      "duracion": 172
+      "duracion": 171
     },
     {
-      "titulo": "About a Tree - Oyfn Weg Shteyt a Boym",
-      "duracion": 413
+      "titulo": "About a Tree (Oyfn Weg Shteyt a Boym)",
+      "duracion": 411
     },
     {
       "titulo": "Seven Seas",
-      "duracion": 324
+      "duracion": 323
     },
     {
       "titulo": "Halah",
-      "duracion": 350
+      "duracion": 348
     },
     {
       "titulo": "Staav",
@@ -126,28 +124,26 @@
     },
     {
       "titulo": "Ani Aff",
-      "duracion": 274
+      "duracion": 273
     },
     {
       "titulo": "Worksong",
-      "duracion": 165
+      "duracion": 164
     },
     {
-      "titulo": "Hayo hayta",
-      "duracion": 383
+      "titulo": "Hayo Hayta",
+      "duracion": 382
     },
     {
-      "titulo": "Two Roses - Shnei shoshanim",
-      "duracion": 325
+      "titulo": "Two Roses (Shnei Shoshanim)",
+      "duracion": 324
     },
     {
-      "titulo": "Tres hermanicas eran",
-      "duracion": 214
-    },
-    {
-      "titulo": "In One",
-      "duracion": 216
+      "titulo": "Tres Hermanicas Eran",
+      "duracion": 212
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710701.ca.archive.org/0/items/mbid-6e69552d-9daa-44e6-9cff-c444be9444e0/mbid-6e69552d-9daa-44e6-9cff-c444be9444e0-40806185126_thumb250.jpg",
+  "temasEdicion": "6e69552d-9daa-44e6-9cff-c444be9444e0"
 }

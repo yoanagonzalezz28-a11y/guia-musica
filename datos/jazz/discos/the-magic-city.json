@@ -13,9 +13,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4hqD5lN02dq75HeiP9TtNf",
-    "tituloEnSpotify": "The Magic City (Stereo, Remastered)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4hqD5lN02dq75HeiP9TtNf"
   },
   "id": "the-magic-city",
   "titulo": "The Magic City",
@@ -152,20 +150,22 @@
   "temas": [
     {
       "titulo": "The Magic City",
-      "duracion": 1587
+      "duracion": 1642
     },
     {
       "titulo": "The Shadow World",
-      "duracion": 636
+      "duracion": 655
     },
     {
-      "titulo": "Abstract Eye (a.k.a. Cosmic Eye)",
-      "duracion": 164
+      "titulo": "Abstract Eye",
+      "duracion": 171
     },
     {
-      "titulo": "Abstract \"I\"",
-      "duracion": 245
+      "titulo": "Abstract 'I'",
+      "duracion": 248
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710600.ca.archive.org/0/items/mbid-92dfa5ac-5567-46be-9bda-c0e348b88add/mbid-92dfa5ac-5567-46be-9bda-c0e348b88add-19797638422_thumb250.jpg",
+  "temasEdicion": "92dfa5ac-5567-46be-9bda-c0e348b88add"
 }

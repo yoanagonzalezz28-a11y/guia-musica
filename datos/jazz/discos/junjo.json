@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5dOs8cDC3Dib3LvhYfOeZf",
-    "tituloEnSpotify": "Junjo",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5dOs8cDC3Dib3LvhYfOeZf"
   },
   "id": "junjo",
   "titulo": "Junjo",
@@ -38,7 +36,7 @@
     {
       "musico": "esperanza",
       "nombre": "Esperanza Spalding",
-      "instrumento": "voz contrabajo, producer, liner notes"
+      "instrumento": "voz, contrabajo, producción, notas del disco"
     },
     {
       "musico": null,
@@ -59,7 +57,7 @@
     "Su debut en trío, con ecos de la música brasileña. Spalding toca el contrabajo y canta sin letra, en un trío con piano y batería. Es el disco clave de Esperanza Spalding en la etapa \"Jazz de hoy\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "636bbf28-485a-36e1-a1b7-e96df9fb4f0b",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Junjo"
@@ -74,11 +72,11 @@
   "temas": [
     {
       "titulo": "The Peacocks",
-      "duracion": 477
+      "duracion": 476
     },
     {
       "titulo": "Loro",
-      "duracion": 307
+      "duracion": 306
     },
     {
       "titulo": "Humpty Dumpty",
@@ -94,11 +92,11 @@
     },
     {
       "titulo": "Junjo",
-      "duracion": 314
+      "duracion": 313
     },
     {
-      "titulo": "Cantora De Yala",
-      "duracion": 296
+      "titulo": "Cantora de Yala",
+      "duracion": 295
     },
     {
       "titulo": "Two Bad",
@@ -106,8 +104,10 @@
     },
     {
       "titulo": "Perazela",
-      "duracion": 93
+      "duracion": 92
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710604.ca.archive.org/0/items/mbid-57d034e3-2306-4fff-ae7c-9ec9f2907bf3/mbid-57d034e3-2306-4fff-ae7c-9ec9f2907bf3-2634337382_thumb250.jpg",
+  "temasEdicion": "57d034e3-2306-4fff-ae7c-9ec9f2907bf3"
 }

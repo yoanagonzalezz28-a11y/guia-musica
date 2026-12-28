@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1UI0KV8GMR33fSwJkkdt3X",
-    "tituloEnSpotify": "Trios",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1UI0KV8GMR33fSwJkkdt3X"
   },
   "id": "trios",
   "titulo": "Trios",
@@ -73,7 +71,7 @@
   ],
   "temas": [
     {
-      "titulo": "Útviklingssang",
+      "titulo": "Utviklingssang",
       "duracion": 476
     },
     {
@@ -81,7 +79,7 @@
       "duracion": 443
     },
     {
-      "titulo": "Les trois lagons (d'après Henri Matisse)",
+      "titulo": "Les Trois Lagons (d’après Henri Matisse)",
       "duracion": 899
     },
     {
@@ -93,5 +91,7 @@
       "duracion": 865
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710603.ca.archive.org/0/items/mbid-f1494a66-d728-462b-95bc-979146294986/mbid-f1494a66-d728-462b-95bc-979146294986-24624351270_thumb250.jpg",
+  "temasEdicion": "1930f6a1-a506-4e04-a15e-3929b89e4c9b"
 }

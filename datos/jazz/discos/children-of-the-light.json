@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/17k34KBK9RZyuCZvtC5nLj",
-    "tituloEnSpotify": "Children of the Light",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/17k34KBK9RZyuCZvtC5nLj"
   },
   "id": "children-of-the-light",
   "titulo": "Children of the Light",
@@ -54,7 +52,7 @@
       "musico": null,
       "nombre": "Sachi Patitucci",
       "instrumento": "violonchelo",
-      "nota": "temas 8"
+      "nota": "tema 8"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -83,7 +81,7 @@
       "duracion": 415
     },
     {
-      "titulo": "Sunburn and Mosquito",
+      "titulo": "Sunburn and Mosquito (Dedicated to Carolina)",
       "duracion": 274
     },
     {
@@ -103,7 +101,7 @@
       "duracion": 220
     },
     {
-      "titulo": "Light Echo/Dolores",
+      "titulo": "Light Echo / Dolores",
       "duracion": 589
     },
     {
@@ -123,5 +121,7 @@
       "duracion": 325
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710602.ca.archive.org/0/items/mbid-a23fae54-9d96-41ea-b1cb-67733a7eb79b/mbid-a23fae54-9d96-41ea-b1cb-67733a7eb79b-11607375070_thumb250.jpg",
+  "temasEdicion": "1cd09614-c93c-48b6-9ccd-8f3ab429cce2"
 }

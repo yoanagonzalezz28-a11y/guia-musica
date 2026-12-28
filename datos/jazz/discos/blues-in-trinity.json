@@ -18,9 +18,7 @@
   "lugar": "Decca Studios, Londres",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5LUiDFf6MTHLMtnNRHfrHy",
-    "tituloEnSpotify": "Blues In Trinity",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5LUiDFf6MTHLMtnNRHfrHy"
   },
   "id": "blues-in-trinity",
   "titulo": "Blues in Trinity",
@@ -100,7 +98,7 @@
   ],
   "temas": [
     {
-      "titulo": "Blues In Trinity",
+      "titulo": "Blues in Trinity",
       "duracion": 408
     },
     {
@@ -109,28 +107,22 @@
     },
     {
       "titulo": "Close Up",
-      "duracion": 641
+      "duracion": 643
     },
     {
       "titulo": "Shepherd's Serenade",
-      "duracion": 398
+      "duracion": 399
     },
     {
-      "titulo": "Color Blind",
+      "titulo": "Colorblind",
       "duracion": 364
     },
     {
-      "titulo": "'Round About Midnight",
-      "duracion": 288
-    },
-    {
-      "titulo": "Eboo",
-      "duracion": 245
-    },
-    {
-      "titulo": "Just A Penny",
-      "duracion": 329
+      "titulo": "Round About Midnight",
+      "duracion": 285
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710707.ca.archive.org/0/items/mbid-e07397b4-0303-4c50-a52d-7b51e28f6326/mbid-e07397b4-0303-4c50-a52d-7b51e28f6326-4926980862_thumb250.jpg",
+  "temasEdicion": "e07397b4-0303-4c50-a52d-7b51e28f6326"
 }

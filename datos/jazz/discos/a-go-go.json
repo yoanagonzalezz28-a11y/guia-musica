@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/08JMKtDS0StcwDUgdxKIw3",
-    "tituloEnSpotify": "A Go Go",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/08JMKtDS0StcwDUgdxKIw3"
   },
   "id": "a-go-go",
   "titulo": "A Go Go",
@@ -43,7 +41,7 @@
     {
       "musico": null,
       "nombre": "John Medeski",
-      "instrumento": "clavinet, órgano, piano, wurlitzer piano eléctrico"
+      "instrumento": "clavinet, órgano, piano, piano eléctrico Wurlitzer"
     },
     {
       "musico": "scofield",
@@ -75,5 +73,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición 27d6a89d-5c09-4dfd-a4f1-7bc923a691d0 (1998)."
     }
-  ]
+  ],
+  "portada": "https://dn711206.ca.archive.org/0/items/mbid-a4ef8423-1aae-4ed5-8d5b-6f33ff9f86c3/mbid-a4ef8423-1aae-4ed5-8d5b-6f33ff9f86c3-18685471075_thumb250.jpg"
 }

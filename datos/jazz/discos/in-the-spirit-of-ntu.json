@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3UnSb3V4gzrt2ofjYfsLDl",
-    "tituloEnSpotify": "In The Spirit Of Ntu",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3UnSb3V4gzrt2ofjYfsLDl"
   },
   "id": "in-the-spirit-of-ntu",
   "titulo": "In the Spirit of Ntu",
@@ -74,19 +72,19 @@
       "musico": null,
       "nombre": "Omagugu Makhathini",
       "instrumento": "voz",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Jaleel Shaw",
       "instrumento": "saxo alto",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "Anna Widauer",
       "instrumento": "músico",
-      "nota": "temas 6"
+      "nota": "tema 6"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -131,7 +129,7 @@
       "duracion": 394
     },
     {
-      "titulo": "Re-Amathambo",
+      "titulo": "Re‐Amathambo",
       "duracion": 423
     },
     {
@@ -143,7 +141,7 @@
       "duracion": 513
     },
     {
-      "titulo": "Senze' Nina",
+      "titulo": "Senze’ Nina",
       "duracion": 349
     },
     {
@@ -151,5 +149,7 @@
       "duracion": 286
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800401.us.archive.org/30/items/mbid-389f5019-17ba-494c-b430-5db8543d0c85/mbid-389f5019-17ba-494c-b430-5db8543d0c85-35406429029_thumb250.jpg",
+  "temasEdicion": "389f5019-17ba-494c-b430-5db8543d0c85"
 }

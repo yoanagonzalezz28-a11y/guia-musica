@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7ddyOFJLCVaENsGVdqlxjV",
-    "tituloEnSpotify": "Miles Davis & The Modern Jazz Giants",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7ddyOFJLCVaENsGVdqlxjV"
   },
   "id": "miles-davis-and-the-modern-jazz-giants",
   "titulo": "Miles Davis and the Modern Jazz Giants",
@@ -115,25 +113,27 @@
   ],
   "temas": [
     {
-      "titulo": "The Man I Love (toma 2)",
-      "duracion": 476
+      "titulo": "The Man I Love (take 2)",
+      "duracion": 480
     },
     {
       "titulo": "Swing Spring",
-      "duracion": 643
+      "duracion": 647
     },
     {
       "titulo": "'Round Midnight",
-      "duracion": 322
+      "duracion": 326
     },
     {
       "titulo": "Bemsha Swing",
-      "duracion": 570
+      "duracion": 573
     },
     {
-      "titulo": "The Man I Love (toma 1)",
-      "duracion": 509
+      "titulo": "The Man I Love (take 1)",
+      "duracion": 510
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711009.ca.archive.org/0/items/mbid-944ba506-b20f-499b-b760-49c2818e44a9/mbid-944ba506-b20f-499b-b760-49c2818e44a9-5722667920_thumb250.jpg",
+  "temasEdicion": "944ba506-b20f-499b-b760-49c2818e44a9"
 }

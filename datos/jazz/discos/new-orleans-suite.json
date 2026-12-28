@@ -18,9 +18,7 @@
   "lugar": "National Recording Studio, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5RadUVxtfqi3AnAumezPvo",
-    "tituloEnSpotify": "New Orleans Suite",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5RadUVxtfqi3AnAumezPvo"
   },
   "id": "new-orleans-suite",
   "titulo": "New Orleans Suite",
@@ -170,19 +168,19 @@
   "temas": [
     {
       "titulo": "Blues for New Orleans",
-      "duracion": 466
+      "duracion": 470
     },
     {
       "titulo": "Bourbon Street Jingling Jollies",
-      "duracion": 247
+      "duracion": 246
     },
     {
       "titulo": "Portrait of Louis Armstrong",
-      "duracion": 184
+      "duracion": 185
     },
     {
       "titulo": "Thanks for the Beautiful Land on the Delta",
-      "duracion": 225
+      "duracion": 226
     },
     {
       "titulo": "Portrait of Wellman Braud",
@@ -190,20 +188,22 @@
     },
     {
       "titulo": "Second Line",
-      "duracion": 313
+      "duracion": 315
     },
     {
       "titulo": "Portrait of Sidney Bechet",
-      "duracion": 235
+      "duracion": 236
     },
     {
-      "titulo": "Aristocracy à la Jean LaFitte",
+      "titulo": "Aristocracy a la Jean LaFitte",
       "duracion": 237
     },
     {
       "titulo": "Portrait of Mahalia Jackson",
-      "duracion": 295
+      "duracion": 294
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721907.ca.archive.org/0/items/mbid-fc869691-ae55-4df4-8b7d-b57da1df5d6f/mbid-fc869691-ae55-4df4-8b7d-b57da1df5d6f-28061389602_thumb250.jpg",
+  "temasEdicion": "2c75d418-07fd-4611-898f-2b935dbeffb3"
 }

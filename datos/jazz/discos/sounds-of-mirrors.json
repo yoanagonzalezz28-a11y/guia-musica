@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4RgbDDGwmTiA8ypNDSoEc6",
-    "tituloEnSpotify": "Sounds Of Mirrors",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4RgbDDGwmTiA8ypNDSoEc6"
   },
   "id": "sounds-of-mirrors",
   "titulo": "Sounds of Mirrors",
@@ -38,7 +36,7 @@
     {
       "musico": null,
       "nombre": "Eivind Aarset",
-      "instrumento": "electronic instruments, guitarra eléctrica",
+      "instrumento": "instrumentos electrónicos, guitarra eléctrica",
       "nota": "temas 1, 2, 3, 4, 5, 8, 9, 10, 11, 12"
     },
     {
@@ -97,7 +95,7 @@
       "duracion": 363
     },
     {
-      "titulo": "Journey In Bergama",
+      "titulo": "Journey in Bergama",
       "duracion": 303
     },
     {
@@ -109,19 +107,19 @@
       "duracion": 199
     },
     {
-      "titulo": "Shaanti 'Atihi Devo Bhava' Suite",
+      "titulo": "Shaanti “Atithi Devo Bhava” Suite",
       "duracion": 260
     },
     {
-      "titulo": "Chakkaradaar 'Atihi Devo Bhava' Suite",
+      "titulo": "Chakkaradaar “Atithi Devo Bhava” Suite",
       "duracion": 338
     },
     {
-      "titulo": "Satya 'Satyagraha' Suite",
+      "titulo": "Satya “Satyagraha” Suite",
       "duracion": 295
     },
     {
-      "titulo": "Satyagraha 'Satyagraha' Suite",
+      "titulo": "Satyagraha “Satyagraha” Suite",
       "duracion": 402
     },
     {
@@ -129,5 +127,7 @@
       "duracion": 388
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710705.ca.archive.org/0/items/mbid-23f0a6d1-bbd8-4985-a877-2f421ee92dbc/mbid-23f0a6d1-bbd8-4985-a877-2f421ee92dbc-20938346479_thumb250.jpg",
+  "temasEdicion": "23f0a6d1-bbd8-4985-a877-2f421ee92dbc"
 }

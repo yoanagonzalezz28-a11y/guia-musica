@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0GEUbCMMKRDFr7j0xxHZba",
-    "tituloEnSpotify": "Nights Of Ballads & Blues",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0GEUbCMMKRDFr7j0xxHZba"
   },
   "id": "nights-of-ballads-and-blues",
   "titulo": "Nights of Ballads & Blues",
@@ -82,11 +80,11 @@
     },
     {
       "titulo": "'Round Midnight",
-      "duracion": 383
+      "duracion": 382
     },
     {
       "titulo": "For Heaven's Sake",
-      "duracion": 229
+      "duracion": 228
     },
     {
       "titulo": "Star Eyes",
@@ -94,16 +92,18 @@
     },
     {
       "titulo": "Blue Monk",
-      "duracion": 323
+      "duracion": 322
     },
     {
       "titulo": "Groove Waltz",
-      "duracion": 331
+      "duracion": 330
     },
     {
-      "titulo": "Days Of Wine And Roses",
-      "duracion": 201
+      "titulo": "Days of Wine and Roses",
+      "duracion": 203
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721507.ca.archive.org/0/items/mbid-8120c345-90cd-33e2-8f92-770d998f77b0/mbid-8120c345-90cd-33e2-8f92-770d998f77b0-27289607271_thumb250.jpg",
+  "temasEdicion": "6bf6e06a-785f-4e2a-ace6-d600fd491eb6"
 }

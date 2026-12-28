@@ -18,8 +18,7 @@
   "lugar": "Radio Recorders, Hollywood",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2iPH3iUmpa9ufIpwY76keF",
-    "tituloEnSpotify": "The Shape Of Jazz To Come"
+    "url": "https://open.spotify.com/album/2iPH3iUmpa9ufIpwY76keF"
   },
   "id": "shape-of-jazz",
   "titulo": "The Shape of Jazz to Come",
@@ -111,8 +110,10 @@
     },
     {
       "titulo": "Chronology",
-      "duracion": 364
+      "duracion": 363
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711305.ca.archive.org/0/items/mbid-c4a1b794-7bb5-411a-a876-7af045cf6f22/mbid-c4a1b794-7bb5-411a-a876-7af045cf6f22-12407949899_thumb250.jpg",
+  "temasEdicion": "46e6cbc5-3275-4302-9632-2a49f3798765"
 }

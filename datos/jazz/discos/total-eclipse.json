@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4R5tlb6isoA21EDZTAqfh7",
-    "tituloEnSpotify": "Total Eclipse",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4R5tlb6isoA21EDZTAqfh7"
   },
   "id": "total-eclipse",
   "titulo": "Total Eclipse",
@@ -74,13 +72,13 @@
       "musico": null,
       "nombre": "Cornell Dupree",
       "instrumento": "guitarra",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "David Earle Johnson",
       "instrumento": "congas",
-      "nota": "temas 5"
+      "nota": "tema 5"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -102,5 +100,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición 99dbf6f5-e0b8-4151-bd41-517a587ff674 (1974)."
     }
-  ]
+  ],
+  "portada": "https://dn721708.ca.archive.org/0/items/mbid-99dbf6f5-e0b8-4151-bd41-517a587ff674/mbid-99dbf6f5-e0b8-4151-bd41-517a587ff674-11401935775_thumb250.jpg"
 }

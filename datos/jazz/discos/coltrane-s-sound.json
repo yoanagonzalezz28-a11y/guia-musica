@@ -13,9 +13,7 @@
   "lugar": "Atlantic, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2h8x8HL7N3grURq1OM77ja",
-    "tituloEnSpotify": "Coltrane's Sound",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2h8x8HL7N3grURq1OM77ja"
   },
   "id": "coltrane-s-sound",
   "titulo": "Coltrane's Sound",
@@ -84,36 +82,30 @@
   "temas": [
     {
       "titulo": "The Night Has a Thousand Eyes",
-      "duracion": 409
+      "duracion": 402
     },
     {
       "titulo": "Central Park West",
-      "duracion": 251
+      "duracion": 252
     },
     {
       "titulo": "Liberia",
-      "duracion": 409
+      "duracion": 405
     },
     {
       "titulo": "Body and Soul",
-      "duracion": 338
+      "duracion": 335
     },
     {
       "titulo": "Equinox",
-      "duracion": 487
+      "duracion": 513
     },
     {
       "titulo": "Satellite",
-      "duracion": 351
-    },
-    {
-      "titulo": "26-2",
-      "duracion": 372
-    },
-    {
-      "titulo": "Body and Soul - Alternate Take",
-      "duracion": 358
+      "duracion": 348
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720907.ca.archive.org/0/items/mbid-f00c3dfd-3769-45f3-bf83-d2cc6ced2657/mbid-f00c3dfd-3769-45f3-bf83-d2cc6ced2657-5516895451_thumb250.jpg",
+  "temasEdicion": "bfe2eacf-114d-4161-b1b5-251ac780d2cc"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5TYNurFvKuz9z5L4Klwsl6",
-    "tituloEnSpotify": "Blue And Sentimental (Remastered)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5TYNurFvKuz9z5L4Klwsl6"
   },
   "id": "blue-and-sentimental",
   "titulo": "Blue & Sentimental",
@@ -61,19 +59,19 @@
       "musico": "sonny-clark",
       "nombre": "Sonny Clark",
       "instrumento": "piano",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
       "nombre": "Louis Hayes",
       "instrumento": "batería",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
       "nombre": "Sam Jones",
       "instrumento": "bajo",
-      "nota": "temas 6"
+      "nota": "tema 6"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -98,37 +96,31 @@
   ],
   "temas": [
     {
-      "titulo": "Blue And Sentimental - Remastered 2007/Rudy Van Gelder Edition",
-      "duracion": 449
+      "titulo": "Blue and Sentimental",
+      "duracion": 447
     },
     {
-      "titulo": "Minor Impulse - Remastered 2007/Rudy Van Gelder Edition",
-      "duracion": 394
+      "titulo": "Minor Impulse",
+      "duracion": 393
     },
     {
-      "titulo": "Don't Take Your Love From Me - Remastered 2007/Rudy Van Gelder Edition",
+      "titulo": "Don't Take Your Love From Me",
       "duracion": 423
     },
     {
-      "titulo": "Blues For Charlie - Remastered 2007/Rudy Van Gelder Edition",
-      "duracion": 409
+      "titulo": "Blues for Charlie",
+      "duracion": 407
     },
     {
-      "titulo": "Like - Remastered 2007/Rudy Van Gelder Edition",
-      "duracion": 321
+      "titulo": "Like",
+      "duracion": 320
     },
     {
-      "titulo": "Count Every Star - Remastered 2007/Rudy Van Gelder Edition",
-      "duracion": 378
-    },
-    {
-      "titulo": "That Old Black Magic - Rudy Van Gelder Edition",
-      "duracion": 292
-    },
-    {
-      "titulo": "It's All Right With Me - Rudy Van Gelder Edition",
-      "duracion": 364
+      "titulo": "Count Every Star",
+      "duracion": 376
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721803.ca.archive.org/0/items/mbid-2606f5b2-f19b-41d3-a847-a286d1abdad2/mbid-2606f5b2-f19b-41d3-a847-a286d1abdad2-28233747005_thumb250.jpg",
+  "temasEdicion": "2606f5b2-f19b-41d3-a847-a286d1abdad2"
 }

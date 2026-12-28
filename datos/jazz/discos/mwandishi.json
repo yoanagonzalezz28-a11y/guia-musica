@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2mqMMupKZi5wBf7bXiqDR5",
-    "tituloEnSpotify": "Mwandishi",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2mqMMupKZi5wBf7bXiqDR5"
   },
   "id": "mwandishi",
   "titulo": "Mwandishi",
@@ -93,17 +91,19 @@
   ],
   "temas": [
     {
-      "titulo": "Ostinato - Suite for Angela",
-      "duracion": 789
+      "titulo": "Ostinato (Suite for Angela)",
+      "duracion": 785
     },
     {
       "titulo": "You'll Know When You Get There",
-      "duracion": 615
+      "duracion": 601
     },
     {
       "titulo": "Wandering Spirit Song",
-      "duracion": 1287
+      "duracion": 1283
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710901.ca.archive.org/0/items/mbid-901a3877-a0ed-44bb-a3d4-87fcded5cf9e/mbid-901a3877-a0ed-44bb-a3d4-87fcded5cf9e-14741915528_thumb250.jpg",
+  "temasEdicion": "8dc77c56-83a5-432f-8208-4638f0db9c99"
 }

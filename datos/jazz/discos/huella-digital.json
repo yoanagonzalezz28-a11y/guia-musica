@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1d27Qqf1HAJPXo3Khn4tAc",
-    "tituloEnSpotify": "Huella Digital",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1d27Qqf1HAJPXo3Khn4tAc"
   },
   "id": "huella-digital",
   "titulo": "Huella digital",
@@ -30,12 +23,12 @@
     "ibarburu"
   ],
   "grabacion": {
-    "desde": 2015,
-    "hasta": 2015,
+    "desde": 2013,
+    "hasta": 2013,
     "detalle": null
   },
   "edicion": {
-    "anio": 2015,
+    "anio": 2013,
     "detalle": null
   },
   "sello": null,
@@ -54,7 +47,7 @@
     "El trío de Nicolás Ibarburu en temas instrumentales como \"Mundo nego\", \"Ciudad Vieja\" y \"Recuerdos de la Atlántida\". Guitarra, bajo y batería tocan con la soltura de músicos que se conocen de toda la vida. Es la cara más jazzera de Ibarburu."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "230d3b0c-5a93-42f3-8cf6-47bdf4738f07",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -65,45 +58,46 @@
   ],
   "temas": [
     {
-      "titulo": "Fin del Fin",
-      "duracion": 316
+      "titulo": "Fin del fin",
+      "duracion": 315
     },
     {
-      "titulo": "Tres de Tres",
+      "titulo": "Tres de tres",
       "duracion": 282
     },
     {
       "titulo": "Arbolito",
-      "duracion": 238
+      "duracion": 237
     },
     {
       "titulo": "Recuerdos de la Atlántida",
       "duracion": 270
     },
     {
-      "titulo": "Ligero Guijarro en la Laguna",
-      "duracion": 359
+      "titulo": "Ligero guijarro en la laguna",
+      "duracion": 358
     },
     {
-      "titulo": "Mundo Nego",
-      "duracion": 412
+      "titulo": "Mundo nego",
+      "duracion": 411
     },
     {
-      "titulo": "Dos Cellos",
-      "duracion": 195
+      "titulo": "Dos cellos",
+      "duracion": 194
     },
     {
       "titulo": "Regalo",
       "duracion": 252
     },
     {
-      "titulo": "Ciudad Vieja",
-      "duracion": 236
+      "titulo": "Ciudad vieja",
+      "duracion": 235
     },
     {
-      "titulo": "Huella Digital",
-      "duracion": 210
+      "titulo": "Huella digital",
+      "duracion": 209
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "ba4dfef3-1688-43db-8108-3db23d06788f"
 }

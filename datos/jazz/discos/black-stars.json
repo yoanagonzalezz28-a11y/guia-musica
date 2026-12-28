@@ -14,9 +14,7 @@
   "lugar": "Systems Two, Brooklyn",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/05e3xBETUGc3vLlg4tl9mE",
-    "tituloEnSpotify": "Black Stars",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/05e3xBETUGc3vLlg4tl9mE"
   },
   "id": "black-stars",
   "titulo": "Black Stars",
@@ -86,7 +84,7 @@
       "duracion": 326
     },
     {
-      "titulo": "Gangsterism On A River",
+      "titulo": "Gangsterism on a River",
       "duracion": 222
     },
     {
@@ -102,7 +100,7 @@
       "duracion": 252
     },
     {
-      "titulo": "Draw The Light Out",
+      "titulo": "Draw the Light Out",
       "duracion": 360
     },
     {
@@ -110,7 +108,7 @@
       "duracion": 242
     },
     {
-      "titulo": "The Sun At Midnight",
+      "titulo": "The Sun at Midnight",
       "duracion": 342
     },
     {
@@ -122,5 +120,7 @@
       "duracion": 224
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721508.ca.archive.org/0/items/mbid-5be25324-cbde-4575-a600-caf367d768d7/mbid-5be25324-cbde-4575-a600-caf367d768d7-20128258915_thumb250.jpg",
+  "temasEdicion": "5be25324-cbde-4575-a600-caf367d768d7"
 }

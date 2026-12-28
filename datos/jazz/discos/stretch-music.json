@@ -13,9 +13,7 @@
   "lugar": "Berklee, Boston, y The Parlor, Nueva Orleans",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7vFWddoQjyL0jlwzizSy7N",
-    "tituloEnSpotify": "Stretch Music",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7vFWddoQjyL0jlwzizSy7N"
   },
   "id": "stretch-music",
   "titulo": "Stretch Music",
@@ -137,7 +135,7 @@
       "duracion": 488
     },
     {
-      "titulo": "Liberation over Gangsterism",
+      "titulo": "Liberation Over Gangsterism",
       "duracion": 250
     },
     {
@@ -165,5 +163,7 @@
       "duracion": 130
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721900.ca.archive.org/0/items/mbid-3b7ed8a0-fdcd-466a-a8af-6ecb10d5dabb/mbid-3b7ed8a0-fdcd-466a-a8af-6ecb10d5dabb-11557826747_thumb250.jpg",
+  "temasEdicion": "6ad15f6f-84f7-4ead-b057-1a6d30d513de"
 }

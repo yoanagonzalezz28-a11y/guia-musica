@@ -14,9 +14,7 @@
   "lugar": "Atlantic Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7BxOi2aKqOyAcOXo6EpIFl",
-    "tituloEnSpotify": "Ornette!",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7BxOi2aKqOyAcOXo6EpIFl"
   },
   "id": "ornette",
   "titulo": "Ornette!",
@@ -64,7 +62,7 @@
     "La novedad está abajo: en lugar de Charlie Haden toca Scott LaFaro, el contrabajista del trío de Bill Evans, y su manera ágil le cambia el andar a todo el grupo. Los títulos en siglas esconden libros de Freud. \"W.R.U.\" pasa los dieciséis minutos y nunca pierde el impulso."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "ceafb10f-6b3a-3730-8bd9-ce9ce712a8e3",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Ornette!"
@@ -82,17 +80,19 @@
       "duracion": 985
     },
     {
-      "titulo": "T & T",
-      "duracion": 276
+      "titulo": "T. & T.",
+      "duracion": 275
     },
     {
       "titulo": "C. & D.",
-      "duracion": 791
+      "duracion": 790
     },
     {
       "titulo": "R.P.D.D.",
       "duracion": 579
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600105.us.archive.org/18/items/mbid-2a9b5dfa-3324-4ab7-927e-0567e74f24f2/mbid-2a9b5dfa-3324-4ab7-927e-0567e74f24f2-26168838602_thumb250.jpg",
+  "temasEdicion": "2a9b5dfa-3324-4ab7-927e-0567e74f24f2"
 }

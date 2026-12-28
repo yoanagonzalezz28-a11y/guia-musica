@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2wGW87aOvooeJ5r8eTYg4W",
-    "tituloEnSpotify": "Here's To Life",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2wGW87aOvooeJ5r8eTYg4W"
   },
   "id": "here-s-to-life",
   "titulo": "Here's to Life",
@@ -148,49 +146,51 @@
   ],
   "temas": [
     {
-      "titulo": "Here's To Life",
-      "duracion": 336
+      "titulo": "Here’s to Life",
+      "duracion": 338
     },
     {
-      "titulo": "Come A Little Closer / Wild Is The Wind",
+      "titulo": "Come a Little Closer / Wild Is the Wind",
       "duracion": 447
     },
     {
-      "titulo": "How Am I To Know?",
-      "duracion": 203
+      "titulo": "How Am I to Know?",
+      "duracion": 204
     },
     {
-      "titulo": "A Time For Love",
-      "duracion": 404
+      "titulo": "A Time for Love",
+      "duracion": 406
     },
     {
-      "titulo": "Where Do You Start",
+      "titulo": "Where Do You Start?",
       "duracion": 276
     },
     {
-      "titulo": "You're Nearer",
-      "duracion": 211
+      "titulo": "You’re Nearer",
+      "duracion": 213
     },
     {
-      "titulo": "Return To Paradise",
+      "titulo": "Return to Paradise",
       "duracion": 309
     },
     {
-      "titulo": "Isn't It A Pity?",
-      "duracion": 347
+      "titulo": "Isn’t It a Pity?",
+      "duracion": 348
     },
     {
       "titulo": "Quietly There",
-      "duracion": 368
+      "duracion": 369
     },
     {
-      "titulo": "If You Love Me (Really Love Me)",
+      "titulo": "If You Love Me",
       "duracion": 363
     },
     {
-      "titulo": "Summer (Estaté)",
+      "titulo": "Summer (Estate)",
       "duracion": 458
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710705.ca.archive.org/0/items/mbid-d31f67de-4fad-4947-bf7d-31037774ac0a/mbid-d31f67de-4fad-4947-bf7d-31037774ac0a-8182115781_thumb250.jpg",
+  "temasEdicion": "0e86a678-892a-423c-bd68-5da98b52648a"
 }

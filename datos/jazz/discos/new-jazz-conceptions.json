@@ -13,9 +13,7 @@
   "lugar": "Reeves Sound Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0DtERUqwqrF8lAO3PFzU2H",
-    "tituloEnSpotify": "New Jazz Conceptions",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0DtERUqwqrF8lAO3PFzU2H"
   },
   "id": "new-jazz-conceptions",
   "titulo": "New Jazz Conceptions",
@@ -80,19 +78,19 @@
   "temas": [
     {
       "titulo": "I Love You",
-      "duracion": 233
+      "duracion": 234
     },
     {
       "titulo": "Five",
       "duracion": 241
     },
     {
-      "titulo": "I Got It Bad (And That Ain't Good)",
-      "duracion": 97
+      "titulo": "I Got It Bad and That Ain't Good",
+      "duracion": 98
     },
     {
       "titulo": "Conception",
-      "duracion": 285
+      "duracion": 286
     },
     {
       "titulo": "Easy Living",
@@ -104,15 +102,15 @@
     },
     {
       "titulo": "Speak Low",
-      "duracion": 308
+      "duracion": 309
     },
     {
-      "titulo": "Waltz For Debby",
-      "duracion": 78
+      "titulo": "Waltz for Debby",
+      "duracion": 79
     },
     {
       "titulo": "Our Delight",
-      "duracion": 284
+      "duracion": 283
     },
     {
       "titulo": "My Romance",
@@ -120,8 +118,10 @@
     },
     {
       "titulo": "No Cover, No Minimum",
-      "duracion": 452
+      "duracion": 449
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711105.ca.archive.org/0/items/mbid-404c240c-1245-4b0e-8377-41a1621a0297/mbid-404c240c-1245-4b0e-8377-41a1621a0297-15801497176_thumb250.jpg",
+  "temasEdicion": "404c240c-1245-4b0e-8377-41a1621a0297"
 }

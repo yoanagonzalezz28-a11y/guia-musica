@@ -13,9 +13,7 @@
   "lugar": "ERAS Studio, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0MTWLlDyvdEfarDEcIQkNN",
-    "tituloEnSpotify": "Wingspan",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0MTWLlDyvdEfarDEcIQkNN"
   },
   "id": "wingspan",
   "titulo": "Wingspan",
@@ -98,10 +96,10 @@
     },
     {
       "titulo": "One's Own Room",
-      "duracion": 408
+      "duracion": 409
     },
     {
-      "titulo": "The Eleventh Hour - Early Take",
+      "titulo": "The Eleventh Hour (early take)",
       "duracion": 369
     },
     {
@@ -113,17 +111,19 @@
       "duracion": 475
     },
     {
-      "titulo": "You're That Dream",
+      "titulo": "You're the Dream",
       "duracion": 452
     },
     {
-      "titulo": "Sonhos Do Brasil (Dreams Of Brazil)",
+      "titulo": "Sonhos do Brazil (Dreams of Brazil)",
       "duracion": 435
     },
     {
-      "titulo": "The Eleventh Hour - Later Take",
-      "duracion": 454
+      "titulo": "The Eleventh Hour (later take)",
+      "duracion": 458
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721603.ca.archive.org/0/items/mbid-9d2e7a12-a0a3-4717-ae93-5d07376afe07/mbid-9d2e7a12-a0a3-4717-ae93-5d07376afe07-36367939783_thumb250.jpg",
+  "temasEdicion": "9d2e7a12-a0a3-4717-ae93-5d07376afe07"
 }

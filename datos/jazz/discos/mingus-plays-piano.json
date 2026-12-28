@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5zHrvHvlWNbQYwMEL7IGy4",
-    "tituloEnSpotify": "Mingus Plays Piano",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5zHrvHvlWNbQYwMEL7IGy4"
   },
   "id": "mingus-plays-piano",
   "titulo": "Mingus Plays Piano",
@@ -68,48 +66,50 @@
   "temas": [
     {
       "titulo": "Myself When I Am Real",
-      "duracion": 456
+      "duracion": 444
     },
     {
-      "titulo": "I Can't Get Started",
-      "duracion": 221
+      "titulo": "I Can’t Get Started",
+      "duracion": 211
     },
     {
-      "titulo": "Body And Soul",
-      "duracion": 272
+      "titulo": "Body and Soul",
+      "duracion": 263
     },
     {
-      "titulo": "Roland Kirk's Message",
-      "duracion": 161
+      "titulo": "Roland Kirk’s Message",
+      "duracion": 155
     },
     {
-      "titulo": "Memories Of You",
-      "duracion": 275
+      "titulo": "Memories of You",
+      "duracion": 256
     },
     {
-      "titulo": "She's Just Miss Popular Hybrid",
-      "duracion": 188
+      "titulo": "She’s Just Miss Popular Hybrid",
+      "duracion": 181
     },
     {
-      "titulo": "Orange Was The Color Of Her Dress, Then Silk Blues",
-      "duracion": 254
+      "titulo": "Orange Was the Color of Her Dress; Then Silk Blues",
+      "duracion": 245
     },
     {
-      "titulo": "Meditations For Moses",
-      "duracion": 219
+      "titulo": "Meditations for Moses",
+      "duracion": 211
     },
     {
       "titulo": "Old Portrait",
-      "duracion": 225
+      "duracion": 217
     },
     {
-      "titulo": "I'm Getting Sentimental Over You",
-      "duracion": 224
+      "titulo": "I’m Getting Sentimental Over You",
+      "duracion": 216
     },
     {
-      "titulo": "Compositional Theme Story: Medleys, Anthems And Folklore",
-      "duracion": 516
+      "titulo": "Compositional Theme Story: Medleys, Anthems and Folklore",
+      "duracion": 496
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711108.ca.archive.org/0/items/mbid-182ff5ac-eebe-3fab-b417-abc28452cdaa/mbid-182ff5ac-eebe-3fab-b417-abc28452cdaa-8076410244_thumb250.jpg",
+  "temasEdicion": "182ff5ac-eebe-3fab-b417-abc28452cdaa"
 }

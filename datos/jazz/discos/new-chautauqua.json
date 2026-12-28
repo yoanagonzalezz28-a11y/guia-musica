@@ -14,9 +14,7 @@
   "lugar": "Talent, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2FCg1tqAD1OR1oXkV4dRK5",
-    "tituloEnSpotify": "New Chautauqua",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2FCg1tqAD1OR1oXkV4dRK5"
   },
   "id": "new-chautauqua",
   "titulo": "New Chautauqua",
@@ -64,29 +62,31 @@
   "temas": [
     {
       "titulo": "New Chautauqua",
-      "duracion": 316
+      "duracion": 319
     },
     {
       "titulo": "Country Poem",
-      "duracion": 152
+      "duracion": 155
     },
     {
-      "titulo": "Long Ago Child / Fallen Star",
-      "duracion": 616
+      "titulo": "Long-Ago Child / Fallen Star",
+      "duracion": 620
     },
     {
       "titulo": "Hermitage",
-      "duracion": 337
+      "duracion": 340
     },
     {
-      "titulo": "Sueño Con Mexico",
-      "duracion": 356
+      "titulo": "Sueño con México",
+      "duracion": 359
     },
     {
       "titulo": "Daybreak",
       "duracion": 519
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn710309.ca.archive.org/0/items/mbid-63cb03fe-bd89-4352-aeec-ff90436f953c/mbid-63cb03fe-bd89-4352-aeec-ff90436f953c-14400585860_thumb250.jpg",
+  "temasEdicion": "df8a9dc4-4d71-4f9e-9195-2179162c71d6"
 }

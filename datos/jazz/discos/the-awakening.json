@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5oSVYKZLKGCmwYqmJ7AZnO",
-    "tituloEnSpotify": "The Awakening",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5oSVYKZLKGCmwYqmJ7AZnO"
   },
   "id": "the-awakening",
   "titulo": "The Awakening",
@@ -74,32 +72,34 @@
   "temas": [
     {
       "titulo": "The Awakening",
-      "duracion": 382
+      "duracion": 381
     },
     {
       "titulo": "I Love Music",
-      "duracion": 442
+      "duracion": 440
     },
     {
       "titulo": "Patterns",
-      "duracion": 378
+      "duracion": 374
     },
     {
       "titulo": "Dolphin Dance",
-      "duracion": 309
+      "duracion": 308
     },
     {
       "titulo": "You're My Everything",
-      "duracion": 284
+      "duracion": 283
     },
     {
       "titulo": "Stolen Moments",
-      "duracion": 392
+      "duracion": 390
     },
     {
       "titulo": "Wave",
       "duracion": 266
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721903.ca.archive.org/0/items/mbid-1ea31285-9201-4631-a293-ad85c9a41ab3/mbid-1ea31285-9201-4631-a293-ad85c9a41ab3-25961556875_thumb250.jpg",
+  "temasEdicion": "1ea31285-9201-4631-a293-ad85c9a41ab3"
 }

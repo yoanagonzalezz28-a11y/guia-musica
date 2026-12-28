@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1FCIddh80qKhpueDBsLNfr",
-    "tituloEnSpotify": "Piano Starts Here",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1FCIddh80qKhpueDBsLNfr"
   },
   "id": "piano-starts-here",
   "titulo": "Piano Starts Here",
@@ -64,57 +62,59 @@
   "temas": [
     {
       "titulo": "Tea for Two",
-      "duracion": 194
+      "duracion": 197
     },
     {
       "titulo": "St. Louis Blues",
-      "duracion": 156
+      "duracion": 159
     },
     {
       "titulo": "Tiger Rag",
-      "duracion": 138
+      "duracion": 141
     },
     {
       "titulo": "Sophisticated Lady",
-      "duracion": 195
+      "duracion": 198
     },
     {
-      "titulo": "How High the Moon - Live",
-      "duracion": 143
+      "titulo": "How High the Moon",
+      "duracion": 146
     },
     {
-      "titulo": "Humoresque - Live",
-      "duracion": 226
+      "titulo": "Humoresque",
+      "duracion": 229
     },
     {
-      "titulo": "Someone to Watch Over Me - Live",
-      "duracion": 206
+      "titulo": "Someone to Watch Over Me",
+      "duracion": 209
     },
     {
-      "titulo": "Yesterdays - Live",
-      "duracion": 202
+      "titulo": "Yesterdays",
+      "duracion": 205
     },
     {
-      "titulo": "I Know That You Know - Live",
-      "duracion": 152
+      "titulo": "I Know That You Know",
+      "duracion": 156
     },
     {
-      "titulo": "Willow Weep for Me - Live",
-      "duracion": 193
+      "titulo": "Willow Weep for Me",
+      "duracion": 196
     },
     {
-      "titulo": "Tatum Pole Boogie - Live",
-      "duracion": 143
+      "titulo": "Tatum Pole Boogie",
+      "duracion": 146
     },
     {
-      "titulo": "The Kerry Dance - Live",
+      "titulo": "The Kerry Dance",
       "duracion": 64
     },
     {
-      "titulo": "The Man I Love - Live",
-      "duracion": 128
+      "titulo": "The Man I Love",
+      "duracion": 130
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn710601.ca.archive.org/0/items/mbid-8e60f7fa-86ca-4906-ba4b-9c157f2e5bac/mbid-8e60f7fa-86ca-4906-ba4b-9c157f2e5bac-21103179669_thumb250.jpg",
+  "temasEdicion": "8e60f7fa-86ca-4906-ba4b-9c157f2e5bac"
 }

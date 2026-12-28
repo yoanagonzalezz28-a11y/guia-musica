@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3AP5uV5JgBu5haJfQjct44",
-    "tituloEnSpotify": "Black, Brown, & Beige (with Mahalia Jackson)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3AP5uV5JgBu5haJfQjct44"
   },
   "id": "black-brown-and-beige",
   "titulo": "Black, Brown and Beige",
@@ -143,68 +141,30 @@
   "temas": [
     {
       "titulo": "Part I",
-      "duracion": 497
+      "duracion": 501
     },
     {
       "titulo": "Part II",
-      "duracion": 374
+      "duracion": 378
     },
     {
-      "titulo": "Part III - aka Light",
-      "duracion": 386
+      "titulo": "Part III",
+      "duracion": 384
     },
     {
-      "titulo": "Part IV - aka Come Sunday",
-      "duracion": 478
+      "titulo": "Part IV (Come Sunday)",
+      "duracion": 479
     },
     {
-      "titulo": "Part V - aka Come Sunday",
+      "titulo": "Part V (Come Sunday Interlude)",
       "duracion": 226
     },
     {
-      "titulo": "Part VI - 23rd Psalm",
-      "duracion": 181
-    },
-    {
-      "titulo": "Track 360 - (aka Trains) [Alternate Take]",
-      "duracion": 122
-    },
-    {
-      "titulo": "Blues In Orbit - (aka Tender) [Alternate Take]",
-      "duracion": 157
-    },
-    {
-      "titulo": "Part I - Alternate Take",
-      "duracion": 409
-    },
-    {
-      "titulo": "Part II - Alternate Take",
-      "duracion": 398
-    },
-    {
-      "titulo": "Part III - (aka Light) [Alternate Take]",
-      "duracion": 188
-    },
-    {
-      "titulo": "Part IV - (aka Come Sunday) [Alternate Take]",
-      "duracion": 143
-    },
-    {
-      "titulo": "Part V - (aka Come Sunday) [Alternate Take]",
-      "duracion": 351
-    },
-    {
-      "titulo": "Part VI - (23rd Psalm) [Alternate Take]",
-      "duracion": 41
-    },
-    {
-      "titulo": "Studio Conversation - Mahalia Swears",
-      "duracion": 4
-    },
-    {
-      "titulo": "Come Sunday (From Black, Brown and Beige) - Accapella",
-      "duracion": 347
+      "titulo": "Part VI (23rd Psalm)",
+      "duracion": 183
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710709.ca.archive.org/0/items/mbid-0bfc2ee8-8236-4f31-b84f-9c738502ae2d/mbid-0bfc2ee8-8236-4f31-b84f-9c738502ae2d-1835969388_thumb250.jpg",
+  "temasEdicion": "0bfc2ee8-8236-4f31-b84f-9c738502ae2d"
 }

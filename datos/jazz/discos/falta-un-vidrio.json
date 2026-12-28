@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1xIs6cp03TBtiKCJGpponk",
-    "tituloEnSpotify": "Falta un Vidrio",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1xIs6cp03TBtiKCJGpponk"
   },
   "id": "falta-un-vidrio",
   "titulo": "Falta un vidrio",
@@ -96,7 +89,7 @@
     "Uno de sus primeros discos de canciones, con títulos como \"La moto\", \"Productos porcinos\" o \"Empleada de oficina que atiende al público\". Las letras son absurdas y los giros de piano, inesperados. Más canción que jazz, pero clave para entender a un músico que después llevó ese ingenio al piano instrumental."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "fd4e0d71-afff-4cc4-97aa-51f034d3a158",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -113,57 +106,59 @@
   ],
   "temas": [
     {
-      "titulo": "La Moto",
-      "duracion": 166
+      "titulo": "La moto",
+      "duracion": 163
     },
     {
-      "titulo": "Los Que Hablaban del Tiempo",
-      "duracion": 159
+      "titulo": "Los que hablaban siempre del tiempo",
+      "duracion": 156
     },
     {
-      "titulo": "Artistas Profesionales",
+      "titulo": "Artistas profesionales",
+      "duracion": 140
+    },
+    {
+      "titulo": "Vieja flaca",
       "duracion": 141
     },
     {
-      "titulo": "Vieja Flaca",
-      "duracion": 143
-    },
-    {
       "titulo": "María Clotilde",
-      "duracion": 111
+      "duracion": 106
     },
     {
-      "titulo": "El Rejunte",
-      "duracion": 151
+      "titulo": "El rejunte (instrumental)",
+      "duracion": 145
     },
     {
       "titulo": "Adiós Miguel",
-      "duracion": 252
+      "duracion": 235
     },
     {
-      "titulo": "Súperman",
+      "titulo": "Superman",
       "duracion": 190
     },
     {
       "titulo": "La Teresa",
-      "duracion": 140
+      "duracion": 135
     },
     {
-      "titulo": "Productos Porcinos",
-      "duracion": 235
+      "titulo": "Productos porcinos",
+      "duracion": 230
     },
     {
       "titulo": "Cerrajería",
-      "duracion": 146
+      "duracion": 140
     },
     {
-      "titulo": "Empleada de Oficina Que Atiende al Público",
-      "duracion": 225
+      "titulo": "Empleada de oficina que atiende al público",
+      "duracion": 222
     },
     {
-      "titulo": "Agua Podrida",
-      "duracion": 164
+      "titulo": "Agua podrida",
+      "duracion": 159
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721807.ca.archive.org/0/items/mbid-1dd98aa1-a29c-43ac-937c-d7bcd2192066/mbid-1dd98aa1-a29c-43ac-937c-d7bcd2192066-33131631807_thumb250.jpg",
+  "temasEdicion": "1dd98aa1-a29c-43ac-937c-d7bcd2192066"
 }

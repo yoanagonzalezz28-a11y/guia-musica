@@ -14,9 +14,7 @@
   "lugar": "Somil, Río de Janeiro",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4yv17Q486G8QoqM001kFKO",
-    "tituloEnSpotify": "Arthur Verocai",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4yv17Q486G8QoqM001kFKO"
   },
   "id": "arthur-verocai",
   "titulo": "Arthur Verocai",
@@ -159,44 +157,46 @@
   "temas": [
     {
       "titulo": "Caboclo",
-      "duracion": 174
+      "duracion": 168
     },
     {
       "titulo": "Pelas sombras",
-      "duracion": 137
+      "duracion": 133
     },
     {
       "titulo": "Sylvia",
-      "duracion": 183
+      "duracion": 179
     },
     {
-      "titulo": "Presente grego",
-      "duracion": 152
+      "titulo": "Presente Grego",
+      "duracion": 149
     },
     {
       "titulo": "Dedicada a ela",
-      "duracion": 213
+      "duracion": 210
     },
     {
       "titulo": "Seriado",
-      "duracion": 108
+      "duracion": 100
     },
     {
       "titulo": "Na boca do sol",
-      "duracion": 180
+      "duracion": 172
     },
     {
       "titulo": "Velho parente",
-      "duracion": 139
+      "duracion": 137
     },
     {
-      "titulo": "Que mapa?",
-      "duracion": 163
+      "titulo": "O mapa",
+      "duracion": 158
     },
     {
       "titulo": "Karina (Domingo no Grajaú)",
-      "duracion": 315
+      "duracion": 314
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721700.ca.archive.org/0/items/mbid-c2b5b5b1-7fdf-4838-a5a5-7f563bf74f57/mbid-c2b5b5b1-7fdf-4838-a5a5-7f563bf74f57-10963084848_thumb250.jpg",
+  "temasEdicion": "c2b5b5b1-7fdf-4838-a5a5-7f563bf74f57"
 }

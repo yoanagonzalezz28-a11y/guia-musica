@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1EKOKpUcbqvwxFcmek60Za",
-    "tituloEnSpotify": "Red Clay",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1EKOKpUcbqvwxFcmek60Za"
   },
   "id": "red-clay",
   "titulo": "Red Clay",
@@ -64,13 +62,13 @@
       "musico": null,
       "nombre": "Bob Bushnell",
       "instrumento": "bajo",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Ed Shaughnessy",
       "instrumento": "percusión",
-      "nota": "temas 1"
+      "nota": "tema 1"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -96,28 +94,22 @@
   "temas": [
     {
       "titulo": "Red Clay",
-      "duracion": 731
+      "duracion": 725
     },
     {
       "titulo": "Delphia",
-      "duracion": 442
+      "duracion": 445
     },
     {
       "titulo": "Suite Sioux",
-      "duracion": 527
+      "duracion": 520
     },
     {
       "titulo": "The Intrepid Fox",
-      "duracion": 647
-    },
-    {
-      "titulo": "Cold Turkey",
-      "duracion": 627
-    },
-    {
-      "titulo": "Red Clay - Alternate Version",
-      "duracion": 1125
+      "duracion": 640
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800507.us.archive.org/35/items/mbid-f8fb154f-395c-471d-9a9f-c493d8de2262/mbid-f8fb154f-395c-471d-9a9f-c493d8de2262-38118110935_thumb250.jpg",
+  "temasEdicion": "4db6cbfc-a5c7-476b-a146-b1ec30c64107"
 }

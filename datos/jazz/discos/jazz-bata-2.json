@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/61S5vhnbwGfK27QfnwNqrQ",
-    "tituloEnSpotify": "Jazz Batá 2",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/61S5vhnbwGfK27QfnwNqrQ"
   },
   "id": "jazz-bata-2",
   "titulo": "Jazz Batá 2",
@@ -48,7 +46,7 @@
     {
       "musico": null,
       "nombre": "Dreiser Durruthy",
-      "instrumento": "batá, voz"
+      "instrumento": "tambores batá, voz"
     },
     {
       "musico": null,
@@ -70,7 +68,7 @@
     "Vuelve al formato de 1972 con tambores batá en lugar de batería: piano virtuoso sobre ritmos de la santería. Valdés toca con contrabajo, batá y voces, y su piano pasa de las danzas cubanas a pasajes casi clásicos. Completa la discografía de Chucho Valdés dentro de Jazz latino."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "f15650c8-2c26-4136-a95a-5da5d50554e2",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -81,5 +79,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721800.ca.archive.org/0/items/mbid-ef5d196d-819a-4422-b691-f9ba6e4b9bea/mbid-ef5d196d-819a-4422-b691-f9ba6e4b9bea-30456036003_thumb250.jpg"
 }

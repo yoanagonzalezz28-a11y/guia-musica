@@ -15,9 +15,7 @@
   "lugar": "Tonstudio Bauer, Ludwigsburg, Alemania",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3ossLyD1tOmcKka4Wr0l6d",
-    "tituloEnSpotify": "Karuna Supreme",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3ossLyD1tOmcKka4Wr0l6d"
   },
   "id": "karuna-supreme",
   "titulo": "Karuna Supreme",
@@ -80,16 +78,18 @@
   "temas": [
     {
       "titulo": "Ganesha's Jubilee Dance",
-      "duracion": 1245
+      "duracion": 554
     },
     {
       "titulo": "Karuna Supreme",
-      "duracion": 556
+      "duracion": 663
     },
     {
-      "titulo": "The Soul and the Atma",
-      "duracion": 662
+      "titulo": "The Soul And The Atma",
+      "duracion": 1243
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721804.ca.archive.org/0/items/mbid-9564d7d7-0fb8-43d2-84c5-84eb9283ea36/mbid-9564d7d7-0fb8-43d2-84c5-84eb9283ea36-37727212265_thumb250.jpg",
+  "temasEdicion": "9564d7d7-0fb8-43d2-84c5-84eb9283ea36"
 }

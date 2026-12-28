@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4wxLJpGmJetMtZHslJz3DR",
-    "tituloEnSpotify": "Angular Blues",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4wxLJpGmJetMtZHslJz3DR"
   },
   "id": "angular-blues",
   "titulo": "Angular Blues",
@@ -103,9 +101,11 @@
       "duracion": 214
     },
     {
-      "titulo": "I'll Remember April",
+      "titulo": "I’ll Remember April",
       "duracion": 341
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801505.us.archive.org/22/items/mbid-295702ee-dbc4-422d-b919-4584849a6f06/mbid-295702ee-dbc4-422d-b919-4584849a6f06-32211577952_thumb250.jpg",
+  "temasEdicion": "295702ee-dbc4-422d-b919-4584849a6f06"
 }

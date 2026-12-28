@@ -13,9 +13,7 @@
   "lugar": "Estudio de la calle 30 de Columbia, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5TZUz4IkdUZY8i1cnbaAHz",
-    "tituloEnSpotify": "Porgy And Bess",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5TZUz4IkdUZY8i1cnbaAHz"
   },
   "id": "porgy-and-bess-miles-davis",
   "titulo": "Porgy and Bess",
@@ -157,7 +155,7 @@
     "La ópera de Gershwin sin cantantes: la trompeta de Miles hace de voz y la orquesta de Gil Evans pinta el fondo con cornos, flautas y tuba. \"Summertime\" y \"Prayer\" están entre sus momentos más intensos. Es el disco del medio entre *Miles Ahead* y *Sketches of Spain*, y para muchos el mejor de los tres."
   ],
   "ids": {
-    "musicbrainz": "f5f476ad-daf1-40ba-9866-1ef4cc0b622e",
+    "musicbrainz": "70f3e516-4e76-3dc5-a261-e6c5cd6d71a1",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Porgy_and_Bess_(Miles_Davis_album)"
@@ -176,16 +174,16 @@
   ],
   "temas": [
     {
-      "titulo": "Buzzard Song",
+      "titulo": "The Buzzard Song",
       "duracion": 247
     },
     {
       "titulo": "Bess, You Is My Woman Now",
-      "duracion": 310
+      "duracion": 312
     },
     {
       "titulo": "Gone",
-      "duracion": 217
+      "duracion": 219
     },
     {
       "titulo": "Gone, Gone, Gone",
@@ -193,48 +191,42 @@
     },
     {
       "titulo": "Summertime",
-      "duracion": 197
+      "duracion": 199
     },
     {
-      "titulo": "Oh Bess, Oh Where's my Bess",
+      "titulo": "Bess, Oh Where’s My Bess",
       "duracion": 268
     },
     {
       "titulo": "Prayer (Oh Doctor Jesus)",
-      "duracion": 279
+      "duracion": 280
     },
     {
-      "titulo": "Fishermen, Strawberry and Devil Crab",
-      "duracion": 246
+      "titulo": "Fisherman, Strawberry and Devil Crab",
+      "duracion": 247
     },
     {
-      "titulo": "My Man's Gone Now",
-      "duracion": 374
+      "titulo": "My Man’s Gone Now",
+      "duracion": 373
     },
     {
       "titulo": "It Ain't Necessarily So",
       "duracion": 263
     },
     {
-      "titulo": "Here Come De Honey Man",
-      "duracion": 78
+      "titulo": "Here Come de Honey Man",
+      "duracion": 72
     },
     {
-      "titulo": "I Wants to Stay Here (aka I Loves You Porgy)",
-      "duracion": 219
+      "titulo": "I Loves You, Porgy",
+      "duracion": 247
     },
     {
-      "titulo": "There's a Boat That's Leaving Soon for New York",
-      "duracion": 203
-    },
-    {
-      "titulo": "I Loves You, Porgy (From \"Porgy & Bess\")",
-      "duracion": 254
-    },
-    {
-      "titulo": "Gone - take 4",
-      "duracion": 220
+      "titulo": "There’s a Boat That’s Leaving Soon for New York",
+      "duracion": 204
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "560672ad-eaed-4a51-8e9d-cdce56ac49b2",
+  "portada": "https://ia800109.us.archive.org/0/items/mbid-05081dcd-406c-4a24-a587-30ffbeb85e16/mbid-05081dcd-406c-4a24-a587-30ffbeb85e16-23204945110_thumb250.jpg"
 }

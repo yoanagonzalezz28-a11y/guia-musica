@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3404M6AYZg8trSX9jWEVhZ",
-    "tituloEnSpotify": "Expansions",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3404M6AYZg8trSX9jWEVhZ"
   },
   "id": "expansions-mccoy-tyner",
   "titulo": "Expansions",
@@ -106,7 +104,7 @@
       "duracion": 740
     },
     {
-      "titulo": "Song Of Happiness",
+      "titulo": "Song of Happiness",
       "duracion": 721
     },
     {
@@ -122,5 +120,7 @@
       "duracion": 387
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710903.ca.archive.org/0/items/mbid-ee02cfc1-7cf0-4bca-a420-286f2237680a/mbid-ee02cfc1-7cf0-4bca-a420-286f2237680a-2453233530_thumb250.jpg",
+  "temasEdicion": "ee02cfc1-7cf0-4bca-a420-286f2237680a"
 }

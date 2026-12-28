@@ -14,9 +14,7 @@
   "lugar": "Half Note, Nueva York, y Van Gelder, Englewood Cliffs",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6kkXNkmh8FfOvBOvP4U2VD",
-    "tituloEnSpotify": "Smokin' At The Half Note",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6kkXNkmh8FfOvBOvP4U2VD"
   },
   "id": "smokin-at-the-half-note",
   "titulo": "Smokin' at the Half Note",
@@ -64,7 +62,7 @@
     "Con el trío de Wynton Kelly: Pat Metheny lo considera el mejor disco de guitarra de jazz. Montgomery toca en vivo con Kelly, Chambers y Cobb, con su guitarra en octavas. Está entre los discos esenciales de Wes Montgomery."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1f9c2a56-fdb7-38f1-95e2-ea4e7d946de8",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Smokin%27_at_the_Half_Note"
@@ -79,24 +77,26 @@
   "temas": [
     {
       "titulo": "No Blues",
-      "duracion": 782
+      "duracion": 776
     },
     {
       "titulo": "If You Could See Me Now",
-      "duracion": 503
+      "duracion": 507
     },
     {
       "titulo": "Unit 7",
       "duracion": 406
     },
     {
-      "titulo": "Four On Six",
-      "duracion": 406
+      "titulo": "Four on Six",
+      "duracion": 405
     },
     {
-      "titulo": "What's New?",
-      "duracion": 374
+      "titulo": "What’s New?",
+      "duracion": 376
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721609.ca.archive.org/0/items/mbid-514eeef0-7328-4b6c-a476-72c69ce82db5/mbid-514eeef0-7328-4b6c-a476-72c69ce82db5-31796318036_thumb250.jpg",
+  "temasEdicion": "514eeef0-7328-4b6c-a476-72c69ce82db5"
 }

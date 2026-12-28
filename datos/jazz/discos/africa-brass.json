@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/54B5DULjLw5NjLOhn8kXXB",
-    "tituloEnSpotify": "Africa/Brass",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/54B5DULjLw5NjLOhn8kXXB"
   },
   "id": "africa-brass",
   "titulo": "Africa/Brass",
@@ -183,16 +181,18 @@
   "temas": [
     {
       "titulo": "Africa",
-      "duracion": 988
+      "duracion": 986
     },
     {
       "titulo": "Greensleeves",
-      "duracion": 601
+      "duracion": 595
     },
     {
       "titulo": "Blues Minor",
       "duracion": 440
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720006.ca.archive.org/0/items/mbid-59ce77f0-597d-4507-ba98-d77922693591/mbid-59ce77f0-597d-4507-ba98-d77922693591-3722445375_thumb250.jpg",
+  "temasEdicion": "9a08c3d4-57ca-44d4-80d4-782bbfcb80f9"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/35MKlkn2g1Qe3HMDrrIxP0",
-    "tituloEnSpotify": "The Imagined Savior Is Far Easier To Paint",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/35MKlkn2g1Qe3HMDrrIxP0"
   },
   "id": "the-imagined-savior-is-far-easier-to-paint",
   "titulo": "The Imagined Savior Is Far Easier to Paint",
@@ -99,7 +97,7 @@
       "musico": null,
       "nombre": "Becca Stevens",
       "instrumento": "voz",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
@@ -111,19 +109,19 @@
       "musico": null,
       "nombre": "Theo Bleckmann",
       "instrumento": "efectos, voz",
-      "nota": "temas 7"
+      "nota": "tema 7"
     },
     {
       "musico": null,
       "nombre": "Cold Specks",
       "instrumento": "voz",
-      "nota": "temas 9"
+      "nota": "tema 9"
     },
     {
       "musico": null,
       "nombre": "Muna Blake",
       "instrumento": "voz",
-      "nota": "temas 10"
+      "nota": "tema 10"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -149,56 +147,58 @@
   "temas": [
     {
       "titulo": "Marie Christie",
-      "duracion": 195
+      "duracion": 197
     },
     {
-      "titulo": "As We Fight (Willie Penrose)",
-      "duracion": 384
+      "titulo": "As We Fight",
+      "duracion": 385
     },
     {
-      "titulo": "Our Basement (Ed)",
-      "duracion": 386
+      "titulo": "Our Basement",
+      "duracion": 389
     },
     {
       "titulo": "Vartha",
-      "duracion": 466
+      "duracion": 469
     },
     {
-      "titulo": "Memo (G. Learson)",
-      "duracion": 350
+      "titulo": "Memo",
+      "duracion": 353
     },
     {
-      "titulo": "The Beauty Of Dissolving Portraits",
-      "duracion": 253
+      "titulo": "The Beauty of Dissolving Portraits",
+      "duracion": 254
     },
     {
-      "titulo": "Asiam (Joan)",
-      "duracion": 362
+      "titulo": "Asiam",
+      "duracion": 364
     },
     {
-      "titulo": "Bubbles (John William Sublett)",
-      "duracion": 232
+      "titulo": "Bubbles",
+      "duracion": 235
     },
     {
-      "titulo": "Ceaseless Inexhaustible Child (Cyntoia Brown)",
+      "titulo": "Ceaseless Inexhaustible Child",
       "duracion": 372
     },
     {
-      "titulo": "Rollcall For Those Absent",
-      "duracion": 218
+      "titulo": "Rollcall for Those Absent",
+      "duracion": 219
     },
     {
-      "titulo": "J.E. Nilmah (Ecclesiastes 6:10)",
-      "duracion": 311
+      "titulo": "J.E. Nilmah",
+      "duracion": 314
     },
     {
       "titulo": "Inflatedbyspinning",
-      "duracion": 182
+      "duracion": 184
     },
     {
-      "titulo": "Richard (Conduit)",
+      "titulo": "Richard (conduit)",
       "duracion": 988
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721804.ca.archive.org/0/items/mbid-f3fb92ef-ba11-411b-8587-ccfdfdccb489/mbid-f3fb92ef-ba11-411b-8587-ccfdfdccb489-33176205770_thumb250.jpg",
+  "temasEdicion": "7c088418-e3bd-41c2-a7bd-5e6331bb1a47"
 }

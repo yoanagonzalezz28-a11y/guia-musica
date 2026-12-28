@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/51HFfu3GhuXa4VUnlpJJy8",
-    "tituloEnSpotify": "Space 1.8",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/51HFfu3GhuXa4VUnlpJJy8"
   },
   "id": "space-1-8",
   "titulo": "Space 1.8",
@@ -38,7 +36,7 @@
     {
       "musico": "nala-sinephro",
       "nombre": "Nala Sinephro",
-      "instrumento": "sintetizador, arpa, analog sintetizador"
+      "instrumento": "sintetizador, arpa, sintetizador analógico"
     },
     {
       "musico": null,
@@ -50,7 +48,7 @@
       "musico": null,
       "nombre": "Rudi Creswick",
       "instrumento": "contrabajo",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
@@ -74,25 +72,25 @@
       "musico": null,
       "nombre": "Eddie Hick",
       "instrumento": "batería",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Wonky Logic",
       "instrumento": "bajo sintetizado",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Twm Dylan",
       "instrumento": "contrabajo",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": "nubya",
       "nombre": "Nubya Garcia",
       "instrumento": "saxo",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
@@ -155,5 +153,7 @@
       "duracion": 1052
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801906.us.archive.org/3/items/mbid-da7466a6-a540-41f2-a4d5-12ffb46dba4a/mbid-da7466a6-a540-41f2-a4d5-12ffb46dba4a-32365430028_thumb250.jpg",
+  "temasEdicion": "031e01a2-e4d4-45f6-aa6e-1b1b458cfbea"
 }

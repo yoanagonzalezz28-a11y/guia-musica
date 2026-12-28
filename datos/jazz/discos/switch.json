@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2C63h8EXBLNpLeGOFNrvBH",
-    "tituloEnSpotify": "Switch",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2C63h8EXBLNpLeGOFNrvBH"
   },
   "id": "switch",
   "titulo": "Switch",
@@ -38,7 +36,7 @@
     {
       "musico": null,
       "nombre": "Erland Dahlen",
-      "instrumento": "percusión, batería, campana, batería machine, xilófono, baritone guitarra, guitarra eléctrica"
+      "instrumento": "percusión, batería, campana, caja de ritmos, xilófono, guitarra barítono, guitarra eléctrica"
     },
     {
       "musico": "molvaer",
@@ -48,12 +46,12 @@
     {
       "musico": null,
       "nombre": "Morten Qvenild",
-      "instrumento": "electronic instruments, piano"
+      "instrumento": "instrumentos electrónicos, piano"
     },
     {
       "musico": null,
       "nombre": "Geir Sundstøl",
-      "instrumento": "guitarra, resonator guitarra, pedal steel, marxophone, armónica, bajo"
+      "instrumento": "guitarra, guitarra resonadora, pedal steel, marxophone, armónica, bajo"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -75,5 +73,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición 003fe5dc-79ce-4402-b350-f17614dc8678 (2014-03-28)."
     }
-  ]
+  ],
+  "portada": "https://dn711005.ca.archive.org/0/items/mbid-003fe5dc-79ce-4402-b350-f17614dc8678/mbid-003fe5dc-79ce-4402-b350-f17614dc8678-11089848065_thumb250.jpg"
 }

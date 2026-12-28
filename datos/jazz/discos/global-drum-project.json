@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/61CsHeByNm8j9E55unbaNq",
-    "tituloEnSpotify": "Global Drum Project",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/61CsHeByNm8j9E55unbaNq"
   },
   "id": "global-drum-project",
   "titulo": "Global Drum Project",
@@ -48,17 +46,17 @@
     {
       "musico": null,
       "nombre": "Giovanni Hidalgo",
-      "instrumento": "latin percusión"
+      "instrumento": "percusión latina"
     },
     {
       "musico": null,
       "nombre": "Sikiru Adepoju",
-      "instrumento": "talking batería"
+      "instrumento": "tambor parlante"
     },
     {
       "musico": null,
       "nombre": "Babatunde Olatunji",
-      "instrumento": "voz on \"baba\""
+      "instrumento": "voz en \"baba\""
     },
     {
       "musico": null,
@@ -72,8 +70,8 @@
     },
     {
       "musico": null,
-      "nombre": "Digital production",
-      "instrumento": "jonah sharp, graham shrimpton"
+      "nombre": "Jonah Sharp, Graham Shrimpton",
+      "instrumento": "producción digital"
     },
     {
       "musico": null,
@@ -82,13 +80,13 @@
     },
     {
       "musico": null,
-      "nombre": "Pro Tools engineers",
-      "instrumento": "richard fisher, john paul mclean, robert gateley"
+      "nombre": "Richard Fisher, John Paul McLean, Robert Gateley",
+      "instrumento": "ingeniería de Pro Tools"
     },
     {
       "musico": null,
-      "nombre": "Mixing",
-      "instrumento": "tom flye, mickey hart, zakir hussain"
+      "nombre": "Tom Flye, Mickey Hart, Zakir Hussain",
+      "instrumento": "mezcla"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -99,7 +97,7 @@
     "Con Mickey Hart: percusión de todo el mundo. Hussain toca tabla con Hart y otros percusionistas de varios países, en temas largos y rítmicos. Está entre los discos esenciales de Zakir Hussain."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "ee143626-5c58-3c7e-a8cd-85a2572a8e24",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Global_Drum_Project"
@@ -110,5 +108,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Global Drum Project\"."
     }
-  ]
+  ],
+  "portada": "https://dn711101.ca.archive.org/0/items/mbid-465f2ef6-841f-47fd-a511-5cf4320cd116/mbid-465f2ef6-841f-47fd-a511-5cf4320cd116-9529917956_thumb250.jpg"
 }

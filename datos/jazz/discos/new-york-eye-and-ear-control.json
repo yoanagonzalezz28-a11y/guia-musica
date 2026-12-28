@@ -18,9 +18,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/08M558VVljgWhQhHah4KLb",
-    "tituloEnSpotify": "New York Eye & Ear Control",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/08M558VVljgWhQhHah4KLb"
   },
   "id": "new-york-eye-and-ear-control",
   "titulo": "New York Eye and Ear Control",
@@ -97,17 +95,19 @@
   ],
   "temas": [
     {
-      "titulo": "Don's Dawn",
+      "titulo": "Dons Dawn",
       "duracion": 65
     },
     {
-      "titulo": "A.Y.",
+      "titulo": "AY",
       "duracion": 1282
     },
     {
       "titulo": "ITT",
-      "duracion": 1406
+      "duracion": 1402
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710209.ca.archive.org/0/items/mbid-860d68cd-a23d-484b-8e9c-f62222957973/mbid-860d68cd-a23d-484b-8e9c-f62222957973-11727925400_thumb250.jpg",
+  "temasEdicion": "114eb329-6d93-4771-ab1a-67987d6aab77"
 }

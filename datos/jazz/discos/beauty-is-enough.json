@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5DUDhwICpKGvnG6BZTCTcW",
-    "tituloEnSpotify": "Beauty is Enough",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5DUDhwICpKGvnG6BZTCTcW"
   },
   "id": "beauty-is-enough",
   "titulo": "Beauty Is Enough",
@@ -49,7 +47,7 @@
     "Trompeta sola, grabada en una iglesia. Akinmusire toca solo y usa la reverberación natural de la iglesia como parte del sonido. Está entre los discos esenciales de Ambrose Akinmusire."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "7ea52b5c-0b20-497e-8aa8-2540a9cf2ab0",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Beauty_Is_Enough"
@@ -61,5 +59,6 @@
       "aporta": "Personal de la página \"Beauty Is Enough\"."
     }
   ],
-  "solista": true
+  "solista": true,
+  "portada": "https://dn710005.ca.archive.org/0/items/mbid-c2d9210d-399a-4ea0-a8f8-418fc5981701/mbid-c2d9210d-399a-4ea0-a8f8-418fc5981701-36019777959_thumb250.jpg"
 }

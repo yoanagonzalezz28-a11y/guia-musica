@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6uX5idggmNHPmH1FQmw1NN",
-    "tituloEnSpotify": "Groovin' High",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6uX5idggmNHPmH1FQmw1NN"
   },
   "id": "groovin-high",
   "titulo": "Groovin' High",
@@ -253,57 +251,59 @@
   ],
   "temas": [
     {
-      "titulo": "Blue 'N' Boogie",
-      "duracion": 179
+      "titulo": "Blue 'n' Boogie",
+      "duracion": 178
     },
     {
       "titulo": "Groovin' High",
-      "duracion": 164
+      "duracion": 163
     },
     {
       "titulo": "Dizzy Atmosphere",
-      "duracion": 170
+      "duracion": 169
     },
     {
-      "titulo": "All The Things You Are",
+      "titulo": "All the Things You Are",
       "duracion": 172
-    },
-    {
-      "titulo": "Salt Peanuts",
-      "duracion": 197
     },
     {
       "titulo": "Hot House",
       "duracion": 193
     },
     {
-      "titulo": "Oop Bop Sh' Bam",
-      "duracion": 183
+      "titulo": "Salt Peanuts",
+      "duracion": 196
     },
     {
-      "titulo": "That's Earl Brother",
-      "duracion": 166
+      "titulo": "Oop Bop Sh' Bam",
+      "duracion": 182
+    },
+    {
+      "titulo": "That's Earl, Brother",
+      "duracion": 165
+    },
+    {
+      "titulo": "Things to Come",
+      "duracion": 169
+    },
+    {
+      "titulo": "One Bass Hit #2",
+      "duracion": 176
+    },
+    {
+      "titulo": "Rays Idea",
+      "duracion": 144
     },
     {
       "titulo": "Our Delight",
       "duracion": 152
     },
     {
-      "titulo": "One Bass Hit, Pt. 2",
-      "duracion": 177
-    },
-    {
-      "titulo": "Things To Come",
-      "duracion": 169
-    },
-    {
-      "titulo": "Ray's Idea",
-      "duracion": 145
-    },
-    {
       "titulo": "Emanon",
-      "duracion": 187
+      "duracion": 189
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721802.ca.archive.org/0/items/mbid-216d0e32-fd70-4258-8dec-9c67734f4a6b/mbid-216d0e32-fd70-4258-8dec-9c67734f4a6b-33847548504_thumb250.jpg",
+  "temasEdicion": "216d0e32-fd70-4258-8dec-9c67734f4a6b"
 }

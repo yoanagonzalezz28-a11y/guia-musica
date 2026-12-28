@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0LWiGs4zEAOtJXV8UCeTdY",
-    "tituloEnSpotify": "Você Ainda Não Ouviu Nada!",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0LWiGs4zEAOtJXV8UCeTdY"
   },
   "id": "voce-ainda-nao-ouviu-nada",
   "titulo": "Você Ainda Não Ouviu Nada!",
@@ -112,16 +110,16 @@
   ],
   "temas": [
     {
-      "titulo": "Ela É Carioca",
+      "titulo": "Ela é carioca",
       "duracion": 145
     },
     {
-      "titulo": "O Amor Em Paz",
-      "duracion": 174
+      "titulo": "Amor em paz",
+      "duracion": 176
     },
     {
-      "titulo": "Coisa N° 2",
-      "duracion": 165
+      "titulo": "Coisa №2",
+      "duracion": 166
     },
     {
       "titulo": "Desafinado",
@@ -137,20 +135,22 @@
     },
     {
       "titulo": "Corcovado",
-      "duracion": 248
+      "duracion": 249
     },
     {
       "titulo": "Nôa... Nôa...",
-      "duracion": 139
+      "duracion": 140
     },
     {
-      "titulo": "Garota De Ipanema",
-      "duracion": 195
+      "titulo": "Garota de Ipanema",
+      "duracion": 196
     },
     {
       "titulo": "Neurótico",
       "duracion": 140
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720004.ca.archive.org/0/items/mbid-20d9a7a5-6d85-4a34-bb42-20a89925adc8/mbid-20d9a7a5-6d85-4a34-bb42-20a89925adc8-38793671967_thumb250.jpg",
+  "temasEdicion": "4d8423ab-33c9-428a-8fc9-e7b506b0aead"
 }

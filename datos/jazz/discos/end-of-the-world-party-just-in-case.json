@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1hCxbfoen4fGGbbrE3pfZX",
-    "tituloEnSpotify": "End Of The World Party (Just In Case)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1hCxbfoen4fGGbbrE3pfZX"
   },
   "id": "end-of-the-world-party-just-in-case",
   "titulo": "End of the World Party (Just in Case)",
@@ -53,22 +51,22 @@
     {
       "musico": null,
       "nombre": "Chris Wood",
-      "instrumento": "basses"
+      "instrumento": "bajos"
     },
     {
       "musico": null,
       "nombre": "Marc Ribot",
-      "instrumento": "guitarra on tracks 3, 5, 10, 12"
+      "instrumento": "guitarra (temas 3, 5, 10, 12)"
     },
     {
       "musico": null,
       "nombre": "Steven Bernstein",
-      "instrumento": "slide trompeta on track 10"
+      "instrumento": "trompeta de vara (tema 10)"
     },
     {
       "musico": null,
       "nombre": "Briggan Krauss",
-      "instrumento": "saxo on track 10"
+      "instrumento": "saxo (tema 10)"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -79,7 +77,7 @@
     "Producido por John King, más pop. El trío toca temas cortos y con melodías, con una producción más pulida que en sus discos anteriores. Es uno de los discos que el banco elige para conocer a Medeski, Martin & Wood."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "49a2de5c-c0c6-3def-b5fb-d3130359dfed",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "End_of_the_World_Party_(Just_in_Case)"
@@ -97,7 +95,7 @@
       "duracion": 264
     },
     {
-      "titulo": "End Of The World Party",
+      "titulo": "End of the World Party",
       "duracion": 311
     },
     {
@@ -133,7 +131,7 @@
       "duracion": 256
     },
     {
-      "titulo": "Midnight Poppies/Crooked Birds",
+      "titulo": "Midnight Poppies / Crooked Birds",
       "duracion": 226
     },
     {
@@ -141,5 +139,7 @@
       "duracion": 297
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711403.ca.archive.org/0/items/mbid-01a9c292-cc05-4e8a-8999-dd44f18561d0/mbid-01a9c292-cc05-4e8a-8999-dd44f18561d0-45063264881_thumb250.jpg",
+  "temasEdicion": "febddc41-d0b8-4cd5-8fa2-05a6eb8c8541"
 }

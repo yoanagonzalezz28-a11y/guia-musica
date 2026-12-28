@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6lxRA8Rl9a9XoZDCVWBzBY",
-    "tituloEnSpotify": "The Blues And The Abstract Truth",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6lxRA8Rl9a9XoZDCVWBzBY"
   },
   "id": "the-blues-and-the-abstract-truth",
   "titulo": "The Blues and the Abstract Truth",
@@ -94,11 +92,11 @@
   "temas": [
     {
       "titulo": "Stolen Moments",
-      "duracion": 526
+      "duracion": 527
     },
     {
-      "titulo": "Hoe Down",
-      "duracion": 282
+      "titulo": "Hoe-Down",
+      "duracion": 283
     },
     {
       "titulo": "Cascades",
@@ -106,16 +104,18 @@
     },
     {
       "titulo": "Yearnin'",
-      "duracion": 383
+      "duracion": 384
     },
     {
-      "titulo": "Butch And Butch",
-      "duracion": 274
+      "titulo": "Butch and Butch",
+      "duracion": 277
     },
     {
       "titulo": "Teenie's Blues",
-      "duracion": 394
+      "duracion": 395
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710309.ca.archive.org/0/items/mbid-0bc26986-223f-447b-bef9-8655f949fa5f/mbid-0bc26986-223f-447b-bef9-8655f949fa5f-15366848926_thumb250.jpg",
+  "temasEdicion": "0bc26986-223f-447b-bef9-8655f949fa5f"
 }

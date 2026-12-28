@@ -19,9 +19,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/05LANL1q7T46Dngb5OLfcM",
-    "tituloEnSpotify": "Puente Goes Jazz",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/05LANL1q7T46Dngb5OLfcM"
   },
   "id": "puente-goes-jazz",
   "titulo": "Puente Goes Jazz",
@@ -159,35 +157,35 @@
   "temas": [
     {
       "titulo": "What Is This Thing Called Love",
-      "duracion": 203
+      "duracion": 206
     },
     {
       "titulo": "Tiny-Not Ghengis",
       "duracion": 172
     },
     {
-      "titulo": "What Are You Doing, Honey?",
+      "titulo": "What Are You Doin', Honey?",
       "duracion": 169
     },
     {
       "titulo": "Lotus Land",
-      "duracion": 296
+      "duracion": 295
     },
     {
       "titulo": "Lucky Dog",
-      "duracion": 206
+      "duracion": 205
     },
     {
       "titulo": "Birdland After Dark",
-      "duracion": 280
+      "duracion": 279
     },
     {
-      "titulo": "That's Puente",
-      "duracion": 156
+      "titulo": "That's a Puente",
+      "duracion": 154
     },
     {
       "titulo": "Yesterdays",
-      "duracion": 278
+      "duracion": 279
     },
     {
       "titulo": "Terry Cloth",
@@ -195,8 +193,10 @@
     },
     {
       "titulo": "Tito'in",
-      "duracion": 180
+      "duracion": 175
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710700.ca.archive.org/0/items/mbid-d7d59300-7347-460f-ac91-c61684b2547f/mbid-d7d59300-7347-460f-ac91-c61684b2547f-2995293459_thumb250.jpg",
+  "temasEdicion": "d7d59300-7347-460f-ac91-c61684b2547f"
 }

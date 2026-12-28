@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/409EgDFqusiF1kmmm3NBzN",
-    "tituloEnSpotify": "Combustication",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/409EgDFqusiF1kmmm3NBzN"
   },
   "id": "combustication",
   "titulo": "Combustication",
@@ -60,13 +58,13 @@
       "musico": null,
       "nombre": "Chris Wood",
       "instrumento": "bajo",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "Steve Cannon",
       "instrumento": "voz",
-      "nota": "temas 6"
+      "nota": "tema 6"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -111,7 +109,7 @@
       "duracion": 195
     },
     {
-      "titulo": "Whatever Happened To Gus",
+      "titulo": "Whatever Happened to Gus",
       "duracion": 266
     },
     {
@@ -127,7 +125,7 @@
       "duracion": 237
     },
     {
-      "titulo": "Church Of Logic",
+      "titulo": "Church of Logic",
       "duracion": 399
     },
     {
@@ -139,5 +137,7 @@
       "duracion": 817
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710904.ca.archive.org/0/items/mbid-551a0976-0ea1-4c1b-ad60-2813c1f27b8e/mbid-551a0976-0ea1-4c1b-ad60-2813c1f27b8e-45106073314_thumb250.jpg",
+  "temasEdicion": "999ed160-b791-4dd8-96ec-0a8b4115a05f"
 }

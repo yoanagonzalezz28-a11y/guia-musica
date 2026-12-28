@@ -18,9 +18,7 @@
   "lugar": "Five Spot Café, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/45oDrAenNZa6szAzjd30F8",
-    "tituloEnSpotify": "Misterioso [Original Jazz Classics Remasters]",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/45oDrAenNZa6szAzjd30F8"
   },
   "id": "misterioso",
   "titulo": "Misterioso",
@@ -88,40 +86,30 @@
   "temas": [
     {
       "titulo": "Nutty",
-      "duracion": 324
+      "duracion": 323
     },
     {
       "titulo": "Blues Five Spot",
       "duracion": 495
     },
     {
-      "titulo": "Let's Cool One",
-      "duracion": 556
+      "titulo": "Let’s Cool One",
+      "duracion": 555
     },
     {
       "titulo": "In Walked Bud",
-      "duracion": 681
+      "duracion": 682
     },
     {
-      "titulo": "Just A Gigolo",
-      "duracion": 126
+      "titulo": "Just a Gigolo",
+      "duracion": 128
     },
     {
       "titulo": "Misterioso",
       "duracion": 655
-    },
-    {
-      "titulo": "Evidence",
-      "duracion": 617
-    },
-    {
-      "titulo": "'Round Midnight",
-      "duracion": 378
-    },
-    {
-      "titulo": "Bye-Ya / Epistrophy (Theme)",
-      "duracion": 715
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710105.ca.archive.org/0/items/mbid-461d677c-83bd-4058-b717-2df5ef986f4b/mbid-461d677c-83bd-4058-b717-2df5ef986f4b-20057003544_thumb250.jpg",
+  "temasEdicion": "461d677c-83bd-4058-b717-2df5ef986f4b"
 }

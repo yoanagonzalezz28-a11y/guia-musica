@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/07tJO2lDwqPlByW9CXpfL0",
-    "tituloEnSpotify": "Just Us (Remastered)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/07tJO2lDwqPlByW9CXpfL0"
   },
   "id": "just-us",
   "titulo": "Just Us",
@@ -73,33 +71,34 @@
   ],
   "temas": [
     {
-      "titulo": "Down Home (Remastered)",
-      "duracion": 451
+      "titulo": "Down Home",
+      "duracion": 449
     },
     {
-      "titulo": "Sweet and Lovely (Remastered)",
+      "titulo": "Sweet and Lovely",
+      "duracion": 419
+    },
+    {
+      "titulo": "As Long as There's Music",
+      "duracion": 226
+    },
+    {
+      "titulo": "Well Now",
+      "duracion": 119
+    },
+    {
+      "titulo": "Cymbalism",
       "duracion": 422
     },
     {
-      "titulo": "As Long as There's Music (Remastered)",
-      "duracion": 227
+      "titulo": "Con Alma",
+      "duracion": 394
     },
     {
-      "titulo": "Well Now (Remastered)",
-      "duracion": 121
-    },
-    {
-      "titulo": "Cymbalism (Remastered)",
+      "titulo": "Speak Low",
       "duracion": 424
-    },
-    {
-      "titulo": "Con Alma (Remastered)",
-      "duracion": 395
-    },
-    {
-      "titulo": "Speak Low (Remastered)",
-      "duracion": 428
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "d81c07d9-7243-4615-8d5b-d0fe40d7f19e"
 }

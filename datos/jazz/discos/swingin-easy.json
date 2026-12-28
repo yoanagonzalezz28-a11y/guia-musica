@@ -13,9 +13,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3uja6kKhz0bUcAZ7lTHvju",
-    "tituloEnSpotify": "Swingin' Easy",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3uja6kKhz0bUcAZ7lTHvju"
   },
   "id": "swingin-easy",
   "titulo": "Swingin' Easy",
@@ -96,7 +94,7 @@
   ],
   "temas": [
     {
-      "titulo": "Shulie A Bop",
+      "titulo": "Shulie a Bop",
       "duracion": 163
     },
     {
@@ -104,15 +102,15 @@
       "duracion": 199
     },
     {
-      "titulo": "I Cried For You",
+      "titulo": "I Cried for You",
       "duracion": 103
     },
     {
-      "titulo": "Polka Dots And Moonbeams",
+      "titulo": "Polka Dots and Moonbeams",
       "duracion": 157
     },
     {
-      "titulo": "All Of Me",
+      "titulo": "All of Me",
       "duracion": 198
     },
     {
@@ -120,15 +118,15 @@
       "duracion": 276
     },
     {
-      "titulo": "Prelude To A Kiss",
+      "titulo": "Prelude to a Kiss",
       "duracion": 168
     },
     {
-      "titulo": "You Hit The Spot",
-      "duracion": 184
+      "titulo": "You Hit the Spot",
+      "duracion": 183
     },
     {
-      "titulo": "Pennies From Heaven",
+      "titulo": "Pennies from Heaven",
       "duracion": 188
     },
     {
@@ -136,13 +134,19 @@
       "duracion": 154
     },
     {
-      "titulo": "Body And Soul",
+      "titulo": "Body and Soul",
       "duracion": 195
     },
     {
-      "titulo": "They Can't Take That Away From Me",
+      "titulo": "They Can't Take That Away from Me",
       "duracion": 164
+    },
+    {
+      "titulo": "Linger Awhile",
+      "duracion": 62
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711306.ca.archive.org/0/items/mbid-849cda57-d096-4539-ad1a-421e60d32b9f/mbid-849cda57-d096-4539-ad1a-421e60d32b9f-2725814612_thumb250.jpg",
+  "temasEdicion": "849cda57-d096-4539-ad1a-421e60d32b9f"
 }

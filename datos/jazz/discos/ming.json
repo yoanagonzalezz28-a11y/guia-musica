@@ -13,9 +13,7 @@
   "lugar": "Right Track, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3IGI82C9RggoiUkby9qeb7",
-    "tituloEnSpotify": "Ming",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3IGI82C9RggoiUkby9qeb7"
   },
   "id": "ming",
   "titulo": "Ming",
@@ -103,7 +101,7 @@
   "temas": [
     {
       "titulo": "The Fast Life",
-      "duracion": 535
+      "duracion": 533
     },
     {
       "titulo": "The Hill",
@@ -111,16 +109,18 @@
     },
     {
       "titulo": "Ming",
-      "duracion": 268
+      "duracion": 264
     },
     {
       "titulo": "Jasvan",
-      "duracion": 532
+      "duracion": 528
     },
     {
-      "titulo": "Dewey's Circle",
-      "duracion": 396
+      "titulo": "Dewey’s Circle",
+      "duracion": 392
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710701.ca.archive.org/0/items/mbid-b50e70e0-2243-4963-be06-1556ebbc9187/mbid-b50e70e0-2243-4963-be06-1556ebbc9187-32623190863_thumb250.jpg",
+  "temasEdicion": "b50e70e0-2243-4963-be06-1556ebbc9187"
 }

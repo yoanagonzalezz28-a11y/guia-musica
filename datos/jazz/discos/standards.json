@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1uGZCk12sYhAalhHct6rwY",
-    "tituloEnSpotify": "standards",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1uGZCk12sYhAalhHct6rwY"
   },
   "id": "standards",
   "titulo": "Standards",
@@ -46,13 +44,13 @@
     {
       "musico": null,
       "nombre": "Niels‐Henning Ørsted Pedersen",
-      "instrumento": "contrabajo guitarra"
+      "instrumento": "bajo acústico"
     },
     {
       "musico": null,
       "nombre": "Dominique Di Piazza",
       "instrumento": "bajo eléctrico",
-      "nota": "temas 12"
+      "nota": "tema 12"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -74,5 +72,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición 706a372b-c978-4c0c-8df9-e6837a9344ff (1992)."
     }
-  ]
+  ],
+  "portada": "https://dn720700.ca.archive.org/0/items/mbid-706a372b-c978-4c0c-8df9-e6837a9344ff/mbid-706a372b-c978-4c0c-8df9-e6837a9344ff-15905511061_thumb250.jpg"
 }

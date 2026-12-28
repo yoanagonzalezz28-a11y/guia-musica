@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7Dd9kbH46vk4fIA9esp3rf",
-    "tituloEnSpotify": "Eastern Sounds (Remastered 2023)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7Dd9kbH46vk4fIA9esp3rf"
   },
   "id": "eastern-sounds",
   "titulo": "Eastern Sounds",
@@ -78,41 +76,43 @@
   ],
   "temas": [
     {
-      "titulo": "The Plum Blossom - Remastered 2023",
-      "duracion": 304
+      "titulo": "The Plum Blossom",
+      "duracion": 303
     },
     {
-      "titulo": "Blues For The Orient - Remastered 2023",
-      "duracion": 341
+      "titulo": "Blues for the Orient",
+      "duracion": 340
     },
     {
-      "titulo": "Ching Miau - Remastered 2023",
-      "duracion": 200
+      "titulo": "Ching Miau",
+      "duracion": 199
     },
     {
-      "titulo": "Don't Blame Me - Remastered 2023",
+      "titulo": "Don’t Blame Me",
       "duracion": 297
     },
     {
-      "titulo": "Love Theme From Spartacus - Remastered 2023",
+      "titulo": "Love Theme From “Spartacus”",
       "duracion": 255
     },
     {
-      "titulo": "Snafu - Remastered 2023",
+      "titulo": "Snafu",
       "duracion": 342
     },
     {
-      "titulo": "Purple Flower - Remastered 2023",
+      "titulo": "Purple Flower",
       "duracion": 272
     },
     {
-      "titulo": "Love Theme From The Robe - Remastered 2023",
+      "titulo": "Love Theme From “The Robe”",
       "duracion": 242
     },
     {
-      "titulo": "The Three Faces Of Balal - Remastered 2023",
-      "duracion": 144
+      "titulo": "Three Faces of Balal",
+      "duracion": 143
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710209.ca.archive.org/0/items/mbid-d14ba5ec-7241-4898-8a25-5330a4539f21/mbid-d14ba5ec-7241-4898-8a25-5330a4539f21-44402644158_thumb250.jpg",
+  "temasEdicion": "d14ba5ec-7241-4898-8a25-5330a4539f21"
 }

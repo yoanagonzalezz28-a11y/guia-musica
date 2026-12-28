@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1RjAD4KCps8v35UhCAEq58",
-    "tituloEnSpotify": "SOLO",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1RjAD4KCps8v35UhCAEq58"
   },
   "id": "solo",
   "titulo": "Solo",
@@ -38,12 +36,7 @@
     {
       "musico": "rubalcaba",
       "nombre": "Gonzalo Rubalcaba",
-      "instrumento": "piano"
-    },
-    {
-      "musico": null,
-      "nombre": "Gonzalo Rubalcaba&nbsp;–  main performer",
-      "instrumento": "composer, piano"
+      "instrumento": "piano, composición"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -54,7 +47,7 @@
     "Piano solo, introspectivo, con mucha influencia de la música clásica. Rubalcaba se formó en el conservatorio de La Habana, y esa escuela se escucha en cada pieza. Es uno de los discos que el banco elige para conocer a Gonzalo Rubalcaba."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "84f29d44-8c28-3e4e-920a-db8bf4233bee",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Solo_(Gonzalo_Rubalcaba_album)"
@@ -68,49 +61,67 @@
   ],
   "temas": [
     {
-      "titulo": "My One And Only Love",
-      "duracion": 174
+      "titulo": "Rezo (Praise Be!)",
+      "duracion": 97
     },
     {
-      "titulo": "Mood",
-      "duracion": 160
+      "titulo": "Quasar",
+      "duracion": 409
     },
     {
-      "titulo": "Dear Old Stockholm",
-      "duracion": 182
+      "titulo": "Silencio (Silence)",
+      "duracion": 220
     },
     {
-      "titulo": "Spring",
-      "duracion": 230
+      "titulo": "Paseo Iluminado (Improvisation)",
+      "duracion": 206
     },
     {
-      "titulo": "You Are Too Beautiful",
-      "duracion": 234
+      "titulo": "Canción Para Dormir en el Sillón (Lullaby)",
+      "duracion": 66
     },
     {
-      "titulo": "Who Can I Turn To",
-      "duracion": 234
+      "titulo": "Paseo en Media Luz (Improvisation)",
+      "duracion": 179
     },
     {
-      "titulo": "I Get A Kick Out Of You",
-      "duracion": 137
+      "titulo": "Canción de Cuna Del Niño Negro (Lullaby for a Black Child)",
+      "duracion": 164
     },
     {
-      "titulo": "Dreaming Of Home And Mother",
-      "duracion": 153
+      "titulo": "Faro (Beacon)",
+      "duracion": 221
     },
     {
-      "titulo": "Where The Boys Are",
-      "duracion": 138
+      "titulo": "Paseo Azul",
+      "duracion": 164
     },
     {
-      "titulo": "All The Things You Are",
-      "duracion": 310
+      "titulo": "Sueño de Muñecas (Dream of the Dolls)",
+      "duracion": 98
     },
     {
-      "titulo": "Secret Love",
-      "duracion": 114
+      "titulo": "Paseo Morado (Improvisation)",
+      "duracion": 147
+    },
+    {
+      "titulo": "Prólogo (Prologue to a Fantasy)",
+      "duracion": 426
+    },
+    {
+      "titulo": "Here's That Rainy Day",
+      "duracion": 339
+    },
+    {
+      "titulo": "Nightfall",
+      "duracion": 315
+    },
+    {
+      "titulo": "Besame Mucho (instrumental)",
+      "duracion": 252
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721602.ca.archive.org/0/items/mbid-4d0f1587-38a7-4f89-8a12-5d80dfeea8d5/mbid-4d0f1587-38a7-4f89-8a12-5d80dfeea8d5-32219775350_thumb250.jpg",
+  "temasEdicion": "31974530-68c7-4690-948f-2fa6f87524e7"
 }

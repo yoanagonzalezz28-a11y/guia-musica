@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7pojWP7x9uEFSJgw765khA",
-    "tituloEnSpotify": "Mingus Ah Um",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7pojWP7x9uEFSJgw765khA"
   },
   "id": "mingus-ah-um",
   "titulo": "Mingus Ah Um",
@@ -106,27 +104,27 @@
   "temas": [
     {
       "titulo": "Better Git It in Your Soul",
-      "duracion": 445
+      "duracion": 443
     },
     {
       "titulo": "Goodbye Pork Pie Hat",
-      "duracion": 344
+      "duracion": 287
     },
     {
       "titulo": "Boogie Stop Shuffle",
-      "duracion": 303
+      "duracion": 224
     },
     {
       "titulo": "Self-Portrait in Three Colors",
-      "duracion": 190
+      "duracion": 186
     },
     {
-      "titulo": "Open Letter To Duke",
-      "duracion": 349
+      "titulo": "Open Letter to Duke",
+      "duracion": 296
     },
     {
       "titulo": "Bird Calls",
-      "duracion": 378
+      "duracion": 194
     },
     {
       "titulo": "Fables of Faubus",
@@ -134,24 +132,14 @@
     },
     {
       "titulo": "Pussy Cat Dues",
-      "duracion": 555
+      "duracion": 389
     },
     {
       "titulo": "Jelly Roll",
-      "duracion": 377
-    },
-    {
-      "titulo": "Pedal Point Blues",
-      "duracion": 391
-    },
-    {
-      "titulo": "GG Train",
-      "duracion": 280
-    },
-    {
-      "titulo": "Girl Of My Dreams",
-      "duracion": 248
+      "duracion": 242
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711004.ca.archive.org/0/items/mbid-96c5cc73-798b-49d8-9708-51fcaf81931a/mbid-96c5cc73-798b-49d8-9708-51fcaf81931a-10086625953_thumb250.jpg",
+  "temasEdicion": "96c5cc73-798b-49d8-9708-51fcaf81931a"
 }

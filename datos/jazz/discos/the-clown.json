@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2XtydLjClSxUt6uMA9Zhpb",
-    "tituloEnSpotify": "The Clown",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2XtydLjClSxUt6uMA9Zhpb"
   },
   "id": "the-clown",
   "titulo": "The Clown",
@@ -69,7 +67,7 @@
       "musico": null,
       "nombre": "Jean Shepherd",
       "instrumento": "voz",
-      "nota": "temas 4"
+      "nota": "tema 4"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -99,24 +97,18 @@
     },
     {
       "titulo": "Blue Cee",
-      "duracion": 472
+      "duracion": 473
     },
     {
       "titulo": "Reincarnation of a Lovebird",
-      "duracion": 512
+      "duracion": 514
     },
     {
       "titulo": "The Clown",
-      "duracion": 729
-    },
-    {
-      "titulo": "Passions of a Man",
-      "duracion": 292
-    },
-    {
-      "titulo": "Tonight at Noon",
-      "duracion": 360
+      "duracion": 731
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711109.ca.archive.org/0/items/mbid-55a6c226-6f8b-426c-b40d-549afd7888d5/mbid-55a6c226-6f8b-426c-b40d-549afd7888d5-2352379120_thumb250.jpg",
+  "temasEdicion": "55a6c226-6f8b-426c-b40d-549afd7888d5"
 }

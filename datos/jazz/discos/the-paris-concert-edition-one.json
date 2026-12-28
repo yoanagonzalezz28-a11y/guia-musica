@@ -18,9 +18,7 @@
   "lugar": "Espace Cardin, París",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6YTKOstsUZjZIlnYHWdg5u",
-    "tituloEnSpotify": "The Paris Concert, Edition 1 (Live At The l'Espace Cardin, Paris, FR / November 26, 1979)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6YTKOstsUZjZIlnYHWdg5u"
   },
   "id": "the-paris-concert-edition-one",
   "titulo": "The Paris Concert: Edition One",
@@ -84,12 +82,12 @@
   ],
   "temas": [
     {
-      "titulo": "I Do It For Your Love",
+      "titulo": "I Do It for Your Love",
       "duracion": 378
     },
     {
       "titulo": "Quiet Now",
-      "duracion": 349
+      "duracion": 356
     },
     {
       "titulo": "Noelle's Theme",
@@ -104,8 +102,8 @@
       "duracion": 423
     },
     {
-      "titulo": "Up With The Lark",
-      "duracion": 400
+      "titulo": "Up With the Lark",
+      "duracion": 401
     },
     {
       "titulo": "All Mine (Minha)",
@@ -116,5 +114,7 @@
       "duracion": 564
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801806.us.archive.org/34/items/mbid-8f5cd1cb-cbd8-4f22-8c93-615ee2e9b4b8/mbid-8f5cd1cb-cbd8-4f22-8c93-615ee2e9b4b8-1782495523_thumb250.jpg",
+  "temasEdicion": "8f5cd1cb-cbd8-4f22-8c93-615ee2e9b4b8"
 }

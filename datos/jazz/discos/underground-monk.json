@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5rA4Fhdeq0an7JZR2JRSDn",
-    "tituloEnSpotify": "Underground",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5rA4Fhdeq0an7JZR2JRSDn"
   },
   "id": "underground-monk",
   "titulo": "Underground",
@@ -89,7 +87,7 @@
   "temas": [
     {
       "titulo": "Thelonious",
-      "duracion": 198
+      "duracion": 197
     },
     {
       "titulo": "Ugly Beauty",
@@ -100,21 +98,23 @@
       "duracion": 277
     },
     {
-      "titulo": "Boo Boo's Birthday",
-      "duracion": 357
-    },
-    {
-      "titulo": "Easy Street",
+      "titulo": "Boo Boo’s Birthday",
       "duracion": 356
     },
     {
-      "titulo": "Green Chimney's",
-      "duracion": 541
+      "titulo": "Easy Street",
+      "duracion": 353
+    },
+    {
+      "titulo": "Green Chimneys",
+      "duracion": 540
     },
     {
       "titulo": "In Walked Bud",
-      "duracion": 256
+      "duracion": 257
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711004.ca.archive.org/0/items/mbid-cb9ffc3f-70ad-4094-b4e2-06509239ff77/mbid-cb9ffc3f-70ad-4094-b4e2-06509239ff77-19711580470_thumb250.jpg",
+  "temasEdicion": "cb9ffc3f-70ad-4094-b4e2-06509239ff77"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4V8dnB46g4N6yVnc0LcGut",
-    "tituloEnSpotify": "Blues For Tony",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4V8dnB46g4N6yVnc0LcGut"
   },
   "id": "blues-for-tony",
   "titulo": "Blues for Tony",
@@ -64,7 +62,7 @@
     "Temas largos en vivo, con la guitarra de fraseo legato de Holdsworth al frente. Es un homenaje a Tony Williams con Alan Pasqua, que había tocado en la Lifetime de Williams, más Jimmy Haslip y Chad Wackerman. Está entre los discos esenciales de Allan Holdsworth."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "c6c1316e-de7b-428e-aff6-2671ca7950e9",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Blues_for_Tony"
@@ -78,7 +76,7 @@
   ],
   "temas": [
     {
-      "titulo": "Blues For Tony",
+      "titulo": "Blues for Tony",
       "duracion": 672
     },
     {
@@ -99,14 +97,14 @@
     },
     {
       "titulo": "Pud Wud",
-      "duracion": 599
+      "duracion": 598
     },
     {
       "titulo": "Looking Glass",
       "duracion": 607
     },
     {
-      "titulo": "To Jaki, George And Thad",
+      "titulo": "To Jaki, George and Thad",
       "duracion": 291
     },
     {
@@ -114,13 +112,15 @@
       "duracion": 691
     },
     {
-      "titulo": "Protocosmos",
+      "titulo": "Proto-Cosmos",
       "duracion": 346
     },
     {
       "titulo": "Red Alert",
-      "duracion": 350
+      "duracion": 349
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710202.ca.archive.org/0/items/mbid-e84aed53-819a-4aff-bea5-be9fa133636c/mbid-e84aed53-819a-4aff-bea5-be9fa133636c-37404335399_thumb250.jpg",
+  "temasEdicion": "e84aed53-819a-4aff-bea5-be9fa133636c"
 }

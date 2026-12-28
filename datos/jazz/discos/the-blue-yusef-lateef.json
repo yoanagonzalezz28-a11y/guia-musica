@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4dpXhQvZAzAbti2Xpccnat",
-    "tituloEnSpotify": "The Blue Yusef Lateef",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4dpXhQvZAzAbti2Xpccnat"
   },
   "id": "the-blue-yusef-lateef",
   "titulo": "The Blue Yusef Lateef",
@@ -38,7 +36,7 @@
     {
       "musico": "lateef",
       "nombre": "Yusef Lateef",
-      "instrumento": "koto, other instruments, tambura, voz, vientos de madera"
+      "instrumento": "koto, otros instrumentos, tambura, voz, vientos de madera"
     },
     {
       "musico": null,
@@ -84,31 +82,31 @@
       "musico": null,
       "nombre": "William S. Fischer",
       "instrumento": "dirección",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Alfred Brown",
       "instrumento": "viola",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Selwart Clarke",
       "instrumento": "violín",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Kermit Moore",
       "instrumento": "violonchelo",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Jesse James Tryon",
       "instrumento": "violín",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
@@ -139,37 +137,39 @@
   ],
   "temas": [
     {
-      "titulo": "Juba Juba - Remastered",
-      "duracion": 263
+      "titulo": "Juba Juba",
+      "duracion": 260
     },
     {
-      "titulo": "Like It Is - Remastered",
-      "duracion": 453
+      "titulo": "Like It Is",
+      "duracion": 452
     },
     {
-      "titulo": "Othelia - Remastered",
-      "duracion": 276
+      "titulo": "Othelia",
+      "duracion": 271
     },
     {
-      "titulo": "Moon Cup - Remastered",
+      "titulo": "Moon Cup",
       "duracion": 196
     },
     {
-      "titulo": "Back Home - Remastered",
-      "duracion": 301
+      "titulo": "Back Home",
+      "duracion": 299
     },
     {
-      "titulo": "Get Over, Get off and Get On - Remastered",
-      "duracion": 226
+      "titulo": "Get Over, Get Off and Get On",
+      "duracion": 221
     },
     {
-      "titulo": "Six Miles Next Door - Remastered",
-      "duracion": 287
+      "titulo": "Six Miles Next Door",
+      "duracion": 281
     },
     {
-      "titulo": "Sun Dog - Remastered",
+      "titulo": "Sun Dog",
       "duracion": 185
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710204.ca.archive.org/0/items/mbid-6adc3216-d742-4e20-9fff-35e0ba5cf530/mbid-6adc3216-d742-4e20-9fff-35e0ba5cf530-22072276842_thumb250.jpg",
+  "temasEdicion": "6adc3216-d742-4e20-9fff-35e0ba5cf530"
 }

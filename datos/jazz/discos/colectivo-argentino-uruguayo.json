@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7aDp7xJjCkw5pnfeWQfkwH",
-    "tituloEnSpotify": "Colectivo Argentino Uruguayo",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7aDp7xJjCkw5pnfeWQfkwH"
   },
   "id": "colectivo-argentino-uruguayo",
   "titulo": "Colectivo Argentino Uruguayo",
@@ -67,48 +60,49 @@
     },
     {
       "titulo": "Pensamiento de Caracol",
-      "duracion": 130
+      "duracion": 128
     },
     {
-      "titulo": "Dos Orillas",
-      "duracion": 256
+      "titulo": "Dos Orillas -Fragmento-",
+      "duracion": 257
     },
     {
       "titulo": "Recordándote",
-      "duracion": 266
+      "duracion": 268
     },
     {
-      "titulo": "Me Enenés",
-      "duracion": 237
+      "titulo": "Me Enenés?",
+      "duracion": 239
     },
     {
       "titulo": "Distraída",
-      "duracion": 255
+      "duracion": 259
     },
     {
       "titulo": "Duérmase la Mamá",
-      "duracion": 418
+      "duracion": 420
     },
     {
       "titulo": "Ficción Solar",
-      "duracion": 338
+      "duracion": 340
     },
     {
       "titulo": "Marchanta",
-      "duracion": 385
+      "duracion": 390
     },
     {
       "titulo": "Boyero",
-      "duracion": 265
+      "duracion": 267
     },
     {
-      "titulo": "Ejercicio 14",
-      "duracion": 135
+      "titulo": "Ejercicio 14 Del Cuaderno Número 3",
+      "duracion": 137
     },
     {
       "titulo": "Encuentro",
-      "duracion": 200
+      "duracion": 203
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "2c447ca2-5b07-47a3-a46e-b708493e4168"
 }

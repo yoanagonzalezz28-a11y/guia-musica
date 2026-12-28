@@ -14,9 +14,7 @@
   "lugar": "Bell Sound, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0LXPowWgpSqB90rSi8kVBD",
-    "tituloEnSpotify": "New York Art Quartet",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0LXPowWgpSqB90rSi8kVBD"
   },
   "id": "new-york-art-quartet",
   "titulo": "New York Art Quartet",
@@ -84,29 +82,23 @@
   ],
   "temas": [
     {
-      "titulo": "Short",
-      "duracion": 504
-    },
-    {
-      "titulo": "Black Dada Nihilismus",
-      "duracion": 219
-    },
-    {
-      "titulo": "Sweet",
-      "duracion": 506
+      "titulo": "No. 6",
+      "duracion": 490
     },
     {
       "titulo": "Rosmosis",
-      "duracion": 298
+      "duracion": 889
     },
     {
-      "titulo": "Untitled",
-      "duracion": 596
+      "titulo": "Short",
+      "duracion": 502
     },
     {
-      "titulo": "No. 6",
-      "duracion": 487
+      "titulo": "Sweet - Black Dada Nihilismus",
+      "duracion": 717
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600600.us.archive.org/18/items/mbid-53d29c89-5e22-4517-8d3b-7456dda779c1/mbid-53d29c89-5e22-4517-8d3b-7456dda779c1-45618119086_thumb250.jpg",
+  "temasEdicion": "24a9ed42-3fd4-40d3-a25a-ad90df20c237"
 }

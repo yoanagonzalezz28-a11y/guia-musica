@@ -13,9 +13,7 @@
   "lugar": "Power Station, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2LYiJRZef5U6fmTH7hfsAg",
-    "tituloEnSpotify": "All For You (A Dedication To The Nat King Cole Trio)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2LYiJRZef5U6fmTH7hfsAg"
   },
   "id": "all-for-you",
   "titulo": "All for You: A Dedication to the Nat King Cole Trio",
@@ -89,11 +87,11 @@
   ],
   "temas": [
     {
-      "titulo": "I'm An Errand Girl For Rhythm",
+      "titulo": "I’m an Errand Girl for Rhythm",
       "duracion": 176
     },
     {
-      "titulo": "Gee Baby, Ain't I Good To You",
+      "titulo": "Gee Baby, Ain’t I Good to You",
       "duracion": 247
     },
     {
@@ -105,11 +103,11 @@
       "duracion": 301
     },
     {
-      "titulo": "Boulevard Of Broken Dreams",
+      "titulo": "Boulevard of Broken Dreams",
       "duracion": 387
     },
     {
-      "titulo": "Baby Baby All The Time",
+      "titulo": "Baby Baby All the Time",
       "duracion": 216
     },
     {
@@ -117,11 +115,11 @@
       "duracion": 257
     },
     {
-      "titulo": "You're Looking At Me",
+      "titulo": "You’re Looking at Me",
       "duracion": 333
     },
     {
-      "titulo": "I'm Thru With Love",
+      "titulo": "I’m Thru With Love",
       "duracion": 266
     },
     {
@@ -137,5 +135,7 @@
       "duracion": 297
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710708.ca.archive.org/0/items/mbid-a25333bc-4d60-4496-beba-6189d2234390/mbid-a25333bc-4d60-4496-beba-6189d2234390-16136769944_thumb250.jpg",
+  "temasEdicion": "b3904291-d980-4930-979f-d729b993e1ab"
 }

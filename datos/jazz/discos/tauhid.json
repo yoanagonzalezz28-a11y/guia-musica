@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4RTqDJ4oYVxpgd8Hbt73Bt",
-    "tituloEnSpotify": "Tauhid",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4RTqDJ4oYVxpgd8Hbt73Bt"
   },
   "id": "tauhid",
   "titulo": "Tauhid",
@@ -88,7 +86,7 @@
   ],
   "temas": [
     {
-      "titulo": "Upper Egypt & Lower Egypt - Medley",
+      "titulo": "Upper Egypt & Lower Egypt",
       "duracion": 976
     },
     {
@@ -96,9 +94,11 @@
       "duracion": 204
     },
     {
-      "titulo": "Medley: Aum-Venus-Capricorn Rising",
+      "titulo": "Aum / Venus / Capricorn Rising",
       "duracion": 887
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710701.ca.archive.org/0/items/mbid-ec411233-9493-33fe-a04c-e4d30bdf35c9/mbid-ec411233-9493-33fe-a04c-e4d30bdf35c9-7460263856_thumb250.jpg",
+  "temasEdicion": "ec411233-9493-33fe-a04c-e4d30bdf35c9"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3xfueIrMUw57owAiYVKt8S",
-    "tituloEnSpotify": "Invisible Cinema",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3xfueIrMUw57owAiYVKt8S"
   },
   "id": "invisible-cinema",
   "titulo": "Invisible Cinema",
@@ -94,7 +92,7 @@
       "duracion": 163
     },
     {
-      "titulo": "Into The Labyrinth",
+      "titulo": "Into the Labyrinth",
       "duracion": 173
     },
     {
@@ -118,5 +116,7 @@
       "duracion": 165
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia802804.us.archive.org/21/items/mbid-3d541921-1a77-4154-bb7b-03be1a98a979/mbid-3d541921-1a77-4154-bb7b-03be1a98a979-13231547165_thumb250.jpg",
+  "temasEdicion": "3d541921-1a77-4154-bb7b-03be1a98a979"
 }

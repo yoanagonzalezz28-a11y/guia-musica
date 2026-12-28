@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5aY4PliFxsCd55sgU5A2KQ",
-    "tituloEnSpotify": "Cornbread",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5aY4PliFxsCd55sgU5A2KQ"
   },
   "id": "cornbread",
   "titulo": "Cornbread",
@@ -108,5 +106,7 @@
       "duracion": 409
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710705.ca.archive.org/0/items/mbid-f12c78de-91ec-4c4b-9e85-7ffddef7cdaa/mbid-f12c78de-91ec-4c4b-9e85-7ffddef7cdaa-15728141783_thumb250.jpg",
+  "temasEdicion": "f12c78de-91ec-4c4b-9e85-7ffddef7cdaa"
 }

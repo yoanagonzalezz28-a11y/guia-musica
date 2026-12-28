@@ -13,9 +13,7 @@
   "lugar": "Minton's Playhouse, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1G8ODQXuTjHPc0JXNHnT0m",
-    "tituloEnSpotify": "Up At Minton's",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1G8ODQXuTjHPc0JXNHnT0m"
   },
   "id": "up-at-minton-s",
   "titulo": "Up at Minton's",
@@ -87,7 +85,7 @@
   ],
   "temas": [
     {
-      "titulo": "But Not For Me",
+      "titulo": "But Not for Me",
       "duracion": 689
     },
     {
@@ -101,23 +99,9 @@
     {
       "titulo": "Yesterdays",
       "duracion": 700
-    },
-    {
-      "titulo": "Later At Minton's",
-      "duracion": 836
-    },
-    {
-      "titulo": "Come Rain Or Come Shine",
-      "duracion": 514
-    },
-    {
-      "titulo": "Love For Sale",
-      "duracion": 911
-    },
-    {
-      "titulo": "Summertime",
-      "duracion": 434
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710200.ca.archive.org/0/items/mbid-4d8fb430-2877-45bc-928e-0ecbbe9d9168/mbid-4d8fb430-2877-45bc-928e-0ecbbe9d9168-27396742353_thumb250.jpg",
+  "temasEdicion": "99d61c8c-29ad-472e-9d69-8c6e4d212f6d"
 }

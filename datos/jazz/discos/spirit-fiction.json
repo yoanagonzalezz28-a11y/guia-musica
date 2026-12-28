@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1BMOMhs3hpzW6PblKlGZcU",
-    "tituloEnSpotify": "Spirit Fiction",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1BMOMhs3hpzW6PblKlGZcU"
   },
   "id": "spirit-fiction",
   "titulo": "Spirit Fiction",
@@ -157,12 +155,14 @@
     },
     {
       "titulo": "Fantasm",
-      "duracion": 248
+      "duracion": 252
     },
     {
       "titulo": "Marilyn & Tammy",
       "duracion": 343
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720302.ca.archive.org/0/items/mbid-e9a22d4e-a3bd-449c-837a-14055b21da66/mbid-e9a22d4e-a3bd-449c-837a-14055b21da66-2133570190_thumb250.jpg",
+  "temasEdicion": "e9a22d4e-a3bd-449c-837a-14055b21da66"
 }

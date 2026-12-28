@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4572n5PFAccWTD3Aq3tw5g",
-    "tituloEnSpotify": "Changing Places",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4572n5PFAccWTD3Aq3tw5g"
   },
   "id": "changing-places",
   "titulo": "Changing Places",
@@ -75,57 +73,59 @@
   ],
   "temas": [
     {
-      "titulo": "Deep As Love",
-      "duracion": 354
+      "titulo": "Deep as Love",
+      "duracion": 358
     },
     {
       "titulo": "Graceful Touch",
-      "duracion": 230
+      "duracion": 234
     },
     {
       "titulo": "IGN",
-      "duracion": 274
+      "duracion": 277
     },
     {
       "titulo": "Melted Matter",
-      "duracion": 325
+      "duracion": 328
     },
     {
-      "titulo": "At A Glance",
-      "duracion": 259
+      "titulo": "At a Glance",
+      "duracion": 261
     },
     {
-      "titulo": "Song Of Yearning",
-      "duracion": 497
+      "titulo": "Song of Yearning",
+      "duracion": 500
     },
     {
       "titulo": "Turning Point",
-      "duracion": 348
+      "duracion": 351
     },
     {
       "titulo": "Interlude",
-      "duracion": 62
+      "duracion": 70
     },
     {
       "titulo": "Where Breathing Starts",
-      "duracion": 529
+      "duracion": 534
     },
     {
       "titulo": "Going Places",
-      "duracion": 333
+      "duracion": 337
     },
     {
       "titulo": "Your Eyes",
-      "duracion": 308
+      "duracion": 313
     },
     {
-      "titulo": "Graceful Touch - Var.",
-      "duracion": 274
+      "titulo": "Graceful Touch, Variation",
+      "duracion": 278
     },
     {
-      "titulo": "Song Of Yearning - Solo",
+      "titulo": "Song of Yearning (solo)",
       "duracion": 119
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801809.us.archive.org/31/items/mbid-3c4960ec-2206-3278-aad1-4ad3de9dcf2d/mbid-3c4960ec-2206-3278-aad1-4ad3de9dcf2d-6436285216_thumb250.jpg",
+  "temasEdicion": "3c4960ec-2206-3278-aad1-4ad3de9dcf2d"
 }

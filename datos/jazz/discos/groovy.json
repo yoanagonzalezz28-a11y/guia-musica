@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4Jvt6RHNJ7k47vufsSv01J",
-    "tituloEnSpotify": "Groovy",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4Jvt6RHNJ7k47vufsSv01J"
   },
   "id": "groovy",
   "titulo": "Groovy",
@@ -73,45 +71,31 @@
   ],
   "temas": [
     {
-      "titulo": "C Jam blues",
-      "duracion": 502
+      "titulo": "C-Jam Blues",
+      "duracion": 498
     },
     {
-      "titulo": "Gone again",
-      "duracion": 406
+      "titulo": "Gone Again",
+      "duracion": 403
     },
     {
-      "titulo": "Will you still be mine?",
-      "duracion": 285
+      "titulo": "Will You Still Be Mine?",
+      "duracion": 281
     },
     {
-      "titulo": "Willow weep for me",
-      "duracion": 577
+      "titulo": "Willow Weep for Me",
+      "duracion": 572
     },
     {
-      "titulo": "What can I say, dear?",
-      "duracion": 434
+      "titulo": "What Can I Say, Dear",
+      "duracion": 431
     },
     {
-      "titulo": "Hey now",
-      "duracion": 221
-    },
-    {
-      "titulo": "If I were a bell",
-      "duracion": 401
-    },
-    {
-      "titulo": "I know why",
-      "duracion": 288
-    },
-    {
-      "titulo": "Lost april",
-      "duracion": 386
-    },
-    {
-      "titulo": "P.C. Blues",
-      "duracion": 593
+      "titulo": "Hey Now",
+      "duracion": 220
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721802.ca.archive.org/0/items/mbid-758c472a-d449-4cca-be4e-f59901a86b75/mbid-758c472a-d449-4cca-be4e-f59901a86b75-36400258376_thumb250.jpg",
+  "temasEdicion": "758c472a-d449-4cca-be4e-f59901a86b75"
 }

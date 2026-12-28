@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/620p4tcAC1PAmDUY8Vk5KT",
-    "tituloEnSpotify": "Bossa Antigua",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/620p4tcAC1PAmDUY8Vk5KT"
   },
   "id": "bossa-antigua",
   "titulo": "Bossa Antigua",
@@ -64,7 +62,7 @@
     "Con Jim Hall: el alto más suave del jazz sobre ritmos de bossa, casi en susurro. Desmond toca el saxo alto con un sonido muy suave y Hall lo acompaña con acordes delicados en guitarra. Está entre los discos esenciales de Paul Desmond."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "27c4bb0e-a7ed-33f2-a32c-068b3607acf3",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Bossa_Antigua"
@@ -79,48 +77,38 @@
   "temas": [
     {
       "titulo": "Bossa Antigua",
-      "duracion": 283
+      "duracion": 270
     },
     {
       "titulo": "The Night Has a Thousand Eyes",
-      "duracion": 308
+      "duracion": 281
     },
     {
-      "titulo": "O Gato",
-      "duracion": 276
+      "titulo": "O gato",
+      "duracion": 263
     },
     {
-      "titulo": "Samba Cantina",
-      "duracion": 342
+      "titulo": "Samba cantina",
+      "duracion": 323
     },
     {
-      "titulo": "Curacao Doloroso",
-      "duracion": 275
+      "titulo": "Curação doloroso",
+      "duracion": 266
     },
     {
-      "titulo": "A Ship Without A Sail",
-      "duracion": 382
+      "titulo": "A Ship Without a Sail",
+      "duracion": 368
     },
     {
-      "titulo": "Alianca",
-      "duracion": 273
+      "titulo": "Aliança",
+      "duracion": 266
     },
     {
-      "titulo": "The Girl from East 9th Street",
-      "duracion": 376
-    },
-    {
-      "titulo": "The Night Has a Thousand Eyes - Alternate Take",
-      "duracion": 453
-    },
-    {
-      "titulo": "Samba Cepeda",
-      "duracion": 309
-    },
-    {
-      "titulo": "O Gato - Alternate Take",
-      "duracion": 297
+      "titulo": "The Girl From East 9th Street",
+      "duracion": 353
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721909.ca.archive.org/0/items/mbid-32449823-41c7-4f13-9019-e8a7f14318db/mbid-32449823-41c7-4f13-9019-e8a7f14318db-26124777470_thumb250.jpg",
+  "temasEdicion": "32449823-41c7-4f13-9019-e8a7f14318db"
 }

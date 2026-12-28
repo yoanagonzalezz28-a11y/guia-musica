@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2wXfYEZKGQlfy2hKZbwtU7",
-    "tituloEnSpotify": "Roll Call",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2wXfYEZKGQlfy2hKZbwtU7"
   },
   "id": "roll-call",
   "titulo": "Roll Call",
@@ -88,33 +86,31 @@
   ],
   "temas": [
     {
-      "titulo": "Roll Call - Rudy Van Gelder Edition",
+      "titulo": "Roll Call",
       "duracion": 634
     },
     {
-      "titulo": "My Groove Your Move - Rudy Van Gelder Edition",
+      "titulo": "My Groove, Your Move",
       "duracion": 367
     },
     {
-      "titulo": "Take Your Pick - Rudy Van Gelder Edition",
+      "titulo": "Take Your Pick",
       "duracion": 328
     },
     {
-      "titulo": "A Baptist Beat - Rudy Van Gelder Edition",
+      "titulo": "A Baptist Beat",
       "duracion": 535
     },
     {
-      "titulo": "The More I See You - Rudy Van Gelder Edition",
+      "titulo": "The More I See You",
       "duracion": 408
     },
     {
-      "titulo": "The Breakdown - Rudy Van Gelder Edition",
+      "titulo": "The Breakdown",
       "duracion": 298
-    },
-    {
-      "titulo": "A Baptist Beat - Alternate Take / Rudy Van Gelder Edition",
-      "duracion": 582
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721504.ca.archive.org/0/items/mbid-d317bb8d-d00f-4e3c-935c-8f24b3cfce4e/mbid-d317bb8d-d00f-4e3c-935c-8f24b3cfce4e-8038478749_thumb250.jpg",
+  "temasEdicion": "d317bb8d-d00f-4e3c-935c-8f24b3cfce4e"
 }

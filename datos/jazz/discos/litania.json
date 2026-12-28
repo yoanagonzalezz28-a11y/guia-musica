@@ -14,10 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5WOyMS8xjRwcFoSn63u9dg",
-    "tituloEnSpotify": "Litania - Music Of Krzysztof Komeda",
-    "via": "api-spotify",
-    "porSimilitud": true
+    "url": "https://open.spotify.com/album/5WOyMS8xjRwcFoSn63u9dg"
   },
   "id": "litania",
   "titulo": "Litania",
@@ -80,7 +77,7 @@
     "La música de Komeda tocada por Stańko con Bobo Stenson: un homenaje a su maestro. Stańko toca la trompeta con Stenson y otros músicos nórdicos en temas de Komeda. Está entre los discos esenciales de Tomasz Stańko."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "11d83451-22e1-3158-b9ba-a0102a261830",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Litania_%E2%80%93_Music_of_Krzysztof_Komeda"
@@ -91,5 +88,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Litania – Music of Krzysztof Komeda\"."
     }
-  ]
+  ],
+  "portada": "https://dn711206.ca.archive.org/0/items/mbid-a47f33b3-577d-3d34-995a-b34cfc67cab2/mbid-a47f33b3-577d-3d34-995a-b34cfc67cab2-36466618501_thumb250.jpg"
 }

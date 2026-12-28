@@ -118,6 +118,7 @@
 
   function pintarChips() {
     const marcas = Marcas.leer().marcas;
+    $$('[data-oido]').forEach(e => { e.hidden = !marcas[e.dataset.oido]?.escuchado; });
     $$('[data-marca-chip]').forEach(el => {
       const m = marcas[el.dataset.marcaChip];
       el.textContent = m ? [m.escuchado ? 'Escuchado' : '', estrellas(m.puntaje)].filter(Boolean).join(' · ') : '';
@@ -574,6 +575,9 @@
   window.addEventListener('storage', e => { if (e.key === 'banco-musica:marcas') repintar(); });
   // Lo que llega de la cuenta (cuenta.js) se pinta igual que un cambio de otra pestaña.
   document.addEventListener('marcas-sincronizadas', () => repintar());
+  // Y lo que se marca en otra parte de la misma página, como el mapa.
+  document.addEventListener('marcas-cambiaron', () => repintar());
+  iniciarTiempo();
   iniciarBuscador();
   iniciarFichaMarcas();
   pintarChips();
@@ -582,6 +586,24 @@
   iniciarPanelMarcas();
   iniciarFiltrosEpisodios();
   iniciarFiltroAudiovisual();
+
+  // ---------- Línea de tiempo de una época ----------
+  // Se desliza con el dedo, el trackpad o las flechas del teclado; los botones ayudan con el mouse.
+  function iniciarTiempo() {
+    $$('[data-tiempo]').forEach(caja => {
+      const tira = caja.querySelector('.tiempo-tira');
+      const botones = $$('[data-tiempo-mover]', caja);
+      const revisar = () => {
+        const resto = tira.scrollWidth - tira.clientWidth;
+        botones[0].parentElement.hidden = resto < 8;
+        botones[0].disabled = tira.scrollLeft < 4;
+        botones[1].disabled = tira.scrollLeft > resto - 4;
+      };
+      botones.forEach(b => b.addEventListener('click', () => tira.scrollBy({ left: Number(b.dataset.tiempoMover) * tira.clientWidth * 0.85, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })));
+      tira.addEventListener('scroll', revisar, { passive: true });
+      new ResizeObserver(revisar).observe(tira);
+    });
+  }
 
   // ---------- Página "Audiovisual": filtro por tipo ----------
   function iniciarFiltroAudiovisual() {

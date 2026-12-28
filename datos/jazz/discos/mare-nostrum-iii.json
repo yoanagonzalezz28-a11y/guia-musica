@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3dwUsSTgwzB3uUSjlPrJWy",
-    "tituloEnSpotify": "Mare Nostrum III",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3dwUsSTgwzB3uUSjlPrJWy"
   },
   "id": "mare-nostrum-iii",
   "titulo": "Mare Nostrum III",
@@ -57,7 +55,7 @@
     "El trío, años después, todavía más íntimo. El trío toca temas lentos y melódicos, más íntimos que en sus discos anteriores. Está entre los discos esenciales de Paolo Fresu."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "6179181b-8f4d-4e3a-912d-17acc0320dce",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -128,8 +126,10 @@
     },
     {
       "titulo": "Prayer",
-      "duracion": 253
+      "duracion": 254
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601403.us.archive.org/6/items/mbid-30f981cf-741d-4100-a1d9-446deab585de/mbid-30f981cf-741d-4100-a1d9-446deab585de-33505818756_thumb250.jpg",
+  "temasEdicion": "30f981cf-741d-4100-a1d9-446deab585de"
 }

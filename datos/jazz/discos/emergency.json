@@ -13,8 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1waasXN8fMNbWh4xq7Akeg",
-    "tituloEnSpotify": "Emergency!"
+    "url": "https://open.spotify.com/album/1waasXN8fMNbWh4xq7Akeg"
   },
   "id": "emergency",
   "titulo": "Emergency!",
@@ -75,36 +74,38 @@
   "temas": [
     {
       "titulo": "Emergency",
-      "duracion": 576
+      "duracion": 575
     },
     {
       "titulo": "Beyond Games",
-      "duracion": 499
+      "duracion": 500
     },
     {
       "titulo": "Where",
-      "duracion": 731
+      "duracion": 729
     },
     {
       "titulo": "Vashkar",
-      "duracion": 300
+      "duracion": 298
     },
     {
-      "titulo": "Via De Spectrum Road",
+      "titulo": "Via the Spectrum Road",
       "duracion": 470
     },
     {
       "titulo": "Spectrum",
-      "duracion": 532
+      "duracion": 592
     },
     {
-      "titulo": "Sangria For Three",
+      "titulo": "Sangria for Three",
       "duracion": 788
     },
     {
-      "titulo": "Something Spiritual",
-      "duracion": 340
+      "titulo": "Something Special",
+      "duracion": 338
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711207.ca.archive.org/0/items/mbid-f3de9d78-05aa-484d-a0f9-17af8c6a2b09/mbid-f3de9d78-05aa-484d-a0f9-17af8c6a2b09-13966923811_thumb250.jpg",
+  "temasEdicion": "f3de9d78-05aa-484d-a0f9-17af8c6a2b09"
 }

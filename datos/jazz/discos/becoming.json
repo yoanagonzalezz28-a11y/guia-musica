@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2ndDhPpR5sSsbtlJtsXCqi",
-    "tituloEnSpotify": "Becoming (Music from the Netflix Original Documentary)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2ndDhPpR5sSsbtlJtsXCqi"
   },
   "id": "becoming",
   "titulo": "Becoming",
@@ -103,7 +101,7 @@
     {
       "musico": null,
       "nombre": "Sean Sonderegger",
-      "instrumento": "clarinete bajo, contrabass clarinete, soprano clarinete"
+      "instrumento": "clarinete bajo, clarinete contrabajo, clarinete soprano"
     },
     {
       "musico": "washington",
@@ -148,7 +146,7 @@
   ],
   "temas": [
     {
-      "titulo": "Shot Out Of A Cannon",
+      "titulo": "Shot Out of a Cannon",
       "duracion": 72
     },
     {
@@ -156,7 +154,7 @@
       "duracion": 128
     },
     {
-      "titulo": "Take In The Story",
+      "titulo": "Take in the Story",
       "duracion": 160
     },
     {
@@ -172,7 +170,7 @@
       "duracion": 103
     },
     {
-      "titulo": "Song For Fraser",
+      "titulo": "Song for Fraser",
       "duracion": 140
     },
     {
@@ -208,5 +206,7 @@
       "duracion": 164
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721606.ca.archive.org/0/items/mbid-06e7c844-0431-449a-b04d-a8ff7a2bf36c/mbid-06e7c844-0431-449a-b04d-a8ff7a2bf36c-29711365829_thumb250.jpg",
+  "temasEdicion": "06e7c844-0431-449a-b04d-a8ff7a2bf36c"
 }

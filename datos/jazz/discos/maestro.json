@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/79mk6M2T4akxGdPwK8X4tq",
-    "tituloEnSpotify": "Maestro",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/79mk6M2T4akxGdPwK8X4tq"
   },
   "id": "maestro",
   "titulo": "Maestro",
@@ -39,7 +37,7 @@
       "musico": null,
       "nombre": "David Duke",
       "instrumento": "corno",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
@@ -63,7 +61,7 @@
       "musico": null,
       "nombre": "Don Menza",
       "instrumento": "saxo tenor",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
@@ -81,31 +79,31 @@
       "musico": null,
       "nombre": "Oscar Brashear",
       "instrumento": "trompeta",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
       "nombre": "Hymie Lewak",
       "instrumento": "piano",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
       "nombre": "John Heard",
       "instrumento": "bajo",
-      "nota": "temas 8"
+      "nota": "tema 8"
     },
     {
       "musico": null,
       "nombre": "William Henderson",
       "instrumento": "piano eléctrico",
-      "nota": "temas 8"
+      "nota": "tema 8"
     },
     {
       "musico": null,
       "nombre": "Sheila Wilkerson",
       "instrumento": "voz",
-      "nota": "temas 8"
+      "nota": "tema 8"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -127,5 +125,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición 9cf17982-b2a7-4364-af4f-bc670a9a6893 (1972)."
     }
-  ]
+  ],
+  "portada": "https://ia600807.us.archive.org/33/items/mbid-9cf17982-b2a7-4364-af4f-bc670a9a6893/mbid-9cf17982-b2a7-4364-af4f-bc670a9a6893-28286046870_thumb250.jpg"
 }

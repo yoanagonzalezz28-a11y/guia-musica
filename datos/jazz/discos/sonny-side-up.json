@@ -63,8 +63,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7xg5prvRYEtxfjSTKFAfIi",
-    "tituloEnSpotify": "Sonny Side Up"
+    "url": "https://open.spotify.com/album/7xg5prvRYEtxfjSTKFAfIi"
   },
   "ids": {
     "musicbrainz": "19f3ecb4-eef6-418c-8c01-da2c90ecf7c7",
@@ -92,25 +91,27 @@
   ],
   "temas": [
     {
-      "titulo": "On The Sunny Side Of The Street",
-      "duracion": 344
+      "titulo": "On the Sunny Side of the Street",
+      "duracion": 342
     },
     {
       "titulo": "The Eternal Triangle",
-      "duracion": 857
+      "duracion": 853
     },
     {
       "titulo": "After Hours",
-      "duracion": 744
+      "duracion": 741
     },
     {
       "titulo": "I Know That You Know",
       "duracion": 327
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos",
     "cuba"
-  ]
+  ],
+  "portada": "https://dn711207.ca.archive.org/0/items/mbid-9d4b4979-9b75-47cd-a40b-ba84b3712a57/mbid-9d4b4979-9b75-47cd-a40b-ba84b3712a57-1970621483_thumb250.jpg",
+  "temasEdicion": "9d4b4979-9b75-47cd-a40b-ba84b3712a57"
 }

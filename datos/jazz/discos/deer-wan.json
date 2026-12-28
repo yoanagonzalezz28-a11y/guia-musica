@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2eZ6pd2bselm1M1yD6gCnB",
-    "tituloEnSpotify": "Deer Wan",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2eZ6pd2bselm1M1yD6gCnB"
   },
   "id": "deer-wan",
   "titulo": "Deer Wan",
@@ -63,8 +61,8 @@
     {
       "musico": "towner",
       "nombre": "Ralph Towner",
-      "instrumento": "12 string guitarra",
-      "nota": "temas 2"
+      "instrumento": "guitarra de 12 cuerdas",
+      "nota": "tema 2"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -86,5 +84,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición 6c97afd9-696c-40a2-a65f-b751d14b78c1 (1978)."
     }
-  ]
+  ],
+  "portada": "https://dn710305.ca.archive.org/0/items/mbid-4bed6e36-eff2-4b75-80be-a4825802464e/mbid-4bed6e36-eff2-4b75-80be-a4825802464e-16586410418_thumb250.jpg"
 }

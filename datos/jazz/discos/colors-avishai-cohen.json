@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0JEfirLQoaO7Gkw44uZr2n",
-    "tituloEnSpotify": "Colors",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0JEfirLQoaO7Gkw44uZr2n"
   },
   "id": "colors-avishai-cohen",
   "titulo": "Colors",
@@ -151,7 +149,7 @@
     },
     {
       "titulo": "Shay Ke",
-      "duracion": 374
+      "duracion": 375
     },
     {
       "titulo": "Colors",
@@ -170,7 +168,7 @@
       "duracion": 301
     },
     {
-      "titulo": "IB4U",
+      "titulo": "I B 4 U",
       "duracion": 390
     },
     {
@@ -183,12 +181,14 @@
     },
     {
       "titulo": "Inner Frame",
-      "duracion": 247
+      "duracion": 249
     },
     {
       "titulo": "Voice",
       "duracion": 125
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800404.us.archive.org/12/items/mbid-b4f81c19-8f19-49a6-8039-fb8dbebf8178/mbid-b4f81c19-8f19-49a6-8039-fb8dbebf8178-31261076545_thumb250.jpg",
+  "temasEdicion": "b4f81c19-8f19-49a6-8039-fb8dbebf8178"
 }

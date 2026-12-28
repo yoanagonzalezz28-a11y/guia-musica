@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5ACpExXqOzvPtCe87PgTds",
-    "tituloEnSpotify": "Memoirs",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5ACpExXqOzvPtCe87PgTds"
   },
   "id": "memoirs",
   "titulo": "Memoirs",
@@ -82,7 +80,7 @@
       "duracion": 590
     },
     {
-      "titulo": "Monk's Dream",
+      "titulo": "Monk’s Dream",
       "duracion": 476
     },
     {
@@ -94,7 +92,7 @@
       "duracion": 469
     },
     {
-      "titulo": "This Is The Hour",
+      "titulo": "This Is the Hour",
       "duracion": 370
     },
     {
@@ -106,11 +104,11 @@
       "duracion": 586
     },
     {
-      "titulo": "Sting A Ring",
+      "titulo": "Sting a Ring",
       "duracion": 428
     },
     {
-      "titulo": "Blues For Josh",
+      "titulo": "Blues for Josh",
       "duracion": 328
     },
     {
@@ -118,5 +116,7 @@
       "duracion": 494
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721509.ca.archive.org/0/items/mbid-3a20ed3c-28bf-493b-86ba-ce85717a8a6b/mbid-3a20ed3c-28bf-493b-86ba-ce85717a8a6b-37641268130_thumb250.jpg",
+  "temasEdicion": "3a20ed3c-28bf-493b-86ba-ce85717a8a6b"
 }

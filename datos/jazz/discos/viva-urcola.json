@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1ydJLfU4VSULfIRi3UlDVi",
-    "tituloEnSpotify": "Viva",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1ydJLfU4VSULfIRi3UlDVi"
   },
   "id": "viva-urcola",
   "titulo": "Viva",
@@ -87,7 +85,7 @@
     "Trompeta con un grupo de jazz, en temas que cruzan el bebop con la música rioplatense y latina. Fue nominado a un Grammy. Es uno de los discos que el banco elige para conocer a Diego Urcola."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "e32eabac-2605-4086-bfab-0fdd55b0e0b3",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -103,5 +101,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721803.ca.archive.org/0/items/mbid-48aca375-8e29-471b-bd43-aeadb2b1f1cf/mbid-48aca375-8e29-471b-bd43-aeadb2b1f1cf-32425121023_thumb250.jpg"
 }

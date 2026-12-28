@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3I3uK5mo0uvj4TnSCxS2zk",
-    "tituloEnSpotify": "Historicity",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3I3uK5mo0uvj4TnSCxS2zk"
   },
   "id": "historicity",
   "titulo": "Historicity",
@@ -82,36 +80,38 @@
     },
     {
       "titulo": "Galang (Trio Riot Version)",
-      "duracion": 161
+      "duracion": 160
     },
     {
       "titulo": "Helix",
       "duracion": 240
     },
     {
-      "titulo": "Smoke Stack",
+      "titulo": "Smokestack",
       "duracion": 489
     },
     {
       "titulo": "Big Brother",
-      "duracion": 288
+      "duracion": 287
     },
     {
       "titulo": "Dogon A.D.",
-      "duracion": 560
+      "duracion": 559
     },
     {
-      "titulo": "Mystic Brew",
+      "titulo": "Mystic Brew (Trixation Version)",
       "duracion": 296
     },
     {
       "titulo": "Trident: 2010",
-      "duracion": 550
+      "duracion": 549
     },
     {
       "titulo": "Segment for Sentiment #2",
       "duracion": 243
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710207.ca.archive.org/0/items/mbid-9ef6614a-85bc-433d-a1c6-4eb5429645ec/mbid-9ef6614a-85bc-433d-a1c6-4eb5429645ec-28863542832_thumb250.jpg",
+  "temasEdicion": "4e169c6c-08d9-4112-abf2-55a07a77b5ff"
 }

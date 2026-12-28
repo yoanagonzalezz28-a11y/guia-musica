@@ -13,9 +13,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2PuGjoH27uUvzmG1creosK",
-    "tituloEnSpotify": "East Coasting (2014 - Remaster)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2PuGjoH27uUvzmG1creosK"
   },
   "id": "east-coasting",
   "titulo": "East Coasting",
@@ -92,29 +90,31 @@
   ],
   "temas": [
     {
-      "titulo": "Memories of You",
-      "duracion": 265
+      "titulo": "Memories of You (take 7)",
+      "duracion": 267
     },
     {
-      "titulo": "East Coasting",
-      "duracion": 310
+      "titulo": "East Coasting (take 4)",
+      "duracion": 313
     },
     {
-      "titulo": "West Coast Ghost",
-      "duracion": 625
+      "titulo": "West Coast Ghost (take 6)",
+      "duracion": 537
     },
     {
-      "titulo": "Celia",
-      "duracion": 470
+      "titulo": "Celia (take 5)",
+      "duracion": 425
     },
     {
-      "titulo": "Conversation",
-      "duracion": 327
+      "titulo": "Conversation (take 16)",
+      "duracion": 328
     },
     {
-      "titulo": "Fifty-First Street Blues",
-      "duracion": 345
+      "titulo": "Fifty-First Street Blues (take 4)",
+      "duracion": 346
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710608.ca.archive.org/0/items/mbid-4ff86025-6cec-49f2-b597-65a25066e3b8/mbid-4ff86025-6cec-49f2-b597-65a25066e3b8-2352503372_thumb250.jpg",
+  "temasEdicion": "4ff86025-6cec-49f2-b597-65a25066e3b8"
 }

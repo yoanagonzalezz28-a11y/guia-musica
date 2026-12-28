@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5oXtlidODVnOtsXUeIyZvl",
-    "tituloEnSpotify": "Fly or Die",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5oXtlidODVnOtsXUeIyZvl"
   },
   "id": "fly-or-die",
   "titulo": "Fly or Die",
@@ -104,7 +102,7 @@
       "duracion": 234
     },
     {
-      "titulo": "...Meanwhile",
+      "titulo": "…Meanwhile",
       "duracion": 170
     },
     {
@@ -132,9 +130,11 @@
       "duracion": 316
     },
     {
-      "titulo": "...Back at the Ranch",
+      "titulo": "…Back at the Ranch",
       "duracion": 91
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711408.ca.archive.org/0/items/mbid-963724fc-9726-43d3-a907-5ce9ee37a7ba/mbid-963724fc-9726-43d3-a907-5ce9ee37a7ba-36277657800_thumb250.jpg",
+  "temasEdicion": "5c651ec2-b964-43d5-9cec-613503253dda"
 }

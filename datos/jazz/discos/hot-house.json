@@ -19,9 +19,7 @@
   "lugar": "Criteria Studios y Sandoval Studios, Miami; New River Studios, Fort Lauderdale",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1FShAA4Dn7jdExYauMrBu2",
-    "tituloEnSpotify": "Hot House",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1FShAA4Dn7jdExYauMrBu2"
   },
   "id": "hot-house",
   "titulo": "Hot House",
@@ -167,7 +165,7 @@
       "duracion": 353
     },
     {
-      "titulo": "Rhythm of Our World",
+      "titulo": "Rhythm of our World",
       "duracion": 313
     },
     {
@@ -207,5 +205,7 @@
       "duracion": 211
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721603.ca.archive.org/0/items/mbid-c1d7189a-bade-4bbf-87f7-bb36d5519f8d/mbid-c1d7189a-bade-4bbf-87f7-bb36d5519f8d-30568901902_thumb250.jpg",
+  "temasEdicion": "c1d7189a-bade-4bbf-87f7-bb36d5519f8d"
 }

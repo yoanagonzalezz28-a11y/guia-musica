@@ -13,9 +13,7 @@
   "lugar": "Mad Hatter Studios, Los Ángeles",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/09uawnI3lgypaKFcqw7VNK",
-    "tituloEnSpotify": "Three Quartets",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/09uawnI3lgypaKFcqw7VNK"
   },
   "id": "three-quartets",
   "titulo": "Three Quartets",
@@ -83,20 +81,22 @@
   "temas": [
     {
       "titulo": "Quartet No. 1",
-      "duracion": 611
+      "duracion": 609
     },
     {
-      "titulo": "Quartets No. 3 & 2",
-      "duracion": 577
+      "titulo": "Quartet No. 3",
+      "duracion": 576
     },
     {
-      "titulo": "Quartet No. 2, Part 1 (dedicated to Duke Ellington)",
-      "duracion": 428
+      "titulo": "Quartet No. 2, Part 1",
+      "duracion": 425
     },
     {
-      "titulo": "Quartet No. 2, Part 2 (dedicated to John Coltrane)",
-      "duracion": 711
+      "titulo": "Quartet No. 2, Part 2",
+      "duracion": 708
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710806.ca.archive.org/0/items/mbid-1b21fc8b-fa59-442e-91e8-0cf59e28dd36/mbid-1b21fc8b-fa59-442e-91e8-0cf59e28dd36-8617785651_thumb250.jpg",
+  "temasEdicion": "1b21fc8b-fa59-442e-91e8-0cf59e28dd36"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6sfAnBHbBbI8Z4NEDpXycZ",
-    "tituloEnSpotify": "Afro-Cuban (Rudy Van Gelder Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6sfAnBHbBbI8Z4NEDpXycZ"
   },
   "id": "afro-cuban",
   "titulo": "Afro-Cuban",
@@ -118,41 +116,23 @@
   ],
   "temas": [
     {
-      "titulo": "Afrodisia - Remastered/Rudy Van Gelder Edition",
-      "duracion": 306
+      "titulo": "Minor's Holiday",
+      "duracion": 267
     },
     {
-      "titulo": "Lotus Flower - Rudy Van Gelder Edition/2007 Digital Remaster",
+      "titulo": "Lotus Flower",
       "duracion": 257
     },
     {
-      "titulo": "Minors Holiday - Rudy Van Gelder Edition/2007 Digital Remaster",
-      "duracion": 268
+      "titulo": "Afrodisia",
+      "duracion": 306
     },
     {
-      "titulo": "Basheer's Dream - Rudy Van Gelder Edition/2007 Digital Remaster",
+      "titulo": "Basheer's Dream",
       "duracion": 303
-    },
-    {
-      "titulo": "K.D.'s Motion - Rudy Van Gelder Edition/2007 Digital Remaster",
-      "duracion": 329
-    },
-    {
-      "titulo": "La Villa - Rudy Van Gelder Edition/2007 Digital Remaster",
-      "duracion": 324
-    },
-    {
-      "titulo": "Venita's Dance - Rudy Van Gelder Edition/2007 Digital Remaster",
-      "duracion": 322
-    },
-    {
-      "titulo": "K.D.'s Cab Ride - Rudy Van Gelder Edition; 2007 Digital Remaster",
-      "duracion": 372
-    },
-    {
-      "titulo": "Minors Holiday - Alternate Take/ Rudy Van Gelder Edition/ 2007 Digital Remaster",
-      "duracion": 264
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710605.ca.archive.org/0/items/mbid-d4336584-72a1-417d-8b80-8a5df5099d85/mbid-d4336584-72a1-417d-8b80-8a5df5099d85-2577518483_thumb250.jpg",
+  "temasEdicion": "822c1801-8c10-428f-95e1-32941de6ed5f"
 }

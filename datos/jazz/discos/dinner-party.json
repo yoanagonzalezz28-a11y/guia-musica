@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4Wq9dC08uEtSuGc8mFwC3r",
-    "tituloEnSpotify": "Dinner Party",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4Wq9dC08uEtSuGc8mFwC3r"
   },
   "id": "dinner-party",
   "titulo": "Dinner Party",
@@ -43,7 +41,7 @@
     {
       "musico": "glasper",
       "nombre": "Robert Glasper",
-      "instrumento": "piano, wurlitzer piano eléctrico, piano eléctrico Rhodes, Minimoog"
+      "instrumento": "piano, piano eléctrico Wurlitzer, piano eléctrico Rhodes, Minimoog"
     },
     {
       "musico": "terrace-martin",
@@ -90,33 +88,35 @@
   ],
   "temas": [
     {
-      "titulo": "Sleepless Nights (feat. Phoelix)",
+      "titulo": "Sleepless Nights",
       "duracion": 179
     },
     {
-      "titulo": "Love You Bad (feat. Phoelix)",
+      "titulo": "Love You Bad",
       "duracion": 168
     },
     {
-      "titulo": "From My Heart and My Soul (feat. Phoelix)",
+      "titulo": "From My Heart and My Soul",
       "duracion": 150
     },
     {
       "titulo": "First Responders",
-      "duracion": 290
+      "duracion": 289
     },
     {
-      "titulo": "The Mighty Tree (feat. Kamasi Washington)",
-      "duracion": 175
+      "titulo": "The Mighty Tree",
+      "duracion": 174
     },
     {
-      "titulo": "Freeze Tag (feat. Phoelix)",
-      "duracion": 192
+      "titulo": "Freeze Tag",
+      "duracion": 191
     },
     {
       "titulo": "LUV U",
-      "duracion": 230
+      "duracion": 229
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710203.ca.archive.org/0/items/mbid-9543dc91-e7f6-44c1-add4-e743007ec418/mbid-9543dc91-e7f6-44c1-add4-e743007ec418-44330794961_thumb250.jpg",
+  "temasEdicion": "9543dc91-e7f6-44c1-add4-e743007ec418"
 }

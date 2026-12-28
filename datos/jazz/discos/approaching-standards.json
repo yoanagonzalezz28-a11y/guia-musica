@@ -15,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1OGhqJimAFVAtyX7PKbakD",
-    "tituloEnSpotify": "Approaching Standards",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1OGhqJimAFVAtyX7PKbakD"
   },
   "id": "approaching-standards",
   "titulo": "Approaching Standards",
@@ -40,13 +38,13 @@
       "musico": null,
       "nombre": "Scott Colley",
       "instrumento": "bajo",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Al Foster",
       "instrumento": "batería",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
@@ -58,7 +56,7 @@
       "musico": null,
       "nombre": "John Hicks",
       "instrumento": "piano",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
@@ -82,7 +80,7 @@
       "musico": null,
       "nombre": "Frank Lacy",
       "instrumento": "trombón",
-      "nota": "temas 8"
+      "nota": "tema 8"
     },
     {
       "musico": null,
@@ -94,7 +92,7 @@
       "musico": null,
       "nombre": "Ron Blake",
       "instrumento": "saxo",
-      "nota": "temas 9"
+      "nota": "tema 9"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -119,28 +117,28 @@
   ],
   "temas": [
     {
-      "titulo": "Easy To Remember",
-      "duracion": 370
+      "titulo": "Easy to Remember",
+      "duracion": 373
     },
     {
       "titulo": "Ruby My Dear",
-      "duracion": 372
+      "duracion": 373
     },
     {
       "titulo": "Whisper Not",
       "duracion": 462
     },
     {
-      "titulo": "What's New",
-      "duracion": 317
+      "titulo": "What’s New",
+      "duracion": 316
     },
     {
-      "titulo": "September In the Rain",
-      "duracion": 453
+      "titulo": "September in the Rain",
+      "duracion": 455
     },
     {
-      "titulo": "You Don't Know What Love Is",
-      "duracion": 387
+      "titulo": "You Don’t Know What Love Is",
+      "duracion": 386
     },
     {
       "titulo": "End of a Love Affair",
@@ -148,16 +146,18 @@
     },
     {
       "titulo": "Things We Did Last Summer",
-      "duracion": 344
+      "duracion": 342
     },
     {
-      "titulo": "Everything I Have Is Yours/Dedicated To You",
-      "duracion": 291
+      "titulo": "Everything I Have Is Yours",
+      "duracion": 290
     },
     {
       "titulo": "My Shining Hour",
-      "duracion": 376
+      "duracion": 375
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721808.ca.archive.org/0/items/mbid-a0ae689e-4ba9-4978-9e64-422ce5269c8b/mbid-a0ae689e-4ba9-4978-9e64-422ce5269c8b-35561957149_thumb250.jpg",
+  "temasEdicion": "a6b43305-df7e-482e-b547-49fcb836b27b"
 }

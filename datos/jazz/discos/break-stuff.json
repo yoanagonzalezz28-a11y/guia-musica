@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0aL4U6bB2j0uaLMVj2stmD",
-    "tituloEnSpotify": "Break Stuff",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0aL4U6bB2j0uaLMVj2stmD"
   },
   "id": "break-stuff",
   "titulo": "Break Stuff",
@@ -82,7 +80,7 @@
     },
     {
       "titulo": "Diptych",
-      "duracion": 408
+      "duracion": 407
     },
     {
       "titulo": "Hood",
@@ -94,15 +92,15 @@
     },
     {
       "titulo": "Taking Flight",
-      "duracion": 436
+      "duracion": 435
     },
     {
       "titulo": "Blood Count",
-      "duracion": 275
+      "duracion": 274
     },
     {
       "titulo": "Break Stuff",
-      "duracion": 327
+      "duracion": 326
     },
     {
       "titulo": "Mystery Woman",
@@ -114,12 +112,14 @@
     },
     {
       "titulo": "Countdown",
-      "duracion": 358
+      "duracion": 357
     },
     {
       "titulo": "Wrens",
-      "duracion": 408
+      "duracion": 407
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710005.ca.archive.org/0/items/mbid-1495ccd5-b6b6-47d1-9ae6-2a04d9150d8c/mbid-1495ccd5-b6b6-47d1-9ae6-2a04d9150d8c-28863399323_thumb250.jpg",
+  "temasEdicion": "1495ccd5-b6b6-47d1-9ae6-2a04d9150d8c"
 }

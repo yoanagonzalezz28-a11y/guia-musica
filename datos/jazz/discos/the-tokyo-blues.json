@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5Dv1TQLSP6dipg87qpI8pc",
-    "tituloEnSpotify": "The Tokyo Blues (Remastered)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5Dv1TQLSP6dipg87qpI8pc"
   },
   "id": "the-tokyo-blues",
   "titulo": "The Tokyo Blues",
@@ -90,11 +88,11 @@
   "temas": [
     {
       "titulo": "Too Much Sake",
-      "duracion": 408
+      "duracion": 409
     },
     {
       "titulo": "Sayonara Blues",
-      "duracion": 734
+      "duracion": 730
     },
     {
       "titulo": "The Tokyo Blues",
@@ -106,8 +104,10 @@
     },
     {
       "titulo": "Ah! So",
-      "duracion": 428
+      "duracion": 425
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710207.ca.archive.org/0/items/mbid-0da71236-db75-48d2-9352-3f12317d1907/mbid-0da71236-db75-48d2-9352-3f12317d1907-26323814339_thumb250.jpg",
+  "temasEdicion": "0da71236-db75-48d2-9352-3f12317d1907"
 }

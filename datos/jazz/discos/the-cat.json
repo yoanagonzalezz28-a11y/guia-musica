@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6CvGnsHhBjVvGKgmIkpLMs",
-    "tituloEnSpotify": "The Cat",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6CvGnsHhBjVvGKgmIkpLMs"
   },
   "id": "the-cat",
   "titulo": "The Cat",
@@ -176,36 +174,38 @@
   "temas": [
     {
       "titulo": "Theme From \"Joy House\"",
-      "duracion": 278
+      "duracion": 281
     },
     {
-      "titulo": "The Cat",
-      "duracion": 204
+      "titulo": "The Cat (From The Motion Picture \"Joy House\")",
+      "duracion": 207
     },
     {
       "titulo": "Basin Street Blues",
-      "duracion": 239
+      "duracion": 242
     },
     {
       "titulo": "Main Title From \"The Carpetbaggers\"",
-      "duracion": 237
+      "duracion": 240
     },
     {
       "titulo": "Chicago Serenade",
-      "duracion": 237
+      "duracion": 240
     },
     {
       "titulo": "St. Louis Blues",
-      "duracion": 197
+      "duracion": 200
     },
     {
       "titulo": "Delon's Blues",
-      "duracion": 287
+      "duracion": 290
     },
     {
       "titulo": "Blues In The Night",
-      "duracion": 286
+      "duracion": 289
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710102.ca.archive.org/0/items/mbid-83d24a39-a98f-44f0-a686-167da9f1ac87/mbid-83d24a39-a98f-44f0-a686-167da9f1ac87-38041664246_thumb250.jpg",
+  "temasEdicion": "83d24a39-a98f-44f0-a686-167da9f1ac87"
 }

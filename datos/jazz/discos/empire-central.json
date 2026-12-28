@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/17sDfQwRab5dr2aVsgu1IA",
-    "tituloEnSpotify": "Empire Central",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/17sDfQwRab5dr2aVsgu1IA"
   },
   "id": "empire-central",
   "titulo": "Empire Central",
@@ -42,9 +40,8 @@
     },
     {
       "musico": null,
-      "nombre": "Michael League –&nbsp;electric bass",
-      "instrumento": "10, 12, 16), Minimoog model d bajo",
-      "nota": "temas 1, 11"
+      "nombre": "Michael League",
+      "instrumento": "bajo eléctrico, bajo Minimoog Model D"
     },
     {
       "musico": null,
@@ -54,8 +51,8 @@
     {
       "musico": null,
       "nombre": "Mark Lettieri",
-      "instrumento": "guitarra eléctrica, baritone guitarra",
-      "nota": "temas 1"
+      "instrumento": "guitarra eléctrica, guitarra barítono",
+      "nota": "tema 1"
     },
     {
       "musico": null,
@@ -65,36 +62,36 @@
     {
       "musico": null,
       "nombre": "Justin Stanton",
-      "instrumento": "wurlitzer/prophet 10/Minimoog model d, trompeta, piano eléctrico Rhodes mark 8, yamaha cp70",
+      "instrumento": "piano eléctrico Wurlitzer/Prophet-10/Minimoog Model D, trompeta, piano eléctrico Rhodes Mark 8, Yamaha CP70",
       "nota": "temas 1, 2, 4, 8, 10, 12, 14, 16, 7, 3, 11, 13, 5, 6"
     },
     {
       "musico": null,
       "nombre": "Bobby Sparks",
-      "instrumento": "hammond b3 órgano, arp string ensemble, Minimoog model d, hohner d6 clavinet"
+      "instrumento": "órgano Hammond B3, ARP String Ensemble, Minimoog Model D, clavinet Hohner D6"
     },
     {
       "musico": null,
       "nombre": "Shaun Martin",
-      "instrumento": "talkbox, vocoder, Moog little phatty, korg kronos, Mellotron, piano eléctrico Rhodes mark 8, hammond b3 órgano",
+      "instrumento": "talkbox, vocoder, Moog Little Phatty, Korg Kronos, Mellotron, piano eléctrico Rhodes Mark 8, órgano Hammond B3",
       "nota": "temas 2, 5, 7, 9, 16, 1, 6, 8"
     },
     {
       "musico": "bill-laurance",
       "nombre": "Bill Laurance",
-      "instrumento": "piano eléctrico Rhodes mark 8/yamaha cp70/Minimoog model d, Mellotron, prophet 10, hohner d6 clavinet, expressive osmose",
+      "instrumento": "piano eléctrico Rhodes Mark 8/Yamaha CP70/Minimoog Model D, Mellotron, Prophet-10, clavinet Hohner D6, Expressive Osmose",
       "nota": "temas 2, 5, 7, 10, 12, 14, 16, 6, 11, 1, 13, 15"
     },
     {
       "musico": null,
       "nombre": "Bernard Wright",
-      "instrumento": "wurlitzer/prophet 10/Minimoog model d",
-      "nota": "temas 6"
+      "instrumento": "piano eléctrico Wurlitzer/Prophet-10/Minimoog Model D",
+      "nota": "tema 6"
     },
     {
       "musico": null,
-      "nombre": "Mike \"Maz\" Maher –&nbsp;trumpet",
-      "instrumento": "fliscorno"
+      "nombre": "Mike \"Maz\" Maher",
+      "instrumento": "trompeta, fliscorno"
     },
     {
       "musico": null,
@@ -114,9 +111,8 @@
     },
     {
       "musico": null,
-      "nombre": "Larnell Lewis –&nbsp;drum set",
-      "instrumento": "finger cymbals",
-      "nota": "temas 4"
+      "nombre": "Larnell Lewis",
+      "instrumento": "batería, crótalos"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -127,7 +123,7 @@
     "Temas con mucho groove y teclados, con referencias al soul y al funk de Dallas. Se grabó en vivo con público en Dallas, cerca de donde se formó el grupo, como un homenaje a la música de esa ciudad. Está entre los discos esenciales de Snarky Puppy."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1b8f8ac7-9afb-4693-846b-d13b8768d374",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Empire_Central"
@@ -138,5 +134,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Empire Central\"."
     }
-  ]
+  ],
+  "portada": "https://dn721609.ca.archive.org/0/items/mbid-0de82b27-10de-45c3-8ead-3390bb5ce9f1/mbid-0de82b27-10de-45c3-8ead-3390bb5ce9f1-32861478346_thumb250.jpg"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3SV9GwM6bs5vQKcPw8PtIi",
-    "tituloEnSpotify": "A Cosmic Rhythm With Each Stroke",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3SV9GwM6bs5vQKcPw8PtIi"
   },
   "id": "a-cosmic-rhythm-with-each-stroke",
   "titulo": "A Cosmic Rhythm with Each Stroke",
@@ -96,7 +94,7 @@
       "duracion": 355
     },
     {
-      "titulo": "A Cosmic Rhythm With Each Stroke: Notes On Water",
+      "titulo": "A Cosmic Rhythm With Each Stroke: Notes on Water",
       "duracion": 478
     },
     {
@@ -104,5 +102,7 @@
       "duracion": 504
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600402.us.archive.org/20/items/mbid-0c0f53e1-faf1-4bb3-a36e-e84ec7ae80f7/mbid-0c0f53e1-faf1-4bb3-a36e-e84ec7ae80f7-13068794443_thumb250.jpg",
+  "temasEdicion": "0c0f53e1-faf1-4bb3-a36e-e84ec7ae80f7"
 }

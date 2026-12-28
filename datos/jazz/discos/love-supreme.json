@@ -13,8 +13,7 @@
   "lugar": "Estudio Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5DXmUb5WnwvBeNJDgXx3sL",
-    "tituloEnSpotify": "A Love Supreme"
+    "url": "https://open.spotify.com/album/5DXmUb5WnwvBeNJDgXx3sL"
   },
   "id": "love-supreme",
   "titulo": "A Love Supreme",
@@ -76,17 +75,19 @@
   ],
   "temas": [
     {
-      "titulo": "A Love Supreme Part I: Acknowledgement",
-      "duracion": 470
+      "titulo": "A Love Supreme, Part 1: Acknowledgement",
+      "duracion": 468
     },
     {
-      "titulo": "A Love Supreme Part II - Resolution",
-      "duracion": 443
+      "titulo": "A Love Supreme, Part 2: Resolution",
+      "duracion": 445
     },
     {
-      "titulo": "A Love Supreme, Part III: Pursuance",
-      "duracion": 1074
+      "titulo": "A Love Supreme, Part 3: Pursuance / A Love Supreme, Part 4: Psalm",
+      "duracion": 1071
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710708.ca.archive.org/0/items/mbid-38ad8234-305a-4c5d-8286-c55fb5c0392a/mbid-38ad8234-305a-4c5d-8286-c55fb5c0392a-12686384195_thumb250.jpg",
+  "temasEdicion": "2d2b2557-5000-37ae-b18f-1fec5d66b67f"
 }

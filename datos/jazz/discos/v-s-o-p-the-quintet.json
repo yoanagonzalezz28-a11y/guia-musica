@@ -14,9 +14,7 @@
   "lugar": "Greek Theatre, Berkeley, y San Diego Civic Theatre, California",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5I4rXS3LKIm2omRjEUfAtP",
-    "tituloEnSpotify": "V.S.O.P. The Quintet (Live)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5I4rXS3LKIm2omRjEUfAtP"
   },
   "id": "v-s-o-p-the-quintet",
   "titulo": "V.S.O.P.: The Quintet",
@@ -69,7 +67,7 @@
     "Es el segundo gran quinteto de Miles Davis, pero con Freddie Hubbard en lugar de Miles. En plena época eléctrica, los cinco volvieron a los instrumentos de siempre y llenaron teatros enormes. Cada uno trae temas propios y Tony Williams toca como si se jugara la vida. Para subir el volumen con \"Byrdlike\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d7b992e0-b99a-3d95-a4c0-8ac37d48d2fc",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Quintet_(album)"
@@ -84,7 +82,7 @@
   "temas": [
     {
       "titulo": "One of a Kind",
-      "duracion": 555
+      "duracion": 553
     },
     {
       "titulo": "Third Plane",
@@ -92,28 +90,30 @@
     },
     {
       "titulo": "Jessica",
-      "duracion": 423
+      "duracion": 422
     },
     {
       "titulo": "Lawra",
-      "duracion": 582
+      "duracion": 583
     },
     {
-      "titulo": "Introduction of Players / Darts",
-      "duracion": 525
+      "titulo": "Introduction of Players, Darts",
+      "duracion": 519
     },
     {
       "titulo": "Dolores",
-      "duracion": 700
+      "duracion": 699
     },
     {
       "titulo": "Little Waltz",
-      "duracion": 574
+      "duracion": 571
     },
     {
       "titulo": "Byrdlike",
-      "duracion": 484
+      "duracion": 486
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710601.ca.archive.org/0/items/mbid-e3d3d4ab-107d-43fa-97cd-940621f725a2/mbid-e3d3d4ab-107d-43fa-97cd-940621f725a2-14657833710_thumb250.jpg",
+  "temasEdicion": "b0175d27-44b2-44e7-85cf-a7e5b03cfdf8"
 }

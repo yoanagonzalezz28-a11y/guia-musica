@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2OsPPGO7ClNHeIcviGMxks",
-    "tituloEnSpotify": "Heartplay",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2OsPPGO7ClNHeIcviGMxks"
   },
   "id": "heartplay",
   "titulo": "Heartplay",
@@ -69,36 +67,38 @@
   "temas": [
     {
       "titulo": "Anna",
-      "duracion": 236
+      "duracion": 239
     },
     {
       "titulo": "If...",
-      "duracion": 181
+      "duracion": 177
     },
     {
       "titulo": "La Pasionaria",
-      "duracion": 499
+      "duracion": 502
     },
     {
       "titulo": "Snow",
-      "duracion": 361
+      "duracion": 363
     },
     {
       "titulo": "Silence",
-      "duracion": 379
+      "duracion": 383
     },
     {
-      "titulo": "Child's Song",
-      "duracion": 482
+      "titulo": "Child’s Song",
+      "duracion": 486
     },
     {
       "titulo": "Nocturne",
-      "duracion": 154
+      "duracion": 159
     },
     {
       "titulo": "For Turiya",
-      "duracion": 675
+      "duracion": 673
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600701.us.archive.org/20/items/mbid-9724f658-d22b-4fb4-b077-510dcfa6ae0e/mbid-9724f658-d22b-4fb4-b077-510dcfa6ae0e-37466807147_thumb250.jpg",
+  "temasEdicion": "9724f658-d22b-4fb4-b077-510dcfa6ae0e"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3We243Gx3VD7ILsG8rk8IK",
-    "tituloEnSpotify": "Saudade",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3We243Gx3VD7ILsG8rk8IK"
   },
   "id": "saudade",
   "titulo": "Saudade",
@@ -104,7 +102,7 @@
     "El saxo barítono de Santos con una big band, en temas con ritmos afrobrasileños. Santos había sido maestro de músicos como Baden Powell en Río, y en los 70 grabó en Estados Unidos para Blue Note. Es uno de los discos que el banco elige para conocer a Moacir Santos."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "efdceed0-cd82-4b1a-9197-55a63c724bc8",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Saudade_(Moacir_Santos_album)"
@@ -115,5 +113,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Saudade (Moacir Santos album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn711209.ca.archive.org/0/items/mbid-b2383830-4f05-492e-b64b-32f534aed03e/mbid-b2383830-4f05-492e-b64b-32f534aed03e-10995682869_thumb250.jpg"
 }

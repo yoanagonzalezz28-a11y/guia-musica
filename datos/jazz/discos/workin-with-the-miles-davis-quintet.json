@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7buLIJn2VuqsVORghMEvli",
-    "tituloEnSpotify": "Workin' With The Miles Davis Quintet",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7buLIJn2VuqsVORghMEvli"
   },
   "id": "workin-with-the-miles-davis-quintet",
   "titulo": "Workin' with the Miles Davis Quintet",
@@ -84,36 +82,38 @@
   "temas": [
     {
       "titulo": "It Never Entered My Mind",
-      "duracion": 323
+      "duracion": 327
     },
     {
       "titulo": "Four",
-      "duracion": 433
+      "duracion": 437
     },
     {
       "titulo": "In Your Own Sweet Way",
-      "duracion": 343
+      "duracion": 347
     },
     {
-      "titulo": "The Theme - Take 1",
-      "duracion": 118
+      "titulo": "The Theme (take 1)",
+      "duracion": 121
     },
     {
       "titulo": "Trane's Blues",
-      "duracion": 512
+      "duracion": 516
     },
     {
       "titulo": "Ahmad's Blues",
-      "duracion": 444
+      "duracion": 448
     },
     {
       "titulo": "Half Nelson",
-      "duracion": 285
+      "duracion": 288
     },
     {
-      "titulo": "The Theme - Take 2",
-      "duracion": 64
+      "titulo": "The Theme (take 2)",
+      "duracion": 62
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710800.ca.archive.org/0/items/mbid-e4ca574c-ff93-4f69-ac82-b1f587d929b9/mbid-e4ca574c-ff93-4f69-ac82-b1f587d929b9-13529443685_thumb250.jpg",
+  "temasEdicion": "e0000954-ecfa-3410-9eb5-e666f5fc7012"
 }

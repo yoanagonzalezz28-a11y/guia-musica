@@ -13,9 +13,7 @@
   "lugar": "Village Vanguard, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0ehzMxNtB5utpINSc3cxjn",
-    "tituloEnSpotify": "Live At The Village Vanguard Again!",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0ehzMxNtB5utpINSc3cxjn"
   },
   "id": "live-at-the-village-vanguard-again",
   "titulo": "Live at the Village Vanguard Again!",
@@ -93,16 +91,18 @@
   "temas": [
     {
       "titulo": "Naima",
-      "duracion": 911
+      "duracion": 891
     },
     {
-      "titulo": "Introduction to My Favorite Things",
-      "duracion": 368
+      "titulo": "My Favorite Things (Introduction)",
+      "duracion": 309
     },
     {
       "titulo": "My Favorite Things",
-      "duracion": 1222
+      "duracion": 1255
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710205.ca.archive.org/0/items/mbid-cd1ef137-3965-48c9-814b-331a951545a7/mbid-cd1ef137-3965-48c9-814b-331a951545a7-29112996918_thumb250.jpg",
+  "temasEdicion": "ae1b20f5-e67d-43b3-b750-b0fc82e108e6"
 }

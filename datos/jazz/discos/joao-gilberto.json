@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5rFhRJLR6CDPSxwSPTONA4",
-    "tituloEnSpotify": "João Gilberto",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5rFhRJLR6CDPSxwSPTONA4"
   },
   "id": "joao-gilberto",
   "titulo": "João Gilberto",
@@ -59,7 +57,7 @@
     "El \"álbum blanco\": solo voz, guitarra y percusión mínima. Gilberto canta casi en voz baja y su guitarra marca el ritmo de la bossa, con apenas una percusión de fondo. Está entre los discos esenciales de João Gilberto."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "42f2d0a0-49ef-3870-90fc-b7ade889a002",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "João_Gilberto_(album)"
@@ -70,5 +68,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"João Gilberto (album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn710903.ca.archive.org/0/items/mbid-d380c129-9b54-4df0-884f-bf10c37bc640/mbid-d380c129-9b54-4df0-884f-bf10c37bc640-23339398711_thumb250.jpg"
 }

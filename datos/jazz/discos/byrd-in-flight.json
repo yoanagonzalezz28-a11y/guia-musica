@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/49MlyFg6P1eZKxe9xWPO8n",
-    "tituloEnSpotify": "Byrd In Flight (Remastered 2015)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/49MlyFg6P1eZKxe9xWPO8n"
   },
   "id": "byrd-in-flight",
   "titulo": "Byrd in Flight",
@@ -102,28 +100,30 @@
   "temas": [
     {
       "titulo": "Ghana",
-      "duracion": 439
+      "duracion": 443
     },
     {
       "titulo": "Little Boy Blue",
-      "duracion": 447
+      "duracion": 450
     },
     {
       "titulo": "Gate City",
-      "duracion": 303
+      "duracion": 306
     },
     {
       "titulo": "Lex",
-      "duracion": 456
+      "duracion": 460
     },
     {
       "titulo": "Bo",
-      "duracion": 393
+      "duracion": 396
     },
     {
       "titulo": "My Girl Shirl",
-      "duracion": 348
+      "duracion": 347
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721805.ca.archive.org/0/items/mbid-7ed73703-3091-48c4-95a0-93f8753ae439/mbid-7ed73703-3091-48c4-95a0-93f8753ae439-32244898607_thumb250.jpg",
+  "temasEdicion": "07ab0065-8af6-4342-8574-0a6b0cc03450"
 }

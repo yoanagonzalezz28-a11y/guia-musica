@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1q9Yh4EDALgMa8VYsI7bn5",
-    "tituloEnSpotify": "All Or Nothing At All",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1q9Yh4EDALgMa8VYsI7bn5"
   },
   "id": "all-or-nothing-at-all",
   "titulo": "All or Nothing at All",
@@ -114,52 +112,54 @@
   "temas": [
     {
       "titulo": "Do Nothin' Till You Hear From Me",
-      "duracion": 256
+      "duracion": 255
     },
     {
-      "titulo": "Cheek To Cheek",
-      "duracion": 217
+      "titulo": "Cheek to Cheek",
+      "duracion": 218
     },
     {
-      "titulo": "Ill Wind",
+      "titulo": "Ill Wind (You're Blowin' Me No Good)",
       "duracion": 377
     },
     {
       "titulo": "Speak Low",
-      "duracion": 268
+      "duracion": 269
     },
     {
-      "titulo": "I Wished On The Moon",
-      "duracion": 209
+      "titulo": "I Wished on the Moon",
+      "duracion": 208
     },
     {
       "titulo": "But Not For Me",
-      "duracion": 230
+      "duracion": 228
     },
     {
-      "titulo": "All Or Nothing At All",
-      "duracion": 343
+      "titulo": "All or Nothing at All",
+      "duracion": 341
     },
     {
       "titulo": "We'll Be Together Again",
-      "duracion": 267
+      "duracion": 264
     },
     {
       "titulo": "Sophisticated Lady",
-      "duracion": 292
+      "duracion": 291
     },
     {
-      "titulo": "April In Paris",
-      "duracion": 185
+      "titulo": "April in Paris",
+      "duracion": 186
     },
     {
       "titulo": "Say It Isn't So",
-      "duracion": 198
+      "duracion": 202
     },
     {
       "titulo": "Love Is Here To Stay",
-      "duracion": 222
+      "duracion": 221
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711209.ca.archive.org/0/items/mbid-856cfe04-abf4-4528-af11-19609a8dd77a/mbid-856cfe04-abf4-4528-af11-19609a8dd77a-3159349053_thumb250.jpg",
+  "temasEdicion": "7bc393ff-97bb-4b63-aa37-1f9f08430183"
 }

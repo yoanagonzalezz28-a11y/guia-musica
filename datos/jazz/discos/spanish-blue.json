@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6QwtHyTESBsx4ih7rYhU7s",
-    "tituloEnSpotify": "Spanish Blue",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6QwtHyTESBsx4ih7rYhU7s"
   },
   "id": "spanish-blue",
   "titulo": "Spanish Blue",
@@ -54,13 +52,13 @@
       "musico": null,
       "nombre": "Roland Hanna",
       "instrumento": "piano eléctrico, piano",
-      "nota": "temas tracks 1–3"
+      "nota": "temas 1–3"
     },
     {
       "musico": null,
       "nombre": "Leon Pendarvis",
       "instrumento": "piano eléctrico",
-      "nota": "temas track 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
@@ -70,7 +68,7 @@
     {
       "musico": "cobham",
       "nombre": "Billy Cobham",
-      "instrumento": "batería, field batería"
+      "instrumento": "batería, tambor de campaña"
     },
     {
       "musico": null,
@@ -101,20 +99,22 @@
   "temas": [
     {
       "titulo": "El Noche Sol",
-      "duracion": 358
+      "duracion": 360
     },
     {
       "titulo": "So What",
-      "duracion": 686
+      "duracion": 689
     },
     {
       "titulo": "Sabado Sombrero",
-      "duracion": 376
+      "duracion": 378
     },
     {
       "titulo": "Arkansas",
-      "duracion": 636
+      "duracion": 635
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711203.ca.archive.org/0/items/mbid-9d1def36-ff21-4284-926a-a14f9fd903d4/mbid-9d1def36-ff21-4284-926a-a14f9fd903d4-8160945386_thumb250.jpg",
+  "temasEdicion": "36b4e985-923b-49ca-b1d8-c3c7e8a17f54"
 }

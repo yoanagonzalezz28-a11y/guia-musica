@@ -15,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0WzAqVNNP4LNU5540k6kCR",
-    "tituloEnSpotify": "Last Tango in Paris (Original Motion Picture Soundtrack)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0WzAqVNNP4LNU5540k6kCR"
   },
   "id": "last-tango-in-paris",
   "titulo": "Last Tango in Paris",
@@ -80,7 +78,7 @@
     "La banda sonora de Bertolucci: el tango visto desde el saxo de Barbieri. Ganó un Grammy."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "2180f03f-85d1-3e07-8b65-ba41cab05036",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Last_Tango_in_Paris"
@@ -94,97 +92,51 @@
   ],
   "temas": [
     {
-      "titulo": "Last Tango in Paris - Ultimo Tango a Parigi (Titles)",
-      "duracion": 204
+      "titulo": "Ultimo Tango A Parigi (Tango)",
+      "duracion": 212
     },
     {
       "titulo": "Jeanne",
-      "duracion": 155
+      "duracion": 154
     },
     {
-      "titulo": "Para Mi Negra",
-      "duracion": 130
+      "titulo": "Para Mi Negra (Tango)",
+      "duracion": 126
     },
     {
-      "titulo": "Last Tango In Paris - 2nd Version",
-      "duracion": 224
+      "titulo": "Ultimo Tango A Parigi (Ballad)",
+      "duracion": 223
     },
     {
       "titulo": "Fake Ophelia",
-      "duracion": 179
+      "duracion": 177
     },
     {
-      "titulo": "Picture In the Rain",
-      "duracion": 113
+      "titulo": "Picture in the Rain",
+      "duracion": 111
     },
     {
-      "titulo": "Vuelta",
-      "duracion": 186
+      "titulo": "La Vuelta (Tango)",
+      "duracion": 184
     },
     {
       "titulo": "It's Over",
-      "duracion": 196
+      "duracion": 195
     },
     {
-      "titulo": "Un Largo Adios",
-      "duracion": 153
+      "titulo": "Un Largo Adios (Tango)",
+      "duracion": 152
     },
     {
       "titulo": "Why Did She Choose You?",
-      "duracion": 183
+      "duracion": 180
     },
     {
-      "titulo": "Last Tango In Paris (Jazz)",
-      "duracion": 345
-    },
-    {
-      "titulo": "Picture In the Rain - 2nd Version",
-      "duracion": 70
-    },
-    {
-      "titulo": "It's Over (2nd Version)",
-      "duracion": 76
-    },
-    {
-      "titulo": "Vuelta (2nd Version)",
-      "duracion": 88
-    },
-    {
-      "titulo": "Last Tango In Paris (3rd Version)",
-      "duracion": 102
-    },
-    {
-      "titulo": "Jeanne (2nd Version)",
-      "duracion": 143
-    },
-    {
-      "titulo": "Fake Ophelia (2nd Version)",
-      "duracion": 84
-    },
-    {
-      "titulo": "Last Tango In Paris (Jazz - 2nd Version)",
-      "duracion": 102
-    },
-    {
-      "titulo": "Last Tango In Paris (4th Version)",
-      "duracion": 182
-    },
-    {
-      "titulo": "Para Mi Negra (2nd Version)",
-      "duracion": 96
-    },
-    {
-      "titulo": "Last Tango In Paris (5th Version)",
-      "duracion": 94
-    },
-    {
-      "titulo": "Why Did She Choose You? (2nd Version)",
-      "duracion": 105
-    },
-    {
-      "titulo": "Last Tango In Paris (6th Version) - Finals",
-      "duracion": 353
+      "titulo": "Ultimo Tango A Parigi (Jazz Walzer)",
+      "duracion": 344
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720700.ca.archive.org/0/items/mbid-9cd6199c-9ab9-469f-9d28-afb6d09ebe29/mbid-9cd6199c-9ab9-469f-9d28-afb6d09ebe29-14656019612_thumb250.jpg",
+  "temasEdicion": "9cd6199c-9ab9-469f-9d28-afb6d09ebe29"
 }

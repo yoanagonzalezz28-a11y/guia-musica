@@ -57,8 +57,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6P3jzdPK5VMbzuJ2HcRt9y",
-    "tituloEnSpotify": "Time Out"
+    "url": "https://open.spotify.com/album/6P3jzdPK5VMbzuJ2HcRt9y"
   },
   "ids": {
     "musicbrainz": "035a7881-3e2c-39d2-b110-fe26a4de94e5",
@@ -80,33 +79,35 @@
   ],
   "temas": [
     {
-      "titulo": "Blue Rondo à la Turk",
-      "duracion": 404
+      "titulo": "Blue Rondo A La Turk",
+      "duracion": 406
     },
     {
       "titulo": "Strange Meadow Lark",
-      "duracion": 442
+      "duracion": 443
     },
     {
       "titulo": "Take Five",
-      "duracion": 324
+      "duracion": 323
     },
     {
-      "titulo": "Three to Get Ready",
-      "duracion": 324
+      "titulo": "Three To Get Ready",
+      "duracion": 323
     },
     {
       "titulo": "Kathy's Waltz",
-      "duracion": 288
+      "duracion": 291
     },
     {
       "titulo": "Everybody's Jumpin'",
-      "duracion": 263
+      "duracion": 264
     },
     {
-      "titulo": "Pick up Sticks",
-      "duracion": 256
+      "titulo": "Pick Up Sticks",
+      "duracion": 260
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600703.us.archive.org/26/items/mbid-12aa8a07-6bb7-4b8d-9857-50fa9f2e7c13/mbid-12aa8a07-6bb7-4b8d-9857-50fa9f2e7c13-29462664186_thumb250.jpg",
+  "temasEdicion": "08051d23-d6ed-4515-b176-3f2a6d67fcd4"
 }

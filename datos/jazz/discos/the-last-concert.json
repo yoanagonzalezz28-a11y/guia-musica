@@ -14,9 +14,7 @@
   "lugar": "Avery Fisher Hall, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4SQ03iwnOPvzgClDLWS5oZ",
-    "tituloEnSpotify": "The Complete Last Concert",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4SQ03iwnOPvzgClDLWS5oZ"
   },
   "id": "the-last-concert",
   "titulo": "The Last Concert",
@@ -69,7 +67,7 @@
     "Su despedida en el Avery Fisher Hall: el cuarteto repasa su historia con una precisión intacta. El MJQ toca su repertorio en vivo, con vibráfono, piano, contrabajo y batería. Es uno de los discos que el banco elige para conocer a Modern Jazz Quartet."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "80e2f67c-0fa0-3fca-ba33-12752a805984",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Complete_Last_Concert"
@@ -83,93 +81,63 @@
   ],
   "temas": [
     {
-      "titulo": "Softly as in a Morning Sunrise - Live at Lincoln Center",
-      "duracion": 386
+      "titulo": "Softly, as in a Morning Sunrise",
+      "duracion": 390
     },
     {
-      "titulo": "The Cylinder - Live at Lincoln Center",
+      "titulo": "The Cylinder",
       "duracion": 330
     },
     {
-      "titulo": "Summertime - Live at Lincoln Center",
-      "duracion": 358
+      "titulo": "Summertime",
+      "duracion": 471
     },
     {
-      "titulo": "Really True Blues - Live at Lincoln Center",
-      "duracion": 329
-    },
-    {
-      "titulo": "What's New? - Live at Lincoln Center",
-      "duracion": 434
-    },
-    {
-      "titulo": "Blues in a Minor - Live at Lincoln Center",
-      "duracion": 469
-    },
-    {
-      "titulo": "Confirmation - Live at Lincoln Center",
-      "duracion": 295
-    },
-    {
-      "titulo": "'Round Midnight - Live at Lincoln Center",
-      "duracion": 456
-    },
-    {
-      "titulo": "Night in Tunisia - Live at Lincoln Center",
-      "duracion": 322
-    },
-    {
-      "titulo": "Tears from the Children - Live at Lincoln Center",
-      "duracion": 303
-    },
-    {
-      "titulo": "Blues in H (B) - Live at Lincoln Center",
-      "duracion": 330
-    },
-    {
-      "titulo": "England's Carol - Live at Lincoln Center",
+      "titulo": "Trav'lin'",
       "duracion": 342
     },
     {
-      "titulo": "The Golden Striker - Live at Lincoln Center",
-      "duracion": 328
+      "titulo": "Blues in A Minor",
+      "duracion": 470
     },
     {
-      "titulo": "One Never Knows - Live at Lincoln Center",
-      "duracion": 445
+      "titulo": "One Never Knows",
+      "duracion": 450
     },
     {
-      "titulo": "Trav'lin' - Live at Lincoln Center",
-      "duracion": 340
+      "titulo": "Bags' Groove",
+      "duracion": 406
     },
     {
-      "titulo": "Skating in Central Park - Live at Lincoln Center",
-      "duracion": 386
+      "titulo": "Confirmation",
+      "duracion": 297
     },
     {
-      "titulo": "The Legendary Profile",
-      "duracion": 272
+      "titulo": "'Round Midnight",
+      "duracion": 459
     },
     {
-      "titulo": "Concierto De Aranjuez",
-      "duracion": 652
+      "titulo": "A Night in Tunisia",
+      "duracion": 324
     },
     {
-      "titulo": "The Jasmine Tree - Live at Lincoln Center",
-      "duracion": 248
+      "titulo": "The Golden Striker",
+      "duracion": 330
     },
     {
-      "titulo": "In Memoriam - Live at Lincoln Center",
-      "duracion": 1009
+      "titulo": "Skating in Central Park",
+      "duracion": 397
     },
     {
-      "titulo": "Django - Live at Lincoln Center",
-      "duracion": 363
+      "titulo": "Django",
+      "duracion": 376
     },
     {
-      "titulo": "Bags' Groove - Live at Lincoln Center",
-      "duracion": 400
+      "titulo": "What's New?",
+      "duracion": 435
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721904.ca.archive.org/0/items/mbid-73ccbaf8-db52-4480-9f30-a4ca4b8f863e/mbid-73ccbaf8-db52-4480-9f30-a4ca4b8f863e-30263830193_thumb250.jpg",
+  "temasEdicion": "6df17728-ced8-4a87-ab3d-0b0677b6d337"
 }

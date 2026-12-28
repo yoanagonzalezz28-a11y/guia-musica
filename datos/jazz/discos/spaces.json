@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3yWMiTJMsc40mrOmiz3JFr",
-    "tituloEnSpotify": "Spaces",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3yWMiTJMsc40mrOmiz3JFr"
   },
   "id": "spaces",
   "titulo": "Spaces",
@@ -50,7 +48,7 @@
       "musico": "corea",
       "nombre": "Chick Corea",
       "instrumento": "piano eléctrico",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": "vitous",
@@ -67,7 +65,7 @@
     {
       "musico": null,
       "nombre": "Paul Berkowitz",
-      "instrumento": "assistant"
+      "instrumento": "asistente"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -78,7 +76,7 @@
     "Con John McLaughlin y Chick Corea: duelo de guitarras eléctricas. Coryell toca la guitarra con McLaughlin, Corea, Miroslav Vitouš y Billy Cobham, en un jazz eléctrico temprano. En la ficha de Larry Coryell es el disco que representa la etapa \"Fusión\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "88d4da51-4c28-33ce-8e5d-d0ab7c22668c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Spaces_(Larry_Coryell_album)"
@@ -89,5 +87,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Spaces (Larry Coryell album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn710304.ca.archive.org/0/items/mbid-b698755f-72fc-446d-87ae-6f3aa7d6582d/mbid-b698755f-72fc-446d-87ae-6f3aa7d6582d-16724359663_thumb250.jpg"
 }

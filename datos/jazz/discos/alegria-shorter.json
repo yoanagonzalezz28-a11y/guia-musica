@@ -13,9 +13,7 @@
   "lugar": "Hollywood y Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0Gsc2yc178lgc0gKA5GlXH",
-    "tituloEnSpotify": "Alegría",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0Gsc2yc178lgc0gKA5GlXH"
   },
   "id": "alegria-shorter",
   "titulo": "Alegría",
@@ -248,19 +246,19 @@
   "temas": [
     {
       "titulo": "Sacajawea",
-      "duracion": 460
+      "duracion": 461
     },
     {
       "titulo": "Serenata",
-      "duracion": 367
+      "duracion": 370
     },
     {
       "titulo": "Vendiendo Alegría",
-      "duracion": 421
+      "duracion": 423
     },
     {
       "titulo": "Bachianas Brasileiras No. 5",
-      "duracion": 358
+      "duracion": 360
     },
     {
       "titulo": "Angola",
@@ -271,21 +269,23 @@
       "duracion": 110
     },
     {
-      "titulo": "She Moves Through The Fair",
-      "duracion": 278
+      "titulo": "She Moves Through the Fair",
+      "duracion": 280
     },
     {
       "titulo": "Orbits",
-      "duracion": 367
+      "duracion": 369
     },
     {
       "titulo": "12th Century Carol",
-      "duracion": 363
+      "duracion": 364
     },
     {
       "titulo": "Capricorn II",
       "duracion": 360
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721909.ca.archive.org/0/items/mbid-c9f60ce6-688e-4482-a553-7a5cdfcd3f14/mbid-c9f60ce6-688e-4482-a553-7a5cdfcd3f14-37298555511_thumb250.jpg",
+  "temasEdicion": "9e13efd8-8088-4b0e-a53d-7fede77f9e97"
 }

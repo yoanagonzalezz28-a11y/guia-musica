@@ -14,9 +14,7 @@
   "lugar": "Studio Marcadet, La Plaine Saint-Denis, y Clinton Recording Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2DGmySyHoazP3A6oYdPUvL",
-    "tituloEnSpotify": "The Essence, Pt. 1",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2DGmySyHoazP3A6oYdPUvL"
   },
   "id": "the-essence-part-one",
   "titulo": "The Essence, Part One",
@@ -77,7 +75,7 @@
     "Jamal ya había pasado los 60 y toca con un hambre de veinteañero. Sigue siendo el maestro del silencio: deja un hueco, espera, y cuando vuelve te sacude con las dos manos. En \"The Essence\" y en \"Autumn Leaves\" se suma el saxo de George Coleman, y la banda se pone a hervir."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "ab18774e-691f-30b3-89c2-3695fa44d639",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "The_Essence_Part_One"
@@ -92,27 +90,27 @@
   "temas": [
     {
       "titulo": "Flight",
-      "duracion": 392
+      "duracion": 389
     },
     {
       "titulo": "Toulouse",
-      "duracion": 416
+      "duracion": 415
     },
     {
       "titulo": "The Essence",
-      "duracion": 614
+      "duracion": 610
     },
     {
-      "titulo": "Lover Man",
-      "duracion": 349
+      "titulo": "Lover Man (Oh, Where Can You Be?)",
+      "duracion": 345
     },
     {
       "titulo": "Catalina",
-      "duracion": 404
+      "duracion": 400
     },
     {
       "titulo": "Autumn Leaves",
-      "duracion": 418
+      "duracion": 416
     },
     {
       "titulo": "Street of Dreams",
@@ -120,8 +118,10 @@
     },
     {
       "titulo": "Bahia",
-      "duracion": 395
+      "duracion": 394
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710002.ca.archive.org/0/items/mbid-0cef2e35-f28c-4f2f-be49-865a893ff5fe/mbid-0cef2e35-f28c-4f2f-be49-865a893ff5fe-38913555691_thumb250.jpg",
+  "temasEdicion": "0cef2e35-f28c-4f2f-be49-865a893ff5fe"
 }

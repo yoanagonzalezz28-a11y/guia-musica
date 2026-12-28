@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2cJWQAk9sccjbvKqLMti7t",
-    "tituloEnSpotify": "Luys I Luso",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2cJWQAk9sccjbvKqLMti7t"
   },
   "id": "luys-i-luso",
   "titulo": "Luys i Luso",
@@ -59,7 +57,7 @@
     "Hamasyan toca el piano con el Yerevan State Chamber Choir, en un clima lento y solemne. Los textos y las melodías son himnos de la iglesia armenia de distintos siglos, que Hamasyan arregló para coro y piano. En la ficha de Tigran Hamasyan es el disco que representa la etapa \"Jazz de hoy\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "dd7e3940-f3eb-4271-adbb-665e03c08b9f",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -70,5 +68,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn710900.ca.archive.org/0/items/mbid-b7751f29-8a02-45e9-9522-5f2419d38944/mbid-b7751f29-8a02-45e9-9522-5f2419d38944-15101061394_thumb250.jpg"
 }

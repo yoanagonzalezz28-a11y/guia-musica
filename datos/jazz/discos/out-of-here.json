@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4aCEadTmwobVOD24qfYkoa",
-    "tituloEnSpotify": "Out of Here",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4aCEadTmwobVOD24qfYkoa"
   },
   "id": "out-of-here",
   "titulo": "Out of Here",
@@ -69,7 +67,7 @@
     "Tercer disco del grupo, con una producción más prolija y temas cantados junto a los instrumentales. Mantiene el aire de banda de sonido que los distinguía. Cierra su etapa más activa en la escena londinense."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "07e13a57-6382-3ae3-9d52-a0775a253fa1",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Out_of_Here_(Corduroy_album)"
@@ -83,5 +81,6 @@
   ],
   "fuentes": [
     "wp-corduroy-band"
-  ]
+  ],
+  "portada": "https://dn721602.ca.archive.org/0/items/mbid-a1807be5-3c37-48bc-a709-030e1b92bb86/mbid-a1807be5-3c37-48bc-a709-030e1b92bb86-33988982531_thumb250.jpg"
 }

@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3bSDhqiPEzNSi3Cjf2b3tu",
-    "tituloEnSpotify": "Conception Vessel",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3bSDhqiPEzNSi3Cjf2b3tu"
   },
   "id": "conception-vessel",
   "titulo": "Conception Vessel",
@@ -98,28 +96,30 @@
   "temas": [
     {
       "titulo": "Georgian Bay",
-      "duracion": 456
+      "duracion": 448
     },
     {
-      "titulo": "Ch'i Energie",
-      "duracion": 158
+      "titulo": "Ch'i Energy",
+      "duracion": 154
     },
     {
       "titulo": "Rebica",
-      "duracion": 675
+      "duracion": 671
     },
     {
       "titulo": "Conception Vessel",
-      "duracion": 467
+      "duracion": 464
     },
     {
-      "titulo": "American Indian: Song Of Sitting Bull",
-      "duracion": 166
+      "titulo": "American Indian: Song of Sitting Bull",
+      "duracion": 161
     },
     {
-      "titulo": "Inspiration From A Vietnamese Lullaby",
-      "duracion": 583
+      "titulo": "Inspiration From a Vietnamese Lullaby",
+      "duracion": 581
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710304.ca.archive.org/0/items/mbid-d2d39b6c-5096-42c7-8b5d-e48b049235bb/mbid-d2d39b6c-5096-42c7-8b5d-e48b049235bb-19688130014_thumb250.jpg",
+  "temasEdicion": "d2d39b6c-5096-42c7-8b5d-e48b049235bb"
 }

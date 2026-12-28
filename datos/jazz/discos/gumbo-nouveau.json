@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3vY22Qw23bBtcjalGeCcLU",
-    "tituloEnSpotify": "Gumbo Nouveau",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3vY22Qw23bBtcjalGeCcLU"
   },
   "id": "gumbo-nouveau",
   "titulo": "Gumbo Nouveau",
@@ -74,7 +72,7 @@
     "La trompeta de Payton toca clásicos del jazz de Nueva Orleans con armonías y ritmos modernos. Payton nació en Nueva Orleans, hijo del contrabajista Walter Payton, y acá revisa la música de su ciudad. Es el disco clave de Nicholas Payton en la etapa \"Neotradicionalismo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "90c58e30-3f5a-38a6-ade5-05070ff115bf",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -85,5 +83,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://ia803202.us.archive.org/12/items/mbid-30c2244a-0f19-4fd7-a864-a43d6d007034/mbid-30c2244a-0f19-4fd7-a864-a43d6d007034-45419659481_thumb250.jpg"
 }

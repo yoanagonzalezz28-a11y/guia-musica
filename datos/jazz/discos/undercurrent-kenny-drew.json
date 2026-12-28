@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3dLsZ0Gv8OjgUyES2imXIK",
-    "tituloEnSpotify": "Undercurrent (Rudy Van Gelder Edition/2007 Remaster)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3dLsZ0Gv8OjgUyES2imXIK"
   },
   "id": "undercurrent-kenny-drew",
   "titulo": "Undercurrent",
@@ -92,7 +90,7 @@
     },
     {
       "titulo": "Funk-Cosity",
-      "duracion": 506
+      "duracion": 505
     },
     {
       "titulo": "Lion's Den",
@@ -103,13 +101,15 @@
       "duracion": 365
     },
     {
-      "titulo": "Groovin' The Blues",
-      "duracion": 380
+      "titulo": "Groovin' the Blues",
+      "duracion": 379
     },
     {
       "titulo": "Ballade",
       "duracion": 332
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721600.ca.archive.org/0/items/mbid-885c41c8-732d-48a1-97be-9662531208ad/mbid-885c41c8-732d-48a1-97be-9662531208ad-35757311890_thumb250.jpg",
+  "temasEdicion": "3456fc88-a3ff-4646-9ed4-c3f84dac0248"
 }

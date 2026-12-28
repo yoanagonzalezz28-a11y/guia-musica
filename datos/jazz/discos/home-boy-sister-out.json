@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2Y3GMEYJXkQ7Ur29s2FL9z",
-    "tituloEnSpotify": "Home Boy, Sister Out",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2Y3GMEYJXkQ7Ur29s2FL9z"
   },
   "id": "home-boy-sister-out",
   "titulo": "Home Boy, Sister Out",
@@ -43,7 +41,7 @@
     {
       "musico": null,
       "nombre": "Jorge Trasante",
-      "instrumento": "bongós, congas, batería machine, talking batería"
+      "instrumento": "bongós, congas, caja de ritmos, tambor parlante"
     },
     {
       "musico": null,
@@ -59,25 +57,25 @@
       "musico": null,
       "nombre": "Jean-Pierre Coco",
       "instrumento": "congas",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Abdoulaye Prosper Niang",
       "instrumento": "batería",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Fil Mong",
       "instrumento": "bajo eléctrico",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Polo Lombardo",
-      "instrumento": "conch",
-      "nota": "temas 9"
+      "instrumento": "caracola",
+      "nota": "tema 9"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -102,61 +100,43 @@
   ],
   "temas": [
     {
-      "titulo": "Call Me",
-      "duracion": 273
-    },
-    {
-      "titulo": "Treat Your Lady Right",
-      "duracion": 368
-    },
-    {
       "titulo": "Butterfly Friend",
       "duracion": 223
     },
     {
       "titulo": "I Walk",
-      "duracion": 192
+      "duracion": 190
     },
     {
-      "titulo": "Art Deco",
-      "duracion": 173
-    },
-    {
-      "titulo": "Rappin' Recipe",
-      "duracion": 440
+      "titulo": "Rappin’ Recipe",
+      "duracion": 409
     },
     {
       "titulo": "Reggae to the High Tower",
-      "duracion": 249
+      "duracion": 246
+    },
+    {
+      "titulo": "Art Deco",
+      "duracion": 172
+    },
+    {
+      "titulo": "Call Me",
+      "duracion": 274
+    },
+    {
+      "titulo": "Treat Your Lady Right",
+      "duracion": 366
     },
     {
       "titulo": "Alphabet City",
-      "duracion": 221
+      "duracion": 225
     },
     {
       "titulo": "Bamako Love",
-      "duracion": 323
-    },
-    {
-      "titulo": "Kick (single version)",
-      "duracion": 247
-    },
-    {
-      "titulo": "Rappin' Recipe (Instrumental)",
-      "duracion": 441
-    },
-    {
-      "titulo": "Benoego",
-      "duracion": 229
-    },
-    {
-      "titulo": "Initiation (Demo)",
-      "duracion": 174
-    },
-    {
-      "titulo": "Treat Your Lady Right (Bim Bam Bom)",
-      "duracion": 372
+      "duracion": 337
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721809.ca.archive.org/0/items/mbid-d8717e3a-c997-4e80-97b7-a4a29fb9dadd/mbid-d8717e3a-c997-4e80-97b7-a4a29fb9dadd-33036213167_thumb250.jpg",
+  "temasEdicion": "3c5868c6-e645-4eca-98a0-3e01050e6e26"
 }

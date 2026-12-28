@@ -13,9 +13,7 @@
   "lugar": "Capitol, Hollywood",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1ei5QjnfB7PHINJOH8Gft5",
-    "tituloEnSpotify": "Breezin' (Expanded)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1ei5QjnfB7PHINJOH8Gft5"
   },
   "id": "breezin",
   "titulo": "Breezin'",
@@ -107,8 +105,8 @@
   ],
   "temas": [
     {
-      "titulo": "Breezin'",
-      "duracion": 342
+      "titulo": "Breezin’",
+      "duracion": 340
     },
     {
       "titulo": "This Masquerade",
@@ -116,32 +114,22 @@
     },
     {
       "titulo": "Six to Four",
-      "duracion": 312
+      "duracion": 306
     },
     {
       "titulo": "Affirmation",
-      "duracion": 419
+      "duracion": 421
     },
     {
       "titulo": "So This Is Love?",
-      "duracion": 424
+      "duracion": 423
     },
     {
       "titulo": "Lady",
-      "duracion": 361
-    },
-    {
-      "titulo": "Shark Bite",
-      "duracion": 372
-    },
-    {
-      "titulo": "Down Here on the Ground",
-      "duracion": 550
-    },
-    {
-      "titulo": "This Masquerade - Edit",
-      "duracion": 197
+      "duracion": 349
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710804.ca.archive.org/0/items/mbid-29a5b09a-f19a-4cab-8ed1-2b2e4fd29daf/mbid-29a5b09a-f19a-4cab-8ed1-2b2e4fd29daf-13928627628_thumb250.jpg",
+  "temasEdicion": "468a6545-f551-4382-a75c-50fe66ae6fcf"
 }

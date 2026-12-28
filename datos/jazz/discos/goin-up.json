@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0NU6BhJliKCq8jTPvFsTdP",
-    "tituloEnSpotify": "Goin' Up",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0NU6BhJliKCq8jTPvFsTdP"
   },
   "id": "goin-up",
   "titulo": "Goin' Up",
@@ -83,29 +81,31 @@
   ],
   "temas": [
     {
-      "titulo": "Asiatic Raes - Remastered",
-      "duracion": 406
+      "titulo": "Asiatic Raes",
+      "duracion": 408
     },
     {
-      "titulo": "The Changing Scene - 1997 Remastered",
-      "duracion": 350
+      "titulo": "The Changing Scene",
+      "duracion": 351
     },
     {
       "titulo": "Karioka",
-      "duracion": 376
+      "duracion": 377
     },
     {
-      "titulo": "A Peck A Sec. - 1997 Remastered",
-      "duracion": 350
+      "titulo": "A Peck a Sec.",
+      "duracion": 352
     },
     {
-      "titulo": "I Wished I Knew - 1997 Remastered",
-      "duracion": 469
+      "titulo": "I Wished I Knew",
+      "duracion": 470
     },
     {
-      "titulo": "Blues For Brenda - 1997 Remastered",
-      "duracion": 420
+      "titulo": "Blues for Brenda",
+      "duracion": 418
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721900.ca.archive.org/0/items/mbid-a04e1fa8-39f1-4ebb-a236-d55c3b802eea/mbid-a04e1fa8-39f1-4ebb-a236-d55c3b802eea-8051265724_thumb250.jpg",
+  "temasEdicion": "a04e1fa8-39f1-4ebb-a236-d55c3b802eea"
 }

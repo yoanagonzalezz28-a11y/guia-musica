@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1q9pjcAkROwZmKfEDHVTh0",
-    "tituloEnSpotify": "Charles Mingus and the Newport Rebels",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1q9pjcAkROwZmKfEDHVTh0"
   },
   "id": "charles-mingus-and-the-newport-rebels",
   "titulo": "Charles Mingus and the Newport Rebels",
@@ -49,7 +47,7 @@
     "Grabado por los músicos que armaron un festival paralelo al de Newport en 1960: Mingus, Roy Eldridge, Eric Dolphy y Max Roach. El grupo cambia de formación en cada tema y tiene un aire de jam session, entre el swing y el bebop. Viene de la discoteca personal de quien arma el banco."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5900727d-f6ca-4949-993d-81b2cb662bed",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -57,7 +55,7 @@
   "respaldo": [],
   "temas": [
     {
-      "titulo": "Lock 'Em Up",
+      "titulo": "Lock ‘em Up",
       "duracion": 405
     },
     {
@@ -81,5 +79,7 @@
       "duracion": 712
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710208.ca.archive.org/0/items/mbid-2aedea39-6817-43f5-a497-68059ca95d0d/mbid-2aedea39-6817-43f5-a497-68059ca95d0d-28654543827_thumb250.jpg",
+  "temasEdicion": "31838265-0be5-4e15-8fc0-3d57bf5fe987"
 }

@@ -58,8 +58,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/00kSJu1snceWGZ0yYkTZXr",
-    "tituloEnSpotify": "A Night At Birdland (Volume 1/Live)"
+    "url": "https://open.spotify.com/album/00kSJu1snceWGZ0yYkTZXr"
   },
   "ids": {
     "musicbrainz": "dcb10e95-ce52-3b1d-9ad6-6189150ef8c0",
@@ -107,32 +106,30 @@
   ],
   "temas": [
     {
-      "titulo": "Announcement By Pee Wee Marquette - Live At Birdland, New York/1954",
-      "duracion": 58
+      "titulo": "Split Kick",
+      "duracion": 524
     },
     {
-      "titulo": "Split Kick - Live At Birdland, New York, 1954",
-      "duracion": 525
+      "titulo": "Once in a While",
+      "duracion": 318
     },
     {
-      "titulo": "Once In A While - Live At Birdland, New York, 1954",
-      "duracion": 319
+      "titulo": "Quicksilver",
+      "duracion": 419
     },
     {
-      "titulo": "Quicksilver - Live At Birdland, New York/1954",
-      "duracion": 420
+      "titulo": "A Night in Tunisia",
+      "duracion": 560
     },
     {
-      "titulo": "A Night In Tunisia - Live At Birdland, New York/1954",
-      "duracion": 561
-    },
-    {
-      "titulo": "Mayreh - Live At Birdland, New York, 1954",
+      "titulo": "Mayreh",
       "duracion": 379
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://ia601605.us.archive.org/32/items/mbid-bbb702ff-56d9-48a0-8afd-5d5032eec2dd/mbid-bbb702ff-56d9-48a0-8afd-5d5032eec2dd-35550450300_thumb250.jpg",
+  "temasEdicion": "bbb702ff-56d9-48a0-8afd-5d5032eec2dd"
 }

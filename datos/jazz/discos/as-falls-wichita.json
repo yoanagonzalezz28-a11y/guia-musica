@@ -13,9 +13,7 @@
   "lugar": "Talent Studio, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7EG8IjKyPecEgyqbAH5B04",
-    "tituloEnSpotify": "As Falls Wichita, So Falls Wichita Falls",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7EG8IjKyPecEgyqbAH5B04"
   },
   "id": "as-falls-wichita",
   "titulo": "As Falls Wichita, So Falls Wichita Falls",
@@ -42,7 +40,7 @@
     {
       "musico": null,
       "nombre": "Lyle Mays",
-      "instrumento": "piano, sintetizadores, órgano, autoharp"
+      "instrumento": "piano, sintetizadores, órgano, autoarpa"
     },
     {
       "musico": "nana",
@@ -78,24 +76,26 @@
   "temas": [
     {
       "titulo": "As Falls Wichita, So Falls Wichita Falls",
-      "duracion": 1243
+      "duracion": 1244
     },
     {
       "titulo": "Ozark",
-      "duracion": 241
+      "duracion": 243
     },
     {
-      "titulo": "September Fifteenth",
-      "duracion": 462
+      "titulo": "September Fifteenth (Dedicated to Bill Evans)",
+      "duracion": 464
     },
     {
-      "titulo": "It's For You",
-      "duracion": 497
+      "titulo": "\"It's for You\"",
+      "duracion": 500
     },
     {
-      "titulo": "Estupenda Graca",
-      "duracion": 162
+      "titulo": "Estupenda Graça",
+      "duracion": 160
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800401.us.archive.org/0/items/mbid-b1aa2875-d7de-43f8-a572-c12b8f96cdc8/mbid-b1aa2875-d7de-43f8-a572-c12b8f96cdc8-18269450218_thumb250.jpg",
+  "temasEdicion": "b1aa2875-d7de-43f8-a572-c12b8f96cdc8"
 }

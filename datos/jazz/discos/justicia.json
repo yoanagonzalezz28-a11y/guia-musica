@@ -15,9 +15,7 @@
   "lugar": "Incredible Sounds, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7qr80OW7kvkpx4He1Rzycm",
-    "tituloEnSpotify": "Justicia",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7qr80OW7kvkpx4He1Rzycm"
   },
   "id": "justicia",
   "titulo": "Justicia",
@@ -174,40 +172,42 @@
   "temas": [
     {
       "titulo": "Justicia",
-      "duracion": 360
+      "duracion": 359
     },
     {
-      "titulo": "Interlude",
-      "duracion": 36
+      "titulo": "Interlude (Nelson My Brother)",
+      "duracion": 35
     },
     {
-      "titulo": "Amor Ciego",
-      "duracion": 354
+      "titulo": "Amor ciego",
+      "duracion": 353
     },
     {
-      "titulo": "Lindo Yambú",
+      "titulo": "Lindo yambú",
       "duracion": 391
     },
     {
       "titulo": "My Spiritual Indian",
-      "duracion": 400
+      "duracion": 399
     },
     {
       "titulo": "Everything Is Everything",
       "duracion": 278
     },
     {
-      "titulo": "Somewhere",
-      "duracion": 24
+      "titulo": "\"Somewhere\"",
+      "duracion": 23
     },
     {
-      "titulo": "Verdict On Judge Street",
-      "duracion": 677
+      "titulo": "Verdict on Judge Street",
+      "duracion": 676
     },
     {
       "titulo": "Somewhere",
       "duracion": 160
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710203.ca.archive.org/0/items/mbid-7865f313-6324-4d6d-a977-88056c914a0c/mbid-7865f313-6324-4d6d-a977-88056c914a0c-35939105142_thumb250.jpg",
+  "temasEdicion": "7865f313-6324-4d6d-a977-88056c914a0c"
 }

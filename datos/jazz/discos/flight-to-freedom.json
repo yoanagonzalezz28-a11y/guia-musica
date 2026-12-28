@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1ADoH1IJpSVyPsa638jbwO",
-    "tituloEnSpotify": "Flight To Freedom",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1ADoH1IJpSVyPsa638jbwO"
   },
   "id": "flight-to-freedom",
   "titulo": "Flight to Freedom",
@@ -51,13 +49,13 @@
       "musico": "danilo-perez",
       "nombre": "Danilo Pérez",
       "instrumento": "sintetizadores",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Richard Eddy",
       "instrumento": "sintetizadores",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
@@ -105,12 +103,12 @@
       "musico": null,
       "nombre": "Telmo \"Portinho\" Porto",
       "instrumento": "percusión",
-      "nota": "temas 9"
+      "nota": "tema 9"
     },
     {
       "musico": null,
       "nombre": "Ed Calle",
-      "instrumento": "saxo, saxo tenor, ewi, coros, flauta",
+      "instrumento": "saxo, saxo tenor, EWI, coros, flauta",
       "nota": "temas 1, 2, 6, 8, 3, 9, 10, 4, 5"
     }
   ],
@@ -122,7 +120,7 @@
     "Su primer disco en Estados Unidos. Sandoval toca la trompeta con su sonido agudo y potente, en un disco grabado después de salir de Cuba. En la ficha de Arturo Sandoval es el disco que representa la etapa \"Jazz latino\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "ed9ec2e5-4442-327c-9140-352d7c668dda",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Flight_to_Freedom"
@@ -133,5 +131,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Flight to Freedom\"."
     }
-  ]
+  ],
+  "portada": "https://dn710202.ca.archive.org/0/items/mbid-35b0f9b3-8619-42c7-af4e-462ca819fc88/mbid-35b0f9b3-8619-42c7-af4e-462ca819fc88-30568881500_thumb250.jpg"
 }

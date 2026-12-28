@@ -13,9 +13,7 @@
   "lugar": "Atlantic Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6YsQhArvFyauQhh7A0Qvc4",
-    "tituloEnSpotify": "Tones For Joan's Bones",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6YsQhArvFyauQhh7A0Qvc4"
   },
   "id": "tones-for-joan-s-bones",
   "titulo": "Tones for Joan's Bones",
@@ -90,20 +88,22 @@
   "temas": [
     {
       "titulo": "Litha",
-      "duracion": 811
+      "duracion": 816
     },
     {
       "titulo": "This Is New",
-      "duracion": 460
+      "duracion": 461
     },
     {
       "titulo": "Tones for Joan's Bones",
-      "duracion": 369
+      "duracion": 372
     },
     {
       "titulo": "Straight Up and Down",
-      "duracion": 755
+      "duracion": 754
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710206.ca.archive.org/0/items/mbid-a0d206f5-6852-487f-a5c2-46462c74233f/mbid-a0d206f5-6852-487f-a5c2-46462c74233f-26637095051_thumb250.jpg",
+  "temasEdicion": "a0d206f5-6852-487f-a5c2-46462c74233f"
 }

@@ -58,8 +58,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/43GdAcVQZYjh470lJaS5xV",
-    "tituloEnSpotify": "Horace Silver And The Jazz Messengers"
+    "url": "https://open.spotify.com/album/43GdAcVQZYjh470lJaS5xV"
   },
   "ids": {
     "musicbrainz": "ea8ca1bb-5a93-40d8-aa99-dec4fe715af1",
@@ -93,7 +92,7 @@
   "temas": [
     {
       "titulo": "Room 608",
-      "duracion": 322
+      "duracion": 321
     },
     {
       "titulo": "Creepin' In",
@@ -109,27 +108,29 @@
     },
     {
       "titulo": "Hippy",
-      "duracion": 325
+      "duracion": 323
     },
     {
       "titulo": "The Preacher",
-      "duracion": 258
+      "duracion": 259
     },
     {
       "titulo": "Hankerin'",
-      "duracion": 319
+      "duracion": 318
     },
     {
       "titulo": "Doodlin'",
-      "duracion": 405
+      "duracion": 404
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "recopilacion": {
     "desde": 1954,
     "hasta": 1955
   },
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn711104.ca.archive.org/0/items/mbid-41f3eb80-e632-4e1e-8c21-8bb1c6ce5d28/mbid-41f3eb80-e632-4e1e-8c21-8bb1c6ce5d28-2888607276_thumb250.jpg",
+  "temasEdicion": "41f3eb80-e632-4e1e-8c21-8bb1c6ce5d28"
 }

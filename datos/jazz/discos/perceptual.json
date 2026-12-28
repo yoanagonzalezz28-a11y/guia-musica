@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0z1QDfqMHg4blkamZwew8Q",
-    "tituloEnSpotify": "Perceptual",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0z1QDfqMHg4blkamZwew8Q"
   },
   "id": "perceptual",
   "titulo": "Perceptual",
@@ -79,7 +77,7 @@
       "musico": null,
       "nombre": "Joni Mitchell",
       "instrumento": "voz",
-      "nota": "temas 8"
+      "nota": "tema 8"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -120,7 +118,7 @@
       "duracion": 550
     },
     {
-      "titulo": "Patron Saint Of Girls",
+      "titulo": "Patron Saint of Girls",
       "duracion": 161
     },
     {
@@ -128,7 +126,7 @@
       "duracion": 67
     },
     {
-      "titulo": "Variations Of A Bloodline: From The Same Blood / Fellowship (Like Brothers) / Mustangs (Class Of 1988)",
+      "titulo": "Variations of a Bloodline",
       "duracion": 550
     },
     {
@@ -140,5 +138,7 @@
       "duracion": 137
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721804.ca.archive.org/0/items/mbid-a1f99704-0e41-4d6d-be72-c77ffa934ec3/mbid-a1f99704-0e41-4d6d-be72-c77ffa934ec3-26161059353_thumb250.jpg",
+  "temasEdicion": "a1f99704-0e41-4d6d-be72-c77ffa934ec3"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4di70TuVf9J97NAGO4lKMc",
-    "tituloEnSpotify": "Activate Infinity",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4di70TuVf9J97NAGO4lKMc"
   },
   "id": "activate-infinity",
   "titulo": "Activate Infinity",
@@ -44,19 +42,19 @@
       "musico": null,
       "nombre": "Reid Anderson",
       "instrumento": "bajo",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Orrin Evans",
       "instrumento": "piano",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Dave King",
       "instrumento": "batería",
-      "nota": "temas 1"
+      "nota": "tema 1"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -97,7 +95,7 @@
       "duracion": 243
     },
     {
-      "titulo": "Looking In Your Eyes",
+      "titulo": "Looking in Your Eyes",
       "duracion": 239
     },
     {
@@ -109,9 +107,11 @@
       "duracion": 180
     },
     {
-      "titulo": "Love is the Answer",
+      "titulo": "Love Is the Answer",
       "duracion": 455
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711303.ca.archive.org/0/items/mbid-08e31b2f-38eb-4081-bc28-f7f64d6507ef/mbid-08e31b2f-38eb-4081-bc28-f7f64d6507ef-24516062424_thumb250.jpg",
+  "temasEdicion": "08e31b2f-38eb-4081-bc28-f7f64d6507ef"
 }

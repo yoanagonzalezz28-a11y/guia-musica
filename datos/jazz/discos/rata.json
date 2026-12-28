@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/43SsBBOs9JSbrLRE8zH32K",
-    "tituloEnSpotify": "Rata",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/43SsBBOs9JSbrLRE8zH32K"
   },
   "id": "rata",
   "titulo": "Rata",
@@ -111,7 +104,7 @@
       "duracion": 299
     },
     {
-      "titulo": "Violeta en Tren",
+      "titulo": "Violeta en tren",
       "duracion": 213
     },
     {
@@ -119,5 +112,7 @@
       "duracion": 269
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710702.ca.archive.org/0/items/mbid-a6d50285-68d5-4d67-b67e-57cfb9e04a80/mbid-a6d50285-68d5-4d67-b67e-57cfb9e04a80-24181894294_thumb250.jpg",
+  "temasEdicion": "7c17bca3-7a78-4cd7-b0e0-3035eedb5db4"
 }

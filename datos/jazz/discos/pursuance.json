@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6wWTwjZnReqUVUNcX9nKOC",
-    "tituloEnSpotify": "Pursuance: The Music Of John Coltrane",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6wWTwjZnReqUVUNcX9nKOC"
   },
   "id": "pursuance",
   "titulo": "Pursuance: The Music of John Coltrane",
@@ -103,7 +101,7 @@
     },
     {
       "titulo": "After the Rain",
-      "duracion": 440
+      "duracion": 441
     },
     {
       "titulo": "Like Sonny",
@@ -126,5 +124,7 @@
       "duracion": 348
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710008.ca.archive.org/0/items/mbid-90a1c09c-ba80-4093-a5c5-2f5930f1f74b/mbid-90a1c09c-ba80-4093-a5c5-2f5930f1f74b-35999256677_thumb250.jpg",
+  "temasEdicion": "90a1c09c-ba80-4093-a5c5-2f5930f1f74b"
 }

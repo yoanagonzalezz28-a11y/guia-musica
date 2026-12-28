@@ -13,9 +13,7 @@
   "lugar": "Atlantic, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7EOQggjtK8JCqeRz9IG33e",
-    "tituloEnSpotify": "Blues & Roots",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7EOQggjtK8JCqeRz9IG33e"
   },
   "id": "blues-and-roots",
   "titulo": "Blues & Roots",
@@ -115,44 +113,30 @@
   "temas": [
     {
       "titulo": "Wednesday Night Prayer Meeting",
-      "duracion": 342
-    },
-    {
-      "titulo": "Cryin' Blues",
-      "duracion": 303
-    },
-    {
-      "titulo": "Moanin'",
-      "duracion": 483
-    },
-    {
-      "titulo": "Tensions",
-      "duracion": 392
-    },
-    {
-      "titulo": "My Jelly Roll Soul",
-      "duracion": 408
-    },
-    {
-      "titulo": "E's Flat Ah's Flat Too",
-      "duracion": 402
-    },
-    {
-      "titulo": "Wednesday Night Prayer Meeting - Alternative Take",
       "duracion": 339
     },
     {
-      "titulo": "Tensions - Alternative; Version",
-      "duracion": 320
+      "titulo": "Cryin’ Blues",
+      "duracion": 298
     },
     {
-      "titulo": "My Jelly Roll Soul - Alternative; Version",
-      "duracion": 687
+      "titulo": "Moanin’",
+      "duracion": 477
     },
     {
-      "titulo": "E's Flat Ah's Flat Too - Alternative; Take",
-      "duracion": 414
+      "titulo": "Tensions",
+      "duracion": 387
+    },
+    {
+      "titulo": "My Jelly Roll Soul",
+      "duracion": 407
+    },
+    {
+      "titulo": "E’s Flat Ah’s Flat Too",
+      "duracion": 397
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711003.ca.archive.org/0/items/mbid-e2d4880b-337e-46d9-9304-6ee3b5cbd642/mbid-e2d4880b-337e-46d9-9304-6ee3b5cbd642-2550571204_thumb250.jpg",
+  "temasEdicion": "7494fd2d-0f4c-4012-bd8d-f44dde2ad3e7"
 }

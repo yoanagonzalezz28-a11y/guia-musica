@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata",
     "estados-unidos"
@@ -20,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3PiK16pEbGcaSbabYw5on0",
-    "tituloEnSpotify": "Telmo's Tune",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3PiK16pEbGcaSbabYw5on0"
   },
   "id": "telmo-s-tune",
   "titulo": "Telmo's Tune",
@@ -101,7 +94,7 @@
       "duracion": 287
     },
     {
-      "titulo": "Telmo's Tune",
+      "titulo": "Telmo’s Tune",
       "duracion": 274
     },
     {
@@ -125,5 +118,7 @@
       "duracion": 365
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721801.ca.archive.org/0/items/mbid-49ca3a2e-7065-46e6-a112-26d196b11d92/mbid-49ca3a2e-7065-46e6-a112-26d196b11d92-37028264638_thumb250.jpg",
+  "temasEdicion": "49ca3a2e-7065-46e6-a112-26d196b11d92"
 }

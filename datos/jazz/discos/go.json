@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5nEJj9bjoarnzlS88NiWet",
-    "tituloEnSpotify": "Go! (The Rudy Van Gelder Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5nEJj9bjoarnzlS88NiWet"
   },
   "id": "go",
   "titulo": "Go",
@@ -78,29 +76,31 @@
   ],
   "temas": [
     {
-      "titulo": "Cheese Cake - Rudy Van Gelder Edition / Remastered 1999",
-      "duracion": 394
+      "titulo": "Cheese Cake",
+      "duracion": 392
     },
     {
-      "titulo": "I Guess I'll Hang My Tears Out To Dry - Rudy Van Gelder Edition / Remastered 1999",
-      "duracion": 322
-    },
-    {
-      "titulo": "Second Balcony Jump - Rudy Van Gelder Edition / Remastered 1999",
-      "duracion": 426
-    },
-    {
-      "titulo": "Love For Sale - Rudy Van Gelder Edition / Remastered 1999",
-      "duracion": 458
-    },
-    {
-      "titulo": "Where Are You? - Rudy Van Gelder Edition / Remastered 1999",
+      "titulo": "I Guess I’ll Hang My Tears Out to Dry",
       "duracion": 321
     },
     {
-      "titulo": "Three O'Clock In The Morning - Rudy Van Gelder Edition / Remastered 1999",
-      "duracion": 342
+      "titulo": "Second Balcony Jump",
+      "duracion": 424
+    },
+    {
+      "titulo": "Love for Sale",
+      "duracion": 456
+    },
+    {
+      "titulo": "Where Are You?",
+      "duracion": 319
+    },
+    {
+      "titulo": "Three O’Clock in the Morning",
+      "duracion": 344
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710306.ca.archive.org/0/items/mbid-ea809c70-20cf-4a3b-9981-0877669710f5/mbid-ea809c70-20cf-4a3b-9981-0877669710f5-12959195739_thumb250.jpg",
+  "temasEdicion": "6392969f-deba-4383-953a-3bf5920bb834"
 }

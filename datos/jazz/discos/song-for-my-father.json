@@ -79,8 +79,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4LEnATSqKeANOJ0mLUAuCE",
-    "tituloEnSpotify": "Song For My Father"
+    "url": "https://open.spotify.com/album/4LEnATSqKeANOJ0mLUAuCE"
   },
   "ids": {
     "musicbrainz": "5fd8134c-ff96-3f48-a0a7-952a1e00e78e",
@@ -103,48 +102,34 @@
   ],
   "temas": [
     {
-      "titulo": "Song For My Father",
-      "duracion": 438
+      "titulo": "Song for My Father",
+      "duracion": 435
     },
     {
-      "titulo": "The Natives Are Restless Tonight - Rudy Van Gelder Edition/1999 Digital Remaster",
-      "duracion": 371
+      "titulo": "The Natives Are Restless Tonight",
+      "duracion": 368
     },
     {
-      "titulo": "Calcutta Cutie - Rudy Van Gelder Edition/1999 Digital Remaster",
-      "duracion": 511
+      "titulo": "Calcutta Cutie",
+      "duracion": 508
     },
     {
-      "titulo": "Que Pasa - Rudy Van Gelder Edition/1999 Digital Remaster",
-      "duracion": 468
+      "titulo": "Que pasa",
+      "duracion": 465
     },
     {
-      "titulo": "The Kicker - Rudy Van Gelder Edition/1999 Digital Remaster",
-      "duracion": 327
+      "titulo": "The Kicker",
+      "duracion": 324
     },
     {
-      "titulo": "Lonely Woman - Remastered 1999/Rudy Van Gelder Edition",
+      "titulo": "Lonely Woman",
       "duracion": 423
-    },
-    {
-      "titulo": "Sanctimonious Sam - Rudy Van Gelder Edition/1999 Digital Remaster",
-      "duracion": 235
-    },
-    {
-      "titulo": "Que Pasa - Remastered 1999/Rudy Van Gelder Edition",
-      "duracion": 338
-    },
-    {
-      "titulo": "Sighin' And Cryin' - Rudy Van Gelder Edition/1999 Digital Remaster",
-      "duracion": 326
-    },
-    {
-      "titulo": "Silver Treads Among The Soul - Rudy Van Gelder Edition/1999 Digital Remaster",
-      "duracion": 233
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn721607.ca.archive.org/0/items/mbid-219c3a25-3772-41eb-ac23-4fd68047bbbe/mbid-219c3a25-3772-41eb-ac23-4fd68047bbbe-14459712887_thumb250.jpg",
+  "temasEdicion": "219c3a25-3772-41eb-ac23-4fd68047bbbe"
 }

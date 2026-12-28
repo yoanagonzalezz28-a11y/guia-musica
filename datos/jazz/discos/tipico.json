@@ -15,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7qWQnMHLzLwRjGvum2xpPX",
-    "tituloEnSpotify": "Tipico",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7qWQnMHLzLwRjGvum2xpPX"
   },
   "id": "tipico",
   "titulo": "Típico",
@@ -65,7 +63,7 @@
     "El cuarteto tocando temas propios con mucho groove. Zenón toca el saxo alto con Luis Perdomo, Hans Glawischnig y Henry Cole, en temas propios. Está entre los discos esenciales de Miguel Zenón."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "47ee3b34-93e9-4d3f-bf49-c40cb199a8e9",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -80,7 +78,7 @@
   "temas": [
     {
       "titulo": "Academia",
-      "duracion": 507
+      "duracion": 506
     },
     {
       "titulo": "Cantor",
@@ -88,7 +86,7 @@
     },
     {
       "titulo": "Ciclo",
-      "duracion": 482
+      "duracion": 481
     },
     {
       "titulo": "Tipico",
@@ -108,8 +106,10 @@
     },
     {
       "titulo": "Las Ramas",
-      "duracion": 468
+      "duracion": 467
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711503.ca.archive.org/0/items/mbid-aeac5064-c671-4fa1-8aa9-4ba170559ce9/mbid-aeac5064-c671-4fa1-8aa9-4ba170559ce9-46843878792_thumb250.jpg",
+  "temasEdicion": "aeac5064-c671-4fa1-8aa9-4ba170559ce9"
 }

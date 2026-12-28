@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/03zH4bkGb2jSZAQIVW2px1",
-    "tituloEnSpotify": "Let My Children Hear Music",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/03zH4bkGb2jSZAQIVW2px1"
   },
   "id": "let-my-children-hear-music",
   "titulo": "Let My Children Hear Music",
@@ -194,27 +192,23 @@
   ],
   "temas": [
     {
-      "titulo": "The Shoes of the Fisherman's Wife Are Some Jive Ass Slippers",
+      "titulo": "The Shoes of the Fisherman’s Wife Are Some Jive Ass Slippers",
       "duracion": 574
     },
     {
-      "titulo": "Adagio Ma Non Troppo",
-      "duracion": 503
+      "titulo": "Adagio ma non troppo",
+      "duracion": 502
     },
     {
-      "titulo": "Don't Be Afraid, The Clown's Afraid Too",
-      "duracion": 565
-    },
-    {
-      "titulo": "Taurus In The Arena Of Life",
-      "duracion": 257
+      "titulo": "Don’t Be Afraid, the Clown’s Afraid Too",
+      "duracion": 566
     },
     {
       "titulo": "Hobo Ho",
       "duracion": 607
     },
     {
-      "titulo": "The Chill Of Death(Recitation by Charles Mingus)",
+      "titulo": "The Chill of Death",
       "duracion": 458
     },
     {
@@ -222,5 +216,7 @@
       "duracion": 609
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710908.ca.archive.org/0/items/mbid-904f83f2-c0b4-4e12-84bf-d41246dfc64b/mbid-904f83f2-c0b4-4e12-84bf-d41246dfc64b-40882388765_thumb250.jpg",
+  "temasEdicion": "904f83f2-c0b4-4e12-84bf-d41246dfc64b"
 }

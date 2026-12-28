@@ -13,9 +13,7 @@
   "lugar": "Kioto, Osaka, Nagoya, Tokio y Sapporo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4VELwCVLKeaG80pHsIOpr0",
-    "tituloEnSpotify": "Sun Bear Concerts",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4VELwCVLKeaG80pHsIOpr0"
   },
   "id": "sun-bear-concerts",
   "titulo": "Sun Bear Concerts",
@@ -67,57 +65,87 @@
   ],
   "temas": [
     {
-      "titulo": "Kyoto, November 5, 1976, Part I",
-      "duracion": 2630
+      "titulo": "Kyoto, November 5, 1976, Part 1a",
+      "duracion": 1513
     },
     {
-      "titulo": "Kyoto, November 5, 1976, Part II",
-      "duracion": 2045
+      "titulo": "Kyoto, November 5, 1976, Part 1b",
+      "duracion": 1184
     },
     {
-      "titulo": "Osaka, November 8, 1976, Part I",
-      "duracion": 2334
+      "titulo": "Kyoto, November 5, 1976, Part 2a",
+      "duracion": 1023
     },
     {
-      "titulo": "Osaka, November 8, 1976, Part II",
-      "duracion": 1870
+      "titulo": "Kyoto, November 5, 1976, Part 2b",
+      "duracion": 1111
     },
     {
-      "titulo": "Nagoya, November 12, 1976, Part I",
-      "duracion": 2131
+      "titulo": "Osaka, November 8th, 1976, Part 1a",
+      "duracion": 1198
     },
     {
-      "titulo": "Nagoya, November 12, 1976, Part II",
-      "duracion": 2396
+      "titulo": "Osaka, November 8th, 1976, Part 1b",
+      "duracion": 1167
     },
     {
-      "titulo": "Tokyo, November 14, 1976, Part I",
-      "duracion": 2420
+      "titulo": "Osaka, November 8th, 1976, Part 2a",
+      "duracion": 1289
     },
     {
-      "titulo": "Tokyo, November 14, 1976, Part II",
-      "duracion": 2122
+      "titulo": "Osaka, November 8th, 1976, Part 2b",
+      "duracion": 580
     },
     {
-      "titulo": "Sapporo, November 18, 1976, Part I",
-      "duracion": 2460
+      "titulo": "Nagoya, November 12th, 1976, Part 1a",
+      "duracion": 1050
     },
     {
-      "titulo": "Sapporo, November 18, 1976, Part II",
-      "duracion": 2036
+      "titulo": "Nagoya, November 12th, 1976, Part 1b",
+      "duracion": 1130
     },
     {
-      "titulo": "Encore from Sapporo",
-      "duracion": 649
+      "titulo": "Nagoya, November 12th, 1976, Part 2a",
+      "duracion": 1202
     },
     {
-      "titulo": "Encore from Tokyo",
-      "duracion": 497
+      "titulo": "Nagoya, November 12th, 1976, Part 2b",
+      "duracion": 1459
     },
     {
-      "titulo": "Encore from Nagoya",
-      "duracion": 242
+      "titulo": "Tokyo, November 14th, 1976, Part 1a",
+      "duracion": 1474
+    },
+    {
+      "titulo": "Tokyo, November 14th, 1976, Part 1b",
+      "duracion": 967
+    },
+    {
+      "titulo": "Tokyo, November 14th, 1976, Part 2a",
+      "duracion": 1328
+    },
+    {
+      "titulo": "Tokyo, November 14th, 1976, Part 2b",
+      "duracion": 1318
+    },
+    {
+      "titulo": "Sapporo, November 18th, 1976, Part 1a",
+      "duracion": 1327
+    },
+    {
+      "titulo": "Sapporo, November 18th, 1976, Part 1b",
+      "duracion": 1156
+    },
+    {
+      "titulo": "Sapporo, November 18th, 1976, Part 2a",
+      "duracion": 1584
+    },
+    {
+      "titulo": "Sapporo, November 18th, 1976, Part 2b",
+      "duracion": 1154
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721304.ca.archive.org/0/items/mbid-b9e1463b-b996-428d-be71-64382209cfd3/mbid-b9e1463b-b996-428d-be71-64382209cfd3-28507806996_thumb250.jpg",
+  "temasEdicion": "a9126ab9-360d-4752-a415-0d256023417d"
 }

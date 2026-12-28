@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7oIwbZ8xtBb8r5EEyQo84C",
-    "tituloEnSpotify": "The Dream Thief",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7oIwbZ8xtBb8r5EEyQo84C"
   },
   "id": "the-dream-thief",
   "titulo": "The Dream Thief",
@@ -101,13 +99,15 @@
       "duracion": 420
     },
     {
-      "titulo": "These Foolish Things (Remind Me Of You)",
+      "titulo": "These Foolish Things (remind me of you)",
       "duracion": 264
     },
     {
-      "titulo": "What Else Needs To Happen?",
+      "titulo": "What Else Needs to Happen",
       "duracion": 416
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710208.ca.archive.org/0/items/mbid-690d869d-bbc2-407a-a66f-e31c1c6bfc4e/mbid-690d869d-bbc2-407a-a66f-e31c1c6bfc4e-27915843989_thumb250.jpg",
+  "temasEdicion": "690d869d-bbc2-407a-a66f-e31c1c6bfc4e"
 }

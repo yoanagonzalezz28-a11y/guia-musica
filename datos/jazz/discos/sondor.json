@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2XepFQu5JxPEGFZ7FcKNA5",
-    "tituloEnSpotify": "Sondor",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2XepFQu5JxPEGFZ7FcKNA5"
   },
   "id": "sondor",
   "titulo": "Sondor",
@@ -43,7 +41,7 @@
     {
       "musico": "martin-ibarra",
       "nombre": "Martín Ibarra",
-      "instrumento": "director del proyecto, guitarra, voz, arreglos"
+      "instrumento": "dirección del proyecto, guitarra, voz, arreglos"
     }
   ],
   "personalNota": "Lista parcial: sale de los créditos de Spotify.",
@@ -59,24 +57,5 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
-  "temas": [
-    {
-      "titulo": "El Tunguelé",
-      "duracion": 445
-    },
-    {
-      "titulo": "Dombe Mood",
-      "duracion": 396
-    },
-    {
-      "titulo": "Coco en el Tablero",
-      "duracion": 465
-    },
-    {
-      "titulo": "Suecos",
-      "duracion": 242
-    }
-  ],
-  "temasFuente": "Spotify"
+  "respaldo": []
 }

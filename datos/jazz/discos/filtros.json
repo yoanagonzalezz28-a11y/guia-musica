@@ -15,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7FRcs1CldPCYz5iSVuMj0z",
-    "tituloEnSpotify": "Filtros",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7FRcs1CldPCYz5iSVuMj0z"
   },
   "id": "filtros",
   "titulo": "Filtros",
@@ -60,7 +58,7 @@
     "Temas en los que la música pasa por distintos procesos de composición, con un sonido moderno y complejo. Los Guachos es el grupo grande que Klein armó en Nueva York en los 90, con músicos argentinos y estadounidenses. Es uno de los discos que el banco elige para conocer a Guillermo Klein."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "423bfbb7-2cae-4c99-b61b-0183887f37ea",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -75,44 +73,46 @@
   "temas": [
     {
       "titulo": "Va Roman",
-      "duracion": 448
+      "duracion": 451
     },
     {
       "titulo": "Miula",
-      "duracion": 600
+      "duracion": 603
     },
     {
       "titulo": "Manuel",
-      "duracion": 199
+      "duracion": 202
     },
     {
       "titulo": "Yeso",
-      "duracion": 367
+      "duracion": 370
     },
     {
-      "titulo": "Amor Profundo",
-      "duracion": 178
+      "titulo": "Amor profundo",
+      "duracion": 181
     },
     {
       "titulo": "Memes",
-      "duracion": 402
+      "duracion": 406
     },
     {
       "titulo": "Volante",
-      "duracion": 349
+      "duracion": 352
     },
     {
       "titulo": "Luz de Liz (Filtros)",
-      "duracion": 661
+      "duracion": 664
     },
     {
       "titulo": "Vaca",
-      "duracion": 389
+      "duracion": 392
     },
     {
       "titulo": "Louange à l'éternité de Jésus",
       "duracion": 455
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710001.ca.archive.org/0/items/mbid-846f8378-b74e-4fd3-a9e3-20e137891b42/mbid-846f8378-b74e-4fd3-a9e3-20e137891b42-35361243077_thumb250.jpg",
+  "temasEdicion": "846f8378-b74e-4fd3-a9e3-20e137891b42"
 }

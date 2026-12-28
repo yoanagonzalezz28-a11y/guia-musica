@@ -13,9 +13,7 @@
   "lugar": "Atlantic, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4tj38XID2vHZmlYxOVR9v4",
-    "tituloEnSpotify": "Oh Yeah (Deluxe)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4tj38XID2vHZmlYxOVR9v4"
   },
   "id": "oh-yeah",
   "titulo": "Oh Yeah",
@@ -92,45 +90,35 @@
   ],
   "temas": [
     {
-      "titulo": "Hog Calling Blues",
-      "duracion": 443
+      "titulo": "Hog Callin' Blues",
+      "duracion": 447
     },
     {
       "titulo": "Devil Woman",
-      "duracion": 586
+      "duracion": 582
     },
     {
       "titulo": "Wham Bam Thank You Ma'am",
-      "duracion": 282
+      "duracion": 284
     },
     {
       "titulo": "Ecclusiastics",
       "duracion": 419
     },
     {
-      "titulo": "Oh Lord Don't Let Them Drop That Atomic Bomb on Me - Alternate Version",
-      "duracion": 346
+      "titulo": "Oh Lord Don't Let Them Drop That Atomic Bomb on Me",
+      "duracion": 343
     },
     {
       "titulo": "Eat That Chicken",
-      "duracion": 280
+      "duracion": 279
     },
     {
       "titulo": "Passions of a Man",
       "duracion": 292
-    },
-    {
-      "titulo": "Old Blues for Walt's Torin",
-      "duracion": 476
-    },
-    {
-      "titulo": "Peggy's Blue Skylight",
-      "duracion": 587
-    },
-    {
-      "titulo": "Invisible Lady",
-      "duracion": 290
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721805.ca.archive.org/0/items/mbid-ca698173-cff6-4532-880a-2b0b704bd44f/mbid-ca698173-cff6-4532-880a-2b0b704bd44f-26167911187_thumb250.jpg",
+  "temasEdicion": "51258fa4-29c5-4b86-bfda-b630573ec222"
 }

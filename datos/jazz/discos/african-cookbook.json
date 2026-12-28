@@ -23,9 +23,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0TTM9gGyuYjoa8APAgDXYG",
-    "tituloEnSpotify": "African Cookbook",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0TTM9gGyuYjoa8APAgDXYG"
   },
   "id": "african-cookbook",
   "titulo": "African Cookbook",
@@ -106,32 +104,34 @@
   "temas": [
     {
       "titulo": "Berkshire Blues",
-      "duracion": 294
+      "duracion": 297
     },
     {
       "titulo": "Portrait of Vivian",
-      "duracion": 221
+      "duracion": 223
     },
     {
       "titulo": "Willie's Tune",
-      "duracion": 245
+      "duracion": 247
     },
     {
       "titulo": "Niger Mambo",
-      "duracion": 320
+      "duracion": 323
     },
     {
       "titulo": "African Cookbook",
-      "duracion": 731
+      "duracion": 734
     },
     {
       "titulo": "Congolese Children",
-      "duracion": 126
+      "duracion": 128
     },
     {
       "titulo": "Blues for Five Reasons",
       "duracion": 187
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia803207.us.archive.org/0/items/mbid-55369087-f036-4044-9169-0173d1d91baa/mbid-55369087-f036-4044-9169-0173d1d91baa-26347671471_thumb250.jpg",
+  "temasEdicion": "55369087-f036-4044-9169-0173d1d91baa"
 }

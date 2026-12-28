@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3jKJyvl0TGB6uLPlCoUClR",
-    "tituloEnSpotify": "Dad Man Cat",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3jKJyvl0TGB6uLPlCoUClR"
   },
   "id": "dad-man-cat",
   "titulo": "Dad Man Cat",
@@ -63,7 +61,7 @@
     {
       "musico": "corduroy",
       "nombre": "Corduroy",
-      "instrumento": "producer"
+      "instrumento": "producción"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -74,7 +72,7 @@
     "El debut de Corduroy: temas mayormente instrumentales que suenan a banda de sonido de película policial de los 60. Tiene humor y desparpajo, algo poco común en la escena. La prensa británica lo destacó justamente por no tomarse tan en serio."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5b3e242c-2961-3446-944d-de26db9c1076",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Dad_Man_Cat"
@@ -88,5 +86,6 @@
   ],
   "fuentes": [
     "wp-corduroy-band"
-  ]
+  ],
+  "portada": "https://dn721805.ca.archive.org/0/items/mbid-6329931f-8345-4db6-b0aa-00a32ad6e80a/mbid-6329931f-8345-4db6-b0aa-00a32ad6e80a-30350385238_thumb250.jpg"
 }

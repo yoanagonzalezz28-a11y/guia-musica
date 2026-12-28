@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6YFRoF4ZfN8P93Oj5AAWUS",
-    "tituloEnSpotify": "Junk Magic",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6YFRoF4ZfN8P93Oj5AAWUS"
   },
   "id": "junk-magic",
   "titulo": "Junk Magic",
@@ -43,7 +41,7 @@
     {
       "musico": null,
       "nombre": "Aaron Stewart",
-      "instrumento": "tenor sax"
+      "instrumento": "saxo tenor"
     },
     {
       "musico": null,
@@ -94,7 +92,7 @@
       "duracion": 212
     },
     {
-      "titulo": "Bodies At Rest and In Motion",
+      "titulo": "Bodies at Rest and in Motion",
       "duracion": 428
     },
     {
@@ -106,5 +104,7 @@
       "duracion": 668
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710703.ca.archive.org/0/items/mbid-8209d7c1-0687-4273-ac67-0418bf519584/mbid-8209d7c1-0687-4273-ac67-0418bf519584-4348942404_thumb250.jpg",
+  "temasEdicion": "8209d7c1-0687-4273-ac67-0418bf519584"
 }

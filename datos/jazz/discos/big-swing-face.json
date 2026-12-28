@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3IhaI3Rp6vzENXQM5uokEo",
-    "tituloEnSpotify": "Big Swing Face (Live)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3IhaI3Rp6vzENXQM5uokEo"
   },
   "id": "big-swing-face",
   "titulo": "Big Swing Face",
@@ -43,12 +41,12 @@
     {
       "musico": null,
       "nombre": "Ernie Watts",
-      "instrumento": "saxo alto and flauta"
+      "instrumento": "saxo alto y flauta"
     },
     {
       "musico": null,
       "nombre": "Jay Corre, Robert Keller",
-      "instrumento": "saxo tenor and flauta"
+      "instrumento": "saxo tenor y flauta"
     },
     {
       "musico": null,
@@ -98,7 +96,7 @@
     {
       "musico": null,
       "nombre": "Shorty Rogers",
-      "instrumento": "arreglos, \"wack, wack\" and \"the beat goes on\""
+      "instrumento": "arreglos, \"wack, wack\" y \"the beat goes on\""
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -109,7 +107,7 @@
     "Su big band en vivo: arreglos modernos y una batería imparable. Rich empuja a una orquesta joven desde la batería, con redobles y cortes muy marcados, en arreglos que miran al rock y al soul de la época. En la ficha de Buddy Rich es el disco que representa la etapa \"Swing\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "cbf7be2f-902a-3d6b-a8c5-b3f0cc8819e9",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Big_Swing_Face_(Buddy_Rich_Big_Band_album)"
@@ -123,77 +121,43 @@
   ],
   "temas": [
     {
-      "titulo": "Norwegian Wood (This Bird Has Flown) - Live",
-      "duracion": 223
+      "titulo": "Norwegian Wood (This Bird Has Flown)",
+      "duracion": 177
     },
     {
-      "titulo": "Big Swing Face - Live At Chez Club, Hollywood/1966/Remix",
-      "duracion": 334
+      "titulo": "Big Swing Face",
+      "duracion": 315
     },
     {
-      "titulo": "Monitor Theme - Live At Chez Club, Hollywood/1966/Remix",
-      "duracion": 165
-    },
-    {
-      "titulo": "Wack Wack - Live At Chez Club, Hollywood/1966/Remix",
-      "duracion": 196
-    },
-    {
-      "titulo": "Love For Sale - Live At Chez Club, Hollywood/1966/Remix",
-      "duracion": 291
-    },
-    {
-      "titulo": "Mexicali Nose - Live",
-      "duracion": 172
-    },
-    {
-      "titulo": "Willowcrest - Live At Chez Club, Hollywood/1966/Remix",
-      "duracion": 257
-    },
-    {
-      "titulo": "The Beat Goes On - Live At Chez Club, Hollywood/1966/Remix",
-      "duracion": 341
-    },
-    {
-      "titulo": "Bugle Call Rag - Live At Chez Club, Hollywood/1966/Remix",
-      "duracion": 306
-    },
-    {
-      "titulo": "Standing Up In A Hammock - Live",
+      "titulo": "Monitor Theme",
       "duracion": 159
     },
     {
-      "titulo": "Chicago - Live",
-      "duracion": 179
+      "titulo": "Wack Wack",
+      "duracion": 184
     },
     {
-      "titulo": "Lament For Lester - Live",
-      "duracion": 153
+      "titulo": "Love for Sale",
+      "duracion": 270
     },
     {
-      "titulo": "Machine - Live",
-      "duracion": 225
+      "titulo": "Mexicali Nose",
+      "duracion": 169
     },
     {
-      "titulo": "Silver Threads Among The Blues - Live",
-      "duracion": 284
+      "titulo": "Willowcrest",
+      "duracion": 295
     },
     {
-      "titulo": "New Blues - Live",
+      "titulo": "The Beat Goes On",
       "duracion": 280
     },
     {
-      "titulo": "Old Timey - Live",
-      "duracion": 208
-    },
-    {
-      "titulo": "Loose - Live",
-      "duracion": 248
-    },
-    {
-      "titulo": "Apples (AKA Gino) - Live",
-      "duracion": 164
+      "titulo": "Bugle Call Rag",
+      "duracion": 282
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711108.ca.archive.org/0/items/mbid-2b510540-5551-4dfb-81e0-c531dd5e1523/mbid-2b510540-5551-4dfb-81e0-c531dd5e1523-22380955519_thumb250.jpg",
+  "temasEdicion": "bbde8529-b322-4313-a6d1-31cfdadd5ae6"
 }

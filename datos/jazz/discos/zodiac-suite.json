@@ -18,8 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0rNgP6dA7elgUCINGUUeyI",
-    "tituloEnSpotify": "Zodiac Suite"
+    "url": "https://open.spotify.com/album/0rNgP6dA7elgUCINGUUeyI"
   },
   "id": "zodiac-suite",
   "titulo": "Zodiac Suite",
@@ -80,8 +79,8 @@
   ],
   "temas": [
     {
-      "titulo": "Aries - 1",
-      "duracion": 111
+      "titulo": "Aries",
+      "duracion": null
     },
     {
       "titulo": "Taurus",
@@ -92,7 +91,7 @@
       "duracion": 132
     },
     {
-      "titulo": "Cancer - 1",
+      "titulo": "Cancer",
       "duracion": 155
     },
     {
@@ -100,53 +99,35 @@
       "duracion": 105
     },
     {
-      "titulo": "Virgo - 1",
-      "duracion": 149
+      "titulo": "Virgo",
+      "duracion": null
     },
     {
       "titulo": "Libra",
       "duracion": 132
     },
     {
-      "titulo": "Scorpio - 1",
-      "duracion": 184
+      "titulo": "Scorpio",
+      "duracion": null
     },
     {
-      "titulo": "Sagittarius",
+      "titulo": "Saggitarius",
       "duracion": 112
     },
     {
-      "titulo": "Capricorn",
+      "titulo": "Capricornus",
       "duracion": 161
     },
     {
-      "titulo": "Aquarius - 1",
-      "duracion": 221
+      "titulo": "Aquarius",
+      "duracion": 161
     },
     {
       "titulo": "Pisces",
       "duracion": 155
-    },
-    {
-      "titulo": "Aries - 2",
-      "duracion": 140
-    },
-    {
-      "titulo": "Cancer - 2",
-      "duracion": 158
-    },
-    {
-      "titulo": "Virgo - 2",
-      "duracion": 167
-    },
-    {
-      "titulo": "Scorpio - 2",
-      "duracion": 193
-    },
-    {
-      "titulo": "Aquarius - 2",
-      "duracion": 161
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711102.ca.archive.org/0/items/mbid-52fbfb02-843a-4aa2-b23d-42ceb9d7f1c4/mbid-52fbfb02-843a-4aa2-b23d-42ceb9d7f1c4-23384577863_thumb250.jpg",
+  "temasEdicion": "52fbfb02-843a-4aa2-b23d-42ceb9d7f1c4"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7p1KmTe3TtMb7ojCYNmvpc",
-    "tituloEnSpotify": "SOURCE ⧺ WE MOVE",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7p1KmTe3TtMb7ojCYNmvpc"
   },
   "id": "source-we-move",
   "titulo": "Source + We Move",
@@ -74,7 +72,7 @@
     "Los temas de *Source* rearmados con bases electrónicas, del house al dub. Es la versión remezclada de su primer disco largo, hecha por productores y DJs. Está entre los discos esenciales de Nubya Garcia."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "40513c71-884f-460a-abdf-854b5741b24c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -85,5 +83,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn710003.ca.archive.org/0/items/mbid-849aa6f7-d155-4d12-878a-df5b571bab0a/mbid-849aa6f7-d155-4d12-878a-df5b571bab0a-30772871311_thumb250.jpg"
 }

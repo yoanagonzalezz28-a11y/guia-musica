@@ -13,9 +13,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2WHbq7Vj0lFt2RnAwfcuNP",
-    "tituloEnSpotify": "Doin' Something",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2WHbq7Vj0lFt2RnAwfcuNP"
   },
   "id": "doin-something",
   "titulo": "Doin' Something",
@@ -88,24 +86,24 @@
   ],
   "temas": [
     {
-      "titulo": "Hurry Up...And Wait",
-      "duracion": 246
+      "titulo": "Hurry Up… And Wait",
+      "duracion": 245
     },
     {
       "titulo": "Doin' Something",
-      "duracion": 406
+      "duracion": 405
     },
     {
       "titulo": "Evidence",
       "duracion": 273
     },
     {
-      "titulo": "One In Seven",
+      "titulo": "One in Seven",
       "duracion": 316
     },
     {
-      "titulo": "Bridge To Bama",
-      "duracion": 444
+      "titulo": "Bridge to Bama",
+      "duracion": 443
     },
     {
       "titulo": "Cannonball",
@@ -113,7 +111,7 @@
     },
     {
       "titulo": "Shaheed",
-      "duracion": 339
+      "duracion": 338
     },
     {
       "titulo": "Romantic",
@@ -121,16 +119,18 @@
     },
     {
       "titulo": "Solid",
-      "duracion": 294
+      "duracion": 293
     },
     {
-      "titulo": "Roll The Tape",
-      "duracion": 324
+      "titulo": "Roll the Tape",
+      "duracion": 323
     },
     {
       "titulo": "Joe Sample",
-      "duracion": 325
+      "duracion": 324
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720705.ca.archive.org/0/items/mbid-1376b218-2478-4dd4-be6e-7e74e23fec2a/mbid-1376b218-2478-4dd4-be6e-7e74e23fec2a-43320508508_thumb250.jpg",
+  "temasEdicion": "1376b218-2478-4dd4-be6e-7e74e23fec2a"
 }

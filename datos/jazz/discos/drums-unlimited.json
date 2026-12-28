@@ -13,9 +13,7 @@
   "lugar": "Atlantic Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/08FQ2h1S79RpVBj2eP13wp",
-    "tituloEnSpotify": "Drums Unlimited",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/08FQ2h1S79RpVBj2eP13wp"
   },
   "id": "drums-unlimited",
   "titulo": "Drums Unlimited",
@@ -98,28 +96,30 @@
   "temas": [
     {
       "titulo": "The Drum Also Waltzes",
-      "duracion": 212
+      "duracion": 210
     },
     {
       "titulo": "Nommo",
-      "duracion": 761
+      "duracion": 765
     },
     {
       "titulo": "Drums Unlimited",
-      "duracion": 261
+      "duracion": 265
     },
     {
       "titulo": "St. Louis Blues",
-      "duracion": 320
+      "duracion": 308
     },
     {
       "titulo": "For Big Sid",
-      "duracion": 182
+      "duracion": 181
     },
     {
       "titulo": "In the Red (A Xmas Carol)",
-      "duracion": 741
+      "duracion": 745
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710202.ca.archive.org/0/items/mbid-5a30a988-4d77-4dc2-bfa0-b5217d557cd6/mbid-5a30a988-4d77-4dc2-bfa0-b5217d557cd6-26262972320_thumb250.jpg",
+  "temasEdicion": "5a30a988-4d77-4dc2-bfa0-b5217d557cd6"
 }

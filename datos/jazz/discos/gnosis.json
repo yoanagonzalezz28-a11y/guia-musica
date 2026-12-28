@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0GAKlp2nssdLxHXwS2KHho",
-    "tituloEnSpotify": "Gnosis",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0GAKlp2nssdLxHXwS2KHho"
   },
   "id": "gnosis",
   "titulo": "Gnosis",
@@ -47,7 +45,7 @@
     {
       "musico": null,
       "nombre": "Allison Loggins-Hull",
-      "instrumento": "flauta, piccolo"
+      "instrumento": "flauta, flautín"
     },
     {
       "musico": null,
@@ -67,7 +65,7 @@
     {
       "musico": null,
       "nombre": "Matthew Gold",
-      "instrumento": "marimba, xilofón"
+      "instrumento": "marimba, xilófono"
     },
     {
       "musico": null,
@@ -109,7 +107,7 @@
     "Un grupo grande con vientos de madera y percusión afrocubana, en piezas cortas que se encadenan. Sigue la búsqueda de *Ḿbọ̀kọ́* sobre la música ritual abakuá, ahora con un ensamble más amplio. Es uno de los discos que el banco elige para conocer a David Virelles."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "b4821c9c-51db-49c8-99fe-0e892d9488c9",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -125,5 +123,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn710703.ca.archive.org/0/items/mbid-05a33b7f-3e71-485f-b31e-54ad0397aece/mbid-05a33b7f-3e71-485f-b31e-54ad0397aece-18766337462_thumb250.jpg"
 }

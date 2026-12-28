@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5Q3A14v6SefpTHQVXw2B3X",
-    "tituloEnSpotify": "Quarteto Novo",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5Q3A14v6SefpTHQVXw2B3X"
   },
   "id": "quarteto-novo",
   "titulo": "Quarteto Novo",
@@ -78,37 +76,39 @@
   ],
   "temas": [
     {
-      "titulo": "O Ovo",
-      "duracion": 138
+      "titulo": "O ôvo",
+      "duracion": 139
     },
     {
-      "titulo": "Fica Mal Com Deus",
-      "duracion": 207
+      "titulo": "Fica mal com Deus",
+      "duracion": 209
     },
     {
-      "titulo": "Canto Geral",
-      "duracion": 224
+      "titulo": "Canto geral",
+      "duracion": 227
     },
     {
       "titulo": "Algodão",
-      "duracion": 439
+      "duracion": 444
     },
     {
       "titulo": "Canta Maria",
-      "duracion": 166
+      "duracion": 168
     },
     {
       "titulo": "Síntese",
-      "duracion": 157
+      "duracion": 160
     },
     {
       "titulo": "Misturada",
-      "duracion": 256
+      "duracion": 259
     },
     {
-      "titulo": "Vim De Sant'Ana",
-      "duracion": 310
+      "titulo": "Vim de Sant’Ana",
+      "duracion": 312
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710304.ca.archive.org/0/items/mbid-766953f0-80b5-4bff-b8ff-e4121be836bc/mbid-766953f0-80b5-4bff-b8ff-e4121be836bc-14924988979_thumb250.jpg",
+  "temasEdicion": "766953f0-80b5-4bff-b8ff-e4121be836bc"
 }

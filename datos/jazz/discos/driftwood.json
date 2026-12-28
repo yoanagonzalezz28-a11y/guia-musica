@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6dFHUuejdvPiKQniHf5fv4",
-    "tituloEnSpotify": "Driftwood",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6dFHUuejdvPiKQniHf5fv4"
   },
   "id": "driftwood",
   "titulo": "Driftwood",
@@ -99,9 +97,11 @@
       "duracion": 278
     },
     {
-      "titulo": "Bossa For Michael Brecker",
+      "titulo": "Bossa for Michael Brecker",
       "duracion": 301
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710806.ca.archive.org/0/items/mbid-ac2ac08e-e85e-460e-8adc-213fb5d61c2f/mbid-ac2ac08e-e85e-460e-8adc-213fb5d61c2f-25035677275_thumb250.jpg",
+  "temasEdicion": "ac2ac08e-e85e-460e-8adc-213fb5d61c2f"
 }

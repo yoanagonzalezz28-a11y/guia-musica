@@ -19,9 +19,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0uEFetfiIICfto8mXTWhvj",
-    "tituloEnSpotify": "M'Boom",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0uEFetfiIICfto8mXTWhvj"
   },
   "id": "m-boom",
   "titulo": "M'Boom",
@@ -108,41 +106,43 @@
   ],
   "temas": [
     {
-      "titulo": "Onomatopoeia",
-      "duracion": 317
+      "titulo": "Onomatopoiea",
+      "duracion": 321
     },
     {
       "titulo": "Twinkle Toes",
-      "duracion": 213
+      "duracion": 216
     },
     {
       "titulo": "Caravanserai",
-      "duracion": 242
+      "duracion": 244
     },
     {
       "titulo": "January V",
-      "duracion": 204
+      "duracion": 207
     },
     {
       "titulo": "The Glorious Monster",
-      "duracion": 406
+      "duracion": 409
     },
     {
-      "titulo": "Rumble In The Jungle",
-      "duracion": 435
+      "titulo": "Rumble in the Jungle",
+      "duracion": 438
     },
     {
       "titulo": "Morning/Midday",
-      "duracion": 410
+      "duracion": 413
     },
     {
       "titulo": "Epistrophy",
-      "duracion": 258
+      "duracion": 261
     },
     {
       "titulo": "Kujichaglia",
       "duracion": 387
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710205.ca.archive.org/0/items/mbid-b146f364-ae27-4b53-8458-091ad18e4c62/mbid-b146f364-ae27-4b53-8458-091ad18e4c62-30197286751_thumb250.jpg",
+  "temasEdicion": "70d15bbd-57bf-4314-8922-5c0c9b8d293d"
 }

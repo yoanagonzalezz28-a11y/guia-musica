@@ -13,9 +13,7 @@
   "lugar": "Talent Studio, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2HZgLz4SQRfrA79eTQo9lE",
-    "tituloEnSpotify": "In Line",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2HZgLz4SQRfrA79eTQo9lE"
   },
   "id": "in-line",
   "titulo": "In Line",
@@ -74,7 +72,7 @@
   "temas": [
     {
       "titulo": "Start",
-      "duracion": 354
+      "duracion": 356
     },
     {
       "titulo": "Throughout",
@@ -89,25 +87,27 @@
       "duracion": 189
     },
     {
-      "titulo": "Smile On You",
-      "duracion": 247
+      "titulo": "Smile on You",
+      "duracion": 248
     },
     {
       "titulo": "The Beach",
-      "duracion": 365
+      "duracion": 367
     },
     {
       "titulo": "In Line",
-      "duracion": 279
+      "duracion": 277
     },
     {
       "titulo": "Three",
-      "duracion": 257
+      "duracion": 258
     },
     {
       "titulo": "Godson Song",
-      "duracion": 243
+      "duracion": 238
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710208.ca.archive.org/0/items/mbid-05e59e4e-d3bc-4b9f-8c36-f94d882ac5fb/mbid-05e59e4e-d3bc-4b9f-8c36-f94d882ac5fb-36169952681_thumb250.jpg",
+  "temasEdicion": "105a6912-f9aa-3d22-a8da-08d44798c020"
 }

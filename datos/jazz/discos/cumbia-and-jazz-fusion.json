@@ -13,9 +13,7 @@
   "lugar": "Roma y Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1A8nmVkCixB6meKXWN9Okj",
-    "tituloEnSpotify": "Cumbia & Jazz Fusion",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1A8nmVkCixB6meKXWN9Okj"
   },
   "id": "cumbia-and-jazz-fusion",
   "titulo": "Cumbia & Jazz Fusion",
@@ -198,12 +196,14 @@
   "temas": [
     {
       "titulo": "Cumbia & Jazz Fusion",
-      "duracion": 1686
+      "duracion": 1678
     },
     {
-      "titulo": "Music for \"Todo Modo\"",
-      "duracion": 1342
+      "titulo": "Music for “Todo Modo”",
+      "duracion": 1338
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721804.ca.archive.org/0/items/mbid-23994593-260f-4bd7-b9a0-b2a307b0ac70/mbid-23994593-260f-4bd7-b9a0-b2a307b0ac70-26394279385_thumb250.jpg",
+  "temasEdicion": "23994593-260f-4bd7-b9a0-b2a307b0ac70"
 }

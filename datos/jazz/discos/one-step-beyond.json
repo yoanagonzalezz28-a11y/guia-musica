@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6uF5FWBpktRA9OAdC0mMZI",
-    "tituloEnSpotify": "One Step Beyond (Remastered 2008/Rudy Van Gelder Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6uF5FWBpktRA9OAdC0mMZI"
   },
   "id": "one-step-beyond",
   "titulo": "One Step Beyond",
@@ -39,31 +37,31 @@
       "musico": "hutcherson",
       "nombre": "Bobby Hutcherson",
       "instrumento": "vibráfono",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": null,
       "nombre": "Eddie Khan",
       "instrumento": "bajo",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": "mclean",
       "nombre": "Jackie McLean",
       "instrumento": "saxo alto",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": "moncur",
       "nombre": "Grachan Moncur III",
       "instrumento": "trombón",
-      "nota": "temas 3"
+      "nota": "tema 3"
     },
     {
       "musico": "tonyw",
       "nombre": "Tony Williams",
       "instrumento": "batería",
-      "nota": "temas 3"
+      "nota": "tema 3"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -88,25 +86,26 @@
   ],
   "temas": [
     {
-      "titulo": "Saturday And Sunday - Remastered 2009/Rudy Van Gelder Edition",
-      "duracion": 631
+      "titulo": "Saturday And Sunday",
+      "duracion": 630
     },
     {
-      "titulo": "Frankenstein - Remastered 2009/Rudy Van Gelder Edition",
-      "duracion": 507
+      "titulo": "Saturday And Sunday alternate take",
+      "duracion": 566
     },
     {
-      "titulo": "Blue Rondo - Remastered 2009/Rudy Van Gelder Edition",
+      "titulo": "Frankenstein",
+      "duracion": 451
+    },
+    {
+      "titulo": "Blue Rondo",
       "duracion": 292
     },
     {
-      "titulo": "Ghost Town - Remastered 2009/Rudy Van Gelder Edition",
-      "duracion": 879
-    },
-    {
-      "titulo": "Saturday And Sunday - Alternate Take/Remastered 2009/Rudy Van Gelder Edition",
-      "duracion": 512
+      "titulo": "Ghost Town",
+      "duracion": 876
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "be6288eb-eadf-44e7-9bc1-b4c19b624894"
 }

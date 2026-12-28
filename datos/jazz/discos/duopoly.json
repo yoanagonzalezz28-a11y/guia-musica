@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2kb0jsrficSd135HBigA4N",
-    "tituloEnSpotify": "Duopoly",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2kb0jsrficSd135HBigA4N"
   },
   "id": "duopoly",
   "titulo": "Duopoly",
@@ -123,7 +121,7 @@
       "duracion": 538
     },
     {
-      "titulo": "Beneath The Leaves",
+      "titulo": "Beneath the Leaves",
       "duracion": 358
     },
     {
@@ -175,5 +173,7 @@
       "duracion": 189
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721805.ca.archive.org/0/items/mbid-3e8e6477-2c66-42cf-8295-32fe1ef13077/mbid-3e8e6477-2c66-42cf-8295-32fe1ef13077-25986157929_thumb250.jpg",
+  "temasEdicion": "87c3b77d-532b-4033-b7bd-825ae6f1d063"
 }

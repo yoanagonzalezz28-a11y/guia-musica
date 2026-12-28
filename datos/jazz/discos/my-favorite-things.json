@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/64FbRIZTckwlBGNkTSRztJ",
-    "tituloEnSpotify": "My Favorite Things (2022 Remaster)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/64FbRIZTckwlBGNkTSRztJ"
   },
   "id": "my-favorite-things",
   "titulo": "My Favorite Things",
@@ -38,7 +36,7 @@
     {
       "musico": "coltrane",
       "nombre": "John Coltrane",
-      "instrumento": "saxo soprano on side one and bonus tracks; saxo tenor on side two"
+      "instrumento": "saxo soprano en el lado 1 y los temas extra; saxo tenor en el lado 2"
     },
     {
       "musico": "tyner",
@@ -64,7 +62,7 @@
     "El tema de un musical convertido en un trance modal con saxo soprano. Coltrane toca el saxo soprano con un sonido nasal y largo, sobre dos acordes que se repiten. Es uno de los discos que el banco elige para conocer a John Coltrane."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "b60cdf20-74b7-3bed-b233-0f4818235895",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "My_Favorite_Things_(album)"
@@ -75,5 +73,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"My Favorite Things (John Coltrane album)\"."
     }
-  ]
+  ],
+  "portada": "https://dn710809.ca.archive.org/0/items/mbid-759c4afe-4fe7-41e9-b877-2de8600cdd13/mbid-759c4afe-4fe7-41e9-b877-2de8600cdd13-14684741573_thumb250.jpg"
 }

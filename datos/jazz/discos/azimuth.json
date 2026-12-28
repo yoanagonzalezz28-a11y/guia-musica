@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4m7DmqHfFKU77UUFcG2bnH",
-    "tituloEnSpotify": "Azimuth",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4m7DmqHfFKU77UUFcG2bnH"
   },
   "id": "azimuth",
   "titulo": "Azimuth",
@@ -78,29 +76,23 @@
   ],
   "temas": [
     {
-      "titulo": "Siren's Song",
-      "duracion": 254
+      "titulo": "Zombie",
+      "duracion": 223
     },
     {
-      "titulo": "O",
-      "duracion": 409
+      "titulo": "Melô da cuíca",
+      "duracion": 231
     },
     {
-      "titulo": "Azimuth",
-      "duracion": 739
+      "titulo": "Que é que você vai fazer nesse carnaval",
+      "duracion": 177
     },
     {
-      "titulo": "The Tunnel",
-      "duracion": 558
-    },
-    {
-      "titulo": "Greek Triangle",
-      "duracion": 125
-    },
-    {
-      "titulo": "Jacob",
-      "duracion": 527
+      "titulo": "Tempos atrás",
+      "duracion": 150
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710204.ca.archive.org/0/items/mbid-03cfb494-f766-480e-80f4-b3493fc07a51/mbid-03cfb494-f766-480e-80f4-b3493fc07a51-38567330731_thumb250.jpg",
+  "temasEdicion": "03cfb494-f766-480e-80f4-b3493fc07a51"
 }

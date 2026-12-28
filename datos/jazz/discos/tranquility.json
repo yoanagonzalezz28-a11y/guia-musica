@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/42A7xyBuqc4g4FETLOGqoZ",
-    "tituloEnSpotify": "Tranquility",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/42A7xyBuqc4g4FETLOGqoZ"
   },
   "id": "tranquility",
   "titulo": "Tranquility",
@@ -79,11 +77,11 @@
   "temas": [
     {
       "titulo": "Stephanie",
-      "duracion": 236
+      "duracion": 234
     },
     {
       "titulo": "Memories of You",
-      "duracion": 191
+      "duracion": 190
     },
     {
       "titulo": "People Will Say We're in Love",
@@ -91,24 +89,26 @@
     },
     {
       "titulo": "When You're Smiling",
-      "duracion": 228
+      "duracion": 227
     },
     {
       "titulo": "Sunday",
-      "duracion": 206
+      "duracion": 205
     },
     {
       "titulo": "Lennie Bird",
-      "duracion": 325
+      "duracion": 326
     },
     {
       "titulo": "The Nearness of You",
-      "duracion": 370
+      "duracion": 368
     },
     {
       "titulo": "Jonquil",
-      "duracion": 191
+      "duracion": 188
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710109.ca.archive.org/0/items/mbid-ac30ca01-289f-45c2-8e45-7fecebf9f04e/mbid-ac30ca01-289f-45c2-8e45-7fecebf9f04e-25997016176_thumb250.jpg",
+  "temasEdicion": "ac30ca01-289f-45c2-8e45-7fecebf9f04e"
 }

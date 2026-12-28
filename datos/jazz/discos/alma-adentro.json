@@ -20,9 +20,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5geZ6JWEJv6dIlBezR7XBW",
-    "tituloEnSpotify": "Alma Adentro: The Puerto Rican Songbook",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5geZ6JWEJv6dIlBezR7XBW"
   },
   "id": "alma-adentro",
   "titulo": "Alma Adentro: The Puerto Rican Songbook",
@@ -140,11 +138,11 @@
   "temas": [
     {
       "titulo": "Juguete",
-      "duracion": 406
+      "duracion": 405
     },
     {
       "titulo": "Incomprendido",
-      "duracion": 418
+      "duracion": 417
     },
     {
       "titulo": "Silencio",
@@ -152,19 +150,19 @@
     },
     {
       "titulo": "Temes",
-      "duracion": 372
+      "duracion": 370
     },
     {
-      "titulo": "Perdón",
+      "titulo": "Perdon",
       "duracion": 448
     },
     {
       "titulo": "Alma Adentro",
-      "duracion": 416
+      "duracion": 415
     },
     {
       "titulo": "Olas Y Arenas",
-      "duracion": 421
+      "duracion": 420
     },
     {
       "titulo": "Amor",
@@ -172,12 +170,13 @@
     },
     {
       "titulo": "Perfume De Gardenias",
-      "duracion": 408
+      "duracion": 407
     },
     {
       "titulo": "Tiemblas",
       "duracion": 444
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "01d39496-e79a-40b6-be06-635d5776dd1a"
 }

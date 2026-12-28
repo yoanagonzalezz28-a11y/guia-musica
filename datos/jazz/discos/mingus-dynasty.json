@@ -13,9 +13,7 @@
   "lugar": "CBS 30th Street Studio, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0qGYNrXdjvhz9ij4o9bf7o",
-    "tituloEnSpotify": "Mingus Dynasty",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0qGYNrXdjvhz9ij4o9bf7o"
   },
   "id": "mingus-dynasty",
   "titulo": "Mingus Dynasty",
@@ -142,40 +140,42 @@
   "temas": [
     {
       "titulo": "Slop",
-      "duracion": 374
+      "duracion": 284
     },
     {
       "titulo": "Diane",
-      "duracion": 448
-    },
-    {
-      "titulo": "Song with Orange",
-      "duracion": 407
-    },
-    {
-      "titulo": "Gunslinging Bird",
-      "duracion": 311
-    },
-    {
-      "titulo": "Things Ain't What They Used to Be",
       "duracion": 455
     },
     {
+      "titulo": "Song With Orange",
+      "duracion": 259
+    },
+    {
+      "titulo": "Gunslinging Bird",
+      "duracion": 242
+    },
+    {
+      "titulo": "Things Ain’t What They Used to Be",
+      "duracion": 269
+    },
+    {
       "titulo": "Far Wells, Mill Valley",
-      "duracion": 371
+      "duracion": 378
     },
     {
       "titulo": "New Now Know How",
-      "duracion": 252
+      "duracion": 186
     },
     {
       "titulo": "Mood Indigo",
-      "duracion": 492
+      "duracion": 499
     },
     {
       "titulo": "Put Me in That Dungeon",
-      "duracion": 171
+      "duracion": 173
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710600.ca.archive.org/0/items/mbid-7c40b866-61fb-4c41-9b03-32f640553a43/mbid-7c40b866-61fb-4c41-9b03-32f640553a43-28654748180_thumb250.jpg",
+  "temasEdicion": "7c40b866-61fb-4c41-9b03-32f640553a43"
 }

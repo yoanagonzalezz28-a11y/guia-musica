@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2prCz4HRmedo4uyhAtXX9Q",
-    "tituloEnSpotify": "Workout",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2prCz4HRmedo4uyhAtXX9Q"
   },
   "id": "workout",
   "titulo": "Workout",
@@ -83,29 +81,27 @@
   ],
   "temas": [
     {
-      "titulo": "Workout - Remastered 2005",
-      "duracion": 604
+      "titulo": "Workout",
+      "duracion": 603
     },
     {
-      "titulo": "Uh Huh - Remastered 2005",
-      "duracion": 648
+      "titulo": "Uh Huh",
+      "duracion": 650
     },
     {
-      "titulo": "Smokin' - Remastered 2005",
+      "titulo": "Smokin'",
       "duracion": 452
     },
     {
-      "titulo": "The Best Things In Life Are Free - Remastered 2005",
-      "duracion": 319
+      "titulo": "The Best Things in Life Are Free",
+      "duracion": 320
     },
     {
-      "titulo": "Greasin' Easy - Remastered 2005",
-      "duracion": 422
-    },
-    {
-      "titulo": "Three Coins In The Fountain - Remastered 2005",
-      "duracion": 326
+      "titulo": "Greasin' Easy",
+      "duracion": 423
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710600.ca.archive.org/0/items/mbid-670abcb0-a0fe-462e-8c66-f8d1004de3c8/mbid-670abcb0-a0fe-462e-8c66-f8d1004de3c8-8039668723_thumb250.jpg",
+  "temasEdicion": "670abcb0-a0fe-462e-8c66-f8d1004de3c8"
 }

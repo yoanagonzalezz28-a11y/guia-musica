@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0DdCvhMUteCmQw5M8JyFQ8",
-    "tituloEnSpotify": "Facing You",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0DdCvhMUteCmQw5M8JyFQ8"
   },
   "id": "facing-you",
   "titulo": "Facing You",
@@ -49,7 +47,7 @@
     "Jarrett toca el piano solo en ocho piezas cortas y compactas. Fue su primer disco de piano solo para ECM, antes de los grandes conciertos improvisados como el de Colonia. Está entre los discos esenciales de Keith Jarrett."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "7260d883-056f-34e9-ba51-6c1da663d64b",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Facing_You"
@@ -64,37 +62,39 @@
   "temas": [
     {
       "titulo": "In Front",
-      "duracion": 605
+      "duracion": 609
     },
     {
       "titulo": "Ritooria",
-      "duracion": 351
+      "duracion": 355
     },
     {
       "titulo": "Lalene",
-      "duracion": 509
+      "duracion": 517
     },
     {
-      "titulo": "My Lady, My Child",
-      "duracion": 438
+      "titulo": "My Lady; My Child",
+      "duracion": 442
     },
     {
-      "titulo": "Landscape For Future Earth",
-      "duracion": 210
+      "titulo": "Landscape for Future Earth",
+      "duracion": 215
     },
     {
       "titulo": "Starbright",
-      "duracion": 301
+      "duracion": 306
     },
     {
       "titulo": "Vapallia",
-      "duracion": 231
+      "duracion": 235
     },
     {
       "titulo": "Semblence",
       "duracion": 181
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn710307.ca.archive.org/0/items/mbid-69937c76-2aec-4b87-b1f0-0c8b5aca353c/mbid-69937c76-2aec-4b87-b1f0-0c8b5aca353c-6607062526_thumb250.jpg",
+  "temasEdicion": "69937c76-2aec-4b87-b1f0-0c8b5aca353c"
 }

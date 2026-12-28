@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1PjB6iaRaTUUwdwDmzTNFd",
-    "tituloEnSpotify": "Sounds from the Ancestors",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1PjB6iaRaTUUwdwDmzTNFd"
   },
   "id": "sounds-from-the-ancestors",
   "titulo": "Sounds from the Ancestors",
@@ -104,17 +102,19 @@
       "duracion": 512
     },
     {
-      "titulo": "Soldiers of the Fields / Soldats des Champs",
+      "titulo": "Soldiers of the Fields/Soldats des champs",
       "duracion": 655
     },
     {
-      "titulo": "Sounds from the Ancestors",
+      "titulo": "Sounds From the Ancestors",
       "duracion": 430
     },
     {
-      "titulo": "It’s Time to Come Home - Original",
+      "titulo": "It’s Time to Come Home (original)",
       "duracion": 587
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710008.ca.archive.org/0/items/mbid-f0479e5b-b7c5-4480-9a18-ff65038e800d/mbid-f0479e5b-b7c5-4480-9a18-ff65038e800d-31869602490_thumb250.jpg",
+  "temasEdicion": "52fe54ed-2544-46f6-95ed-2324d9bd52b2"
 }

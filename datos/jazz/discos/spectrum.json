@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5JmNk3ayVaujKO5hFvU5YA",
-    "tituloEnSpotify": "Spectrum",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5JmNk3ayVaujKO5hFvU5YA"
   },
   "id": "spectrum",
   "titulo": "Spectrum",
@@ -84,7 +82,7 @@
       "musico": null,
       "nombre": "John Tropea",
       "instrumento": "guitarra",
-      "nota": "temas 5"
+      "nota": "tema 5"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -110,44 +108,30 @@
   "temas": [
     {
       "titulo": "Quadrant 4",
-      "duracion": 267
+      "duracion": 261
     },
     {
-      "titulo": "Searching for the Right Door",
-      "duracion": 84
+      "titulo": "Searching for the Right Door / Spectrum",
+      "duracion": 394
     },
     {
-      "titulo": "Spectrum",
-      "duracion": 310
-    },
-    {
-      "titulo": "Anxiety",
-      "duracion": 101
-    },
-    {
-      "titulo": "Taurian Matador",
-      "duracion": 184
+      "titulo": "Anxiety / Taurian Matador",
+      "duracion": 285
     },
     {
       "titulo": "Stratus",
-      "duracion": 590
+      "duracion": 589
     },
     {
-      "titulo": "To the Women in My Life",
-      "duracion": 51
+      "titulo": "To the Women in My Life / Le Lis",
+      "duracion": 251
     },
     {
-      "titulo": "Le Lis",
-      "duracion": 200
-    },
-    {
-      "titulo": "Snoopy's Search",
-      "duracion": 64
-    },
-    {
-      "titulo": "Red Baron",
-      "duracion": 397
+      "titulo": "Snoopy's Search / Red Baron",
+      "duracion": 459
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711408.ca.archive.org/0/items/mbid-b2784fc1-283f-4af7-8dc6-5061764e7076/mbid-b2784fc1-283f-4af7-8dc6-5061764e7076-2980151386_thumb250.jpg",
+  "temasEdicion": "cc6d4c55-fd2a-4141-baaa-54647de47c00"
 }

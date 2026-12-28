@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3CNXkqxyvlUw5883YxcPeh",
-    "tituloEnSpotify": "Melissa Aldana & Crash Trio",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3CNXkqxyvlUw5883YxcPeh"
   },
   "id": "melissa-aldana-and-crash-trio",
   "titulo": "Melissa Aldana & Crash Trio",
@@ -81,7 +79,7 @@
       "duracion": 345
     },
     {
-      "titulo": "You'e My Everything",
+      "titulo": "You’re My Everything",
       "duracion": 334
     },
     {
@@ -89,7 +87,7 @@
       "duracion": 310
     },
     {
-      "titulo": "Tirapi'",
+      "titulo": "Tirapié",
       "duracion": 369
     },
     {
@@ -97,7 +95,7 @@
       "duracion": 350
     },
     {
-      "titulo": "Perd'n",
+      "titulo": "Perdon",
       "duracion": 260
     },
     {
@@ -113,5 +111,7 @@
       "duracion": 255
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710605.ca.archive.org/0/items/mbid-a48870ac-85ed-4cf2-b65e-2e4257827152/mbid-a48870ac-85ed-4cf2-b65e-2e4257827152-17278977731_thumb250.jpg",
+  "temasEdicion": "a48870ac-85ed-4cf2-b65e-2e4257827152"
 }

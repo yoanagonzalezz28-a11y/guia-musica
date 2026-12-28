@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5NEAip7hiXHizN0kb7bYHW",
-    "tituloEnSpotify": "Amanecer en Tandil (Acústico)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5NEAip7hiXHizN0kb7bYHW"
   },
   "id": "amanecer-en-tandil",
   "titulo": "Amanecer en Tandil (acústico)",
@@ -64,7 +57,7 @@
     "Siete temas en versión acústica, con Juan Pablo Chapital y Hugo Fattoruso. Incluye \"L.A.S.\", dedicada a Luis Alberto Spinetta, y \"Huella digital\", que también graba el Trío Ibarburu. Es la forma más íntima de escuchar sus canciones."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "0839873a-8f09-40b4-862b-a83ad325d8c1",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -75,33 +68,34 @@
   ],
   "temas": [
     {
-      "titulo": "Quiero - Acústico",
+      "titulo": "Quiero",
       "duracion": 152
     },
     {
-      "titulo": "Huella Digital - Acústico",
+      "titulo": "Huella digital",
       "duracion": 138
     },
     {
-      "titulo": "L.A.S. (Dedicado a Luis Alberto Spinetta) - Acústico",
+      "titulo": "L.A.S. (Dedicado a Luis Alberto Spinetta)",
       "duracion": 275
     },
     {
-      "titulo": "Mandala - Acústico",
+      "titulo": "Mandala",
       "duracion": 241
     },
     {
-      "titulo": "Balada - Acústico",
+      "titulo": "Balada",
       "duracion": 289
     },
     {
-      "titulo": "Otra Así - Acústico",
+      "titulo": "Otra así",
       "duracion": 170
     },
     {
-      "titulo": "Tras de Ti - Acústico",
+      "titulo": "Tras de ti",
       "duracion": 284
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "3105a943-c699-4a93-8ffe-99bb11b01a2d"
 }

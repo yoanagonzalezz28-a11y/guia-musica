@@ -13,9 +13,7 @@
   "lugar": "Record Plant, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0OjgANiCv3GFQWq1B8No1j",
-    "tituloEnSpotify": "No Mystery",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0OjgANiCv3GFQWq1B8No1j"
   },
   "id": "no-mystery",
   "titulo": "No Mystery",
@@ -90,7 +88,7 @@
       "duracion": 184
     },
     {
-      "titulo": "Flight Of The Newborn",
+      "titulo": "Flight of the Newborn",
       "duracion": 443
     },
     {
@@ -98,7 +96,7 @@
       "duracion": 232
     },
     {
-      "titulo": "Excerpt From The First Movement Of Heavy Metal",
+      "titulo": "Excerpt From the First Movement of Heavy Metal",
       "duracion": 165
     },
     {
@@ -110,13 +108,15 @@
       "duracion": 136
     },
     {
-      "titulo": "Celebration Suite, Pt. 1",
+      "titulo": "Celebration Suite, Part I",
       "duracion": 507
     },
     {
-      "titulo": "Celebration Suite, Pt. 2",
+      "titulo": "Celebration Suite, Part II",
       "duracion": 332
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710906.ca.archive.org/0/items/mbid-3b80e6aa-f1fb-45be-a112-06241e516df6/mbid-3b80e6aa-f1fb-45be-a112-06241e516df6-14459703480_thumb250.jpg",
+  "temasEdicion": "3b80e6aa-f1fb-45be-a112-06241e516df6"
 }

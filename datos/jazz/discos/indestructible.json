@@ -18,9 +18,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4qMDshn0sMrt3bf7C0mmCx",
-    "tituloEnSpotify": "Indestructible",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4qMDshn0sMrt3bf7C0mmCx"
   },
   "id": "indestructible",
   "titulo": "Indestructible",
@@ -106,7 +104,7 @@
     },
     {
       "titulo": "Calling Miss Khadija",
-      "duracion": 442
+      "duracion": 441
     },
     {
       "titulo": "When Love Is New",
@@ -115,11 +113,9 @@
     {
       "titulo": "Mr. Jin",
       "duracion": 425
-    },
-    {
-      "titulo": "It's A Long Way Down",
-      "duracion": 325
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710201.ca.archive.org/0/items/mbid-bf057102-717b-435a-a740-f6bd709e0fd9/mbid-bf057102-717b-435a-a740-f6bd709e0fd9-34463072618_thumb250.jpg",
+  "temasEdicion": "bf057102-717b-435a-a740-f6bd709e0fd9"
 }

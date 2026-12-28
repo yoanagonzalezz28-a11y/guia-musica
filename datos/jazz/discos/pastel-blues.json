@@ -13,9 +13,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/31pd81sWDaK2pP3ok5892z",
-    "tituloEnSpotify": "Pastel Blues",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/31pd81sWDaK2pP3ok5892z"
   },
   "id": "pastel-blues",
   "titulo": "Pastel Blues",
@@ -88,40 +86,42 @@
   "temas": [
     {
       "titulo": "Be My Husband",
-      "duracion": 201
+      "duracion": 199
     },
     {
-      "titulo": "Nobody Knows You When You're Down And Out",
-      "duracion": 158
+      "titulo": "Nobody Knows You When You’re Down and Out",
+      "duracion": 155
     },
     {
-      "titulo": "End Of The Line",
-      "duracion": 175
+      "titulo": "End of the Line",
+      "duracion": 171
     },
     {
-      "titulo": "Trouble In Mind",
-      "duracion": 161
+      "titulo": "Trouble in Mind",
+      "duracion": 157
     },
     {
-      "titulo": "Tell Me More And More And Then Some",
-      "duracion": 188
+      "titulo": "Tell Me More and More and Then Some",
+      "duracion": 185
     },
     {
-      "titulo": "Chilly Winds Don't Blow",
-      "duracion": 241
+      "titulo": "Chilly Winds Don’t Blow",
+      "duracion": 239
     },
     {
-      "titulo": "Ain't No Use",
-      "duracion": 181
+      "titulo": "Ain’t No Use",
+      "duracion": 155
     },
     {
       "titulo": "Strange Fruit",
-      "duracion": 209
+      "duracion": 206
     },
     {
       "titulo": "Sinnerman",
-      "duracion": 622
+      "duracion": 615
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711001.ca.archive.org/0/items/mbid-942c3b04-a812-48a3-83e7-e536a6bc3e0e/mbid-942c3b04-a812-48a3-83e7-e536a6bc3e0e-45933770115_thumb250.jpg",
+  "temasEdicion": "8631005a-2d76-43bd-9002-e077f01ca23f"
 }

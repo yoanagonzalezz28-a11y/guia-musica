@@ -14,8 +14,6 @@
   "spotify": {
     "estado": "verificado",
     "url": "https://open.spotify.com/album/1WEi45sOKRTSC1UkQWN74b",
-    "tituloEnSpotify": "The Complete Science Fiction Sessions",
-    "via": "api-spotify",
     "dentroDe": true
   },
   "id": "science-fiction",
@@ -128,36 +126,38 @@
   "temas": [
     {
       "titulo": "What Reason Could I Give",
-      "duracion": 185
+      "duracion": 190
     },
     {
       "titulo": "Civilization Day",
-      "duracion": 364
+      "duracion": 367
     },
     {
       "titulo": "Street Woman",
-      "duracion": 289
+      "duracion": 294
     },
     {
       "titulo": "Science Fiction",
-      "duracion": 301
+      "duracion": 307
     },
     {
       "titulo": "Rock the Clock",
-      "duracion": 196
+      "duracion": 199
     },
     {
       "titulo": "All My Life",
-      "duracion": 235
+      "duracion": 239
     },
     {
       "titulo": "Law Years",
-      "duracion": 321
+      "duracion": 325
     },
     {
       "titulo": "The Jungle Is a Skyscraper",
-      "duracion": 326
+      "duracion": 327
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia903203.us.archive.org/12/items/mbid-705c372a-b045-40a4-93e0-72954d24ccdd/mbid-705c372a-b045-40a4-93e0-72954d24ccdd-26557769215_thumb250.jpg",
+  "temasEdicion": "705c372a-b045-40a4-93e0-72954d24ccdd"
 }

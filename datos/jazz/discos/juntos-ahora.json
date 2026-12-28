@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4HviA7Ga2iCkhPivRDm4ni",
-    "tituloEnSpotify": "Juntos Ahora",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4HviA7Ga2iCkhPivRDm4ni"
   },
   "id": "juntos-ahora",
   "titulo": "Juntos ahora",
@@ -43,7 +41,7 @@
     {
       "musico": "martin-ibarra",
       "nombre": "Martín Ibarra",
-      "instrumento": "director del proyecto, guitarra, voz, arreglos"
+      "instrumento": "dirección del proyecto, guitarra, voz, arreglos"
     },
     {
       "musico": "fattoruso",
@@ -94,40 +92,5 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
-  "temas": [
-    {
-      "titulo": "Algarrobo",
-      "duracion": 322
-    },
-    {
-      "titulo": "Cando 2",
-      "duracion": 299
-    },
-    {
-      "titulo": "Para Vencer",
-      "duracion": 200
-    },
-    {
-      "titulo": "Hermano",
-      "duracion": 200
-    },
-    {
-      "titulo": "Grillo",
-      "duracion": 208
-    },
-    {
-      "titulo": "En los Verdes",
-      "duracion": 279
-    },
-    {
-      "titulo": "Abriéndose Camino",
-      "duracion": 269
-    },
-    {
-      "titulo": "Casa Rodante",
-      "duracion": 234
-    }
-  ],
-  "temasFuente": "Spotify"
+  "respaldo": []
 }

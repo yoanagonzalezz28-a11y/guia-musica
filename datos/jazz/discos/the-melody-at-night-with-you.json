@@ -14,9 +14,7 @@
   "lugar": "Cavelight, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2onXlqUvme77BeIcMIOz3M",
-    "tituloEnSpotify": "The Melody At Night, With You",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2onXlqUvme77BeIcMIOz3M"
   },
   "id": "the-melody-at-night-with-you",
   "titulo": "The Melody at Night, with You",
@@ -64,45 +62,47 @@
   "temas": [
     {
       "titulo": "I Loves You Porgy",
-      "duracion": 345
+      "duracion": 350
     },
     {
-      "titulo": "I Got It Bad And That Ain't Good",
-      "duracion": 426
+      "titulo": "I Got It Bad and That Ain’t Good",
+      "duracion": 431
     },
     {
-      "titulo": "Don't Ever Leave Me",
-      "duracion": 163
+      "titulo": "Don’t Ever Leave Me",
+      "duracion": 168
     },
     {
-      "titulo": "Someone To Watch Over Me",
-      "duracion": 300
+      "titulo": "Someone to Watch Over Me",
+      "duracion": 306
     },
     {
       "titulo": "My Wild Irish Rose",
-      "duracion": 315
+      "duracion": 321
     },
     {
-      "titulo": "Blame It On My Youth / Meditation",
-      "duracion": 434
+      "titulo": "Blame It on My Youth / Meditation",
+      "duracion": 440
     },
     {
-      "titulo": "Something To Remember You By",
-      "duracion": 432
+      "titulo": "Something to Remember You By",
+      "duracion": 435
     },
     {
       "titulo": "Be My Love",
-      "duracion": 334
+      "duracion": 339
     },
     {
       "titulo": "Shenandoah",
-      "duracion": 347
+      "duracion": 352
     },
     {
-      "titulo": "I'm Through With Love",
+      "titulo": "I’m Through With Love",
       "duracion": 177
     }
   ],
-  "temasFuente": "Spotify",
-  "solista": true
+  "temasFuente": "MusicBrainz",
+  "solista": true,
+  "portada": "https://dn721703.ca.archive.org/0/items/mbid-7d515895-4004-49e6-aa61-8d31ee9e68a2/mbid-7d515895-4004-49e6-aa61-8d31ee9e68a2-16371747112_thumb250.jpg",
+  "temasEdicion": "b196c9e6-95cc-4617-9fa6-e53a5769ed12"
 }

@@ -13,9 +13,7 @@
   "lugar": "Le Duc des Lombards, París",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1xJJQ0VLc6rvtjBRLh93ec",
-    "tituloEnSpotify": "Live in Paris",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1xJJQ0VLc6rvtjBRLh93ec"
   },
   "id": "live-in-paris-pieranunzi",
   "titulo": "Live in Paris",
@@ -101,19 +99,19 @@
       "duracion": 733
     },
     {
-      "titulo": "But Not For Me",
+      "titulo": "But Not for Me",
       "duracion": 342
     },
     {
       "titulo": "Hindsight",
-      "duracion": 676
+      "duracion": 674
     },
     {
       "titulo": "Someday My Prince Will Come",
       "duracion": 372
     },
     {
-      "titulo": "What Is This Thing Called Love?",
+      "titulo": "What Is This Thing Called Love",
       "duracion": 274
     },
     {
@@ -125,13 +123,15 @@
       "duracion": 648
     },
     {
-      "titulo": "Una Piccola Chiave Dorata",
+      "titulo": "Un piccola chiave dorata",
       "duracion": 500
     },
     {
       "titulo": "Autumn Leaves",
-      "duracion": 711
+      "duracion": 710
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711007.ca.archive.org/0/items/mbid-cde27a3a-3299-46e1-b77d-4ffc62e851b4/mbid-cde27a3a-3299-46e1-b77d-4ffc62e851b4-18020587465_thumb250.jpg",
+  "temasEdicion": "cde27a3a-3299-46e1-b77d-4ffc62e851b4"
 }

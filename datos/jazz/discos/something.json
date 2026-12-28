@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6WMkCnWshs6CFrxFyY1Grt",
-    "tituloEnSpotify": "Something",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6WMkCnWshs6CFrxFyY1Grt"
   },
   "id": "something",
   "titulo": "Something",
@@ -59,7 +57,7 @@
       "musico": null,
       "nombre": "Ralph MacDonald",
       "instrumento": "congas",
-      "nota": "temas tracks 1, 6 & 8"
+      "nota": "temas 1, 6 y 8"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -70,7 +68,7 @@
     "Órgano en versiones de pop y soul de la época, con mucho groove. El título es el de la canción de George Harrison para los Beatles, una de las que Scott versiona. Está entre los discos esenciales de Shirley Scott."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d7142bc9-a48b-47a9-b1c1-78d1f595e680",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Something_(Shirley_Scott_album)"
@@ -85,36 +83,38 @@
   "temas": [
     {
       "titulo": "Games People Play",
-      "duracion": 232
+      "duracion": 230
     },
     {
       "titulo": "Because",
-      "duracion": 226
+      "duracion": 224
     },
     {
       "titulo": "Can I Change My Mind",
-      "duracion": 178
+      "duracion": 179
     },
     {
-      "titulo": "Someday We'll Be Together",
+      "titulo": "Someday We’ll Be Together",
       "duracion": 185
     },
     {
       "titulo": "Something",
-      "duracion": 208
+      "duracion": 207
     },
     {
       "titulo": "I Want You Back",
-      "duracion": 162
+      "duracion": 161
     },
     {
       "titulo": "Messie Bessie",
-      "duracion": 258
+      "duracion": 255
     },
     {
       "titulo": "Brand New Me",
-      "duracion": 250
+      "duracion": 252
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710600.ca.archive.org/0/items/mbid-1eb77bc9-c6b1-440c-a03d-e17b63a2ad2c/mbid-1eb77bc9-c6b1-440c-a03d-e17b63a2ad2c-13684927965_thumb250.jpg",
+  "temasEdicion": "1eb77bc9-c6b1-440c-a03d-e17b63a2ad2c"
 }

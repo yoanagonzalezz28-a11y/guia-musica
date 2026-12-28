@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7AGJLSwvXeyYSKGA6b9eCj",
-    "tituloEnSpotify": "Gratitude",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7AGJLSwvXeyYSKGA6b9eCj"
   },
   "id": "gratitude",
   "titulo": "Gratitude",
@@ -82,57 +80,59 @@
   ],
   "temas": [
     {
-      "titulo": "The Source",
-      "duracion": 398
+      "titulo": "The Source (for John Coltrane)",
+      "duracion": 399
     },
     {
-      "titulo": "Shadow",
-      "duracion": 348
+      "titulo": "Shadow (for Joe Henderson)",
+      "duracion": 350
     },
     {
-      "titulo": "Sun King",
-      "duracion": 420
+      "titulo": "Sun King (for Sonny Rollins)",
+      "duracion": 422
     },
     {
-      "titulo": "High Noon",
-      "duracion": 500
+      "titulo": "High Noon (for Eddie Harris)",
+      "duracion": 501
     },
     {
-      "titulo": "Eurydice",
-      "duracion": 361
+      "titulo": "Eurydice (for Wayne Shorter)",
+      "duracion": 362
     },
     {
       "titulo": "The Mind's Eye Intro",
       "duracion": 44
     },
     {
-      "titulo": "The Mind's Eye",
-      "duracion": 434
+      "titulo": "The Mind's Eye (for Michael Brecker-Joe Lovano)",
+      "duracion": 435
     },
     {
-      "titulo": "Gratitude",
-      "duracion": 186
+      "titulo": "Gratitude (for all the Past Masters)",
+      "duracion": 188
     },
     {
-      "titulo": "The Visitor",
-      "duracion": 459
+      "titulo": "The Visitor (for Lester Young)",
+      "duracion": 461
     },
     {
-      "titulo": "Body And Soul (For Coleman Hawkins)",
-      "duracion": 329
+      "titulo": "Body & Soul (for Coleman Hawkins)",
+      "duracion": 331
     },
     {
-      "titulo": "Star Eyes",
+      "titulo": "Star Eyes (for Charlie Parker)",
       "duracion": 323
     },
     {
-      "titulo": "Vox Humana",
-      "duracion": 325
+      "titulo": "Vox Humana (for Ornette Coleman)",
+      "duracion": 327
     },
     {
-      "titulo": "What's New",
-      "duracion": 145
+      "titulo": "What's New (for the Current Generation)",
+      "duracion": 144
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710804.ca.archive.org/0/items/mbid-1954a17d-bf75-4f77-bf70-84c93b7c1e58/mbid-1954a17d-bf75-4f77-bf70-84c93b7c1e58-11772711433_thumb250.jpg",
+  "temasEdicion": "1954a17d-bf75-4f77-bf70-84c93b7c1e58"
 }

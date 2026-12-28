@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/09sEEMLzcsRFW0DCi1xuxP",
-    "tituloEnSpotify": "Open, To Love",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/09sEEMLzcsRFW0DCi1xuxP"
   },
   "id": "open-to-love",
   "titulo": "Open, to Love",
@@ -49,7 +47,7 @@
     "Piano solo, con temas de Carla Bley y Annette Peacock: uno de los grandes discos solistas de ECM. Bley toca el piano solo con mucho silencio y notas que se dejan sonar. En la ficha de Paul Bley es el disco que representa la etapa \"ECM y jazz europeo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "c03898ec-44bb-3d70-81a7-b4021c7a5159",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Open,_to_Love"
@@ -61,5 +59,6 @@
       "aporta": "Personal de la página \"Open, to Love\"."
     }
   ],
-  "solista": true
+  "solista": true,
+  "portada": "https://dn710309.ca.archive.org/0/items/mbid-44bc8a8b-52a2-4a6c-be8a-6197dde28128/mbid-44bc8a8b-52a2-4a6c-be8a-6197dde28128-3573110935_thumb250.jpg"
 }

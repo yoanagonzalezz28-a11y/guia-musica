@@ -13,9 +13,7 @@
   "lugar": "RCA Studio B, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4IsvKtWOhpW3iutOJ8pU96",
-    "tituloEnSpotify": "Members Don't Get Weary",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4IsvKtWOhpW3iutOJ8pU96"
   },
   "id": "members-don-t-git-weary",
   "titulo": "Members, Don't Git Weary",
@@ -94,28 +92,30 @@
   "temas": [
     {
       "titulo": "Abstrutions",
-      "duracion": 219
+      "duracion": 221
     },
     {
       "titulo": "Libra",
-      "duracion": 296
+      "duracion": 355
     },
     {
       "titulo": "Effi",
-      "duracion": 374
+      "duracion": 376
     },
     {
       "titulo": "Equipoise",
-      "duracion": 381
+      "duracion": 382
     },
     {
-      "titulo": "Members Don't Git Weary",
-      "duracion": 329
+      "titulo": "Members, Don’t Git Weary",
+      "duracion": 332
     },
     {
       "titulo": "Absolutions",
-      "duracion": 280
+      "duracion": 279
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia802800.us.archive.org/18/items/mbid-86f73454-03a9-39d6-9ec8-23d1c85b52d0/mbid-86f73454-03a9-39d6-9ec8-23d1c85b52d0-13107434943_thumb250.jpg",
+  "temasEdicion": "86f73454-03a9-39d6-9ec8-23d1c85b52d0"
 }

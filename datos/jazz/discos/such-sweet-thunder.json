@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2atnsiXP0oFjUE7SGFdzNA",
-    "tituloEnSpotify": "Such Sweet Thunder (Expanded Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2atnsiXP0oFjUE7SGFdzNA"
   },
   "id": "such-sweet-thunder",
   "titulo": "Such Sweet Thunder",
@@ -128,93 +126,55 @@
   ],
   "temas": [
     {
-      "titulo": "Such Sweet Thunder (Cleo)",
-      "duracion": 199
+      "titulo": "Such Sweet Thunder",
+      "duracion": 201
     },
     {
       "titulo": "Sonnet for Caesar",
-      "duracion": 176
+      "duracion": 178
     },
     {
       "titulo": "Sonnet to Hank Cinq",
-      "duracion": 78
+      "duracion": 80
     },
     {
       "titulo": "Lady Mac",
-      "duracion": 216
+      "duracion": 218
     },
     {
-      "titulo": "Sonnet In Search of a Moor",
-      "duracion": 139
+      "titulo": "Sonnet in Search of a Moor",
+      "duracion": 140
     },
     {
       "titulo": "The Telecasters",
       "duracion": 181
     },
     {
-      "titulo": "Up and Down, Up and Down (I Will Lead Them Up and Down) [Puck]",
-      "duracion": 182
+      "titulo": "Up and Down, Up and Down (I Will Lead Them Up and Down)",
+      "duracion": 185
     },
     {
       "titulo": "Sonnet for Sister Kate",
       "duracion": 139
     },
     {
-      "titulo": "The Star-Crossed Lovers (aka Pretty Girl)",
-      "duracion": 240
+      "titulo": "The Star Crossed Lovers",
+      "duracion": 236
     },
     {
-      "titulo": "Madness In Great Ones (Hamlet)",
-      "duracion": 200
+      "titulo": "Madness in Great Ones",
+      "duracion": 202
     },
     {
-      "titulo": "Half the Fun (aka Lately)",
-      "duracion": 256
+      "titulo": "Half the Fun",
+      "duracion": 259
     },
     {
       "titulo": "Circle of Fourths",
-      "duracion": 104
-    },
-    {
-      "titulo": "The Star-Crossed Lovers (aka Pretty Girl)",
-      "duracion": 255
-    },
-    {
-      "titulo": "Circle of Fourths - Alternate Take",
-      "duracion": 107
-    },
-    {
-      "titulo": "Suburban Beauty",
-      "duracion": 176
-    },
-    {
-      "titulo": "A Flat Minor",
-      "duracion": 153
-    },
-    {
-      "titulo": "Cafe Au Lait",
-      "duracion": 164
-    },
-    {
-      "titulo": "Half the Fun (aka Lately) - Alternate Take",
-      "duracion": 247
-    },
-    {
-      "titulo": "Suburban Beauty - Alternate Take",
-      "duracion": 176
-    },
-    {
-      "titulo": "A Flat Minor - Outtakes",
-      "duracion": 229
-    },
-    {
-      "titulo": "Cafe Au Lait - (Outtakes) [Mono]",
-      "duracion": 381
-    },
-    {
-      "titulo": "Pretty Girl (aka The Star-Crossed Lovers)",
-      "duracion": 535
+      "duracion": 105
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710600.ca.archive.org/0/items/mbid-15ed8fdd-6429-4381-b7ab-7361d95eef2e/mbid-15ed8fdd-6429-4381-b7ab-7361d95eef2e-1837068631_thumb250.jpg",
+  "temasEdicion": "15ed8fdd-6429-4381-b7ab-7361d95eef2e"
 }

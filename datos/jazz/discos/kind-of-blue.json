@@ -13,8 +13,7 @@
   "lugar": "Estudio de la calle 30 de Columbia, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1weenld61qoidwYuZ1GESA",
-    "tituloEnSpotify": "Kind Of Blue"
+    "url": "https://open.spotify.com/album/1weenld61qoidwYuZ1GESA"
   },
   "id": "kind-of-blue",
   "titulo": "Kind of Blue",
@@ -101,25 +100,27 @@
   ],
   "temas": [
     {
-      "titulo": "So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)",
-      "duracion": 548
+      "titulo": "So What",
+      "duracion": 545
     },
     {
-      "titulo": "Freddie Freeloader (feat. John Coltrane, Cannonball Adderley, Wynton Kelly & Paul Chambers)",
-      "duracion": 588
+      "titulo": "Freddie Freeloader",
+      "duracion": 576
     },
     {
-      "titulo": "Blue in Green (feat. John Coltrane & Bill Evans)",
-      "duracion": 336
+      "titulo": "Blue in Green",
+      "duracion": 329
     },
     {
-      "titulo": "All Blues (feat. John Coltrane, Cannonball Adderley & Bill Evans)",
-      "duracion": 693
+      "titulo": "All Blues",
+      "duracion": 694
     },
     {
-      "titulo": "Flamenco Sketches (feat. John Coltrane, Cannonball Adderley & Bill Evans)",
-      "duracion": 561
+      "titulo": "Flamenco Sketches",
+      "duracion": 565
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601607.us.archive.org/13/items/mbid-e7ba3cb7-a074-45ee-870f-3baeb6d3e8bf/mbid-e7ba3cb7-a074-45ee-870f-3baeb6d3e8bf-12708426541_thumb250.jpg",
+  "temasEdicion": "53f2acf9-6f05-4bf7-b566-58da62c430df"
 }

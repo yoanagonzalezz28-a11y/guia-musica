@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6hwFU0H59bLky6yinevPoc",
-    "tituloEnSpotify": "Gil Evans & Ten",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6hwFU0H59bLky6yinevPoc"
   },
   "id": "gil-evans-and-ten",
   "titulo": "Gil Evans & Ten",
@@ -39,7 +37,7 @@
       "musico": null,
       "nombre": "John Carisi",
       "instrumento": "trompeta",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": "chambers",
@@ -60,7 +58,7 @@
       "musico": "jo-jones",
       "nombre": "Jo Jones",
       "instrumento": "batería",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": "konitz",
@@ -129,5 +127,6 @@
       "acceso": "completa",
       "aporta": "Personal de la edición cafc7b01-0417-4cbc-a637-07755ee2b11a (1957)."
     }
-  ]
+  ],
+  "portada": "https://dn711008.ca.archive.org/0/items/mbid-38bf8e8b-911a-4cdf-9d9a-b007203e718f/mbid-38bf8e8b-911a-4cdf-9d9a-b007203e718f-23276445050_thumb250.jpg"
 }

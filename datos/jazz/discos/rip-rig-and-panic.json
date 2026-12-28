@@ -13,9 +13,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5caj6cRQcJeboBrmxrNYhV",
-    "tituloEnSpotify": "Rip, Rig And Panic",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5caj6cRQcJeboBrmxrNYhV"
   },
   "id": "rip-rig-and-panic",
   "titulo": "Rip, Rig and Panic",
@@ -82,33 +80,35 @@
   ],
   "temas": [
     {
-      "titulo": "No Tonic Press",
-      "duracion": 271
+      "titulo": "No Tonic Pres",
+      "duracion": 270
     },
     {
-      "titulo": "Once In A While",
-      "duracion": 238
+      "titulo": "Once in a While",
+      "duracion": 235
     },
     {
-      "titulo": "From Bechet, Byas, And Fats",
-      "duracion": 388
+      "titulo": "From Bechet, Byas and Fats",
+      "duracion": 445
     },
     {
       "titulo": "Mystical Dream",
-      "duracion": 156
+      "duracion": 155
     },
     {
-      "titulo": "Rip, Rig And Panic",
-      "duracion": 416
+      "titulo": "Rip, Rig and Panic",
+      "duracion": 418
     },
     {
       "titulo": "Black Diamond",
       "duracion": 320
     },
     {
-      "titulo": "Slippery Hippery Flippery",
-      "duracion": 295
+      "titulo": "Slippery, Hippery, Flippery",
+      "duracion": 290
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710504.ca.archive.org/0/items/mbid-bf163b3e-0d0e-4f0a-a4dc-f2f8d2895f6e/mbid-bf163b3e-0d0e-4f0a-a4dc-f2f8d2895f6e-46661402543_thumb250.jpg",
+  "temasEdicion": "bf163b3e-0d0e-4f0a-a4dc-f2f8d2895f6e"
 }

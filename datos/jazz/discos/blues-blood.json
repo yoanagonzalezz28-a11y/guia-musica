@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/06soS30HJn1VxcuucuWydD",
-    "tituloEnSpotify": "Blues Blood",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/06soS30HJn1VxcuucuWydD"
   },
   "id": "blues-blood",
   "titulo": "Blues Blood",
@@ -97,7 +95,7 @@
     "Con voces: blues y espiritualidad. Wilkins suma voces y una pequeña orquesta a su cuarteto, en temas largos de raíz espiritual. Está entre los discos esenciales de Immanuel Wilkins."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "e6415b0b-c050-443f-993e-4143014584a8",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -108,5 +106,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn710704.ca.archive.org/0/items/mbid-4b34c51b-0dd9-45d6-9b54-5e2e65222ec8/mbid-4b34c51b-0dd9-45d6-9b54-5e2e65222ec8-40470550343_thumb250.jpg"
 }

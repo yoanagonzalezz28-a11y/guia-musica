@@ -13,9 +13,7 @@
   "lugar": "Fine Sound Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7vuPKUQhuvq0GFnmojAkX1",
-    "tituloEnSpotify": "The Jazz Giants '56",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7vuPKUQhuvq0GFnmojAkX1"
   },
   "id": "the-jazz-giants-56",
   "titulo": "The Jazz Giants '56",
@@ -97,25 +95,27 @@
   ],
   "temas": [
     {
-      "titulo": "I Guess I'll Have To Change My Plan",
-      "duracion": 570
+      "titulo": "I Guess I'll Have to Change My Plan",
+      "duracion": 575
     },
     {
       "titulo": "I Didn't Know What Time It Was",
-      "duracion": 602
+      "duracion": 606
     },
     {
       "titulo": "Gigantic Blues",
-      "duracion": 411
+      "duracion": 414
     },
     {
       "titulo": "This Year's Kisses",
-      "duracion": 405
+      "duracion": 409
     },
     {
-      "titulo": "You Can Depend On Me",
-      "duracion": 545
+      "titulo": "You Can Depend on Me",
+      "duracion": 547
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720600.ca.archive.org/0/items/mbid-dc017ff5-b62f-4d44-8b9b-f7eefdf644e0/mbid-dc017ff5-b62f-4d44-8b9b-f7eefdf644e0-6425074023_thumb250.jpg",
+  "temasEdicion": "dc017ff5-b62f-4d44-8b9b-f7eefdf644e0"
 }

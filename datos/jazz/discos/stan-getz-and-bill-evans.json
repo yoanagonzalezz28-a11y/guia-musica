@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5hDoJAJdkIETlQajUu71hQ",
-    "tituloEnSpotify": "Stan Getz & Bill Evans",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5hDoJAJdkIETlQajUu71hQ"
   },
   "id": "stan-getz-and-bill-evans",
   "titulo": "Stan Getz & Bill Evans",
@@ -90,8 +88,8 @@
   ],
   "temas": [
     {
-      "titulo": "Night And Day",
-      "duracion": 406
+      "titulo": "Night and Day",
+      "duracion": 405
     },
     {
       "titulo": "But Beautiful",
@@ -99,7 +97,7 @@
     },
     {
       "titulo": "Funkallero",
-      "duracion": 401
+      "duracion": 400
     },
     {
       "titulo": "My Heart Stood Still",
@@ -110,11 +108,11 @@
       "duracion": 304
     },
     {
-      "titulo": "Grandfather's Waltz",
+      "titulo": "Grandfather’s Waltz",
       "duracion": 388
     },
     {
-      "titulo": "Carpetbagger's Theme",
+      "titulo": "Carpetbagger’s Theme",
       "duracion": 107
     },
     {
@@ -122,17 +120,19 @@
       "duracion": 170
     },
     {
-      "titulo": "My Heart Stood Still - Alternate Take",
-      "duracion": 406
+      "titulo": "My Heart Stood Still (alternate take)",
+      "duracion": 405
     },
     {
-      "titulo": "Grandfather's Waltz - Alternate Take",
-      "duracion": 333
+      "titulo": "Grandfather’s Waltz (alternate take)",
+      "duracion": 332
     },
     {
-      "titulo": "Night And Day - Alternate Take",
-      "duracion": 395
+      "titulo": "Night and Day (alternate take)",
+      "duracion": 394
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711203.ca.archive.org/0/items/mbid-5ef68466-1d46-4d45-9cba-dafc7f342b31/mbid-5ef68466-1d46-4d45-9cba-dafc7f342b31-18064439517_thumb250.jpg",
+  "temasEdicion": "4bd38626-3a4f-4510-b367-9c6ef83080df"
 }

@@ -58,8 +58,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2yjs1MxTiDffQ1VGY9ilJc",
-    "tituloEnSpotify": "Blowin' The Blues Away"
+    "url": "https://open.spotify.com/album/2yjs1MxTiDffQ1VGY9ilJc"
   },
   "ids": {
     "musicbrainz": "f69dc17c-6931-4c28-b5d6-57f55ab372cb",
@@ -87,15 +86,15 @@
   ],
   "temas": [
     {
-      "titulo": "Blowin' The Blues Away - Remastered 1999/Rudy Van Gelder Edition",
+      "titulo": "Blowin’ the Blues Away",
       "duracion": 284
     },
     {
-      "titulo": "The St. Vitus Dance - Remastered 1999/Rudy Van Gelder Edition",
+      "titulo": "The St. Vitus Dance",
       "duracion": 250
     },
     {
-      "titulo": "Break City - Remastered 1999/Rudy Van Gelder Edition",
+      "titulo": "Break City",
       "duracion": 297
     },
     {
@@ -107,20 +106,18 @@
       "duracion": 379
     },
     {
-      "titulo": "Baghdad Blues - Remastered 1999/Rudy Van Gelder Edition",
+      "titulo": "The Baghdad Blues",
       "duracion": 293
     },
     {
-      "titulo": "Melancholy Mood - Remastered 1999/Rudy Van Gelder Edition",
+      "titulo": "Melancholy Mood (New version)",
       "duracion": 429
-    },
-    {
-      "titulo": "How Did It Happen - Rudy Van Gelder Edition",
-      "duracion": 284
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn710004.ca.archive.org/0/items/mbid-88244c1c-b2d8-468a-994d-b73f46c6c7d9/mbid-88244c1c-b2d8-468a-994d-b73f46c6c7d9-29548318153_thumb250.jpg",
+  "temasEdicion": "61d2b27f-6dd7-4db3-b643-2f333ac42362"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2d54BGhB7D9tjUGsYPYiX3",
-    "tituloEnSpotify": "Count 'Em 88",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2d54BGhB7D9tjUGsYPYiX3"
   },
   "id": "count-em-88",
   "titulo": "Count 'Em 88",
@@ -74,23 +72,23 @@
   "temas": [
     {
       "titulo": "Volga Boatman",
-      "duracion": 233
+      "duracion": 235
     },
     {
-      "titulo": "On Green Dolphin Street",
-      "duracion": 200
+      "titulo": "Green Dolphin Street",
+      "duracion": 201
     },
     {
       "titulo": "How About You",
       "duracion": 330
     },
     {
-      "titulo": "I Just Can't See For Lookin",
-      "duracion": 124
+      "titulo": "I Just Can't See for Lookin",
+      "duracion": 125
     },
     {
-      "titulo": "Spring Will Be A Little Late This Year",
-      "duracion": 155
+      "titulo": "Spring Will Be a Little Late This Year",
+      "duracion": 158
     },
     {
       "titulo": "Beat Out One",
@@ -98,10 +96,10 @@
     },
     {
       "titulo": "Maryam",
-      "duracion": 219
+      "duracion": 220
     },
     {
-      "titulo": "Easy To Remember",
+      "titulo": "Easy to Remember",
       "duracion": 341
     },
     {
@@ -109,5 +107,7 @@
       "duracion": 171
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710706.ca.archive.org/0/items/mbid-9fdced5e-dfa0-4cde-b37b-efc1a8ae5bbd/mbid-9fdced5e-dfa0-4cde-b37b-efc1a8ae5bbd-15760046533_thumb250.jpg",
+  "temasEdicion": "9fdced5e-dfa0-4cde-b37b-efc1a8ae5bbd"
 }

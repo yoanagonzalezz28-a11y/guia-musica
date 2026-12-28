@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0LAzSbiU7gVXh7uyvmXhTn",
-    "tituloEnSpotify": "Two Of A Mind",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0LAzSbiU7gVXh7uyvmXhTn"
   },
   "id": "two-of-a-mind",
   "titulo": "Two of a Mind",
@@ -99,48 +97,30 @@
   "temas": [
     {
       "titulo": "All the Things You Are",
-      "duracion": 351
-    },
-    {
-      "titulo": "Stardust",
-      "duracion": 503
-    },
-    {
-      "titulo": "Two of a Mind",
       "duracion": 348
     },
     {
+      "titulo": "Stardust",
+      "duracion": 498
+    },
+    {
+      "titulo": "Two of a Mind",
+      "duracion": 344
+    },
+    {
       "titulo": "Blight of the Fumble Bee",
-      "duracion": 395
+      "duracion": 390
     },
     {
       "titulo": "The Way You Look Tonight",
-      "duracion": 441
+      "duracion": 437
     },
     {
       "titulo": "Out of Nowhere",
-      "duracion": 404
-    },
-    {
-      "titulo": "Easy Living",
-      "duracion": 422
-    },
-    {
-      "titulo": "All The Things You Are - alternate take",
-      "duracion": 417
-    },
-    {
-      "titulo": "The Way You Look Tonight - alternate take",
-      "duracion": 468
-    },
-    {
-      "titulo": "Untitled Blues Waltz",
-      "duracion": 586
-    },
-    {
-      "titulo": "Untitled Blues Waltz - Alternate Version",
-      "duracion": 99
+      "duracion": 400
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710703.ca.archive.org/0/items/mbid-6b54a4e6-1236-4c03-9fb2-092eca6070ca/mbid-6b54a4e6-1236-4c03-9fb2-092eca6070ca-33573062443_thumb250.jpg",
+  "temasEdicion": "0595437b-3101-498d-beed-0874ed7ad860"
 }

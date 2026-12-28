@@ -13,8 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5cT5wndmYkuba7x4bnvIRf",
-    "tituloEnSpotify": "Sankofa"
+    "url": "https://open.spotify.com/album/5cT5wndmYkuba7x4bnvIRf"
   },
   "id": "sankofa",
   "titulo": "Sankofa",
@@ -83,11 +82,11 @@
   "temas": [
     {
       "titulo": "Sankofa",
-      "duracion": 433
+      "duracion": 435
     },
     {
       "titulo": "Ayeye",
-      "duracion": 376
+      "duracion": 377
     },
     {
       "titulo": "Baquaqua",
@@ -95,11 +94,11 @@
     },
     {
       "titulo": "Vila Bela",
-      "duracion": 284
+      "duracion": 282
     },
     {
       "titulo": "Cazumbá",
-      "duracion": 489
+      "duracion": 490
     },
     {
       "titulo": "Batucada",
@@ -107,12 +106,14 @@
     },
     {
       "titulo": "Malakoff",
-      "duracion": 419
+      "duracion": 418
     },
     {
       "titulo": "Nascimento",
-      "duracion": 292
+      "duracion": 291
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720703.ca.archive.org/0/items/mbid-95a2669d-99c5-46af-9808-abef2a0cd6cc/mbid-95a2669d-99c5-46af-9808-abef2a0cd6cc-31869538261_thumb250.jpg",
+  "temasEdicion": "61bfd888-4b7a-4fa6-bd19-62d61831b154"
 }

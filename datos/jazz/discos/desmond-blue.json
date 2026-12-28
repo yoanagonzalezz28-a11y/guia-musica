@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6w6jA35lueTrk0l6sipJ58",
-    "tituloEnSpotify": "Desmond Blue",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6w6jA35lueTrk0l6sipJ58"
   },
   "id": "desmond-blue",
   "titulo": "Desmond Blue",
@@ -44,7 +42,7 @@
       "musico": null,
       "nombre": "Gene Bianco",
       "instrumento": "arpa",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": "desmond",
@@ -61,7 +59,7 @@
       "musico": null,
       "nombre": "Connie Kay",
       "instrumento": "batería",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
@@ -103,69 +101,43 @@
   ],
   "temas": [
     {
-      "titulo": "My Funny Valentine - 2011 Remaster",
-      "duracion": 231
+      "titulo": "My Funny Valentine",
+      "duracion": 233
     },
     {
-      "titulo": "Desmond Blue - (Live) [2011 Remaster]",
-      "duracion": 218
+      "titulo": "Desmond Blue",
+      "duracion": 222
     },
     {
-      "titulo": "Then I'll Be Tired of You - 2011 Remaster",
-      "duracion": 244
+      "titulo": "Then I’ll Be Tired of You",
+      "duracion": 248
     },
     {
-      "titulo": "I've Got You Under My Skin - 2011 Remaster",
-      "duracion": 279
+      "titulo": "I’ve Got You Under My Skin",
+      "duracion": 281
     },
     {
-      "titulo": "Late Lament - 2011 Remaster",
-      "duracion": 250
-    },
-    {
-      "titulo": "I Should Care - 2011 Remaster",
-      "duracion": 229
-    },
-    {
-      "titulo": "Like Someone In Love - 2011 Remaster",
+      "titulo": "Late Lament",
       "duracion": 251
     },
     {
-      "titulo": "Ill Wind - 2011 Remaster",
-      "duracion": 230
+      "titulo": "I Should Care",
+      "duracion": 232
     },
     {
-      "titulo": "Body and Soul - 2011 Remaster",
-      "duracion": 290
+      "titulo": "Like Someone in Love",
+      "duracion": 253
     },
     {
-      "titulo": "Advise and Consent - 2011 Remaster",
-      "duracion": 121
+      "titulo": "Ill Wind",
+      "duracion": 232
     },
     {
-      "titulo": "Autumn Leaves - 2011 Remaster",
-      "duracion": 342
-    },
-    {
-      "titulo": "Imagination - 2011 Remaster",
-      "duracion": 243
-    },
-    {
-      "titulo": "Autumn Leaves - 2011 Remaster",
-      "duracion": 338
-    },
-    {
-      "titulo": "Autumn Leaves - 2011 Remaster",
-      "duracion": 218
-    },
-    {
-      "titulo": "Imagination - 2011 Remaster",
+      "titulo": "Body and Soul",
       "duracion": 291
-    },
-    {
-      "titulo": "Advise and Consent (From \"Advise and Consent\") - 2011 Remaster",
-      "duracion": 122
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721609.ca.archive.org/0/items/mbid-ca8804ba-5c26-4285-af39-9100d57402d6/mbid-ca8804ba-5c26-4285-af39-9100d57402d6-27187191625_thumb250.jpg",
+  "temasEdicion": "ca8804ba-5c26-4285-af39-9100d57402d6"
 }

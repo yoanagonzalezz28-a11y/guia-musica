@@ -13,9 +13,7 @@
   "lugar": "A&R Studios, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/21Ui7xabBXaquHWd0ydnGM",
-    "tituloEnSpotify": "Odyssey Of Iska",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/21Ui7xabBXaquHWd0ydnGM"
   },
   "id": "odyssey-of-iska",
   "titulo": "Odyssey of Iska",
@@ -103,24 +101,26 @@
   "temas": [
     {
       "titulo": "Wind",
-      "duracion": 482
+      "duracion": 483
     },
     {
       "titulo": "Storm",
-      "duracion": 497
+      "duracion": 499
     },
     {
       "titulo": "Calm",
-      "duracion": 203
+      "duracion": 205
     },
     {
-      "titulo": "De Pois Do Amor, O Vazio (After Love, Emptiness)",
-      "duracion": 696
+      "titulo": "De pois do amor o vazio",
+      "duracion": 698
     },
     {
       "titulo": "Joy",
-      "duracion": 541
+      "duracion": 542
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710206.ca.archive.org/0/items/mbid-62dbf44a-58e7-4443-8ef0-dd16bd618c11/mbid-62dbf44a-58e7-4443-8ef0-dd16bd618c11-37297637939_thumb250.jpg",
+  "temasEdicion": "62dbf44a-58e7-4443-8ef0-dd16bd618c11"
 }

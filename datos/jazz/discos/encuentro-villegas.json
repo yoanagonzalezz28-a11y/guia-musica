@@ -19,9 +19,7 @@
   "lugar": "Buenos Aires",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5CZqt7XlBFmugQOCKA77Mv",
-    "tituloEnSpotify": "Encuentro",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5CZqt7XlBFmugQOCKA77Mv"
   },
   "id": "encuentro-villegas",
   "titulo": "Encuentro",
@@ -89,32 +87,33 @@
   "temas": [
     {
       "titulo": "Perdido",
-      "duracion": 594
+      "duracion": 595
     },
     {
-      "titulo": "I Cover the Waterfront",
-      "duracion": 311
+      "titulo": "Recordo Los Muelles (I Cover The Waterfront)",
+      "duracion": 310
     },
     {
-      "titulo": "Blues For B. A.",
-      "duracion": 306
+      "titulo": "Blues For B.A.",
+      "duracion": 395
     },
     {
       "titulo": "St. Louis Blues",
-      "duracion": 282
+      "duracion": 305
     },
     {
-      "titulo": "Gone With the Wind / Tenderly / Ramona",
-      "duracion": 364
+      "titulo": "Lo Que El Viento Se Llevo (Gone With The Wind) / Tiernamente (Tenderly) / Ramona",
+      "duracion": 365
     },
     {
-      "titulo": "Just Friends",
-      "duracion": 288
+      "titulo": "Simplemente Amigos (Just Friends)",
+      "duracion": 285
     },
     {
-      "titulo": "I Can't Get Started",
-      "duracion": 293
+      "titulo": "No Puedo Empezar (I Can't Started)",
+      "duracion": 295
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "f826db21-0a24-4f8a-bdea-a8a1ccc2102b"
 }

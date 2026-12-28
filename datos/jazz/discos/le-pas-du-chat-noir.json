@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1Vi1fmvatCuzuASdvUGTuf",
-    "tituloEnSpotify": "Le pas du chat noir",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1Vi1fmvatCuzuASdvUGTuf"
   },
   "id": "le-pas-du-chat-noir",
   "titulo": "Le pas du chat noir",
@@ -73,11 +71,11 @@
   ],
   "temas": [
     {
-      "titulo": "Le pas du chat noir",
+      "titulo": "Le Pas du chat noir",
       "duracion": 482
     },
     {
-      "titulo": "De tout ton coeur",
+      "titulo": "De tout ton cœur",
       "duracion": 461
     },
     {
@@ -85,19 +83,19 @@
       "duracion": 397
     },
     {
-      "titulo": "Pique-nique à Nagpur",
+      "titulo": "Pique‐nique à Nagpur",
       "duracion": 254
     },
     {
-      "titulo": "C'est ailleurs",
+      "titulo": "C’est ailleurs",
       "duracion": 485
     },
     {
-      "titulo": "Toi qui sais",
+      "titulo": "Toi qui sait",
       "duracion": 363
     },
     {
-      "titulo": "L'arbre qui voit",
+      "titulo": "L’arbre qui voit",
       "duracion": 373
     },
     {
@@ -105,15 +103,15 @@
       "duracion": 112
     },
     {
-      "titulo": "Les ailes du Bourak",
+      "titulo": "Les Ailes du Bourak",
       "duracion": 294
     },
     {
-      "titulo": "Rue du Départ",
+      "titulo": "Rue du départ",
       "duracion": 365
     },
     {
-      "titulo": "Leila au pays du carrousel - Var.",
+      "titulo": "Leila au pays du carrousel, var.",
       "duracion": 340
     },
     {
@@ -121,5 +119,7 @@
       "duracion": 310
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710804.ca.archive.org/0/items/mbid-2509bae1-6cb6-46c4-b292-2d6ce6dfc437/mbid-2509bae1-6cb6-46c4-b292-2d6ce6dfc437-14225573111_thumb250.jpg",
+  "temasEdicion": "2509bae1-6cb6-46c4-b292-2d6ce6dfc437"
 }

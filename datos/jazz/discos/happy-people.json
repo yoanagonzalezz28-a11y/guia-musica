@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4SDgQKBl6zelAx2Vh8whtg",
-    "tituloEnSpotify": "Happy People",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4SDgQKBl6zelAx2Vh8whtg"
   },
   "id": "happy-people",
   "titulo": "Happy People",
@@ -55,7 +53,7 @@
       "musico": "marcus-miller",
       "nombre": "Marcus Miller",
       "instrumento": "bajo",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
@@ -84,13 +82,13 @@
       "musico": null,
       "nombre": "Randy Razz",
       "instrumento": "guitarra",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
       "nombre": "Marcus Baylor",
       "instrumento": "batería",
-      "nota": "temas 5"
+      "nota": "tema 5"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -116,7 +114,7 @@
   "temas": [
     {
       "titulo": "Song for DiFang",
-      "duracion": 323
+      "duracion": 326
     },
     {
       "titulo": "Happy People",
@@ -124,15 +122,15 @@
     },
     {
       "titulo": "Tango in 6",
-      "duracion": 352
+      "duracion": 353
     },
     {
       "titulo": "Ain't Nothing but the Blues",
-      "duracion": 311
+      "duracion": 312
     },
     {
       "titulo": "Song #8",
-      "duracion": 222
+      "duracion": 223
     },
     {
       "titulo": "Halima's Story",
@@ -140,10 +138,10 @@
     },
     {
       "titulo": "Monk-ing Around",
-      "duracion": 282
+      "duracion": 283
     },
     {
-      "titulo": "Hole in One",
+      "titulo": "A Hole in One",
       "duracion": 360
     },
     {
@@ -151,13 +149,15 @@
       "duracion": 290
     },
     {
-      "titulo": "Asian Medley",
-      "duracion": 422
+      "titulo": "Asian Medley: Akatonbo / Arirang / Tsubasawo Kudasai",
+      "duracion": 423
     },
     {
-      "titulo": "Brother B Harper",
-      "duracion": 480
+      "titulo": "Brother B. Harper",
+      "duracion": 479
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710108.ca.archive.org/0/items/mbid-1ca5f2ea-76a2-410b-b2a9-12417792f54d/mbid-1ca5f2ea-76a2-410b-b2a9-12417792f54d-35161257346_thumb250.jpg",
+  "temasEdicion": "1ca5f2ea-76a2-410b-b2a9-12417792f54d"
 }

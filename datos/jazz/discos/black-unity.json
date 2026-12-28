@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3luFuzmpqNIeQQM485wkI8",
-    "tituloEnSpotify": "Black Unity",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3luFuzmpqNIeQQM485wkI8"
   },
   "id": "black-unity",
   "titulo": "Black Unity",
@@ -112,9 +110,15 @@
   ],
   "temas": [
     {
-      "titulo": "Black Unity",
-      "duracion": 2242
+      "titulo": "Black Unity, Part I",
+      "duracion": 1108
+    },
+    {
+      "titulo": "Black Unity, Part II",
+      "duracion": 1131
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710809.ca.archive.org/0/items/mbid-454c0cc5-83de-45e2-bc3f-21de561cbafd/mbid-454c0cc5-83de-45e2-bc3f-21de561cbafd-15808854735_thumb250.jpg",
+  "temasEdicion": "454c0cc5-83de-45e2-bc3f-21de561cbafd"
 }

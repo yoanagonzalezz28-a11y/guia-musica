@@ -68,8 +68,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1Ug0FUDN3rWx6AIDBVj7lt",
-    "tituloEnSpotify": "Naumay"
+    "url": "https://open.spotify.com/album/1Ug0FUDN3rWx6AIDBVj7lt"
   },
   "ids": {
     "musicbrainz": "72d83d9a-bee1-4572-841d-648f53746b78",
@@ -97,7 +96,7 @@
   "temas": [
     {
       "titulo": "REM",
-      "duracion": 538
+      "duracion": 537
     },
     {
       "titulo": "Angkor",
@@ -105,24 +104,30 @@
     },
     {
       "titulo": "Indigo",
-      "duracion": 618
+      "duracion": 617
     },
     {
       "titulo": "Océanos",
-      "duracion": 553
+      "duracion": 552
     },
     {
       "titulo": "Pepper Blade",
-      "duracion": 591
+      "duracion": 590
     },
     {
       "titulo": "Te Abracé en la Noche",
       "duracion": 513
     },
     {
-      "titulo": "Nair - Candombe 5",
+      "titulo": "Nair (Candombe 5)",
       "duracion": 513
+    },
+    {
+      "titulo": "Pataskala",
+      "duracion": 496
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710907.ca.archive.org/0/items/mbid-c79b42c3-4e46-4f3d-ae21-7697d06e4890/mbid-c79b42c3-4e46-4f3d-ae21-7697d06e4890-21842876490_thumb250.jpg",
+  "temasEdicion": "c79b42c3-4e46-4f3d-ae21-7697d06e4890"
 }

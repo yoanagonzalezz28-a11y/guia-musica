@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6Kba7TzUkBLvGJNf0Ycl96",
-    "tituloEnSpotify": "Eastern Rebellion",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6Kba7TzUkBLvGJNf0Ycl96"
   },
   "id": "eastern-rebellion",
   "titulo": "Eastern Rebellion",
@@ -98,5 +96,7 @@
       "duracion": 461
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710309.ca.archive.org/0/items/mbid-bd7f4780-3a6e-4f12-a14d-769f9ccc8d13/mbid-bd7f4780-3a6e-4f12-a14d-769f9ccc8d13-13063268340_thumb250.jpg",
+  "temasEdicion": "bd7f4780-3a6e-4f12-a14d-769f9ccc8d13"
 }

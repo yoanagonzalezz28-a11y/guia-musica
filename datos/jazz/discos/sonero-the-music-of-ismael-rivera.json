@@ -15,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2xgt6RLEol1akzCP2OnyzP",
-    "tituloEnSpotify": "Sonero: The Music of Ismael Rivera",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2xgt6RLEol1akzCP2OnyzP"
   },
   "id": "sonero-the-music-of-ismael-rivera",
   "titulo": "Sonero: The Music of Ismael Rivera",
@@ -123,5 +121,7 @@
       "duracion": 483
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721208.ca.archive.org/0/items/mbid-0903bea5-5867-4211-aa2e-3cfdad3754f9/mbid-0903bea5-5867-4211-aa2e-3cfdad3754f9-24265409087_thumb250.jpg",
+  "temasEdicion": "0903bea5-5867-4211-aa2e-3cfdad3754f9"
 }

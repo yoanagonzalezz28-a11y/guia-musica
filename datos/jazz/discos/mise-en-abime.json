@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7tgIC8ZYmclBVEMWwfgdAS",
-    "tituloEnSpotify": "Mise en Abîme",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7tgIC8ZYmclBVEMWwfgdAS"
   },
   "id": "mise-en-abime",
   "titulo": "Mise en Abîme",
@@ -111,7 +109,7 @@
       "duracion": 243
     },
     {
-      "titulo": "Colors",
+      "titulo": "13 Colors",
       "duracion": 245
     },
     {
@@ -139,5 +137,7 @@
       "duracion": 153
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710003.ca.archive.org/0/items/mbid-f80c8d13-e689-4ccc-96e7-a6f2368fd81c/mbid-f80c8d13-e689-4ccc-96e7-a6f2368fd81c-26650496530_thumb250.jpg",
+  "temasEdicion": "f80c8d13-e689-4ccc-96e7-a6f2368fd81c"
 }

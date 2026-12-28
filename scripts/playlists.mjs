@@ -1,6 +1,8 @@
 // Crea y actualiza en la cuenta de Spotify de Yoana las playlists del banco:
 //   "Banco de música · Recorrido completo": un tema de cada disco con link de Spotify, por año de grabación.
 //   "Banco de música · <época>": lo mismo, solo con los discos de esa época.
+// EN PAUSA desde el 28/12/2026: guarda datos de la API de Spotify y no cumple sus condiciones. No correrlo hasta
+// decidir otra forma de sumar discos (ver docs/estado.md). Su archivo de estado quedó fuera de Git.
 // Uso: npm run playlists   (la primera vez pide autorizar en el navegador; ver docs/estado.md)
 //
 // - El tema de cada disco se elige una sola vez y queda en datos/spotify-playlists.json: al volver a correr,
@@ -239,6 +241,7 @@ let limitado = null;
 if (process.argv.includes('--publicar')) {
   for (const p of Object.values(estado.playlists)) p.publica = true;
   guardar();
+  fs.writeFileSync(path.join(RAIZ, 'datos', 'playlists.json'), JSON.stringify(Object.fromEntries(Object.entries(estado.playlists).map(([k, p]) => [k, p.url])), null, 2) + '\n');
   console.log(`Marcadas como publicadas: ${Object.keys(estado.playlists).length}. Ahora: npm run construir y subir los cambios.`);
   process.exit(0);
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1qFqxO0WFxv9TrpUEHtVWR",
-    "tituloEnSpotify": "Mateo Solo Bien Se Lame",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1qFqxO0WFxv9TrpUEHtVWR"
   },
   "id": "mateo-solo-bien-se-lame",
   "titulo": "Mateo solo bien se lame",
@@ -43,12 +41,12 @@
     {
       "musico": null,
       "nombre": "Quinto de Cantares",
-      "instrumento": "voz on \"tras de ti\""
+      "instrumento": "voz en \"tras de ti\""
     },
     {
       "musico": null,
       "nombre": "Horacio Molina",
-      "instrumento": "voz on \"tras de ti\""
+      "instrumento": "voz en \"tras de ti\""
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -59,7 +57,7 @@
     "Su disco solista, una referencia de la canción uruguaya. Mateo canta y toca la guitarra solo, con armonías raras y ritmos de candombe y bossa. Es el disco clave de Eduardo Mateo en la etapa \"Jazz rioplatense\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "ac7c3b9e-b7ff-4934-aab9-f43778612bad",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Mateo_solo_bien_se_lame"
@@ -70,5 +68,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Mateo solo bien se lame\"."
     }
-  ]
+  ],
+  "portada": "https://dn710202.ca.archive.org/0/items/mbid-b5608212-3d75-4c3c-ac62-ce1ef3609ef9/mbid-b5608212-3d75-4c3c-ac62-ce1ef3609ef9-36372105961_thumb250.jpg"
 }

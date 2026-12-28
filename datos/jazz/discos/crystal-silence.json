@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1bvhjpp45aO2i1d7kjbsjh",
-    "tituloEnSpotify": "Crystal Silence",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1bvhjpp45aO2i1d7kjbsjh"
   },
   "id": "crystal-silence",
   "titulo": "Crystal Silence",
@@ -55,7 +53,7 @@
     "Dúo con Chick Corea: una de las colaboraciones más perfectas del jazz. El piano de Corea y el vibráfono de Burton se reparten melodía y acompañamiento con mucha delicadeza. Es el disco clave de Gary Burton en la etapa \"ECM y jazz europeo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "714af5b6-d3f3-346a-a1b9-5b3691f122fe",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Crystal_Silence"
@@ -69,16 +67,16 @@
   ],
   "temas": [
     {
-      "titulo": "Senor Mouse",
-      "duracion": 378
+      "titulo": "Señor Mouse",
+      "duracion": 376
     },
     {
       "titulo": "Arise, Her Eyes",
       "duracion": 305
     },
     {
-      "titulo": "I'm Your Pal",
-      "duracion": 239
+      "titulo": "I’m Your Pal",
+      "duracion": 240
     },
     {
       "titulo": "Desert Air",
@@ -90,20 +88,22 @@
     },
     {
       "titulo": "Falling Grace",
-      "duracion": 159
+      "duracion": 157
     },
     {
-      "titulo": "Feelings And Things",
-      "duracion": 282
+      "titulo": "Feelings and Things",
+      "duracion": 280
     },
     {
-      "titulo": "Children's Song",
-      "duracion": 128
+      "titulo": "Children’s Song",
+      "duracion": 127
     },
     {
       "titulo": "What Game Shall We Play Today",
-      "duracion": 223
+      "duracion": 222
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711306.ca.archive.org/0/items/mbid-d62c7f56-dae3-4a77-9a3f-5214252e3fc5/mbid-d62c7f56-dae3-4a77-9a3f-5214252e3fc5-16601874687_thumb250.jpg",
+  "temasEdicion": "962838d5-9b36-410e-b089-029b0fb8719e"
 }

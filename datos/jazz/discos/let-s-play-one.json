@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6ivrFaKqLCFBrkqdSjJaFg",
-    "tituloEnSpotify": "Let's Play One",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6ivrFaKqLCFBrkqdSjJaFg"
   },
   "id": "let-s-play-one",
   "titulo": "Let's Play One",
@@ -123,79 +121,79 @@
       "musico": "chambers",
       "nombre": "Paul Chambers",
       "instrumento": "contrabajo",
-      "nota": "temas 19"
+      "nota": "tema 19"
     },
     {
       "musico": null,
       "nombre": "Jimmy Cobb",
       "instrumento": "batería",
-      "nota": "temas 19"
+      "nota": "tema 19"
     },
     {
       "musico": "wynton-kelly",
       "nombre": "Wynton Kelly",
       "instrumento": "piano",
-      "nota": "temas 19"
+      "nota": "tema 19"
     },
     {
       "musico": "ronc",
       "nombre": "Ron Carter",
       "instrumento": "contrabajo",
-      "nota": "temas 22"
+      "nota": "tema 22"
     },
     {
       "musico": "flanagan",
       "nombre": "Tommy Flanagan",
       "instrumento": "piano",
-      "nota": "temas 22"
+      "nota": "tema 22"
     },
     {
       "musico": null,
       "nombre": "Art Taylor",
       "instrumento": "batería",
-      "nota": "temas 22"
+      "nota": "tema 22"
     },
     {
       "musico": null,
       "nombre": "Bill Elton",
       "instrumento": "trombón",
-      "nota": "temas 23"
+      "nota": "tema 23"
     },
     {
       "musico": null,
       "nombre": "Albert “Tootie” Heath",
       "instrumento": "batería",
-      "nota": "temas 23"
+      "nota": "tema 23"
     },
     {
       "musico": null,
       "nombre": "Hal McKusick",
       "instrumento": "saxo alto",
-      "nota": "temas 23"
+      "nota": "tema 23"
     },
     {
       "musico": null,
       "nombre": "Willie Ruff",
       "instrumento": "corno",
-      "nota": "temas 23"
+      "nota": "tema 23"
     },
     {
       "musico": null,
       "nombre": "Sol Schlinger",
       "instrumento": "saxo barítono",
-      "nota": "temas 23"
+      "nota": "tema 23"
     },
     {
       "musico": null,
       "nombre": "Nick Travis",
       "instrumento": "trompeta",
-      "nota": "temas 23"
+      "nota": "tema 23"
     },
     {
       "musico": null,
       "nombre": "Tommy Williams",
       "instrumento": "contrabajo",
-      "nota": "temas 23"
+      "nota": "tema 23"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -244,7 +242,7 @@
       "duracion": 289
     },
     {
-      "titulo": "Sonny's Back",
+      "titulo": "Sonny’s Back",
       "duracion": 248
     },
     {
@@ -252,11 +250,11 @@
       "duracion": 313
     },
     {
-      "titulo": "You're Not the Kind",
+      "titulo": "You’re Not the Kind",
       "duracion": 260
     },
     {
-      "titulo": "It Ain't Necessarily So",
+      "titulo": "It Ain’t Necessarily So",
       "duracion": 270
     },
     {
@@ -276,7 +274,7 @@
       "duracion": 319
     },
     {
-      "titulo": "Richie's Dilemma",
+      "titulo": "Richie’s Dilemma",
       "duracion": 315
     },
     {
@@ -284,7 +282,7 @@
       "duracion": 219
     },
     {
-      "titulo": "Thursday's Theme",
+      "titulo": "Thursday’s Theme",
       "duracion": 458
     },
     {
@@ -292,7 +290,7 @@
       "duracion": 244
     },
     {
-      "titulo": "(I'm Afraid) The Masquerade Is Over",
+      "titulo": "(I’m Afraid) The Masquerade Is Over",
       "duracion": 282
     },
     {
@@ -320,5 +318,7 @@
       "duracion": 332
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710006.ca.archive.org/0/items/mbid-1215c0ad-54b2-4444-8c81-ba75710ef1ef/mbid-1215c0ad-54b2-4444-8c81-ba75710ef1ef-37255119211_thumb250.jpg",
+  "temasEdicion": "1215c0ad-54b2-4444-8c81-ba75710ef1ef"
 }

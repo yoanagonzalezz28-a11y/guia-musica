@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/00NcFtGRPXcZZDkj8Uuiou",
-    "tituloEnSpotify": "La Ruta de la Seda",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/00NcFtGRPXcZZDkj8Uuiou"
   },
   "id": "la-ruta-de-la-seda",
   "titulo": "La ruta de la seda",
@@ -87,48 +85,5 @@
   "respaldo": [],
   "fuentes": [
     "wpes-nicolas-ibarburu"
-  ],
-  "temas": [
-    {
-      "titulo": "La Ruta de la Seda",
-      "duracion": 312
-    },
-    {
-      "titulo": "Dulce Herida",
-      "duracion": 232
-    },
-    {
-      "titulo": "Perfume de Alanis",
-      "duracion": 257
-    },
-    {
-      "titulo": "Aparecido",
-      "duracion": 266
-    },
-    {
-      "titulo": "Lontananza Naranja",
-      "duracion": 200
-    },
-    {
-      "titulo": "Distancia",
-      "duracion": 226
-    },
-    {
-      "titulo": "Brújula",
-      "duracion": 282
-    },
-    {
-      "titulo": "A la misma Vez",
-      "duracion": 264
-    },
-    {
-      "titulo": "Fuegos",
-      "duracion": 233
-    },
-    {
-      "titulo": "Melodía Fugaz",
-      "duracion": 205
-    }
-  ],
-  "temasFuente": "Spotify"
+  ]
 }

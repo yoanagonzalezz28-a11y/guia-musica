@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4vIJFprkZ7vyN6nhcBgQmG",
-    "tituloEnSpotify": "Blue Train (Expanded Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4vIJFprkZ7vyN6nhcBgQmG"
   },
   "id": "blue-train",
   "titulo": "Blue Train",
@@ -92,33 +90,27 @@
   ],
   "temas": [
     {
-      "titulo": "Blue Train - Remastered 2003/Rudy Van Gelder Edition",
-      "duracion": 644
+      "titulo": "Blue Train",
+      "duracion": 645
     },
     {
-      "titulo": "Moment's Notice - Remastered 2003/Rudy Van Gelder Edition",
-      "duracion": 551
+      "titulo": "Moment’s Notice",
+      "duracion": 552
     },
     {
-      "titulo": "Locomotion - Remastered 2003/Rudy Van Gelder Edition",
-      "duracion": 434
+      "titulo": "Locomotion",
+      "duracion": 436
     },
     {
-      "titulo": "I'm Old Fashioned - Remastered 2003/Rudy Van Gelder Edition",
-      "duracion": 478
+      "titulo": "I’m Old Fashioned",
+      "duracion": 480
     },
     {
-      "titulo": "Lazy Bird - Remastered 2003/Rudy Van Gelder Edition",
-      "duracion": 427
-    },
-    {
-      "titulo": "Blue Train - Alternate Take / Remastered 2003/Rudy Van Gelder Edition",
-      "duracion": 598
-    },
-    {
-      "titulo": "Lazy Bird - Alternate Take / Remastered 2003/Rudy Van Gelder Edition",
-      "duracion": 433
+      "titulo": "Lazy Bird",
+      "duracion": 429
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710300.ca.archive.org/0/items/mbid-e4f37b02-8603-3468-b4dc-bed27e3b2a2b/mbid-e4f37b02-8603-3468-b4dc-bed27e3b2a2b-11766231712_thumb250.jpg",
+  "temasEdicion": "4ca248f9-8f10-462b-a3bd-6ff48f25f151"
 }

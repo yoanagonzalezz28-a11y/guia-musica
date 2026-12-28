@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5lmVJX32hZzCHAf3uYVifn",
-    "tituloEnSpotify": "Human",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5lmVJX32hZzCHAf3uYVifn"
   },
   "id": "human",
   "titulo": "Human",
@@ -122,5 +120,7 @@
       "duracion": 332
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710009.ca.archive.org/0/items/mbid-df3a4146-2e4d-4fea-9898-dafa704828c6/mbid-df3a4146-2e4d-4fea-9898-dafa704828c6-32196031236_thumb250.jpg",
+  "temasEdicion": "af2a4d96-aa9d-4db1-b38a-5a6856375c1e"
 }

@@ -13,9 +13,7 @@
   "lugar": "Columbia, Nueva York; en vivo en Shibuya Kokaido, Tokio",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4YONjOkR8gd9iMc2Z4cCfA",
-    "tituloEnSpotify": "I Sing The Body Electric",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4YONjOkR8gd9iMc2Z4cCfA"
   },
   "id": "i-sing-the-body-electric",
   "titulo": "I Sing the Body Electric",
@@ -135,23 +133,23 @@
   ],
   "temas": [
     {
-      "titulo": "Unknown Soldiers",
-      "duracion": 477
+      "titulo": "Unknown Soldier",
+      "duracion": 480
     },
     {
       "titulo": "The Moors",
-      "duracion": 280
+      "duracion": 283
     },
     {
       "titulo": "Crystal",
-      "duracion": 436
+      "duracion": 439
     },
     {
-      "titulo": "Second Sunday In August",
-      "duracion": 249
+      "titulo": "Second Sunday in August",
+      "duracion": 252
     },
     {
-      "titulo": "Vertical Invader / T. H. / Dr. Honoris Causa",
+      "titulo": "Medley: Vertical Invader / T.H. / Dr Honoris Causa",
       "duracion": 640
     },
     {
@@ -163,5 +161,7 @@
       "duracion": 275
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711300.ca.archive.org/0/items/mbid-b193f29d-ac56-40bf-b603-24645dc54ca6/mbid-b193f29d-ac56-40bf-b603-24645dc54ca6-16296439512_thumb250.jpg",
+  "temasEdicion": "9743befe-665f-4de8-b3d9-feedbe8e3872"
 }

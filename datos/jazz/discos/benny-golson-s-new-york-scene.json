@@ -18,9 +18,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4aKTIAmSRfT6tSgSnCTF6Y",
-    "tituloEnSpotify": "Benny Golson's New York Scene",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4aKTIAmSRfT6tSgSnCTF6Y"
   },
   "id": "benny-golson-s-new-york-scene",
   "titulo": "Benny Golson's New York Scene",
@@ -116,37 +114,35 @@
   ],
   "temas": [
     {
-      "titulo": "Something In B Flat",
-      "duracion": 363
+      "titulo": "Something in B Flat",
+      "duracion": 365
     },
     {
       "titulo": "Whisper Not",
-      "duracion": 361
+      "duracion": 362
     },
     {
       "titulo": "Step Lightly",
-      "duracion": 413
+      "duracion": 415
     },
     {
-      "titulo": "Just By Myself",
-      "duracion": 250
+      "titulo": "Just by Myself",
+      "duracion": 252
     },
     {
       "titulo": "Blues It",
-      "duracion": 410
+      "duracion": 412
     },
     {
       "titulo": "You're Mine You",
-      "duracion": 260
+      "duracion": 262
     },
     {
       "titulo": "Capri",
-      "duracion": 238
-    },
-    {
-      "titulo": "B.G.'s Holiday",
-      "duracion": 334
+      "duracion": 240
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800401.us.archive.org/19/items/mbid-25b6ced3-0a7b-479e-90ec-2652e50e048b/mbid-25b6ced3-0a7b-479e-90ec-2652e50e048b-14224145724_thumb250.jpg",
+  "temasEdicion": "25b6ced3-0a7b-479e-90ec-2652e50e048b"
 }

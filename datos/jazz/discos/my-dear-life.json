@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7dn9EVB0Joi88kXKeFR1qD",
-    "tituloEnSpotify": "マイ・ディア・ライフ",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7dn9EVB0Joi88kXKeFR1qD"
   },
   "id": "my-dear-life",
   "titulo": "My Dear Life",
@@ -94,36 +92,38 @@
   "temas": [
     {
       "titulo": "Massai Talk",
-      "duracion": 434
+      "duracion": 433
     },
     {
       "titulo": "Safari",
-      "duracion": 427
+      "duracion": 426
     },
     {
       "titulo": "Hunting World",
-      "duracion": 257
+      "duracion": 256
     },
     {
       "titulo": "L.A. Sunset",
-      "duracion": 163
+      "duracion": 161
     },
     {
-      "titulo": "Samba em Praia",
-      "duracion": 353
+      "titulo": "Samba em praia",
+      "duracion": 352
     },
     {
       "titulo": "Music Break",
-      "duracion": 230
+      "duracion": 228
     },
     {
       "titulo": "Malaika",
-      "duracion": 232
+      "duracion": 231
     },
     {
       "titulo": "My Dear Life",
-      "duracion": 353
+      "duracion": 350
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721604.ca.archive.org/0/items/mbid-06498bc1-963a-40d6-beb1-1f87be02d14a/mbid-06498bc1-963a-40d6-beb1-1f87be02d14a-33986864131_thumb250.jpg",
+  "temasEdicion": "06498bc1-963a-40d6-beb1-1f87be02d14a"
 }

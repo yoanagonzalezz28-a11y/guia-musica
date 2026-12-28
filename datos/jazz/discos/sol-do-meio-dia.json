@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4iT13tNxV59B6dhhQ5AWqI",
-    "tituloEnSpotify": "Sol Do Meio Dia",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4iT13tNxV59B6dhhQ5AWqI"
   },
   "id": "sol-do-meio-dia",
   "titulo": "Sol do meio dia",
@@ -38,31 +36,31 @@
     {
       "musico": "gismonti",
       "nombre": "Egberto Gismonti",
-      "instrumento": "8-string guitarra, kalimba, piano, wood flutes, voz, bottle"
+      "instrumento": "guitarra de 8 cuerdas, kalimba, piano, flautas de madera, voz, botella"
     },
     {
       "musico": "nana",
       "nombre": "Naná Vasconcelos",
-      "instrumento": "percusión, berimbau, tama, corpo, voz, bottle",
-      "nota": "temas tracks 2, 3 & 5"
+      "instrumento": "percusión, berimbau, tama, corpo, voz, botella",
+      "nota": "temas 2, 3 y 5"
     },
     {
       "musico": "towner",
       "nombre": "Ralph Towner",
-      "instrumento": "12 string guitarra",
-      "nota": "temas tracks 1 & 5"
+      "instrumento": "guitarra de 12 cuerdas",
+      "nota": "temas 1 y 5"
     },
     {
       "musico": null,
       "nombre": "Collin Walcott",
-      "instrumento": "tabla, bottle",
-      "nota": "temas track 2"
+      "instrumento": "tabla, botella",
+      "nota": "tema 2"
     },
     {
       "musico": "garbarek",
       "nombre": "Jan Garbarek",
       "instrumento": "saxo soprano",
-      "nota": "temas track 5"
+      "nota": "tema 5"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -73,7 +71,7 @@
     "Guitarra y piano en temas largos inspirados en el Amazonas. Gismonti había convivido con un pueblo indígena del Xingú y dedica el disco a esa experiencia; tocan Naná Vasconcelos y Ralph Towner. Está entre los discos esenciales de Egberto Gismonti."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "991c8c35-9357-3575-9e1c-597042b4c60c",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Sol_do_meio_dia"
@@ -84,5 +82,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Sol do meio dia\"."
     }
-  ]
+  ],
+  "portada": "https://dn721601.ca.archive.org/0/items/mbid-a3765883-a5c6-425d-8b42-d9a6887f5535/mbid-a3765883-a5c6-425d-8b42-d9a6887f5535-30063757529_thumb250.jpg"
 }

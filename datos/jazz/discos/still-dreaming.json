@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7fvNUuHA96nH77MKlVo9Uc",
-    "tituloEnSpotify": "Still Dreaming (feat. Ron Miles, Scott Colley & Brian Blade)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7fvNUuHA96nH77MKlVo9Uc"
   },
   "id": "still-dreaming",
   "titulo": "Still Dreaming",
@@ -78,37 +76,39 @@
   ],
   "temas": [
     {
-      "titulo": "New Year (feat. Ron Miles, Scott Colley & Brian Blade)",
+      "titulo": "New Year",
       "duracion": 397
     },
     {
-      "titulo": "Unanimity (feat. Ron Miles, Scott Colley & Brian Blade)",
+      "titulo": "Unanimity",
       "duracion": 309
     },
     {
-      "titulo": "Haze and Aspirations (feat. Ron Miles, Scott Colley & Brian Blade)",
-      "duracion": 357
+      "titulo": "Haze and Aspirations",
+      "duracion": 358
     },
     {
-      "titulo": "It's Not the Same (feat. Ron Miles, Scott Colley & Brian Blade)",
-      "duracion": 165
+      "titulo": "It’s Not the Same",
+      "duracion": 166
     },
     {
-      "titulo": "Blues for Charlie (feat. Ron Miles, Scott Colley & Brian Blade)",
+      "titulo": "Blues for Charlie",
       "duracion": 411
     },
     {
-      "titulo": "Playing (feat. Ron Miles, Scott Colley & Brian Blade)",
+      "titulo": "Playing",
       "duracion": 198
     },
     {
-      "titulo": "Comme Il Faut (feat. Ron Miles, Scott Colley & Brian Blade)",
-      "duracion": 206
+      "titulo": "Comme il faut",
+      "duracion": 207
     },
     {
-      "titulo": "The Rest (feat. Ron Miles, Scott Colley & Brian Blade)",
+      "titulo": "The Rest",
       "duracion": 356
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710300.ca.archive.org/0/items/mbid-52d4dc40-eae0-4368-b20e-9ba8f5b0b0cb/mbid-52d4dc40-eae0-4368-b20e-9ba8f5b0b0cb-21305172154_thumb250.jpg",
+  "temasEdicion": "52d4dc40-eae0-4368-b20e-9ba8f5b0b0cb"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1kbp1FWMF8iVCd9vc8ROce",
-    "tituloEnSpotify": "Rumba Para Monk",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1kbp1FWMF8iVCd9vc8ROce"
   },
   "id": "rumba-para-monk",
   "titulo": "Rumba Para Monk",
@@ -58,7 +56,7 @@
     {
       "musico": null,
       "nombre": "Steve Berrios",
-      "instrumento": "batería, batá, timbales, percusión"
+      "instrumento": "batería, tambores batá, timbales, percusión"
     }
   ],
   "personalNota": "Personal según la fuente citada en la ficha.",
@@ -84,36 +82,37 @@
   "temas": [
     {
       "titulo": "Monk's Mood",
-      "duracion": 674
+      "duracion": 678
     },
     {
       "titulo": "Bye-Ya",
-      "duracion": 404
+      "duracion": 409
     },
     {
       "titulo": "Nutty",
-      "duracion": 338
+      "duracion": 342
     },
     {
       "titulo": "Little Rootie Tootie",
-      "duracion": 586
+      "duracion": 591
     },
     {
-      "titulo": "Misterioso",
-      "duracion": 604
+      "titulo": "Misteriso",
+      "duracion": 609
     },
     {
       "titulo": "Ugly Beauty",
-      "duracion": 446
+      "duracion": 449
     },
     {
       "titulo": "Reflections",
-      "duracion": 570
+      "duracion": 574
     },
     {
-      "titulo": "Jackie-Ing",
+      "titulo": "Jackie-ing",
       "duracion": 690
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "5a3bc319-6c43-455f-ba12-997db5423bad"
 }

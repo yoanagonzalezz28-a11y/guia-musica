@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4XkWqozX4Uqc0qwncCVZxi",
-    "tituloEnSpotify": "River: The Joni Letters",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4XkWqozX4Uqc0qwncCVZxi"
   },
   "id": "river-the-joni-letters",
   "titulo": "River: The Joni Letters",
@@ -64,43 +62,43 @@
       "musico": "norah-jones",
       "nombre": "Norah Jones",
       "instrumento": "voz",
-      "nota": "temas 1"
+      "nota": "tema 1"
     },
     {
       "musico": null,
       "nombre": "Prince",
       "instrumento": "guitarra",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Tina Turner",
       "instrumento": "voz",
-      "nota": "temas 2"
+      "nota": "tema 2"
     },
     {
       "musico": null,
       "nombre": "Corinne Bailey Rae",
       "instrumento": "voz",
-      "nota": "temas 4"
+      "nota": "tema 4"
     },
     {
       "musico": null,
       "nombre": "Joni Mitchell",
       "instrumento": "voz",
-      "nota": "temas 6"
+      "nota": "tema 6"
     },
     {
       "musico": null,
       "nombre": "Luciana Souza",
       "instrumento": "voz",
-      "nota": "temas 8"
+      "nota": "tema 8"
     },
     {
       "musico": null,
       "nombre": "Leonard Cohen",
       "instrumento": "voz",
-      "nota": "temas 10"
+      "nota": "tema 10"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -125,53 +123,47 @@
   ],
   "temas": [
     {
-      "titulo": "Court And Spark",
-      "duracion": 455
+      "titulo": "Court and Spark",
+      "duracion": 456
     },
     {
-      "titulo": "Edith And The Kingpin",
-      "duracion": 392
-    },
-    {
-      "titulo": "Both Sides Now",
-      "duracion": 458
-    },
-    {
-      "titulo": "River",
-      "duracion": 325
-    },
-    {
-      "titulo": "Sweet Bird",
-      "duracion": 495
-    },
-    {
-      "titulo": "The Tea Leaf Prophecy (Lay Down Your Arms)",
+      "titulo": "Edith and the Kingpin",
       "duracion": 394
     },
     {
+      "titulo": "Both Sides Now",
+      "duracion": 459
+    },
+    {
+      "titulo": "River",
+      "duracion": 327
+    },
+    {
+      "titulo": "Sweet Bird",
+      "duracion": 497
+    },
+    {
+      "titulo": "Tea Leaf Prophecy",
+      "duracion": 396
+    },
+    {
       "titulo": "Solitude",
-      "duracion": 342
+      "duracion": 344
     },
     {
       "titulo": "Amelia",
-      "duracion": 446
+      "duracion": 448
     },
     {
       "titulo": "Nefertiti",
-      "duracion": 450
+      "duracion": 452
     },
     {
       "titulo": "The Jungle Line",
       "duracion": 301
-    },
-    {
-      "titulo": "A Case Of You - Short Version",
-      "duracion": 456
-    },
-    {
-      "titulo": "All I Want",
-      "duracion": 255
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721808.ca.archive.org/0/items/mbid-99de6410-692f-4a57-a9b2-efa137bcd0ff/mbid-99de6410-692f-4a57-a9b2-efa137bcd0ff-38269593266_thumb250.jpg",
+  "temasEdicion": "2765db91-97b3-456f-a17f-e9acbd3fda86"
 }

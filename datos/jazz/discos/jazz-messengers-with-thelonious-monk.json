@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3C2hpKCQ1C8l8F5sLAQHXe",
-    "tituloEnSpotify": "Art Blakey's Jazz Messengers With Thelonious Monk (Deluxe Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3C2hpKCQ1C8l8F5sLAQHXe"
   },
   "id": "jazz-messengers-with-thelonious-monk",
   "titulo": "Art Blakey's Jazz Messengers with Thelonious Monk",
@@ -93,7 +91,7 @@
     },
     {
       "titulo": "In Walked Bud",
-      "duracion": 395
+      "duracion": 398
     },
     {
       "titulo": "Blue Monk",
@@ -101,16 +99,18 @@
     },
     {
       "titulo": "I Mean You",
-      "duracion": 479
+      "duracion": 478
     },
     {
-      "titulo": "Rhythm-A-Ning",
-      "duracion": 437
+      "titulo": "Rhythm-a-ning",
+      "duracion": 436
     },
     {
       "titulo": "Purple Shades",
-      "duracion": 460
+      "duracion": 459
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711000.ca.archive.org/0/items/mbid-ccd9a8e3-d0cf-3616-8716-c72fd99e7f12/mbid-ccd9a8e3-d0cf-3616-8716-c72fd99e7f12-20180220695_thumb250.jpg",
+  "temasEdicion": "ccd9a8e3-d0cf-3616-8716-c72fd99e7f12"
 }

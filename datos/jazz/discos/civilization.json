@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/77pQEd70AJ5WKOcbSIRl15",
-    "tituloEnSpotify": "Civilization",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/77pQEd70AJ5WKOcbSIRl15"
   },
   "id": "civilization",
   "titulo": "Civilization",
@@ -94,7 +92,7 @@
   "temas": [
     {
       "titulo": "Geo Rose",
-      "duracion": 446
+      "duracion": 445
     },
     {
       "titulo": "Warrior",
@@ -102,11 +100,11 @@
     },
     {
       "titulo": "Ancient Eyes",
-      "duracion": 327
+      "duracion": 329
     },
     {
       "titulo": "Soweto Nights",
-      "duracion": 399
+      "duracion": 398
     },
     {
       "titulo": "The Slump",
@@ -114,16 +112,18 @@
     },
     {
       "titulo": "Civilization",
-      "duracion": 269
+      "duracion": 273
     },
     {
-      "titulo": "Mutants On The Beach",
-      "duracion": 356
+      "titulo": "Mutants on the Beach",
+      "duracion": 360
     },
     {
       "titulo": "Citadel",
       "duracion": 403
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710200.ca.archive.org/0/items/mbid-a2297eee-9389-43a4-81e6-0a8358c03a98/mbid-a2297eee-9389-43a4-81e6-0a8358c03a98-33349624177_thumb250.jpg",
+  "temasEdicion": "a2297eee-9389-43a4-81e6-0a8358c03a98"
 }

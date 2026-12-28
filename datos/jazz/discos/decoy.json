@@ -13,9 +13,7 @@
   "lugar": "Nueva York; dos temas grabados en vivo en Montreal",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6TnYoLaDsyGqf987l4bLb1",
-    "tituloEnSpotify": "Decoy (2022 Remaster)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6TnYoLaDsyGqf987l4bLb1"
   },
   "id": "decoy",
   "titulo": "Decoy",
@@ -115,32 +113,34 @@
   "temas": [
     {
       "titulo": "Decoy",
-      "duracion": 513
+      "duracion": 516
     },
     {
       "titulo": "Robot 415",
-      "duracion": 70
+      "duracion": 72
     },
     {
       "titulo": "Code M.D.",
-      "duracion": 358
+      "duracion": 361
     },
     {
       "titulo": "Freaky Deaky",
-      "duracion": 270
+      "duracion": 278
     },
     {
-      "titulo": "What It Is",
-      "duracion": 272
+      "titulo": "What It Is (live)",
+      "duracion": 274
     },
     {
       "titulo": "That's Right",
-      "duracion": 670
+      "duracion": 676
     },
     {
-      "titulo": "That's What Happened",
-      "duracion": 211
+      "titulo": "That's What Happened (live)",
+      "duracion": 213
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800708.us.archive.org/35/items/mbid-c7d3b5af-3698-4040-9d7d-54bfe6a1f7b5/mbid-c7d3b5af-3698-4040-9d7d-54bfe6a1f7b5-22602900359_thumb250.jpg",
+  "temasEdicion": "817af37e-65f3-4957-84d3-9736ecdeb6bd"
 }

@@ -14,9 +14,7 @@
   "lugar": "Slugs' Saloon, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6H5KyzdCPSIBKjD7smLf3D",
-    "tituloEnSpotify": "Live at Slugs', Volume I & II",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6H5KyzdCPSIBKjD7smLf3D"
   },
   "id": "live-at-slugs",
   "titulo": "Live at Slugs'",
@@ -75,44 +73,5 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Live at Slugs'\"."
     }
-  ],
-  "temas": [
-    {
-      "titulo": "Drought",
-      "duracion": 564
-    },
-    {
-      "titulo": "Felicite",
-      "duracion": 506
-    },
-    {
-      "titulo": "Orientale",
-      "duracion": 1058
-    },
-    {
-      "titulo": "Spanning",
-      "duracion": 513
-    },
-    {
-      "titulo": "Wilpan's",
-      "duracion": 640
-    },
-    {
-      "titulo": "Our Second Father",
-      "duracion": 809
-    },
-    {
-      "titulo": "On the Nile",
-      "duracion": 816
-    },
-    {
-      "titulo": "Ruthie's Heart",
-      "duracion": 1132
-    },
-    {
-      "titulo": "Repetition",
-      "duracion": 531
-    }
-  ],
-  "temasFuente": "Spotify"
+  ]
 }

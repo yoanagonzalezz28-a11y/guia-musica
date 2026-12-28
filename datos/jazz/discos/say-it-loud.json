@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5SB2Kv11QEvOWfWcNXXW48",
-    "tituloEnSpotify": "Say It Loud",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5SB2Kv11QEvOWfWcNXXW48"
   },
   "id": "say-it-loud",
   "titulo": "Say It Loud!",
@@ -83,7 +81,7 @@
   ],
   "temas": [
     {
-      "titulo": "Say It Loud (I'm Black And I'm Proud)",
+      "titulo": "Say It Loud (I'm Black and I'm Proud)",
       "duracion": 452
     },
     {
@@ -103,5 +101,7 @@
       "duracion": 497
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710301.ca.archive.org/0/items/mbid-0edb8542-4950-4026-8ab2-dd9267447e33/mbid-0edb8542-4950-4026-8ab2-dd9267447e33-8265322001_thumb250.jpg",
+  "temasEdicion": "0edb8542-4950-4026-8ab2-dd9267447e33"
 }

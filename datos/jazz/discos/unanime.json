@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0fNcJtLGiznI3mDSDSXckP",
-    "tituloEnSpotify": "UNÁNIME",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0fNcJtLGiznI3mDSDSXckP"
   },
   "id": "unanime",
   "titulo": "Unánime",
@@ -104,7 +102,7 @@
     "Voz con un grupo de jazz contemporáneo. Fue nominado al Gardel al mejor álbum de jazz. Es uno de los discos que el banco elige para conocer a Roxana Amed."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "314e63b3-3d3c-4fde-bb16-044b0a310219",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -120,5 +118,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721901.ca.archive.org/0/items/mbid-63307eac-02a1-4a93-978a-a24d0b3073de/mbid-63307eac-02a1-4a93-978a-a24d0b3073de-35135173987_thumb250.jpg"
 }

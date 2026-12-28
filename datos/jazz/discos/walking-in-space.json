@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0o2ZKR3DbPg23bt11WiWhS",
-    "tituloEnSpotify": "Walking in Space",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0o2ZKR3DbPg23bt11WiWhS"
   },
   "id": "walking-in-space",
   "titulo": "Walking in Space",
@@ -209,25 +207,27 @@
       "duracion": 235
     },
     {
-      "titulo": "Walking In Space",
-      "duracion": 727
+      "titulo": "Walking in Space",
+      "duracion": 726
     },
     {
       "titulo": "Killer Joe",
-      "duracion": 312
+      "duracion": 313
     },
     {
-      "titulo": "Love And Peace",
+      "titulo": "Love and Peace",
       "duracion": 349
     },
     {
       "titulo": "I Never Told You",
-      "duracion": 259
+      "duracion": 258
     },
     {
-      "titulo": "Oh, Happy Day",
-      "duracion": 217
+      "titulo": "Oh Happy Day",
+      "duracion": 216
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710009.ca.archive.org/0/items/mbid-489a1cb1-639e-4940-bba1-7f846f039e66/mbid-489a1cb1-639e-4940-bba1-7f846f039e66-31690175449_thumb250.jpg",
+  "temasEdicion": "489a1cb1-639e-4940-bba1-7f846f039e66"
 }

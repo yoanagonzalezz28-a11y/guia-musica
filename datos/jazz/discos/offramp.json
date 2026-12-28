@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1heeMC7VVWEDxdQKxesqQK",
-    "tituloEnSpotify": "Offramp",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1heeMC7VVWEDxdQKxesqQK"
   },
   "id": "offramp",
   "titulo": "Offramp",
@@ -43,17 +41,17 @@
     {
       "musico": null,
       "nombre": "Lyle Mays",
-      "instrumento": "synclavier, sintetizador, órgano, piano, autoharp"
+      "instrumento": "Synclavier, sintetizador, órgano, piano, autoarpa"
     },
     {
       "musico": "metheny",
       "nombre": "Pat Metheny",
-      "instrumento": "synclavier, guitarra, guitarra sintetizador"
+      "instrumento": "Synclavier, guitarra, guitarra sintetizada"
     },
     {
       "musico": null,
       "nombre": "Steve Rodby",
-      "instrumento": "contrabajo guitarra, bajo eléctrico"
+      "instrumento": "bajo acústico, bajo eléctrico"
     },
     {
       "musico": "nana",
@@ -84,7 +82,7 @@
   "temas": [
     {
       "titulo": "Barcarole",
-      "duracion": 195
+      "duracion": 197
     },
     {
       "titulo": "Are You Going With Me?",
@@ -92,24 +90,26 @@
     },
     {
       "titulo": "Au Lait",
-      "duracion": 508
+      "duracion": 512
     },
     {
       "titulo": "Eighteen",
-      "duracion": 306
+      "duracion": 308
     },
     {
       "titulo": "Offramp",
-      "duracion": 356
+      "duracion": 359
     },
     {
       "titulo": "James",
-      "duracion": 402
+      "duracion": 407
     },
     {
-      "titulo": "The Bat Pt.2",
+      "titulo": "The Bat Part II",
       "duracion": 230
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710004.ca.archive.org/0/items/mbid-f4d992bd-93a8-4d4f-892a-d785263b0500/mbid-f4d992bd-93a8-4d4f-892a-d785263b0500-38050701779_thumb250.jpg",
+  "temasEdicion": "ec6091f5-ac7f-4c73-af18-3e8e21c58d3d"
 }

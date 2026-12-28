@@ -63,8 +63,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3OCVszWqG11K9afch58wM4",
-    "tituloEnSpotify": "True Blue"
+    "url": "https://open.spotify.com/album/3OCVszWqG11K9afch58wM4"
   },
   "ids": {
     "musicbrainz": "575abc88-b4a6-3fa8-93af-c0c8b6674485",
@@ -102,15 +101,19 @@
   "temas": [
     {
       "titulo": "Good Old Soul",
-      "duracion": 487
+      "duracion": 486
     },
     {
-      "titulo": "Up Tight's Creek",
-      "duracion": 318
+      "titulo": "Up Tight’s Creek",
+      "duracion": 319
     },
     {
       "titulo": "Theme for Doris",
-      "duracion": 353
+      "duracion": 350
+    },
+    {
+      "titulo": "True Blue",
+      "duracion": 299
     },
     {
       "titulo": "Miss Hazel",
@@ -118,20 +121,10 @@
     },
     {
       "titulo": "Nothing Ever Changes My Love for You",
-      "duracion": 473
-    },
-    {
-      "titulo": "True Blue - Alternate Take",
-      "duracion": 307
-    },
-    {
-      "titulo": "True Blue",
-      "duracion": 298
-    },
-    {
-      "titulo": "Good Old Soul - Alternate Take",
-      "duracion": 455
+      "duracion": 471
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710702.ca.archive.org/0/items/mbid-5c3072bb-1f20-42a9-a97e-7e766f66af30/mbid-5c3072bb-1f20-42a9-a97e-7e766f66af30-8150811516_thumb250.jpg",
+  "temasEdicion": "5c3072bb-1f20-42a9-a97e-7e766f66af30"
 }

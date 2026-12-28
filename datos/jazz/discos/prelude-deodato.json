@@ -14,9 +14,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/246Qr8alRj19uzDFPfe4te",
-    "tituloEnSpotify": "Prelude",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/246Qr8alRj19uzDFPfe4te"
   },
   "id": "prelude-deodato",
   "titulo": "Prelude",
@@ -178,29 +176,31 @@
   ],
   "temas": [
     {
-      "titulo": "Also sprach Zarathustra",
-      "duracion": 541
+      "titulo": "Also sprach Zarathustra (2001)",
+      "duracion": 540
     },
     {
-      "titulo": "Spirit Of Summer",
-      "duracion": 254
+      "titulo": "Spirit of Summer",
+      "duracion": 243
     },
     {
       "titulo": "Carly & Carole",
-      "duracion": 221
+      "duracion": 220
     },
     {
-      "titulo": "Baubles, Bangles And Beads",
-      "duracion": 320
+      "titulo": "Baubles, Bangles and Beads",
+      "duracion": 317
     },
     {
-      "titulo": "Prelude To The Afternoon Of A Faun",
+      "titulo": "Prelude to Afternoon of a Faun",
       "duracion": 313
     },
     {
       "titulo": "September 13",
-      "duracion": 356
+      "duracion": 317
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710708.ca.archive.org/0/items/mbid-a071857d-6788-409a-8fc1-708c0ef1a317/mbid-a071857d-6788-409a-8fc1-708c0ef1a317-14933646946_thumb250.jpg",
+  "temasEdicion": "0994e46c-bbcc-4f3e-9692-d8303f4bdaa5"
 }

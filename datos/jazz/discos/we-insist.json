@@ -86,8 +86,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7uOAlGltyQP54f13DMBbHq",
-    "tituloEnSpotify": "We Insist! Max Roach's Freedom Now Suite"
+    "url": "https://open.spotify.com/album/7uOAlGltyQP54f13DMBbHq"
   },
   "ids": {
     "musicbrainz": "74a22423-bc30-3f20-8339-bcee59483819",
@@ -110,7 +109,7 @@
   ],
   "temas": [
     {
-      "titulo": "Driva'Man",
+      "titulo": "Driva’ Man",
       "duracion": 318
     },
     {
@@ -118,7 +117,7 @@
       "duracion": 369
     },
     {
-      "titulo": "Triptych: Prayer/Protest/Peace",
+      "titulo": "Triptych: Prayer / Protest / Peace",
       "duracion": 490
     },
     {
@@ -126,12 +125,14 @@
       "duracion": 482
     },
     {
-      "titulo": "Tears For Johannesburg",
+      "titulo": "Tears for Johannesburg",
       "duracion": 583
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn710809.ca.archive.org/0/items/mbid-3f83df01-bdca-461c-b655-9252d255d0fd/mbid-3f83df01-bdca-461c-b655-9252d255d0fd-3661639583_thumb250.jpg",
+  "temasEdicion": "3f83df01-bdca-461c-b655-9252d255d0fd"
 }

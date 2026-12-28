@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/10UhtK2nSh8AZRt1Iaf8nA",
-    "tituloEnSpotify": "Mating Call [RVG Remaster]",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/10UhtK2nSh8AZRt1Iaf8nA"
   },
   "id": "mating-call",
   "titulo": "Mating Call",
@@ -79,28 +77,30 @@
   "temas": [
     {
       "titulo": "Mating Call",
-      "duracion": 334
+      "duracion": 335
+    },
+    {
+      "titulo": "Soultrane",
+      "duracion": 322
+    },
+    {
+      "titulo": "On a Misty Night",
+      "duracion": 380
     },
     {
       "titulo": "Gnid",
       "duracion": 307
     },
     {
-      "titulo": "Soultrane - Rudy Van Gelder Remaster",
-      "duracion": 321
-    },
-    {
-      "titulo": "On A Misty Night",
-      "duracion": 379
+      "titulo": "Super Jet",
+      "duracion": 353
     },
     {
       "titulo": "Romas",
-      "duracion": 410
-    },
-    {
-      "titulo": "Super Jet",
-      "duracion": 354
+      "duracion": 411
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711000.ca.archive.org/0/items/mbid-897d15d8-f729-4bcd-b32f-eed22d65e20d/mbid-897d15d8-f729-4bcd-b32f-eed22d65e20d-20472406003_thumb250.jpg",
+  "temasEdicion": "897d15d8-f729-4bcd-b32f-eed22d65e20d"
 }

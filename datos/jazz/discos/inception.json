@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0us1XxIPFyPsRhVZlSgeDM",
-    "tituloEnSpotify": "Inception",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0us1XxIPFyPsRhVZlSgeDM"
   },
   "id": "inception",
   "titulo": "Inception",
@@ -74,28 +72,29 @@
   "temas": [
     {
       "titulo": "Inception",
-      "duracion": 266
+      "duracion": 269
     },
     {
       "titulo": "There Is No Greater Love",
-      "duracion": 378
+      "duracion": 381
     },
     {
-      "titulo": "Blues For Gwen",
-      "duracion": 263
+      "titulo": "Blues for Gwen",
+      "duracion": 266
     },
     {
       "titulo": "Sunset",
-      "duracion": 279
+      "duracion": 282
     },
     {
       "titulo": "Effendi",
-      "duracion": 397
+      "duracion": 400
     },
     {
       "titulo": "Speak Low",
       "duracion": 375
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "814a149d-fd04-4c80-a10b-6533926cae44"
 }

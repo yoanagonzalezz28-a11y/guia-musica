@@ -9,6 +9,7 @@ npm run servir        # construye y abre en http://localhost:4321/
 npm run servir:pages  # igual, pero bajo /guia-musica/, como en GitHub Pages
 npm run construir     # valida los datos y genera dist/
 npm run verificar     # compara los discos con MusicBrainz, Discogs y Spotify
+npm run musicbrainz   # busca ids, temas y portadas que faltan (MusicBrainz y Cover Art Archive)
 npm run auditar       # informa qué tan sólido es el respaldo de cada ficha
 ```
 

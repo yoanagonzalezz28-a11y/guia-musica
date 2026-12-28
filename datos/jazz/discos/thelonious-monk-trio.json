@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7wINfbNueAcnlGStapuC16",
-    "tituloEnSpotify": "Thelonious Monk Trio",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7wINfbNueAcnlGStapuC16"
   },
   "id": "thelonious-monk-trio",
   "titulo": "Thelonious Monk Trio",
@@ -98,44 +96,46 @@
   "temas": [
     {
       "titulo": "Blue Monk",
-      "duracion": 460
+      "duracion": 450
     },
     {
       "titulo": "Just a Gigolo",
-      "duracion": 180
+      "duracion": 165
     },
     {
       "titulo": "Bemsha Swing",
-      "duracion": 192
+      "duracion": 185
     },
     {
       "titulo": "Reflections",
-      "duracion": 169
+      "duracion": 161
     },
     {
       "titulo": "Little Rootie Tootie",
-      "duracion": 187
+      "duracion": 183
     },
     {
       "titulo": "Sweet and Lovely",
-      "duracion": 217
+      "duracion": 211
     },
     {
       "titulo": "Bye-Ya",
-      "duracion": 168
+      "duracion": 163
     },
     {
       "titulo": "Monk's Dream",
-      "duracion": 189
+      "duracion": 182
     },
     {
-      "titulo": "Trinkle, Tinkle",
-      "duracion": 171
+      "titulo": "Trinkle Tinkle",
+      "duracion": 165
     },
     {
       "titulo": "These Foolish Things",
-      "duracion": 169
+      "duracion": 162
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711008.ca.archive.org/0/items/mbid-2e6a2af2-55e1-4770-8f30-7c801d393f6e/mbid-2e6a2af2-55e1-4770-8f30-7c801d393f6e-20457454183_thumb250.jpg",
+  "temasEdicion": "2e6a2af2-55e1-4770-8f30-7c801d393f6e"
 }

@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1RXiTPfAqZikGwKCRNhvUk",
-    "tituloEnSpotify": "Light Blue",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1RXiTPfAqZikGwKCRNhvUk"
   },
   "id": "light-blue",
   "titulo": "Light Blue",
@@ -112,5 +105,7 @@
       "duracion": 274
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn720708.ca.archive.org/0/items/mbid-34d820da-3e34-4fd5-9dc9-24bb86290ef0/mbid-34d820da-3e34-4fd5-9dc9-24bb86290ef0-42127493056_thumb250.jpg",
+  "temasEdicion": "34d820da-3e34-4fd5-9dc9-24bb86290ef0"
 }

@@ -13,9 +13,7 @@
   "lugar": "Sear Sound, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1HWox0Tk3uO62Cmudh5Y8w",
-    "tituloEnSpotify": "Dharma Days",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/1HWox0Tk3uO62Cmudh5Y8w"
   },
   "id": "dharma-days",
   "titulo": "Dharma Days",
@@ -82,41 +80,43 @@
   ],
   "temas": [
     {
-      "titulo": "Iverson's Odyssey",
-      "duracion": 452
+      "titulo": "Iverson’s Odyssey",
+      "duracion": 450
     },
     {
       "titulo": "Deserted Floor",
-      "duracion": 364
+      "duracion": 360
     },
     {
-      "titulo": "Myron's World",
-      "duracion": 650
+      "titulo": "Myron’s World",
+      "duracion": 648
     },
     {
       "titulo": "We Three",
-      "duracion": 341
+      "duracion": 337
     },
     {
-      "titulo": "Jacky's Place",
-      "duracion": 363
+      "titulo": "Jacky’s Place",
+      "duracion": 362
     },
     {
-      "titulo": "Casa Oscurra",
+      "titulo": "Casa Oscura",
       "duracion": 589
     },
     {
-      "titulo": "Zurich",
-      "duracion": 183
+      "titulo": "Zürich",
+      "duracion": 181
     },
     {
       "titulo": "Dharma Days",
-      "duracion": 522
+      "duracion": 519
     },
     {
       "titulo": "Seven Points",
-      "duracion": 389
+      "duracion": 387
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721606.ca.archive.org/0/items/mbid-5b20e11d-ece2-453a-b218-acf19da4b742/mbid-5b20e11d-ece2-453a-b218-acf19da4b742-32184230590_thumb250.jpg",
+  "temasEdicion": "5b20e11d-ece2-453a-b218-acf19da4b742"
 }

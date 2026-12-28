@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2w62NpE5U58lff2IoUiUWR",
-    "tituloEnSpotify": "Ravensburg",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2w62NpE5U58lff2IoUiUWR"
   },
   "id": "ravensburg",
   "titulo": "Ravensburg",
@@ -89,36 +87,38 @@
   "temas": [
     {
       "titulo": "Family",
-      "duracion": 255
+      "duracion": 252
     },
     {
       "titulo": "Children",
-      "duracion": 343
+      "duracion": 342
     },
     {
       "titulo": "Friends",
-      "duracion": 377
+      "duracion": 374
     },
     {
       "titulo": "August",
-      "duracion": 301
+      "duracion": 297
     },
     {
       "titulo": "Parents",
-      "duracion": 316
+      "duracion": 312
     },
     {
       "titulo": "Girlfriend",
-      "duracion": 313
+      "duracion": 311
     },
     {
       "titulo": "Ravensburg",
-      "duracion": 338
+      "duracion": 333
     },
     {
       "titulo": "For My Grandmothers",
-      "duracion": 170
+      "duracion": 169
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600800.us.archive.org/11/items/mbid-621eda67-0de5-4fe9-b0a3-588a2eacc4b5/mbid-621eda67-0de5-4fe9-b0a3-588a2eacc4b5-34514913205_thumb250.jpg",
+  "temasEdicion": "25ac13fb-11ff-4ee8-ad41-8ca7800a589d"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7APtR02ltX46hAC5jZ8Kwx",
-    "tituloEnSpotify": "Star of Jupiter",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7APtR02ltX46hAC5jZ8Kwx"
   },
   "id": "star-of-jupiter",
   "titulo": "Star of Jupiter",
@@ -38,7 +36,7 @@
     {
       "musico": "rosenwinkel",
       "nombre": "Kurt Rosenwinkel",
-      "instrumento": "guitarra and voz"
+      "instrumento": "guitarra y voz"
     },
     {
       "musico": "parks",
@@ -64,7 +62,7 @@
     "Cuarteto con Aaron Parks. Rosenwinkel toca la guitarra con Parks, Eric Revis y Justin Faulkner, en temas largos. Está entre los discos esenciales de Kurt Rosenwinkel."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "aac44b99-e75b-49e9-a418-28dccebe116a",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Star_of_Jupiter"
@@ -98,15 +96,15 @@
       "duracion": 685
     },
     {
-      "titulo": "Homage a'mitch",
-      "duracion": 465
+      "titulo": "Homage A'Mitch",
+      "duracion": 467
     },
     {
       "titulo": "Spirit Kiss",
       "duracion": 519
     },
     {
-      "titulo": "Kurt1",
+      "titulo": "kurt 1",
       "duracion": 411
     },
     {
@@ -123,8 +121,10 @@
     },
     {
       "titulo": "Star of Jupiter",
-      "duracion": 536
+      "duracion": 538
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia801907.us.archive.org/31/items/mbid-0d958bc4-fa48-41e4-8674-dd0d22b2284c/mbid-0d958bc4-fa48-41e4-8674-dd0d22b2284c-3667400710_thumb250.jpg",
+  "temasEdicion": "0d958bc4-fa48-41e4-8674-dd0d22b2284c"
 }

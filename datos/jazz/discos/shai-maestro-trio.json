@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/53LA5Radjeit5J77Ka1T0w",
-    "tituloEnSpotify": "Shai Maestro Trio",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/53LA5Radjeit5J77Ka1T0w"
   },
   "id": "shai-maestro-trio",
   "titulo": "Shai Maestro Trio",
@@ -113,5 +111,7 @@
       "duracion": 694
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710309.ca.archive.org/0/items/mbid-0172e362-7325-48cd-bf0f-dec98c914874/mbid-0172e362-7325-48cd-bf0f-dec98c914874-23912974252_thumb250.jpg",
+  "temasEdicion": "0172e362-7325-48cd-bf0f-dec98c914874"
 }

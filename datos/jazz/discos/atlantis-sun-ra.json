@@ -14,9 +14,7 @@
   "lugar": "Sun Studios y Olatunji Center of African Culture, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/33X6aKVkcdaCxWe99b3ZnM",
-    "tituloEnSpotify": "Atlantis",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/33X6aKVkcdaCxWe99b3ZnM"
   },
   "id": "atlantis-sun-ra",
   "titulo": "Atlantis",
@@ -124,28 +122,26 @@
   "temas": [
     {
       "titulo": "Mu",
-      "duracion": 268
+      "duracion": 270
     },
     {
       "titulo": "Lemuria",
-      "duracion": 299
+      "duracion": 302
     },
     {
-      "titulo": "Yucatan I",
-      "duracion": 317
-    },
-    {
-      "titulo": "Yucatan II - Complete Version",
-      "duracion": 341
+      "titulo": "Yucatan",
+      "duracion": 327
     },
     {
       "titulo": "Bimini",
-      "duracion": 460
+      "duracion": 345
     },
     {
       "titulo": "Atlantis",
-      "duracion": 1314
+      "duracion": 1311
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711206.ca.archive.org/0/items/mbid-8b996821-5fb0-48c7-b845-30809d4f75ae/mbid-8b996821-5fb0-48c7-b845-30809d4f75ae-13463053797_thumb250.jpg",
+  "temasEdicion": "8b996821-5fb0-48c7-b845-30809d4f75ae"
 }

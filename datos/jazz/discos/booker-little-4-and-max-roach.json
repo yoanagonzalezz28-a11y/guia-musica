@@ -13,9 +13,7 @@
   "lugar": "Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7eXMKt6jROOtLWP5szeQS5",
-    "tituloEnSpotify": "Booker Little 4 & Max Roach",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7eXMKt6jROOtLWP5szeQS5"
   },
   "id": "booker-little-4-and-max-roach",
   "titulo": "Booker Little 4 & Max Roach",
@@ -88,28 +86,30 @@
   "temas": [
     {
       "titulo": "Milestones",
-      "duracion": 334
+      "duracion": 335
     },
     {
-      "titulo": "Sweet And Lovely",
-      "duracion": 253
+      "titulo": "Sweet and Lovely",
+      "duracion": 256
     },
     {
-      "titulo": "Rounder's Mood",
+      "titulo": "Rounders Mood",
       "duracion": 320
     },
     {
       "titulo": "Dungeon Waltz",
-      "duracion": 268
+      "duracion": 270
     },
     {
       "titulo": "Jewel's Tempo",
-      "duracion": 395
+      "duracion": 397
     },
     {
       "titulo": "Moonlight Becomes You",
-      "duracion": 341
+      "duracion": 343
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia800905.us.archive.org/4/items/mbid-f829f341-a76e-40bd-aae2-ed116efb8596/mbid-f829f341-a76e-40bd-aae2-ed116efb8596-25788133695_thumb250.jpg",
+  "temasEdicion": "4216e953-5944-45d7-9a69-5019e1ae97f3"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1H4EI2wQGu5dl6tQusiPT4",
-    "tituloEnSpotify": "Like a Great River",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1H4EI2wQGu5dl6tQusiPT4"
   },
   "id": "like-a-great-river",
   "titulo": "Like a Great River",
@@ -94,9 +92,11 @@
       "duracion": 140
     },
     {
-      "titulo": "Child's Dance",
+      "titulo": "Child’s Dance",
       "duracion": 82
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710001.ca.archive.org/0/items/mbid-a5d0a637-9831-466a-bedc-19c49f679078/mbid-a5d0a637-9831-466a-bedc-19c49f679078-34504291613_thumb250.jpg",
+  "temasEdicion": "a5d0a637-9831-466a-bedc-19c49f679078"
 }

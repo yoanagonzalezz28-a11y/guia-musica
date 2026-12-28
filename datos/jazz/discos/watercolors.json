@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0zlSV683pRVrcTmtyQ8IZ9",
-    "tituloEnSpotify": "Watercolors",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0zlSV683pRVrcTmtyQ8IZ9"
   },
   "id": "watercolors",
   "titulo": "Watercolors",
@@ -38,12 +36,12 @@
     {
       "musico": "metheny",
       "nombre": "Pat Metheny",
-      "instrumento": "6-and 12-string guitarra eléctrica, 15 string arpa guitarra"
+      "instrumento": "guitarras eléctricas de 6 y 12 cuerdas, guitarra arpa de 15 cuerdas"
     },
     {
       "musico": null,
       "nombre": "Lyle Mays",
-      "instrumento": "piano, occasional sintetizador"
+      "instrumento": "piano, sintetizador ocasional"
     },
     {
       "musico": "weber",
@@ -79,11 +77,11 @@
   "temas": [
     {
       "titulo": "Watercolors",
-      "duracion": 389
+      "duracion": 388
     },
     {
       "titulo": "Icefire",
-      "duracion": 366
+      "duracion": 367
     },
     {
       "titulo": "Oasis",
@@ -91,24 +89,26 @@
     },
     {
       "titulo": "Lakes",
-      "duracion": 284
+      "duracion": 283
     },
     {
       "titulo": "River Quay",
-      "duracion": 298
+      "duracion": 296
     },
     {
       "titulo": "Suite: I. Florida Greeting Song",
-      "duracion": 151
-    },
-    {
-      "titulo": "Suite: II. Legend Of The Fountain",
       "duracion": 150
     },
     {
+      "titulo": "Suite: Il. Legend of the Fountain",
+      "duracion": 148
+    },
+    {
       "titulo": "Sea Song",
-      "duracion": 618
+      "duracion": 616
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711202.ca.archive.org/0/items/mbid-cefb7ca8-4232-310c-aecb-ffd39eb6bf86/mbid-cefb7ca8-4232-310c-aecb-ffd39eb6bf86-17560474652_thumb250.jpg",
+  "temasEdicion": "b44e916f-5d40-4b5c-b4b6-fed6759083b1"
 }

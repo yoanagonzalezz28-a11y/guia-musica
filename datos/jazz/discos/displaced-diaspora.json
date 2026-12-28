@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4WWRlmtebEZnZ1S1sTArzF",
-    "tituloEnSpotify": "Displaced Diaspora",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4WWRlmtebEZnZ1S1sTArzF"
   },
   "id": "displaced-diaspora",
   "titulo": "Displaced Diaspora",
@@ -48,7 +46,7 @@
     {
       "musico": null,
       "nombre": "Kevin Haynes",
-      "instrumento": "saxo, batá"
+      "instrumento": "saxo, tambores batá"
     },
     {
       "musico": null,
@@ -89,7 +87,7 @@
     "Afrobeat, jazz y electrónica, con la batería de Boyd al frente y músicos de la escena del sur de Londres alrededor. Boyd lo editó en Exodus, su propio sello, como muestra de la escena en la que se formó. En la ficha de Moses Boyd es el disco que representa la etapa \"Jazz de hoy\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "9ad050eb-b36f-4147-907d-e50bfdeed107",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -100,5 +98,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://ia600704.us.archive.org/30/items/mbid-91659bfe-3360-4f2a-8c4d-87d6774632d4/mbid-91659bfe-3360-4f2a-8c4d-87d6774632d4-22420206212_thumb250.jpg"
 }

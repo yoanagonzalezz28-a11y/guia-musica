@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4kaQvqgh3GVhDhV0OeNYIw",
-    "tituloEnSpotify": "Tijuana Moods",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4kaQvqgh3GVhDhV0OeNYIw"
   },
   "id": "tijuana-moods",
   "titulo": "Tijuana Moods",
@@ -111,7 +109,7 @@
       "duracion": 349
     },
     {
-      "titulo": "Ysabel's Table Dance",
+      "titulo": "Ysabel’s Table Dance",
       "duracion": 626
     },
     {
@@ -119,17 +117,15 @@
       "duracion": 230
     },
     {
-      "titulo": "Los Mariachis",
-      "duracion": 620
+      "titulo": "Los Mariachis (The Street Musicians)",
+      "duracion": 617
     },
     {
       "titulo": "Flamingo",
-      "duracion": 334
-    },
-    {
-      "titulo": "A Colloquial Dream",
-      "duracion": 657
+      "duracion": 333
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia600506.us.archive.org/18/items/mbid-778ce357-3c88-4e5c-bb85-926e5e93b63b/mbid-778ce357-3c88-4e5c-bb85-926e5e93b63b-10118799407_thumb250.jpg",
+  "temasEdicion": "7e041c22-f0b6-4709-bc2a-041c477434a9"
 }

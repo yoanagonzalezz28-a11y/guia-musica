@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3hgjPy2aH5DGegCfdebMeM",
-    "tituloEnSpotify": "Speak To Me",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3hgjPy2aH5DGegCfdebMeM"
   },
   "id": "speak-to-me",
   "titulo": "Speak to Me",
@@ -56,7 +54,7 @@
     {
       "musico": null,
       "nombre": "Patrick Warren",
-      "instrumento": "teclados, piano, cuerdas, wurlitzer piano eléctrico, cítara",
+      "instrumento": "teclados, piano, cuerdas, piano eléctrico Wurlitzer, cítara",
       "nota": "temas 1, 2, 6–13, 3, 4, 11, 8, 12, 13"
     },
     {
@@ -68,7 +66,7 @@
     {
       "musico": null,
       "nombre": "Levon Henry",
-      "instrumento": "saxo tenor, clarinete, alto clarinete",
+      "instrumento": "saxo tenor, clarinete, clarinete alto",
       "nota": "temas 2, 7, 12, 6, 9"
     },
     {
@@ -85,7 +83,7 @@
     "Producido por Joe Henry. Lage toca la guitarra con un grupo, en temas que pasan del folk al jazz y al rock. Es uno de los discos que el banco elige para conocer a Julian Lage."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "c2faac6d-85ca-4d6b-9b34-514065aa5772",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Speak_to_Me_(Julian_Lage_album)"
@@ -100,7 +98,7 @@
   "temas": [
     {
       "titulo": "Hymnal",
-      "duracion": 143
+      "duracion": 142
     },
     {
       "titulo": "Northern Shuffle",
@@ -123,11 +121,11 @@
       "duracion": 315
     },
     {
-      "titulo": "Speak To Me",
+      "titulo": "Speak to Me",
       "duracion": 255
     },
     {
-      "titulo": "Two And One",
+      "titulo": "Two and One",
       "duracion": 259
     },
     {
@@ -136,7 +134,7 @@
     },
     {
       "titulo": "Tiburon",
-      "duracion": 266
+      "duracion": 265
     },
     {
       "titulo": "As It Were",
@@ -148,8 +146,10 @@
     },
     {
       "titulo": "Nothing Happens Here",
-      "duracion": 255
+      "duracion": 254
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711007.ca.archive.org/0/items/mbid-ad5e8247-7dbf-4699-a279-3be42f29b0d6/mbid-ad5e8247-7dbf-4699-a279-3be42f29b0d6-41140047812_thumb250.jpg",
+  "temasEdicion": "4a9b8cc9-390b-4c75-8181-eae7ecb72581"
 }

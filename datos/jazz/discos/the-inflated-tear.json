@@ -13,9 +13,7 @@
   "lugar": "Webster Hall, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5xduKf7XKIvw4JV3fHcItg",
-    "tituloEnSpotify": "The Inflated Tear",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5xduKf7XKIvw4JV3fHcItg"
   },
   "id": "the-inflated-tear",
   "titulo": "The Inflated Tear",
@@ -101,11 +99,11 @@
     },
     {
       "titulo": "Fingers in the Wind",
-      "duracion": 258
+      "duracion": 256
     },
     {
       "titulo": "The Inflated Tear",
-      "duracion": 299
+      "duracion": 298
     },
     {
       "titulo": "The Creole Love Call",
@@ -113,20 +111,18 @@
     },
     {
       "titulo": "A Handful of Fives",
-      "duracion": 163
+      "duracion": 162
     },
     {
       "titulo": "Fly by Night",
-      "duracion": 259
+      "duracion": 258
     },
     {
       "titulo": "Lovellevelliloqui",
-      "duracion": 257
-    },
-    {
-      "titulo": "I'm Glad There Is You",
-      "duracion": 133
+      "duracion": 244
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721607.ca.archive.org/0/items/mbid-9cecf19a-6341-4fb0-a47c-66e9a52197c3/mbid-9cecf19a-6341-4fb0-a47c-66e9a52197c3-26283590488_thumb250.jpg",
+  "temasEdicion": "9cecf19a-6341-4fb0-a47c-66e9a52197c3"
 }

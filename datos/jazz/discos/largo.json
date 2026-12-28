@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7i4wN3UGvFhr663Hpjgscx",
-    "tituloEnSpotify": "Largo",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7i4wN3UGvFhr663Hpjgscx"
   },
   "id": "largo",
   "titulo": "Largo",
@@ -74,7 +72,7 @@
     {
       "musico": null,
       "nombre": "Larry Grenadier",
-      "instrumento": "contrabajo guitarra, bajo eléctrico",
+      "instrumento": "bajo acústico, bajo eléctrico",
       "nota": "temas 1, 2, 9"
     },
     {
@@ -110,7 +108,7 @@
     {
       "musico": null,
       "nombre": "Darek \"Oles\" Oleszkiewicz",
-      "instrumento": "contrabajo guitarra",
+      "instrumento": "bajo acústico",
       "nota": "temas 2, 3, 4, 5, 6, 8, 10, 11"
     },
     {
@@ -159,25 +157,25 @@
       "musico": null,
       "nombre": "Jerry Folsom",
       "instrumento": "corno",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "Kenneth Kugler",
       "instrumento": "trombón bajo",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "Joe Meyer",
       "instrumento": "corno",
-      "nota": "temas 5"
+      "nota": "tema 5"
     },
     {
       "musico": null,
       "nombre": "Jon Brion",
-      "instrumento": "chamberlin, guitarra",
-      "nota": "temas 11"
+      "instrumento": "Chamberlin, guitarra",
+      "nota": "tema 11"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -231,7 +229,7 @@
     },
     {
       "titulo": "Dear Prudence",
-      "duracion": 322
+      "duracion": 323
     },
     {
       "titulo": "Free Willy",
@@ -242,7 +240,7 @@
       "duracion": 240
     },
     {
-      "titulo": "Wave / Mother Nature's Son",
+      "titulo": "Wave/Mother Nature's Son",
       "duracion": 389
     },
     {
@@ -250,5 +248,7 @@
       "duracion": 438
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711307.ca.archive.org/0/items/mbid-0fb3396f-7101-4961-81bd-b0ddc3283850/mbid-0fb3396f-7101-4961-81bd-b0ddc3283850-2987780986_thumb250.jpg",
+  "temasEdicion": "7167d699-a1a2-3b2b-ad50-af46d4706c97"
 }

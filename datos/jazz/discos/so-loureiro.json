@@ -22,9 +22,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0dbhCsNpLtq4RVvqma6Rq9",
-    "tituloEnSpotify": "Só",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0dbhCsNpLtq4RVvqma6Rq9"
   },
   "id": "so-loureiro",
   "titulo": "Só",
@@ -147,14 +145,14 @@
   "temas": [
     {
       "titulo": "Pelas Águas",
-      "duracion": 519
+      "duracion": 518
     },
     {
       "titulo": "Reza",
-      "duracion": 485
+      "duracion": 484
     },
     {
-      "titulo": "Cabe na Minha Ciranda",
+      "titulo": "Cabe na minha Ciranda",
       "duracion": 415
     },
     {
@@ -186,5 +184,7 @@
       "duracion": 337
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710002.ca.archive.org/0/items/mbid-c97ecaa8-7e9f-4e68-97d4-0b144ec22577/mbid-c97ecaa8-7e9f-4e68-97d4-0b144ec22577-30350724670_thumb250.jpg",
+  "temasEdicion": "aa60c8c7-2488-422b-a2bb-935d067cdb4c"
 }

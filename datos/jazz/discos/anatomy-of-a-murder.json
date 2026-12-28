@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3WbMnT3abDjzrCzZQ9WtLK",
-    "tituloEnSpotify": "Anatomy of a Murder",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3WbMnT3abDjzrCzZQ9WtLK"
   },
   "id": "anatomy-of-a-murder",
   "titulo": "Anatomy of a Murder",
@@ -129,7 +127,7 @@
     "La banda sonora del film de Otto Preminger: una de las primeras grandes partituras de jazz para el cine. La orquesta de Ellington, con arreglos compartidos con Billy Strayhorn, toca temas cortos que cambian de clima según la escena. Es uno de los discos que el banco elige para conocer a Duke Ellington."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "80e90dfe-83ec-3116-a7cd-417239a8e1d1",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Anatomy_of_a_Murder_(soundtrack)"
@@ -144,7 +142,7 @@
   "temas": [
     {
       "titulo": "Main Title and Anatomy of a Murder",
-      "duracion": 236
+      "duracion": 231
     },
     {
       "titulo": "Flirtibird",
@@ -152,27 +150,27 @@
     },
     {
       "titulo": "Way Early Subtone",
-      "duracion": 236
+      "duracion": 239
     },
     {
       "titulo": "Hero to Zero",
-      "duracion": 130
+      "duracion": 131
     },
     {
       "titulo": "Low Key Lightly",
-      "duracion": 216
+      "duracion": 218
     },
     {
       "titulo": "Happy Anatomy",
-      "duracion": 153
+      "duracion": 148
     },
     {
       "titulo": "Midnight Indigo",
-      "duracion": 162
+      "duracion": 161
     },
     {
       "titulo": "Almost Cried",
-      "duracion": 144
+      "duracion": 146
     },
     {
       "titulo": "Sunswept Sunday",
@@ -180,68 +178,22 @@
     },
     {
       "titulo": "Grace Valse",
-      "duracion": 150
+      "duracion": 148
     },
     {
-      "titulo": "Happy Anatomy - P.I. Five",
-      "duracion": 87
+      "titulo": "Happy Anatomy",
+      "duracion": 85
     },
     {
-      "titulo": "Haupe",
-      "duracion": 156
+      "titulo": "Haupé",
+      "duracion": 136
     },
     {
       "titulo": "Upper and Outest",
-      "duracion": 138
-    },
-    {
-      "titulo": "Anatomy of a Murder - Stereo Single Version",
-      "duracion": 162
-    },
-    {
-      "titulo": "Merrily Rolling Along - aka Hero to Zero / Sunswept Sunday) [Movie Strings & Rehearsal]",
-      "duracion": 228
-    },
-    {
-      "titulo": "Beer Garden",
-      "duracion": 110
-    },
-    {
-      "titulo": "Happy Anatomy - Band-Studio",
-      "duracion": 157
-    },
-    {
-      "titulo": "Polly - aka Grace Valse, Haupe, Low Key Lightly, Midnight Indigo",
-      "duracion": 214
-    },
-    {
-      "titulo": "Polly - Movie Strings",
-      "duracion": 233
-    },
-    {
-      "titulo": "Happy Anatomy - Dixieland",
-      "duracion": 132
-    },
-    {
-      "titulo": "More Blues - P.I. Five",
-      "duracion": 132
-    },
-    {
-      "titulo": "Almost Cried - (aka Flirtibird)",
-      "duracion": 130
-    },
-    {
-      "titulo": "Sound Track Music: Anatomy of a Murder - Duke Ellington a la Guy Lombardo",
-      "duracion": 147
-    },
-    {
-      "titulo": "Anatomy of a Murder - Mono Single Version",
-      "duracion": 154
-    },
-    {
-      "titulo": "The Grand Finale - Rehearsal / Lines / Interview / Music / Strings / Murder",
-      "duracion": 647
+      "duracion": 140
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710604.ca.archive.org/0/items/mbid-1d0246c6-0adc-47bd-826b-491649e5f66f/mbid-1d0246c6-0adc-47bd-826b-491649e5f66f-12903096213_thumb250.jpg",
+  "temasEdicion": "1d0246c6-0adc-47bd-826b-491649e5f66f"
 }

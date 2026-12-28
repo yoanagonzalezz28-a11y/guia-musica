@@ -13,9 +13,7 @@
   "lugar": "Reeves, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/093nLQ4H81HusNsFdGS4Or",
-    "tituloEnSpotify": "Portrait In Jazz",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/093nLQ4H81HusNsFdGS4Or"
   },
   "id": "portrait-in-jazz",
   "titulo": "Portrait in Jazz",
@@ -77,49 +75,43 @@
   ],
   "temas": [
     {
-      "titulo": "Come Rain Or Come Shine",
-      "duracion": 200
+      "titulo": "Come Rain or Come Shine",
+      "duracion": 197
     },
     {
-      "titulo": "Autumn Leaves - Album Version - (Take 1)",
-      "duracion": 357
-    },
-    {
-      "titulo": "Autumn Leaves - Album Version - (take 2 bonus track)",
-      "duracion": 322
+      "titulo": "Autumn Leaves",
+      "duracion": 359
     },
     {
       "titulo": "Witchcraft",
-      "duracion": 272
+      "duracion": 270
     },
     {
-      "titulo": "When I Fall In Love",
-      "duracion": 293
+      "titulo": "When I Fall in Love",
+      "duracion": 290
     },
     {
       "titulo": "Peri's Scope",
-      "duracion": 193
+      "duracion": 190
     },
     {
       "titulo": "What Is This Thing Called Love?",
-      "duracion": 274
+      "duracion": 273
     },
     {
       "titulo": "Spring Is Here",
-      "duracion": 305
+      "duracion": 301
     },
     {
       "titulo": "Someday My Prince Will Come",
-      "duracion": 292
+      "duracion": 288
     },
     {
-      "titulo": "Blue In Green - Album Version - (take 3)",
-      "duracion": 323
-    },
-    {
-      "titulo": "Blue In Green - Album Version - (take 2 bonus track)",
-      "duracion": 267
+      "titulo": "Blue in Green",
+      "duracion": 318
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710904.ca.archive.org/0/items/mbid-2540a282-7cad-402d-9e92-ae50aa316671/mbid-2540a282-7cad-402d-9e92-ae50aa316671-15299228841_thumb250.jpg",
+  "temasEdicion": "2540a282-7cad-402d-9e92-ae50aa316671"
 }

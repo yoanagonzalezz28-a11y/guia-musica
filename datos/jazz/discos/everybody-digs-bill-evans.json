@@ -13,9 +13,7 @@
   "lugar": "Reeves, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2zSAVheEFBPMuUozd6C9gt",
-    "tituloEnSpotify": "Everybody Digs Bill Evans",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2zSAVheEFBPMuUozd6C9gt"
   },
   "id": "everybody-digs-bill-evans",
   "titulo": "Everybody Digs Bill Evans",
@@ -83,27 +81,31 @@
       "duracion": 324
     },
     {
-      "titulo": "Young And Foolish",
+      "titulo": "Young and Foolish",
       "duracion": 355
     },
     {
-      "titulo": "Lucky To Be Me",
+      "titulo": "Lucky to Be Me",
       "duracion": 221
     },
     {
-      "titulo": "Night And Day",
-      "duracion": 456
+      "titulo": "Night and Day",
+      "duracion": 458
+    },
+    {
+      "titulo": "Epilogue",
+      "duracion": 38
     },
     {
       "titulo": "Tenderly",
-      "duracion": 214
+      "duracion": 209
     },
     {
       "titulo": "Peace Piece",
-      "duracion": 404
+      "duracion": 405
     },
     {
-      "titulo": "What Is There To Say?",
+      "titulo": "What Is There to Say?",
       "duracion": 295
     },
     {
@@ -112,12 +114,10 @@
     },
     {
       "titulo": "Epilogue",
-      "duracion": 42
-    },
-    {
-      "titulo": "Some Other Time",
-      "duracion": 370
+      "duracion": 43
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710709.ca.archive.org/0/items/mbid-15843598-07ba-4551-a9d4-7cdb18cc203c/mbid-15843598-07ba-4551-a9d4-7cdb18cc203c-15299330792_thumb250.jpg",
+  "temasEdicion": "15843598-07ba-4551-a9d4-7cdb18cc203c"
 }

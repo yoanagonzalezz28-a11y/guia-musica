@@ -18,8 +18,7 @@
   "lugar": "Lydlab, Oslo",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5HCmMUDGYjFrcREEbaBGrg",
-    "tituloEnSpotify": "Khmer"
+    "url": "https://open.spotify.com/album/5HCmMUDGYjFrcREEbaBGrg"
   },
   "id": "khmer",
   "titulo": "Khmer",
@@ -110,12 +109,12 @@
       "duracion": 299
     },
     {
-      "titulo": "Tlon",
+      "titulo": "Tløn",
       "duracion": 473
     },
     {
-      "titulo": "Access / Song Of Sand I",
-      "duracion": 350
+      "titulo": "Access / Song of Sand I",
+      "duracion": 351
     },
     {
       "titulo": "On Stream",
@@ -130,13 +129,15 @@
       "duracion": 219
     },
     {
-      "titulo": "Song Of Sand II",
-      "duracion": 371
+      "titulo": "Song of Sand II",
+      "duracion": 372
     },
     {
       "titulo": "Exit",
       "duracion": 163
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721902.ca.archive.org/0/items/mbid-a05fba84-a09f-408f-948e-1765139ada40/mbid-a05fba84-a09f-408f-948e-1765139ada40-42033348142_thumb250.jpg",
+  "temasEdicion": "3bb99be9-7bc5-402b-9708-6f05d43f5fdf"
 }

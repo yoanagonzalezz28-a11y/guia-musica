@@ -111,8 +111,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0QWea2w5Y6pSoSWHuc7JMf",
-    "tituloEnSpotify": "Birth Of The Cool"
+    "url": "https://open.spotify.com/album/0QWea2w5Y6pSoSWHuc7JMf"
   },
   "ids": {
     "musicbrainz": "903d5fe8-ab43-33b2-9411-6738af50de19",
@@ -144,52 +143,54 @@
   "temas": [
     {
       "titulo": "Move",
-      "duracion": 154
+      "duracion": 152
     },
     {
       "titulo": "Jeru",
-      "duracion": 194
-    },
-    {
-      "titulo": "Moon Dreams",
-      "duracion": 200
-    },
-    {
-      "titulo": "Venus De Milo",
-      "duracion": 193
-    },
-    {
-      "titulo": "Budo",
-      "duracion": 156
-    },
-    {
-      "titulo": "Deception",
-      "duracion": 169
-    },
-    {
-      "titulo": "Godchild",
       "duracion": 190
     },
     {
-      "titulo": "Boplicity",
-      "duracion": 182
+      "titulo": "Moon Dreams",
+      "duracion": 197
     },
     {
-      "titulo": "Rocker",
+      "titulo": "Venus de Milo",
+      "duracion": 190
+    },
+    {
+      "titulo": "Budo",
+      "duracion": 152
+    },
+    {
+      "titulo": "Deception",
+      "duracion": 165
+    },
+    {
+      "titulo": "Godchild",
       "duracion": 187
     },
     {
+      "titulo": "Boplicity",
+      "duracion": 179
+    },
+    {
+      "titulo": "Rocker",
+      "duracion": 183
+    },
+    {
       "titulo": "Israel",
-      "duracion": 138
+      "duracion": 135
     },
     {
       "titulo": "Rouge",
-      "duracion": 196
+      "duracion": 193
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "recopilacion": {
     "desde": 1949,
     "hasta": 1950
-  }
+  },
+  "portada": "https://dn710200.ca.archive.org/0/items/mbid-9f97004b-25e9-4cd9-8aca-a87cb199fe43/mbid-9f97004b-25e9-4cd9-8aca-a87cb199fe43-19126231822_thumb250.jpg",
+  "temasEdicion": "2c9af123-adef-4db0-9db8-145ce9b283c3"
 }

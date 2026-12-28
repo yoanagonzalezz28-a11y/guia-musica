@@ -13,9 +13,7 @@
   "lugar": "Avatar, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/23gMMqGims4UxU7Q9fzUDK",
-    "tituloEnSpotify": "The Sirens",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/23gMMqGims4UxU7Q9fzUDK"
   },
   "id": "the-sirens",
   "titulo": "The Sirens",
@@ -92,11 +90,11 @@
     },
     {
       "titulo": "Wayfinder",
-      "duracion": 410
+      "duracion": 409
     },
     {
       "titulo": "Dawn (With Her Rosy Fingers)",
-      "duracion": 444
+      "duracion": 443
     },
     {
       "titulo": "The Sirens",
@@ -104,7 +102,7 @@
     },
     {
       "titulo": "Penelope",
-      "duracion": 435
+      "duracion": 434
     },
     {
       "titulo": "Kalypso",
@@ -112,16 +110,18 @@
     },
     {
       "titulo": "Nausikaa",
-      "duracion": 341
+      "duracion": 340
     },
     {
-      "titulo": "Stranger At The Gate",
+      "titulo": "Stranger at the Gate",
       "duracion": 492
     },
     {
       "titulo": "The Shades",
-      "duracion": 132
+      "duracion": 131
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710800.ca.archive.org/0/items/mbid-eeff7294-411a-48c9-9fcf-34e631394ac4/mbid-eeff7294-411a-48c9-9fcf-34e631394ac4-19732019722_thumb250.jpg",
+  "temasEdicion": "eeff7294-411a-48c9-9fcf-34e631394ac4"
 }

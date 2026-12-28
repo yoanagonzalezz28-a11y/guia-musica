@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7klgB8E12bA0hSCJAEJsUs",
-    "tituloEnSpotify": "When The Heart Emerges Glistening",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7klgB8E12bA0hSCJAEJsUs"
   },
   "id": "when-the-heart-emerges-glistening",
   "titulo": "When the Heart Emerges Glistening",
@@ -83,7 +81,7 @@
   ],
   "temas": [
     {
-      "titulo": "Confessions To My Unborn Daughter",
+      "titulo": "Confessions to My Unborn Daughter",
       "duracion": 516
     },
     {
@@ -99,7 +97,7 @@
       "duracion": 321
     },
     {
-      "titulo": "Far But Few Between",
+      "titulo": "Far but Few Between",
       "duracion": 117
     },
     {
@@ -119,11 +117,11 @@
       "duracion": 229
     },
     {
-      "titulo": "The Walls Of Lechuguilla",
+      "titulo": "The Walls of Lechuguilla",
       "duracion": 329
     },
     {
-      "titulo": "What's New",
+      "titulo": "What’s New",
       "duracion": 184
     },
     {
@@ -135,5 +133,7 @@
       "duracion": 96
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710205.ca.archive.org/0/items/mbid-c42491bf-3d3b-448a-9ed7-73176717991d/mbid-c42491bf-3d3b-448a-9ed7-73176717991d-27284818212_thumb250.jpg",
+  "temasEdicion": "c42491bf-3d3b-448a-9ed7-73176717991d"
 }

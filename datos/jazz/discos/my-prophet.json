@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6ArIol6M1z2itznNvnGtYF",
-    "tituloEnSpotify": "My Prophet",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6ArIol6M1z2itznNvnGtYF"
   },
   "id": "my-prophet",
   "titulo": "My Prophet",
@@ -86,7 +84,7 @@
       "duracion": 509
     },
     {
-      "titulo": "Through A Land Unsown",
+      "titulo": "Through a Land Unsown",
       "duracion": 597
     },
     {
@@ -98,9 +96,11 @@
       "duracion": 663
     },
     {
-      "titulo": "Last Bike Ride In Paris",
+      "titulo": "Last Bike Ride in Paris",
       "duracion": 448
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721904.ca.archive.org/0/items/mbid-77c13074-8b33-4421-80df-08513b2bcec5/mbid-77c13074-8b33-4421-80df-08513b2bcec5-45530357217_thumb250.jpg",
+  "temasEdicion": "06a2cdf0-3756-4c77-8cfa-0d228e2583ce"
 }

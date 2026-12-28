@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6Gk0nFXMulJtAle3W4vXF1",
-    "tituloEnSpotify": "One-Armed Bandit",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6Gk0nFXMulJtAle3W4vXF1"
   },
   "id": "one-armed-bandit",
   "titulo": "One-Armed Bandit",
@@ -125,7 +123,7 @@
   ],
   "temas": [
     {
-      "titulo": "The Thing introduces…",
+      "titulo": "The Thing Introduces...",
       "duracion": 23
     },
     {
@@ -133,11 +131,11 @@
       "duracion": 428
     },
     {
-      "titulo": "Bananfluer Overalt",
+      "titulo": "Bananfluer overalt",
       "duracion": 377
     },
     {
-      "titulo": "220 V / Spektral",
+      "titulo": "220 V/Spektral",
       "duracion": 423
     },
     {
@@ -149,7 +147,7 @@
       "duracion": 274
     },
     {
-      "titulo": "Book Of Glass",
+      "titulo": "Book of Glass",
       "duracion": 409
     },
     {
@@ -157,9 +155,11 @@
       "duracion": 332
     },
     {
-      "titulo": "Touch Of Evil",
+      "titulo": "Touch of Evil",
       "duracion": 400
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711107.ca.archive.org/0/items/mbid-f8276d8f-336c-4e9b-9eea-b25f47cfde14/mbid-f8276d8f-336c-4e9b-9eea-b25f47cfde14-9348674402_thumb250.jpg",
+  "temasEdicion": "f8276d8f-336c-4e9b-9eea-b25f47cfde14"
 }

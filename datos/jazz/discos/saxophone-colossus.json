@@ -53,8 +53,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0yodD8uAkAT5UmrlF2xy97",
-    "tituloEnSpotify": "Saxophone Colossus"
+    "url": "https://open.spotify.com/album/0yodD8uAkAT5UmrlF2xy97"
   },
   "ids": {
     "musicbrainz": "cf29d6a2-a18a-3bb6-a861-495148baee1f",
@@ -78,27 +77,29 @@
   "temas": [
     {
       "titulo": "St. Thomas",
-      "duracion": 406
+      "duracion": 408
     },
     {
-      "titulo": "You Don't Know What Love Is - Rudy Van Gelder Rudy Van Gelder Remastered 2006 / Shared ISRC",
-      "duracion": 387
+      "titulo": "You Don't Know What Love Is",
+      "duracion": 389
     },
     {
-      "titulo": "Strode Rode - Remastered 2006 / Shared ISRC",
-      "duracion": 313
+      "titulo": "Strode Rode",
+      "duracion": 315
     },
     {
       "titulo": "Moritat",
-      "duracion": 602
+      "duracion": 603
     },
     {
-      "titulo": "Blue 7 - Rudy Van Gelder Remaster 1956",
-      "duracion": 677
+      "titulo": "Blue 7",
+      "duracion": 678
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn710703.ca.archive.org/0/items/mbid-e29d9fea-4e28-412f-8b92-93b67bcd4f85/mbid-e29d9fea-4e28-412f-8b92-93b67bcd4f85-20439700773_thumb250.jpg",
+  "temasEdicion": "e29d9fea-4e28-412f-8b92-93b67bcd4f85"
 }

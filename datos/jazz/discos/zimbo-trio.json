@@ -18,9 +18,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6wmYLADSIyNTBW351cytPX",
-    "tituloEnSpotify": "Zimbo Trio",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6wmYLADSIyNTBW351cytPX"
   },
   "id": "zimbo-trio",
   "titulo": "Zimbo Trio",
@@ -82,53 +80,55 @@
   ],
   "temas": [
     {
-      "titulo": "Zimbo Samba",
-      "duracion": 125
+      "titulo": "Zimbo samba",
+      "duracion": 126
     },
     {
-      "titulo": "Menina-Flor",
-      "duracion": 153
+      "titulo": "Menina Flor",
+      "duracion": 154
     },
     {
       "titulo": "Garota de Ipanema",
       "duracion": 277
     },
     {
-      "titulo": "Inútil Paisagem",
-      "duracion": 152
+      "titulo": "Inútil paisagem",
+      "duracion": 153
     },
     {
-      "titulo": "Barquinho Diferente",
-      "duracion": 140
+      "titulo": "Barquinho diferente",
+      "duracion": 139
     },
     {
       "titulo": "Berimbau",
-      "duracion": 190
+      "duracion": 188
     },
     {
       "titulo": "Consolação",
-      "duracion": 176
+      "duracion": 174
     },
     {
-      "titulo": "Diz Que Fui Por Aí",
-      "duracion": 129
+      "titulo": "Diz que fui por aí",
+      "duracion": 128
     },
     {
-      "titulo": "Sou Sem Paz",
+      "titulo": "Sou sem paz",
       "duracion": 246
     },
     {
-      "titulo": "Vivo Sonhando",
+      "titulo": "Vivo sonhando",
       "duracion": 124
     },
     {
-      "titulo": "Só Por Amor",
-      "duracion": 165
+      "titulo": "Só por amor",
+      "duracion": 163
     },
     {
-      "titulo": "O Norte",
-      "duracion": 229
+      "titulo": "O norte",
+      "duracion": 225
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601501.us.archive.org/4/items/mbid-e88f55aa-33ee-4793-b47b-62fec99ce75e/mbid-e88f55aa-33ee-4793-b47b-62fec99ce75e-33572073053_thumb250.jpg",
+  "temasEdicion": "e88f55aa-33ee-4793-b47b-62fec99ce75e"
 }

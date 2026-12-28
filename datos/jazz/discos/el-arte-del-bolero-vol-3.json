@@ -15,9 +15,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2SIGAEy9Rfsf43z93LDhHO",
-    "tituloEnSpotify": "El Arte Del Bolero, Vol. 3",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2SIGAEy9Rfsf43z93LDhHO"
   },
   "id": "el-arte-del-bolero-vol-3",
   "titulo": "El Arte del Bolero, Vol. 3",
@@ -50,7 +48,7 @@
     "Saxo alto y piano a dúo, en boleros tocados con mucho espacio. Es el tercer volumen de la serie con el pianista venezolano Luis Perdomo, que toca con Zenón desde hace más de veinte años. Está entre los discos esenciales de Miguel Zenón."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d2728888-34c2-4b1f-bc18-2badd7405363",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -90,5 +88,7 @@
       "duracion": 397
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711400.ca.archive.org/0/items/mbid-e23de6d0-04c6-4d97-a4f3-5104afe613d7/mbid-e23de6d0-04c6-4d97-a4f3-5104afe613d7-46739334760_thumb250.jpg",
+  "temasEdicion": "e23de6d0-04c6-4d97-a4f3-5104afe613d7"
 }

@@ -14,9 +14,7 @@
   "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4psHIcmcL3qo8UwEt7KC2R",
-    "tituloEnSpotify": "Coltrane",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/4psHIcmcL3qo8UwEt7KC2R"
   },
   "id": "coltrane-impulse",
   "titulo": "Coltrane",
@@ -64,7 +62,7 @@
     "El cuarteto clásico en estudio y ya aceitado. \"Out of This World\" dura catorce minutos y Elvin Jones la hace girar como un trompo; enseguida viene \"Soul Eyes\", una balada de Mal Waldron tocada casi en voz baja. Cuando salió pasó bastante inadvertido. Es ideal para entrar en este grupo antes de A Love Supreme."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "d300824c-9114-394d-ade9-0ac5bb487dc8",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Coltrane_(1962_album)"
@@ -78,25 +76,27 @@
   ],
   "temas": [
     {
-      "titulo": "Out Of This World",
-      "duracion": 845
+      "titulo": "Out of This World",
+      "duracion": 842
     },
     {
       "titulo": "Soul Eyes",
-      "duracion": 324
+      "duracion": 322
     },
     {
       "titulo": "The Inch Worm",
-      "duracion": 377
+      "duracion": 374
     },
     {
-      "titulo": "Tunji",
-      "duracion": 391
+      "titulo": "Tunji (Toon-Gee)",
+      "duracion": 393
     },
     {
       "titulo": "Miles' Mode",
-      "duracion": 452
+      "duracion": 450
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710808.ca.archive.org/0/items/mbid-6c8c5db3-acf8-3bf8-8f5d-129fe9dd4f07/mbid-6c8c5db3-acf8-3bf8-8f5d-129fe9dd4f07-5909886199_thumb250.jpg",
+  "temasEdicion": "0529fbdb-9680-4554-b176-1e8535a2dae0"
 }

@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/73bZUzgEuNFuB5M0QmRho7",
-    "tituloEnSpotify": "El Duelo",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/73bZUzgEuNFuB5M0QmRho7"
   },
   "id": "el-duelo",
   "titulo": "El Duelo",
@@ -64,7 +62,7 @@
     "Trompeta y saxo en un diálogo constante, entre el jazz, la música cubana y la rioplatense. Urcola tocó durante años en la orquesta de Paquito D'Rivera, y acá los dos se reparten el protagonismo. Es uno de los discos que el banco elige para conocer a Diego Urcola."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "0e2a3c1a-8045-4624-a9f7-54839b627190",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -80,5 +78,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721809.ca.archive.org/0/items/mbid-5d5a3af6-fd4c-4b95-beec-16f3df253736/mbid-5d5a3af6-fd4c-4b95-beec-16f3df253736-30689917049_thumb250.jpg"
 }

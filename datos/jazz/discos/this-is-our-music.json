@@ -13,9 +13,7 @@
   "lugar": "Atlantic, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5dx51fo9eKRUo0GyZSKaxy",
-    "tituloEnSpotify": "This Is Our Music",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5dx51fo9eKRUo0GyZSKaxy"
   },
   "id": "this-is-our-music",
   "titulo": "This Is Our Music",
@@ -82,16 +80,16 @@
   ],
   "temas": [
     {
-      "titulo": "P.S. Unless One Has (Blues Connotation)",
-      "duracion": 318
+      "titulo": "Blues Connotation",
+      "duracion": 314
     },
     {
       "titulo": "Beauty Is a Rare Thing",
-      "duracion": 435
+      "duracion": 432
     },
     {
       "titulo": "Kaleidoscope",
-      "duracion": 397
+      "duracion": 393
     },
     {
       "titulo": "Embraceable You",
@@ -99,16 +97,18 @@
     },
     {
       "titulo": "Poise",
-      "duracion": 278
+      "duracion": 277
     },
     {
       "titulo": "Humpty Dumpty",
-      "duracion": 324
+      "duracion": 320
     },
     {
       "titulo": "Folk Tale",
-      "duracion": 289
+      "duracion": 286
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710009.ca.archive.org/0/items/mbid-a59c8276-9157-4f85-9076-94b192fb68ad/mbid-a59c8276-9157-4f85-9076-94b192fb68ad-26142405732_thumb250.jpg",
+  "temasEdicion": "19512884-cbd7-441f-b2a6-88098c2b4454"
 }

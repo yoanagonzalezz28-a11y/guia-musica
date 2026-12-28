@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7f56FsWhFwXchIQgxGYZNz",
-    "tituloEnSpotify": "The Last Concert (with WDR Big Band)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7f56FsWhFwXchIQgxGYZNz"
   },
   "id": "the-last-concert-harris",
   "titulo": "The Last Concert",
@@ -84,7 +82,7 @@
     "Con la WDR Big Band, poco antes de su muerte. Harris toca el saxo con la WDR Big Band, en arreglos de sus temas. Es uno de los discos que el banco elige para conocer a Eddie Harris."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "327ce854-f9bf-343a-994d-6de0e1373607",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -102,7 +100,7 @@
       "duracion": 507
     },
     {
-      "titulo": "Moanin'",
+      "titulo": "Moanin’",
       "duracion": 470
     },
     {
@@ -122,13 +120,15 @@
       "duracion": 350
     },
     {
-      "titulo": "Gimme Some Lovin",
+      "titulo": "Gimme Some Lovin’",
       "duracion": 670
     },
     {
-      "titulo": "You Stole My Heart",
+      "titulo": "You Stole My Heart ‐ The Last Encore",
       "duracion": 846
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711101.ca.archive.org/0/items/mbid-2a96929a-b3e7-4834-b53d-423e0c65b9c1/mbid-2a96929a-b3e7-4834-b53d-423e0c65b9c1-16578410839_thumb250.jpg",
+  "temasEdicion": "2a96929a-b3e7-4834-b53d-423e0c65b9c1"
 }

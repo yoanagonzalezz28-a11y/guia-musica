@@ -13,9 +13,7 @@
   "lugar": "Sweet Basil, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7zr9Rp5LI3E3JGDy8HwEc8",
-    "tituloEnSpotify": "Banned In New York",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/7zr9Rp5LI3E3JGDy8HwEc8"
   },
   "id": "banned-in-new-york",
   "titulo": "Banned in New York",
@@ -98,13 +96,15 @@
       "duracion": 850
     },
     {
-      "titulo": "Big Foot (fragmento)",
+      "titulo": "Big Foot (excerpt)",
       "duracion": 162
     },
     {
       "titulo": "52nd Street Theme",
-      "duracion": 193
+      "duracion": 192
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710907.ca.archive.org/0/items/mbid-8c8c6fbd-7859-4fe0-84a4-f22c9d679ca8/mbid-8c8c6fbd-7859-4fe0-84a4-f22c9d679ca8-19023551010_thumb250.jpg",
+  "temasEdicion": "8c8c6fbd-7859-4fe0-84a4-f22c9d679ca8"
 }

@@ -18,9 +18,7 @@
   "lugar": "Sound Makers Studio, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5nb7M6Ymcrj5CfxuYUPhJP",
-    "tituloEnSpotify": "How My Heart Sings! [Original Jazz Classics Remasters]",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/5nb7M6Ymcrj5CfxuYUPhJP"
   },
   "id": "how-my-heart-sings",
   "titulo": "How My Heart Sings!",
@@ -87,11 +85,11 @@
     },
     {
       "titulo": "I Should Care",
-      "duracion": 296
+      "duracion": 298
     },
     {
       "titulo": "In Your Own Sweet Way",
-      "duracion": 418
+      "duracion": 420
     },
     {
       "titulo": "Walking Up",
@@ -99,11 +97,11 @@
     },
     {
       "titulo": "Summertime",
-      "duracion": 364
+      "duracion": 362
     },
     {
       "titulo": "34 Skidoo",
-      "duracion": 382
+      "duracion": 383
     },
     {
       "titulo": "Ev'rything I Love",
@@ -114,5 +112,7 @@
       "duracion": 266
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710603.ca.archive.org/0/items/mbid-26d0a0e8-20a2-4aac-a41f-35965e617b0b/mbid-26d0a0e8-20a2-4aac-a41f-35965e617b0b-15298849645_thumb250.jpg",
+  "temasEdicion": "26d0a0e8-20a2-4aac-a41f-35965e617b0b"
 }

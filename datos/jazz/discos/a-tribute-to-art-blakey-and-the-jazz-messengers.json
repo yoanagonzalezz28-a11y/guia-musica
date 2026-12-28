@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6Di99uGNb1ITzZVPigCpES",
-    "tituloEnSpotify": "A Tribute To Art Blakey And The Jazz Messengers",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/6Di99uGNb1ITzZVPigCpES"
   },
   "id": "a-tribute-to-art-blakey-and-the-jazz-messengers",
   "titulo": "A Tribute to Art Blakey and the Jazz Messengers",
@@ -49,7 +47,7 @@
     "Homenaje a Blakey, su primer modelo como baterista. Allen toca temas del repertorio de los Jazz Messengers con su batería de afrobeat, que cambia el swing por un groove circular. Es uno de los discos que el banco elige para conocer a Tony Allen."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "1c00da93-2a78-4ba4-bcd0-077fddd3f86f",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -58,20 +56,22 @@
   "temas": [
     {
       "titulo": "Moanin'",
-      "duracion": 302
+      "duracion": 300
     },
     {
       "titulo": "Night In Tunisia",
-      "duracion": 366
+      "duracion": 364
     },
     {
       "titulo": "Politely",
-      "duracion": 401
+      "duracion": 399
     },
     {
       "titulo": "The Drum Thunder Suite",
       "duracion": 403
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711006.ca.archive.org/0/items/mbid-7f4b9996-bc21-4d93-8a47-b5bfdcbfea31/mbid-7f4b9996-bc21-4d93-8a47-b5bfdcbfea31-23408421155_thumb250.jpg",
+  "temasEdicion": "7f4b9996-bc21-4d93-8a47-b5bfdcbfea31"
 }

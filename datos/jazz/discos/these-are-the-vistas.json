@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4OoDFQH7arXUyFbq9RD3t2",
-    "tituloEnSpotify": "These Are The Vistas",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4OoDFQH7arXUyFbq9RD3t2"
   },
   "id": "these-are-the-vistas",
   "titulo": "These Are the Vistas",
@@ -85,7 +83,7 @@
       "duracion": 234
     },
     {
-      "titulo": "Keep The Bugs Off Your Glass And The Bears Off Your Ass",
+      "titulo": "Keep the Bugs Off Your Glass and the Bears Off Your Ass",
       "duracion": 349
     },
     {
@@ -117,7 +115,7 @@
       "duracion": 288
     },
     {
-      "titulo": "Silence Is The Question",
+      "titulo": "Silence Is the Question",
       "duracion": 492
     },
     {
@@ -125,5 +123,7 @@
       "duracion": 247
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710309.ca.archive.org/0/items/mbid-787c1e82-4327-4272-bd3f-835938715c9f/mbid-787c1e82-4327-4272-bd3f-835938715c9f-16411459833_thumb250.jpg",
+  "temasEdicion": "d2e316e5-e593-4407-9c92-bda6bd4df134"
 }

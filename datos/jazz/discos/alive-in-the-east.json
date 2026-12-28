@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7e55UPWBFwM8pnEsf4W2KZ",
-    "tituloEnSpotify": "Alive in the East?",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7e55UPWBFwM8pnEsf4W2KZ"
   },
   "id": "alive-in-the-east",
   "titulo": "Alive in the East?",
@@ -85,7 +83,7 @@
       "duracion": 430
     },
     {
-      "titulo": "The Discovery Of Human Flesh",
+      "titulo": "The Discovery of Human Flesh",
       "duracion": 182
     },
     {
@@ -97,5 +95,7 @@
       "duracion": 185
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721306.ca.archive.org/0/items/mbid-e0e74cb0-21ff-48f0-a1e0-63a1b9328831/mbid-e0e74cb0-21ff-48f0-a1e0-63a1b9328831-22216875388_thumb250.jpg",
+  "temasEdicion": "61146346-a15c-405e-a7f1-5076044e73fd"
 }

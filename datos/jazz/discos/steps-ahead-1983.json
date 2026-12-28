@@ -13,9 +13,7 @@
   "lugar": "Power Station, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2sXF6LPALMxqCjvcJOzJay",
-    "tituloEnSpotify": "Steps Ahead",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2sXF6LPALMxqCjvcJOzJay"
   },
   "id": "steps-ahead-1983",
   "titulo": "Steps Ahead",
@@ -88,32 +86,34 @@
   "temas": [
     {
       "titulo": "Pools",
-      "duracion": 676
+      "duracion": 679
     },
     {
       "titulo": "Islands",
-      "duracion": 385
+      "duracion": 387
     },
     {
       "titulo": "Loxodrome",
-      "duracion": 326
+      "duracion": 329
     },
     {
       "titulo": "Both Sides of the Coin",
-      "duracion": 370
+      "duracion": 374
     },
     {
       "titulo": "Skyward Bound",
-      "duracion": 244
+      "duracion": 247
     },
     {
       "titulo": "Northern Cross",
-      "duracion": 349
+      "duracion": 353
     },
     {
       "titulo": "Trio (An Improvisation)",
-      "duracion": 452
+      "duracion": 451
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721601.ca.archive.org/0/items/mbid-84867e26-b255-4a5e-82b3-a569ee354f81/mbid-84867e26-b255-4a5e-82b3-a569ee354f81-10453230360_thumb250.jpg",
+  "temasEdicion": "84867e26-b255-4a5e-82b3-a569ee354f81"
 }

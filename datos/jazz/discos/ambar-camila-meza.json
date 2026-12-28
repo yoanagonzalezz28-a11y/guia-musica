@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "estados-unidos"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/4CIuzD5WD4LB1DKjj3Umcp",
-    "tituloEnSpotify": "Ambar",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/4CIuzD5WD4LB1DKjj3Umcp"
   },
   "id": "ambar-camila-meza",
   "titulo": "Ambar",
@@ -59,7 +52,7 @@
     "Meza con su octeto de cuerdas y vientos, The Nectar Orchestra. Junto a temas propios hay versiones de \"This Is Not America\", de David Bowie y Pat Metheny, de \"Milagre dos peixes\", de Milton Nascimento, y de \"Cucurrucucú paloma\". Es su disco más ambicioso: canción latinoamericana con arreglos de cámara."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "5110bc34-bca1-46c2-9506-194fdf709d30",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -118,5 +111,7 @@
       "duracion": 260
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710807.ca.archive.org/0/items/mbid-1074efc5-fc9f-42bc-aa98-ba77cc2db0f6/mbid-1074efc5-fc9f-42bc-aa98-ba77cc2db0f6-41158680069_thumb250.jpg",
+  "temasEdicion": "1074efc5-fc9f-42bc-aa98-ba77cc2db0f6"
 }

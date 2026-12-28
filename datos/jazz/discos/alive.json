@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2TgDFgwGoILxMqXaXW8Qd2",
-    "tituloEnSpotify": "Alive",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2TgDFgwGoILxMqXaXW8Qd2"
   },
   "id": "alive",
   "titulo": "Alive",
@@ -48,7 +46,7 @@
     {
       "musico": null,
       "nombre": "Anthony Jackson",
-      "instrumento": "contrabass guitarra"
+      "instrumento": "guitarra contrabajo"
     },
     {
       "musico": null,
@@ -64,7 +62,7 @@
     "The Trio Project con Anthony Jackson y Simon Phillips: virtuosismo casi rockero. El trío de Hiromi toca a toda velocidad, con cambios bruscos de tempo y solos que se acercan al rock progresivo. Es uno de los discos que el banco elige para conocer a Hiromi."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "edf39bde-7052-4c2e-a85a-083cd08ebc18",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Alive_(Hiromi_album)"
@@ -79,11 +77,11 @@
   "temas": [
     {
       "titulo": "Alive",
-      "duracion": 545
+      "duracion": 544
     },
     {
       "titulo": "Wanderer",
-      "duracion": 540
+      "duracion": 539
     },
     {
       "titulo": "Dreamer",
@@ -91,28 +89,30 @@
     },
     {
       "titulo": "Seeker",
-      "duracion": 446
+      "duracion": 445
     },
     {
       "titulo": "Player",
-      "duracion": 553
+      "duracion": 552
     },
     {
       "titulo": "Warrior",
-      "duracion": 540
+      "duracion": 539
     },
     {
       "titulo": "Firefly",
-      "duracion": 452
+      "duracion": 451
     },
     {
       "titulo": "Spirit",
-      "duracion": 496
+      "duracion": 495
     },
     {
       "titulo": "Life Goes On",
       "duracion": 409
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://ia601402.us.archive.org/21/items/mbid-975142d4-2c6d-4671-a70c-457c4ddddf22/mbid-975142d4-2c6d-4671-a70c-457c4ddddf22-16560336466_thumb250.jpg",
+  "temasEdicion": "bb55f00a-1238-4599-bdf8-b5843d64b78b"
 }

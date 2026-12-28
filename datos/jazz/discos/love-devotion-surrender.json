@@ -13,9 +13,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0Z6j1FSc3BEyS55TcPms4g",
-    "tituloEnSpotify": "Love Devotion Surrender",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0Z6j1FSc3BEyS55TcPms4g"
   },
   "id": "love-devotion-surrender",
   "titulo": "Love Devotion Surrender",
@@ -123,20 +121,22 @@
     },
     {
       "titulo": "Naima",
-      "duracion": 192
+      "duracion": 195
     },
     {
       "titulo": "The Life Divine",
-      "duracion": 569
+      "duracion": 566
     },
     {
       "titulo": "Let Us Go Into the House of the Lord",
-      "duracion": 945
+      "duracion": 943
     },
     {
       "titulo": "Meditation",
-      "duracion": 165
+      "duracion": 162
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711002.ca.archive.org/0/items/mbid-9162c1d5-9a59-3d35-821e-72141135ecdd/mbid-9162c1d5-9a59-3d35-821e-72141135ecdd-18738463123_thumb250.jpg",
+  "temasEdicion": "039c23c4-4ab5-4c5f-b0fd-2a20e299d80a"
 }

@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5uDSOSpcxhtm0OXCWJ0uGS",
-    "tituloEnSpotify": "Despertar",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5uDSOSpcxhtm0OXCWJ0uGS"
   },
   "id": "despertar-nair-mirabrat",
   "titulo": "Despertar",
@@ -43,7 +41,7 @@
     {
       "musico": "martin-ibarra",
       "nombre": "Martín Ibarra",
-      "instrumento": "director del proyecto, guitarra, voz, arreglos"
+      "instrumento": "dirección del proyecto, guitarra, voz, arreglos"
     },
     {
       "musico": null,
@@ -74,12 +72,5 @@
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
-  "temas": [
-    {
-      "titulo": "Despertar",
-      "duracion": 231
-    }
-  ],
-  "temasFuente": "Spotify"
+  "respaldo": []
 }

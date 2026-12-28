@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3sKFT6DFw4kMA5DxvhmRjL",
-    "tituloEnSpotify": "Into the Blue",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3sKFT6DFw4kMA5DxvhmRjL"
   },
   "id": "into-the-blue",
   "titulo": "Into the Blue",
@@ -69,7 +67,7 @@
     "Lírico y nocturno. Payton toca la trompeta con un grupo que suma teclados y percusión, en temas lentos. En la ficha de Nicholas Payton es el disco que representa la etapa \"Neotradicionalismo\"."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "cc18615f-373e-3485-868c-6f0f0b801e11",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -80,5 +78,6 @@
       "acceso": "extracto",
       "aporta": "Personal del disco."
     }
-  ]
+  ],
+  "portada": "https://dn721600.ca.archive.org/0/items/mbid-22f62075-3add-479b-aae2-b60e46e7e10b/mbid-22f62075-3add-479b-aae2-b60e46e7e10b-36382279492_thumb250.jpg"
 }

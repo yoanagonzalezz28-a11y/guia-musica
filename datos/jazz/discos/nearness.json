@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5JAcKvUBjbNTJ2SY8u8vYU",
-    "tituloEnSpotify": "Nearness",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5JAcKvUBjbNTJ2SY8u8vYU"
   },
   "id": "nearness",
   "titulo": "Nearness",
@@ -69,28 +67,30 @@
   "temas": [
     {
       "titulo": "Ornithology",
-      "duracion": 519
+      "duracion": 520
     },
     {
       "titulo": "Always August",
-      "duracion": 656
+      "duracion": 658
     },
     {
       "titulo": "In Walked Bud",
-      "duracion": 596
+      "duracion": 598
     },
     {
       "titulo": "Mehlsancholy Mode",
-      "duracion": 757
+      "duracion": 760
     },
     {
       "titulo": "The Nearness of You",
-      "duracion": 1005
+      "duracion": 1007
     },
     {
       "titulo": "Old West",
       "duracion": 880
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711200.ca.archive.org/0/items/mbid-f7b330a7-7971-41ba-9918-bfcb9ff9722e/mbid-f7b330a7-7971-41ba-9918-bfcb9ff9722e-14629626523_thumb250.jpg",
+  "temasEdicion": "f7b330a7-7971-41ba-9918-bfcb9ff9722e"
 }

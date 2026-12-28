@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6yvbyi8LOzXI59WkW6QzG2",
-    "tituloEnSpotify": "Louis Armstrong Plays W. C. Handy",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6yvbyi8LOzXI59WkW6QzG2"
   },
   "id": "louis-armstrong-plays-w-c-handy",
   "titulo": "Louis Armstrong Plays W. C. Handy",
@@ -42,8 +40,8 @@
     },
     {
       "musico": null,
-      "nombre": "Louis Armstrong &ndash; trumpet",
-      "instrumento": "voz"
+      "nombre": "Louis Armstrong",
+      "instrumento": "trompeta, voz"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -57,7 +55,7 @@
     "Lo produjo George Avakian, que le dio libertad para tocar versiones largas, algo raro en esa época. Con él estaban Trummy Young en trombón y Barney Bigard en clarinete."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "3c6e5005-cad2-4444-825f-71e4b8324d51",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "Louis_Armstrong_Plays_W._C._Handy"
@@ -68,5 +66,6 @@
       "acceso": "completa",
       "aporta": "Personal de la página \"Louis Armstrong Plays W.C. Handy\"."
     }
-  ]
+  ],
+  "portada": "https://dn710805.ca.archive.org/0/items/mbid-b402ad20-974a-4ab3-9d46-f73d88ad2499/mbid-b402ad20-974a-4ab3-9d46-f73d88ad2499-24519372559_thumb250.jpg"
 }

@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5rbrFbZIHGQtGchq4LBH3R",
-    "tituloEnSpotify": "Solid Ether",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5rbrFbZIHGQtGchq4LBH3R"
   },
   "id": "solid-ether",
   "titulo": "Solid Ether",
@@ -38,13 +36,13 @@
     {
       "musico": null,
       "nombre": "Eivind Aarset",
-      "instrumento": "electronic instruments, guitarra",
+      "instrumento": "instrumentos electrónicos, guitarra",
       "nota": "temas 1, 2, 5, 6, 7, 8, 9"
     },
     {
       "musico": "molvaer",
       "nombre": "Nils Petter Molvær",
-      "instrumento": "electronic instruments, sintetizador, trompeta, flautín trompeta, bajo sintetizado, teclados, piano, sampler",
+      "instrumento": "instrumentos electrónicos, sintetizador, trompeta, trompeta piccolo, bajo sintetizado, teclados, piano, sampler",
       "nota": "temas 1, 3, 4, 5, 7, 8, 9, 10"
     },
     {
@@ -109,7 +107,7 @@
     },
     {
       "titulo": "Kakonita",
-      "duracion": 300
+      "duracion": 302
     },
     {
       "titulo": "Merciful 1",
@@ -140,5 +138,7 @@
       "duracion": 74
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710800.ca.archive.org/0/items/mbid-8296c7e3-5c48-43a4-abdf-545899dea555/mbid-8296c7e3-5c48-43a4-abdf-545899dea555-5284984469_thumb250.jpg",
+  "temasEdicion": "0601a1a3-e275-447c-b5bb-4fc19c2c1155"
 }

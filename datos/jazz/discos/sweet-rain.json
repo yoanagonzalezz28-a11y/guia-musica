@@ -13,9 +13,7 @@
   "lugar": "Van Gelder, Englewood Cliffs, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/52eAdaMAspFcQT8u78E3ip",
-    "tituloEnSpotify": "Sweet Rain",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/52eAdaMAspFcQT8u78E3ip"
   },
   "id": "sweet-rain",
   "titulo": "Sweet Rain",
@@ -83,7 +81,7 @@
   "temas": [
     {
       "titulo": "Litha",
-      "duracion": 503
+      "duracion": 510
     },
     {
       "titulo": "O Grande Amor",
@@ -91,16 +89,18 @@
     },
     {
       "titulo": "Sweet Rain",
-      "duracion": 429
+      "duracion": 428
     },
     {
       "titulo": "Con Alma",
-      "duracion": 486
+      "duracion": 480
     },
     {
       "titulo": "Windows",
-      "duracion": 537
+      "duracion": 532
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710705.ca.archive.org/0/items/mbid-8d8b2cb5-f094-4aaa-8b54-58a94e654537/mbid-8d8b2cb5-f094-4aaa-8b54-58a94e654537-21883636365_thumb250.jpg",
+  "temasEdicion": "0028597d-5d57-4ecc-8d22-8afbe2299a57"
 }

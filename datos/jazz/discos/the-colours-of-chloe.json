@@ -12,9 +12,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5JVwdYu7I04LMIQ6VYhlY1",
-    "tituloEnSpotify": "The Colours Of Chloë",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/5JVwdYu7I04LMIQ6VYhlY1"
   },
   "id": "the-colours-of-chloe",
   "titulo": "The Colours of Chloë",
@@ -62,7 +60,7 @@
       "musico": null,
       "nombre": "Ralf Hübner",
       "instrumento": "batería",
-      "nota": "temas 2"
+      "nota": "tema 2"
     }
   ],
   "personalNota": "Personal según los créditos de MusicBrainz, con los temas en que toca cada músico cuando no toca en todos.",
@@ -88,20 +86,22 @@
   "temas": [
     {
       "titulo": "More Colours",
-      "duracion": 402
+      "duracion": 400
     },
     {
-      "titulo": "The Colours Of Chloë",
-      "duracion": 471
+      "titulo": "The Colours of Chloë",
+      "duracion": 465
     },
     {
       "titulo": "An Evening With Vincent Van Ritz",
-      "duracion": 351
+      "duracion": 346
     },
     {
       "titulo": "No Motion Picture",
-      "duracion": 1178
+      "duracion": 1196
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710905.ca.archive.org/0/items/mbid-31ba5a08-5dec-481a-b2d2-aecf4fb326e3/mbid-31ba5a08-5dec-481a-b2d2-aecf4fb326e3-13504192997_thumb250.jpg",
+  "temasEdicion": "31ba5a08-5dec-481a-b2d2-aecf4fb326e3"
 }

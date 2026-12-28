@@ -54,8 +54,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5VTlqV8lZH3YspQ1cDcjrL",
-    "tituloEnSpotify": "Monk's Dream"
+    "url": "https://open.spotify.com/album/5VTlqV8lZH3YspQ1cDcjrL"
   },
   "ids": {
     "musicbrainz": "e592af5d-94e1-33a5-bc42-2a500a818c92",
@@ -83,56 +82,42 @@
   ],
   "temas": [
     {
-      "titulo": "Monk's Dream - Take 8",
-      "duracion": 385
+      "titulo": "Monk's Dream",
+      "duracion": 388
     },
     {
       "titulo": "Body and Soul",
-      "duracion": 268
+      "duracion": 270
     },
     {
-      "titulo": "Bright Mississippi - Take 1",
-      "duracion": 516
+      "titulo": "Bright Mississippi",
+      "duracion": 518
     },
     {
-      "titulo": "Five Spot Blues",
-      "duracion": 194
+      "titulo": "Blues Five Spot",
+      "duracion": 197
     },
     {
-      "titulo": "Blue Bolivar Blues - Take 2",
-      "duracion": 451
+      "titulo": "Ba-lue Bolivar Ba-lues-are",
+      "duracion": 453
     },
     {
       "titulo": "Just a Gigolo",
-      "duracion": 148
+      "duracion": 150
     },
     {
       "titulo": "Bye-Ya",
-      "duracion": 323
+      "duracion": 363
     },
     {
       "titulo": "Sweet and Lovely",
       "duracion": 472
-    },
-    {
-      "titulo": "Monk's Dream - Take 3",
-      "duracion": 314
-    },
-    {
-      "titulo": "Body and Soul - Take 1",
-      "duracion": 305
-    },
-    {
-      "titulo": "Bright Mississippi - Take 3",
-      "duracion": 620
-    },
-    {
-      "titulo": "Blue Bolivar Blues - Take 1",
-      "duracion": 372
     }
   ],
-  "temasFuente": "Spotify",
+  "temasFuente": "MusicBrainz",
   "regiones": [
     "estados-unidos"
-  ]
+  ],
+  "portada": "https://dn711303.ca.archive.org/0/items/mbid-deda3965-05e7-4dec-9f81-2879bd61729c/mbid-deda3965-05e7-4dec-9f81-2879bd61729c-12695370791_thumb250.jpg",
+  "temasEdicion": "53570f5e-b99d-475c-b6e1-ff6970afe1c0"
 }

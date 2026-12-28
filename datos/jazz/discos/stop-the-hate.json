@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/48YlKrgWQXdeSR1xeGgp4c",
-    "tituloEnSpotify": "Stop The Hate",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/48YlKrgWQXdeSR1xeGgp4c"
   },
   "id": "stop-the-hate",
   "titulo": "Stop the Hate",
@@ -49,7 +47,7 @@
     "Afrobeat con vientos y coros, en canciones contra la violencia y la corrupción. Salió junto al primer disco de su hijo Made Kuti, en un doble titulado *Legacy+*. Es uno de los discos que el banco elige para conocer a Femi Kuti."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "570bb7bb-c5c5-4f7e-adef-c3e9a131f926",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": null
@@ -60,5 +58,6 @@
       "acceso": "extracto",
       "aporta": "Fecha de edición y relación con Legacy+."
     }
-  ]
+  ],
+  "portada": "https://ia801804.us.archive.org/20/items/mbid-ec21ddab-3293-4109-ab0d-45a7bd51f5f8/mbid-ec21ddab-3293-4109-ab0d-45a7bd51f5f8-28561325462_thumb250.jpg"
 }

@@ -19,9 +19,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0JJaoV5WzQZVp71C6CkAJ5",
-    "tituloEnSpotify": "Yellow",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/0JJaoV5WzQZVp71C6CkAJ5"
   },
   "id": "yellow-thackray",
   "titulo": "Yellow",
@@ -125,7 +123,7 @@
     },
     {
       "titulo": "About That",
-      "duracion": 136
+      "duracion": 135
     },
     {
       "titulo": "Venus",
@@ -141,19 +139,19 @@
     },
     {
       "titulo": "May There Be Peace",
-      "duracion": 84
+      "duracion": 85
     },
     {
       "titulo": "Sun",
-      "duracion": 187
+      "duracion": 186
     },
     {
       "titulo": "Golden Green",
-      "duracion": 245
+      "duracion": 244
     },
     {
       "titulo": "Spectre",
-      "duracion": 268
+      "duracion": 267
     },
     {
       "titulo": "Rahu & Ketu",
@@ -172,5 +170,7 @@
       "duracion": 117
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710205.ca.archive.org/0/items/mbid-088901a1-6c91-4376-803b-7a9f5552cac2/mbid-088901a1-6c91-4376-803b-7a9f5552cac2-29518237621_thumb250.jpg",
+  "temasEdicion": "ebfa0529-6cac-4624-b57b-9c6d3bc9bcf3"
 }

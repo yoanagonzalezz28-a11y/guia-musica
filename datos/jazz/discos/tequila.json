@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7DGv1MKlPZrLkP0HCSDm8I",
-    "tituloEnSpotify": "Tequila (Expanded Edition)",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7DGv1MKlPZrLkP0HCSDm8I"
   },
   "id": "tequila",
   "titulo": "Tequila",
@@ -131,52 +129,38 @@
   "temas": [
     {
       "titulo": "Tequila",
-      "duracion": 201
+      "duracion": 198
     },
     {
       "titulo": "Little Child (Daddy Dear)",
-      "duracion": 150
+      "duracion": 146
     },
     {
-      "titulo": "What The World Needs Now Is Love",
-      "duracion": 298
+      "titulo": "What the World Needs Now Is Love",
+      "duracion": 294
     },
     {
       "titulo": "The Big Hurt",
-      "duracion": 273
+      "duracion": 269
     },
     {
-      "titulo": "Bumpin' On Sunset",
-      "duracion": 289
+      "titulo": "Bumpin' on Sunset",
+      "duracion": 286
     },
     {
-      "titulo": "How Insensitive",
-      "duracion": 229
+      "titulo": "How Insensitive (aka Insensatez)",
+      "duracion": 286
     },
     {
       "titulo": "The Thumb",
-      "duracion": 289
+      "duracion": 284
     },
     {
       "titulo": "Midnight Mood",
-      "duracion": 324
-    },
-    {
-      "titulo": "Wives And Lovers",
-      "duracion": 180
-    },
-    {
-      "titulo": "Bumpin' On Sunset - Alternate Take",
-      "duracion": 201
-    },
-    {
-      "titulo": "The Big Hurt - Alternate Take",
-      "duracion": 209
-    },
-    {
-      "titulo": "Tequila - Alternate Take",
-      "duracion": 161
+      "duracion": 321
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710604.ca.archive.org/0/items/mbid-66c09e63-b343-413f-9f51-9ad527132a8c/mbid-66c09e63-b343-413f-9f51-9ad527132a8c-14473008224_thumb250.jpg",
+  "temasEdicion": "c6ba1362-08d7-4db0-81b9-7b1b4de2cea4"
 }

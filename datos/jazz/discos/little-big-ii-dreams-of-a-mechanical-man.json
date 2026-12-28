@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3wUYJLGghdbVdqiBZvgl6J",
-    "tituloEnSpotify": "Little Big II: Dreams of a Mechanical Man",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3wUYJLGghdbVdqiBZvgl6J"
   },
   "id": "little-big-ii-dreams-of-a-mechanical-man",
   "titulo": "Little Big II: Dreams of a Mechanical Man",
@@ -98,7 +96,7 @@
       "duracion": 205
     },
     {
-      "titulo": "The Shadow & The Self",
+      "titulo": "The Shadow & the Self",
       "duracion": 441
     },
     {
@@ -126,5 +124,7 @@
       "duracion": 417
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710002.ca.archive.org/0/items/mbid-081bd385-2c10-43d1-8857-e456ca48ea8f/mbid-081bd385-2c10-43d1-8857-e456ca48ea8f-32216618536_thumb250.jpg",
+  "temasEdicion": "081bd385-2c10-43d1-8857-e456ca48ea8f"
 }

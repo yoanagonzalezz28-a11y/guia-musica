@@ -14,6 +14,8 @@
     "spotify": "node --env-file=.env scripts/spotify.mjs",
     "probar:cuenta": "node --env-file=.env scripts/probar-cuenta.mjs",
     "probar:sincronizar": "node scripts/probar-sincronizar.mjs",
+    "probar:mapas": "node scripts/probar-mapas.mjs",
+    "musicbrainz": "node scripts/musicbrainz.mjs",
     "playlists": "node --env-file=.env scripts/playlists.mjs"
   }
 }

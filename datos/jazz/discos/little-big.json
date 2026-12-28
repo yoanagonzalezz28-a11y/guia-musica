@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/1go9cgw6AMhHv9Zcn9Xj3t",
-    "tituloEnSpotify": "Little Big",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/1go9cgw6AMhHv9Zcn9Xj3t"
   },
   "id": "little-big",
   "titulo": "Little Big",
@@ -138,5 +136,7 @@
       "duracion": 179
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710701.ca.archive.org/0/items/mbid-6f6564e9-f9f6-43d6-a5cc-63d2580c51e6/mbid-6f6564e9-f9f6-43d6-a5cc-63d2580c51e6-32939361804_thumb250.jpg",
+  "temasEdicion": "9b4a56cb-b8a6-4536-86c1-b9f2e8a2671c"
 }

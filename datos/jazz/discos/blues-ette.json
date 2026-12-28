@@ -18,9 +18,7 @@
   "lugar": "Van Gelder, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2bgctvt26Q7muaHhaIIiWT",
-    "tituloEnSpotify": "Blues-ette",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2bgctvt26Q7muaHhaIIiWT"
   },
   "id": "blues-ette",
   "titulo": "Blues-ette",
@@ -92,15 +90,15 @@
   ],
   "temas": [
     {
-      "titulo": "ファイヴ・スポット・アフター・ダーク",
-      "duracion": 320
+      "titulo": "Five Spot After Dark",
+      "duracion": 321
     },
     {
       "titulo": "Undecided",
       "duracion": 432
     },
     {
-      "titulo": "Blues-Ette",
+      "titulo": "Blues-ette",
       "duracion": 334
     },
     {
@@ -108,13 +106,15 @@
       "duracion": 314
     },
     {
-      "titulo": "Love, Your Spell Is Everywhere",
+      "titulo": "Love Your Spell Is Everywhere",
       "duracion": 430
     },
     {
       "titulo": "Twelve-Inch",
-      "duracion": 388
+      "duracion": 387
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710906.ca.archive.org/0/items/mbid-587f5c62-621c-4189-9e1a-0bfb77752270/mbid-587f5c62-621c-4189-9e1a-0bfb77752270-46270077748_thumb250.jpg",
+  "temasEdicion": "587f5c62-621c-4189-9e1a-0bfb77752270"
 }

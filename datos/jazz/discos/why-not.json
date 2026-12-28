@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3zihaOPU4HFMQjPVt15voV",
-    "tituloEnSpotify": "ホワイ・ノット",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/3zihaOPU4HFMQjPVt15voV"
   },
   "id": "why-not",
   "titulo": "Why Not?",
@@ -98,7 +96,7 @@
     },
     {
       "titulo": "Hello and Goodbye",
-      "duracion": 387
+      "duracion": 388
     },
     {
       "titulo": "Thinking of You",
@@ -106,16 +104,18 @@
     },
     {
       "titulo": "Why Not?",
-      "duracion": 457
+      "duracion": 456
     },
     {
       "titulo": "Not Yet",
-      "duracion": 389
+      "duracion": 390
     },
     {
-      "titulo": "Suite Sandrine, Pt. 5",
-      "duracion": 340
+      "titulo": "Suite Sandrine, Part V",
+      "duracion": 339
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710602.ca.archive.org/0/items/mbid-6eebac26-ea14-4dd2-9673-ed890af55919/mbid-6eebac26-ea14-4dd2-9673-ed890af55919-14262285202_thumb250.jpg",
+  "temasEdicion": "6eebac26-ea14-4dd2-9673-ed890af55919"
 }

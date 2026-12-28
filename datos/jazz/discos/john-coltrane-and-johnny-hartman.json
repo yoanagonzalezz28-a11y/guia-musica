@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/3nmLPoLaRsN7cj9XkkDq2r",
-    "tituloEnSpotify": "John Coltrane & Johnny Hartman",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/3nmLPoLaRsN7cj9XkkDq2r"
   },
   "id": "john-coltrane-and-johnny-hartman",
   "titulo": "John Coltrane and Johnny Hartman",
@@ -69,7 +67,7 @@
     "La voz de barítono de Hartman con el cuarteto: el disco de baladas más perfecto del jazz. Hartman canta baladas con una voz grave y cálida, y Coltrane lo acompaña con un sonido suave y respetuoso. Es uno de los discos que el banco elige para conocer a Johnny Hartman."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "6324bb2f-8ff2-31f1-990d-cc6afc2d6614",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "John_Coltrane_and_Johnny_Hartman"
@@ -84,28 +82,30 @@
   "temas": [
     {
       "titulo": "They Say It's Wonderful",
-      "duracion": 319
+      "duracion": 320
     },
     {
-      "titulo": "Dedicated To You",
-      "duracion": 330
+      "titulo": "Dedicated to You",
+      "duracion": 332
     },
     {
-      "titulo": "My One And Only Love",
-      "duracion": 294
+      "titulo": "My One and Only Love",
+      "duracion": 298
     },
     {
       "titulo": "Lush Life",
-      "duracion": 327
+      "duracion": 330
     },
     {
       "titulo": "You Are Too Beautiful",
-      "duracion": 334
+      "duracion": 336
     },
     {
       "titulo": "Autumn Serenade",
       "duracion": 260
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710608.ca.archive.org/0/items/mbid-332fdc7e-7fba-30fe-b328-ac8c9c9b0690/mbid-332fdc7e-7fba-30fe-b328-ac8c9c9b0690-20472472917_thumb250.jpg",
+  "temasEdicion": "332fdc7e-7fba-30fe-b328-ac8c9c9b0690"
 }

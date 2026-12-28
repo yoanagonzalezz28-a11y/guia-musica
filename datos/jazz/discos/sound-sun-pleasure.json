@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/0KGHyCya07zjceVwQ33O7x",
-    "tituloEnSpotify": "Sound Sun Pleasure",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/0KGHyCya07zjceVwQ33O7x"
   },
   "id": "sound-sun-pleasure",
   "titulo": "Sound Sun Pleasure!!",
@@ -135,28 +133,30 @@
   "temas": [
     {
       "titulo": "'Round Midnight",
-      "duracion": 231
+      "duracion": 235
     },
     {
-      "titulo": "You Never Told Me That You Cared",
-      "duracion": 332
+      "titulo": "You Never Told Me That You Care",
+      "duracion": 337
     },
     {
       "titulo": "Hour of Parting",
-      "duracion": 287
+      "duracion": 293
     },
     {
       "titulo": "Back in Your Own Backyard",
-      "duracion": 122
+      "duracion": 127
     },
     {
       "titulo": "Enlightenment",
-      "duracion": 305
+      "duracion": 309
     },
     {
       "titulo": "I Could Have Danced All Night",
-      "duracion": 189
+      "duracion": 191
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711103.ca.archive.org/0/items/mbid-fd397486-039d-4556-b06e-7ada306d6027/mbid-fd397486-039d-4556-b06e-7ada306d6027-19797709915_thumb250.jpg",
+  "temasEdicion": "fd397486-039d-4556-b06e-7ada306d6027"
 }

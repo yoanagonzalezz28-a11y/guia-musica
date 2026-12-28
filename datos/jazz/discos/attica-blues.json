@@ -13,9 +13,7 @@
   "lugar": "A&R, Nueva York",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/6ucUPCLIVYmt8FgOTfjhrL",
-    "tituloEnSpotify": "Attica Blues",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/6ucUPCLIVYmt8FgOTfjhrL"
   },
   "id": "attica-blues",
   "titulo": "Attica Blues",
@@ -268,37 +266,39 @@
       "duracion": 20
     },
     {
-      "titulo": "Steam (Part 1)",
-      "duracion": 307
+      "titulo": "Steam, Part 1",
+      "duracion": 316
     },
     {
-      "titulo": "Invocation To Mr. Parker",
-      "duracion": 196
+      "titulo": "Invocation to Mr. Parker",
+      "duracion": 187
     },
     {
-      "titulo": "Steam (Part 2)",
+      "titulo": "Steam, Part 2",
       "duracion": 309
     },
     {
-      "titulo": "Blues For Brother George Jackson",
-      "duracion": 241
+      "titulo": "Blues for Brother George Jackson",
+      "duracion": 240
     },
     {
-      "titulo": "Invocation: Ballad For A Child",
-      "duracion": 30
+      "titulo": "Invocation: Ballad for a Child",
+      "duracion": 29
     },
     {
-      "titulo": "Ballad For A Child",
+      "titulo": "Ballad for a Child",
       "duracion": 217
     },
     {
       "titulo": "Good Bye Sweet Pops",
-      "duracion": 263
+      "duracion": 262
     },
     {
       "titulo": "Quiet Dawn",
-      "duracion": 373
+      "duracion": 371
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn710002.ca.archive.org/0/items/mbid-0e4f9ee0-3be1-4d1a-9964-696b631e9ab3/mbid-0e4f9ee0-3be1-4d1a-9964-696b631e9ab3-36585112845_thumb250.jpg",
+  "temasEdicion": "0e4f9ee0-3be1-4d1a-9964-696b631e9ab3"
 }

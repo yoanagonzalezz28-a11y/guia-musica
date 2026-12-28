@@ -14,9 +14,7 @@
   "lugar": "Van Gelder Studio, Hackensack, Nueva Jersey",
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2p4ipY0YJS0JSDuc1uamxE",
-    "tituloEnSpotify": "Six Pieces Of Silver (Remastered 1998/Rudy Van Gelder Edition)",
-    "via": "api-spotify"
+    "url": "https://open.spotify.com/album/2p4ipY0YJS0JSDuc1uamxE"
   },
   "id": "six-pieces-of-silver",
   "titulo": "Six Pieces of Silver",
@@ -90,7 +88,7 @@
     "Silver ya había dejado los Jazz Messengers y arranca con quinteto propio. La estrella es \"Señor Blues\", con un ritmo de aire latino y una melodía que se queda dando vueltas todo el día. Entre tanto empuje hay lugar para dos momentos de calma, \"Shirl\" y \"For Heaven's Sake\", solo con piano, bajo y batería."
   ],
   "ids": {
-    "musicbrainz": null,
+    "musicbrainz": "a261c9bb-0f67-45ff-bcee-5bde714a6d41",
     "discogsMaster": null,
     "wikidata": null,
     "wikipedia": "6_Pieces_of_Silver"
@@ -105,44 +103,34 @@
   "temas": [
     {
       "titulo": "Cool Eyes",
-      "duracion": 356
+      "duracion": 358
     },
     {
       "titulo": "Shirl",
-      "duracion": 257
+      "duracion": 259
     },
     {
       "titulo": "Camouflage",
-      "duracion": 266
+      "duracion": 267
     },
     {
       "titulo": "Enchantment",
-      "duracion": 382
+      "duracion": 384
     },
     {
       "titulo": "Señor Blues",
-      "duracion": 422
+      "duracion": 424
     },
     {
       "titulo": "Virgo",
-      "duracion": 349
+      "duracion": 351
     },
     {
       "titulo": "For Heaven's Sake",
-      "duracion": 309
-    },
-    {
-      "titulo": "Señor Blues - Alternate Take",
-      "duracion": 398
-    },
-    {
-      "titulo": "Tippin'",
-      "duracion": 372
-    },
-    {
-      "titulo": "Señor Blues (versión cantada)",
-      "duracion": 374
+      "duracion": 307
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721204.ca.archive.org/0/items/mbid-12bc21fd-029d-4844-82fd-2652602e74c4/mbid-12bc21fd-029d-4844-82fd-2652602e74c4-2888671466_thumb250.jpg",
+  "temasEdicion": "12bc21fd-029d-4844-82fd-2652602e74c4"
 }

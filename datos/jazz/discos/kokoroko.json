@@ -14,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/7MeDqREJNAU5D80vI2xCol",
-    "tituloEnSpotify": "KOKOROKO",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/7MeDqREJNAU5D80vI2xCol"
   },
   "id": "kokoroko",
   "titulo": "Kokoroko",
@@ -104,7 +102,7 @@
   "temas": [
     {
       "titulo": "Adwa",
-      "duracion": 357
+      "duracion": 356
     },
     {
       "titulo": "Ti-de",
@@ -119,5 +117,7 @@
       "duracion": 424
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn721809.ca.archive.org/0/items/mbid-d7104546-c08d-4c6e-b14b-d4b7b00d4462/mbid-d7104546-c08d-4c6e-b14b-d4b7b00d4462-22593107728_thumb250.jpg",
+  "temasEdicion": "008eafac-c70f-4c37-8f70-20d8fc8d6f27"
 }

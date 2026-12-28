@@ -64,8 +64,7 @@
   ],
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/5Uny0mkKiVGDat7H6SNDyS",
-    "tituloEnSpotify": "シーナリィ"
+    "url": "https://open.spotify.com/album/5Uny0mkKiVGDat7H6SNDyS"
   },
   "ids": {
     "musicbrainz": "4f560eee-a321-4d39-8293-09431b00587e",
@@ -113,8 +112,10 @@
     },
     {
       "titulo": "Scenery",
-      "duracion": 332
+      "duracion": 330
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "portada": "https://dn711105.ca.archive.org/0/items/mbid-739e14a4-608e-49ad-a784-65ede1a6c7db/mbid-739e14a4-608e-49ad-a784-65ede1a6c7db-7404221044_thumb250.jpg",
+  "temasEdicion": "739e14a4-608e-49ad-a784-65ede1a6c7db"
 }

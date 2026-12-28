@@ -4,12 +4,7 @@
     "gioia": "pendiente"
   },
   "verificacion": "sin-verificar",
-  "discrepancias": [
-    {
-      "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
-    }
-  ],
+  "discrepancias": [],
   "regiones": [
     "rio-de-la-plata"
   ],
@@ -19,9 +14,7 @@
   "lugar": null,
   "spotify": {
     "estado": "verificado",
-    "url": "https://open.spotify.com/album/2n3eJ173EXg8ED1Xl5Vl4o",
-    "tituloEnSpotify": "La Cocina Magnética",
-    "deLaDiscotecaDeYoana": true
+    "url": "https://open.spotify.com/album/2n3eJ173EXg8ED1Xl5Vl4o"
   },
   "id": "la-cocina-magnetica",
   "titulo": "La cocina magnética",
@@ -74,11 +67,11 @@
       "duracion": 245
     },
     {
-      "titulo": "En la Frontera 1",
+      "titulo": "En las Fronteras",
       "duracion": 91
     },
     {
-      "titulo": "El Deambulador",
+      "titulo": "El Feambulador",
       "duracion": 386
     },
     {
@@ -90,9 +83,10 @@
       "duracion": 351
     },
     {
-      "titulo": "En la Frontera 2",
+      "titulo": "En las Fronteras 2",
       "duracion": 103
     }
   ],
-  "temasFuente": "Spotify"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "9e7a108b-8a56-4121-b804-46c809a21e91"
 }
