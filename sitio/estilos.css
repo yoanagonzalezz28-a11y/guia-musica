@@ -64,6 +64,11 @@ p { margin: 0 0 1em; }
 .marca-sitio { font: 400 1.625rem/1 var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--tinta); text-decoration: none; }
 .marca-sitio span { color: var(--rojo); }
 .cabecera nav { flex: 1 1 auto; }
+.cabecera nav.cambio-genero { flex: none; display: flex; border: 1px solid var(--tinta); border-radius: 999px; overflow: hidden; }
+.cabecera .cambio-genero a { padding: 4px 11px; font-size: .75rem; line-height: 1.5; }
+.cabecera .cambio-genero a + a { border-left: 1px solid var(--tinta); }
+.cabecera .cambio-genero a:hover { background: var(--papel-2); }
+.cabecera .cambio-genero a[aria-current] { background: var(--tinta); color: var(--papel); text-decoration: none; }
 .cabecera nav ul { display: flex; flex-wrap: wrap; gap: 2px 18px; }
 .cabecera nav a { font: 600 .8125rem/2 var(--sans); font-stretch: 62%; text-transform: uppercase; letter-spacing: .1em; text-decoration: none; }
 .cabecera nav a[aria-current] { color: var(--rojo); text-decoration: underline; text-decoration-thickness: 2px; }
@@ -88,13 +93,21 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 .bloque { margin-top: clamp(44px, 7vw, 80px); }
 .bloque > h2 { margin-bottom: 18px; padding-bottom: 8px; border-bottom: 1px solid var(--tinta); }
 
+/* ---------- Mis marcas: un género por vez ---------- */
+.elegir-genero { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.elegir-genero button { padding: 10px 20px; border: 2px solid var(--tinta); border-radius: 999px; background: transparent; color: var(--tinta); font: 400 1.5rem/1 var(--display); text-transform: uppercase; letter-spacing: .03em; cursor: pointer; }
+.elegir-genero button[aria-pressed="true"] { background: var(--tinta); color: var(--papel); }
+.elegir-genero .dato { font-size: .8125rem; margin-left: 4px; }
+
 /* ---------- Portada del sitio ---------- */
 .portada { padding: clamp(48px, 10vw, 110px) 0; }
 .portada h1 { font-size: clamp(4.5rem, 17vw, 12rem); line-height: .82; }
 .portada > p { font-size: 1.25rem; max-width: 36ch; margin: 22px 0 36px; }
-.generos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 14px; }
-.generos a, .generos .inactivo { display: grid; align-content: end; gap: 6px; aspect-ratio: 1; padding: 18px; border: 1px solid var(--tinta); text-decoration: none; }
+.generos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; }
+.generos a, .generos .inactivo { display: grid; align-content: end; gap: 8px; height: 100%; min-height: 300px; padding: 20px; border: 1px solid var(--tinta); text-decoration: none; }
 .generos a { background: var(--rojo); color: var(--rojo-texto); }
+.generos .genero-post-rock { background: #2f4c62; color: #f3f5f6; }
+.generos .genero-nota { font-size: .9375rem; }
 .generos strong { font: 400 3.5rem/.9 var(--display); text-transform: uppercase; }
 .generos .inactivo { color: var(--gris); border-style: dashed; }
 

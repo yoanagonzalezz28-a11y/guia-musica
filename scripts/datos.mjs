@@ -258,7 +258,8 @@ export function validar(g, fuentes) {
     });
     x.musicos.forEach(m => {
       if (m.musico) existe(d, g.por.musico, m.musico, 'músico');
-      if (!m.nombre || !m.instrumento) aviso(d, 'cada músico necesita nombre e instrumento');
+      if (!m.nombre || (!m.instrumento && !g.deBandas)) aviso(d, 'cada músico necesita nombre e instrumento');
+      if (g.deBandas) revisarInstrumento(d, m, x.personalNota);
     });
     if (x.portada && (!PORTADA.test(x.portada) || !x.ids.musicbrainz)) err(d, 'la portada necesita el id de MusicBrainz y una dirección de archive.org');
     if (x.discoteca !== undefined && x.discoteca !== true) err(d, 'discoteca solo puede ser true');
@@ -331,6 +332,12 @@ export function validar(g, fuentes) {
     }
   }
 
+  // Si no se sabe qué toca alguien, va el nombre solo y la ficha lo aclara: "integrante" no es un instrumento.
+  function revisarInstrumento(d, p, nota) {
+    if (/integrante/i.test(p.instrumento || '')) err(d, `${p.nombre}: "integrante" no es un instrumento; dejá el nombre solo y aclaralo en la nota`);
+    if (!p.instrumento && !nota) err(d, `${p.nombre} no tiene instrumento y la ficha no lo aclara`);
+  }
+
   function revisarBanda(m) {
     const d = `banda ${m.id}`;
     base(d, m);
@@ -341,11 +348,17 @@ export function validar(g, fuentes) {
     if (!m.actividad?.length) err(d, 'necesita sus años de actividad');
     revisarEnfoque(d, m);
     if (m.bandcamp && !/^https:\/\/[a-z0-9-]+\.bandcamp\.com\/$/.test(m.bandcamp)) err(d, 'link de Bandcamp con formato inválido');
+    // El botón de la banda sigue la regla de sus discos: a Bandcamp si están ahí y ninguno está en Spotify.
+    const suyos = discosDe(g, m.id), enSpotify = suyos.some(x => x.spotify.estado === 'verificado'), enBandcamp = suyos.some(x => (x.spotify.alternativas || []).some(l => /bandcamp\.com/.test(l.url)));
+    if (!m.spotify && !m.bandcamp) err(d, 'necesita su link a Spotify o a Bandcamp');
+    if (!enSpotify && enBandcamp && !m.bandcamp) err(d, 'sus discos están en Bandcamp y no en Spotify: el botón tiene que ir a Bandcamp');
+    if (enSpotify && m.bandcamp) err(d, 'tiene discos en Spotify: el botón no puede ir a Bandcamp');
     if (!m.integrantes?.length) aviso(d, 'necesita integrantes');
     const tramo = (de, t) => { if (!Number.isInteger(t.desde) || (t.hasta !== null && t.hasta < t.desde)) err(de, `tramo de años inválido: ${t.desde}–${t.hasta}`); };
     (m.actividad || []).forEach(t => tramo(d, t));
     for (const p of m.integrantes || []) {
-      if (!p.nombre || !p.instrumento) aviso(d, 'cada integrante necesita nombre e instrumento');
+      if (!p.nombre) aviso(d, 'cada integrante necesita nombre');
+      revisarInstrumento(d, p, m.integrantesNota);
       (p.periodos || []).forEach(t => tramo(`${d}, ${p.nombre}`, t));
     }
     const propios = new Set(discosDe(g, m.id).map(x => x.id));

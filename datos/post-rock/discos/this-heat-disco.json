@@ -1,0 +1,138 @@
+{
+  "id": "this-heat-disco",
+  "titulo": "This Heat",
+  "credito": "This Heat",
+  "lideres": [
+    "this-heat"
+  ],
+  "enfoque": "voz",
+  "grabacion": {
+    "desde": 1976,
+    "hasta": 1978,
+    "detalle": "Entre 1976 y 1978"
+  },
+  "edicion": {
+    "anio": 1979,
+    "detalle": "Septiembre de 1979"
+  },
+  "sello": "Piano",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "Anthony Moore",
+    "David Cunningham",
+    "This Heat"
+  ],
+  "estudios": [
+    "The Workhouse, Londres",
+    "Cold Storage, Londres"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Charles Bullen",
+      "instrumento": "guitarra, clarinete, viola, voz, cintas"
+    },
+    {
+      "musico": null,
+      "nombre": "Charles Hayward",
+      "instrumento": "percusión, teclados, voz, cintas"
+    },
+    {
+      "musico": null,
+      "nombre": "Gareth Williams",
+      "instrumento": "teclados, guitarra, bajo, voz, cintas"
+    }
+  ],
+  "sonido": "linea-recta",
+  "comentario": [
+    "Empieza y termina con una señal de prueba. En el medio hay cortes bruscos, un clarinete perdido y \"24 Track Loop\", una batería hecha bucle con cinta que parece grabada veinte años más tarde."
+  ],
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2TpINAe20tnGvADxQkUI7V"
+  },
+  "ids": {
+    "musicbrainz": "f132e0c5-ddca-3dd4-a651-a568b0d1d2cd",
+    "discogsMaster": "86163",
+    "wikidata": "Q3524729",
+    "wikipedia": "This_Heat_(album)"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "El artículo del disco en Wikipedia dice septiembre de 1979 y el de la banda, agosto. Seguimos el del disco, que coincide con MusicBrainz."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-this-heat-disco",
+      "acceso": "completa",
+      "aporta": "Grabación, edición y recepción del disco."
+    },
+    {
+      "fuente": "dg-this-heat-disco",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-this-heat",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Testcard",
+      "duracion": 47
+    },
+    {
+      "titulo": "Horizontal Hold",
+      "duracion": 416
+    },
+    {
+      "titulo": "Not Waving",
+      "duracion": 445
+    },
+    {
+      "titulo": "Water",
+      "duracion": 190
+    },
+    {
+      "titulo": "Twilight Furniture",
+      "duracion": 307
+    },
+    {
+      "titulo": "24 Track Loop",
+      "duracion": 356
+    },
+    {
+      "titulo": "Diet of Worms",
+      "duracion": 189
+    },
+    {
+      "titulo": "Music Like Escaping Gas",
+      "duracion": 220
+    },
+    {
+      "titulo": "Rainforest",
+      "duracion": 175
+    },
+    {
+      "titulo": "The Fall of Saigon",
+      "duracion": 309
+    },
+    {
+      "titulo": "Testcard",
+      "duracion": 192
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "05b5d7bc-35f6-470a-9597-bb35020f39d0",
+  "portada": "https://ia601604.us.archive.org/6/items/mbid-5a1335c2-77cc-38dd-95c1-3c1b7148d675/mbid-5a1335c2-77cc-38dd-95c1-3c1b7148d675-14887853594_thumb250.jpg"
+}

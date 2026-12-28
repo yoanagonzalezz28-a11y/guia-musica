@@ -3,18 +3,19 @@
     "id": "jazz",
     "nombre": "Jazz",
     "estado": "activo",
-    "lema": "18 épocas, de Nueva Orleans a hoy, con sus músicos, discos y regiones."
+    "lema": "De Nueva Orleans a hoy, época por época."
+  },
+  {
+    "id": "post-rock",
+    "nombre": "Post-rock",
+    "estado": "activo",
+    "lema": "Rock sin la forma del rock, sonido por sonido.",
+    "nota": "Recién empieza: se siguen sumando bandas."
   },
   {
     "id": "clasica",
     "nombre": "Clásica",
     "estado": "planificado",
-    "lema": "Próximo género del banco."
-  },
-  {
-    "id": "post-rock",
-    "nombre": "Post-rock",
-    "estado": "planificado",
-    "lema": "Después de la clásica."
+    "lema": "Será el próximo género."
   }
 ]

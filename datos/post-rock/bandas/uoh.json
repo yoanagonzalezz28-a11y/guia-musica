@@ -6,7 +6,7 @@
   "pais": "Uruguay",
   "actividad": [
     {
-      "desde": 2007,
+      "desde": 2006,
       "hasta": null
     }
   ],
@@ -14,54 +14,64 @@
     "pulso-bajo",
     "marea"
   ],
-  "resumen": "Montevideanos que se definen como mayormente instrumentales y con mucha improvisación. Siete personas en su último disco, tres de ellas con guitarra.",
+  "resumen": "Montevideanos que se definen como mayormente instrumentales y con mucha improvisación. Empezaron tres y llegaron a tocar siete, casi todos con guitarra en algún momento.",
   "integrantes": [
     {
-      "nombre": "Pablo Duran",
+      "nombre": "Pablo Durán",
       "instrumento": "batería",
       "periodos": [
         {
-          "desde": 2007,
+          "desde": 2006,
           "hasta": null
         }
       ]
     },
     {
       "nombre": "Marcos Miranda",
-      "instrumento": "guitarra",
+      "instrumento": "guitarra, bajo",
       "periodos": [
         {
-          "desde": 2007,
+          "desde": 2006,
           "hasta": null
         }
       ]
     },
     {
       "nombre": "Hiram Miranda",
-      "instrumento": "guitarra",
+      "instrumento": "guitarra, bajo",
       "periodos": [
         {
-          "desde": 2007,
+          "desde": 2006,
           "hasta": null
         }
       ]
     },
     {
       "nombre": "Juan Bra",
-      "instrumento": "guitarra",
+      "instrumento": "guitarra, percusión",
       "periodos": [
         {
-          "desde": 2007,
+          "desde": 2006,
           "hasta": null
         }
       ]
     },
     {
       "nombre": "Miguel Recalde",
-      "instrumento": "bajo",
+      "instrumento": "bajo, guitarra",
       "periodos": [
         {
-          "desde": 2007,
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dardo Marcher",
+      "instrumento": "sintetizadores, teclados, percusión",
+      "periodos": [
+        {
+          "desde": 2018,
           "hasta": null
         }
       ]
@@ -71,39 +81,58 @@
       "instrumento": "percusión",
       "periodos": [
         {
-          "desde": 2007,
-          "hasta": null
+          "desde": 2013,
+          "hasta": 2020
         }
       ]
     },
     {
-      "nombre": "Dardo Marcher",
-      "instrumento": "sintetizadores",
+      "nombre": "Gonzalo Colom",
+      "instrumento": "guitarra",
       "periodos": [
         {
-          "desde": 2007,
-          "hasta": null
+          "desde": 2013,
+          "hasta": 2015
         }
       ]
     }
   ],
-  "integrantesNota": "Es la formación de *Umo*. No encontramos quién tocó en el primer disco.",
+  "integrantesNota": "Los años son aproximados: salen de los créditos de *Umo*, *7*, \"Soñadx\" y el disco compartido de 2015. De un disco a otro cambian de instrumento.",
   "discoClave": {
     "disco": "umo",
     "explicacion": "El grupo grande, más saxo, trompeta, violonchelo y un bombo legüero. Lo masterizó Harris Newman, en Montreal.[^bc-umo]"
   },
   "etapas": [
     {
-      "titulo": "Dos discos",
-      "desde": 2007,
-      "hasta": null,
-      "texto": "Tocan desde 2007. El primero salió en 200 copias numeradas, con cajas armadas a mano; el segundo, en 2018, se grabó en Estudio Modulo.[^mb-uoh][^bc-uoh-pa][^bc-umo]",
+      "titulo": "Improvisar",
+      "desde": 2006,
+      "hasta": 2012,
+      "texto": "Hacia 2006, tres compañeros de banda se quedaban improvisando. Suben un demo en 2007 y graban en vivo en la casa de un amigo. En 2011 salen un EP y *Manuales Ilustrados del pequeño Tesla Vol. 2*.[^mvd-uoh][^bc-uoh][^bc-manuales]",
+      "discos": [
+        "manuales-tesla"
+      ]
+    },
+    {
+      "titulo": "Más gente, más vientos",
+      "desde": 2013,
+      "hasta": 2018,
+      "texto": "*Uoh!...¡PA!* sale en 200 copias numeradas, con cajas armadas a mano. En 2015 comparten un disco con Juan el Alto y en 2018 graban *Umo* en Estudio Modulo, ya con siete integrantes.[^bc-uoh-pa][^bc-uoh-split][^bc-umo]",
       "discos": [
         "uoh-pa",
         "umo"
       ]
+    },
+    {
+      "titulo": "Lo más nuevo",
+      "desde": 2019,
+      "hasta": null,
+      "texto": "*7* sale en mayo de 2020, en plena pandemia. En diciembre de 2025 publicaron \"Soñadx\", un tema suelto de casi nueve minutos con tres vientos invitados.[^bc-uoh-7][^bc-sonadx]",
+      "discos": [
+        "uoh-7"
+      ]
     }
   ],
+  "bandcamp": "https://uohpower.bandcamp.com/",
   "ids": {
     "musicbrainz": "19cffb63-e5b3-49e4-a64b-c269e94a3212"
   },
@@ -114,12 +143,37 @@
       "aporta": "Integrantes, discos, sellos y links."
     },
     {
+      "fuente": "bc-uoh",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-manuales",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
       "fuente": "bc-uoh-pa",
       "acceso": "completa",
       "aporta": "Historia o integrantes de la banda."
     },
     {
+      "fuente": "bc-uoh-split",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
       "fuente": "bc-umo",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-uoh-7",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-sonadx",
       "acceso": "completa",
       "aporta": "Historia o integrantes de la banda."
     }

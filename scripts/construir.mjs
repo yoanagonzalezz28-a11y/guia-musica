@@ -24,6 +24,7 @@ const generos = cargarGeneros();
 // Un género se construye cuando tiene su carpeta en datos/. Las plantillas leen siempre el género activo (`g`):
 // activar() lo cambia y se arma uno después del otro.
 const GENEROS = generos.filter(x => fs.existsSync(path.join(RAIZ, 'datos', x.id, 'genero.json'))).map(x => cargarGenero(x.id));
+const PUBLICADOS = GENEROS.filter(x => x.publicado !== false);
 let g = GENEROS[0];
 // El jazz habla de épocas y músicos; los géneros de bandas, de sonidos y bandas (ver categoriasDeBandas en datos.mjs).
 const segun = (jazz, bandas) => (g.deBandas ? bandas : jazz);
@@ -46,6 +47,7 @@ if (errores.length) {
 
 // ---------- Utilidades ----------
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const cursiva = s => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
 const sinCitas = s => String(s ?? '').replace(/\[\^[a-z0-9-]+\]/g, '').replace(/\*/g, '');
 const unir = (lista, ultimo = ' y ') => lista.length < 2 ? lista.join('') : `${lista.slice(0, -1).join(', ')}${ultimo}${lista.at(-1)}`;
 const rangoAnios = (a, b) => (a === b ? `${a}` : `${a}–${b}`);
@@ -77,6 +79,7 @@ const URL = {
   comparacion: id => `jazz/comparar/${id}/`,
   podcasts: () => 'jazz/podcasts/',
   audiovisual: () => 'jazz/audiovisual/',
+  inicio: () => '',
   // Un mapa vive en la ficha de su músico; solo tiene página propia si no hay una ficha donde ponerlo.
   mapa: m => (m.musico ? `${URL.musico(m.musico)}#mapa` : `${g.id}/mapas/${m.id}/`),
   marcas: () => 'mis-marcas/',
@@ -97,7 +100,7 @@ function nuevoContexto(ruta) {
     citas,
     texto(s) {
       const ids = [];
-      let h = esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\[\^([a-z0-9-]+)\]/g, (_, id) => { if (!ids.includes(id)) ids.push(id); return ''; });
+      let h = cursiva(s).replace(/\[\^([a-z0-9-]+)\]/g, (_, id) => { if (!ids.includes(id)) ids.push(id); return ''; });
       h = h.replace(/\s+([.,;:)])/g, '$1').trim();
       if (!ids.length) return h;
       return `${h}<sup class="refs">${ids.map(id => { const n = numero(id); return `<a href="#fuente-${n}" aria-label="Fuente ${n}">${n}</a>`; }).join(' ')}</sup>`;
@@ -176,7 +179,7 @@ function bloqueRespaldo(x) {
   if (!lista.length) return '';
   return `<section class="respaldo"><h3>Qué dicen las fuentes</h3><ul>${lista.map(r => {
     const f = fuentes[r.fuente];
-    return `<li><p>${esc(r.aporta)}</p><p class="respaldo-fuente">${f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.titulo)}</a>` : esc(f.titulo)} <span>${NIVEL_TEXTO[f.nivel]} · ${ACCESO_TEXTO[r.acceso]}</span></p></li>`;
+    return `<li><p>${cursiva(r.aporta)}</p><p class="respaldo-fuente">${f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.titulo)}</a>` : esc(f.titulo)} <span>${NIVEL_TEXTO[f.nivel]} · ${ACCESO_TEXTO[r.acceso]}</span></p></li>`;
   }).join('')}</ul></section>`;
 }
 
@@ -409,14 +412,16 @@ function recurso(nombre) {
 }
 
 // El índice y el camino de cada género van en su archivo: indice.js es el del jazz e indice-post-rock.js, el del post-rock.
-const propio = f => (g.id === 'jazz' ? f : f.replace('.', `-${g.id}.`));
+const propio = (f, x = g) => (x.id === 'jazz' ? f : f.replace('.', `-${x.id}.`));
 
-function pagina(ruta, ctx, { titulo, descripcion, cuerpo, seccion, claseCuerpo = '', scripts = [] }) {
+// Las páginas del sitio que no son de un género (portada, Mis marcas, Sobre este banco, privacidad) van con `comun`:
+// menú propio, buscador en todos los géneros y ningún género elegido.
+function pagina(ruta, ctx, { titulo, descripcion, cuerpo, seccion, claseCuerpo = '', scripts = [], comun = false }) {
   if (cuerpo.includes('class="tapa-disco')) { cuerpo = SPRITE + cuerpo; scripts = [...scripts, 'portadas.js']; }
   if (cuerpo.includes('data-mapa ')) scripts = [...scripts, 'mapa.js'];
-  const nav = g.deBandas ? [['Sonidos', URL.corrientes(), 'corrientes'], ['Etapas', URL.etapas(), 'etapas'], ['Bandas', URL.musicos(), 'musicos'], ['Discos', URL.discos(), 'discos'], ['Escenas', URL.escenas(), 'escenas'], ['Mis marcas', URL.marcas(), 'marcas']] : [['Épocas', URL.corrientes(), 'corrientes'], ['Músicos', URL.musicos(), 'musicos'], ['Discos', URL.discos(), 'discos'], ['Regiones', URL.regiones(), 'regiones'], ['Audiovisual', URL.audiovisual(), 'audiovisual'], ['Comparar', URL.comparaciones(), 'comparar'], ['Mis marcas', URL.marcas(), 'marcas']];
+  const nav = comun ? [['Mis marcas', URL.marcas(), 'marcas'], ['Sobre este banco', URL.acerca(), 'acerca']] : g.deBandas ? [['Sonidos', URL.corrientes(), 'corrientes'], ['Etapas', URL.etapas(), 'etapas'], ['Bandas', URL.musicos(), 'musicos'], ['Discos', URL.discos(), 'discos'], ['Escenas', URL.escenas(), 'escenas'], ['Mis marcas', `${URL.marcas()}#${g.id}`, 'marcas']] : [['Épocas', URL.corrientes(), 'corrientes'], ['Músicos', URL.musicos(), 'musicos'], ['Discos', URL.discos(), 'discos'], ['Regiones', URL.regiones(), 'regiones'], ['Audiovisual', URL.audiovisual(), 'audiovisual'], ['Comparar', URL.comparaciones(), 'comparar'], ['Mis marcas', `${URL.marcas()}#${g.id}`, 'marcas']];
   const html = `<!doctype html>
-<html lang="es-AR" data-raiz="${ctx.raiz}"${g.id === 'jazz' ? '' : ` data-genero="${g.id}"`}>
+<html lang="es-AR" data-raiz="${ctx.raiz}"${comun ? ' data-comun' : g.id === 'jazz' ? '' : ` data-genero="${g.id}"`}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -433,12 +438,13 @@ function pagina(ruta, ctx, { titulo, descripcion, cuerpo, seccion, claseCuerpo =
 <body class="${claseCuerpo}">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera">
-  <a class="marca-sitio" href="${ctx.a(URL.genero())}">Banco de <span>música</span></a>
+  <a class="marca-sitio" href="${ctx.raiz || './'}">Banco de <span>música</span></a>
+  <nav class="cambio-genero" aria-label="Géneros">${PUBLICADOS.map(x => `<a href="${ctx.a(`${x.id}/`)}"${!comun && x === g ? ' aria-current="true"' : ''}>${esc(x.nombre)}</a>`).join('')}</nav>
   <nav aria-label="Principal"><ul>${nav.map(([t, u, s]) => `<li><a href="${ctx.a(u)}"${s === seccion ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul></nav>
   <div class="herramientas">
     <div class="buscador" role="search">
       <label class="oculto" for="buscar">Buscar en el banco</label>
-      <input id="buscar" type="search" placeholder="${segun('Disco, músico, época…', 'Disco, banda, sonido…')}" autocomplete="off" aria-controls="resultados" aria-expanded="false">
+      <input id="buscar" type="search" placeholder="${comun ? 'Disco, músico, banda…' : segun('Disco, músico, época…', 'Disco, banda, sonido…')}" autocomplete="off" aria-controls="resultados" aria-expanded="false">
       <ul id="resultados" class="resultados" hidden></ul>
     </div>
     <button type="button" class="tema" data-tema aria-pressed="false">Oscuro</button>
@@ -449,11 +455,11 @@ ${cuerpo}
 </main>
 <footer class="pie">
   <p>${SITIO}. Datos de <a href="https://musicbrainz.org" rel="noopener">MusicBrainz</a>, <a href="https://www.discogs.com" rel="noopener">Discogs</a> y <a href="https://www.wikipedia.org" rel="noopener">Wikipedia</a>. Textos propios. Portadas: <a href="https://coverartarchive.org" rel="noopener">Cover Art Archive</a>. Los derechos son de sus dueños. <a href="${ctx.a(URL.acerca())}">Sobre este banco</a>. <a href="${ctx.a(URL.privacidad())}">Privacidad</a>.</p>
-  <p class="en-construccion">En construcción: se suman músicos, discos y enlaces todo el tiempo.</p>
+  <p class="en-construccion">En construcción: se suman ${comun ? 'músicos, bandas' : segun('músicos', 'bandas')}, discos y enlaces todo el tiempo.</p>
 </footer>
-<script src="${ctx.a(recurso(propio('indice.js')))}"></script>
-<script src="${ctx.a(recurso('buscador.js'))}"></script>
-<script src="${ctx.a(recurso(propio('camino.js')))}"></script>
+${(comun ? PUBLICADOS : [g]).map(x => `<script src="${ctx.a(recurso(propio('indice.js', x)))}"></script>`).join('\n')}
+<script src="${ctx.a(recurso('buscador.js'))}"></script>${comun ? '' : `
+<script src="${ctx.a(recurso(propio('camino.js')))}"></script>`}
 <script src="${ctx.a(recurso('renombres.js'))}"></script>
 <script src="${ctx.a(recurso('marcas.js'))}"></script>${CUENTA ? `
 <script src="${ctx.a(recurso('cuenta-config.js'))}"></script>
@@ -467,16 +473,23 @@ ${cuerpo}
   fs.writeFileSync(destino, html);
 }
 
+// Lo que hay cargado hoy en un género, contado de los datos.
+const miles = n => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
+function cantidades(id) {
+  const x = GENEROS.find(y => y.id === id);
+  return x.deBandas ? `${x.sonidos.length} sonidos · ${miles(x.musicos.length)} bandas · ${miles(x.discos.length)} discos` : `${x.corrientes.length} épocas · ${miles(x.musicos.length)} músicos · ${miles(x.discos.length)} discos`;
+}
+
 // ---------- Páginas ----------
 const construir = {
   inicio() {
     const ruta = '';
     const ctx = nuevoContexto(ruta);
     pagina(ruta, ctx, {
-      titulo: SITIO, descripcion: 'Un banco de aprendizaje de géneros musicales, con fichas conectadas de épocas, músicos, discos y regiones.',
+      comun: true, titulo: SITIO, descripcion: `Un banco para aprender géneros musicales, con fichas conectadas de músicos, bandas y discos. Hoy, ${unir(PUBLICADOS.map(x => x.nombre.toLowerCase()))}.`,
       cuerpo: `<section class="portada"><h1>${SITIO}</h1><p>Fichas conectadas para aprender un género disco por disco.</p>
-      <ul class="generos">${generos.map(x => x.estado === 'activo'
-        ? `<li><a href="${ctx.a(`${x.id}/`)}"><strong>${esc(x.nombre)}</strong><span class="dato">${esc(x.lema)}</span></a></li>`
+      <ul class="generos">${generos.map(x => PUBLICADOS.some(p => p.id === x.id)
+        ? `<li><a class="genero-${x.id}" href="${ctx.a(`${x.id}/`)}"><strong>${esc(x.nombre)}</strong><span>${esc(x.lema)}</span><span class="dato">${cantidades(x.id)}</span>${x.nota ? `<span class="genero-nota">${esc(x.nota)}</span>` : ''}</a></li>`
         : `<li class="inactivo"><strong>${esc(x.nombre)}</strong><span class="dato">${esc(x.lema)}</span></li>`).join('')}</ul></section>`,
     });
   },
@@ -491,7 +504,7 @@ const construir = {
       ${grillaDeTapas(ctx)}
       <p class="presentacion">${g.corrientes.length} épocas, de Nueva Orleans a hoy. Cada tapa abre una época con su historia, sus músicos y sus discos.</p>
       <section class="camino" aria-labelledby="titulo-camino"><h2 id="titulo-camino">Tu camino</h2>
-        <p class="ayuda">Cada parada toma su color cuando marcás algo de esa época y se llena cuando la marcás como estudiada. Con tus puntajes se arma <a href="${ctx.a(URL.marcas())}#perfil">tu perfil de escucha</a>.</p>
+        <p class="ayuda">Cada parada toma su color cuando marcás algo de esa época y se llena cuando la marcás como estudiada. Con tus puntajes se arma <a href="${ctx.a(URL.marcas())}#${g.id}">tu perfil de escucha</a>.</p>
         <div class="metro" data-metro>${metroInicial(ctx)}</div>
       </section>`,
     });
@@ -812,13 +825,14 @@ const construir = {
     const ruta = URL.marcas();
     const ctx = nuevoContexto(ruta);
     pagina(ruta, ctx, {
-      titulo: 'Mis marcas', descripcion: 'Lo que escuchaste, tus puntajes, tus notas y tus épocas completadas, guardados en este navegador.', seccion: 'marcas',
-      scripts: ['titulos.js', 'qrcode.js', 'perfil.js'],
-      cuerpo: `<header class="encabezado" style="--largo:5"><h1>Mis marcas</h1><p>Discos escuchados, músicos vistos, puntajes, notas y épocas completadas. Se guardan en este navegador y, si entrás con Google, también en tu cuenta. Nadie más los ve.</p></header>
-      <section class="bloque perfil" id="perfil" data-perfil="${recurso('perfil.json')}" aria-labelledby="perfil-titulo">
-        <h2 id="perfil-titulo">Tu perfil de escucha</h2>
+      comun: true, titulo: 'Mis marcas', descripcion: 'Lo que escuchaste, tus puntajes y tus notas de cada género, guardados en este navegador.', seccion: 'marcas',
+      scripts: ['qrcode.js', 'perfil.js'],
+      cuerpo: `<header class="encabezado" style="--largo:5"><h1>Mis marcas</h1><p>Lo que escuchaste, tus puntajes, tus notas y lo que ya estudiaste, género por género. Se guarda en este navegador y, si entrás con Google, también en tu cuenta. Nadie más lo ve.</p></header>
+      <div class="elegir-genero" role="group" aria-label="Elegí un género">${PUBLICADOS.map((x, i) => `<button type="button" data-ver-genero="${x.id}" aria-pressed="${!i}">${esc(x.nombre)} <span class="dato" data-cuenta-genero="${x.id}"></span></button>`).join('')}</div>
+      ${PUBLICADOS.map((x, i) => `<section class="bloque perfil" id="perfil-${x.id}" data-de-genero="${x.id}" data-perfil="${recurso(propio('perfil.json', x))}" aria-labelledby="perfil-titulo-${x.id}"${i ? ' hidden' : ''}>
+        <h2 id="perfil-titulo-${x.id}">Tu perfil de escucha · ${esc(x.nombre)}</h2>
         <div data-perfil-cuerpo><p class="ayuda">Se calcula con tus puntajes, acá en el navegador.</p></div>
-      </section>
+      </section>`).join('\n      ')}
       <section class="bloque panel-marcas">
         <section class="recibir-marcas" data-recibir hidden tabindex="-1" aria-labelledby="recibir-titulo">
           <h2 id="recibir-titulo">Marcas que llegan de otro dispositivo</h2>
@@ -874,10 +888,11 @@ ${CUENTA ? `<section class="cuenta" data-cuenta-panel hidden aria-labelledby="cu
           </div>
         </section>
       </section>
-      <section class="bloque"><h2 data-resumen-marcas>Tus marcas</h2>
-        <ul class="lista-marcas" data-lista-marcas></ul>
-        <p class="vacio" data-vacio-marcas hidden>Todavía no marcaste nada. Entrá a una <a href="${ctx.a(URL.corrientes())}">época</a> y marcá los discos que ya escuchaste.</p>
-      </section>`,
+      ${PUBLICADOS.map((x, i) => `<section class="bloque" id="marcas-${x.id}" data-de-genero="${x.id}" aria-labelledby="marcas-titulo-${x.id}"${i ? ' hidden' : ''}><h2 id="marcas-titulo-${x.id}">Tus marcas · ${esc(x.nombre)}</h2>
+        <p class="ayuda" data-resumen-marcas="${x.id}"></p>
+        <ul class="lista-marcas" data-lista-marcas="${x.id}"></ul>
+        <p class="vacio" data-vacio-marcas="${x.id}" hidden>Todavía no marcaste nada de ${esc(x.nombre.toLowerCase())}. ${x.deBandas ? `Entrá a un <a href="${ctx.a(`${x.id}/sonidos/`)}">sonido</a>` : `Entrá a una <a href="${ctx.a(`${x.id}/corrientes/`)}">época</a>`} y marcá los discos que ya escuchaste.</p>
+      </section>`).join('\n      ')}`,
     });
   },
 
@@ -905,23 +920,27 @@ ${CUENTA ? `<section class="cuenta" data-cuenta-panel hidden aria-labelledby="cu
   acerca() {
     const ruta = URL.acerca();
     const ctx = nuevoContexto(ruta);
-    const verificados = g.discos.filter(d => d.spotify.estado === 'verificado').length;
+    const cuenta = (x, f) => x.discos.filter(f).length;
     // Las fuentes que solo usa un género sin publicar no se cuentan todavía.
     const usa = x => { const t = JSON.stringify([x.corrientes, x.etapas, x.escenas, x.musicos, x.discos]); return id => t.includes(`"${id}"`) || t.includes(`[^${id}]`); };
     const [si, no] = [true, false].map(p => GENEROS.filter(x => (x.publicado !== false) === p).map(usa));
     const visibles = Object.entries(fuentes).filter(([id]) => !no.some(u => u(id)) || si.some(u => u(id)));
     const porNivel = NIVEL_ORDEN.map(n => [n, visibles.filter(([, f]) => f.nivel === n).sort((a, b) => a[1].titulo.localeCompare(b[1].titulo))]);
     pagina(ruta, ctx, {
-      titulo: 'Sobre este banco', descripcion: 'De dónde salen los datos y los textos, con qué criterio se eligen y todas las fuentes consultadas.',
+      comun: true, seccion: 'acerca', titulo: 'Sobre este banco', descripcion: 'De dónde salen los datos y los textos, con qué criterio se eligen y todas las fuentes consultadas.',
       cuerpo: `<header class="encabezado" style="--largo:6"><h1>Sobre este banco</h1><p>Cómo se elige lo que entra, de dónde salen los datos y todas las fuentes consultadas.</p></header>
       ${numerado(1, `<div class="lectura">
-        <p>El banco junta épocas, músicos, discos y regiones conectados entre sí. La prioridad es el volumen: un disco o un músico entra con una fuente, y si todavía no tiene una segunda queda marcado internamente como "sin verificar", sin que se note en el sitio.</p>
+        <p>El banco junta discos, músicos y bandas conectados entre sí. Hoy tiene dos géneros, y cada uno se recorre a su manera: ${unir(PUBLICADOS.map(x => `<a href="${ctx.a(`${x.id}/`)}">${esc(x.nombre.toLowerCase())}</a>${x.deBandas ? ', por sonidos, etapas, bandas y escenas' : ', por épocas, músicos y regiones'}`), '; y ')}. Los dos siguen creciendo.</p>
+        <p>La prioridad es el volumen: un disco, un músico o una banda entra con una fuente, y si todavía no tiene una segunda queda marcado internamente como "sin verificar", sin que se note en el sitio.</p>
+        <h3>En el jazz</h3>
         <p>Cuando hay opiniones, primero buscamos las de otros músicos, como el blog de Ethan Iverson y los Blindfold Test de DownBeat; después críticos, como el Substack de Ted Gioia, y especialistas regionales. La referencia principal del proyecto es <cite>Historia del jazz</cite>, de Ted Gioia, con la que se cotejan las épocas por capítulo y página.</p>
-        <p>La etiqueta <em>Redescubrimiento</em> marca discos o músicos poco conocidos que esas fuentes reivindican, y siempre explica el motivo.</p></div>`, 'El criterio')}
+        <p>La etiqueta <em>Redescubrimiento</em> marca discos o músicos poco conocidos que esas fuentes reivindican, y siempre explica el motivo.</p>
+        <h3>En el post-rock</h3>
+        <p>Se parte de una lista revisada banda por banda, que suma la discoteca de quien hace el banco. Los sonidos son nombres propios de este sitio, pensados para escuchar: dicen cómo suena una banda, no de dónde es ni en qué año tocaba. De eso se ocupan las escenas y las etapas. De las bandas con poca información hay fichas cortas, y cuando no se sabe qué toca alguien, la ficha lo dice.</p></div>`, 'El criterio')}
       ${numerado(2, `<div class="lectura">
-        <p>Los años, sellos y músicos se cotejan con MusicBrainz, Discogs y Wikipedia. Cuando no coinciden, la ficha del disco lo dice. Cada disco guarda por separado cuándo se grabó y cuándo se editó.</p>
-        <p>${verificados} de ${g.discos.length} discos tienen un link exacto de Spotify. Los demás abren una búsqueda o llevan a otro sitio, como YouTube.</p>
-        <p>Las portadas salen del <a href="https://coverartarchive.org" rel="noopener">Cover Art Archive</a>, un proyecto de MusicBrainz e Internet Archive: el banco no las copia, las muestra desde ahí. Sus derechos son de sus dueños. Hoy ${g.discos.filter(d => d.portada).length} discos tienen portada; los demás llevan una tapa propia con el color de la época. Las listas de temas salen de MusicBrainz.</p>
+        <p>Los años, sellos y músicos se cotejan con MusicBrainz, Discogs y Wikipedia; en las bandas chicas, también con su Bandcamp. Cuando no coinciden, la ficha del disco lo dice. Cada disco guarda por separado cuándo se grabó y cuándo se editó.</p>
+        <p>Tienen un link exacto de Spotify ${unir(PUBLICADOS.map(x => `${miles(cuenta(x, d => d.spotify.estado === 'verificado'))} de los ${miles(x.discos.length)} discos de ${esc(x.nombre.toLowerCase())}`))}. Los demás abren una búsqueda o llevan a otro sitio, como YouTube o el Bandcamp de la banda.</p>
+        <p>Las portadas salen del <a href="https://coverartarchive.org" rel="noopener">Cover Art Archive</a>, un proyecto de MusicBrainz e Internet Archive: el banco no las copia, las muestra desde ahí. Sus derechos son de sus dueños. Hoy tienen portada ${unir(PUBLICADOS.map(x => `${miles(cuenta(x, d => d.portada))} discos de ${esc(x.nombre.toLowerCase())}`))}; los demás llevan una tapa propia, con el color de su época o de su sonido. Las listas de temas salen de MusicBrainz y, si ahí no están, del Bandcamp de la banda.</p>
         <p>Los textos son propios y no copian a ninguna fuente. Las notas no se ven en el texto: cada ficha las reúne al pie, en "Fuentes".</p></div>`, 'Los datos y los textos')}
       ${numerado(3, `<p class="ayuda">${visibles.length} fuentes, agrupadas por tipo.</p>${porNivel.filter(([, l]) => l.length).map(([n, l]) => `<h3>${NIVEL_TEXTO[n]} · ${l.length}</h3><ul class="lista-fuentes">${l.map(([, f]) => `<li>${f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.titulo)}</a>` : esc(f.titulo)}</li>`).join('')}</ul>`).join('')}`, 'Todas las fuentes')}
       ${numerado(4, `<div class="lectura"><p>Lo que marcás se guarda en tu navegador. Si querés, podés entrar con tu cuenta de Google desde Mis marcas: tus marcas se guardan también ahí y se sincronizan entre tus dispositivos. Sin cuenta, el sitio no recibe nada. Desde <a href="${ctx.a(URL.marcas())}">Mis marcas</a> podés exportarlo, importarlo o llevarlo a otro dispositivo con un link o un código QR.</p></div>`, 'Tus marcas')}`,
@@ -940,7 +959,7 @@ function portadaDeBandas() {
       ${grillaDeTapas(ctx)}
       <nav class="otros-caminos" aria-label="Otras maneras de recorrerlo"><p><strong>Por etapa</strong> ${g.etapas.map(e => enlaceEtapa(ctx, e.id)).join(' ')}</p><p><strong>Por escena</strong> ${g.escenas.map(e => `<a href="${ctx.a(URL.escena(e.id))}">${esc(e.nombre)}</a>`).join(' ')}</p></nav>
       <section class="camino" aria-labelledby="titulo-camino"><h2 id="titulo-camino">Tu camino</h2>
-        <p class="ayuda">Una parada por sonido. Toma su color cuando marcás algo de ese sonido y se llena cuando lo marcás como estudiado.</p>
+        <p class="ayuda">Una parada por sonido. Toma su color cuando marcás algo de ese sonido y se llena cuando lo marcás como estudiado. Con tus puntajes se arma <a href="${ctx.a(URL.marcas())}#${g.id}">tu perfil de escucha</a>.</p>
         <div class="metro" data-metro>${metroInicial(ctx)}</div>
       </section>`,
   });
@@ -983,7 +1002,7 @@ for (const [nombre, legal] of Object.entries(PAGINAS_LEGALES)) construir[nombre]
   const ruta = URL[nombre]();
   const ctx = nuevoContexto(ruta);
   pagina(ruta, ctx, {
-    titulo: legal.titulo, descripcion: legal.descripcion,
+    comun: true, titulo: legal.titulo, descripcion: legal.descripcion,
     cuerpo: `<header class="encabezado" style="--largo:${largoTitular(legal.titulo)}"><h1>${esc(legal.titulo)}</h1><p>${esc(legal.descripcion)}</p></header><div class="lectura legal">${legal.cuerpo(ctx.a, URL)}</div>`,
   });
 };
@@ -997,7 +1016,7 @@ function indiceDeBusqueda() {
     ...(g.etapas || []).map(e => item('Etapa', e.nombre, `${aniosDeEtapa(e)} · ${e.lema}`, URL.etapa(e.id))),
     ...(g.escenas || []).map(e => item('Escena', e.nombre, e.lema, URL.escena(e.id))),
     ...[...g.musicos].sort((a, b) => discosDeCada.get(b.id) - discosDeCada.get(a.id)).map(m => m.integrantes ? conAlias(item('Banda', m.nombre, datosBanda(m), URL.musico(m.id), m.integrantes.map(x => x.nombre).join(' ')), m.alias) : conAlias(item('Músico', m.nombre, vidaE(aniosVida(m), m.instrumentos.join(', ')), URL.musico(m.id), m.apodo || ''), m.apodo)),
-    ...g.discos.map(d => item('Disco', d.titulo, `${d.credito}, ${d.edicion.anio}`, URL.disco(d.id), `${d.sello || ''} ${d.musicos.map(m => m.nombre).join(' ')}${g.deBandas ? ` ${[...(d.produccion || []), ...(d.estudios || []), d.formato || ''].join(' ')}` : ''} ${d.tipo === 'vivo' ? 'en vivo' : 'estudio'} ${d.redescubrimiento ? 'redescubrimiento' : ''}`)),
+    ...g.discos.map(d => item('Disco', d.titulo, `${d.credito}, ${d.edicion.anio}`, URL.disco(d.id), `${(d.alias || []).join(' ')} ${d.sello || ''} ${d.musicos.map(m => m.nombre).join(' ')}${g.deBandas ? ` ${[...(d.produccion || []), ...(d.estudios || []), d.formato || ''].join(' ')}` : ''} ${d.tipo === 'vivo' ? 'en vivo' : 'estudio'} ${d.redescubrimiento ? 'redescubrimiento' : ''}`)),
     ...g.mapas.map(m => item('Mapa', `Mapa de ${m.titulo}`, 'Discos unidos por los músicos que comparten', URL.mapa(m), 'conexiones')),
     ...g.regiones.map(r => item('Región', r.nombre, r.resumen, URL.region(r.id))),
     ...g.regiones.flatMap(r => (r.escenaActual || []).map(e => item('Escena actual', e.nombre, `${e.instrumento} · ${r.nombre}`, URL.musico(e.musico)))),
@@ -1048,6 +1067,19 @@ function datosDelPerfil() {
   };
 }
 
+// Lo mismo para un género de bandas: sonidos, países y etapas en el lugar de épocas, regiones e instrumentos.
+function perfilDeBandas() {
+  const importantes = new Set([...g.sonidos.flatMap(s => s.discosEsenciales.map(e => e.disco)), ...g.musicos.map(m => m.discoClave.disco)]);
+  const paises = [...new Set(g.musicos.flatMap(m => m.paises))];
+  return {
+    corrientes: Object.fromEntries(g.sonidos.map(s => [s.id, { n: s.nombre, u: URL.corriente(s.id) }])),
+    regiones: Object.fromEntries(paises.map(p => [claveUrl(p), { n: p, u: `${URL.musicos()}?pais=${claveUrl(p)}` }])),
+    etapas: Object.fromEntries(g.etapas.map(e => [e.id, { n: e.nombre, u: URL.etapa(e.id) }])),
+    musicos: Object.fromEntries(g.musicos.map(m => [m.id, m.nombre])),
+    discos: Object.fromEntries(g.discos.map(d => [d.id, { t: d.titulo, n: d.credito, a: anioDisco(d), l: d.lideres, c: [d.sonido], r: paisesDelDisco(d).map(claveUrl), i: [d.etapa], ...(importantes.has(d.id) ? { e: 1 } : {}) }])),
+  };
+}
+
 // Un link viejo (guardado o compartido) sigue llevando a la ficha aunque el id haya cambiado.
 function redirecciones() {
   const rutas = { disco: URL.disco, musico: URL.musico, [segun('corriente', 'sonido')]: URL.corriente };
@@ -1091,19 +1123,13 @@ function activar(genero) {
   porNombre = new Map(g.musicos.map(m => [m.nombre, m]));
 }
 
-// Los títulos de los demás géneros, para nombrar en "Mis marcas" las que llegan sin título (por link).
-escribir('titulos.js', `window.TITULOS=${JSON.stringify(Object.fromEntries(GENEROS.filter(x => x.id !== 'jazz').flatMap(x => { g = x; return [...x.corrientes.map(c => [marca(segun('corriente', 'sonido'), c.id), c.nombre]), ...x.musicos.map(m => [marca('musico', m.id), m.nombre]), ...x.discos.map(d => [marca('disco', d.id), d.titulo])]; })))};\n`);
-
 let total = 0;
 for (const genero of GENEROS.filter(x => !SOLO || x.id === SOLO)) {
   activar(genero);
-  escribir(propio('indice.js'), `window.INDICE_BUSQUEDA=${JSON.stringify(indiceDeBusqueda())};\n`);
+  // Cada índice se suma al anterior: las páginas comunes cargan los de todos los géneros.
+  escribir(propio('indice.js'), `window.INDICE_BUSQUEDA=(window.INDICE_BUSQUEDA||[]).concat(${JSON.stringify(indiceDeBusqueda())});\n`);
   escribir(propio('camino.js'), `window.CAMINO=${JSON.stringify(datosDelCamino())};\n`);
-  if (g.id === 'jazz') {
-    escribir('perfil.json', JSON.stringify(datosDelPerfil()));
-    // Las páginas del sitio que no son de un género.
-    for (const p of ['inicio', 'marcas', 'acerca', 'privacidad']) { construir[p](); total++; }
-  }
+  escribir(propio('perfil.json'), JSON.stringify(segun(datosDelPerfil, perfilDeBandas)()));
   for (const p of ['genero', 'corrientes', 'musicos', 'discos', ...(g.deBandas ? [] : ['regiones', 'comparaciones', 'podcasts', 'audiovisual'])]) { construir[p](); total++; }
   if (g.deBandas) for (const [p, fichas] of [['etapa', g.etapas], ['escena', g.escenas]]) { categorias[`${p}s`](); fichas.forEach(categorias[p]); total += fichas.length + 1; }
   const mapasSueltos = g.mapas.filter(m => !m.musico);
@@ -1112,6 +1138,9 @@ for (const genero of GENEROS.filter(x => !SOLO || x.id === SOLO)) {
   const conPortada = g.discos.filter(d => d.portada).length;
   console.log(`${g.nombre}: ${g.discos.length} discos y ${g.musicos.length} ${segun('músicos', 'bandas')}. Portadas: ${conPortada} reales y ${g.discos.length - conPortada} tipográficas. Listas de temas: ${g.discos.filter(d => d.temas?.length).length}.`);
 }
+// Las páginas que no son de un género van al final, cuando ya están los archivos de todos.
+activar(GENEROS[0]);
+for (const p of ['inicio', 'marcas', 'acerca', 'privacidad']) { construir[p](); total++; }
 ids.guardar();
 if (ids.nuevos.length) console.log(`${ids.nuevos.length} id(s) nuevo(s) registrados en datos/ids-publicados.json.`);
 console.log(`Listo: ${total} páginas en dist/.`);

@@ -1,0 +1,125 @@
+{
+  "id": "tago-mago",
+  "titulo": "Tago Mago",
+  "credito": "Can",
+  "lideres": [
+    "can"
+  ],
+  "enfoque": "voz",
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1971,
+    "detalle": "De noviembre de 1970 a febrero de 1971"
+  },
+  "edicion": {
+    "anio": 1971,
+    "detalle": "Agosto de 1971"
+  },
+  "sello": "United Artists",
+  "catalogo": "UAS 29 211 X",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "Can"
+  ],
+  "ingenieria": "Holger Czukay",
+  "estudios": [
+    "Inner Space, castillo de Nörvenich"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Damo Suzuki",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Karoli",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Irmin Schmidt",
+      "instrumento": "órgano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Holger Czukay",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Jaki Liebezeit",
+      "instrumento": "batería"
+    }
+  ],
+  "sonido": "linea-recta",
+  "comentario": [
+    "Un disco doble que se va hundiendo. El primero camina: \"Paperhouse\", \"Mushroom\", el ritmo eterno de \"Halleluwah\". El segundo se pierde a propósito entre gritos, cintas y ecos, hasta que \"Bring Me Coffee or Tea\" lo trae de vuelta."
+  ],
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5iWtrhvwOCWnHN14rqub04"
+  },
+  "ids": {
+    "musicbrainz": "13d08c0e-14e2-30b2-9ad7-5f501761a8ea",
+    "discogsMaster": "11512",
+    "wikidata": "Q929039",
+    "wikipedia": "Tago_Mago"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "wp-tago-mago",
+      "acceso": "completa",
+      "aporta": "Grabación, edición y recepción del disco."
+    },
+    {
+      "fuente": "dg-tago-mago",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-can",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Paperhouse",
+      "duracion": 448
+    },
+    {
+      "titulo": "Mushroom",
+      "duracion": 243
+    },
+    {
+      "titulo": "Oh Yeah",
+      "duracion": 442
+    },
+    {
+      "titulo": "Halleluwah",
+      "duracion": 1110
+    },
+    {
+      "titulo": "Aumgn",
+      "duracion": 1049
+    },
+    {
+      "titulo": "Peking O.",
+      "duracion": 696
+    },
+    {
+      "titulo": "Bring Me Coffee or Tea",
+      "duracion": 406
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "8c75af89-acca-384b-85f6-9c9b3688363d",
+  "portada": "https://dn711109.ca.archive.org/0/items/mbid-8c75af89-acca-384b-85f6-9c9b3688363d/mbid-8c75af89-acca-384b-85f6-9c9b3688363d-14747894023_thumb250.jpg"
+}

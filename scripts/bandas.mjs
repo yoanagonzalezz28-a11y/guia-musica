@@ -8,7 +8,7 @@ export const aniosDe = lista => (lista || []).map(tramo).join(', ');
 export const datosBanda = m => [m.ciudad, aniosDe(m.actividad)].filter(Boolean).join(' · ');
 
 // Una barra por integrante, sobre los años de la banda: se ve quién estuvo cuándo.
-function integrantes(m, { esc }) {
+function integrantes(m, { esc, ctx }) {
   const tramos = [...m.actividad, ...m.integrantes.flatMap(p => p.periodos || [])];
   const ini = Math.min(...tramos.map(t => t.desde)), fin = Math.max(...tramos.map(t => t.hasta ?? HOY)) + 1;
   const pos = a => Math.round(((a - ini) / (fin - ini)) * 1000) / 10;
@@ -16,7 +16,7 @@ function integrantes(m, { esc }) {
   return `<section class="bloque integrantes"><h2>Integrantes</h2>
     <ul>${m.integrantes.map(p => `<li><strong>${esc(p.nombre)}</strong><span class="integrante-toca">${esc(p.instrumento)}</span><span class="integrante-anios">${aniosDe(p.periodos) || 'años sin confirmar'}</span>${p.periodos?.length ? `<span class="integrante-barra" aria-hidden="true">${p.periodos.map(barra).join('')}</span>` : ''}</li>`).join('')}</ul>
     <p class="integrantes-escala" aria-hidden="true"><span>${ini}</span><span>${m.actividad.some(t => t.hasta === null) ? 'hoy' : fin - 1}</span></p>
-    ${m.integrantesNota ? `<p class="ayuda">${esc(m.integrantesNota)}</p>` : ''}</section>`;
+    ${m.integrantesNota ? `<p class="ayuda">${ctx.texto(m.integrantesNota)}</p>` : ''}</section>`;
 }
 
 export function paginaBanda({ g, m, ctx, discos, enfoque, URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceSonido, enlaceEtapa, enlacePais, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos, mapas, fuentes }) {
@@ -45,7 +45,7 @@ export function paginaBanda({ g, m, ctx, discos, enfoque, URL, esc, unir, largoT
         <a class="tapa-enlace" href="${ctx.a(URL.disco(clave.id))}" tabindex="-1" aria-hidden="true">${tapaDe(clave)}</a>
         <div><h3><a href="${ctx.a(URL.disco(clave.id))}">${esc(clave.titulo)}</a></h3><p class="dato">${esc([clave.edicion.anio, clave.sello].filter(Boolean).join(' · '))}</p>
         <p>${ctx.texto(m.discoClave.explicacion)}</p><div class="resena-pie">${marcarDisco(clave)}${enlaceEscuchar(clave)}</div></div></div></section>
-      ${integrantes(m, { esc })}
+      ${integrantes(m, { esc, ctx })}
       <section class="bloque" aria-label="Historia por etapas"><h2>Historia</h2><div class="epocas">${m.etapas.map(e => `<article class="epoca">
         <header class="epoca-cabeza"><span class="epoca-anios">${tramo(e)}</span><h3>${esc(e.titulo)}</h3></header>
         <div class="epoca-cuerpo"><p>${ctx.texto(e.texto)}</p>${e.discos.length ? `<ul class="etapa-discos">${e.discos.map(mini).join('')}</ul>` : ''}</div></article>`).join('')}</div></section>

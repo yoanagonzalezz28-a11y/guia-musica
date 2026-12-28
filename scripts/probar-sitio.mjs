@@ -1,5 +1,6 @@
 // Controla el sitio ya construido (dist/), sin navegador ni red. Corre también al publicar. Uso: npm run probar:sitio
-// 1. Todo CSS, JS y dato propio se pide con la versión de su contenido. 2. El buscador pone primero la ficha que se llama así.
+// 1. Todo CSS, JS y dato propio se pide con la versión de su contenido. 2. Ninguna página ni link queda vacío o roto.
+// 3. El buscador pone primero la ficha que se llama así. 4. Los géneros de bandas y las páginas comunes a todos.
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -15,8 +16,26 @@ const archivos = fs.readdirSync(REC);
 const version = Object.fromEntries(archivos.map(f => [f, createHash('sha256').update(fs.readFileSync(path.join(REC, f))).digest('hex').slice(0, 10)]));
 const paginas = fs.readdirSync(DIST, { recursive: true }).map(String).filter(f => f.endsWith('.html'));
 const malos = new Set(), pedidos = new Set();
+const carpetas = new Set(paginas.map(f => f.replace(/\\/g, '/').replace(/index\.html$/, '')));
+const rotosTodos = new Set(), vacias = [], asteriscos = [], instrumentos = [];
+const ENTIDAD = { '&amp;': '&', '&quot;': '"', '&#39;': "'", '&lt;': '<', '&gt;': '>' };
 for (const f of paginas) {
-  const html = fs.readFileSync(path.join(DIST, f), 'utf8');
+  const html = fs.readFileSync(path.join(DIST, f), 'utf8'), u = f.replace(/\\/g, '/').replace(/index\.html$/, '');
+  if (!html.includes('http-equiv="refresh"')) {
+    const texto = (html.match(/<main[\s\S]*<\/main>/)?.[0] || '').replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, '\n');
+    if (texto.replace(/\s+/g, '').length < 80) vacias.push(u);
+    // La cursiva se escribe *así* en los datos: si llega un par de asteriscos a la página, algo se mostró sin pasar por ctx.texto().
+    // Uno pegado a una letra es parte del nombre (M*A*S*H).
+    const suelto = texto.match(/(?<![\p{L}\d*])\*[^\s*][^*\n]*\*/u);
+    if (suelto) asteriscos.push(`${u}: ${suelto[0]}`);
+    if (/<span class="(integrante-toca|personal-instrumento)">[^<]*integrante/i.test(html)) instrumentos.push(u);
+  }
+  for (const [, href] of html.matchAll(/<a\b[^>]*?\bhref="([^"]*)"/g)) {
+    if (/^https:\/\/[^\s"]+\.[^\s"]+$|^(mailto:.+|#[\w-]+)$/.test(href)) continue;
+    if (!href || /^(https?:|data:)/.test(href)) { rotosTodos.add(`${u} → "${href}"`); continue; }
+    const destino = decodeURIComponent(new URL(href.replace(/&(amp|quot|#39|lt|gt);/g, e => ENTIDAD[e]), `http://x/${u}`).pathname.slice(1));
+    if (!carpetas.has(destino)) rotosTodos.add(`${u} → ${href}`);
+  }
   for (const [, dir] of html.matchAll(/<(?:script|link|section)\b[^>]*?\b(?:src|href|data-perfil)="([^"]*)"/g)) {
     if (/^(https?:|data:|#)/.test(dir)) continue;
     const m = dir.match(/^(?:\.\.\/|\.\/)*recursos\/([^?"]+)\?v=([0-9a-f]{10})$/);
@@ -29,6 +48,11 @@ ok(!sueltos.length, `los ${archivos.length} archivos propios se piden desde algu
 // Un archivo pedido desde JavaScript o CSS tiene que recibir su dirección ya con versión, desde la página.
 const escondidos = archivos.filter(f => /\.(js|css)$/.test(f) && !/^(indice|camino|renombres|titulos)(-[a-z-]+)?\.js$/.test(f)).filter(f => /recursos\/|@import|import\(|(?<![\w])url\((?!["']?(data:|#|%23))|["'`][\w./-]+\.(css|js|json)["'`]/.test(fs.readFileSync(path.join(REC, f), 'utf8').replace(/^\s*(\/\/|\*).*$/gm, '')));
 ok(!escondidos.length, 'ningún JavaScript ni CSS pide un archivo propio sin versión', escondidos.join(', '));
+
+ok(!vacias.length, 'ninguna página está vacía', vacias.slice(0, 5).join(', '));
+ok(!rotosTodos.size, 'todos los links internos llevan a una página que existe', [...rotosTodos].slice(0, 5).join(' | '));
+ok(!asteriscos.length, 'ninguna página muestra los asteriscos de la cursiva', asteriscos.slice(0, 5).join(' | '));
+ok(!instrumentos.length, '"integrante" no aparece como instrumento', instrumentos.slice(0, 5).join(', '));
 
 // ---------- Buscador ----------
 const ventana = {};
@@ -50,6 +74,8 @@ const perdidos = ventana.INDICE_BUSQUEDA.filter(x => x.tipo === 'Músico').filte
 ok(!perdidos.length, 'buscar el nombre de cada músico lo muestra primero', perdidos.map(x => x.titulo).join(', '));
 
 // ---------- Los demás géneros ----------
+function leer(u) { return fs.readFileSync(path.join(DIST, u, 'index.html'), 'utf8'); }
+const publicados = [cargarGenero('jazz')];
 for (const f of archivos.filter(f => /^indice-.+\.js$/.test(f))) {
   const id = f.slice(7, -3), v = {};
   for (const x of [f, 'buscador.js']) vm.runInNewContext(fs.readFileSync(path.join(REC, x), 'utf8'), { window: v });
@@ -62,8 +88,29 @@ for (const f of archivos.filter(f => /^indice-.+\.js$/.test(f))) {
   }
   ok(v.INDICE_BUSQUEDA.every(x => x.url.startsWith(`${id}/`)), `${id}: el buscador no sale del género`, v.INDICE_BUSQUEDA.find(x => !x.url.startsWith(`${id}/`))?.url);
   revisarCategorias(id);
-  const inicio = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8'), publicado = JSON.parse(fs.readFileSync(path.join(RAIZ, 'datos', id, 'genero.json'), 'utf8')).publicado;
+  const inicio = leer(''), publicado = JSON.parse(fs.readFileSync(path.join(RAIZ, 'datos', id, 'genero.json'), 'utf8')).publicado;
   if (publicado === false) ok(!inicio.includes(`${id}/`), `${id}: sin publicar, la portada del sitio no lo enlaza`);
+  else publicados.push(cargarGenero(id));
+}
+
+// ---------- Páginas comunes: todos los géneros al mismo nivel ----------
+{
+  const inicio = leer(''), marcas = leer('mis-marcas/'), acerca = leer('acerca/'), miles = n => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
+  for (const g of publicados) {
+    const tarjeta = inicio.match(new RegExp(`<a class="genero-${g.id}" href="${g.id}/">[\\s\\S]*?</a>`))?.[0] || '';
+    ok(tarjeta.includes(`${miles(g.discos.length)} discos`) && tarjeta.includes(`${miles(g.musicos.length)} ${g.deBandas ? 'bandas' : 'músicos'}`), `${g.id}: la portada lo enlaza con las cantidades reales (${g.musicos.length} y ${g.discos.length})`, tarjeta);
+    ok(['lista-marcas', 'vacio-marcas', 'resumen-marcas', 'ver-genero', 'cuenta-genero'].every(x => marcas.includes(`data-${x}="${g.id}"`)) && marcas.includes(`id="perfil-${g.id}"`), `${g.id}: tiene su perfil y su lista en Mis marcas`);
+    ok(acerca.includes(`href="../${g.id}/"`), `${g.id}: está en Sobre este banco`);
+    const perfil = JSON.parse(fs.readFileSync(path.join(REC, g.id === 'jazz' ? 'perfil.json' : `perfil-${g.id}.json`), 'utf8'));
+    ok(Object.keys(perfil.discos).length === g.discos.length && Object.values(perfil.discos).every(d => (d.c || []).every(x => perfil.corrientes[x]) && (d.r || []).every(x => perfil.regiones[x]) && (d.l || []).every(x => perfil.musicos[x]) && (!perfil.etapas || d.i.every(x => perfil.etapas[x]))), `${g.id}: el perfil de escucha tiene los ${g.discos.length} discos y sabe nombrar todo`);
+  }
+  const sinPaso = paginas.map(f => f.replace(/\\/g, '/').replace(/index\.html$/, '')).filter(u => { const h = leer(u); return !h.includes('http-equiv="refresh"') && !publicados.every(g => h.match(/<nav class="cambio-genero"[\s\S]*?<\/nav>/)?.[0].includes(`${g.id}/"`)); });
+  ok(publicados.length > 1 && !sinPaso.length, `desde cualquier página se pasa a los ${publicados.length} géneros`, sinPaso.slice(0, 5).join(', '));
+  const v = {};
+  for (const g of publicados) vm.runInNewContext(fs.readFileSync(path.join(REC, g.id === 'jazz' ? 'indice.js' : `indice-${g.id}.js`), 'utf8'), { window: v });
+  ok(publicados.every(g => v.INDICE_BUSQUEDA.some(x => x.url.startsWith(`${g.id}/`))), 'en las páginas comunes el buscador junta los géneros');
+  const privacidad = leer('privacidad/');
+  ok(/Bandcamp/.test(privacidad) && /Spotify/.test(privacidad), 'la página de privacidad nombra Spotify y Bandcamp');
 }
 
 // Sonidos, etapas y escenas: nada se cuenta dos veces, ningún link se corta y no queda rastro de las corrientes viejas.
@@ -71,7 +118,7 @@ function revisarCategorias(id) {
   const base = path.join(DIST, id), g = cargarGenero(id);
   const html = Object.fromEntries(fs.readdirSync(base, { recursive: true }).map(String).filter(f => f.endsWith('.html')).map(f => [`${id}/${f.replace(/\\/g, '/').replace(/index\.html$/, '')}`, fs.readFileSync(path.join(base, f), 'utf8')]));
   const viejas = Object.entries(html).filter(([, h]) => /\/corrientes\/|data-corriente|name="corriente"|corriente:|Corrientes?</.test(h)).map(([u]) => u);
-  const recursos = archivos.filter(f => f.includes(`-${id}.`) || f === 'titulos.js').filter(f => /corriente(s\/|s?"|:)/.test(fs.readFileSync(path.join(REC, f), 'utf8')));
+  const recursos = archivos.filter(f => f.includes(`-${id}.`) && !f.startsWith('perfil')).filter(f => /corriente(s\/|s?"|:)/.test(fs.readFileSync(path.join(REC, f), 'utf8')));
   ok(!fs.existsSync(path.join(base, 'corrientes')) && !viejas.length && !recursos.length, `${id}: nada apunta a las corrientes viejas`, [...viejas, ...recursos].slice(0, 5).join(', '));
 
   const rotos = new Set();

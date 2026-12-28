@@ -5,6 +5,8 @@
   // Cada género pone su prefijo en las marcas: nada en el jazz, "pr" en el post-rock (viene en camino-<género>.js).
   const PREFIJO = window.CAMINO?.prefijo || '';
   const DE_BANDAS = !!PREFIJO;
+  // Portada, Mis marcas, Sobre este banco y privacidad: no son de un género y buscan en todos.
+  const COMUN = 'comun' in document.documentElement.dataset;
   const normalizar = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ');
 
   // ---------- Buscador ----------
@@ -54,14 +56,14 @@
       if (!hallados.length) {
         const li = document.createElement('li');
         li.className = 'sin-resultados';
-        li.textContent = `Nada con "${q}". Probá con ${DE_BANDAS ? 'una banda' : 'un músico'}, un disco o un ${DE_BANDAS ? 'sonido' : 'sello'}.`;
+        li.textContent = `Nada con "${q}". Probá con ${COMUN ? 'un músico, una banda o un disco' : `${DE_BANDAS ? 'una banda' : 'un músico'}, un disco o un ${DE_BANDAS ? 'sonido' : 'sello'}`}.`;
         lista.append(li);
       }
       for (const r of hallados) {
         const li = document.createElement('li');
         const a = document.createElement('a');
         a.href = raiz + r.url;
-        const tipo = document.createElement('span'); tipo.className = 'res-tipo'; tipo.textContent = r.tipo;
+        const tipo = document.createElement('span'); tipo.className = 'res-tipo'; tipo.textContent = COMUN ? `${r.tipo} · ${r.url.startsWith('jazz/') ? 'Jazz' : 'Post-rock'}` : r.tipo;
         const tit = document.createElement('strong'); tit.textContent = r.titulo;
         const sub = document.createElement('span'); sub.className = 'res-sub'; sub.textContent = r.sub;
         a.append(tipo, tit, sub);
@@ -237,31 +239,36 @@
   }
 
   // ---------- Página "Mis marcas" ----------
-  // Junta las marcas de todos los géneros. El prefijo de cada una dice de cuál es.
+  // Las marcas de todos los géneros se guardan juntas y se ven por separado. El prefijo de cada una dice de cuál es.
   const GENEROS = {
-    '': { base: 'jazz', musicos: 'musicos', epoca: 'Época', visto: 'Músico visto', nombre: '' },
-    pr: { base: 'post-rock', musicos: 'bandas', epoca: 'Sonido', visto: 'Banda vista', nombre: 'Post-rock' },
+    '': { base: 'jazz', musicos: 'musicos', epoca: 'Época', visto: 'Músico visto', vistos: ['músico visto', 'músicos vistos'], completas: ['época completada', 'épocas completadas'] },
+    pr: { base: 'post-rock', musicos: 'bandas', epoca: 'Sonido', visto: 'Banda vista', vistos: ['banda vista', 'bandas vistas'], completas: ['sonido completado', 'sonidos completados'] },
   };
   function iniciarPanelMarcas() {
-    const lista = document.querySelector('[data-lista-marcas]');
-    if (!lista) return;
+    if (!document.querySelector('[data-lista-marcas]')) return;
     const estado = document.querySelector('[data-estado-marcas]');
-    const vacio = document.querySelector('[data-vacio-marcas]');
-    const resumen = document.querySelector('[data-resumen-marcas]');
 
+    const partes = id => id.match(/^([a-z]*?)(disco|musico|corriente|sonido):(.*)$/) || [null, '', ...id.split(':')];
+    const prefijoDe = id => { const p = partes(id)[1]; return GENEROS[p] ? p : ''; };
     const pintar = () => {
-      const entradas = Object.entries(Marcas.leer().marcas).sort((a, b) => b[1].actualizado.localeCompare(a[1].actualizado));
+      const todas = Object.entries(Marcas.leer().marcas).sort((a, b) => b[1].actualizado.localeCompare(a[1].actualizado));
+      for (const p of Object.keys(GENEROS)) pintarGenero(GENEROS[p], todas.filter(([id]) => prefijoDe(id) === p));
+    };
+    const pintarGenero = (gen, entradas) => {
+      const parte = n => document.querySelector(`[data-${n}="${gen.base}"]`);
+      const [lista, vacio, resumen, boton] = ['lista-marcas', 'vacio-marcas', 'resumen-marcas', 'cuenta-genero'].map(parte);
+      if (!lista) return;
+      boton.textContent = entradas.length || '';
       lista.textContent = '';
       vacio.hidden = entradas.length > 0;
       const cuenta = t => entradas.filter(([id, m]) => id.split(':')[0].endsWith(t.slice(0, -1)) && (m.escuchado || m.completada)).length;
       const [d, mu, c] = [cuenta('disco:'), cuenta('musico:'), cuenta('corriente:') + cuenta('sonido:')];
-      resumen.textContent = entradas.length ? `${d} ${d === 1 ? 'disco escuchado' : 'discos escuchados'}, ${mu} ${entradas.some(([id]) => id.startsWith('pr')) ? `${mu === 1 ? 'músico o banda' : 'músicos y bandas'} y ${c} ${c === 1 ? 'época o sonido completado' : 'épocas y sonidos completados'}` : `${mu === 1 ? 'músico visto' : 'músicos vistos'} y ${c} ${c === 1 ? 'época completada' : 'épocas completadas'}`}` : 'Tus marcas';
+      resumen.textContent = entradas.length ? `${d} ${d === 1 ? 'disco escuchado' : 'discos escuchados'}, ${mu} ${gen.vistos[mu === 1 ? 0 : 1]} y ${c} ${gen.completas[c === 1 ? 0 : 1]}.` : '';
       for (const [id, m] of entradas) {
         const li = document.createElement('li');
-        const [, prefijo, tipo, clave] = id.match(/^([a-z]*?)(disco|musico|corriente|sonido):(.*)$/) || [null, '', ...id.split(':')];
-        const gen = GENEROS[prefijo] || GENEROS[''];
+        const [, , tipo, clave] = partes(id);
         const ruta = `${gen.base}/${{ disco: 'discos', musico: gen.musicos, corriente: 'corrientes', sonido: 'sonidos' }[tipo] || 'discos'}/${clave}/`;
-        const nombre = m.titulo || tituloDe(ruta) || window.TITULOS?.[id] || id;
+        const nombre = m.titulo || tituloDe(ruta) || id;
         // Una ficha que salió del banco no tiene página, pero la marca y sus notas se conservan.
         const retirada = Marcas.retirada(id);
         const a = retirada ? document.createElement('strong') : document.createElement('a');
@@ -270,7 +277,7 @@
         const datos = document.createElement('span');
         datos.className = 'marca-datos';
         const estado = tipo === 'corriente' || tipo === 'sonido' ? (m.completada ? `${gen.epoca} ${tipo === 'sonido' ? 'completado' : 'completada'} el ${new Date(m.fechaCompletada).toLocaleDateString('es-AR')}` : gen.epoca) : tipo === 'musico' ? (m.escuchado ? gen.visto : gen.visto.split(' ')[0]) : (m.escuchado ? 'Escuchado' : 'Sin escuchar');
-        datos.textContent = [gen.nombre, estado, estrellas(m.puntaje), retirada ? 'ya no está en el banco' : ''].filter(Boolean).join(' · ');
+        datos.textContent = [estado, estrellas(m.puntaje), retirada ? 'ya no está en el banco' : ''].filter(Boolean).join(' · ');
         li.append(a, datos);
         for (const n of m.notas || []) {
           const p = document.createElement('p');
@@ -311,6 +318,7 @@
       e.target.value = '';
     });
 
+    iniciarGeneros();
     iniciarLlevar(estado);
     iniciarRecibir(estado, pintar, resultadoCombinar);
     pintarUltimaExportacion();
@@ -319,6 +327,21 @@
     else if (!Marcas.persistente()) estado.textContent = 'Este navegador no permite guardar datos: tus marcas se pierden al cerrar la página.';
     document.addEventListener('marcas-sincronizadas', pintar);
     pintar();
+  }
+
+  // Un género por vez. El link puede traerlo (mis-marcas/#post-rock); los de antes (#perfil) abren el jazz.
+  // Sin nada en la dirección se abre el género que marcaste último.
+  function iniciarGeneros() {
+    const botones = $$('[data-ver-genero]'), hay = botones.map(b => b.dataset.verGenero);
+    const ver = id => {
+      botones.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.verGenero === id)));
+      $$('[data-de-genero]').forEach(s => { s.hidden = s.dataset.deGenero !== id; });
+    };
+    const deLaDireccion = () => { const h = location.hash.slice(1); return h === 'perfil' ? 'jazz' : hay.find(id => id === h); };
+    const ultima = () => { const [id] = Object.entries(Marcas.leer().marcas).sort((a, b) => b[1].actualizado.localeCompare(a[1].actualizado))[0] || ['']; return id.startsWith('pr') ? 'post-rock' : 'jazz'; };
+    botones.forEach(b => b.addEventListener('click', () => { ver(b.dataset.verGenero); history.replaceState(null, '', `#${b.dataset.verGenero}`); }));
+    window.addEventListener('hashchange', () => { const id = deLaDireccion(); if (id) ver(id); });
+    ver(deLaDireccion() || ultima());
   }
 
   // El título de una ficha, sacado del índice del buscador. Sirve para las marcas que llegan sin título (por link).

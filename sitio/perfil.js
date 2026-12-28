@@ -1,14 +1,17 @@
-// Tu perfil de escucha (página Mis marcas): un resumen de lo que escuchaste y te gustó, calculado con tus marcas,
+// Tu perfil de escucha (página Mis marcas), uno por género: un resumen de lo que escuchaste y te gustó, calculado con tus marcas,
 // acá en el navegador. Nada sale de este dispositivo. Aparece recién con MINIMO discos puntuados.
-(function () {
-  const caja = document.querySelector('[data-perfil-cuerpo]');
-  if (!caja || !window.Marcas) return;
+// En los dos se mira lo mismo con otros nombres: épocas, regiones, instrumentos y músicos en el jazz;
+// sonidos, países, etapas y bandas en el post-rock.
+if (window.Marcas) document.querySelectorAll('[data-perfil]').forEach(seccion => {
+  const caja = seccion.querySelector('[data-perfil-cuerpo]');
+  const BASE = seccion.dataset.deGenero, DE_BANDAS = BASE !== 'jazz';
+  const DISCO = DE_BANDAS ? 'prdisco:' : 'disco:', MUSICOS = DE_BANDAS ? 'bandas' : 'musicos';
   const raiz = document.documentElement.dataset.raiz || '';
   const MINIMO = 5;
   let datos = null;
 
   // Cada disco con su id, su dirección y sus listas completas (en el archivo se omiten las vacías).
-  const disco = id => { const d = datos.discos[id]; return { ...d, id, u: `jazz/discos/${id}/`, c: d.c || [], r: d.r || [], i: d.i || [], l: d.l || [] }; };
+  const disco = id => { const d = datos.discos[id]; return { ...d, id, u: `${BASE}/discos/${id}/`, c: d.c || [], r: d.r || [], i: d.i || [], l: d.l || [] }; };
   const el = (tag, props = {}, ...hijos) => { const e = Object.assign(document.createElement(tag), props); e.append(...hijos); return e; };
   const enlace = (texto, url) => el('a', { href: raiz + url, textContent: texto });
 
@@ -24,8 +27,8 @@
 
   function calcular(marcas) {
     const mios = Object.entries(marcas)
-      .filter(([k, m]) => k.startsWith('disco:') && (m.escuchado || m.puntaje) && datos.discos[k.slice(6)])
-      .map(([k, m]) => ({ id: k.slice(6), d: disco(k.slice(6)), p: m.puntaje || null, w: peso(m) }));
+      .filter(([k, m]) => k.startsWith(DISCO) && (m.escuchado || m.puntaje) && datos.discos[k.slice(DISCO.length)])
+      .map(([k, m]) => ({ id: k.slice(DISCO.length), d: disco(k.slice(DISCO.length)), p: m.puntaje || null, w: peso(m) }));
     const puntuados = mios.filter(x => x.p);
     if (puntuados.length < MINIMO) return { falta: MINIMO - puntuados.length };
 
@@ -51,11 +54,13 @@
 
     // Frase de devolución, con las dos épocas y el instrumento que más te gustaron.
     const ep = gustos(epocas).slice(0, 2), inst = gustos(instrumentos)[0];
-    const reg = gustos(regiones).find(f => f.id !== 'estados-unidos' && f.gusto >= 1.5);
-    let frase = ep.length
+    const reg = gustos(regiones).find(f => (DE_BANDAS || f.id !== 'estados-unidos') && f.gusto >= 1.5);
+    let frase = DE_BANDAS ? (ep.length
+      ? `${ep.length > 1 ? 'Tus sonidos son' : 'Tu sonido es'} ${unir(ep.map(f => datos.corrientes[f.id].n))}${inst ? `, sobre todo de la etapa "${datos.etapas[inst.id].n}"` : ''}.`
+      : 'Todavía no hay un sonido que se destaque: tus puntajes están muy repartidos.') : ep.length
       ? `Lo que más te gusta es ${unir(ep.map(f => enFrase(f.id, datos.corrientes[f.id].n)))}${inst ? `, con ${mucho(inst.id)}` : ''}.`
       : 'Todavía no hay una época que se destaque: tus puntajes están muy repartidos.';
-    if (reg) frase += ` Fuera de Estados Unidos, lo que más te gustó viene de ${datos.regiones[reg.id].n}.`;
+    if (reg) frase += DE_BANDAS ? ` El país que más te gustó es ${datos.regiones[reg.id].n}.` : ` Fuera de Estados Unidos, lo que más te gustó viene de ${datos.regiones[reg.id].n}.`;
 
     // Recomendaciones: discos sin escuchar de tus músicos, épocas y regiones preferidos, con el motivo.
     const vistos = new Set(mios.map(x => x.id));
@@ -64,7 +69,7 @@
     const regG = new Map(gustos(regiones).slice(0, 3).map(f => [f.id, f]));
     const candidatos = [];
     for (const id of Object.keys(datos.discos)) {
-      if (vistos.has(id) || marcas[`disco:${id}`]) continue;
+      if (vistos.has(id) || marcas[DISCO + id]) continue;
       const d = disco(id);
       const motivos = [];
       for (const l of d.l) { const f = fav.get(l); if (f?.mejor && f.mejor.p >= 4) motivos.push({ s: 3 + f.gusto, de: f.mejor, por: 'musico', l }); }
@@ -92,8 +97,8 @@
   }
 
   // ---------- Pintar ----------
-  const nombreDe = { epocas: id => [datos.corrientes[id].n, datos.corrientes[id].u], regiones: id => [datos.regiones[id].n, datos.regiones[id].u], instrumentos: id => [id.charAt(0).toUpperCase() + id.slice(1), null] };
-  const motivoTexto = m => `porque te gustó ${m.de.d.t}${m.por === 'musico' ? '' : m.por === 'epoca' ? `, de la misma época` : `, de la misma región`}`;
+  const nombreDe = { epocas: id => [datos.corrientes[id].n, datos.corrientes[id].u], regiones: id => [datos.regiones[id].n, datos.regiones[id].u], instrumentos: id => (DE_BANDAS ? [datos.etapas[id].n, datos.etapas[id].u] : [id.charAt(0).toUpperCase() + id.slice(1), null]) };
+  const motivoTexto = m => `porque te gustó ${m.de.d.t}${m.por === 'musico' ? '' : m.por === 'epoca' ? (DE_BANDAS ? ', con el mismo sonido' : ', de la misma época') : DE_BANDAS ? ', del mismo país' : ', de la misma región'}`;
 
   function pintar() {
     const p = calcular(Marcas.leer().marcas);
@@ -101,9 +106,9 @@
     if (p.falta) {
       const hechos = MINIMO - p.falta;
       caja.append(
-        el('p', { textContent: `Puntuá ${p.falta} ${p.falta === 1 ? 'disco más' : 'discos más'} con estrellas y acá vas a ver qué épocas, regiones, instrumentos y músicos te gustan más, con discos para seguir.` }),
+        el('p', { textContent: `Puntuá ${p.falta} ${p.falta === 1 ? 'disco más' : 'discos más'} con estrellas y acá vas a ver qué ${DE_BANDAS ? 'sonidos, etapas, países y bandas' : 'épocas, regiones, instrumentos y músicos'} te gustan más, con discos para seguir.` }),
         el('div', { className: 'perfil-avance', role: 'img', ariaLabel: `${hechos} de ${MINIMO} discos puntuados` }, ...Array.from({ length: MINIMO }, (_, i) => el('span', { className: i < hechos ? 'hecho' : '' }))),
-        el('p', { className: 'ayuda' }, 'Para puntuar, entrá a cualquier disco y tocá las estrellas. Podés empezar por ', enlace('la lista de discos', 'jazz/discos/'), '.'));
+        el('p', { className: 'ayuda' }, 'Para puntuar, entrá a cualquier disco y tocá las estrellas. Podés empezar por ', enlace('la lista de discos', `${BASE}/discos/`), '.'));
       return;
     }
     caja.append(el('p', { className: 'perfil-frase', textContent: p.frase }),
@@ -111,11 +116,11 @@
 
     if (p.cinco.length) caja.append(el('h3', { textContent: 'Tus discos de 5 estrellas' }),
       el('ul', { className: 'perfil-lista' }, ...p.cinco.map(x => el('li', {}, enlace(x.d.t, x.d.u), el('span', { className: 'dato', textContent: ` ${x.d.n} · ${x.d.a}` })))));
-    if (p.favoritos.length) caja.append(el('h3', { textContent: 'Tus músicos favoritos' }),
-      el('ul', { className: 'perfil-chips' }, ...p.favoritos.map(f => el('li', {}, enlace(datos.musicos[f.id], `jazz/musicos/${f.id}/`), el('span', { className: 'dato', textContent: ` ${f.cant} ${f.cant === 1 ? 'disco' : 'discos'} · ${f.prom.toFixed(1).replace('.', ',')} ★` })))));
+    if (p.favoritos.length) caja.append(el('h3', { textContent: DE_BANDAS ? 'Tus bandas favoritas' : 'Tus músicos favoritos' }),
+      el('ul', { className: 'perfil-chips' }, ...p.favoritos.map(f => el('li', {}, enlace(datos.musicos[f.id], `${BASE}/${MUSICOS}/${f.id}/`), el('span', { className: 'dato', textContent: ` ${f.cant} ${f.cant === 1 ? 'disco' : 'discos'} · ${f.prom.toFixed(1).replace('.', ',')} ★` })))));
 
     const grilla = el('div', { className: 'perfil-grilla' });
-    for (const [clave, titulo] of [['epocas', 'Épocas'], ['regiones', 'Regiones'], ['instrumentos', 'Instrumentos']]) {
+    for (const [clave, titulo] of DE_BANDAS ? [['epocas', 'Sonidos'], ['instrumentos', 'Etapas'], ['regiones', 'Países']] : [['epocas', 'Épocas'], ['regiones', 'Regiones'], ['instrumentos', 'Instrumentos']]) {
       const fila = f => { const [n, u] = nombreDe[clave](f.id); return el('li', {}, u ? enlace(n, u) : n, el('span', { className: 'dato', textContent: ` ${f.n} ${f.n === 1 ? 'disco' : 'discos'}${f.cant ? ` · ${f.prom.toFixed(1).replace('.', ',')} ★` : ''}` })); };
       const bloque = el('section', {}, el('h3', { textContent: titulo }), el('span', { className: 'rotulo', textContent: 'Lo que más escuchaste' }), el('ol', {}, ...p[clave].mas.map(fila)));
       if (p[clave].mejor.length) bloque.append(el('span', { className: 'rotulo', textContent: 'Lo que mejor puntuaste' }), el('ol', {}, ...p[clave].mejor.map(fila)));
@@ -127,9 +132,9 @@
       el('ul', { className: 'perfil-lista perfil-recomendaciones' }, ...p.recomendaciones.map(x => el('li', {}, enlace(x.d.t, x.d.u), el('span', { className: 'dato', textContent: ` ${x.d.n} · ${x.d.a}` }), el('span', { className: 'perfil-motivo', textContent: motivoTexto(x.motivo) })))));
   }
 
-  fetch(raiz + document.querySelector('[data-perfil]').dataset.perfil).then(r => r.json()).then(j => { datos = j; pintar(); })
+  fetch(raiz + seccion.dataset.perfil).then(r => r.json()).then(j => { datos = j; pintar(); })
     .catch(() => { caja.textContent = 'No se pudo cargar el perfil. Probá recargar la página.'; });
   window.addEventListener('storage', e => { if (datos && e.key === 'banco-musica:marcas') pintar(); });
   document.addEventListener('marcas-cambiaron', () => { if (datos) pintar(); });
   document.addEventListener('marcas-sincronizadas', () => { if (datos) pintar(); });
-})();
+});

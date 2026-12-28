@@ -6,67 +6,84 @@
   "pais": "Uruguay",
   "actividad": [
     {
-      "desde": 2017,
+      "desde": 2012,
       "hasta": null
     }
   ],
   "sonidos": [
     "calma-armada"
   ],
-  "resumen": "Un disco de dos temas, hecho en casa y muy a mano. Uno se llama \"Glasgow 5\", por si quedaban dudas de dónde viene la idea.",
+  "resumen": "Empezaron con canciones y después dejaron la voz. *Típico* fue el primer paso: dos temas, uno de ellos llamado \"Glasgow 5\", por si quedaban dudas de dónde viene la idea.",
   "integrantes": [
     {
-      "nombre": "Pablo Balmelli",
-      "instrumento": "integrante",
+      "nombre": "Pablo Velázquez",
+      "instrumento": "guitarra",
       "periodos": [
         {
-          "desde": 2017,
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Pablo Balmelli",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2012,
           "hasta": null
         }
       ]
     },
     {
       "nombre": "Mateo Flores",
-      "instrumento": "integrante",
+      "instrumento": "bajo",
       "periodos": [
         {
-          "desde": 2017,
+          "desde": 2012,
           "hasta": null
         }
       ]
     },
     {
       "nombre": "Luis Meyer",
-      "instrumento": "integrante",
+      "instrumento": "batería",
       "periodos": [
         {
-          "desde": 2017,
+          "desde": 2012,
           "hasta": null
         }
       ]
     },
     {
-      "nombre": "Pablo Velázquez",
-      "instrumento": "integrante",
+      "nombre": "Agustín Flores",
+      "instrumento": "percusión, samples",
       "periodos": [
         {
-          "desde": 2017,
+          "desde": 2012,
           "hasta": null
         }
       ]
     }
   ],
-  "integrantesNota": "Su página da los nombres, pero no qué toca cada uno.",
+  "integrantesNota": "Los instrumentos salen de una entrevista de 2021. No encontramos en qué año entró cada uno.",
   "discoClave": {
     "disco": "tipico",
-    "explicacion": "Es lo único que editaron. Lo grabó y mezcló Mateo Flores, que además toca en la banda.[^bc-tipico]"
+    "explicacion": "Su primer trabajo sin voz. Lo grabó y mezcló Mateo Flores, que además toca en la banda.[^bc-tipico]"
   },
   "etapas": [
     {
-      "titulo": "Blastoff Records",
+      "titulo": "Con voz",
+      "desde": 2012,
+      "hasta": 2016,
+      "texto": "Se forman en 2012. *Buscando casualidades*, de 2013, es compartido con Contusus; *Largas horas de la luna*, de 2016, todavía es de canciones.[^solorock-ontario][^bc-ontario]",
+      "discos": []
+    },
+    {
+      "titulo": "Sin voz",
       "desde": 2017,
       "hasta": null,
-      "texto": "Graban entre octubre y noviembre de 2017 y lo publican en julio del año siguiente.[^bc-tipico]",
+      "texto": "Graban *Típico* a fines de 2017 y lo publican en julio de 2018. En 2019 siguen *Vs.* y *Distropfia*.[^bc-tipico][^bc-ontario]",
       "discos": [
         "tipico"
       ]
@@ -81,6 +98,11 @@
       "fuente": "mb-ontario",
       "acceso": "completa",
       "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-ontario",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
     },
     {
       "fuente": "bc-tipico",

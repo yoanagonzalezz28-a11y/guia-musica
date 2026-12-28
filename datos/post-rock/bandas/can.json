@@ -1,0 +1,169 @@
+{
+  "id": "can",
+  "nombre": "Can",
+  "enfoque": "voz",
+  "ciudad": "Colonia",
+  "pais": "Alemania",
+  "actividad": [
+    {
+      "desde": 1968,
+      "hasta": 1979
+    },
+    {
+      "desde": 1986,
+      "hasta": 1986
+    },
+    {
+      "desde": 1988,
+      "hasta": 1988
+    },
+    {
+      "desde": 1991,
+      "hasta": 1991
+    },
+    {
+      "desde": 1999,
+      "hasta": 1999
+    }
+  ],
+  "sonidos": [
+    "linea-recta",
+    "pulso-bajo"
+  ],
+  "resumen": "Dos alumnos de Stockhausen, un baterista de pulso implacable, un guitarrista y, en el micrófono, un cantante que encontraron en la calle. Improvisaban y después armaban el disco cortando cinta.",
+  "etiqueta": "Can es krautrock, veinte años anterior al post-rock. Está acá porque el género tomó de ahí la repetición, la improvisación y el montaje de cintas.[^wp-can]",
+  "integrantes": [
+    {
+      "nombre": "Holger Czukay",
+      "instrumento": "bajo, edición de cintas",
+      "periodos": [
+        {
+          "desde": 1968,
+          "hasta": 1977
+        }
+      ]
+    },
+    {
+      "nombre": "Irmin Schmidt",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 1968,
+          "hasta": 1979
+        }
+      ]
+    },
+    {
+      "nombre": "Michael Karoli",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1968,
+          "hasta": 1979
+        }
+      ]
+    },
+    {
+      "nombre": "Jaki Liebezeit",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1968,
+          "hasta": 1979
+        }
+      ]
+    },
+    {
+      "nombre": "Malcolm Mooney",
+      "instrumento": "voz",
+      "periodos": [
+        {
+          "desde": 1968,
+          "hasta": 1970
+        }
+      ]
+    },
+    {
+      "nombre": "Damo Suzuki",
+      "instrumento": "voz",
+      "periodos": [
+        {
+          "desde": 1970,
+          "hasta": 1973
+        }
+      ]
+    },
+    {
+      "nombre": "Rosko Gee",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1977,
+          "hasta": 1979
+        }
+      ]
+    },
+    {
+      "nombre": "Rebop Kwaku Baah",
+      "instrumento": "percusión",
+      "periodos": [
+        {
+          "desde": 1977,
+          "hasta": 1979
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "tago-mago",
+    "explicacion": "Es el más extremo. \"Halleluwah\" sostiene un mismo ritmo durante dieciocho minutos y \"Aumgn\" casi abandona la música.[^wp-tago-mago]"
+  },
+  "etapas": [
+    {
+      "titulo": "El castillo",
+      "desde": 1968,
+      "hasta": 1971,
+      "texto": "Empiezan como Inner Space. Un coleccionista de arte les presta un castillo medieval cerca de Colonia y ahí montan el estudio. Cuando Malcolm Mooney vuelve a Estados Unidos, encuentran a Damo Suzuki cantando en una calle de Múnich y lo suben al escenario esa misma noche.[^wp-can][^wp-tago-mago]",
+      "discos": [
+        "tago-mago"
+      ]
+    },
+    {
+      "titulo": "El cine",
+      "desde": 1971,
+      "hasta": 1973,
+      "texto": "\"Spoon\", tema de una serie de televisión, llega al sexto puesto en Alemania. Con ese éxito se mudan a un excine de Weilerswist y lo aíslan con mil quinientos colchones. *Future Days* es el último con Suzuki.[^wp-ege-bamyasi][^wp-future-days]",
+      "discos": [
+        "ege-bamyasi",
+        "future-days"
+      ]
+    },
+    {
+      "titulo": "Después de Suzuki",
+      "desde": 1974,
+      "hasta": 1979,
+      "texto": "Siguen sin cantante fijo. En 1977 entran dos músicos nuevos en bajo y percusión, y dos años después se separan. Hubo reuniones breves en 1986, 1988, 1991 y 1999.[^wp-can]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4l8xPGtl6DHR2uvunqrl8r",
+  "ids": {
+    "musicbrainz": "13501c7d-d181-45ba-af52-5f101d8516a0",
+    "wikipedia": "Can_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-can",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-can",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

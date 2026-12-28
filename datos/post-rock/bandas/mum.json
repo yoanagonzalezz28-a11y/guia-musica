@@ -1,0 +1,110 @@
+{
+  "id": "mum",
+  "nombre": "múm",
+  "enfoque": "ambient",
+  "ciudad": "Reikiavik",
+  "pais": "Islandia",
+  "actividad": [
+    {
+      "desde": 1997,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "deshielo"
+  ],
+  "resumen": "Ritmos electrónicos diminutos, instrumentos poco comunes y voces que casi no se animan: la cara tierna de la electrónica islandesa.",
+  "etiqueta": "Se los suele llamar indietronica. Comparten con el post-rock islandés la gente y las ganas de dejar flotar un tema.[^wp-mum]",
+  "integrantes": [
+    {
+      "nombre": "Gunnar Örn Tynes",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Örvar Þóreyjarson Smárason",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Gyða Valtýsdóttir",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Kristín Anna Valtýsdóttir",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2006
+        }
+      ]
+    },
+    {
+      "nombre": "Samuli Kosminen",
+      "instrumento": "percusión",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos qué toca cada uno: se reparten muchos instrumentos y la computadora. Gyða Valtýsdóttir volvió a figurar en la formación actual.",
+  "discoClave": {
+    "disco": "finally-we-are-no-one",
+    "explicacion": "Escrito en el faro de Galtarviti, en los fiordos del oeste. Los títulos hablan de piletas, túneles y miedo a la oscuridad.[^wp-finally-we-are-no-one]"
+  },
+  "etapas": [
+    {
+      "titulo": "El faro",
+      "desde": 1997,
+      "hasta": 2002,
+      "texto": "Gunnar y Örvar arman el grupo en 1997 con las gemelas Gyða y Kristín Anna. El debut sale dos días antes de la Navidad de 1999. Para el segundo se instalan en un faro a componer y después graban en un estudio.[^wp-mum][^wp-yesterday-was-dramatic][^wp-finally-we-are-no-one]",
+      "discos": [
+        "yesterday-was-dramatic",
+        "finally-we-are-no-one"
+      ]
+    },
+    {
+      "titulo": "Un colectivo",
+      "desde": 2002,
+      "hasta": null,
+      "texto": "Gyða deja el grupo en 2002 y Kristín Anna en 2006. Los dos fundadores siguen con músicos que entran y salen, entre ellos Hildur Guðnadóttir y Ólöf Arnalds. En septiembre de 2025 editaron *History of Silence*, el séptimo disco.[^wp-mum]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2aRc7OH6LKbppk6yUvG811",
+  "ids": {
+    "musicbrainz": "2b64e811-cbcd-45f7-b29d-296444cad4f1",
+    "wikipedia": "Múm"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-mum",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-mum",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

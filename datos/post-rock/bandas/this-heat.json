@@ -1,0 +1,123 @@
+{
+  "id": "this-heat",
+  "nombre": "This Heat",
+  "enfoque": "voz",
+  "ciudad": "Londres",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 1976,
+      "hasta": 1982
+    }
+  ],
+  "sonidos": [
+    "linea-recta",
+    "aristas"
+  ],
+  "resumen": "Tres personas, una cámara frigorífica en desuso y muchas cintas. En plena época del punk hicieron una música más áspera y más rara que el punk.",
+  "etiqueta": "Se los suele poner en el post-punk. El uso del estudio como instrumento y los temas armados con cintas anticipan al post-rock, que los cuenta entre sus influencias.[^wp-this-heat]",
+  "integrantes": [
+    {
+      "nombre": "Charles Bullen",
+      "instrumento": "guitarra, clarinete, viola, voz, cintas",
+      "periodos": [
+        {
+          "desde": 1976,
+          "hasta": 1982
+        }
+      ]
+    },
+    {
+      "nombre": "Charles Hayward",
+      "instrumento": "batería, teclados, voz, cintas",
+      "periodos": [
+        {
+          "desde": 1976,
+          "hasta": 1982
+        }
+      ]
+    },
+    {
+      "nombre": "Gareth Williams",
+      "instrumento": "teclados, guitarra, bajo, voz, cintas",
+      "periodos": [
+        {
+          "desde": 1976,
+          "hasta": 1981
+        }
+      ]
+    },
+    {
+      "nombre": "Trefor Goronwy",
+      "instrumento": "bajo, voz",
+      "periodos": [
+        {
+          "desde": 1981,
+          "hasta": 1982
+        }
+      ]
+    },
+    {
+      "nombre": "Ian Hill",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 1981,
+          "hasta": 1982
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años de Goronwy y Hill son aproximados: tocaron en el último tramo.",
+  "discoClave": {
+    "disco": "deceit",
+    "explicacion": "El más cercano a la canción, si se puede llamar así a un disco hecho con la certeza de que venía la guerra nuclear.[^wp-deceit]"
+  },
+  "etapas": [
+    {
+      "titulo": "Cold Storage",
+      "desde": 1976,
+      "hasta": 1979,
+      "texto": "El nombre viene de la ola de calor de 1976. Convierten en estudio el depósito frío de una fábrica de pasteles de carne, en Brixton. Rechazan a varias discográficas grandes para no perder el control y editan el primer disco con un amigo, David Cunningham.[^wp-this-heat]",
+      "discos": [
+        "this-heat-disco"
+      ]
+    },
+    {
+      "titulo": "Rough Trade",
+      "desde": 1980,
+      "hasta": 1982,
+      "texto": "*Deceit* sale en 1981 y es el último de los dos discos de la banda, que se separa al año siguiente.[^wp-deceit][^wp-this-heat]",
+      "discos": [
+        "deceit"
+      ]
+    },
+    {
+      "titulo": "This Is Not This Heat",
+      "desde": 2016,
+      "hasta": 2019,
+      "texto": "Williams murió en 2001. Bullen y Hayward volvieron a tocar aquellos temas entre 2016 y 2019, con más músicos y otro nombre: This Is Not This Heat.[^wp-this-heat]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2wXUKlYvdBHn2MNeRKgG6W",
+  "ids": {
+    "musicbrainz": "8e538a69-fc3b-43e1-9a6b-801ea56d6d48",
+    "wikipedia": "This_Heat"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-this-heat",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-this-heat",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

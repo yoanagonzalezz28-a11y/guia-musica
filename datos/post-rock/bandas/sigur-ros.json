@@ -1,0 +1,138 @@
+{
+  "id": "sigur-ros",
+  "nombre": "Sigur Rós",
+  "enfoque": "voz",
+  "ciudad": "Reikiavik",
+  "pais": "Islandia",
+  "actividad": [
+    {
+      "desde": 1994,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "deshielo",
+    "madera-y-arco"
+  ],
+  "resumen": "Una guitarra tocada con arco de chelo y una voz en falsete que muchas veces canta en vonlenska, un idioma sin significado. Es la puerta de entrada al post-rock para mucha gente que no conocía la palabra.",
+  "integrantes": [
+    {
+      "nombre": "Jónsi",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Georg Hólm",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Kjartan Sveinsson",
+      "instrumento": "teclados, guitarra, flauta",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Ágúst Ævar Gunnarsson",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 1999
+        }
+      ]
+    },
+    {
+      "nombre": "Orri Páll Dýrason",
+      "instrumento": "batería, teclados",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2018
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Kjartan Sveinsson dejó la banda entre 2012 y 2013 y volvió en 2022.",
+  "discoClave": {
+    "disco": "agaetis-byrjun",
+    "explicacion": "El salto: del ambient del debut a canciones largas con cuerdas y guitarra con arco. En \"Starálfur\", la parte de cuerdas suena igual al derecho y al revés.[^wp-agaetis-byrjun]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un buen comienzo",
+      "desde": 1994,
+      "hasta": 2000,
+      "texto": "Jónsi, Georg y Ágúst se juntan en enero de 1994. El nombre es el de la hermana de Jónsi, nacida unos días antes. *Von* vende 313 copias en su primer año. Con el segundo disco llegan los elogios de Radiohead y David Bowie.[^wp-sigur-ros][^wp-von]",
+      "discos": [
+        "von",
+        "agaetis-byrjun"
+      ]
+    },
+    {
+      "titulo": "La pileta",
+      "desde": 2001,
+      "hasta": 2008,
+      "texto": "Arman su estudio en Mosfellsbær y lo llaman Sundlaugin, \"la pileta\". Ya con Orri Páll Dýrason en la batería y las cuerdas de amiina, graban un disco sin título y otro que los lleva al cine y a la televisión. En 2008 salen de casa y prueban la luz del día.[^wp-parentesis][^wp-takk][^wp-med-sud]",
+      "discos": [
+        "parentesis",
+        "takk",
+        "med-sud"
+      ]
+    },
+    {
+      "titulo": "La pausa y la mecha",
+      "desde": 2009,
+      "hasta": 2018,
+      "texto": "Paran un tiempo y vuelven con *Valtari*, casi inmóvil. Kjartan Sveinsson se va y el siguiente, *Kveikur*, es el más agresivo. Dýrason deja la banda en 2018.[^wp-valtari][^wp-kveikur][^wp-sigur-ros]",
+      "discos": [
+        "valtari",
+        "kveikur"
+      ]
+    },
+    {
+      "titulo": "Con orquesta",
+      "desde": 2019,
+      "hasta": null,
+      "texto": "En 2020 publican *Odin's Raven Magic*, una obra estrenada en 2002. Sveinsson regresa en 2022 y al año siguiente sale *ÁTTA*, el primer disco de estudio en diez años.[^wp-odins-raven-magic][^wp-atta]",
+      "discos": [
+        "odins-raven-magic",
+        "atta"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0xwrBf90VWS6ElOAGNTulW",
+  "ids": {
+    "musicbrainz": "f6f2326f-6b25-4170-b89d-e235b25508e8",
+    "wikipedia": "Sigur_Rós"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-sigur-ros",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-sigur-ros",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}
