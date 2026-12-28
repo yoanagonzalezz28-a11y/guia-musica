@@ -10,11 +10,37 @@
     const lista = document.getElementById('resultados');
     if (!entrada || !lista) return;
     const indice = window.Buscador.preparar(window.INDICE_BUSQUEDA || []);
+    const MIN_ALTO = 180;
     let activo = -1;
 
     const buscar = q => window.Buscador.buscar(indice, q); // sitio/buscador.js
+    // La lista se alinea con el lado del buscador que da al borde más cercano, y nunca pasa de la pantalla ni del teclado.
+    const caja = entrada.closest('.buscador');
+    const ubicar = () => {
+      if (lista.hidden) return;
+      const ancho = document.documentElement.clientWidth, margen = 12;
+      const c = caja.getBoundingClientRect(), l = lista.offsetWidth;
+      const deseada = (c.left + c.right) / 2 < ancho / 2 ? c.left : c.right - l;
+      lista.style.left = `${Math.max(margen, Math.min(deseada, ancho - margen - l)) - c.left}px`;
+      lista.style.right = 'auto';
+      // visualViewport es lo que queda a la vista cuando se abre el teclado del celular.
+      const v = window.visualViewport;
+      const fondo = v ? v.offsetTop + v.height : window.innerHeight;
+      lista.style.maxHeight = `${Math.max(MIN_ALTO, Math.min(fondo - lista.getBoundingClientRect().top - margen, window.innerHeight * 0.7))}px`;
+    };
+    // Si debajo del buscador casi no queda lugar, la página sube para mostrarlo.
+    const hacerLugar = () => {
+      const v = window.visualViewport, fondo = v ? v.offsetTop + v.height : window.innerHeight;
+      const falta = MIN_ALTO + 12 - (fondo - lista.getBoundingClientRect().top);
+      if (falta > 0) window.scrollBy(0, Math.min(falta, Math.max(0, entrada.getBoundingClientRect().top - (v ? v.offsetTop : 0) - 8)));
+      ubicar();
+    };
+    window.addEventListener('resize', ubicar);
+    window.addEventListener('scroll', ubicar, { passive: true });
+    if (window.visualViewport) { window.visualViewport.addEventListener('resize', () => { if (!lista.hidden) hacerLugar(); }); window.visualViewport.addEventListener('scroll', ubicar); }
+
     const cerrar = () => { lista.hidden = true; entrada.setAttribute('aria-expanded', 'false'); activo = -1; };
-    const marcarActivo = () => $$('a', lista).forEach((a, i) => a.classList.toggle('activo', i === activo));
+    const marcarActivo = () => $$('a', lista).forEach((a, i) => { a.classList.toggle('activo', i === activo); if (i === activo) a.scrollIntoView({ block: 'nearest' }); });
 
     entrada.addEventListener('input', () => {
       const q = entrada.value.trim();
@@ -40,7 +66,10 @@
         lista.append(li);
       }
       lista.hidden = false;
+      lista.scrollTop = 0;
       entrada.setAttribute('aria-expanded', 'true');
+      ubicar();
+      hacerLugar();
     });
     entrada.addEventListener('keydown', e => {
       const enlaces = $$('a', lista);

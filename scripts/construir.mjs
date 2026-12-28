@@ -401,7 +401,7 @@ function pagina(ruta, ctx, { titulo, descripcion, cuerpo, seccion, claseCuerpo =
   <div class="herramientas">
     <div class="buscador" role="search">
       <label class="oculto" for="buscar">Buscar en el banco</label>
-      <input id="buscar" type="search" placeholder="Buscar disco, músico, época…" autocomplete="off" aria-controls="resultados" aria-expanded="false">
+      <input id="buscar" type="search" placeholder="Disco, músico, época…" autocomplete="off" aria-controls="resultados" aria-expanded="false">
       <ul id="resultados" class="resultados" hidden></ul>
     </div>
     <button type="button" class="tema" data-tema aria-pressed="false">Oscuro</button>

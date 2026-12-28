@@ -117,7 +117,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Pruebas:** `npm run probar:mapas`. Las de navegador están en `previo/pruebas/` (fuera de GitHub), con Internet Archive simulado.
 - **Artista en las tapas tipográficas:** las personas van por el apellido y los grupos, enteros o con una forma corta escrita a mano ("O.D.J.B."), en `scripts/nombres-cortos.mjs`. Al sumar un grupo de nombre largo, agregarlo ahí.
 - **Archivos con versión:** los CSS, JS y datos propios se piden con una versión calculada de su contenido (`estilos.css?v=…`, función `recurso` en `scripts/construir.mjs`). GitHub Pages los deja guardados 10 minutos y, sin eso, una página nueva podía cargar con el estilo viejo. Un archivo que se pida desde JavaScript tiene que recibir su dirección desde la página, como `perfil.json`.
-- **Buscador:** primero las fichas de músicos, épocas y regiones que se llaman como lo buscado (hasta cinco, por cantidad de discos en el banco) y después el resto (`sitio/buscador.js`).
+- **Buscador:** primero las fichas de músicos, épocas y regiones que se llaman como lo buscado (hasta cinco, por cantidad de discos en el banco) y después el resto (`sitio/buscador.js`). La lista se alinea con el lado donde está el buscador y su alto se ajusta a lo que queda a la vista, también con el teclado del celular abierto. `previo/pruebas/anchos.mjs` lo controla de 320 a 1366 px, junto con el menú, los filtros, el mapa y "Mis marcas".
 
 ### Mapas siguientes del jazz
 

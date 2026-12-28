@@ -74,7 +74,7 @@ p { margin: 0 0 1em; }
 .buscador { position: relative; flex: 1 1 auto; min-width: 0; }
 .buscador input { width: 100%; padding: 8px 12px; font: 400 .875rem var(--sans); color: var(--tinta); background: transparent; border: 1px solid var(--tinta); border-radius: 999px; }
 .buscador input::placeholder { color: var(--gris); opacity: 1; }
-.buscador .resultados { display: block; position: absolute; top: calc(100% + 6px); right: 0; width: min(420px, calc(100vw - 2 * var(--gutter))); background: var(--papel); border: 1px solid var(--tinta); box-shadow: 6px 6px 0 var(--tinta); max-height: 70vh; overflow: auto; }
+.buscador .resultados { display: block; position: absolute; top: calc(100% + 6px); right: 0; width: min(420px, calc(100vw - 2 * var(--gutter))); background: var(--papel); border: 1px solid var(--tinta); box-shadow: 6px 6px 0 var(--tinta); max-height: 70vh; overflow: auto; overscroll-behavior: contain; } /* sitio.js elige el lado y el alto */
 .resultados a { display: grid; gap: 1px; padding: 10px 12px; color: var(--tinta); text-decoration: none; border-bottom: 1px solid var(--linea); }
 .resultados a:hover, .resultados a.activo { background: var(--tinta); color: var(--papel); }
 .res-tipo { font: 600 .625rem var(--sans); font-stretch: 62%; text-transform: uppercase; letter-spacing: .12em; color: var(--rojo); }
@@ -559,7 +559,7 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 .tiempo-botones { position: absolute; right: 0; top: -48px; display: flex; gap: 8px; }
 .tiempo-botones .boton { min-width: 44px; min-height: 40px; font-size: 1rem; }
 .tiempo-botones .boton:disabled { opacity: .3; cursor: default; }
-.tiempo-tira { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--tinta) transparent; padding: 4px 4px 14px; }
+.tiempo-tira { position: relative; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--tinta) transparent; padding: 4px 4px 14px; }
 .tiempo-tira > ol { display: flex; width: max-content; }
 .tiempo-anio { flex: none; padding-right: 26px; }
 .tiempo-anio h3 { position: relative; margin-bottom: 16px; padding-bottom: 14px; font: 400 2.25rem/1 var(--display); color: var(--tinta-c-fg); }
@@ -661,3 +661,10 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 /* ---------- Privacidad y términos ---------- */
 .legal h2 { margin: 32px 0 10px; font-size: 1.375rem; }
 .legal ul { display: grid; gap: 8px; margin: 0 0 1em; padding-left: 20px; list-style: disc; }
+/* Celulares angostos: el selector baja de renglón si no entra entero. */
+@media (max-width: 380px) {
+  .mapa-cabeza { flex-wrap: wrap; gap: 4px 10px; }
+  .mapa-cabeza h2 { font-size: 1.0625rem; }
+  .mapa-cabeza select { flex: 1 0 146px; font-size: .875rem; }
+}
+@media (max-width: 340px) { .mapa-titulo { font-size: .6875rem; font-stretch: 62%; } }
