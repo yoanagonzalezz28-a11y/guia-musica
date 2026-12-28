@@ -1,6 +1,6 @@
 # Post-rock: lista de bandas y discos
 
-Versión del 28/12/2026, con la biblioteca de Yoana sumada (♥: bandas de las que tiene discos guardados). 166 bandas y 469 discos, contando lo que ya está cargado (130 bandas y 380 discos).
+Versión del 28/12/2026, con la biblioteca de Yoana sumada (♥: bandas de las que tiene discos guardados). 165 bandas y 466 discos, contando lo que ya está cargado (130 bandas y 380 discos).
 
 Cada banda nueva está respaldada por al menos una fuente además de Post-Rock Nation. Títulos y años comprobados en MusicBrainz, Discogs, el Bandcamp oficial o, en el caso de Ontario, una entrevista en Sólo Rock Uruguay.
 
@@ -8,7 +8,7 @@ Cada banda nueva está respaldada por al menos una fuente además de Post-Rock N
 
 | Enfoque | Bandas | Discos | Peso en discos |
 |---|---:|---:|---:|
-| Instrumental | 118 | 353 | 75 % |
+| Instrumental | 117 | 350 | 75 % |
 | Con voz | 42 | 107 | 23 % |
 | Ambient y electrónica | 6 | 9 | 2 % |
 
@@ -93,7 +93,7 @@ El enfoque de un disco se aclara solo cuando difiere del de su banda. La columna
 | **Sigur Rós ♥** | Islandia | Islandia | Con voz | 9: Von (1997) · Ágætis byrjun (1999) · ( ) (2002) · Takk… (2005) · Með suð í eyrum við spilum endalaust (2008) · Valtari (2012) · Kveikur (2013) · Odin’s Raven Magic (2020) · ÁTTA (2023) | Sí | [Wikipedia](https://en.wikipedia.org/wiki/Sigur_R%C3%B3s) · [MusicBrainz](https://musicbrainz.org/artist/f6f2326f-6b25-4170-b89d-e235b25508e8) · [Post-Rock Nation](https://sigurros.postrocknation.com) |
 | **múm ♥** | Islandia | Islandia | Ambient y electrónica | 2: Yesterday Was Dramatic – Today Is OK (1999) · Finally We Are No One (2002) | Sí | [Wikipedia](https://en.wikipedia.org/wiki/M%C3%BAm) · [MusicBrainz](https://musicbrainz.org/artist/2b64e811-cbcd-45f7-b29d-296444cad4f1) · [Post-Rock Nation](https://mum.postrocknation.com) |
 
-### El crescendo cinemático (66 bandas, 171 discos)
+### El crescendo cinemático (65 bandas, 169 discos)
 
 | Banda | País | Corriente | Enfoque | Discos | ★ | Fuentes |
 |---|---|---|---|---|---|---|
@@ -155,7 +155,6 @@ El enfoque de un disco se aclara solo cuando difiere del de su banda. La columna
 | **World's End Girlfriend** | Japón | El crescendo cinemático | Instrumental | 3: Palmless Prayer / Mass Murder Refrain (2005) · The Lie Lay Land (2005) · Hurtbreak Wonderland (2007) | No | ya cargada, con sus fuentes en la ficha |
 | **Yndi Halda ♥** | Inglaterra | El crescendo cinemático | Instrumental | 2: Enjoy Eternal Bliss (2005) · Under Summer (2016) | No | ya cargada, con sus fuentes en la ficha |
 | **Gregor Samsa** | Estados Unidos | El crescendo cinemático | Con voz | 2: 55:12 (2006) · Rest (2008) | No | [Wikipedia](https://en.wikipedia.org/wiki/Gregor_Samsa_%28band%29) · [MusicBrainz](https://musicbrainz.org/artist/3c651564-eb88-48e0-a862-d6db17e8464a) · [Post-Rock Nation](https://postrocknation.com/bands/671/gregor-samsa) |
-| **All Shall Be Well (and All Shall Be Well and All Manner of Things Shall Be Well) ♥** | Países Bajos | El crescendo cinemático | Instrumental | 2: Blauwgeel (2014) · Zwartgroen (2020) | No | [MusicBrainz](https://musicbrainz.org/artist/37585a19-f729-408e-9c80-e0cfd9cb1c83) |
 | **Crippled Black Phoenix ♥** | Inglaterra | El crescendo cinemático | Con voz | 2: The Resurrectionists (2009) · Sceaduhelm (2026) | No | [MusicBrainz](https://musicbrainz.org/artist/055b6082-b9cc-4688-85c4-8153c0ef2d70) · [Discogs](https://www.discogs.com/master/337498) |
 | **No Clear Mind ♥** | Grecia | El crescendo cinemático | Con voz | 2: Dream Is Destiny (2012) · Mets (2013) | No | [MusicBrainz](https://musicbrainz.org/artist/150a1c3b-f382-42ed-b879-9b8061dc01b9) · [Discogs](https://www.discogs.com/master/663076) |
 | **Oh Hiroshima ♥** | Suecia | El crescendo cinemático | Con voz | 2: In Silence We Yearn (2015) · All Things Shining (2024) | No | [MusicBrainz](https://musicbrainz.org/artist/5f500588-8682-4553-ab07-9c4d9f49d660) · [Discogs](https://www.discogs.com/master/1022415) |
