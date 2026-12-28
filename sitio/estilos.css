@@ -107,6 +107,7 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 .generos a, .generos .inactivo { display: grid; align-content: end; gap: 8px; height: 100%; min-height: 300px; padding: 20px; border: 1px solid var(--tinta); text-decoration: none; }
 .generos a { background: var(--rojo); color: var(--rojo-texto); }
 .generos .genero-post-rock { background: #2f4c62; color: #f3f5f6; }
+@media (max-width: 700px) { .generos a { min-height: 220px; } .generos .inactivo { min-height: 130px; } }
 .generos .genero-nota { font-size: .9375rem; }
 .generos strong { font: 400 3.5rem/.9 var(--display); text-transform: uppercase; }
 .generos .inactivo { color: var(--gris); border-style: dashed; }
