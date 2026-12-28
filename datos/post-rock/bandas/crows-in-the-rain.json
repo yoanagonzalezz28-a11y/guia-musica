@@ -1,0 +1,53 @@
+{
+  "id": "crows-in-the-rain",
+  "nombre": "Crows in the Rain",
+  "enfoque": "instrumental",
+  "ciudad": null,
+  "pais": "Irán",
+  "actividad": [
+    {
+      "desde": 2016,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Post-rock hecho en Irán, triste y muy largo. Publican casi un disco por año y casi no dan información sobre ellos.",
+  "integrantes": [],
+  "integrantesNota": "No encontramos los nombres de los integrantes ni su ciudad.",
+  "discoClave": {
+    "disco": "sorrow-for-an-unfinished-dream",
+    "explicacion": "Está dedicado a Sadako Sasaki, la chica de Hiroshima que doblaba grullas de papel.[^bc-sorrow]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un disco por año",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "Entre 2016 y 2019 editan cuatro discos por su cuenta.[^mb-crows-in-the-rain]",
+      "discos": [
+        "sorrow-for-an-unfinished-dream"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2Xk3Hc122tA7NeychRuT0u",
+  "ids": {
+    "musicbrainz": "8b80c647-cb42-4d92-b45b-296f656a6596"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-crows-in-the-rain",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-sorrow",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "we-stood-like-kings",
+  "nombre": "We Stood Like Kings",
+  "enfoque": "instrumental",
+  "ciudad": "Bruselas",
+  "pais": "Bélgica",
+  "actividad": [
+    {
+      "desde": 2011,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "neoclasico-dark-jazz"
+  ],
+  "resumen": "Una pianista al frente de una banda de rock. Trabajan sobre historias que ya existen y las cuentan sin palabras.",
+  "integrantes": [
+    {
+      "nombre": "Judith Hoorens",
+      "instrumento": "piano, sintetizador",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Colin Delloye",
+      "instrumento": "guitarra barítono",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Diego Di Vito",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2026,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Lucas Vanderputten",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2026,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "pinocchio",
+    "explicacion": "El cuento de Pinocho visto desde la traición y las luchas de poder. Es su disco más pesado, según ellos.[^bc-pinocchio]"
+  },
+  "etapas": [
+    {
+      "titulo": "Bruselas",
+      "desde": 2011,
+      "hasta": null,
+      "texto": "Se forman en septiembre de 2011. *Pinocchio* sale en 2026 por el sello alemán Kapitän Platte.[^mb-we-stood-like-kings][^bc-pinocchio]",
+      "discos": [
+        "pinocchio"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1HNA2wpG58Qkg3YcEvMDHs",
+  "ids": {
+    "musicbrainz": "30795f0b-0f81-4c2f-96f4-29768345a9b5"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-we-stood-like-kings",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-pinocchio",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-pinocchio",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

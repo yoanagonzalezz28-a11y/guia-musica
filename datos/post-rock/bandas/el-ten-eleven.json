@@ -1,0 +1,73 @@
+{
+  "id": "el-ten-eleven",
+  "nombre": "El Ten Eleven",
+  "enfoque": "instrumental",
+  "ciudad": "Los Ángeles",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2002,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Dos personas que suenan a cinco. Kristian Dunn toca una guitarra y un bajo pegados en un mismo cuerpo y va grabando capas en vivo.",
+  "integrantes": [
+    {
+      "nombre": "Kristian Dunn",
+      "instrumento": "bajo, guitarra de doble mango",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tim Fogarty",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "el-ten-eleven-disco",
+    "explicacion": "El debut. \"My Only Swerving\" muestra el método: una línea, otra encima y la batería que lo hace bailar.[^wp-el-ten-eleven-disco]"
+  },
+  "etapas": [
+    {
+      "titulo": "Silver Lake",
+      "desde": 2002,
+      "hasta": null,
+      "texto": "Se arman en 2002. El primer disco sale en su propio sello, y quince años después lo reedita Joyful Noise.[^mb-el-ten-eleven][^wp-el-ten-eleven-disco]",
+      "discos": [
+        "el-ten-eleven-disco"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0d1j4VJ7gzAJaDslzmjTF0",
+  "ids": {
+    "musicbrainz": "6c99afec-a207-4519-9d39-616880b6177b"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-el-ten-eleven",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-el-ten-eleven-disco",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

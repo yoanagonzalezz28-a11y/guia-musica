@@ -1,0 +1,105 @@
+{
+  "id": "baulta",
+  "nombre": "Baulta",
+  "enfoque": "instrumental",
+  "ciudad": "Jyväskylä",
+  "pais": "Finlandia",
+  "actividad": [
+    {
+      "desde": 2008,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Dos guitarras, bajo y batería, sin rodeos. Tienen humor para los títulos y paciencia para los temas.",
+  "integrantes": [
+    {
+      "nombre": "Matti Puhakainen",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Iiro Teittinen",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Janne Koskenkorva",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Esa Starck",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "another-second-chance",
+    "explicacion": "Llegó siete años después del anterior. Cinco temas, tres de ellos de más de ocho minutos.[^dg-another-second-chance]"
+  },
+  "etapas": [
+    {
+      "titulo": "Jyväskylä",
+      "desde": 2008,
+      "hasta": null,
+      "texto": "Se juntan entre 2008 y 2009. Tuomas Kokko mezcla los dos discos cargados acá.[^dga-baulta][^dg-any-fool][^dg-another-second-chance]",
+      "discos": [
+        "any-fool",
+        "another-second-chance"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2V7ZQy6ygPbESsYnq7qsuv",
+  "ids": {
+    "musicbrainz": "3f63d399-a880-4967-8a7c-c84d83be4ace"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-baulta",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-baulta",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-any-fool",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-another-second-chance",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "parahelio",
+  "nombre": "Parahelio",
+  "enfoque": "instrumental",
+  "ciudad": "Lima",
+  "pais": "Perú",
+  "actividad": [
+    {
+      "desde": 2015,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "Post-rock lento y denso, con la cordillera cerca. Su disco grande está dedicado a un pueblo minero a cinco mil metros de altura.",
+  "integrantes": [],
+  "integrantesNota": "No encontramos los nombres de los integrantes.",
+  "discoClave": {
+    "disco": "surge-evelia",
+    "explicacion": "Tres piezas inspiradas en La Rinconada, en Puno. La última dura veintitrés minutos.[^bc-surge-evelia]"
+  },
+  "etapas": [
+    {
+      "titulo": "Lima",
+      "desde": 2015,
+      "hasta": null,
+      "texto": "Se arman en 2015. Primero comparten un disco con bandas de Chile y Ecuador, y en 2019 sale el propio.[^mb-parahelio][^bc-7000-metros][^bc-surge-evelia]",
+      "discos": [
+        "7000-metros",
+        "surge-evelia"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0v22cV4m0hIi2eRVoroJ3b",
+  "ids": {
+    "musicbrainz": "d6eaa049-a834-4f02-8b91-7c167c5e6d35"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-parahelio",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-7000-metros",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-surge-evelia",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-7000-metros",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-surge-evelia",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "daturah",
+  "nombre": "Daturah",
+  "enfoque": "instrumental",
+  "ciudad": "Fráncfort",
+  "pais": "Alemania",
+  "actividad": [
+    {
+      "desde": 2003,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Del lado oscuro y paciente del crescendo. Dos guitarras, samples y temas que no bajan de nueve minutos.",
+  "integrantes": [
+    {
+      "nombre": "Flo Ebert",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mathias Heng",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Benni Möller",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Patrick Bellinetti",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Sebastian Klimek",
+      "instrumento": "sintetizador, samplers",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "reverie",
+    "explicacion": "Cinco temas y más de una hora. Se grabó en 2006 y salió dos años después.[^dg-reverie]"
+  },
+  "etapas": [
+    {
+      "titulo": "Fráncfort",
+      "desde": 2003,
+      "hasta": null,
+      "texto": "Empiezan en 2003 y graban *Reverie* en el estudio Hazelwood.[^mb-daturah][^dg-reverie]",
+      "discos": [
+        "reverie"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1TMo9LIzfhFsHRxt5e3sJc",
+  "ids": {
+    "musicbrainz": "e29a9edc-fbe1-4a10-85f6-e669f43c5055"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-daturah",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-reverie",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

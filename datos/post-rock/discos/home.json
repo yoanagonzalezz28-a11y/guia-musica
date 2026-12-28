@@ -1,0 +1,116 @@
+{
+  "id": "home",
+  "titulo": "Home",
+  "credito": "Yenisei",
+  "lideres": [
+    "yenisei"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2024,
+    "hasta": 2024,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2024,
+    "detalle": "25 de octubre de 2024"
+  },
+  "sello": "Edición propia",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "ingenieria": "Tomasz Zalewski (mezcla)",
+  "estudios": [
+    "Prusiewicz Sound",
+    "Zed"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Piotr Grobelny",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Piotr Klaminski",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Grzegorz Cisek",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Michal Gawronski",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Rafal Piniaz",
+      "instrumento": "teclados, sintetizador"
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Más corto y más cálido. \"Crickets\" deja entrar la noche y \"Forgotten\", el tema más largo, apaga la luz."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0oFvgwpKIZitUdXtmev5Ip"
+  },
+  "ids": {
+    "musicbrainz": "b55941cd-5ee5-46d2-80ef-153f9defef6c",
+    "discogsMaster": "3642402"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "dg-home",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-yenisei",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "A Walk in the Sky",
+      "duracion": 295
+    },
+    {
+      "titulo": "Crickets",
+      "duracion": 377
+    },
+    {
+      "titulo": "This Place Was a Shelter",
+      "duracion": 363
+    },
+    {
+      "titulo": "We Are Saved",
+      "duracion": 320
+    },
+    {
+      "titulo": "Insecure",
+      "duracion": 361
+    },
+    {
+      "titulo": "Forgotten",
+      "duracion": 405
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "f77d0da7-6fc3-4409-8564-2cca39bd5811",
+  "portada": "https://dn710203.ca.archive.org/0/items/mbid-f77d0da7-6fc3-4409-8564-2cca39bd5811/mbid-f77d0da7-6fc3-4409-8564-2cca39bd5811-43379401485_thumb250.jpg"
+}

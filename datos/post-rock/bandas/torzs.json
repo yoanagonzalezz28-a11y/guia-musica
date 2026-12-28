@@ -1,0 +1,89 @@
+{
+  "id": "torzs",
+  "nombre": "Törzs",
+  "enfoque": "instrumental",
+  "ciudad": "Budapest",
+  "pais": "Hungría",
+  "actividad": [
+    {
+      "desde": 2015,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Un trío que toca limpio y con mucho espacio, tanto que terminó grabando adentro de una cueva.",
+  "integrantes": [
+    {
+      "nombre": "Soma Balázs",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2015,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dániel Nyitray",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2015,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Zsombor Lehoczky",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2015,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados. El disco no aclara qué tocan Nyitray y Lehoczky.",
+  "discoClave": {
+    "disco": "tukor",
+    "explicacion": "Significa \"espejo\". Lo grabaron en vivo en las cuevas de Aggtelek y el eco es de la piedra.[^bc-tukor]"
+  },
+  "etapas": [
+    {
+      "titulo": "Budapest",
+      "desde": 2015,
+      "hasta": null,
+      "texto": "Después de dos discos de estudio bajan a la cueva en 2019. Vuelven en 2025 con *Menedék*.[^mb-torzs][^bc-tukor]",
+      "discos": [
+        "tukor"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5PBanZ2GL5iLXvhPCzQaJJ",
+  "ids": {
+    "musicbrainz": "44c55030-b8da-48e3-bfc8-ecf5ab5c71f5"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-torzs",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-tukor",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-tukor",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "in-inertia",
+  "nombre": "In Inertia",
+  "enfoque": "instrumental",
+  "ciudad": "Yakarta",
+  "pais": "Indonesia",
+  "actividad": [
+    {
+      "desde": 2020,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Un dúo de Yakarta que resume su idea en una línea: dos personas evocando buenos recuerdos. Post-rock suave, con mucho ambient.",
+  "integrantes": [],
+  "integrantesNota": "Se presentan solo como un dúo; no encontramos sus nombres.",
+  "discoClave": {
+    "disco": "to-whom-it-may-concern",
+    "explicacion": "Diez temas breves y luminosos. Es el que ellos presentan como su primer disco largo.[^bc-to-whom]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos personas",
+      "desde": 2020,
+      "hasta": null,
+      "texto": "Debutan a fines de 2020 con *Efflorescence* y vuelven cinco años después.[^mb-in-inertia][^bc-to-whom]",
+      "discos": [
+        "efflorescence",
+        "to-whom-it-may-concern"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3MX16NmW4sAb3qxfGQTvlt",
+  "ids": {
+    "musicbrainz": "2d9ae6b6-7113-4e9a-9346-4b7e1b6a6fba"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-in-inertia",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-to-whom",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

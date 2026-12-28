@@ -1,0 +1,115 @@
+{
+  "id": "i-hear-sirens",
+  "nombre": "I Hear Sirens",
+  "enfoque": "instrumental",
+  "ciudad": "Salt Lake City",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2005,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Una banda de mar en una ciudad sin mar. Teclados, samples y guitarras que crecen, con once años entre un disco y el otro.",
+  "integrantes": [
+    {
+      "nombre": "Daved Harris",
+      "instrumento": "guitarra, bajo",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "David Qualls",
+      "instrumento": "batería, samplers",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Eric Olofson",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Wes Johnson",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Adrienne Robson",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "beyond-the-sea",
+    "explicacion": "Un naufragio contado en ocho partes, desde \"O Failing Vessel, Brave the Violent Sea\".[^dg-beyond-the-sea]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos discos",
+      "desde": 2005,
+      "hasta": null,
+      "texto": "Se forman en el otoño de 2005. *Stella Mori*, de 2020, lo hacen Harris y Qualls.[^dga-i-hear-sirens][^dg-stella-mori]",
+      "discos": [
+        "beyond-the-sea",
+        "stella-mori"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2KOMKD4NveC92pilzckUTf",
+  "ids": {
+    "musicbrainz": "b5b1637b-3775-4f84-b39c-274184f8e2b6"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-i-hear-sirens",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-i-hear-sirens",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-beyond-the-sea",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-stella-mori",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

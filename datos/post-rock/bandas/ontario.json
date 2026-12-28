@@ -1,0 +1,94 @@
+{
+  "id": "ontario",
+  "nombre": "Ontario",
+  "enfoque": "instrumental",
+  "ciudad": "Montevideo",
+  "pais": "Uruguay",
+  "actividad": [
+    {
+      "desde": 2017,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Un disco de dos temas, hecho en casa y muy a mano. Uno se llama \"Glasgow 5\", por si quedaban dudas de dónde viene la idea.",
+  "integrantes": [
+    {
+      "nombre": "Pablo Balmelli",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mateo Flores",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Luis Meyer",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Pablo Velázquez",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Su página da los nombres, pero no qué toca cada uno.",
+  "discoClave": {
+    "disco": "tipico",
+    "explicacion": "Es lo único que editaron. Lo grabó y mezcló Mateo Flores, que además toca en la banda.[^bc-tipico]"
+  },
+  "etapas": [
+    {
+      "titulo": "Blastoff Records",
+      "desde": 2017,
+      "hasta": null,
+      "texto": "Graban entre octubre y noviembre de 2017 y lo publican en julio del año siguiente.[^bc-tipico]",
+      "discos": [
+        "tipico"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2v6PawvEouioJaB4w3u1nI",
+  "ids": {
+    "musicbrainz": "a8c9a984-3995-44c4-97e4-97898d954299"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-ontario",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-tipico",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

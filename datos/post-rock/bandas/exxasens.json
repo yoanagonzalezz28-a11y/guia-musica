@@ -1,0 +1,110 @@
+{
+  "id": "exxasens",
+  "nombre": "Exxasens",
+  "enfoque": "instrumental",
+  "ciudad": "Barcelona",
+  "pais": "España",
+  "actividad": [
+    {
+      "desde": 2007,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Post-rock con el casco puesto: planetas, agujeros negros y viajes en órbita. Lo empezó solo Jordi Ruiz y en 2011 se volvió banda.",
+  "integrantes": [
+    {
+      "nombre": "Jordi Ruiz",
+      "instrumento": "guitarra, programación",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Carles Sucarrats",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Xavi Olmos",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Cristian Mira",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Es la formación de *Infinitum*. La banda cambió varias veces desde 2011.",
+  "discoClave": {
+    "disco": "le-voyage",
+    "explicacion": "Ruiz lo hizo casi entero en su propio estudio, a partir de junio de 2020. Los tres primeros temas son un solo viaje a la Luna.[^bc-le-voyage]"
+  },
+  "etapas": [
+    {
+      "titulo": "Barcelona, espacio exterior",
+      "desde": 2007,
+      "hasta": null,
+      "texto": "De proyecto personal a grupo estable. *Infinitum* se graba con los cuatro en 7Barbas Studio, a principios de 2024.[^dga-exxasens][^bc-infinitum]",
+      "discos": [
+        "le-voyage",
+        "infinitum"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/7935eVYpj7jQM3mRJ3kGeX",
+  "ids": {
+    "musicbrainz": "21d6ac38-3c81-4979-a8fd-222f37cef8f7"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-exxasens",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-exxasens",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-infinitum",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-le-voyage",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-infinitum",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

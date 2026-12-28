@@ -1,0 +1,80 @@
+{
+  "id": "aspasia",
+  "nombre": "Aspasia",
+  "enfoque": "instrumental",
+  "ciudad": "Santiago",
+  "pais": "Chile",
+  "actividad": [
+    {
+      "desde": 2006,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "El proyecto de Milo Sepúlveda, que por un tiempo fue banda. Cruza punk y post-rock con poemas y discursos anticapitalistas.",
+  "integrantes": [
+    {
+      "nombre": "Milo Sepúlveda",
+      "instrumento": "composición, varios instrumentos",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "También firma como Milenko Sepúlveda.",
+  "discoClave": {
+    "disco": "la-extension-de-tu-silencio",
+    "explicacion": "El disco más completo: diez temas, con \"La rueda que sigue girando después de la catástrofe\" como pieza larga.[^bc-la-extension]"
+  },
+  "etapas": [
+    {
+      "titulo": "Solo y acompañado",
+      "desde": 2006,
+      "hasta": null,
+      "texto": "Empieza en 2006 y entre 2011 y 2012 suma una banda. En 2020 comparte un disco con Beatrice Beatrice.[^dga-aspasia][^bc-aspasia-beatrice]",
+      "discos": [
+        "la-extension-de-tu-silencio",
+        "aspasia-beatrice-beatrice"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0DX1LunlfYygBjd9lCvryL",
+  "ids": {
+    "musicbrainz": "eafa6bda-3b7f-4660-953b-a2c11f60a574"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-aspasia",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-aspasia",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-aspasia-beatrice",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-la-extension",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-la-extension-de-tu-silencio",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

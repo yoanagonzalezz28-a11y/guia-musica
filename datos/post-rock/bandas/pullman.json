@@ -1,0 +1,109 @@
+{
+  "id": "pullman",
+  "nombre": "Pullman",
+  "enfoque": "instrumental",
+  "ciudad": "Chicago",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1997,
+      "hasta": 2002
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "resumen": "Gente de Tortoise, Come y Rex sentada en ronda con guitarras acústicas. Ni batería ni enchufes: el Chicago más íntimo.",
+  "integrantes": [
+    {
+      "nombre": "Doug McCombs",
+      "instrumento": "guitarra, bajo",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Bundy K. Brown",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Chris Brokaw",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Curtis Harvey",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Tim Barnes",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2002
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "turnstyles-and-junkpiles",
+    "explicacion": "Tocado en vivo a dos pistas, con dos micrófonos. La revista *Fact* lo puso tercero en su lista de los mejores discos de post-rock.[^wp-turnstyles-and-junkpiles]"
+  },
+  "etapas": [
+    {
+      "titulo": "Cuatro guitarras",
+      "desde": 1997,
+      "hasta": 2002,
+      "texto": "Graban en noviembre de 1997. David Pajo pasa como invitado, y para el disco siguiente se suma Tim Barnes.[^wp-turnstyles-and-junkpiles][^dga-pullman]",
+      "discos": [
+        "turnstyles-and-junkpiles"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0A0lUT9GeuADdhGPNvieXN",
+  "ids": {
+    "musicbrainz": "114091b0-a9eb-4852-86a5-4e1644fc2fee"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-pullman",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-pullman",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-turnstyles-and-junkpiles",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

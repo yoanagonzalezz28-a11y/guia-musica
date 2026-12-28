@@ -1,0 +1,114 @@
+{
+  "id": "tangled-thoughts-of-leaving",
+  "nombre": "Tangled Thoughts of Leaving",
+  "enfoque": "instrumental",
+  "ciudad": "Perth",
+  "pais": "Australia",
+  "actividad": [
+    {
+      "desde": 2008,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "Un piano metido en una banda de metal, con mucho de jazz y poco de aviso previo.",
+  "integrantes": [
+    {
+      "nombre": "Aaron Pollard",
+      "instrumento": "piano, sintetizador",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Luke Pollard",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Andrew McDonald",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Ben Stacy",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2020
+        }
+      ]
+    },
+    {
+      "nombre": "Paul Briggs",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Gracie Smith",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2021,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "yield-to-despair",
+    "explicacion": "Cinco temas y setenta minutos. El piano no acompaña: discute.[^dg-yield-to-despair]"
+  },
+  "etapas": [
+    {
+      "titulo": "Perth",
+      "desde": 2008,
+      "hasta": null,
+      "texto": "Publican desde 2008 y compartieron un disco con sleepmakeswaves. *Yield to Despair* les lleva todo 2014.[^mb-tangled-thoughts-of-leaving][^dg-yield-to-despair]",
+      "discos": [
+        "yield-to-despair"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/7aCP1CFpLZgENCypyffjuI",
+  "ids": {
+    "musicbrainz": "7fae0c34-ab62-444e-97b9-c8867292ac56"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-tangled-thoughts-of-leaving",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-yield-to-despair",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

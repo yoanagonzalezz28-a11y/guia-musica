@@ -1,0 +1,114 @@
+{
+  "id": "overhead-the-albatross",
+  "nombre": "Overhead, the Albatross",
+  "enfoque": "instrumental",
+  "ciudad": "Dublín",
+  "pais": "Irlanda",
+  "actividad": [
+    {
+      "desde": 2009,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Seis dublineses: tres guitarras, bajo, teclado y batería. Su disco de 2024 es una despedida.",
+  "integrantes": [
+    {
+      "nombre": "Vinny Casey",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Luke Daly",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Stevie Darragh",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Joe Panama",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "David Morys Prendergast",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Ben Garrett",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "i-leave-you-this",
+    "explicacion": "Dedicado a la memoria de Paul Lynch y John Daly. Uno de los temas lleva el nombre de Lynch y dura diez minutos.[^dg-i-leave-you-this]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dublín",
+      "desde": 2009,
+      "hasta": null,
+      "texto": "Tocan desde 2009. Prendergast graba el disco y lo produce junto a Luke Daly.[^mb-overhead-the-albatross][^dg-i-leave-you-this]",
+      "discos": [
+        "i-leave-you-this"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6LvUT0nQphy4BzdzKbdOpx",
+  "ids": {
+    "musicbrainz": "2e125116-c2aa-4e53-8439-f8d85f8ea8e0"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-overhead-the-albatross",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-i-leave-you-this",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

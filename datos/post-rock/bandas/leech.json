@@ -1,0 +1,120 @@
+{
+  "id": "leech",
+  "nombre": "Leech",
+  "enfoque": "instrumental",
+  "ciudad": null,
+  "pais": "Suiza",
+  "actividad": [
+    {
+      "desde": 1996,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Empezaron en 1996, antes de que el estilo tuviera molde. Temas largos y un sello propio que se llama Instarmental.",
+  "integrantes": [
+    {
+      "nombre": "Dave Hofmann",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Marcel Meyer",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Urs Meyer",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Serge Olar",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tobias Schläfli",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Stefan Hell",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Discogs y MusicBrainz dan los nombres, pero no qué toca cada uno ni desde cuándo.",
+  "discoClave": {
+    "disco": "if-we-get-there",
+    "explicacion": "Diez temas y más de una hora y cuarto. Hofmann lo produjo, lo grabó y lo mezcló.[^dg-if-we-get-there]"
+  },
+  "etapas": [
+    {
+      "titulo": "Segunda época",
+      "desde": 2007,
+      "hasta": null,
+      "texto": "Después de siete años sin disco nuevo sale *The Stolen View*. El siguiente tarda cinco.[^mb-leech][^dg-the-stolen-view][^dg-if-we-get-there]",
+      "discos": [
+        "the-stolen-view",
+        "if-we-get-there"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/21DtKSgtPS1mEUQsSl6y6Y",
+  "ids": {
+    "musicbrainz": "2b1c3cff-462b-4c42-aa6c-5b48d1e9073e"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-leech",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-the-stolen-view",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-if-we-get-there",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

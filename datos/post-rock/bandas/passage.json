@@ -1,0 +1,70 @@
+{
+  "id": "passage",
+  "nombre": "Passage",
+  "enfoque": "instrumental",
+  "ciudad": "Quebec",
+  "pais": "Canadá",
+  "actividad": [
+    {
+      "desde": 2001,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Entre el rock progresivo instrumental, el post-rock y el ambient. Después de un primer disco en 2005 pasaron doce años callados.",
+  "integrantes": [
+    {
+      "nombre": "Luc Gaulin",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "MusicBrainz nombra a Luc Gaulin. Su página no dice quiénes tocan.",
+  "discoClave": {
+    "disco": "voyage",
+    "explicacion": "Una vida entera en seis temas, del despertar (\"L'Éveil\") a la muerte (\"Trépas\").[^bc-passage-voyage]"
+  },
+  "etapas": [
+    {
+      "titulo": "El regreso",
+      "desde": 2001,
+      "hasta": null,
+      "texto": "Existen desde 2001. Vuelven en 2017 y desde 2022 publican seguido: *Voyage*, *Oblique*, *Crystal*, *Miroirs* y *L'Absence*.[^mb-passage][^bc-passage-miroirs]",
+      "discos": [
+        "voyage",
+        "miroirs"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4O1m8KAkePVVsJPdh86TqV",
+  "ids": {
+    "musicbrainz": "4ce7f2c2-d78d-4cbb-b373-7afcd30d2ddd"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-passage",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-passage-miroirs",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-passage-voyage",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

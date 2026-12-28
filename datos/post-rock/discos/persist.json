@@ -1,0 +1,115 @@
+{
+  "id": "persist",
+  "titulo": "Persist",
+  "credito": "Our Last Hope Lost Hope",
+  "lideres": [
+    "our-last-hope-lost-hope"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2011,
+    "hasta": 2011,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2011,
+    "detalle": "29 de noviembre de 2011"
+  },
+  "sello": "Edición propia",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "David Bolin",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Anders Widd",
+      "instrumento": "guitarra, bajo, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Stephan Brian",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
+  "corrientes": [
+    "crescendo"
+  ],
+  "comentario": [
+    "Ocho años después, piezas más cortas y encadenadas. \"Kortege\" abre a paso de cortejo y varios temas se pegan entre sí."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7qSUYnux98SFwUU4bTbOah"
+  },
+  "ids": {
+    "musicbrainz": "330b8454-2b06-478e-b325-482c42557151"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "El Bandcamp de la banda da el 29 de noviembre de 2011; MusicBrainz, el 16 de diciembre."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "bc-persist",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-our-last-hope-lost-hope",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Kortege",
+      "duracion": 515
+    },
+    {
+      "titulo": "A Woodland Passus / Places to Dream",
+      "duracion": 487
+    },
+    {
+      "titulo": "Flickering Illuminations (+Falling)",
+      "duracion": 188
+    },
+    {
+      "titulo": "Dagsvärk / The Underpass",
+      "duracion": 182
+    },
+    {
+      "titulo": "The Voice of Open Spaces & Soaring Structures",
+      "duracion": 413
+    },
+    {
+      "titulo": "Sweethearts Revisited",
+      "duracion": 327
+    },
+    {
+      "titulo": "Fog Light Exposure",
+      "duracion": 351
+    },
+    {
+      "titulo": "Knox",
+      "duracion": 181
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "34a95692-6803-40fc-9963-14e923a58f90",
+  "portada": "https://dn710601.ca.archive.org/0/items/mbid-34a95692-6803-40fc-9963-14e923a58f90/mbid-34a95692-6803-40fc-9963-14e923a58f90-12016307031_thumb250.jpg"
+}

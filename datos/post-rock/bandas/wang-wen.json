@@ -1,0 +1,133 @@
+{
+  "id": "wang-wen",
+  "nombre": "Wang Wen",
+  "enfoque": "instrumental",
+  "alias": [
+    "惘闻"
+  ],
+  "ciudad": "Dalian",
+  "pais": "China",
+  "actividad": [
+    {
+      "desde": 1999,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "La gran banda china del género. Vienen de una ciudad de mar y sus discos la nombran seguido, con trompeta y teclados además de las guitarras.",
+  "integrantes": [
+    {
+      "nombre": "Xie Yugang",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Geng Xin",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Xu Zengzheng",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Zhou Lianjiang",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Zhang Yanfeng",
+      "instrumento": "teclados, piano",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Huang Kai",
+      "instrumento": "trompeta, saxo barítono",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "invisible-city",
+    "explicacion": "Lo grabaron en Islandia, en Sundlaugin, el estudio de Sigur Rós. La trompeta de Huang Kai pasa a ser una voz más.[^dg-invisible-city]"
+  },
+  "etapas": [
+    {
+      "titulo": "En casa",
+      "desde": 1999,
+      "hasta": 2016,
+      "texto": "Se arman en Dalian en 1999. *Eight Horses* lo registra An Jiguo, y en 2016 *Sweet Home, Go!* junta tres temas de más de trece minutos.[^mb-wang-wen][^dg-eight-horses]",
+      "discos": [
+        "eight-horses",
+        "sweet-home-go"
+      ]
+    },
+    {
+      "titulo": "Con vientos",
+      "desde": 2017,
+      "hasta": null,
+      "texto": "*Invisible City* se graba en Islandia y sale por el sello alemán Pelagic. *100,000 Whys* vuelve a Dalian, con la misma formación.[^dg-invisible-city][^dg-100000-whys]",
+      "discos": [
+        "invisible-city",
+        "100000-whys"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2graYi1dMY9sdPLIZNV2bq",
+  "ids": {
+    "musicbrainz": "b7637cdc-7413-422a-9dc3-3d71a19322ae"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-wang-wen",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-eight-horses",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-invisible-city",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

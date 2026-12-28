@@ -1,0 +1,133 @@
+{
+  "id": "and-so-i-watch-you-from-afar",
+  "nombre": "And So I Watch You From Afar",
+  "enfoque": "instrumental",
+  "alias": [
+    "ASIWYFA",
+    "And So I Watch You from Afar"
+  ],
+  "ciudad": "Belfast",
+  "pais": "Irlanda del Norte",
+  "actividad": [
+    {
+      "desde": 2005,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "El post-rock en versión fiesta: riffs cortos, cambios bruscos y ganas de saltar. La melancolía queda para otros.",
+  "integrantes": [
+    {
+      "nombre": "Rory Friers",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Chris Wee",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tony Wright",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2011
+        }
+      ]
+    },
+    {
+      "nombre": "Niall Kennedy",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Johnny Adger",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2017
+        }
+      ]
+    },
+    {
+      "nombre": "Ewen Friers",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "El año del cambio de bajista es aproximado.",
+  "discoClave": {
+    "disco": "asiwyfa-disco",
+    "explicacion": "El debut, que diez años después salieron a tocar entero. \"Set Guitars to Kill\" resume el plan en cinco minutos.[^wp-asiwyfa-disco]"
+  },
+  "etapas": [
+    {
+      "titulo": "Belfast",
+      "desde": 2005,
+      "hasta": 2010,
+      "texto": "Se forman en 2005 y el primer disco sale por Smalltown America.[^mb-and-so-i-watch-you-from-afar][^wp-asiwyfa-disco]",
+      "discos": [
+        "asiwyfa-disco"
+      ]
+    },
+    {
+      "titulo": "Con Niall Kennedy",
+      "desde": 2011,
+      "hasta": null,
+      "texto": "Kennedy reemplaza a Tony Wright. *The Endless Shimmering* es el quinto disco y *Megafauna* el séptimo, ya con Ewen Friers en el bajo.[^mb-and-so-i-watch-you-from-afar][^wp-the-endless-shimmering][^wp-megafauna]",
+      "discos": [
+        "the-endless-shimmering",
+        "megafauna"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/7qKMNwlACMZOUdMG3acwst",
+  "ids": {
+    "musicbrainz": "0fb7d725-4dfd-45d2-944c-6ffa375a142d"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-and-so-i-watch-you-from-afar",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-asiwyfa-disco",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-the-endless-shimmering",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

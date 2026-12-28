@@ -1,0 +1,129 @@
+{
+  "id": "uoh",
+  "nombre": "Uoh!",
+  "enfoque": "instrumental",
+  "ciudad": "Montevideo",
+  "pais": "Uruguay",
+  "actividad": [
+    {
+      "desde": 2007,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Montevideanos que se definen como mayormente instrumentales y con mucha improvisación. Siete personas en su último disco, tres de ellas con guitarra.",
+  "integrantes": [
+    {
+      "nombre": "Pablo Duran",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Marcos Miranda",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Hiram Miranda",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Juan Bra",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Miguel Recalde",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Ignacio Colom",
+      "instrumento": "percusión",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dardo Marcher",
+      "instrumento": "sintetizadores",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Es la formación de *Umo*. No encontramos quién tocó en el primer disco.",
+  "discoClave": {
+    "disco": "umo",
+    "explicacion": "El grupo grande, más saxo, trompeta, violonchelo y un bombo legüero. Lo masterizó Harris Newman, en Montreal.[^bc-umo]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos discos",
+      "desde": 2007,
+      "hasta": null,
+      "texto": "Tocan desde 2007. El primero salió en 200 copias numeradas, con cajas armadas a mano; el segundo, en 2018, se grabó en Estudio Modulo.[^mb-uoh][^bc-uoh-pa][^bc-umo]",
+      "discos": [
+        "uoh-pa",
+        "umo"
+      ]
+    }
+  ],
+  "ids": {
+    "musicbrainz": "19cffb63-e5b3-49e4-a64b-c269e94a3212"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-uoh",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-uoh-pa",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-umo",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

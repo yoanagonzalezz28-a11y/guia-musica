@@ -1,0 +1,115 @@
+{
+  "id": "fenice",
+  "titulo": "Fenice",
+  "credito": "Ronin",
+  "lideres": [
+    "ronin"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2012,
+    "hasta": 2012,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2012,
+    "detalle": "20 de enero de 2012"
+  },
+  "sello": "Santeria",
+  "catalogo": "SAN057",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "ingenieria": "Tommaso Colliva (mezcla)",
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Bruno Dorella",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Nicola Ratti",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Paolo Mongardi",
+      "instrumento": "batería, percusión"
+    }
+  ],
+  "corrientes": [
+    "neoclasico-dark-jazz"
+  ],
+  "comentario": [
+    "Más eléctrico, con baterista nuevo. Se animan a \"It Was a Very Good Year\", el clásico que cantaba Sinatra."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3GSJnliEKPH65rHXnhnvTL"
+  },
+  "ids": {
+    "musicbrainz": "6c9f0658-5393-4450-8eba-70231bf85bad",
+    "discogsMaster": "411049",
+    "wikidata": "Q16555650"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "dg-fenice",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-ronin",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Spade",
+      "duracion": 314
+    },
+    {
+      "titulo": "Benevento",
+      "duracion": 284
+    },
+    {
+      "titulo": "Selce",
+      "duracion": 317
+    },
+    {
+      "titulo": "Jambiya",
+      "duracion": 267
+    },
+    {
+      "titulo": "Fenice",
+      "duracion": 301
+    },
+    {
+      "titulo": "It Was a Very Good Year",
+      "duracion": 308
+    },
+    {
+      "titulo": "Gentlemen Only",
+      "duracion": 133
+    },
+    {
+      "titulo": "Nord",
+      "duracion": 298
+    },
+    {
+      "titulo": "Conjure Men",
+      "duracion": 243
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "130b7de2-169c-4a25-8eac-a47f4cfec6bc"
+}

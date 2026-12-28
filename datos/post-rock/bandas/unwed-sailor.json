@@ -1,0 +1,119 @@
+{
+  "id": "unwed-sailor",
+  "nombre": "Unwed Sailor",
+  "enfoque": "instrumental",
+  "ciudad": "Seattle",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1998,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "resumen": "Johnathon Ford compone desde el bajo y todo lo demás se acomoda alrededor. Los compañeros cambian; el bajo sigue adelante.",
+  "integrantes": [
+    {
+      "nombre": "Johnathon Ford",
+      "instrumento": "bajo, guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "David Swatzell",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Matthew Putman",
+      "instrumento": "integrante, grabación",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Patrick McGill",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Nic Tse",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2002
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "the-faithful-anchor",
+    "explicacion": "Nueve piezas serenas, con Daniel Burton como músico y técnico de grabación.[^dg-the-faithful-anchor]"
+  },
+  "etapas": [
+    {
+      "titulo": "El ancla",
+      "desde": 1998,
+      "hasta": 2023,
+      "texto": "Ford arma el proyecto en Seattle en 1998. En este disco lo acompañan cuatro músicos.[^mb-unwed-sailor][^dg-the-faithful-anchor]",
+      "discos": [
+        "the-faithful-anchor"
+      ]
+    },
+    {
+      "titulo": "Discos seguidos",
+      "desde": 2024,
+      "hasta": null,
+      "texto": "Con Swatzell y Putman cerca salen *Underwater Over There*, en 2024, y *Cruel Entertainment*, en 2025.[^dg-underwater-over-there][^dg-cruel-entertainment]",
+      "discos": [
+        "underwater-over-there",
+        "cruel-entertainment"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/7kkPAVpkDYfXCSDzaRk6IU",
+  "ids": {
+    "musicbrainz": "d67a52a0-568e-4382-a8dc-79fdf71351ea"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-unwed-sailor",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-the-faithful-anchor",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-underwater-over-there",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

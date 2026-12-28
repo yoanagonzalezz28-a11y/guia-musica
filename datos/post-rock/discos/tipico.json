@@ -1,0 +1,99 @@
+{
+  "id": "tipico",
+  "titulo": "Típico",
+  "credito": "Ontario",
+  "lideres": [
+    "ontario"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2017,
+    "hasta": 2017,
+    "detalle": "Octubre y noviembre de 2017"
+  },
+  "edicion": {
+    "anio": 2018,
+    "detalle": "3 de julio de 2018"
+  },
+  "sello": "Edición propia",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "ingenieria": "Mateo Flores",
+  "estudios": [
+    "Blastoff Records"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Pablo Balmelli",
+      "instrumento": "integrante"
+    },
+    {
+      "musico": null,
+      "nombre": "Mateo Flores",
+      "instrumento": "integrante"
+    },
+    {
+      "musico": null,
+      "nombre": "Luis Meyer",
+      "instrumento": "integrante"
+    },
+    {
+      "musico": null,
+      "nombre": "Pablo Velázquez",
+      "instrumento": "integrante"
+    }
+  ],
+  "personalNota": "No encontramos quién toca cada instrumento en este disco.",
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "\"La Luna\" es corta; \"Glasgow 5\" ocupa casi diez minutos. Trece en total."
+  ],
+  "spotify": {
+    "estado": "fuera",
+    "motivo": "No encontramos este disco en Spotify: el link abre el Bandcamp oficial.",
+    "alternativas": [
+      {
+        "url": "https://ontariouy.bandcamp.com/album/t-pico",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
+  },
+  "ids": {
+    "musicbrainz": "1dfdc7ba-e9ad-4644-b519-915baae6b583"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "bc-tipico",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-ontario",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "La Luna",
+      "duracion": 234
+    },
+    {
+      "titulo": "Glasgow 5",
+      "duracion": 577
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "ee1a469f-029f-4923-8e0e-137859cc62e9",
+  "portada": "https://dn721605.ca.archive.org/0/items/mbid-ee1a469f-029f-4923-8e0e-137859cc62e9/mbid-ee1a469f-029f-4923-8e0e-137859cc62e9-27471850137_thumb250.jpg"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "american-dollar",
+  "nombre": "The American Dollar",
+  "enfoque": "instrumental",
+  "ciudad": "Queens",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2005,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Dos neoyorquinos, teclados y una batería que empuja. Post-rock de bolsillo, limpio y muy melódico.",
+  "integrantes": [
+    {
+      "nombre": "John Emanuele",
+      "instrumento": "batería, teclados, bajo",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Richard Cupolo",
+      "instrumento": "guitarra, teclados, bajo",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "american-dollar-disco",
+    "explicacion": "El debut, apenas un año después de juntarse. \"Everyone Gets Shot\" es el tema largo.[^dg-american-dollar-disco]"
+  },
+  "etapas": [
+    {
+      "titulo": "Queens",
+      "desde": 2005,
+      "hasta": null,
+      "texto": "Se arman en 2005 y entre los dos tocan todo.[^mb-american-dollar][^dg-american-dollar-disco]",
+      "discos": [
+        "american-dollar-disco"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5r4OqYJL7JrtZlffx7FJlb",
+  "ids": {
+    "musicbrainz": "1b06328e-0e57-4ad7-a2a0-d7bbb76733fa"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-american-dollar",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-american-dollar-disco",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

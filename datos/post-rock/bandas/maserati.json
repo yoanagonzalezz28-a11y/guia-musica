@@ -1,0 +1,135 @@
+{
+  "id": "maserati",
+  "nombre": "Maserati",
+  "enfoque": "instrumental",
+  "ciudad": "Athens",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2000,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Dos guitarras con eco y una batería que no frena nunca. Es música para manejar de noche, como promete el nombre.",
+  "integrantes": [
+    {
+      "nombre": "Coley Dennis",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Matt Cherry",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Steve Scarborough",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Phil Horan",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2004
+        }
+      ]
+    },
+    {
+      "nombre": "Jerry Fuchs",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Chris McNeal",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mike Albanese",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "inventions-for-the-new-season",
+    "explicacion": "El gran disco con Jerry Fuchs en la batería. \"Show Me the Season\" terminó en la publicidad de un proyecto de Xbox.[^wp-inventions-for-the-new-season][^mb-maserati]"
+  },
+  "etapas": [
+    {
+      "titulo": "Con Jerry Fuchs",
+      "desde": 2000,
+      "hasta": 2009,
+      "texto": "Fuchs entra en 2005. Después de su muerte pasan tres años hasta el baterista siguiente.[^mb-maserati][^dga-maserati]",
+      "discos": [
+        "inventions-for-the-new-season"
+      ]
+    },
+    {
+      "titulo": "Después",
+      "desde": 2010,
+      "hasta": null,
+      "texto": "Siguen Dennis y Cherry, con Chris McNeal en el bajo y Mike Albanese en la batería desde 2012.[^mb-maserati]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4qQyS8N0BHNkGQRi8xsha8",
+  "ids": {
+    "musicbrainz": "964399c3-a4cd-4604-86d5-8051322705b9"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-maserati",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-maserati",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-inventions-for-the-new-season",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

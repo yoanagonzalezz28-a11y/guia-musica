@@ -1,0 +1,117 @@
+{
+  "id": "enter-oblivion",
+  "titulo": "Enter Oblivion",
+  "credito": "Glasgow Coma Scale",
+  "lideres": [
+    "glasgow-coma-scale"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2016,
+    "hasta": 2016,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2016,
+    "detalle": "16 de noviembre de 2016"
+  },
+  "sello": "Fluttery",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Piotr Kowalski",
+      "instrumento": "guitarra, programación"
+    },
+    {
+      "musico": null,
+      "nombre": "Marek Kowalski",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Helmes Bode",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
+  "corrientes": [
+    "post-metal"
+  ],
+  "comentario": [
+    "Un mapa raro: cruces del sur, páramos del norte y una llamada desde Venecia. Casi todo dura alrededor de cinco minutos."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6sgBMxYS2sB9NVnSenTKks"
+  },
+  "ids": {
+    "musicbrainz": "399bb9b0-9ec5-4d35-86f1-0558856b8068",
+    "discogsMaster": "1113916"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "El Bandcamp de la banda da el 16 de noviembre de 2016; MusicBrainz, el 12 de diciembre."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "dg-enter-oblivion",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "bc-enter-oblivion",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-glasgow-coma-scale",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Sonda",
+      "duracion": 315
+    },
+    {
+      "titulo": "Southern Crosses",
+      "duracion": 348
+    },
+    {
+      "titulo": "Northern Wastes",
+      "duracion": 402
+    },
+    {
+      "titulo": "Venice Calling",
+      "duracion": 282
+    },
+    {
+      "titulo": "Ghost Not Found",
+      "duracion": 312
+    },
+    {
+      "titulo": "Silent Bird",
+      "duracion": 530
+    },
+    {
+      "titulo": "Birthland",
+      "duracion": 486
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "c65be3cd-3d04-4f71-97db-43b2b3c203b7",
+  "portada": "https://dn711009.ca.archive.org/0/items/mbid-c65be3cd-3d04-4f71-97db-43b2b3c203b7/mbid-c65be3cd-3d04-4f71-97db-43b2b3c203b7-15781747258_thumb250.jpg"
+}

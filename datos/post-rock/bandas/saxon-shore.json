@@ -1,0 +1,122 @@
+{
+  "id": "saxon-shore",
+  "nombre": "Saxon Shore",
+  "enfoque": "instrumental",
+  "ciudad": "Filadelfia",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2001,
+      "hasta": 2009
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "La banda de post-rock donde tocaba la batería Josh Tillman, años antes de convertirse en Father John Misty.",
+  "integrantes": [
+    {
+      "nombre": "Matt Doty",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Josh Tillman",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2004
+        }
+      ]
+    },
+    {
+      "nombre": "Zach Tillman",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": 2004
+        }
+      ]
+    },
+    {
+      "nombre": "Oliver Chapoy",
+      "instrumento": "guitarra, piano, sintetizador",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Stephen Roessner",
+      "instrumento": "batería, vibráfono",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Will Stichter",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2009
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "be-a-bright-blue",
+    "explicacion": "El primero, armado entre Doty y Tillman y publicado en el sello del propio Doty.[^wp-saxon-shore]"
+  },
+  "etapas": [
+    {
+      "titulo": "El dúo",
+      "desde": 2001,
+      "hasta": 2004,
+      "texto": "Doty y Tillman escriben juntos. Cuando Tillman se muda a Seattle, siguen por correo.[^wp-saxon-shore]",
+      "discos": [
+        "be-a-bright-blue"
+      ]
+    },
+    {
+      "titulo": "El cuarteto",
+      "desde": 2004,
+      "hasta": 2009,
+      "texto": "Con Chapoy, Roessner y Stichter hacen dos discos largos más y cierran en 2009.[^wp-saxon-shore]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6aGxmrOqjSpDGvIJdId29O",
+  "ids": {
+    "musicbrainz": "d58ceb70-6329-432c-9a87-799e66792475",
+    "wikipedia": "Saxon_Shore_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-saxon-shore",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-saxon-shore",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

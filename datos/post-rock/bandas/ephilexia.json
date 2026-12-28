@@ -1,0 +1,95 @@
+{
+  "id": "ephilexia",
+  "nombre": "Ephilexia",
+  "enfoque": "instrumental",
+  "ciudad": "Veszprém",
+  "pais": "Hungría",
+  "actividad": [
+    {
+      "desde": 2017,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Gábor Károlyi hace todo solo, con el bajo adelante. Empezó cerca del ambient y fue sumando nervio, math rock y algo de jazz.",
+  "integrantes": [
+    {
+      "nombre": "Gábor Károlyi",
+      "instrumento": "bajo, todos los instrumentos",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "También toca el bajo en Silent Island.",
+  "discoClave": {
+    "disco": "soul-eater",
+    "explicacion": "El más juguetón. En \"Kitchen Jazz\" y \"Butterfly\" invita al guitarrista János Fenyvesi.[^bc-soul-eater]"
+  },
+  "etapas": [
+    {
+      "titulo": "Primeros discos",
+      "desde": 2017,
+      "hasta": 2019,
+      "texto": "Arranca en 2017. *Hope Is Our God* lo mezcla su compatriota Black Hill.[^dga-ephilexia][^dg-hope-is-our-god]",
+      "discos": [
+        "hope-is-our-god",
+        "pray-for-our-parents"
+      ]
+    },
+    {
+      "titulo": "Todo en casa",
+      "desde": 2020,
+      "hasta": null,
+      "texto": "Escribe, toca, mezcla y masteriza sin ayuda.[^bc-car-crash][^bc-soul-eater]",
+      "discos": [
+        "car-crash-lullabies",
+        "soul-eater"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1LjnInkUDiAk1nEiT7oYSq",
+  "ids": {
+    "musicbrainz": "29bfcdc2-6ecd-4751-8111-783d6bf3fdcb"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-ephilexia",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-ephilexia",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-car-crash",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-soul-eater",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-hope-is-our-god",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-car-crash-lullabies",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

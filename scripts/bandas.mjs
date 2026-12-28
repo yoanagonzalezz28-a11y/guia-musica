@@ -26,7 +26,7 @@ export function paginaBanda({ g, m, ctx, discos, enfoque, URL, esc, unir, largoT
   const mini = id => { const d = g.por.disco.get(id); return `<li><a href="${ctx.a(URL.disco(d.id))}">${tapaDe(d)}<strong>${esc(d.titulo)}</strong><span>${d.edicion.anio}${d.formato === 'EP' ? ' · EP' : ''}</span></a></li>`; };
   return `<div style="${tintaVars(g.por.corriente.get(m.corrientes[0]))}">
       <header class="heroe-musico heroe-banda">
-        <p class="heroe-anios dato">${esc([m.ciudad, m.pais].join(', '))} · ${aniosDe(m.actividad)}</p>
+        <p class="heroe-anios dato">${esc([m.ciudad, m.pais].filter(Boolean).join(', '))} · ${aniosDe(m.actividad)}</p>
         <h1 style="--largo:${largoTitular(m.nombre)}">${esc(m.nombre)}</h1>
         <p class="heroe-datos">${m.corrientes.length === 1 ? 'Corriente' : 'Corrientes'}: ${unir(m.corrientes.map(c => enlaceCorriente(ctx, c)))}.${enfoque ? ` Enfoque: ${esc(enfoque.toLowerCase())}.` : ''}</p>
         <div class="afiche-banda" aria-hidden="true"></div>

@@ -1,0 +1,110 @@
+{
+  "id": "solstice",
+  "titulo": "Solstice",
+  "credito": "Astralia",
+  "lideres": [
+    "astralia"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2017,
+    "hasta": 2017,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2017,
+    "detalle": "22 de abril de 2017"
+  },
+  "sello": "Edición propia",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "ingenieria": "Albert Clemente",
+  "estudios": [
+    "Music Lan",
+    "Oido, Barcelona"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Roger Guzmán",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Jordi Guzmán",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Albert Clemente",
+      "instrumento": "bajo"
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "comentario": [
+    "De \"Exhale\" a \"Solstice\", un disco que respira hondo. \"Abyss of Light\" es el punto medio, y el tema final roza los diez minutos."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6wDxCQ0sSyt1zCvfnlz754"
+  },
+  "ids": {
+    "musicbrainz": "2cfe926d-b5b7-4766-9c20-bf18e6d99dbc",
+    "discogsMaster": "1170270"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "dg-solstice",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-astralia",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Exhale",
+      "duracion": 527
+    },
+    {
+      "titulo": "Out of Nothing",
+      "duracion": 516
+    },
+    {
+      "titulo": "The Örnen",
+      "duracion": 347
+    },
+    {
+      "titulo": "Abyss of Light",
+      "duracion": 392
+    },
+    {
+      "titulo": "Detachment",
+      "duracion": 522
+    },
+    {
+      "titulo": "Farewell and Encounter",
+      "duracion": 478
+    },
+    {
+      "titulo": "Solstice",
+      "duracion": 580
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "542587c9-61e4-4f69-9758-b01f9111dcf6",
+  "portada": "https://dn710601.ca.archive.org/0/items/mbid-542587c9-61e4-4f69-9758-b01f9111dcf6/mbid-542587c9-61e4-4f69-9758-b01f9111dcf6-16561026319_thumb250.jpg"
+}

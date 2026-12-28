@@ -1,0 +1,110 @@
+{
+  "id": "mouse-on-the-keys",
+  "nombre": "mouse on the keys",
+  "enfoque": "instrumental",
+  "ciudad": "Tokio",
+  "pais": "Japón",
+  "actividad": [
+    {
+      "desde": 2006,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "neoclasico-dark-jazz"
+  ],
+  "resumen": "Dos teclados y una batería. Piano minimalista tocado con la energía de una banda de rock, a un paso del jazz.",
+  "integrantes": [
+    {
+      "nombre": "Akira Kawasaki",
+      "instrumento": "batería, piano",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Atsushi Kiyota",
+      "instrumento": "piano, teclados",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Daisuke Niitome",
+      "instrumento": "piano, teclados",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Takumi Shiroeda",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Kenji Honzawa",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "an-anxious-object",
+    "explicacion": "Nueve temas cortos y tensos. La trompeta y el saxo soprano aparecen lo justo.[^dg-an-anxious-object]"
+  },
+  "etapas": [
+    {
+      "titulo": "Tres en los teclados y la batería",
+      "desde": 2006,
+      "hasta": null,
+      "texto": "Kawasaki y Kiyota arman el grupo en 2006. Takaaki Mino, de toe, coproduce el primer disco largo.[^dga-mouse-on-the-keys][^dg-an-anxious-object]",
+      "discos": [
+        "an-anxious-object",
+        "midnight"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6NVzd3Lv9yMFIf1bsXNLIp",
+  "ids": {
+    "musicbrainz": "6a8744ac-5206-4d4d-84f0-78fc06924a8f"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-mouse-on-the-keys",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-mouse-on-the-keys",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-an-anxious-object",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

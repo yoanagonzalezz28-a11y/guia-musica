@@ -1,0 +1,119 @@
+{
+  "id": "ritmos-en-cruz",
+  "titulo": "Ritmos en cruz",
+  "credito": "La Ciencia Simple",
+  "lideres": [
+    "la-ciencia-simple"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2022,
+    "hasta": 2022,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2022,
+    "detalle": "25 de octubre de 2022"
+  },
+  "sello": "Edición propia",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "John McEntire"
+  ],
+  "ingenieria": "John McEntire",
+  "estudios": [
+    "Flora, Portland",
+    "Soma, Portland (mezcla)"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Rienzi Valencia",
+      "instrumento": "guitarra, sintetizador, teclados"
+    },
+    {
+      "musico": null,
+      "nombre": "Edgar Sandoval",
+      "instrumento": "guitarra, sintetizador, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Tomás Cornejo",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Gonzalo Valencia",
+      "instrumento": "batería, percusión, samplers, sintetizador, glockenspiel"
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Ocho temas con capas de sintetizador y percusión analógica. \"Aphex\" y \"Cruz del Sur\" marcan los dos polos: la máquina y el cielo de casa."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5CsRl4RkZgEPOrT9rH05KE"
+  },
+  "ids": {
+    "musicbrainz": "07cfdb61-187a-456c-adec-352088284169"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "dg-ritmos-en-cruz",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-la-ciencia-simple",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Ultramar",
+      "duracion": null
+    },
+    {
+      "titulo": "Aphex",
+      "duracion": null
+    },
+    {
+      "titulo": "Cruz del sur",
+      "duracion": null
+    },
+    {
+      "titulo": "Niebla",
+      "duracion": null
+    },
+    {
+      "titulo": "Sueño azul",
+      "duracion": null
+    },
+    {
+      "titulo": "Domingo",
+      "duracion": null
+    },
+    {
+      "titulo": "Magnolia",
+      "duracion": null
+    },
+    {
+      "titulo": "Éter",
+      "duracion": null
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "c6f1b0ff-d2e7-464e-b9e4-b00d20ba16e8"
+}

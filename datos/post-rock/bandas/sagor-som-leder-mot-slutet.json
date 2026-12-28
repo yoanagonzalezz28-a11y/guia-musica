@@ -1,0 +1,105 @@
+{
+  "id": "sagor-som-leder-mot-slutet",
+  "nombre": "Sagor som leder mot slutet",
+  "enfoque": "instrumental",
+  "ciudad": "Malmö",
+  "pais": "Suecia",
+  "actividad": [
+    {
+      "desde": 2016,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "\"Cuentos que llevan al final\". Mezclan el peso del post-metal con melodías claras, y numeran los discos.",
+  "integrantes": [
+    {
+      "nombre": "David Ajnered",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jonas Wahlgren",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Henrik Nordmark",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Martin Mileros",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "sagor-ii",
+    "explicacion": "Con violín invitado y dos temas de diez minutos seguidos para empezar.[^dg-sagor-ii]"
+  },
+  "etapas": [
+    {
+      "titulo": "Discos con número",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "Vienen de Malmö. *II* es de 2018; *IV*, de 2026, suma una voz invitada.[^dga-sagor-som-leder-mot-slutet][^dg-sagor-iv]",
+      "discos": [
+        "sagor-ii",
+        "sagor-iv"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5kY2Fa3igsS8RdTJjndNM6",
+  "ids": {
+    "musicbrainz": "d2d993c7-b69a-422c-aa9d-e067800abd08"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-sagor-som-leder-mot-slutet",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-sagor-som-leder-mot-slutet",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-sagor-ii",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-sagor-iv",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

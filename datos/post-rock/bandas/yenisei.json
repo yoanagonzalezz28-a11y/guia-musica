@@ -1,0 +1,110 @@
+{
+  "id": "yenisei",
+  "nombre": "Yenisei",
+  "enfoque": "instrumental",
+  "ciudad": "Cracovia",
+  "pais": "Polonia",
+  "actividad": [
+    {
+      "desde": 2019,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Toman el nombre de un río de Siberia. Guitarras limpias, teclado siempre presente y temas que van al punto.",
+  "integrantes": [
+    {
+      "nombre": "Piotr Grobelny",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Piotr Klaminski",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Grzegorz Cisek",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Michal Gawronski",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Rafal Piniaz",
+      "instrumento": "teclados, sintetizador",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "home",
+    "explicacion": "Seis temas y media hora. \"This Place Was a Shelter\" y \"We Are Saved\" cuentan la historia desde el título.[^dg-home]"
+  },
+  "etapas": [
+    {
+      "titulo": "Cracovia",
+      "desde": 2019,
+      "hasta": null,
+      "texto": "La misma formación graba los dos discos, que edita por su cuenta.[^dg-reflections][^dg-home]",
+      "discos": [
+        "reflections",
+        "home"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/52yQP5wDWyq7o8D7fSVObg",
+  "ids": {
+    "musicbrainz": "790cfa95-53b2-450f-b481-10ff864bec68"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-yenisei",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-reflections",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-home",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

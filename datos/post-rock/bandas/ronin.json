@@ -1,0 +1,116 @@
+{
+  "id": "ronin",
+  "nombre": "Ronin",
+  "enfoque": "instrumental",
+  "ciudad": "Milán",
+  "pais": "Italia",
+  "actividad": [
+    {
+      "desde": 1998,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "neoclasico-dark-jazz"
+  ],
+  "resumen": "Bandas de sonido para películas que no existen. Bruno Dorella, baterista de OvO, deja los palos y toca una guitarra de western.",
+  "integrantes": [
+    {
+      "nombre": "Bruno Dorella",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Nicola Ratti",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Enzo Rotondaro",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2010
+        }
+      ]
+    },
+    {
+      "nombre": "Paolo Mongardi",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Cristian Naldi",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "l-ultimo-re",
+    "explicacion": "La historia de un rey en nueve escenas, que termina con la muerte del cura y la del propio rey.[^dg-l-ultimo-re]"
+  },
+  "etapas": [
+    {
+      "titulo": "Westerns italianos",
+      "desde": 1998,
+      "hasta": null,
+      "texto": "A Dorella se le ocurre en 1998, cuando ve a un grupo acústico esloveno salvar un festival arruinado por la lluvia.[^dga-ronin]",
+      "discos": [
+        "lemming",
+        "l-ultimo-re",
+        "fenice"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1A3Zyv8Oj0Zdbmnbg5ujM6",
+  "ids": {
+    "musicbrainz": "8a02477f-b78d-418c-8470-94d9c06f19ed"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-ronin",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-ronin",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-lemming",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-l-ultimo-re",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

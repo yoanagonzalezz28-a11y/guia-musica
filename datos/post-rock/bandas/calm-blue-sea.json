@@ -1,0 +1,53 @@
+{
+  "id": "calm-blue-sea",
+  "nombre": "The Calm Blue Sea",
+  "enfoque": "instrumental",
+  "ciudad": "Austin",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2007,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Vecinos de Explosions in the Sky en ciudad y en sonido. También compusieron una banda sonora para *Los nibelungos*, la película muda.",
+  "integrantes": [],
+  "integrantesNota": "No encontramos los nombres de los integrantes en las fuentes consultadas.",
+  "discoClave": {
+    "disco": "arrivals-and-departures",
+    "explicacion": "Ocho temas, con una introducción de un minuto y tres que pasan los siete. Lo grabó y mezcló Erik Wofford.[^dg-arrivals-and-departures]"
+  },
+  "etapas": [
+    {
+      "titulo": "Austin",
+      "desde": 2007,
+      "hasta": null,
+      "texto": "Debutan con un EP en 2007. En 2009 graban *Siegfried*, música para la película de Fritz Lang, y en 2012 este disco.[^mb-calm-blue-sea]",
+      "discos": [
+        "arrivals-and-departures"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3PxUpFuOBUAia9E3GywzpI",
+  "ids": {
+    "musicbrainz": "0e16502c-879e-41ce-9e14-7564eec20d96"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-calm-blue-sea",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-arrivals-and-departures",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

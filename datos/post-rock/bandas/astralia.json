@@ -1,0 +1,88 @@
+{
+  "id": "astralia",
+  "nombre": "Astralia",
+  "enfoque": "instrumental",
+  "ciudad": "Barcelona",
+  "pais": "España",
+  "actividad": [
+    {
+      "desde": 2010,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Un trío de La Floresta, en las afueras de Barcelona. Canciones hechas con pocas notas y mucho aire.",
+  "integrantes": [
+    {
+      "nombre": "Roger Guzmán",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jordi Guzmán",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Albert Clemente",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "solstice",
+    "explicacion": "Siete temas de entre seis y diez minutos. Albert Clemente toca el bajo y además lo mezcló.[^dg-solstice]"
+  },
+  "etapas": [
+    {
+      "titulo": "La Floresta",
+      "desde": 2010,
+      "hasta": null,
+      "texto": "Se juntan en noviembre de 2010, después de probar varios estilos. *Solstice* es el tercer disco.[^dga-astralia][^mb-astralia]",
+      "discos": [
+        "solstice"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/16oiOqffDje5ZyoU5F8IBj",
+  "ids": {
+    "musicbrainz": "fb5393ee-9919-4872-b342-e592846c967a"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-astralia",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-astralia",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-solstice",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

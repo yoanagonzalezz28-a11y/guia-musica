@@ -1,0 +1,104 @@
+{
+  "id": "mooncake",
+  "nombre": "Mooncake",
+  "enfoque": "instrumental",
+  "ciudad": "Moscú",
+  "pais": "Rusia",
+  "actividad": [
+    {
+      "desde": 2006,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Dos guitarras, violonchelo, bajo y batería con la cabeza en el espacio. Compartieron un EP con Collapse Under the Empire.",
+  "integrantes": [
+    {
+      "nombre": "Pavel Smirnov",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Eugene Petrov",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Anton Marchenko",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Leonid Kurashov",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Nikolay Bulanov",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Discogs da los nombres y los instrumentos del grupo, pero no quién toca cada uno.",
+  "discoClave": {
+    "disco": "lagrange-points",
+    "explicacion": "Cinco interludios se llaman como los puntos del espacio donde un objeto se queda quieto entre dos cuerpos.[^dg-lagrange-points]"
+  },
+  "etapas": [
+    {
+      "titulo": "Moscú",
+      "desde": 2006,
+      "hasta": null,
+      "texto": "Se forman en agosto de 2006. El primer disco lo venden en sus propios conciertos y después lo edita Fluttery.[^mb-mooncake][^dg-lagrange-points]",
+      "discos": [
+        "lagrange-points"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6DKVucXliE7U2RV52HF1YL",
+  "ids": {
+    "musicbrainz": "c7a38fe5-a167-4511-b5b5-0b8957ba0f7e"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-mooncake",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-lagrange-points",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

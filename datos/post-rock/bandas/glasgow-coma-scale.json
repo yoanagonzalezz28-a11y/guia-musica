@@ -1,0 +1,99 @@
+{
+  "id": "glasgow-coma-scale",
+  "nombre": "Glasgow Coma Scale",
+  "enfoque": "instrumental",
+  "ciudad": "Fráncfort",
+  "pais": "Alemania",
+  "actividad": [
+    {
+      "desde": 2014,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "Una escala médica como nombre y un trío como formación. Guitarra con programación, bajo y batería, con momentos de ambient.",
+  "integrantes": [
+    {
+      "nombre": "Piotr Kowalski",
+      "instrumento": "guitarra, programación",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Marek Kowalski",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Helmes Bode",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": 2016
+        }
+      ]
+    },
+    {
+      "nombre": "Peter Adamowicz",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "enter-oblivion",
+    "explicacion": "Siete temas que van y vienen entre norte y sur, con \"Silent Bird\" y \"Birthland\" como tramo largo del final.[^mb-glasgow-coma-scale]"
+  },
+  "etapas": [
+    {
+      "titulo": "Trío",
+      "desde": 2014,
+      "hasta": null,
+      "texto": "Piotr y Marek Kowalski son la base. Este es el segundo título, después de *Apophenia*.[^dga-glasgow-coma-scale][^mb-glasgow-coma-scale]",
+      "discos": [
+        "enter-oblivion"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3OilnTuGkR6gZKZa0sV8E8",
+  "ids": {
+    "musicbrainz": "5ca3c7f7-370c-4829-98f0-b33ff3cbc584"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-glasgow-coma-scale",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-glasgow-coma-scale",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-enter-oblivion",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

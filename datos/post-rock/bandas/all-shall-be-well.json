@@ -1,0 +1,98 @@
+{
+  "id": "all-shall-be-well",
+  "nombre": "All Shall Be Well",
+  "enfoque": "instrumental",
+  "alias": [
+    "All Shall Be Well (and All Shall Be Well and All Manner of Things Shall Be Well)"
+  ],
+  "ciudad": "Haarlem",
+  "pais": "Países Bajos",
+  "actividad": [
+    {
+      "desde": 2010,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "El nombre completo es *All Shall Be Well (and All Shall Be Well and All Manner of Things Shall Be Well)*. Cada disco se llama como dos colores.",
+  "integrantes": [
+    {
+      "nombre": "Jeroen Burghout",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Vincent van Velde",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Bas Huissen",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Discogs da los nombres, pero no qué toca cada uno.",
+  "discoClave": {
+    "disco": "blauwgeel",
+    "explicacion": "\"Azul amarillo\". Tuvo además un libro de tapa dura de 50 páginas, con dibujos inspirados en cada tema.[^bc-blauwgeel]"
+  },
+  "etapas": [
+    {
+      "titulo": "Colores",
+      "desde": 2010,
+      "hasta": null,
+      "texto": "La serie empieza con *Roodblauw*, en 2011, y sigue con *Blauwgeel*, el EP *Geelzwart* y *Zwartgroen*: cada título retoma un color del anterior.[^bc-zwartgroen]",
+      "discos": [
+        "blauwgeel",
+        "zwartgroen"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5rTe87Iq7oBm6cKlPCjsz0",
+  "ids": {
+    "musicbrainz": "37585a19-f729-408e-9c80-e0cfd9cb1c83"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-all-shall-be-well",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-zwartgroen",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-blauwgeel",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-zwartgroen",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

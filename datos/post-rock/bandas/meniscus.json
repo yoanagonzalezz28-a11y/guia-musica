@@ -1,0 +1,105 @@
+{
+  "id": "meniscus",
+  "nombre": "Meniscus",
+  "enfoque": "instrumental",
+  "ciudad": "Sídney",
+  "pais": "Australia",
+  "actividad": [
+    {
+      "desde": 2005,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Un trío que suena a más gente, con bajo al frente y ritmos que se cruzan. En vivo suman un cuarto integrante que hace las imágenes.",
+  "integrantes": [
+    {
+      "nombre": "Daniel Oreskovic",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Alison Kerjean",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Cameron Brennan",
+      "instrumento": "batería, samplers",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Alex O'Toole",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "refractions",
+    "explicacion": "Más de una hora, con baterista nuevo y temas que llegan a los diez minutos.[^dg-refractions]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos bateristas",
+      "desde": 2005,
+      "hasta": null,
+      "texto": "Cameron Brennan toca en *War of Currents* y Alex O'Toole en *Refractions*. Martin Wong se ocupa de las imágenes.[^dga-meniscus][^dg-war-of-currents][^dg-refractions]",
+      "discos": [
+        "war-of-currents",
+        "refractions"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6h1Z9DOWJlUEN07cR3j1C6",
+  "ids": {
+    "musicbrainz": "390e7751-5fe8-493c-aaae-f4e785ed7a83"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-meniscus",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-meniscus",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-war-of-currents",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-refractions",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

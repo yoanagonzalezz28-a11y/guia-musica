@@ -1,0 +1,79 @@
+{
+  "id": "7000-metros",
+  "titulo": "7000 metros sobre el nivel del mar",
+  "credito": "Parahelio, Droste y Escape From The Machinery",
+  "lideres": [
+    "parahelio"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2017,
+    "hasta": 2017,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2017,
+    "detalle": "13 de noviembre de 2017"
+  },
+  "sello": "La Flor",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "ingenieria": "Rafael Carranza (mezcla)",
+  "estudios": [
+    "La Caldera del Simio"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Parahelio",
+      "instrumento": "temas 1 y 2"
+    },
+    {
+      "musico": null,
+      "nombre": "Droste",
+      "instrumento": "dos temas"
+    },
+    {
+      "musico": null,
+      "nombre": "Escape From The Machinery",
+      "instrumento": "dos temas"
+    }
+  ],
+  "personalNota": "No encontramos quién toca cada instrumento en este disco.",
+  "corrientes": [
+    "post-metal"
+  ],
+  "comentario": [
+    "Tres bandas instrumentales de los Andes, dos temas cada una: Parahelio de Perú, Droste de Chile y Escape From The Machinery de Ecuador. \"Pando\" es el más largo de los limeños."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/14fCt7Y1TLyu2k3pEvDm9g"
+  },
+  "ids": {},
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "El Bandcamp de la banda da el 13 de noviembre de 2017; Spotify, 2018."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "dg-7000-metros",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "bc-7000-metros",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

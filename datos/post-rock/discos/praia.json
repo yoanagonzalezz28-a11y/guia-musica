@@ -1,0 +1,110 @@
+{
+  "id": "praia",
+  "titulo": "Praia",
+  "credito": "ruído/mm",
+  "lideres": [
+    "ruido-mm"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2008,
+    "hasta": 2008,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2008,
+    "detalle": "6 de junio de 2008"
+  },
+  "sello": "Edición propia",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "André Ramiro",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Ricardo Pill",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Giovani Farina",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "João Ninguém",
+      "instrumento": "integrante"
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "comentario": [
+    "Dos temas de nueve minutos, \"Praiera\" y \"A praia\", y en el medio miniaturas como \"Stravinsky sky\", que no llega a dos."
+  ],
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6pRihIXJYQV0eyZCqgm816"
+  },
+  "ids": {
+    "musicbrainz": "f0773319-a216-45db-a0e9-e1d2616e9c22",
+    "discogsMaster": "3276772"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "dg-praia",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-ruido-mm",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Praiera",
+      "duracion": 573
+    },
+    {
+      "titulo": "Sanfona",
+      "duracion": 235
+    },
+    {
+      "titulo": "Novíssima",
+      "duracion": 226
+    },
+    {
+      "titulo": "Caixinha de música",
+      "duracion": 55
+    },
+    {
+      "titulo": "Célula dois",
+      "duracion": 133
+    },
+    {
+      "titulo": "Stravinsky sky",
+      "duracion": 109
+    },
+    {
+      "titulo": "A praia",
+      "duracion": 557
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "5e089a56-acaf-409f-9ac2-be710001b95a",
+  "portada": "https://dn710601.ca.archive.org/0/items/mbid-5e089a56-acaf-409f-9ac2-be710001b95a/mbid-5e089a56-acaf-409f-9ac2-be710001b95a-10085719303_thumb250.jpg"
+}

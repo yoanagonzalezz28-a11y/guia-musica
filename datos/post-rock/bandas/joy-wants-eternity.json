@@ -1,0 +1,115 @@
+{
+  "id": "joy-wants-eternity",
+  "nombre": "Joy Wants Eternity",
+  "enfoque": "instrumental",
+  "ciudad": "Seattle",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2003,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Nació de un aviso que invitaba a hacer paredes de ruido con cualquier instrumento. Fueron quince desconocidos y quedaron cinco.",
+  "integrantes": [
+    {
+      "nombre": "Rob Thompson",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Michael Sterling",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Salvador Huerta",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Daniel Salo",
+      "instrumento": "piano Rhodes, teclados",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Emory Liu",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "you-who-pretend-to-sleep",
+    "explicacion": "El único disco largo. Ocho temas que casi nunca pasan de seis minutos, poco para tres guitarras.[^dg-you-who-pretend-to-sleep]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un sótano de Seattle",
+      "desde": 2003,
+      "hasta": null,
+      "texto": "Las improvisaciones colectivas de 2003 se ordenan en un quinteto. Hacen un disco en 2007 y un EP en 2012, con los mismos cinco.[^dga-joy-wants-eternity][^dg-the-fog-is-rising]",
+      "discos": [
+        "you-who-pretend-to-sleep",
+        "the-fog-is-rising"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4ycYjrk65Tk9G1rhkzGjEy",
+  "ids": {
+    "musicbrainz": "a97b3bb7-aa0c-4889-b236-16ca1b543f98"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-joy-wants-eternity",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-joy-wants-eternity",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-you-who-pretend-to-sleep",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-the-fog-is-rising",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

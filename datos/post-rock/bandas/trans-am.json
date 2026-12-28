@@ -1,0 +1,91 @@
+{
+  "id": "trans-am",
+  "nombre": "Trans Am",
+  "enfoque": "instrumental",
+  "ciudad": "Bethesda",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1990,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "resumen": "Uno de los grupos que inventaron el post-rock a mediados de los noventa. Mezclan Kraftwerk con rock pesado, sin pedir permiso.",
+  "integrantes": [
+    {
+      "nombre": "Philip Manley",
+      "instrumento": "guitarra, bajo, teclados",
+      "periodos": [
+        {
+          "desde": 1990,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Nathan Means",
+      "instrumento": "bajo, teclados, vocoder",
+      "periodos": [
+        {
+          "desde": 1990,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Sebastian Thomson",
+      "instrumento": "batería, teclados",
+      "periodos": [
+        {
+          "desde": 1990,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "volume-x",
+    "explicacion": "El décimo disco, repartido entre San Francisco, Brooklyn y Washington.[^dg-volume-x]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un Casio y Tortoise",
+      "desde": 1990,
+      "hasta": 2000,
+      "texto": "Nacen como banda a distancia entre tres universidades. El debut lo produce John McEntire y salen de gira con Tortoise.[^wp-trans-am]",
+      "discos": []
+    },
+    {
+      "titulo": "Los mismos tres",
+      "desde": 2001,
+      "hasta": null,
+      "texto": "Los tres del comienzo siguen siendo los mismos, casi un cuarto de siglo después.[^wp-trans-am][^dg-volume-x]",
+      "discos": [
+        "volume-x"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1YFIyRFTa7povIpq08DcCA",
+  "ids": {
+    "musicbrainz": "7c5acaaa-3f74-4e16-82b2-f8046fce4338",
+    "wikipedia": "Trans_Am_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-trans-am",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-trans-am",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

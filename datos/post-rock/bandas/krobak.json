@@ -1,0 +1,100 @@
+{
+  "id": "krobak",
+  "nombre": "Krobak",
+  "enfoque": "instrumental",
+  "ciudad": "Kiev",
+  "pais": "Ucrania",
+  "actividad": [
+    {
+      "desde": 2008,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Guitarra, bajo, batería y un violín que lleva la melodía. Temas largos, títulos con historia y grabaciones hechas siempre en su ciudad.",
+  "integrantes": [
+    {
+      "nombre": "Igor Sidorenko",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Marko Nikolyuk",
+      "instrumento": "violín",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Asya Makarova",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Natasha Pirogova",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "nightbound",
+    "explicacion": "Cuatro piezas y un título, \"Marching for the Freedom We Have Lost\", que en la Ucrania de 2016 no necesita explicación.[^dg-nightbound]"
+  },
+  "etapas": [
+    {
+      "titulo": "Cuarteto con violín",
+      "desde": 2013,
+      "hasta": null,
+      "texto": "Los dos discos se graban en LipkyZvukozapys, en Kiev, y los edita la propia banda.[^dg-little-victories][^dg-nightbound]",
+      "discos": [
+        "little-victories",
+        "nightbound"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3NSPUQNQB8sZ4dUdHSGa0Z",
+  "ids": {
+    "musicbrainz": "1f381976-ea4d-47f0-badc-31e2223b382a"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-krobak",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-little-victories",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-nightbound",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

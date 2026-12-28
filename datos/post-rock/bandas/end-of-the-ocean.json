@@ -1,0 +1,124 @@
+{
+  "id": "end-of-the-ocean",
+  "nombre": "The End of the Ocean",
+  "enfoque": "instrumental",
+  "ciudad": "Columbus",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2009,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Dos guitarras y un teclado que brillan más de lo que pesan. De Ohio, lejos de cualquier océano.",
+  "integrantes": [
+    {
+      "nombre": "Kevin Shannon",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Trish Chisholm",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tara Mayer",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Bryan Yost",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2011
+        }
+      ]
+    },
+    {
+      "nombre": "Robby Stillings",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2011
+        }
+      ]
+    },
+    {
+      "nombre": "Jason Han",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Wes Jackson",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "pacific-atlantic",
+    "explicacion": "Lo grabaron en cinco días de nieve, en enero de 2011, en un pueblo de Indiana.[^bc-pacific]"
+  },
+  "etapas": [
+    {
+      "titulo": "Columbus",
+      "desde": 2009,
+      "hasta": null,
+      "texto": "El primer EP avisa con su título: *Calm Seas Don't Make Sailors*. Dos años después sale el primer disco largo.[^mb-end-of-the-ocean][^bc-pacific]",
+      "discos": [
+        "pacific-atlantic"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4AXRViJcT2cJ0x1CxSSldW",
+  "ids": {
+    "musicbrainz": "d717127d-8175-4f87-bcff-d5f55b329b12"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-end-of-the-ocean",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-pacific",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

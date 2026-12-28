@@ -1,0 +1,69 @@
+{
+  "id": "kashiwa-daisuke",
+  "nombre": "Kashiwa Daisuke",
+  "enfoque": "instrumental",
+  "ciudad": "Hiroshima",
+  "pais": "Japón",
+  "actividad": [
+    {
+      "desde": 2006,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Piano, cuerdas y computadora cortados en pedazos y vueltos a armar. También escribió música para cine de animación.",
+  "integrantes": [
+    {
+      "nombre": "Kashiwa Daisuke",
+      "instrumento": "composición, producción, varios instrumentos",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Proyecto de una sola persona, con invitados.",
+  "discoClave": {
+    "disco": "program-music-i",
+    "explicacion": "Solo dos piezas. La segunda se basa en el título de un cuento de Osamu Dazai sobre un amigo que corre para llegar a tiempo.[^dg-program-music-i]"
+  },
+  "etapas": [
+    {
+      "titulo": "De Hiroshima a Tokio",
+      "desde": 2006,
+      "hasta": null,
+      "texto": "Nació en Hiroshima y vive en Tokio. Debuta en 2006 y al año siguiente saca este disco en el sello noble.[^dga-kashiwa-daisuke][^mb-kashiwa-daisuke]",
+      "discos": [
+        "program-music-i"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5sGsy5o8hBSMmDUFTC5Q2P",
+  "ids": {
+    "musicbrainz": "bda64da8-c7b2-40dc-a107-fc3528b5ab8c"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-kashiwa-daisuke",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-kashiwa-daisuke",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-program-music-i",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

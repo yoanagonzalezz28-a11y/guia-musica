@@ -1,0 +1,99 @@
+{
+  "id": "wohl",
+  "nombre": "Wohl",
+  "enfoque": "instrumental",
+  "ciudad": "Guadalajara",
+  "pais": "México",
+  "actividad": [
+    {
+      "desde": 2017,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Cuarteto tapatío entre el math rock y el post-rock. Dicen que la música es su única declaración.",
+  "integrantes": [
+    {
+      "nombre": "Amadeus Hernandez",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Ángel Coronado",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Octavio Ramírez",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Samael Romero",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Su página da los nombres, pero no qué toca cada uno. No encontramos la fecha de inicio: se cuenta desde este disco.",
+  "discoClave": {
+    "disco": "en-vida",
+    "explicacion": "Siete temas grabados en el estudio Fonos, con un mensaje simple: escucharse.[^bc-wohl]"
+  },
+  "etapas": [
+    {
+      "titulo": "En vida",
+      "desde": 2017,
+      "hasta": null,
+      "texto": "El disco sale en abril de 2017 y lo mezcla Mike Constante.[^bc-wohl]",
+      "discos": [
+        "en-vida"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5Xwb1MTZsVYG8hXaIUMP8D",
+  "ids": {
+    "musicbrainz": "a19cccaa-a770-4b84-ac6e-863e699ea641"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-wohl",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-wohl",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-en-vida",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

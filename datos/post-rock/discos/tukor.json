@@ -1,0 +1,111 @@
+{
+  "id": "tukor",
+  "titulo": "Tükör",
+  "credito": "Törzs",
+  "lideres": [
+    "torzs"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2019,
+    "hasta": 2019,
+    "detalle": "2019, en vivo"
+  },
+  "edicion": {
+    "anio": 2019,
+    "detalle": "18 de octubre de 2019"
+  },
+  "sello": "A Thousand Arms",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "ingenieria": "György Ligeti y László Válik",
+  "estudios": [
+    "Cueva Baradla, Aggtelek"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Soma Balázs",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Dániel Nyitray",
+      "instrumento": "integrante"
+    },
+    {
+      "musico": null,
+      "nombre": "Zsombor Lehoczky",
+      "instrumento": "integrante"
+    }
+  ],
+  "personalNota": "No encontramos quién toca cada instrumento en este disco.",
+  "corrientes": [
+    "crescendo"
+  ],
+  "comentario": [
+    "Los seis temas solo llevan número, del primero al sexto. Todo suena quieto y profundo, con la cueva como cuarto músico."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2Q7eB8OkJTtmETzkkhQmSt"
+  },
+  "ids": {
+    "musicbrainz": "40874e87-6a74-4361-8344-a9c1ab97a291",
+    "discogsMaster": "1683237"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "dg-tukor",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "bc-tukor",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-torzs",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Első",
+      "duracion": 334
+    },
+    {
+      "titulo": "Második",
+      "duracion": 448
+    },
+    {
+      "titulo": "Harmadik",
+      "duracion": 458
+    },
+    {
+      "titulo": "Negyedik",
+      "duracion": 398
+    },
+    {
+      "titulo": "Ötödik",
+      "duracion": 417
+    },
+    {
+      "titulo": "Hatodik",
+      "duracion": 411
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "b033bf4a-1c23-4e4f-ad8c-fcbae61308d1",
+  "portada": "https://dn710608.ca.archive.org/0/items/mbid-b033bf4a-1c23-4e4f-ad8c-fcbae61308d1/mbid-b033bf4a-1c23-4e4f-ad8c-fcbae61308d1-24428631227_thumb250.jpg"
+}

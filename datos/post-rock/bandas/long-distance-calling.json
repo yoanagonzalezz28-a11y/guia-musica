@@ -1,0 +1,114 @@
+{
+  "id": "long-distance-calling",
+  "nombre": "Long Distance Calling",
+  "enfoque": "instrumental",
+  "ciudad": "Münster",
+  "pais": "Alemania",
+  "actividad": [
+    {
+      "desde": 2006,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Post-rock con pantalón de metal y cabeza de prog. En varios discos invitan a un cantante para un solo tema.",
+  "integrantes": [
+    {
+      "nombre": "David Jordan",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Florian Füntmann",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jan Hoffmann",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Janosch Rathmer",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Reimut van Bonn",
+      "instrumento": "electrónica",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Martin Fischer",
+      "instrumento": "voz, teclados",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": 2015
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "satellite-bay",
+    "explicacion": "El debut, grabado en un mes. Peter Dolving, de The Haunted, canta en \"Built Without Hands\".[^wp-satellite-bay]"
+  },
+  "etapas": [
+    {
+      "titulo": "Instrumentales con excepciones",
+      "desde": 2006,
+      "hasta": null,
+      "texto": "En 2008 ya tocan en Rock am Ring y Roadburn. Entre 2012 y 2016 tuvieron cantante fijo y después volvieron a lo instrumental.[^wp-long-distance-calling][^mb-long-distance-calling]",
+      "discos": [
+        "satellite-bay"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3SiCxhceGZgzusCLHd4Zz6",
+  "ids": {
+    "musicbrainz": "9df9b90e-53ec-458e-954a-69650cbe84eb",
+    "wikipedia": "Long_Distance_Calling_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-long-distance-calling",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-long-distance-calling",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

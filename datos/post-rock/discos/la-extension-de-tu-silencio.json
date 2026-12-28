@@ -1,0 +1,110 @@
+{
+  "id": "la-extension-de-tu-silencio",
+  "titulo": "La extensión de tu silencio",
+  "credito": "Aspasia",
+  "lideres": [
+    "aspasia"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2011,
+    "hasta": 2011,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2011,
+    "detalle": "11 de enero de 2011"
+  },
+  "sello": "Edición propia",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Milo Sepúlveda",
+      "instrumento": "composición"
+    }
+  ],
+  "personalNota": "No encontramos quién toca cada instrumento en este disco.",
+  "corrientes": [
+    "crescendo"
+  ],
+  "comentario": [
+    "Una hora larga en diez temas. \"Weltschmerz\", \"Nostos\" y \"El pozo\" adelantan el ánimo; \"A + T = Pretérito perfecto\" cierra la cuenta."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0o0RQBGd1B1mkmg5UiD1K8"
+  },
+  "ids": {},
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "El Bandcamp de la banda da el 11 de enero de 2011; Spotify, 2012."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "dg-la-extension-de-tu-silencio",
+      "acceso": "completa",
+      "aporta": "Edición del disco."
+    },
+    {
+      "fuente": "bc-la-extension",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Paracaídas",
+      "duracion": 333
+    },
+    {
+      "titulo": "Los días después de nuestros días",
+      "duracion": 335
+    },
+    {
+      "titulo": "Un puño envuelto en sangre",
+      "duracion": 308
+    },
+    {
+      "titulo": "Weltschmerz",
+      "duracion": 460
+    },
+    {
+      "titulo": "El pozo",
+      "duracion": 302
+    },
+    {
+      "titulo": "La extensión de tu silencio",
+      "duracion": 262
+    },
+    {
+      "titulo": "Trampa",
+      "duracion": 280
+    },
+    {
+      "titulo": "Nostos",
+      "duracion": 406
+    },
+    {
+      "titulo": "La rueda que sigue girando después de la catástrofe",
+      "duracion": 620
+    },
+    {
+      "titulo": "A + T = Pretérito perfecto",
+      "duracion": 368
+    }
+  ],
+  "temasFuente": "Bandcamp",
+  "temasUrl": "https://aspasiarock.bandcamp.com/album/la-extensi-n-de-tu-silencio"
+}

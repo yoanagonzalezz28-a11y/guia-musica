@@ -1,0 +1,97 @@
+{
+  "id": "lost-in-kiev",
+  "nombre": "Lost in Kiev",
+  "enfoque": "instrumental",
+  "alias": [
+    "Lost in Kyiv"
+  ],
+  "ciudad": "París",
+  "pais": "Francia",
+  "actividad": [
+    {
+      "desde": 2007,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Hoy firman Lost in Kyiv. Guitarras, sintetizadores y samples que cuentan una historia por disco.",
+  "integrantes": [
+    {
+      "nombre": "Maxime Ingrand",
+      "instrumento": "guitarra, sintetizador",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dimitri Denat",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jean-Christophe Condette",
+      "instrumento": "bajo, sintetizador",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Yoann Vermeulen",
+      "instrumento": "batería, samplers",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2016
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "nuit-noire",
+    "explicacion": "Una noche de insomnio completa: narcosis, sonambulismo, parálisis y, por fin, \"Emersion\".[^dg-nuit-noire]"
+  },
+  "etapas": [
+    {
+      "titulo": "París",
+      "desde": 2007,
+      "hasta": null,
+      "texto": "Se forman en 2007. *Nuit Noire* lo produce Antony Josse.[^mb-lost-in-kiev][^dg-nuit-noire]",
+      "discos": [
+        "nuit-noire"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4VBq7oPj5Yi4Yfx4hopGY3",
+  "ids": {
+    "musicbrainz": "873e0aef-ac81-4e6f-bd33-3da5a67546da"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-lost-in-kiev",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-nuit-noire",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

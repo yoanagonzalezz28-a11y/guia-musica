@@ -1,0 +1,109 @@
+{
+  "id": "a-shelter-in-the-desert",
+  "nombre": "A Shelter in the Desert",
+  "enfoque": "instrumental",
+  "ciudad": "Ciudad de México",
+  "pais": "México",
+  "actividad": [
+    {
+      "desde": 2012,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Quinteto con piano y títulos que parecen versos. La explosión es el tema y también la forma.",
+  "integrantes": [
+    {
+      "nombre": "Erick Fry",
+      "instrumento": "piano, sintetizador",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Declan Berdella",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Oscar Rodríguez",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Anwar Rodríguez",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Alex Rodríguez",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "pequenas-hiroshimas",
+    "explicacion": "El título ya junta lo íntimo y la catástrofe. El vinilo tuvo una tirada de 900 copias, mucho para el género.[^dg-pequenas-hiroshimas]"
+  },
+  "etapas": [
+    {
+      "titulo": "Ciudad de México",
+      "desde": 2012,
+      "hasta": null,
+      "texto": "Debutan en 2012 con *Maze of Memories*. En el segundo disco los títulos pasan al español.[^mb-a-shelter-in-the-desert][^bc-pequenas-hiroshimas]",
+      "discos": [
+        "pequenas-hiroshimas"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0zgPCRZLoNnZXg1oa34NP3",
+  "ids": {
+    "musicbrainz": "c827b5a8-ebce-4107-94f9-b474a07f9612"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-a-shelter-in-the-desert",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-pequenas-hiroshimas",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-pequenas-hiroshimas",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

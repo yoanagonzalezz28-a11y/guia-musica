@@ -1,0 +1,88 @@
+{
+  "id": "baikonur",
+  "nombre": "Baikonur",
+  "enfoque": "instrumental",
+  "ciudad": "Santiago",
+  "pais": "Chile",
+  "actividad": [
+    {
+      "desde": 2011,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Se presentan como música instrumental desde el fin del mundo. Llevan el nombre del cosmódromo de donde salió Gagarin.",
+  "integrantes": [
+    {
+      "nombre": "Marcelo Venegas",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Carlos Astorga",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Rodrigo Nanjari",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "quien-vigila",
+    "explicacion": "Empieza con una entrevista de *Sábados Gigantes* a una banda de metal y termina con un discurso mapuche en Temuco.[^bc-quien-vigila]"
+  },
+  "etapas": [
+    {
+      "titulo": "Santiago",
+      "desde": 2011,
+      "hasta": null,
+      "texto": "Se forman en septiembre de 2011. Producen el disco ellos y lo graban con Felipe Ferrada.[^mb-baikonur][^bc-quien-vigila]",
+      "discos": [
+        "quien-vigila"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/70hNy56oIBOAlJXhBlk1d4",
+  "ids": {
+    "musicbrainz": "eb744a0e-27ba-4152-a882-3b241c430e8a"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-baikonur",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-quien-vigila",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-quien-vigila",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "lemming",
+  "titulo": "Lemming",
+  "credito": "Ronin",
+  "lideres": [
+    "ronin"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2007,
+    "hasta": 2007,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2007,
+    "detalle": "17 de enero de 2007"
+  },
+  "sello": "Ghost",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Bruno Dorella",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Nicola Ratti",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Amy Denio",
+      "instrumento": "voz"
+    }
+  ],
+  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
+  "corrientes": [
+    "neoclasico-dark-jazz"
+  ],
+  "comentario": [
+    "Pescadores que no volvieron, un galeón y un \"Mantra infernale\". Amy Denio pone la voz invitada."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2CejTDk6tniR10jL0Up0EN"
+  },
+  "ids": {
+    "musicbrainz": "a384eb8b-5f08-4dfd-81aa-84f9f9cfe9dc"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "dg-lemming",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-ronin",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "I pescatori non sono tornati",
+      "duracion": 372
+    },
+    {
+      "titulo": "La banda",
+      "duracion": 365
+    },
+    {
+      "titulo": "Mantra infernale",
+      "duracion": 397
+    },
+    {
+      "titulo": "Il galeone",
+      "duracion": 268
+    },
+    {
+      "titulo": "Portland",
+      "duracion": 136
+    },
+    {
+      "titulo": "You Need It, Then It Comes",
+      "duracion": 247
+    },
+    {
+      "titulo": "L'etiope",
+      "duracion": 154
+    },
+    {
+      "titulo": "Mar Morto",
+      "duracion": 280
+    },
+    {
+      "titulo": "Lemming",
+      "duracion": 545
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "77ce5af7-cf4a-4cd0-b98a-fbbb53d1993b"
+}

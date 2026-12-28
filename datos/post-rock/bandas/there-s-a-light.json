@@ -1,0 +1,104 @@
+{
+  "id": "there-s-a-light",
+  "nombre": "There's a Light",
+  "enfoque": "instrumental",
+  "ciudad": "Lahr",
+  "pais": "Alemania",
+  "actividad": [
+    {
+      "desde": 2012,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "De la Selva Negra, con piano y tambores además de las guitarras. Cada tanto alguien canta.",
+  "integrantes": [
+    {
+      "nombre": "David Christmann",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Markus Dold",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Andreas Richau",
+      "instrumento": "bajo, voz",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jonas Obermüller",
+      "instrumento": "piano, percusión",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jan Lüftner",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "a-long-lost-silence",
+    "explicacion": "Cincuenta minutos con chelo invitado. Lo grabaron ellos mismos.[^dg-a-long-lost-silence]"
+  },
+  "etapas": [
+    {
+      "titulo": "Lahr",
+      "desde": 2012,
+      "hasta": null,
+      "texto": "El primer disco es de 2012. Tardan seis años en hacer el segundo.[^mb-there-s-a-light]",
+      "discos": [
+        "a-long-lost-silence"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/38dVO903tRh8V1Eek6sabV",
+  "ids": {
+    "musicbrainz": "10e1635d-fb7a-464f-ae04-6b3b50a96406"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-there-s-a-light",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-a-long-lost-silence",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

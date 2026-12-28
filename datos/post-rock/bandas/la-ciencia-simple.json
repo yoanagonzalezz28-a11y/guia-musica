@@ -1,0 +1,110 @@
+{
+  "id": "la-ciencia-simple",
+  "nombre": "La Ciencia Simple",
+  "enfoque": "instrumental",
+  "ciudad": "Santiago",
+  "pais": "Chile",
+  "actividad": [
+    {
+      "desde": 2014,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Post-rock pensado con reglas: ritmos que se cruzan como números. Cuando quisieron grabar el segundo disco, llamaron a John McEntire, de Tortoise.",
+  "integrantes": [
+    {
+      "nombre": "Rienzi Valencia",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Edgar Sandoval",
+      "instrumento": "guitarra, piano",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Gonzalo Valencia",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tomás Cornejo",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": 2022
+        }
+      ]
+    },
+    {
+      "nombre": "Yaney Salgado",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "ritmos-en-cruz",
+    "explicacion": "Lo produjo John McEntire en Portland. Suman sintetizadores, glockenspiel y programación, y el parentesco con Chicago queda a la vista.[^dg-ritmos-en-cruz]"
+  },
+  "etapas": [
+    {
+      "titulo": "De Santiago a Portland",
+      "desde": 2014,
+      "hasta": null,
+      "texto": "El primer disco se graba en Santiago con Eugenio Larrain. Para el segundo viajan a los estudios Flora, en Oregón; Tomás Cornejo es el bajista en los dos.[^dg-iii-v-vii][^dg-ritmos-en-cruz]",
+      "discos": [
+        "iii-v-vii",
+        "ritmos-en-cruz"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1QBzzMyJtrjIGr3NSKp1A3",
+  "ids": {
+    "musicbrainz": "c11d8550-30e9-432a-b40f-77e1dc4a1681"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-la-ciencia-simple",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-iii-v-vii",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-ritmos-en-cruz",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "tarentel",
+  "nombre": "Tarentel",
+  "enfoque": "instrumental",
+  "ciudad": "San Francisco",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1995,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Guitarras lentas, teclados viejos y piezas del tamaño de un lado de vinilo. Por ahí pasó mucha gente que después siguió sola.",
+  "integrantes": [
+    {
+      "nombre": "Danny Grody",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jefre Cantu-Ledesma",
+      "instrumento": "guitarra, sintetizador",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Kenseth Thibideau",
+      "instrumento": "bajo, guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Johnathan Hughes",
+      "instrumento": "batería, teclados",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Jeffrey Rosenberg",
+      "instrumento": "bajo, guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2001
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "from-bone-to-satellite",
+    "explicacion": "El título viene de *2001: Odisea del espacio*, del corte que lleva de un hueso a una nave. Cinco temas de entre once y veintiún minutos.[^dg-from-bone-to-satellite]"
+  },
+  "etapas": [
+    {
+      "titulo": "San Francisco",
+      "desde": 1995,
+      "hasta": null,
+      "texto": "Graban el primer disco entre fines de 1998 y marzo de 1999 con Scott Solter.[^dg-from-bone-to-satellite]",
+      "discos": [
+        "from-bone-to-satellite"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1Lqqtkuf3lzDlSJ1AGK3vg",
+  "ids": {
+    "musicbrainz": "b1264c05-e85e-47f4-8d05-da443eedc8f3"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-tarentel",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-from-bone-to-satellite",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "puerto-austral",
+  "nombre": "Puerto Austral",
+  "enfoque": "instrumental",
+  "ciudad": "Buenos Aires",
+  "pais": "Argentina",
+  "actividad": [
+    {
+      "desde": 2015,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Porteños con la mirada en el sur. Su segundo disco se llama como unas coordenadas que caen en las islas Malvinas.",
+  "integrantes": [
+    {
+      "nombre": "Tomás Fraga",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2015,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Diego Fraga",
+      "instrumento": "guitarra, xilófono",
+      "periodos": [
+        {
+          "desde": 2015,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Brian Duffau",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2015,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tato Zambetti",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 2015,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Maxi Ruina",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2015,
+          "hasta": 2017
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "51-31-47",
+    "explicacion": "Un cuarto de hora con xilófono, percusión y una trompeta invitada en el último tema.[^bc-puerto-austral]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos discos",
+      "desde": 2015,
+      "hasta": null,
+      "texto": "El primero lleva su nombre y es de 2015. El segundo se graba en Buenos Aires con Juan Godfrid.[^mb-puerto-austral][^bc-puerto-austral]",
+      "discos": [
+        "51-31-47"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4PeFo2mhFvz9CeURn4nQ5o",
+  "ids": {
+    "musicbrainz": "0f62fce0-4813-4e2d-83a7-f90b74c597de"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-puerto-austral",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-puerto-austral",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-51-31-47",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

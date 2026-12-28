@@ -1,0 +1,110 @@
+{
+  "id": "if-these-trees-could-talk",
+  "nombre": "If These Trees Could Talk",
+  "enfoque": "instrumental",
+  "ciudad": "Akron",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2005,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "Tres guitarras que se reparten el trabajo: una dibuja, otra empuja y la tercera pesa. Post-rock que terminó en un sello de metal.",
+  "integrantes": [
+    {
+      "nombre": "Jeff Kalal",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Cody Kelly",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mike Socrates",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tom Fihe",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Zack Kelly",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: MusicBrainz da el año 2000 como inicio, sin otra fuente que lo confirme.",
+  "discoClave": {
+    "disco": "above-the-earth",
+    "explicacion": "El primer disco largo, grabado en su ciudad y editado por su cuenta. Después lo reeditaron The Mylene Sheath y Metal Blade.[^wp-above-the-earth]"
+  },
+  "etapas": [
+    {
+      "titulo": "De Akron a Metal Blade",
+      "desde": 2005,
+      "hasta": null,
+      "texto": "Los cinco tocan en los dos discos y Zack Kelly, el baterista, los produce.[^wp-above-the-earth][^wp-the-bones-of-a-dying-world]",
+      "discos": [
+        "above-the-earth",
+        "the-bones-of-a-dying-world"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2GVzsXcXyU95u2EahzwqN7",
+  "ids": {
+    "musicbrainz": "514207ca-6f2d-4736-975a-0cbc2349958e"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-if-these-trees-could-talk",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-above-the-earth",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-the-bones-of-a-dying-world",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

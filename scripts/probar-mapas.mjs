@@ -30,7 +30,7 @@ for (const otro of cargarGeneros().map(x => x.id).filter(id => id !== 'jazz' && 
   const o = cargarGenero(otro);
   ok(o.discos.every(d => !d.portada || (PORTADA.test(d.portada) && d.ids.musicbrainz)), `${otro}: las ${o.discos.filter(d => d.portada).length} portadas son de Internet Archive`);
   ok(o.discos.every(d => { const { f, renglones } = componerTitulo(d.titulo); return f > 0 && Number.isFinite(f) && renglones.join(' ') === d.titulo.split(/\s+/).join(' '); }), `${otro}: ningún título pierde palabras en la tapa tipográfica`);
-  ok(o.discos.every(d => !d.temas || d.temasEdicion), `${otro}: cada lista de temas dice de qué edición sale`);
+  ok(o.discos.every(d => !d.temas || (d.temasFuente === 'Bandcamp' ? /^https:\/\/[a-z0-9-]+\.bandcamp\.com\/album\//.test(d.temasUrl) : d.temasEdicion)), `${otro}: cada lista de temas dice de qué edición sale`);
   ok(o.mapas.every(m => !revisarMapa(m, o).length), `${otro}: mapas válidos (${o.mapas.length})`);
 }
 const conPortada = g.discos.filter(d => d.portada);

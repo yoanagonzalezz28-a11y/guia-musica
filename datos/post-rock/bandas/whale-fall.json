@@ -1,0 +1,115 @@
+{
+  "id": "whale-fall",
+  "nombre": "Whale Fall",
+  "enfoque": "instrumental",
+  "ciudad": "Los Ángeles",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2011,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Post-rock con corneta y sol de desierto. La radio pública estadounidense usó sus temas entre noticia y noticia.",
+  "integrantes": [
+    {
+      "nombre": "Ali Vazin",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dave Pomeranz",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Erik Tokle",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Aaron Farinelli",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jared Matt Greenberg",
+      "instrumento": "teclados, corneta, fliscorno, melódica",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "the-madrean",
+    "explicacion": "Un homenaje largo al sudoeste de Estados Unidos. La corneta de Greenberg le da aire de frontera.[^dga-whale-fall][^dg-the-madrean]"
+  },
+  "etapas": [
+    {
+      "titulo": "Los mismos cinco",
+      "desde": 2011,
+      "hasta": null,
+      "texto": "El debut suena en *Morning Edition*, de la radio NPR. Con *Sondersongs* prueban temas más cortos junto al productor Eric Palmquist.[^dga-whale-fall][^dg-sondersongs]",
+      "discos": [
+        "the-madrean",
+        "sondersongs"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/50cAzOpAwtIa0UcNMbjzUZ",
+  "ids": {
+    "musicbrainz": "c6a786bf-57ac-41b3-8620-438c24d968a8"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-whale-fall",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-whale-fall",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-the-madrean",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-sondersongs",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

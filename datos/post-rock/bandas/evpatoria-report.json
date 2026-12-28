@@ -1,0 +1,110 @@
+{
+  "id": "evpatoria-report",
+  "nombre": "The Evpatoria Report",
+  "enfoque": "instrumental",
+  "ciudad": "Yverdon-les-Bains",
+  "pais": "Suiza",
+  "actividad": [
+    {
+      "desde": 2002,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Se llaman como la antena de Crimea que manda mensajes a las estrellas. Dos guitarras, violín, teclado y temas pensados para el cosmos.",
+  "integrantes": [
+    {
+      "nombre": "Daniel Bacsinszky",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Laurent Quint",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Simon Robert",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Fabrice Berney",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "David Di Lorenzo",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Discogs describe dos guitarras, bajo, batería, violín y teclado, sin decir quién toca cada cosa.",
+  "discoClave": {
+    "disco": "golevka",
+    "explicacion": "Lleva el nombre de un asteroide. \"Cosmic Call\" recuerda los mensajes de radio que mandó la antena de Evpatoria.[^dg-golevka]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos discos en Ginebra",
+      "desde": 2002,
+      "hasta": 2008,
+      "texto": "Los dos se graban en el estudio Rec con Serge Morattel.[^dg-golevka][^dg-maar]",
+      "discos": [
+        "golevka",
+        "maar"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5KyWqSOpfFRnPTWsq1oUAw",
+  "ids": {
+    "musicbrainz": "3696657d-d488-47cc-bcbe-f4782013e176"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-evpatoria-report",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-golevka",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-maar",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

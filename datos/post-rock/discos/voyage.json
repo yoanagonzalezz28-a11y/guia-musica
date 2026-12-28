@@ -1,0 +1,97 @@
+{
+  "id": "voyage",
+  "titulo": "Voyage",
+  "credito": "Passage",
+  "lideres": [
+    "passage"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2022,
+    "hasta": 2022,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2022,
+    "detalle": "27 de mayo de 2022"
+  },
+  "sello": "Edición propia",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Passage",
+      "instrumento": "composición e interpretación"
+    },
+    {
+      "musico": null,
+      "nombre": "Catherine-Elvira Chartier",
+      "instrumento": "viola"
+    }
+  ],
+  "personalNota": "No encontramos quién toca cada instrumento en este disco.",
+  "corrientes": [
+    "crescendo"
+  ],
+  "comentario": [
+    "Una hora sin apuro, con ningún tema por debajo de los nueve minutos. \"Point de Rupture\" es el quiebre y \"La Mémoire du Temps\", el repaso."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0fz9Q83y1mOnWQkO7XisRM"
+  },
+  "ids": {
+    "musicbrainz": "c244d42f-1bfd-4f95-b2c3-167b2c2d5924"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "bc-passage-voyage",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-passage",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "L'Éveil",
+      "duracion": 653
+    },
+    {
+      "titulo": "Rêves",
+      "duracion": 547
+    },
+    {
+      "titulo": "Point de Rupture",
+      "duracion": 538
+    },
+    {
+      "titulo": "Résilience",
+      "duracion": 577
+    },
+    {
+      "titulo": "La Mémoire du Temps",
+      "duracion": 669
+    },
+    {
+      "titulo": "Trépas",
+      "duracion": 707
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "0151b12d-6eea-46f9-aba3-2d52b6fe833a",
+  "portada": "https://dn710206.ca.archive.org/0/items/mbid-0151b12d-6eea-46f9-aba3-2d52b6fe833a/mbid-0151b12d-6eea-46f9-aba3-2d52b6fe833a-32654705821_thumb250.jpg"
+}

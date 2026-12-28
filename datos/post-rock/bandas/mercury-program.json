@@ -1,0 +1,98 @@
+{
+  "id": "mercury-program",
+  "nombre": "The Mercury Program",
+  "enfoque": "instrumental",
+  "ciudad": "Gainesville",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1997,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "resumen": "La escuela de Chicago en versión Florida: vibráfono, piano eléctrico, bajo melódico y una batería muy fina.",
+  "integrantes": [
+    {
+      "nombre": "Tom Reno",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dave Lebleu",
+      "instrumento": "batería, vibráfono",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Sander Travisano",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Whit Travisano",
+      "instrumento": "piano eléctrico, vibráfono",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "a-data-learn-the-language",
+    "explicacion": "El tercer disco. AllMusic lo describe como melódico y variado en lo rítmico.[^wp-a-data-learn-the-language]"
+  },
+  "etapas": [
+    {
+      "titulo": "Gainesville",
+      "desde": 1997,
+      "hasta": null,
+      "texto": "Empiezan como trío con voz en agosto de 1997. Con la llegada de Whit Travisano, hacia 1999, el vibráfono pasa al centro.[^dga-mercury-program]",
+      "discos": [
+        "a-data-learn-the-language"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4yjJzBT8l0vHHKS3hnWwex",
+  "ids": {
+    "musicbrainz": "f1eed144-da46-4bae-a9ca-48208e051024"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-mercury-program",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-mercury-program",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-a-data-learn-the-language",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

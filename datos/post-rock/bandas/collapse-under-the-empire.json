@@ -1,0 +1,84 @@
+{
+  "id": "collapse-under-the-empire",
+  "nombre": "Collapse Under the Empire",
+  "enfoque": "instrumental",
+  "ciudad": "Hamburgo",
+  "pais": "Alemania",
+  "actividad": [
+    {
+      "desde": 2008,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Un dúo que suena a banda grande. Guitarra y sintetizador en partes iguales, con algo de trip hop y de synthpop.",
+  "integrantes": [
+    {
+      "nombre": "Martin Grimm",
+      "instrumento": "guitarra, batería",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Chris Burda",
+      "instrumento": "sintetizador, batería",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "shoulders-and-giants",
+    "explicacion": "La primera mitad de una historia que termina en *Sacrifice & Isolation*. La crítica alemana lo recibió muy bien.[^wp-collapse-under-the-empire]"
+  },
+  "etapas": [
+    {
+      "titulo": "Los comienzos",
+      "desde": 2008,
+      "hasta": 2010,
+      "texto": "Burda y Grimm se conocen en Hamburgo en 2008 y ese mismo año sacan un EP.[^wp-collapse-under-the-empire]",
+      "discos": [
+        "find-a-place-to-be-safe"
+      ]
+    },
+    {
+      "titulo": "Un concepto en dos discos",
+      "desde": 2011,
+      "hasta": null,
+      "texto": "*Shoulders & Giants* y *Sacrifice & Isolation* forman un par. En el medio crean su propio sello, Finaltune.[^wp-collapse-under-the-empire]",
+      "discos": [
+        "shoulders-and-giants",
+        "sacrifice-and-isolation"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/34OB6veglJfOx8CzSsu0XY",
+  "ids": {
+    "musicbrainz": "f20913ba-c4be-4c78-809a-e90718bae03a",
+    "wikipedia": "Collapse_Under_the_Empire"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-collapse-under-the-empire",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-collapse-under-the-empire",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "our-last-hope-lost-hope",
+  "nombre": "Our Last Hope Lost Hope",
+  "enfoque": "instrumental",
+  "ciudad": null,
+  "pais": "Suecia",
+  "actividad": [
+    {
+      "desde": 2003,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Un grupo sueco con tres discos en casi veinte años. El primero lo hicieron diez personas durante un invierno.",
+  "integrantes": [
+    {
+      "nombre": "David Bolin",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Anders Widd",
+      "instrumento": "guitarra, bajo, piano",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Gustav Rydeman",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Stephan Brian",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jonas Lindgren",
+      "instrumento": "drones, grabaciones de campo",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno. No encontramos en qué ciudad se formaron.",
+  "discoClave": {
+    "disco": "our-last-hope-disco",
+    "explicacion": "Seis temas, tres de ellos de más de once minutos, con cuerdas, drones y grabaciones de campo.[^dg-our-last-hope-disco]"
+  },
+  "etapas": [
+    {
+      "titulo": "Con mucho tiempo entre medio",
+      "desde": 2003,
+      "hasta": null,
+      "texto": "Graban con diez integrantes en el invierno de 2003. *Persist* llega en 2011.[^bc-persist]",
+      "discos": [
+        "our-last-hope-disco",
+        "persist"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6bl5O9kIbD6aKjhDkpxtmB",
+  "ids": {
+    "musicbrainz": "5667e48e-eb58-42e6-bc9c-f3632a0a1cb4"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-our-last-hope-lost-hope",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-persist",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-our-last-hope-disco",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

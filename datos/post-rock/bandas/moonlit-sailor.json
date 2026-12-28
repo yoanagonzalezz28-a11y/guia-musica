@@ -1,0 +1,98 @@
+{
+  "id": "moonlit-sailor",
+  "nombre": "Moonlit Sailor",
+  "enfoque": "instrumental",
+  "ciudad": "Borås",
+  "pais": "Suecia",
+  "actividad": [
+    {
+      "desde": 2006,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Empezaron entre los dieciséis y los dieciocho años, tocando indie rock, y algo de esa luz quedó.",
+  "integrantes": [
+    {
+      "nombre": "Joakim Wiik",
+      "instrumento": "guitarra, piano, sintetizador",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Oscar Gullbrandsen",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Markus Rundlöf",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Adam Törnblad",
+      "instrumento": "batería, piano",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2017
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "we-come-from-exploding-stars",
+    "explicacion": "El cuarto disco. Los cuatro tocan el piano en algún momento.[^dg-we-come-from-exploding-stars]"
+  },
+  "etapas": [
+    {
+      "titulo": "Borås",
+      "desde": 2006,
+      "hasta": null,
+      "texto": "Arrancan a fines de 2006, todavía en la secundaria. Este disco lleva cuatro meses en un estudio de Gotemburgo.[^dga-moonlit-sailor][^dg-we-come-from-exploding-stars]",
+      "discos": [
+        "we-come-from-exploding-stars"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3YX8jgxBqkl30HXjazVXXU",
+  "ids": {
+    "musicbrainz": "e9e63077-dd4a-42a7-8dbf-4e19a032c76f"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-moonlit-sailor",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-moonlit-sailor",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-we-come-from-exploding-stars",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

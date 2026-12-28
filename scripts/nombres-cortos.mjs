@@ -52,6 +52,12 @@ const CORTOS = {
   'Disco Inferno': 'Disco Inf.',
   'Remember Remember': 'Remember R.',
   'Aereogramme e Isis': 'Aereogramme',
+  'Aspasia y Beatrice Beatrice': 'Aspasia y B.B.',
+  'Black Hill y Cousin Silas': 'Black Hill',
+  'Black Hill y Silent Island': 'Black Hill',
+  'Parahelio, Droste y Escape From The Machinery': 'Parahelio',
+  'La Ciencia Simple': 'C. Simple',
+  'City of the Sun': 'City Sun',
   // Varios líderes
   'Bix Beiderbecke y Frankie Trumbauer': 'Bix y Tram',
   'Ella Fitzgerald y Louis Armstrong': 'Ella y Louis',

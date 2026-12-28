@@ -1,0 +1,115 @@
+{
+  "id": "seven-mile-journey",
+  "nombre": "The Seven Mile Journey",
+  "enfoque": "instrumental",
+  "ciudad": "Aalborg",
+  "pais": "Dinamarca",
+  "actividad": [
+    {
+      "desde": 1999,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Daneses sombríos y metódicos. Sus discos se presentan como estudios de un caso: víctimas, monólogos, diarios de identidad.",
+  "integrantes": [
+    {
+      "nombre": "Jacob",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Henrik",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Nicolai",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Lars",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2006
+        }
+      ]
+    },
+    {
+      "nombre": "Morten",
+      "instrumento": "integrante",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "En los discos firman solo con el nombre de pila. Los años son aproximados.",
+  "discoClave": {
+    "disco": "the-journey-studies",
+    "explicacion": "El debut. \"The Murderer / Victim Monologues\" ocupa quince minutos.[^dg-the-journey-studies]"
+  },
+  "etapas": [
+    {
+      "titulo": "Safelandings",
+      "desde": 1999,
+      "hasta": null,
+      "texto": "El grupo existe desde 1995, pero adopta el nombre en 1999. Los dos primeros discos se graban en el estudio SafeLandings.[^dga-seven-mile-journey][^dg-the-journey-studies][^dg-the-metamorphosis-project]",
+      "discos": [
+        "the-journey-studies",
+        "the-metamorphosis-project"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0mwbAhNgoHdpzdahGIsAUs",
+  "ids": {
+    "musicbrainz": "074c0c02-4d9a-4a40-9cbf-1f6eebeb6351"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-seven-mile-journey",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-seven-mile-journey",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-the-journey-studies",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-the-metamorphosis-project",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

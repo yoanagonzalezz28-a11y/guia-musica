@@ -1,0 +1,100 @@
+{
+  "id": "battles",
+  "nombre": "Battles",
+  "enfoque": "instrumental",
+  "ciudad": "Nueva York",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2002,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "resumen": "Math rock con bucles, voces deformadas y la batería de un ex Helmet. Ian Williams venía de Don Caballero; acá la geometría se puede bailar.",
+  "integrantes": [
+    {
+      "nombre": "Ian Williams",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "John Stanier",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dave Konopka",
+      "instrumento": "guitarra, bajo",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": 2018
+        }
+      ]
+    },
+    {
+      "nombre": "Tyondai Braxton",
+      "instrumento": "guitarra, teclados, voz",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": 2010
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "mirrored",
+    "explicacion": "El primer disco largo y el primero con voz, aunque pasada por tantos efectos que parece otro teclado.[^wp-mirrored]"
+  },
+  "etapas": [
+    {
+      "titulo": "Cuarteto",
+      "desde": 2002,
+      "hasta": 2010,
+      "texto": "Después de varios EP instrumentales graban *Mirrored* en Rhode Island. Aparece en las listas de lo mejor del año de *Time*, *NME* y *The Guardian*.[^wp-mirrored]",
+      "discos": [
+        "mirrored"
+      ]
+    },
+    {
+      "titulo": "Trío y dúo",
+      "desde": 2010,
+      "hasta": null,
+      "texto": "Braxton se va en 2010 y Konopka en 2018. Siguen Williams y Stanier.[^mb-battles]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3EMSpwRtkvUTxfB4aS5xnA",
+  "ids": {
+    "musicbrainz": "8522b9b6-b295-48d7-9a10-8618fb80beb8"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-battles",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-mirrored",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

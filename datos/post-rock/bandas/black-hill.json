@@ -1,0 +1,69 @@
+{
+  "id": "black-hill",
+  "nombre": "Black Hill",
+  "enfoque": "instrumental",
+  "ciudad": "Győr",
+  "pais": "Hungría",
+  "actividad": [
+    {
+      "desde": 2014,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "El proyecto paralelo del guitarrista István Csarnogurszky: piezas cortas, inspiradas en colinas, bosques y animales. Publica mucho y colabora con otros solistas.",
+  "integrantes": [
+    {
+      "nombre": "István Csarnogurszky",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "tales-of-the-night-forest",
+    "explicacion": "Hecho junto a Silent Island. Ocho escenas de un bosque de noche en veinticinco minutos.[^dg-tales-of-the-night-forest]"
+  },
+  "etapas": [
+    {
+      "titulo": "Discos a medias",
+      "desde": 2014,
+      "hasta": null,
+      "texto": "*Roaming in Teesdale* lo firma con Cousin Silas y *Tales of the Night Forest*, con Silent Island.[^dg-roaming-in-teesdale][^dg-tales-of-the-night-forest]",
+      "discos": [
+        "roaming-in-teesdale",
+        "tales-of-the-night-forest"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/64Ql0eGtS5olwVo47Km3zt",
+  "ids": {
+    "musicbrainz": "d0737fbf-1fb6-4550-9532-b71437769264"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-black-hill",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-roaming-in-teesdale",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-tales-of-the-night-forest",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

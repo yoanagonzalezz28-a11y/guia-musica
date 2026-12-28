@@ -1,0 +1,123 @@
+{
+  "id": "oiseaux-tempete",
+  "nombre": "Oiseaux-Tempête",
+  "enfoque": "instrumental",
+  "ciudad": "París",
+  "pais": "Francia",
+  "actividad": [
+    {
+      "desde": 2012,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Un colectivo que viaja y graba lo que encuentra. Improvisan con músicos de cada lugar y después arman el disco como un diario de ruta.",
+  "integrantes": [
+    {
+      "nombre": "Frédéric D. Oberland",
+      "instrumento": "guitarra, saxo alto, teclados, grabaciones de campo",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Stéphane Pigneul",
+      "instrumento": "bajo, sintetizador, electrónica",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Ben McConnell",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Gareth Davis",
+      "instrumento": "clarinete bajo",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Paul Régimbeau (Mondkopf)",
+      "instrumento": "sintetizadores",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "al-an",
+    "explicacion": "Hecho entre Beirut, Bretaña y París con una docena de invitados, muchos de ellos libaneses. Incluye poemas de Mahmoud Darwish.[^bc-al-an]"
+  },
+  "etapas": [
+    {
+      "titulo": "Grecia",
+      "desde": 2012,
+      "hasta": 2015,
+      "texto": "El primer disco se toca en vivo en tres días, en Lyon. Las grabaciones de campo vienen de Grecia, en plena crisis.[^bc-oiseaux-tempete]",
+      "discos": [
+        "oiseaux-tempete-disco"
+      ]
+    },
+    {
+      "titulo": "Líbano",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "En 2016 viajan y graban en Beirut con Charbel Haber, Sharif Sehnaoui, Youmna Saba y otros.[^bc-al-an]",
+      "discos": [
+        "al-an"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6nssqBBcU0YNpqAJqjGaBQ",
+  "ids": {
+    "musicbrainz": "45675229-fee2-4f5f-ad60-2b67c9e34805"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-oiseaux-tempete",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-oiseaux-tempete",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-al-an",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-oiseaux-tempete-disco",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "brontide",
+  "nombre": "Brontide",
+  "enfoque": "instrumental",
+  "ciudad": null,
+  "pais": "Reino Unido",
+  "actividad": [
+    {
+      "desde": 2008,
+      "hasta": 2017
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Un trío de riffs en bucle y batería potente. Más músculo que paisaje.",
+  "integrantes": [
+    {
+      "nombre": "Tim Hancock",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2017
+        }
+      ]
+    },
+    {
+      "nombre": "Nathan Fairweather",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2017
+        }
+      ]
+    },
+    {
+      "nombre": "William Bowerman",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2017
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "artery",
+    "explicacion": "El segundo y último disco. \"Knives\", de ocho minutos, es la pieza grande.[^dg-artery]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos discos",
+      "desde": 2008,
+      "hasta": 2017,
+      "texto": "Tocan entre 2008 y 2017. *Artery* lo graba y produce David Oversby-Powell.[^dga-brontide][^dg-artery]",
+      "discos": [
+        "artery"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5hSOUfTghPgtg7WFM0GPEh",
+  "ids": {
+    "musicbrainz": "2179fbd2-3c88-4b94-a778-eb3daf1e81a1"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-brontide",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-brontide",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-artery",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

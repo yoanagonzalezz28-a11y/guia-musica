@@ -1,0 +1,145 @@
+{
+  "id": "ruido-mm",
+  "nombre": "ruído/mm",
+  "enfoque": "instrumental",
+  "ciudad": "Curitiba",
+  "pais": "Brasil",
+  "actividad": [
+    {
+      "desde": 2003,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "El nombre se lee \"ruido por milímetro\", una unidad inventada. Tres guitarras con un piano en el medio, y títulos en portugués que ya son un cuento.",
+  "integrantes": [
+    {
+      "nombre": "André Ramiro",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Ricardo Pill",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Giovani Farina",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Rafael Panke",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Alexandre Liblik",
+      "instrumento": "piano, teclados",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Felipe Ayres",
+      "instrumento": "guitarra, efectos",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "rasura",
+    "explicacion": "Lo grabaron y mezclaron en Curitiba en la primera mitad de 2014. La masterización es de Mark Kramer.[^bc-rasura]"
+  },
+  "etapas": [
+    {
+      "titulo": "Primeros discos",
+      "desde": 2003,
+      "hasta": 2011,
+      "texto": "Empiezan en Curitiba en 2003. *Praia* es de 2008 y tres años después llega *Introdução à Cortina do Sótão*.[^dga-ruido-mm][^bc-introducao]",
+      "discos": [
+        "praia",
+        "introducao-a-cortina"
+      ]
+    },
+    {
+      "titulo": "Click Audioworks",
+      "desde": 2012,
+      "hasta": null,
+      "texto": "Los dos discos siguientes salen del mismo estudio de Curitiba, con Rafael Panke adentro de la banda y también en la consola.[^bc-rasura][^dg-a-e-concavo]",
+      "discos": [
+        "rasura",
+        "a-e-concavo"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0zhhuoSG2OsRLS9y6jXdWz",
+  "ids": {
+    "musicbrainz": "11628ae5-20ba-47b7-b386-570d90da9309"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-ruido-mm",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-ruido-mm",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-introducao",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-rasura",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-praia",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-a-e-concavo",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

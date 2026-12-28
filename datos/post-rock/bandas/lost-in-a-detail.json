@@ -1,0 +1,100 @@
+{
+  "id": "lost-in-a-detail",
+  "nombre": "Lost in a Detail",
+  "enfoque": "instrumental",
+  "ciudad": null,
+  "pais": "Suiza",
+  "actividad": [
+    {
+      "desde": 2020,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Cuarteto suizo con sintetizador y títulos de ciencia ficción triste. Editan todo por su cuenta.",
+  "integrantes": [
+    {
+      "nombre": "Andi Huber",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2020,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Koni Wäch",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2020,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Bruno Kessler",
+      "instrumento": "bajo, sintetizador",
+      "periodos": [
+        {
+          "desde": 2020,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jakub Niziol",
+      "instrumento": "batería, efectos",
+      "periodos": [
+        {
+          "desde": 2020,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados.",
+  "discoClave": {
+    "disco": "eyes-on-the-stars",
+    "explicacion": "Un viaje espacial que sale mal, contado con los títulos. El último pregunta: \"What Do You Mean, Destroyed?\".[^dg-the-nothing-is-spreading][^mb-lost-in-a-detail]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos discos",
+      "desde": 2020,
+      "hasta": null,
+      "texto": "El primero salió en cien copias numeradas a mano. El segundo lo grabó Jakub Niziol, el baterista.[^dg-the-nothing-is-spreading][^dga-lost-in-a-detail]",
+      "discos": [
+        "the-nothing-is-spreading",
+        "eyes-on-the-stars"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/34r6y8dP4yPVLnMt1v1D32",
+  "ids": {
+    "musicbrainz": "7f6db53d-eb5d-4a33-87ad-7e8a84a87dbc"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-lost-in-a-detail",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-lost-in-a-detail",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-the-nothing-is-spreading",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "a-burial-at-sea",
+  "nombre": "A Burial at Sea",
+  "enfoque": "instrumental",
+  "alias": [
+    "Newhvn"
+  ],
+  "ciudad": "Liverpool",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 2016,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Irlandeses en Liverpool que le ponen trompeta y fliscorno al math rock. En 2025 cambiaron el nombre por Newhvn.",
+  "integrantes": [
+    {
+      "nombre": "Patrick Blaney",
+      "instrumento": "batería, guitarra, piano",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Dara Tohill",
+      "instrumento": "guitarra, sintetizador",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "John Naylor",
+      "instrumento": "trompeta, fliscorno",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "close-to-home",
+    "explicacion": "Los títulos vuelven a Irlanda: un parque, un cabo del norte, una isla legendaria.[^dg-close-to-home]"
+  },
+  "etapas": [
+    {
+      "titulo": "Liverpool",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "Blaney y Tohill son el núcleo. *Close to Home* lo produce Tom Peters y sale por Pelagic.[^dga-a-burial-at-sea][^dg-close-to-home]",
+      "discos": [
+        "close-to-home"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5rqzSi5sQo6ccrfx5gH8ct",
+  "ids": {
+    "musicbrainz": "eda34ff9-7d9f-49b0-a73f-14ee68f6b0da"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-a-burial-at-sea",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-a-burial-at-sea",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-close-to-home",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

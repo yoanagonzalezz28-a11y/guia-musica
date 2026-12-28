@@ -58,6 +58,7 @@ Lo que se escribe a mano va en un solo sentido. El resto se calcula al construir
 | `spotify` | `verificado` con link, `busqueda` con consulta, o `fuera` con `motivo` y `alternativas` | Nunca se inventa un link y no se guarda nada más de Spotify (la construcción lo frena). `dentroDe: true` marca un tema que se escucha dentro de una recopilación. `fuera` con `via: "youtube-music"` es un disco que va a su álbum en el canal oficial "Topic" de YouTube Music; el botón dice "YouTube" |
 | `portada` | Dirección final de la imagen de 250 px en Internet Archive | Sale del Cover Art Archive con `ids.musicbrainz`. Guardar la final evita dos redirecciones; la de 500 px se arma cambiando el número. Sin este campo se ve la tapa tipográfica |
 | `temas`, `temasFuente`, `temasEdicion` | Lista de temas, `"MusicBrainz"` y el id de la edición de donde salió | La ficha enlaza esa edición, porque otras pueden tener más temas |
+| `temasUrl` | Solo si el disco no está en MusicBrainz: `temasFuente` es `"Bandcamp"` y acá va la página oficial de donde sale la lista | Reemplaza a `temasEdicion` |
 | `ids` | MusicBrainz (el *release-group*, que junta todas las ediciones), Discogs, Wikidata, Wikipedia | Permite volver a verificar la ficha y encontrar la portada y los temas |
 | `discrepancias` | Dónde no coinciden las fuentes | Se muestra en la ficha |
 | `respaldo` | `fuente`, `acceso` y `aporta` | Alcanza con una fuente (ver más abajo) |

@@ -1,0 +1,110 @@
+{
+  "id": "city-of-the-sun",
+  "nombre": "City of the Sun",
+  "enfoque": "instrumental",
+  "ciudad": "Nueva York",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2010,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Dos guitarras y una caja de madera que empezaron en el subte de Nueva York. Es la punta más acústica y flamenca de este banco.",
+  "integrantes": [
+    {
+      "nombre": "John Pita",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Avi Snow",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Zach Para",
+      "instrumento": "cajón, campanas, percusión",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "to-the-sun",
+    "explicacion": "Se grabó con un solo micrófono, para un sello de audiófilos. Se escucha como si estuvieran tocando en la misma habitación.[^bc-to-the-sun]"
+  },
+  "etapas": [
+    {
+      "titulo": "De la calle al estudio",
+      "desde": 2010,
+      "hasta": 2016,
+      "texto": "Tocan en andenes, veredas y bares desde 2010. El primer disco largo lo produce David Chesky.[^dga-city-of-the-sun][^bc-to-the-sun]",
+      "discos": [
+        "live-at-the-factory",
+        "to-the-sun"
+      ]
+    },
+    {
+      "titulo": "Sellos más grandes",
+      "desde": 2017,
+      "hasta": null,
+      "texto": "En 2020 editan uno con su nombre por Universal, y en 2026 sale *Under the Moon* por Nettwerk.[^mb-city-of-the-sun][^bc-under-the-moon]",
+      "discos": [
+        "city-of-the-sun-disco",
+        "under-the-moon"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4DkYxtaASIKQnk4Gj0TB7k",
+  "ids": {
+    "musicbrainz": "055012f8-421f-448e-9741-23e8d82638f2"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-city-of-the-sun",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-city-of-the-sun",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-to-the-sun",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-under-the-moon",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-live-at-the-factory",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

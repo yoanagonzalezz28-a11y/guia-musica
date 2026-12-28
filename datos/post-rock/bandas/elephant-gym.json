@@ -1,0 +1,86 @@
+{
+  "id": "elephant-gym",
+  "nombre": "Elephant Gym",
+  "enfoque": "instrumental",
+  "alias": [
+    "大象體操"
+  ],
+  "ciudad": "Kaohsiung",
+  "pais": "Taiwán",
+  "actividad": [
+    {
+      "desde": 2012,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "El bajo es la voz principal: lo toca KT Chang con cambios de velocidad que parecen un juego. Math rock liviano, con algo de jazz.",
+  "integrantes": [
+    {
+      "nombre": "KT Chang",
+      "instrumento": "bajo, teclados, voz",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tell Chang",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Chia-Chin Tu",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "work",
+    "explicacion": "Cinco temas en un cuarto de hora. \"Spring Rain\" es la mejor puerta de entrada.[^mb-elephant-gym]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dos hermanos y un amigo",
+      "desde": 2012,
+      "hasta": null,
+      "texto": "Se forman en febrero de 2012 en Kaohsiung, en el sur de Taiwán.[^dga-elephant-gym]",
+      "discos": [
+        "work"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2rqNUPgkBgbhcRabUQ5C9g",
+  "ids": {
+    "musicbrainz": "9fdc68d1-98ac-463c-a309-181b58c74aed"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-elephant-gym",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-elephant-gym",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

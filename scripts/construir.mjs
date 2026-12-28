@@ -645,7 +645,7 @@ const construir = {
     const extra = [
       enlacesFuente.length && { n: enlacesFuente.length, html: `<h3>Ficha en</h3><p>${enlacesFuente.map(([t, u]) => `<a href="${esc(u)}" rel="noopener">${t}</a>`).join(' · ')}</p>` },
       d.discrepancias.length && { n: 0, html: `<h3>Dónde no coinciden las fuentes</h3><ul>${d.discrepancias.map(x => `<li>${ctx.texto(x.texto)}</li>`).join('')}</ul>` },
-      d.temas?.length && { n: 0, html: `<p class="ayuda">La lista de temas sale de <a href="https://musicbrainz.org/release/${d.temasEdicion}" rel="noopener">esta edición en MusicBrainz</a>.</p>` },
+      d.temas?.length && { n: 0, html: `<p class="ayuda">La lista de temas sale de <a href="${d.temasUrl || `https://musicbrainz.org/release/${d.temasEdicion}`}" rel="noopener">${d.temasUrl ? 'su página en Bandcamp' : 'esta edición en MusicBrainz'}</a>.</p>` },
     ].filter(Boolean);
     pagina(ruta, ctx, {
       titulo: `${d.titulo} (${d.credito})`, descripcion: sinCitas(d.comentario[0]), seccion: 'discos',
