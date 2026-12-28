@@ -1,0 +1,102 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4psHIcmcL3qo8UwEt7KC2R",
+    "tituloEnSpotify": "Coltrane",
+    "via": "api-spotify"
+  },
+  "id": "coltrane-impulse",
+  "titulo": "Coltrane",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1962,
+    "hasta": 1962,
+    "detalle": "11 de abril y 19, 20 y 29 de junio de 1962"
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": "Julio de 1962"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "El cuarteto clásico en estudio y ya aceitado. \"Out of This World\" dura catorce minutos y Elvin Jones la hace girar como un trompo; enseguida viene \"Soul Eyes\", una balada de Mal Waldron tocada casi en voz baja. Cuando salió pasó bastante inadvertido. Es ideal para entrar en este grupo antes de A Love Supreme."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Coltrane_(1962_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Coltrane (1962 album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Out Of This World",
+      "duracion": 845
+    },
+    {
+      "titulo": "Soul Eyes",
+      "duracion": 324
+    },
+    {
+      "titulo": "The Inch Worm",
+      "duracion": 377
+    },
+    {
+      "titulo": "Tunji",
+      "duracion": 391
+    },
+    {
+      "titulo": "Miles' Mode",
+      "duracion": 452
+    }
+  ],
+  "temasFuente": "Spotify"
+}

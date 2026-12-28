@@ -1,0 +1,183 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Fantasy Studios, Berkeley, California",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0W8P7q1BKAMkeAUBdIt1Fd",
+    "tituloEnSpotify": "Fly With The Wind",
+    "via": "api-spotify"
+  },
+  "id": "fly-with-the-wind",
+  "titulo": "Fly with the Wind",
+  "credito": "McCoy Tyner",
+  "lideres": [
+    "tyner"
+  ],
+  "grabacion": {
+    "desde": 1976,
+    "hasta": 1976,
+    "detalle": "19 al 21 de enero de 1976"
+  },
+  "edicion": {
+    "anio": 1976,
+    "detalle": null
+  },
+  "sello": "Milestone",
+  "musicos": [
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "hubert-laws",
+      "nombre": "Hubert Laws",
+      "instrumento": "flauta, flauta alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Renzi",
+      "instrumento": "piccolo, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Raymond Duste",
+      "instrumento": "oboe"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "cobham",
+      "nombre": "Billy Cobham",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Guilherme Franco",
+      "instrumento": "pandereta"
+    },
+    {
+      "musico": null,
+      "nombre": "Linda Wood",
+      "instrumento": "arpa"
+    },
+    {
+      "musico": null,
+      "nombre": "Stuart Canin",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Franklin Foster",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Daniel Kobialka",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Peter Schaffer",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Edmund Weingart",
+      "instrumento": "violín"
+    },
+    {
+      "musico": null,
+      "nombre": "Myra Bucky",
+      "instrumento": "violín",
+      "nota": "en \"Fly With The Wind\" y \"Beyond The Sun\""
+    },
+    {
+      "musico": null,
+      "nombre": "Mark Volkert",
+      "instrumento": "violín",
+      "nota": "en \"You Stepped Out Of A Dream\" y \"Rolem\""
+    },
+    {
+      "musico": null,
+      "nombre": "Selwart Clarke",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Daniel Yale",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Sally Kell",
+      "instrumento": "chelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Kermit Moore",
+      "instrumento": "chelo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Un disco con cuerdas que no se queda quieto ni un segundo. Billy Cobham toca la batería con toda la fuerza del jazz rock, la flauta de Hubert Laws vuela por arriba y Tyner empuja desde el medio. Las cuerdas no están para endulzar: son parte del viento del título. Grandioso, a veces excesivo, siempre contagioso."
+  ],
+  "ids": {
+    "musicbrainz": "a0295d3e-0075-3e91-9d66-92fce50d2a74",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Fly_with_the_Wind"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Fly with the Wind\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición e513f721-92d4-4474-87e4-1ca5fdf27903 (1976)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Fly With The Wind",
+      "duracion": 506
+    },
+    {
+      "titulo": "Salvadore De Samba",
+      "duracion": 732
+    },
+    {
+      "titulo": "Beyond The Sun",
+      "duracion": 331
+    },
+    {
+      "titulo": "You Stepped Out Of A Dream",
+      "duracion": 413
+    },
+    {
+      "titulo": "Rolem",
+      "duracion": 344
+    }
+  ],
+  "temasFuente": "Spotify"
+}

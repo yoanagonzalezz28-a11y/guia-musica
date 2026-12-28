@@ -1,0 +1,151 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1969; acá se usa 1970."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84321",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7iu0XNbN4a9pNdPhPcOieF",
+    "tituloEnSpotify": "The Prisoner",
+    "via": "api-spotify"
+  },
+  "id": "the-prisoner",
+  "titulo": "The Prisoner",
+  "credito": "Herbie Hancock",
+  "lideres": [
+    "hancock"
+  ],
+  "grabacion": {
+    "desde": 1969,
+    "hasta": 1969,
+    "detalle": "18, 21 y 23 de abril de 1969"
+  },
+  "edicion": {
+    "anio": 1970,
+    "detalle": "Enero de 1970"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Johnny Coles",
+      "instrumento": "fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Garnett Brown",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": "henderson",
+      "nombre": "Joe Henderson",
+      "instrumento": "saxo tenor, flauta alto"
+    },
+    {
+      "musico": "hubert-laws",
+      "nombre": "Hubert Laws",
+      "instrumento": "flauta",
+      "nota": "en \"I Have A Dream\", \"The Prisoner\" y \"He Who Lives In Fear\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jerome Richardson",
+      "instrumento": "clarinete bajo, flauta",
+      "nota": "clarinete bajo en tres temas y flauta en los otros dos"
+    },
+    {
+      "musico": null,
+      "nombre": "Romeo Penque",
+      "instrumento": "clarinete bajo",
+      "nota": "en \"Firewater\" y \"Promise Of The Sun\""
+    },
+    {
+      "musico": null,
+      "nombre": "Tony Studd",
+      "instrumento": "trombón bajo",
+      "nota": "en \"I Have A Dream\", \"The Prisoner\" y \"He Who Lives In Fear\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jack Jeffers",
+      "instrumento": "trombón bajo",
+      "nota": "en \"Firewater\" y \"Promise Of The Sun\""
+    },
+    {
+      "musico": null,
+      "nombre": "Buster Williams",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Albert “Tootie” Heath",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Dedicado a Martin Luther King, asesinado un año antes. Empieza con \"I Have a Dream\", y los vientos graves, los trombones y las flautas armonizan como un coro que habla bajito. No es un disco de consigna: la tristeza y la bronca están en los acordes. Fue lo último que Hancock hizo para Blue Note en esos años."
+  ],
+  "ids": {
+    "musicbrainz": "7111ef27-de81-378b-8f37-2215601f6e2f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Prisoner_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Prisoner (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 658b6295-f842-4729-a6db-8f102e898f54 (1969)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "I Have A Dream",
+      "duracion": 658
+    },
+    {
+      "titulo": "The Prisoner",
+      "duracion": 477
+    },
+    {
+      "titulo": "Firewater",
+      "duracion": 453
+    },
+    {
+      "titulo": "He Who Lives In Fear",
+      "duracion": 412
+    },
+    {
+      "titulo": "Promise Of The Sun",
+      "duracion": 477
+    }
+  ],
+  "temasFuente": "Spotify"
+}

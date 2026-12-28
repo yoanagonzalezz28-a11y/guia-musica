@@ -1,0 +1,108 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "A-9124",
+  "lugar": "Village Vanguard, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0ehzMxNtB5utpINSc3cxjn",
+    "tituloEnSpotify": "Live At The Village Vanguard Again!",
+    "via": "api-spotify"
+  },
+  "id": "live-at-the-village-vanguard-again",
+  "titulo": "Live at the Village Vanguard Again!",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1966,
+    "hasta": 1966,
+    "detalle": "28 de mayo de 1966"
+  },
+  "edicion": {
+    "anio": 1966,
+    "detalle": "Diciembre de 1966"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo soprano, saxo tenor, clarinete bajo, flauta"
+    },
+    {
+      "musico": "sanders",
+      "nombre": "Pharoah Sanders",
+      "instrumento": "saxo tenor, flauta"
+    },
+    {
+      "musico": "alice",
+      "nombre": "Alice Coltrane",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Rashied Ali",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Emanuel Rahim",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Dos temas que su público conocía de memoria, \"Naima\" y \"My Favorite Things\", desarmados con el último quinteto. Pharoah Sanders ruge, Alice Coltrane extiende el piano como un río y Rashied Ali no marca el pulso: lo desparrama. Pide paciencia. Conviene escuchar antes las versiones originales para medir la distancia que recorrió."
+  ],
+  "ids": {
+    "musicbrainz": "dd06454c-a457-3c76-bf41-cd06d978ec64",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Live_at_the_Village_Vanguard_Again!"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Live at the Village Vanguard Again!\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición ae1b20f5-e67d-43b3-b750-b0fc82e108e6 (1966)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Naima",
+      "duracion": 911
+    },
+    {
+      "titulo": "Introduction to My Favorite Things",
+      "duracion": 368
+    },
+    {
+      "titulo": "My Favorite Things",
+      "duracion": 1222
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,121 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Casino de Montreux, Suiza",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3OJo4kqQp8AFTlmwza38cb",
+    "tituloEnSpotify": "Bill Evans - At The Montreux Jazz Festival",
+    "via": "api-spotify"
+  },
+  "id": "bill-evans-at-the-montreux-jazz-festival",
+  "titulo": "Bill Evans at the Montreux Jazz Festival",
+  "credito": "Bill Evans",
+  "lideres": [
+    "evans"
+  ],
+  "grabacion": {
+    "desde": 1968,
+    "hasta": 1968,
+    "detalle": "15 de junio de 1968"
+  },
+  "edicion": {
+    "anio": 1968,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "evans",
+      "nombre": "Bill Evans",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Gomez",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "dejohnette",
+      "nombre": "Jack DeJohnette",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Un trío que duró muy poco, con Jack DeJohnette empujando desde la batería. Evans, que tenía fama de tímido, acá toca con los dientes apretados y \"Nardis\" se convierte en una carrera. En el medio se queda solo con \"I Loves You, Porgy\" y todo se detiene. Ganó el Grammy."
+  ],
+  "ids": {
+    "musicbrainz": "1d36d2e7-27ca-3d56-9ff2-2ebccbaff760",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Bill_Evans_at_the_Montreux_Jazz_Festival"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Bill Evans at the Montreux Jazz Festival\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 47b2f09a-9ed6-45dc-8a8f-b7485fec227e (1968)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Introduction / One for Helen",
+      "duracion": 322
+    },
+    {
+      "titulo": "A Sleeping Bee",
+      "duracion": 366
+    },
+    {
+      "titulo": "Mother Of Earl",
+      "duracion": 315
+    },
+    {
+      "titulo": "Nardis",
+      "duracion": 504
+    },
+    {
+      "titulo": "I Loves You Porgy",
+      "duracion": 361
+    },
+    {
+      "titulo": "The Touch Of Your Lips",
+      "duracion": 285
+    },
+    {
+      "titulo": "Embraceable You",
+      "duracion": 406
+    },
+    {
+      "titulo": "Someday My Prince Will Come",
+      "duracion": 369
+    },
+    {
+      "titulo": "Walkin' Up",
+      "duracion": 225
+    },
+    {
+      "titulo": "Quiet Now",
+      "duracion": 386
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,140 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Columbia Studio E, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/27UbVNeUqUrsstUmQSH0YM",
+    "tituloEnSpotify": "Expectations",
+    "via": "api-spotify"
+  },
+  "id": "expectations",
+  "titulo": "Expectations",
+  "credito": "Keith Jarrett",
+  "lideres": [
+    "jarrett"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": "5, 6 y 27 de abril de 1972"
+  },
+  "edicion": {
+    "anio": 1972,
+    "detalle": "Octubre de 1972"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "jarrett",
+      "nombre": "Keith Jarrett",
+      "instrumento": "piano, órgano, saxo soprano, percusión, arreglos"
+    },
+    {
+      "musico": null,
+      "nombre": "Dewey Redman",
+      "instrumento": "saxo tenor, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Sam Brown",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "haden",
+      "nombre": "Charlie Haden",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "motian",
+      "nombre": "Paul Motian",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "airto",
+      "nombre": "Airto Moreira",
+      "instrumento": "percusión, batería"
+    }
+  ],
+  "personalNota": "Lista parcial: el disco no nombra a los músicos de cuerdas y metales.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Jarrett mete todo lo que le gusta en un disco doble: góspel, rock, cuerdas, free, canciones. Con él está casi formado el cuarteto americano, con Redman, Haden y Motian, más una guitarra eléctrica que tira hacia la calle. \"Take Me Back\" es una fiesta de iglesia de nueve minutos. Semanas después de publicarlo, Columbia lo dejó sin contrato."
+  ],
+  "ids": {
+    "musicbrainz": "68e17ee7-446e-3083-b476-e89dc7940fdf",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Expectations_(Keith_Jarrett_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Expectations (Keith Jarrett album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 798c60c7-2705-4ece-b1c8-2a9f4e561366 (1991)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Vision",
+      "duracion": 48
+    },
+    {
+      "titulo": "Common Mama",
+      "duracion": 491
+    },
+    {
+      "titulo": "The Magician In You",
+      "duracion": 412
+    },
+    {
+      "titulo": "Roussillion",
+      "duracion": 322
+    },
+    {
+      "titulo": "Expectations",
+      "duracion": 265
+    },
+    {
+      "titulo": "Take Me Back",
+      "duracion": 569
+    },
+    {
+      "titulo": "The Circular Letter (For J.K.)",
+      "duracion": 304
+    },
+    {
+      "titulo": "Nomads",
+      "duracion": 1040
+    },
+    {
+      "titulo": "Sundance",
+      "duracion": 267
+    },
+    {
+      "titulo": "Bring Back The Time When (If)",
+      "duracion": 590
+    },
+    {
+      "titulo": "There Is A Road (God's River)",
+      "duracion": 333
+    }
+  ],
+  "temasFuente": "Spotify"
+}

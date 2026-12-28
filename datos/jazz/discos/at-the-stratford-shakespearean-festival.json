@@ -1,0 +1,125 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Festival de Stratford, Ontario, Canadá",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2RkpoEKjnkEzoPGRL9sHMP",
+    "tituloEnSpotify": "Oscar Peterson Trio At The Stratford Shakesperean Festival",
+    "via": "api-spotify"
+  },
+  "id": "at-the-stratford-shakespearean-festival",
+  "titulo": "At the Stratford Shakespearean Festival",
+  "credito": "Oscar Peterson Trio",
+  "lideres": [
+    "peterson"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "8 de agosto de 1956"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": null
+  },
+  "sello": "Verve",
+  "musicos": [
+    {
+      "musico": "peterson",
+      "nombre": "Oscar Peterson",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Herb Ellis",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Brown",
+      "instrumento": "contrabajo"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Antes de sumar batería, el trío de Peterson era piano, guitarra y contrabajo, y acá se escucha por qué no hacía falta más. Herb Ellis y Ray Brown sostienen un ritmo de tren mientras el piano corre por encima. Los arreglos son endiablados y salen como si nada. Para subir el volumen en \"How High Is the Moon\"."
+  ],
+  "ids": {
+    "musicbrainz": "48e9313a-96d9-3b00-9485-125d8a96a7ae",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Oscar_Peterson_at_the_Stratford_Shakespearean_Festival"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Oscar Peterson at the Stratford Shakespearean Festival\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 79fdc166-aab6-4d73-919b-3eb65e7b6b3f (1957)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Falling In Love With Love",
+      "duracion": 376
+    },
+    {
+      "titulo": "How About You",
+      "duracion": 353
+    },
+    {
+      "titulo": "Flamingo",
+      "duracion": 299
+    },
+    {
+      "titulo": "Swinging On A Star",
+      "duracion": 333
+    },
+    {
+      "titulo": "Noreen's Nocturne",
+      "duracion": 331
+    },
+    {
+      "titulo": "Gypsy In My Soul",
+      "duracion": 383
+    },
+    {
+      "titulo": "Nuages",
+      "duracion": 305
+    },
+    {
+      "titulo": "How High Is The Moon",
+      "duracion": 584
+    },
+    {
+      "titulo": "Love You Madly",
+      "duracion": 482
+    },
+    {
+      "titulo": "52nd Street Theme",
+      "duracion": 254
+    },
+    {
+      "titulo": "Daisy's Dream",
+      "duracion": 806
+    }
+  ],
+  "temasFuente": "Spotify"
+}

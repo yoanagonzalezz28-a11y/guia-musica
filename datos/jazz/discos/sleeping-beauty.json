@@ -1,0 +1,159 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "11-1-79",
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4X5jPAbEzFmD2r0HS3lIbk",
+    "tituloEnSpotify": "Sleeping Beauty",
+    "via": "api-spotify"
+  },
+  "id": "sleeping-beauty",
+  "titulo": "Sleeping Beauty",
+  "credito": "Sun Ra and His Intergalactic Myth Science Solar Arkestra",
+  "lideres": [
+    "sunra"
+  ],
+  "grabacion": {
+    "desde": 1979,
+    "hasta": 1979,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1979,
+    "detalle": null
+  },
+  "sello": "El Saturn",
+  "musicos": [
+    {
+      "musico": "sunra",
+      "nombre": "Sun Ra",
+      "instrumento": "piano, piano eléctrico, órgano"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Ray",
+      "instrumento": "trompeta, fliscorno"
+    },
+    {
+      "musico": null,
+      "nombre": "Walter Miller",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Tony Bethel",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Craig Harris",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Vincent Chancey",
+      "instrumento": "corno francés"
+    },
+    {
+      "musico": null,
+      "nombre": "Marshall Allen",
+      "instrumento": "saxo alto, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "John Gilmore",
+      "instrumento": "saxo tenor, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Danny Ray Thompson",
+      "instrumento": "saxo barítono, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Eloe Omoe",
+      "instrumento": "clarinete bajo, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "James Jacson",
+      "instrumento": "fagot, flauta, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Disco Kid",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Williams (bajista)",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Harry Wilson",
+      "instrumento": "vibráfono"
+    },
+    {
+      "musico": null,
+      "nombre": "Atakatune",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Luqman Ali",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "June Tyson",
+      "instrumento": "voz"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Si Sun Ra te da miedo, empezá por acá. Son tres temas lentos y tibios, con piano eléctrico, vibráfono y un bajo que camina como si fuera de madrugada. La Arkestra canta a coro \"Springtime Again\" y la voz de June Tyson va guiando la ronda. \"Door of the Cosmos\" es casi un góspel espacial."
+  ],
+  "ids": {
+    "musicbrainz": "ae2172b8-b71b-305d-9655-c6906cc541bc",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sleeping_Beauty_(Sun_Ra_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sleeping Beauty (Sun Ra album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Springtime Again",
+      "duracion": 561
+    },
+    {
+      "titulo": "Door Of The Cosmos",
+      "duracion": 543
+    },
+    {
+      "titulo": "Sleeping Beauty",
+      "duracion": 710
+    }
+  ],
+  "temasFuente": "Spotify"
+}

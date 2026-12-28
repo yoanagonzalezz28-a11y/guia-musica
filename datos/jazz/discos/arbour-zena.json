@@ -1,0 +1,103 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Tonstudio Bauer, Ludwigsburg, Alemania",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0JNpF1NDNcc6ooasq7DYCB",
+    "tituloEnSpotify": "Arbour Zena",
+    "via": "api-spotify"
+  },
+  "id": "arbour-zena",
+  "titulo": "Arbour Zena",
+  "credito": "Keith Jarrett",
+  "lideres": [
+    "jarrett"
+  ],
+  "grabacion": {
+    "desde": 1975,
+    "hasta": 1975,
+    "detalle": "Octubre de 1975"
+  },
+  "edicion": {
+    "anio": 1976,
+    "detalle": "Mayo de 1976"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "jarrett",
+      "nombre": "Keith Jarrett",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "garbarek",
+      "nombre": "Jan Garbarek",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "haden",
+      "nombre": "Charlie Haden",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Orquesta Sinfónica de la Radio de Stuttgart (integrantes)",
+      "instrumento": "cuerdas"
+    },
+    {
+      "musico": null,
+      "nombre": "Mladen Guteša",
+      "instrumento": "dirección de orquesta"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Una orquesta de cuerdas se queda casi quieta, como un lago, y encima conversan tres amigos. El contrabajo de Haden pesa cada nota, el saxo de Garbarek corta el aire y Jarrett entra cuando hace falta. \"Solara March\" está dedicada a Pau Casals y al sol. Música lenta de verdad: conviene darle una tarde."
+  ],
+  "ids": {
+    "musicbrainz": "75832078-4350-3e99-bfb6-c2c914574014",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Arbour_Zena"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Arbour Zena\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 17bacc9d-f95e-4510-b6cd-ea99dc0f885d (1976)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Runes (Dedicated To The Unknown)",
+      "duracion": 920
+    },
+    {
+      "titulo": "Solara March (Dedicated To Pablo Casals And The Sun)",
+      "duracion": 581
+    },
+    {
+      "titulo": "Mirrors (Dedicated To My Teachers)",
+      "duracion": 1667
+    }
+  ],
+  "temasFuente": "Spotify"
+}

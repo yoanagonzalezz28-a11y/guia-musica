@@ -1,0 +1,124 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "NJ 8270",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5QiGr55TcjGpxVZCcsNKNr",
+    "tituloEnSpotify": "Far Cry",
+    "via": "api-spotify"
+  },
+  "id": "far-cry-dolphy",
+  "titulo": "Far Cry",
+  "credito": "Eric Dolphy con Booker Little",
+  "lideres": [
+    "dolphy"
+  ],
+  "grabacion": {
+    "desde": 1960,
+    "hasta": 1960,
+    "detalle": "21 de diciembre de 1960"
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": null
+  },
+  "sello": "New Jazz",
+  "musicos": [
+    {
+      "musico": "dolphy",
+      "nombre": "Eric Dolphy",
+      "instrumento": "saxo alto, clarinete bajo, flauta",
+      "nota": "clarinete bajo en \"Mrs. Parker of K. C.\" e \"It's Magic\"; flauta en \"Ode to Charlie Parker\" y \"Left Alone\""
+    },
+    {
+      "musico": "booker-little",
+      "nombre": "Booker Little",
+      "instrumento": "trompeta",
+      "nota": "en \"Mrs. Parker of K. C.\", \"Ode to Charlie Parker\", \"Far Cry\" y \"Miss Ann\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jaki Byard",
+      "instrumento": "piano",
+      "nota": "no toca en \"Tenderly\""
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo",
+      "nota": "no toca en \"Tenderly\""
+    },
+    {
+      "musico": "haynes",
+      "nombre": "Roy Haynes",
+      "instrumento": "batería",
+      "nota": "no toca en \"Tenderly\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Dolphy lo grabó el mismo día que participó en Free Jazz, de Ornette Coleman, y no se le nota el cansancio. La primera cara es un homenaje a Charlie Parker que evita imitarlo. Booker Little, que murió al año siguiente, toca con una claridad que da pena de tan linda. En \"Tenderly\", Dolphy se queda completamente solo con el alto."
+  ],
+  "ids": {
+    "musicbrainz": "f6614274-8d66-399e-abea-cc3c540cbd08",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Far_Cry_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Far Cry (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición c081bbb4-fc60-452b-a0a4-c3243b85656d (1962)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Mrs. Parker of K. C. (Bird's Mother)",
+      "duracion": 482
+    },
+    {
+      "titulo": "Ode to Charlie Parker",
+      "duracion": 524
+    },
+    {
+      "titulo": "Far Cry",
+      "duracion": 235
+    },
+    {
+      "titulo": "Miss Ann",
+      "duracion": 257
+    },
+    {
+      "titulo": "Left Alone",
+      "duracion": 402
+    },
+    {
+      "titulo": "Tenderly",
+      "duracion": 260
+    },
+    {
+      "titulo": "It's Magic",
+      "duracion": 339
+    }
+  ],
+  "temasFuente": "Spotify"
+}

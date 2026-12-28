@@ -1,0 +1,122 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Record Plant, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0OjgANiCv3GFQWq1B8No1j",
+    "tituloEnSpotify": "No Mystery",
+    "via": "api-spotify"
+  },
+  "id": "no-mystery",
+  "titulo": "No Mystery",
+  "credito": "Return to Forever",
+  "lideres": [
+    "corea"
+  ],
+  "grabacion": {
+    "desde": 1975,
+    "hasta": 1975,
+    "detalle": "Enero de 1975"
+  },
+  "edicion": {
+    "anio": 1975,
+    "detalle": "Febrero de 1975"
+  },
+  "sello": "Polydor",
+  "musicos": [
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano, piano eléctrico, clavinet, órgano, sintetizadores, marimba, voz"
+    },
+    {
+      "musico": "di-meola",
+      "nombre": "Al Di Meola",
+      "instrumento": "guitarra eléctrica, guitarra acústica"
+    },
+    {
+      "musico": "sclarke",
+      "nombre": "Stanley Clarke",
+      "instrumento": "bajo eléctrico, contrabajo, órgano, sintetizador, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Lenny White",
+      "instrumento": "batería, percusión, marimba"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Un disco con dos caras bien distintas. La primera es funk musculoso, con temas de los cuatro; la segunda es toda de Corea y ahí asoma lo español, sobre todo en la \"Celebration Suite\". El tema que da título, en versión acústica, es una joya que gira y gira. Ganó el Grammy y sirve para entrar al grupo por el lado amable."
+  ],
+  "ids": {
+    "musicbrainz": "18d0a225-4cae-309a-b5e2-788a6f973922",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "No_Mystery"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"No Mystery\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 3b80e6aa-f1fb-45be-a112-06241e516df6 (1975)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Dayride",
+      "duracion": 205
+    },
+    {
+      "titulo": "Jungle Waterfall",
+      "duracion": 184
+    },
+    {
+      "titulo": "Flight Of The Newborn",
+      "duracion": 443
+    },
+    {
+      "titulo": "Sofistifunk",
+      "duracion": 232
+    },
+    {
+      "titulo": "Excerpt From The First Movement Of Heavy Metal",
+      "duracion": 165
+    },
+    {
+      "titulo": "No Mystery",
+      "duracion": 370
+    },
+    {
+      "titulo": "Interplay",
+      "duracion": 136
+    },
+    {
+      "titulo": "Celebration Suite, Pt. 1",
+      "duracion": 507
+    },
+    {
+      "titulo": "Celebration Suite, Pt. 2",
+      "duracion": 332
+    }
+  ],
+  "temasFuente": "Spotify"
+}

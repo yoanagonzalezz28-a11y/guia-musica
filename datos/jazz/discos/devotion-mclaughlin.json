@@ -1,0 +1,106 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Record Plant, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3E5LpcFLXQyr9eSMXHXCre",
+    "tituloEnSpotify": "Devotion",
+    "via": "api-spotify"
+  },
+  "id": "devotion-mclaughlin",
+  "titulo": "Devotion",
+  "credito": "John McLaughlin",
+  "lideres": [
+    "mclaughlin"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "Febrero de 1970"
+  },
+  "edicion": {
+    "anio": 1970,
+    "detalle": "Julio de 1970"
+  },
+  "sello": "Douglas",
+  "musicos": [
+    {
+      "musico": "mclaughlin",
+      "nombre": "John McLaughlin",
+      "instrumento": "guitarra eléctrica"
+    },
+    {
+      "musico": "larry-young",
+      "nombre": "Larry Young",
+      "instrumento": "órgano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Rich",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Buddy Miles",
+      "instrumento": "batería, percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Lo más cerca que estuvo McLaughlin de hacer un disco de rock. Buddy Miles, que venía de tocar con Jimi Hendrix, pega duro y parejo, el órgano de Larry Young lo llena todo de humo y la guitarra se arrastra distorsionada. A McLaughlin nunca le gustó cómo lo mezclaron sin él. A nosotros nos queda una pieza rara y adictiva."
+  ],
+  "ids": {
+    "musicbrainz": "15459f83-9ca5-3bd3-8bae-5c2f143b3935",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Devotion_(John_McLaughlin_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Devotion (John McLaughlin album)\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Marbles",
+      "duracion": 254
+    },
+    {
+      "titulo": "Siren",
+      "duracion": 337
+    },
+    {
+      "titulo": "Don't Let the Dragon Eat Your Mother",
+      "duracion": 314
+    },
+    {
+      "titulo": "Purpose of When",
+      "duracion": 282
+    },
+    {
+      "titulo": "Dragon Song",
+      "duracion": 252
+    },
+    {
+      "titulo": "Devotion",
+      "duracion": 682
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,123 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Plaza Sound Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/21MwutDKP7rW8alOm5Pl0W",
+    "tituloEnSpotify": "So Much Guitar! [Original Jazz Classics Remasters]",
+    "via": "api-spotify"
+  },
+  "id": "so-much-guitar",
+  "titulo": "So Much Guitar!",
+  "credito": "Wes Montgomery",
+  "lideres": [
+    "wes"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "4 de agosto de 1961"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": "Octubre de 1961"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "wes",
+      "nombre": "Wes Montgomery",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "hank-jones",
+      "nombre": "Hank Jones",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Lex Humphries",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "barretto",
+      "nombre": "Ray Barretto",
+      "instrumento": "congas"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "El título no miente. Wes tocaba con el pulgar, sin púa, y acá se escucha cada matiz: las octavas, los acordes que cantan, el golpe tibio. \"Twisted Blues\" es un arranque a pura cuerda y en \"While We're Young\" se queda solo dos minutos. Las congas de Ray Barretto le dan un aire distinto a su música de siempre."
+  ],
+  "ids": {
+    "musicbrainz": "759dbd33-aa63-3d61-8953-0df3c0d61ea4",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "SO_Much_Guitar!"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"SO Much Guitar!\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 873f4a00-da9e-4c77-ac26-0b4ebce9947e (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Twisted Blues",
+      "duracion": 338
+    },
+    {
+      "titulo": "Cotton Tail",
+      "duracion": 222
+    },
+    {
+      "titulo": "I Wish I Knew",
+      "duracion": 330
+    },
+    {
+      "titulo": "I'm Just A Lucky So And So",
+      "duracion": 357
+    },
+    {
+      "titulo": "Repetition",
+      "duracion": 236
+    },
+    {
+      "titulo": "Something Like Bags",
+      "duracion": 289
+    },
+    {
+      "titulo": "While We're Young",
+      "duracion": 138
+    },
+    {
+      "titulo": "One For My Baby (And One More For The Road)",
+      "duracion": 464
+    }
+  ],
+  "temasFuente": "Spotify"
+}

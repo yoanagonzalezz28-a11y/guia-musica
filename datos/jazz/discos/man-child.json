@@ -1,0 +1,190 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "San Francisco y Los Ángeles",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5ez9bb1h1hOLV8Wb5YCmkj",
+    "tituloEnSpotify": "Man-Child",
+    "via": "api-spotify"
+  },
+  "id": "man-child",
+  "titulo": "Man-Child",
+  "credito": "Herbie Hancock",
+  "lideres": [
+    "hancock"
+  ],
+  "grabacion": {
+    "desde": 1974,
+    "hasta": 1975,
+    "detalle": "1974 y 1975"
+  },
+  "edicion": {
+    "anio": 1975,
+    "detalle": "22 de agosto de 1975"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano, piano eléctrico, clavinet, sintetizadores"
+    },
+    {
+      "musico": null,
+      "nombre": "Bennie Maupin",
+      "instrumento": "saxo soprano, saxo tenor, saxello, clarinete bajo, flautas"
+    },
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jim Horn",
+      "instrumento": "saxos, flautas"
+    },
+    {
+      "musico": null,
+      "nombre": "Ernie Watts",
+      "instrumento": "saxos, flautas"
+    },
+    {
+      "musico": null,
+      "nombre": "Bud Brisbois",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Jay DaVersa",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Garnett Brown",
+      "instrumento": "trombón"
+    },
+    {
+      "musico": null,
+      "nombre": "Dick Hyde",
+      "instrumento": "tuba, trombón bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Melvin “Wah Wah” Watson",
+      "instrumento": "guitarra, sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "DeWayne McKnight",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "David T. Walker",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Davis",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Paul Jackson",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Louis Johnson",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Mike Clark",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "James Gadson",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Harvey Mason",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Stevie Wonder",
+      "instrumento": "armónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Bill Summers",
+      "instrumento": "percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Hancock se mete de lleno en el funk y suma lo que le faltaba: guitarras. \"Hang Up Your Hang Ups\" es una maquinita de frases cortas que se traban entre sí, y no te deja sentado. Wayne Shorter aparece con el soprano y Stevie Wonder con la armónica. Menos solos que en Head Hunters y más baile."
+  ],
+  "ids": {
+    "musicbrainz": "0d5158e8-f43f-3dff-b632-d5cf81bd49a3",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Man-Child"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Man-Child\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 8cef4def-a484-44af-94f9-62c647dfde09 (1975)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Hang Up Your Hang Ups",
+      "duracion": 449
+    },
+    {
+      "titulo": "Sun Touch",
+      "duracion": 312
+    },
+    {
+      "titulo": "The Traitor",
+      "duracion": 578
+    },
+    {
+      "titulo": "Bubbles",
+      "duracion": 542
+    },
+    {
+      "titulo": "Steppin' In It",
+      "duracion": 522
+    },
+    {
+      "titulo": "Heartbeat",
+      "duracion": 316
+    }
+  ],
+  "temasFuente": "Spotify"
+}

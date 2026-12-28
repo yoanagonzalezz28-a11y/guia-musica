@@ -28,7 +28,7 @@
     {
       "titulo": "Blue Note y Davis",
       "desde": 1962,
-      "hasta": 1968,
+      "hasta": 1969,
       "texto": "Grabó *Takin' Off* en 1962 y al año siguiente entró al quinteto de Davis, sin dejar de grabar para Blue Note como líder y como acompañante.[^wp-hancock]",
       "discoClave": {
         "disco": "maiden-voyage",
@@ -38,7 +38,9 @@
         "speak-no-evil",
         "empyrean-isles",
         "takin-off",
-        "speak-like-a-child"
+        "speak-like-a-child",
+        "inventions-and-dimensions",
+        "the-prisoner"
       ]
     },
     {
@@ -66,8 +68,20 @@
       },
       "discos": [
         "native-dancer",
-        "thrust"
+        "thrust",
+        "man-child"
       ]
+    },
+    {
+      "titulo": "V.S.O.P.",
+      "desde": 1977,
+      "hasta": 1977,
+      "texto": "",
+      "discoClave": {
+        "disco": "v-s-o-p-the-quintet",
+        "explicacion": "La vuelta al jazz acústico con los viejos compañeros de Miles."
+      },
+      "discos": []
     },
     {
       "titulo": "Electrónica y hip hop",
@@ -77,6 +91,17 @@
       "discoClave": {
         "disco": "future-shock",
         "explicacion": "Con \"Rockit\": scratch, electrónica y un video icónico de la MTV."
+      },
+      "discos": []
+    },
+    {
+      "titulo": "Gershwin's World",
+      "desde": 1998,
+      "hasta": 1998,
+      "texto": "",
+      "discoClave": {
+        "disco": "gershwin-s-world",
+        "explicacion": "Gershwin y su época, con invitados del pop, la ópera y el jazz."
       },
       "discos": []
     },

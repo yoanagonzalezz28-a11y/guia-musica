@@ -1,0 +1,140 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84275",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/47T9Kj8G4Pmt4K8wSXk32P",
+    "tituloEnSpotify": "Tender Moments (Remastered)",
+    "via": "api-spotify"
+  },
+  "id": "tender-moments",
+  "titulo": "Tender Moments",
+  "credito": "McCoy Tyner",
+  "lideres": [
+    "tyner"
+  ],
+  "grabacion": {
+    "desde": 1967,
+    "hasta": 1967,
+    "detalle": "1 de diciembre de 1967"
+  },
+  "edicion": {
+    "anio": 1968,
+    "detalle": "Septiembre de 1968"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "morgan",
+      "nombre": "Lee Morgan",
+      "instrumento": "trompeta"
+    },
+    {
+      "musico": null,
+      "nombre": "Julian Priester",
+      "instrumento": "trombón",
+      "nota": "no toca en \"Lee Plus Three\""
+    },
+    {
+      "musico": null,
+      "nombre": "Bob Northern",
+      "instrumento": "corno francés",
+      "nota": "no toca en \"Lee Plus Three\""
+    },
+    {
+      "musico": null,
+      "nombre": "Howard Johnson",
+      "instrumento": "tuba",
+      "nota": "no toca en \"Lee Plus Three\""
+    },
+    {
+      "musico": null,
+      "nombre": "James Spaulding",
+      "instrumento": "saxo alto, flauta",
+      "nota": "no toca en \"Lee Plus Three\""
+    },
+    {
+      "musico": null,
+      "nombre": "Bennie Maupin",
+      "instrumento": "saxo tenor",
+      "nota": "no toca en \"Lee Plus Three\""
+    },
+    {
+      "musico": null,
+      "nombre": "Herbie Lewis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Chambers",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Tyner escribe para nueve músicos y elige colores graves: corno francés, tuba, trombón. El piano suena enorme en medio de ese bronce oscuro. \"Mode to John\" recuerda a Coltrane, que había muerto unos meses antes, y \"The High Priest\" le guiña el ojo a Monk. En \"Lee Plus Three\" se achica todo a cuarteto y brilla Lee Morgan."
+  ],
+  "ids": {
+    "musicbrainz": "3c023cc1-aa69-3028-8ca7-1f243337c195",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Tender_Moments"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Tender Moments\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 89559588-694f-4647-a3e3-b47cb710267d (1968)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Mode To John",
+      "duracion": 341
+    },
+    {
+      "titulo": "Man From Tanganyika",
+      "duracion": 412
+    },
+    {
+      "titulo": "The High Priest",
+      "duracion": 366
+    },
+    {
+      "titulo": "Utopia",
+      "duracion": 451
+    },
+    {
+      "titulo": "All My Yesterdays",
+      "duracion": 362
+    },
+    {
+      "titulo": "Lee Plus Three",
+      "duracion": 336
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,124 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "ESP 1020",
+  "lugar": "Judson Hall, Nueva York (sin público)",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6zF2s0VPbQJk1vxX6WIe8W",
+    "tituloEnSpotify": "Spirits Rejoice",
+    "via": "api-spotify"
+  },
+  "id": "spirits-rejoice-ayler",
+  "titulo": "Spirits Rejoice",
+  "credito": "Albert Ayler",
+  "lideres": [
+    "ayler"
+  ],
+  "grabacion": {
+    "desde": 1965,
+    "hasta": 1965,
+    "detalle": "23 de septiembre de 1965"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": null
+  },
+  "sello": "ESP-Disk",
+  "musicos": [
+    {
+      "musico": "ayler",
+      "nombre": "Albert Ayler",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Donald Ayler",
+      "instrumento": "trompeta",
+      "nota": "no toca en \"Angels\""
+    },
+    {
+      "musico": null,
+      "nombre": "Charles Tyler",
+      "instrumento": "saxo alto",
+      "nota": "no toca en \"Angels\""
+    },
+    {
+      "musico": null,
+      "nombre": "Call Cobbs",
+      "instrumento": "clavecín",
+      "nota": "en \"Angels\""
+    },
+    {
+      "musico": null,
+      "nombre": "Henry Grimes",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Gary Peacock",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Sunny Murray",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Imaginate una banda de pueblo tocando una marcha con tanta alegría que se le desarma en las manos. Eso es el tema que da título: melodías que ya parecías conocer y que explotan una y otra vez. Después llega \"Angels\", con un clavecín que tintinea detrás del saxo tembloroso, y es imposible decidir si es cómico o sagrado."
+  ],
+  "ids": {
+    "musicbrainz": "08842066-6bb8-3146-bf1c-fea470990daf",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Spirits_Rejoice"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Spirits Rejoice\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 06bb1c0a-5bf1-49ed-8b15-8e35e72f9dc9 (1965)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Spirits Rejoice",
+      "duracion": 703
+    },
+    {
+      "titulo": "Holy Family",
+      "duracion": 133
+    },
+    {
+      "titulo": "D.C.",
+      "duracion": 482
+    },
+    {
+      "titulo": "Angels",
+      "duracion": 333
+    },
+    {
+      "titulo": "Prophet",
+      "duracion": 336
+    }
+  ],
+  "temasFuente": "Spotify"
+}

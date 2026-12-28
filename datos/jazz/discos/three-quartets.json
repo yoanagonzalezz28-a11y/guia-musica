@@ -1,0 +1,102 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Mad Hatter Studios, Los Ángeles",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/09uawnI3lgypaKFcqw7VNK",
+    "tituloEnSpotify": "Three Quartets",
+    "via": "api-spotify"
+  },
+  "id": "three-quartets",
+  "titulo": "Three Quartets",
+  "credito": "Chick Corea",
+  "lideres": [
+    "corea"
+  ],
+  "grabacion": {
+    "desde": 1981,
+    "hasta": 1981,
+    "detalle": "Enero y febrero de 1981"
+  },
+  "edicion": {
+    "anio": 1981,
+    "detalle": "Julio de 1981"
+  },
+  "sello": "Warner Bros.",
+  "musicos": [
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "brecker",
+      "nombre": "Michael Brecker",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Gomez",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Gadd",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Corea quiso escribir cuartetos como los de la música clásica, pero para saxo, piano, contrabajo y batería. El resultado tiene arquitectura y también sudor: Michael Brecker toca al borde y Steve Gadd no lo deja aflojar. El segundo cuarteto está dedicado a Ellington en su primera parte y a Coltrane en la otra."
+  ],
+  "ids": {
+    "musicbrainz": "4b6e776d-dc9c-3a45-add4-498a0f2eb9c6",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Three_Quartets"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Three Quartets\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 1b21fc8b-fa59-442e-91e8-0cf59e28dd36 (1981)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Quartet No. 1",
+      "duracion": 611
+    },
+    {
+      "titulo": "Quartets No. 3 & 2",
+      "duracion": 577
+    },
+    {
+      "titulo": "Quartet No. 2, Part 1 (dedicated to Duke Ellington)",
+      "duracion": 428
+    },
+    {
+      "titulo": "Quartet No. 2, Part 2 (dedicated to John Coltrane)",
+      "duracion": 711
+    }
+  ],
+  "temasFuente": "Spotify"
+}

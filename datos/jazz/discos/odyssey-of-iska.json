@@ -1,0 +1,126 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84363",
+  "lugar": "A&R Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/21Ui7xabBXaquHWd0ydnGM",
+    "tituloEnSpotify": "Odyssey Of Iska",
+    "via": "api-spotify"
+  },
+  "id": "odyssey-of-iska",
+  "titulo": "Odyssey of Iska",
+  "credito": "Wayne Shorter",
+  "lideres": [
+    "shorter"
+  ],
+  "grabacion": {
+    "desde": 1970,
+    "hasta": 1970,
+    "detalle": "26 de agosto de 1970"
+  },
+  "edicion": {
+    "anio": 1971,
+    "detalle": "Julio de 1971"
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "shorter",
+      "nombre": "Wayne Shorter",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": null,
+      "nombre": "Gene Bertoncini",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Dave Friedman",
+      "instrumento": "vibráfono, marimba"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Cecil McBee",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Hart",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Alphonse Mouzon",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Frank Cuomo",
+      "instrumento": "batería, percusión"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Viento, tormenta, calma, alegría: los títulos cuentan el tiempo que hace. No hay piano; hay guitarra, marimba, dos contrabajos y varias percusiones que arman un clima en el que el saxo entra y sale. Iska es el nombre de la hija de Shorter, nacida por esos días. Poco después empezaba la aventura de Weather Report."
+  ],
+  "ids": {
+    "musicbrainz": "33e28cab-e5df-31c9-8e7e-3d437205c183",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Odyssey_of_Iska"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Odyssey of Iska\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 62dbf44a-58e7-4443-8ef0-dd16bd618c11 (1971)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Wind",
+      "duracion": 482
+    },
+    {
+      "titulo": "Storm",
+      "duracion": 497
+    },
+    {
+      "titulo": "Calm",
+      "duracion": 203
+    },
+    {
+      "titulo": "De Pois Do Amor, O Vazio (After Love, Emptiness)",
+      "duracion": 696
+    },
+    {
+      "titulo": "Joy",
+      "duracion": 541
+    }
+  ],
+  "temasFuente": "Spotify"
+}

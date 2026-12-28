@@ -1,0 +1,95 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "A&R Studios, Nueva York",
+  "spotify": {
+    "estado": "fuera",
+    "motivo": "El disco no está en Spotify. El tema que le da nombre está en YouTube, publicado por el sello.",
+    "alternativas": [
+      {
+        "texto": "Escuchar en YouTube",
+        "url": "https://www.youtube.com/watch?v=MEldVx-rQgM"
+      }
+    ],
+    "via": "youtube-music",
+    "tituloEnYoutube": "Captain Marvel",
+    "consulta": "Stan Getz Captain Marvel"
+  },
+  "id": "captain-marvel",
+  "titulo": "Captain Marvel",
+  "credito": "Stan Getz",
+  "lideres": [
+    "getz"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1972,
+    "detalle": "3 de marzo de 1972"
+  },
+  "edicion": {
+    "anio": 1975,
+    "detalle": null
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "getz",
+      "nombre": "Stan Getz",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano eléctrico"
+    },
+    {
+      "musico": "sclarke",
+      "nombre": "Stanley Clarke",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "airto",
+      "nombre": "Airto Moreira",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": "tonyw",
+      "nombre": "Tony Williams",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Getz se rodea de gente mucho más joven y se sube a sus temas. Chick Corea trae \"La Fiesta\" y \"500 Miles High\", que después haría famosas con Return to Forever, y Tony Williams los empuja sin piedad. El saxo flota igual que siempre, pero ahora sobre un mar picado. Se guardó tres años antes de salir."
+  ],
+  "ids": {
+    "musicbrainz": "ab9e915f-0f54-3bff-b04b-c6e5ee435c15",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Captain_Marvel_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Captain Marvel (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición f0260175-5d6f-4427-ae85-80c9829de68b (1975)."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3AoJEPBlAWRTXG7i7GYGck",
+    "tituloEnSpotify": "Canadiana Suite",
+    "via": "api-spotify"
+  },
+  "id": "canadiana-suite",
+  "titulo": "Canadiana Suite",
+  "credito": "Oscar Peterson Trio",
+  "lideres": [
+    "peterson"
+  ],
+  "grabacion": {
+    "desde": 1964,
+    "hasta": 1964,
+    "detalle": "9 de septiembre de 1964"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": null
+  },
+  "sello": "Limelight",
+  "musicos": [
+    {
+      "musico": "peterson",
+      "nombre": "Oscar Peterson",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Ray Brown",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ed Thigpen",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Peterson cuenta su país como si lo mirara desde la ventanilla del tren, de este a oeste. Arranca en la costa atlántica, para en Place St. Henri, el barrio de Montreal donde creció, cruza las praderas y termina en las montañas Rocallosas. Toda la música es suya, y se lo escucha más paisajista que acróbata."
+  ],
+  "ids": {
+    "musicbrainz": "c44ccdd6-b890-370f-8df2-742da3e7d2a0",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Canadiana_Suite"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Canadiana Suite\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 60e41b23-f632-44e7-9d74-6bbe2ff7faaf (2002)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Ballad To The East",
+      "duracion": 248
+    },
+    {
+      "titulo": "Laurentide Waltz",
+      "duracion": 320
+    },
+    {
+      "titulo": "Place St. Henri",
+      "duracion": 238
+    },
+    {
+      "titulo": "Hogtown Blues",
+      "duracion": 221
+    },
+    {
+      "titulo": "Blues Of The Prairies",
+      "duracion": 300
+    },
+    {
+      "titulo": "Wheatland",
+      "duracion": 331
+    },
+    {
+      "titulo": "March Past",
+      "duracion": 205
+    },
+    {
+      "titulo": "Land Of The Misty Giants",
+      "duracion": 251
+    }
+  ],
+  "temasFuente": "Spotify"
+}

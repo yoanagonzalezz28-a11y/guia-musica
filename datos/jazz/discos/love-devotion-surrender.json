@@ -1,0 +1,142 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0Z6j1FSc3BEyS55TcPms4g",
+    "tituloEnSpotify": "Love Devotion Surrender",
+    "via": "api-spotify"
+  },
+  "id": "love-devotion-surrender",
+  "titulo": "Love Devotion Surrender",
+  "credito": "Carlos Santana y John McLaughlin",
+  "lideres": [
+    "mclaughlin"
+  ],
+  "grabacion": {
+    "desde": 1972,
+    "hasta": 1973,
+    "detalle": "Octubre de 1972 y marzo de 1973"
+  },
+  "edicion": {
+    "anio": 1973,
+    "detalle": "22 de junio de 1973"
+  },
+  "sello": "Columbia",
+  "musicos": [
+    {
+      "musico": "mclaughlin",
+      "nombre": "John McLaughlin",
+      "instrumento": "guitarra, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Carlos Santana",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": "larry-young",
+      "nombre": "Larry Young",
+      "instrumento": "piano, órgano",
+      "nota": "figura como Khalid Yasin"
+    },
+    {
+      "musico": null,
+      "nombre": "Eve McLaughlin",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Doug Rauch",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Jan Hammer",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": "cobham",
+      "nombre": "Billy Cobham",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Don Alias",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Shrieve",
+      "instrumento": "batería, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "James Mingo Lewis",
+      "instrumento": "percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Armando Peraza",
+      "instrumento": "congas, percusión, voz"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "Dos guitarristas que seguían al mismo maestro espiritual se juntan para homenajear a Coltrane. \"A Love Supreme\" es un duelo a toda velocidad, con uno en cada parlante, y enseguida \"Naima\" llega acústica y desnuda. El final, un góspel de más de quince minutos, es puro crescendo. Hay que entregarse, como dice el título."
+  ],
+  "ids": {
+    "musicbrainz": "0fce256f-84be-372a-b094-109b07c65208",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Love_Devotion_Surrender"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Love Devotion Surrender\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 039c23c4-4ab5-4c5f-b0fd-2a20e299d80a (1973)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "A Love Supreme",
+      "duracion": 471
+    },
+    {
+      "titulo": "Naima",
+      "duracion": 192
+    },
+    {
+      "titulo": "The Life Divine",
+      "duracion": 569
+    },
+    {
+      "titulo": "Let Us Go Into the House of the Lord",
+      "duracion": 945
+    },
+    {
+      "titulo": "Meditation",
+      "duracion": 165
+    }
+  ],
+  "temasFuente": "Spotify"
+}

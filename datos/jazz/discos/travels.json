@@ -1,0 +1,135 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": null,
+  "lugar": "Filadelfia, Dallas, Sacramento, Hartford y Nacogdoches (Estados Unidos)",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2rxe6u2Pm52WtUbbgcof2c",
+    "tituloEnSpotify": "Travels",
+    "via": "api-spotify"
+  },
+  "id": "travels",
+  "titulo": "Travels",
+  "credito": "Pat Metheny Group",
+  "lideres": [
+    "metheny"
+  ],
+  "grabacion": {
+    "desde": 1982,
+    "hasta": 1982,
+    "detalle": "Julio, octubre y noviembre de 1982"
+  },
+  "edicion": {
+    "anio": 1983,
+    "detalle": null
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "metheny",
+      "nombre": "Pat Metheny",
+      "instrumento": "guitarras, guitarra sintetizada"
+    },
+    {
+      "musico": null,
+      "nombre": "Lyle Mays",
+      "instrumento": "piano, sintetizadores, órgano, autoharp"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Rodby",
+      "instrumento": "contrabajo, bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Danny Gottlieb",
+      "instrumento": "batería"
+    },
+    {
+      "musico": "nana",
+      "nombre": "Naná Vasconcelos",
+      "instrumento": "percusión, voz, berimbau"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "El grupo en la ruta, grabado en cinco ciudades de Estados Unidos. Los temas respiran más que en el estudio y el público se convierte en parte del paisaje. \"Are You Going with Me?\" crece hasta que la guitarra sintetizada se pone a llorar, y \"Farmer's Trust\" es casi un susurro. Muy buena primera escucha de Metheny."
+  ],
+  "ids": {
+    "musicbrainz": "f9c6ae4b-f43f-3a5c-874e-0712d884a1c4",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Travels_(Pat_Metheny_Group_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Travels (Pat Metheny Group album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 7c2b1fd2-d590-4052-b351-b73ad9b0aa52 (1983)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Are You Going With Me?",
+      "duracion": 558
+    },
+    {
+      "titulo": "The Fields, The Sky",
+      "duracion": 467
+    },
+    {
+      "titulo": "Goodbye",
+      "duracion": 496
+    },
+    {
+      "titulo": "Phase Dance",
+      "duracion": 483
+    },
+    {
+      "titulo": "Straight On Red",
+      "duracion": 446
+    },
+    {
+      "titulo": "Farmer's Trust",
+      "duracion": 385
+    },
+    {
+      "titulo": "Extradition",
+      "duracion": 343
+    },
+    {
+      "titulo": "Goin' Ahead / As Falls Wichita, So Falls Wichita Falls",
+      "duracion": 980
+    },
+    {
+      "titulo": "Travels",
+      "duracion": 303
+    },
+    {
+      "titulo": "Song For Bilbao",
+      "duracion": 506
+    },
+    {
+      "titulo": "San Lorenzo",
+      "duracion": 816
+    }
+  ],
+  "temasFuente": "Spotify"
+}

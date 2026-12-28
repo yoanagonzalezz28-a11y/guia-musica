@@ -1,0 +1,112 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "SD 1382",
+  "lugar": "Atlantic Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/37i2cYpaPCjBVKQX8xszqv",
+    "tituloEnSpotify": "Coltrane Plays the Blues",
+    "via": "api-spotify"
+  },
+  "id": "coltrane-plays-the-blues",
+  "titulo": "Coltrane Plays the Blues",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1960,
+    "hasta": 1960,
+    "detalle": "24 de octubre de 1960"
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": "Julio de 1962"
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor, saxo soprano",
+      "nota": "soprano en \"Blues to Bechet\" y \"Mr. Syms\""
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano",
+      "nota": "no toca en \"Blues to Bechet\" ni en \"Blues to You\""
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Davis",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Salió de las mismas sesiones que My Favorite Things, y el sello lo armó cuando Coltrane ya se había ido. Son seis blues y ninguno se parece a otro: en \"Blues to You\" toca sin piano y en \"Blues to Bechet\" saluda con el soprano al gran Sidney. Una forma simple, mirada desde todos los costados."
+  ],
+  "ids": {
+    "musicbrainz": "f9aab952-b2c7-3f31-ad82-5cab900e834b",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Coltrane_Plays_the_Blues"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Coltrane Plays the Blues\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 8fb8407c-9266-4de7-a605-3b4d59abf796 (1962)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Blues to Elvin",
+      "duracion": 471
+    },
+    {
+      "titulo": "Blues to Bechet",
+      "duracion": 344
+    },
+    {
+      "titulo": "Blues to You",
+      "duracion": 387
+    },
+    {
+      "titulo": "Mr. Day",
+      "duracion": 474
+    },
+    {
+      "titulo": "Mr. Syms",
+      "duracion": 320
+    },
+    {
+      "titulo": "Mr. Knight",
+      "duracion": 451
+    }
+  ],
+  "temasFuente": "Spotify"
+}

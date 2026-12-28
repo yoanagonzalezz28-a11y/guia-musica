@@ -1,0 +1,119 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "IMP 169",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7mRUsJqMx3abxYEVch43bI",
+    "tituloEnSpotify": "Stellar Regions (Expanded Edition)",
+    "via": "api-spotify"
+  },
+  "id": "stellar-regions",
+  "titulo": "Stellar Regions",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1967,
+    "hasta": 1967,
+    "detalle": "15 de febrero de 1967"
+  },
+  "edicion": {
+    "anio": 1995,
+    "detalle": "Octubre de 1995"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor, saxo alto",
+      "nota": "alto en \"Tranesonic\""
+    },
+    {
+      "musico": "alice",
+      "nombre": "Alice Coltrane",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Rashied Ali",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Cintas de 1967 que Alice Coltrane encontró en 1994 y a las que les puso título. Son piezas cortas, casi todas de menos de siete minutos, y por eso resulta de lo más abordable de su último año. El saxo canta melodías anchas sobre una batería que hierve despacio. En \"Tranesonic\" cambia al alto, algo rarísimo en él."
+  ],
+  "ids": {
+    "musicbrainz": "ddba8e8c-078f-3c39-8201-44618dc2942e",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Stellar_Regions"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Stellar Regions\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 422f531b-70d5-4823-96ac-eda4d85be88d (1995)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Seraphic Light",
+      "duracion": 538
+    },
+    {
+      "titulo": "Sun Star",
+      "duracion": 368
+    },
+    {
+      "titulo": "Stellar Regions (Venus)",
+      "duracion": 215
+    },
+    {
+      "titulo": "Iris",
+      "duracion": 233
+    },
+    {
+      "titulo": "Offering",
+      "duracion": 503
+    },
+    {
+      "titulo": "Configuration",
+      "duracion": 244
+    },
+    {
+      "titulo": "Jimmy's Mode",
+      "duracion": 361
+    },
+    {
+      "titulo": "Tranesonic",
+      "duracion": 257
+    }
+  ],
+  "temasFuente": "Spotify"
+}

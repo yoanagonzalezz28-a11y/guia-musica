@@ -1,0 +1,101 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Talent Studio, Oslo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7EG8IjKyPecEgyqbAH5B04",
+    "tituloEnSpotify": "As Falls Wichita, So Falls Wichita Falls",
+    "via": "api-spotify"
+  },
+  "id": "as-falls-wichita",
+  "titulo": "As Falls Wichita, So Falls Wichita Falls",
+  "credito": "Pat Metheny y Lyle Mays",
+  "lideres": [
+    "metheny"
+  ],
+  "grabacion": {
+    "desde": 1980,
+    "hasta": 1980,
+    "detalle": "Septiembre de 1980"
+  },
+  "edicion": {
+    "anio": 1981,
+    "detalle": "27 de abril de 1981"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "metheny",
+      "nombre": "Pat Metheny",
+      "instrumento": "guitarras, bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Lyle Mays",
+      "instrumento": "piano, sintetizadores, órgano, autoharp"
+    },
+    {
+      "musico": "nana",
+      "nombre": "Naná Vasconcelos",
+      "instrumento": "berimbau, percusión, batería, voz"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "El tema del título ocupa veinte minutos y funciona como una película sin imágenes: una multitud, voces lejanas, sintetizadores que se abren de a poco. Del otro lado hay canciones más cercanas. \"September Fifteenth\" lleva la fecha en que murió Bill Evans y es de lo más conmovedor que hicieron Metheny y Mays juntos."
+  ],
+  "ids": {
+    "musicbrainz": "452e0755-9486-3c9f-86b9-0ebbe0fe2723",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "As_Falls_Wichita,_So_Falls_Wichita_Falls"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"As Falls Wichita, So Falls Wichita Falls\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición b1aa2875-d7de-43f8-a572-c12b8f96cdc8 (1981)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "As Falls Wichita, So Falls Wichita Falls",
+      "duracion": 1243
+    },
+    {
+      "titulo": "Ozark",
+      "duracion": 241
+    },
+    {
+      "titulo": "September Fifteenth",
+      "duracion": 462
+    },
+    {
+      "titulo": "It's For You",
+      "duracion": 497
+    },
+    {
+      "titulo": "Estupenda Graca",
+      "duracion": 162
+    }
+  ],
+  "temasFuente": "Spotify"
+}

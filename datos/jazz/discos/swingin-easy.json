@@ -1,0 +1,148 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "36109",
+  "lugar": "Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/3uja6kKhz0bUcAZ7lTHvju",
+    "tituloEnSpotify": "Swingin' Easy",
+    "via": "api-spotify"
+  },
+  "id": "swingin-easy",
+  "titulo": "Swingin' Easy",
+  "credito": "Sarah Vaughan",
+  "lideres": [
+    "sarah"
+  ],
+  "grabacion": {
+    "desde": 1954,
+    "hasta": 1957,
+    "detalle": "2 de abril de 1954 y 14 de febrero de 1957"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": null
+  },
+  "sello": "EmArcy",
+  "musicos": [
+    {
+      "musico": "sarah",
+      "nombre": "Sarah Vaughan",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "John Malachi",
+      "instrumento": "piano",
+      "nota": "en la sesión de 1954"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Benjamin",
+      "instrumento": "contrabajo",
+      "nota": "en la sesión de 1954"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Jones",
+      "instrumento": "piano",
+      "nota": "en la sesión de 1957"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Davis",
+      "instrumento": "contrabajo",
+      "nota": "en la sesión de 1957"
+    },
+    {
+      "musico": "haynes",
+      "nombre": "Roy Haynes",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "Sarah Vaughan sin orquesta, apenas con piano, contrabajo y la batería de Roy Haynes. En \"Shulie a Bop\" improvisa con sílabas como si fuera un caño más del grupo, y de paso presenta a los músicos. En \"All of Me\" sube y baja más de dos octavas con toda naturalidad. Son dos sesiones, de 1954 y 1957, y no se nota."
+  ],
+  "ids": {
+    "musicbrainz": "2c27051b-2f0e-3a80-89dc-eb78637e82b7",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Swingin'_Easy"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Swingin' Easy\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 849cda57-d096-4539-ad1a-421e60d32b9f (1957)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Shulie A Bop",
+      "duracion": 163
+    },
+    {
+      "titulo": "Lover Man",
+      "duracion": 199
+    },
+    {
+      "titulo": "I Cried For You",
+      "duracion": 103
+    },
+    {
+      "titulo": "Polka Dots And Moonbeams",
+      "duracion": 157
+    },
+    {
+      "titulo": "All Of Me",
+      "duracion": 198
+    },
+    {
+      "titulo": "Words Can't Describe",
+      "duracion": 276
+    },
+    {
+      "titulo": "Prelude To A Kiss",
+      "duracion": 168
+    },
+    {
+      "titulo": "You Hit The Spot",
+      "duracion": 184
+    },
+    {
+      "titulo": "Pennies From Heaven",
+      "duracion": 188
+    },
+    {
+      "titulo": "If I Knew Then (What I Know Now)",
+      "duracion": 154
+    },
+    {
+      "titulo": "Body And Soul",
+      "duracion": 195
+    },
+    {
+      "titulo": "They Can't Take That Away From Me",
+      "duracion": 164
+    }
+  ],
+  "temasFuente": "Spotify"
+}

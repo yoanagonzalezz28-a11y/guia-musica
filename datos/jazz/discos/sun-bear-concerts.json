@@ -1,0 +1,123 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "ECM 1100",
+  "lugar": "Kioto, Osaka, Nagoya, Tokio y Sapporo",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4VELwCVLKeaG80pHsIOpr0",
+    "tituloEnSpotify": "Sun Bear Concerts",
+    "via": "api-spotify"
+  },
+  "id": "sun-bear-concerts",
+  "titulo": "Sun Bear Concerts",
+  "credito": "Keith Jarrett",
+  "lideres": [
+    "jarrett"
+  ],
+  "grabacion": {
+    "desde": 1976,
+    "hasta": 1976,
+    "detalle": "5 al 18 de noviembre de 1976"
+  },
+  "edicion": {
+    "anio": 1978,
+    "detalle": "Enero de 1978"
+  },
+  "sello": "ECM",
+  "musicos": [
+    {
+      "musico": "jarrett",
+      "nombre": "Keith Jarrett",
+      "instrumento": "piano"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "ecm"
+  ],
+  "comentario": [
+    "Cinco conciertos de piano solo en dos semanas de gira por Japón, sin nada preparado. Son más de seis horas, así que no hace falta escucharlo entero: elegí una ciudad y quedate ahí. Kioto es un buen comienzo. Si The Köln Concert te atrapó, esto es la casa completa de la que aquel era la puerta."
+  ],
+  "ids": {
+    "musicbrainz": "3cdb714e-a620-362b-91d9-3fb33a91e63d",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Sun_Bear_Concerts"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Sun Bear Concerts\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición b9e1463b-b996-428d-be71-64382209cfd3 (1990)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Kyoto, November 5, 1976, Part I",
+      "duracion": 2630
+    },
+    {
+      "titulo": "Kyoto, November 5, 1976, Part II",
+      "duracion": 2045
+    },
+    {
+      "titulo": "Osaka, November 8, 1976, Part I",
+      "duracion": 2334
+    },
+    {
+      "titulo": "Osaka, November 8, 1976, Part II",
+      "duracion": 1870
+    },
+    {
+      "titulo": "Nagoya, November 12, 1976, Part I",
+      "duracion": 2131
+    },
+    {
+      "titulo": "Nagoya, November 12, 1976, Part II",
+      "duracion": 2396
+    },
+    {
+      "titulo": "Tokyo, November 14, 1976, Part I",
+      "duracion": 2420
+    },
+    {
+      "titulo": "Tokyo, November 14, 1976, Part II",
+      "duracion": 2122
+    },
+    {
+      "titulo": "Sapporo, November 18, 1976, Part I",
+      "duracion": 2460
+    },
+    {
+      "titulo": "Sapporo, November 18, 1976, Part II",
+      "duracion": 2036
+    },
+    {
+      "titulo": "Encore from Sapporo",
+      "duracion": 649
+    },
+    {
+      "titulo": "Encore from Tokyo",
+      "duracion": 497
+    },
+    {
+      "titulo": "Encore from Nagoya",
+      "duracion": 242
+    }
+  ],
+  "temasFuente": "Spotify"
+}

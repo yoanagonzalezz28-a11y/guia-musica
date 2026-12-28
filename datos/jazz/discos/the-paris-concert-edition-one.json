@@ -1,0 +1,120 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1982; acá se usa 1983."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "60164",
+  "lugar": "Espace Cardin, París",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6YTKOstsUZjZIlnYHWdg5u",
+    "tituloEnSpotify": "The Paris Concert, Edition 1 (Live At The l'Espace Cardin, Paris, FR / November 26, 1979)",
+    "via": "api-spotify"
+  },
+  "id": "the-paris-concert-edition-one",
+  "titulo": "The Paris Concert: Edition One",
+  "credito": "Bill Evans",
+  "lideres": [
+    "evans"
+  ],
+  "grabacion": {
+    "desde": 1979,
+    "hasta": 1979,
+    "detalle": "26 de noviembre de 1979"
+  },
+  "edicion": {
+    "anio": 1983,
+    "detalle": null
+  },
+  "sello": "Elektra/Musician",
+  "musicos": [
+    {
+      "musico": "evans",
+      "nombre": "Bill Evans",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Marc Johnson",
+      "instrumento": "contrabajo",
+      "nota": "no toca en \"Noelle's Theme\" ni en \"I Loves You Porgy\""
+    },
+    {
+      "musico": null,
+      "nombre": "Joe LaBarbera",
+      "instrumento": "batería",
+      "nota": "no toca en \"Noelle's Theme\" ni en \"I Loves You Porgy\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "El último trío de Evans en una noche que LaBarbera recordaba como hecha sin esfuerzo. No había lista de temas: el pianista apoyaba las manos, sonaba un acorde y los otros dos ya sabían adónde iban. Pasa Paul Simon, pasa Gershwin y todo termina sonando a él. Moriría menos de un año después."
+  ],
+  "ids": {
+    "musicbrainz": "9eb0038a-ade7-327f-b3de-65fca32c89b5",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "The_Paris_Concert:_Edition_One"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"The Paris Concert: Edition One\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 8f5cd1cb-cbd8-4f22-8c93-615ee2e9b4b8 (1982)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "I Do It For Your Love",
+      "duracion": 378
+    },
+    {
+      "titulo": "Quiet Now",
+      "duracion": 349
+    },
+    {
+      "titulo": "Noelle's Theme",
+      "duracion": 261
+    },
+    {
+      "titulo": "My Romance",
+      "duracion": 556
+    },
+    {
+      "titulo": "I Loves You Porgy",
+      "duracion": 423
+    },
+    {
+      "titulo": "Up With The Lark",
+      "duracion": 400
+    },
+    {
+      "titulo": "All Mine (Minha)",
+      "duracion": 246
+    },
+    {
+      "titulo": "Beautiful Love",
+      "duracion": 564
+    }
+  ],
+  "temasFuente": "Spotify"
+}

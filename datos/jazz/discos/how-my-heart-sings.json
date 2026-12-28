@@ -1,0 +1,118 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1962; acá se usa 1964."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "RLP 473",
+  "lugar": "Sound Makers Studio, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/5nb7M6Ymcrj5CfxuYUPhJP",
+    "tituloEnSpotify": "How My Heart Sings! [Original Jazz Classics Remasters]",
+    "via": "api-spotify"
+  },
+  "id": "how-my-heart-sings",
+  "titulo": "How My Heart Sings!",
+  "credito": "Bill Evans",
+  "lideres": [
+    "evans"
+  ],
+  "grabacion": {
+    "desde": 1962,
+    "hasta": 1962,
+    "detalle": "17 y 29 de mayo y 5 de junio de 1962"
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": "Enero de 1964"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "evans",
+      "nombre": "Bill Evans",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Chuck Israels",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "motian",
+      "nombre": "Paul Motian",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "cool"
+  ],
+  "comentario": [
+    "Es la otra mitad de Moon Beams: mismas sesiones, mismo trío. Allá quedaron las baladas y acá los temas que se mueven. El que da título, un vals de Earl Zindars, cambia de compás en el medio sin que se note la costura. También están tres originales de Evans, \"Walking Up\", \"34 Skidoo\" y \"Show-Type Tune\"."
+  ],
+  "ids": {
+    "musicbrainz": "3523a09e-0c6c-30e3-b047-1fbeb0ce9660",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "How_My_Heart_Sings!"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"How My Heart Sings!\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 26d0a0e8-20a2-4aac-a41f-35965e617b0b (1962)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "How My Heart Sings",
+      "duracion": 300
+    },
+    {
+      "titulo": "I Should Care",
+      "duracion": 296
+    },
+    {
+      "titulo": "In Your Own Sweet Way",
+      "duracion": 418
+    },
+    {
+      "titulo": "Walking Up",
+      "duracion": 298
+    },
+    {
+      "titulo": "Summertime",
+      "duracion": 364
+    },
+    {
+      "titulo": "34 Skidoo",
+      "duracion": 382
+    },
+    {
+      "titulo": "Ev'rything I Love",
+      "duracion": 256
+    },
+    {
+      "titulo": "Show-Type Tune",
+      "duracion": 266
+    }
+  ],
+  "temasFuente": "Spotify"
+}

@@ -1,0 +1,107 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "BST 84147",
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6uxqHM6i0as9PVB5S0TcUP",
+    "tituloEnSpotify": "Inventions And Dimensions (Expanded Edition)",
+    "via": "api-spotify"
+  },
+  "id": "inventions-and-dimensions",
+  "titulo": "Inventions & Dimensions",
+  "credito": "Herbie Hancock",
+  "lideres": [
+    "hancock"
+  ],
+  "grabacion": {
+    "desde": 1963,
+    "hasta": 1963,
+    "detalle": "30 de agosto de 1963"
+  },
+  "edicion": {
+    "anio": 1964,
+    "detalle": null
+  },
+  "sello": "Blue Note",
+  "musicos": [
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano"
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Willie Bobo",
+      "instrumento": "batería, timbales"
+    },
+    {
+      "musico": null,
+      "nombre": "“Chihuahua” Martinez",
+      "instrumento": "percusión",
+      "nota": "no toca en \"A Jump Ahead\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "Hancock pone el piano en medio de una percusión latina, pero no hace un disco de jazz latino. \"Succotash\" es un pulso que se enrosca y no termina de resolverse, y en \"Mimosa\" todo se ablanda. Con tan poca gente se escucha clarito cómo piensa. Uno de sus discos menos comentados, y de los más curiosos."
+  ],
+  "ids": {
+    "musicbrainz": "aa29d999-eeb5-32d2-ba55-decd632ab624",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Inventions_&_Dimensions"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Inventions & Dimensions\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición f8663cb8-4aa7-4cfa-9548-b27c64266a6c (1964)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Succotash",
+      "duracion": 461
+    },
+    {
+      "titulo": "Triangle",
+      "duracion": 662
+    },
+    {
+      "titulo": "Jack Rabbit",
+      "duracion": 358
+    },
+    {
+      "titulo": "Mimosa",
+      "duracion": 519
+    },
+    {
+      "titulo": "A Jump Ahead",
+      "duracion": 394
+    }
+  ],
+  "temasFuente": "Spotify"
+}

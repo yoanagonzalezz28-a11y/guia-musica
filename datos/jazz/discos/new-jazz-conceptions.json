@@ -1,0 +1,127 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "RLP 12-223",
+  "lugar": "Reeves Sound Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0DtERUqwqrF8lAO3PFzU2H",
+    "tituloEnSpotify": "New Jazz Conceptions",
+    "via": "api-spotify"
+  },
+  "id": "new-jazz-conceptions",
+  "titulo": "New Jazz Conceptions",
+  "credito": "Bill Evans",
+  "lideres": [
+    "evans"
+  ],
+  "grabacion": {
+    "desde": 1956,
+    "hasta": 1956,
+    "detalle": "18 y 27 de septiembre de 1956"
+  },
+  "edicion": {
+    "anio": 1957,
+    "detalle": "Fines de febrero de 1957"
+  },
+  "sello": "Riverside",
+  "musicos": [
+    {
+      "musico": "evans",
+      "nombre": "Bill Evans",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Teddy Kotick",
+      "instrumento": "contrabajo",
+      "nota": "no toca en los tres solos de piano"
+    },
+    {
+      "musico": "motian",
+      "nombre": "Paul Motian",
+      "instrumento": "batería",
+      "nota": "no toca en los tres solos de piano"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "bebop"
+  ],
+  "comentario": [
+    "El primer disco de Evans, y hubo que convencerlo para que lo grabara. Todavía suena cerca del bebop, con dedos rápidos y acentos filosos. Pero en el medio aparece él solo, durante poco más de un minuto, con la primera \"Waltz for Debby\". Es como ver una foto de chico de alguien que conocés de grande."
+  ],
+  "ids": {
+    "musicbrainz": "addc3ee7-1a0b-3d63-9e44-7385345ed677",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "New_Jazz_Conceptions"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"New Jazz Conceptions\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 404c240c-1245-4b0e-8377-41a1621a0297 (1957)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "I Love You",
+      "duracion": 233
+    },
+    {
+      "titulo": "Five",
+      "duracion": 241
+    },
+    {
+      "titulo": "I Got It Bad (And That Ain't Good)",
+      "duracion": 97
+    },
+    {
+      "titulo": "Conception",
+      "duracion": 285
+    },
+    {
+      "titulo": "Easy Living",
+      "duracion": 231
+    },
+    {
+      "titulo": "Displacement",
+      "duracion": 155
+    },
+    {
+      "titulo": "Speak Low",
+      "duracion": 308
+    },
+    {
+      "titulo": "Waltz For Debby",
+      "duracion": 78
+    },
+    {
+      "titulo": "Our Delight",
+      "duracion": 284
+    },
+    {
+      "titulo": "My Romance",
+      "duracion": 118
+    },
+    {
+      "titulo": "No Cover, No Minimum",
+      "duracion": 452
+    }
+  ],
+  "temasFuente": "Spotify"
+}

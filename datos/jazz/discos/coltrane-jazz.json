@@ -1,0 +1,139 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": "SD 1354",
+  "lugar": "Atlantic Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1rYvimVGwIQgc5IhBwLBuX",
+    "tituloEnSpotify": "Coltrane Jazz",
+    "via": "api-spotify"
+  },
+  "id": "coltrane-jazz",
+  "titulo": "Coltrane Jazz",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1959,
+    "hasta": 1960,
+    "detalle": "26 de marzo, 24 de noviembre y 2 de diciembre de 1959, y 21 de octubre de 1960"
+  },
+  "edicion": {
+    "anio": 1961,
+    "detalle": null
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor"
+    },
+    {
+      "musico": "wynton-kelly",
+      "nombre": "Wynton Kelly",
+      "instrumento": "piano",
+      "nota": "salvo en \"Village Blues\""
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano",
+      "nota": "en \"Village Blues\""
+    },
+    {
+      "musico": "chambers",
+      "nombre": "Paul Chambers",
+      "instrumento": "contrabajo",
+      "nota": "salvo en \"Village Blues\""
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Davis",
+      "instrumento": "contrabajo",
+      "nota": "en \"Village Blues\""
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Cobb",
+      "instrumento": "batería",
+      "nota": "salvo en \"Village Blues\""
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería",
+      "nota": "en \"Village Blues\""
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "hard-bop"
+  ],
+  "comentario": [
+    "Casi todo el disco es Coltrane con los compañeros que tenía al lado de Miles: Kelly, Chambers y Cobb. Pero \"Village Blues\" viene de otra sesión, la primera que grabó con McCoy Tyner y Elvin Jones, y ahí ya se oye venir el cuarteto. \"Like Sonny\" es un saludo a Sonny Rollins, armado sobre una frase suya. Un buen puente entre dos épocas."
+  ],
+  "ids": {
+    "musicbrainz": "7a0612cb-03ed-3d66-8001-b58084a56b59",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Coltrane_Jazz"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Coltrane Jazz\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 1388c0db-e0f5-4729-bb4a-9b52e4c192da (1961)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Little Old Lady",
+      "duracion": 268
+    },
+    {
+      "titulo": "Village Blues",
+      "duracion": 324
+    },
+    {
+      "titulo": "My Shining Hour",
+      "duracion": 289
+    },
+    {
+      "titulo": "Fifth House",
+      "duracion": 284
+    },
+    {
+      "titulo": "Harmonique",
+      "duracion": 254
+    },
+    {
+      "titulo": "Like Sonny",
+      "duracion": 352
+    },
+    {
+      "titulo": "I'll Wait and Pray",
+      "duracion": 206
+    },
+    {
+      "titulo": "Some Other Blues",
+      "duracion": 340
+    }
+  ],
+  "temasFuente": "Spotify"
+}

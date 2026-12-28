@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Actualizado el 12 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
+Actualizado el 27 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
 ## Playlists de Spotify
 
@@ -47,19 +47,19 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 | | Cantidad |
 |---|---|
 | Épocas (corrientes) | 18 |
-| Regiones | 14 |
-| Músicos y grupos | 399 (254 con link de artista en Spotify) |
-| Discos | 1606 (41 recopilaciones) |
-| Discos con link exacto de Spotify | 1415 |
-| Discos con lista de temas | 514 |
+| Regiones | 15 |
+| Músicos y grupos | 523 (378 con link de artista en Spotify) |
+| Discos | 2028 (54 recopilaciones) |
+| Discos con link exacto de Spotify | 1816 |
+| Discos con lista de temas | 905 |
 | Reseñas extensas | 19 |
 | Redescubrimientos | 18 |
 | Comparaciones | 3: bebop y hard bop, cool y hard bop, modal y free |
 | Podcasts | 8 programas, 53 episodios, todos con link exacto de Spotify |
 | Fichas audiovisuales | 45 (películas, documentales, series, conciertos y videos de canales oficiales) |
-| Fuentes registradas | 719 |
-| Discos con personal completo | 1189 (476 dicen en qué temas toca cada músico) |
-| Mujeres con ficha | 49 de 379 músicos individuales (12,9 %) |
+| Fuentes registradas | 1034 |
+| Discos con personal completo (cuenta del 12/12, antes de la etapa previa) | 1189 (476 dicen en qué temas toca cada músico) |
+| Mujeres con ficha (cuenta del 12/12, antes de la etapa previa) | 49 de 379 músicos individuales (12,9 %) |
 
 **Origen de los links exactos de Spotify** (cuenta del 8/11, antes de los 329 de la API del 10/11):
 - 447 de los CSV de Yoana;
@@ -84,6 +84,17 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Ids estables:** si un id publicado desaparece sin estar en `datos/renombres.json`, la construcción se frena. Las marcas de un id renombrado se mudan solas al nuevo, y la dirección vieja redirige. Ya hay registrados cuatro renombres y cuatro fichas retiradas.
 - **Formato de las marcas:** al convertir una versión vieja o mudar un id, la copia original queda como respaldo en el navegador. Los datos ilegibles o de una versión más nueva nunca se pisan. Detalle en [modelo-de-datos.md](modelo-de-datos.md).
 - **Pruebas:** las de Playwright con Edge (43 generales, 18 de diseño y 31 de marcas) se corren a mano en local y **no están en el repositorio**. La publicación en GitHub Pages solo corre `npm run construir`, que frena ante errores en los datos, pero no espera a las pruebas del navegador.
+
+### Etapa previa: discos y músicos que faltaban (terminada el 27/12/2026)
+
+- **Cantidades:** el banco pasó de 1606 a 2028 discos y de 399 a 523 músicos y grupos. 1816 discos tienen link exacto de Spotify, 35 van a otro sitio (casi siempre YouTube) y 177 abren una búsqueda.
+- **Músicos centrales:** se cargaron los 94 discos que faltaban de los 40 músicos centrales. Quedan otros 142 anotados para después, en una lista local (`previo/`, fuera de GitHub).
+- **Aviso de repetidos:** la construcción avisa si dos fichas parecen el mismo disco.
+- **Personal:** quedan 210 discos con el grupo incompleto ([personal-incompleto.md](personal-incompleto.md)).
+- **Sin verificar:** 1556 discos tienen menos de dos fuentes de personal (campo `verificacion`); en el sitio no se muestra.
+- **Homónimos:** se distinguen con una aclaración en el nombre, por ejemplo Steve Davis (contrabajista) y Steve Davis (trombonista).
+- **Pendiente:** correr `npm run playlists` para sumar los discos nuevos a las playlists de Spotify.
+- **Lo que sigue:** climas en jazz, diseño, post-rock y mapa general.
 
 ### Cambios del 17/11/2026
 

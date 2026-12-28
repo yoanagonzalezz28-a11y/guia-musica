@@ -1,0 +1,114 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Van Gelder Studio, Englewood Cliffs, Nueva Jersey",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0NSRgubfAJoYv2kvVAcRKy",
+    "tituloEnSpotify": "Both Directions At Once: The Lost Album (Deluxe Version)",
+    "via": "api-spotify"
+  },
+  "id": "both-directions-at-once",
+  "titulo": "Both Directions at Once: The Lost Album",
+  "credito": "John Coltrane",
+  "lideres": [
+    "coltrane"
+  ],
+  "grabacion": {
+    "desde": 1963,
+    "hasta": 1963,
+    "detalle": "6 de marzo de 1963"
+  },
+  "edicion": {
+    "anio": 2018,
+    "detalle": "29 de junio de 2018"
+  },
+  "sello": "Impulse!",
+  "musicos": [
+    {
+      "musico": "coltrane",
+      "nombre": "John Coltrane",
+      "instrumento": "saxo tenor, saxo soprano"
+    },
+    {
+      "musico": "tyner",
+      "nombre": "McCoy Tyner",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Garrison",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "elvin",
+      "nombre": "Elvin Jones",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "modal"
+  ],
+  "comentario": [
+    "El sello destruyó la cinta para ganar lugar en el depósito, y la sesión se dio por perdida durante décadas. Sobrevivió la copia que Coltrane le había dado a Naima, su primera esposa. Lo que hay es el cuarteto en un día de trabajo cualquiera de 1963: temas que quedaron sin nombre, un blues de once minutos y una \"Impressions\" corta y filosa."
+  ],
+  "ids": {
+    "musicbrainz": "2d7b07d9-9cf4-4ef1-8033-668bd98e9da1",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Both_Directions_at_Once:_The_Lost_Album"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Both Directions at Once: The Lost Album\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 0c85eb4e-d2a6-4a21-a2e4-fea1bfc91a53 (2018)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Untitled Original 11383",
+      "duracion": 341
+    },
+    {
+      "titulo": "Nature Boy",
+      "duracion": 204
+    },
+    {
+      "titulo": "Untitled Original 11386",
+      "duracion": 523
+    },
+    {
+      "titulo": "Vilia",
+      "duracion": 333
+    },
+    {
+      "titulo": "Impressions",
+      "duracion": 276
+    },
+    {
+      "titulo": "Slow Blues",
+      "duracion": 689
+    },
+    {
+      "titulo": "One Up, One Down",
+      "duracion": 482
+    }
+  ],
+  "temasFuente": "Spotify"
+}

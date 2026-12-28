@@ -1,0 +1,95 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": null,
+  "spotify": {
+    "estado": "fuera",
+    "motivo": "En Spotify solo está dentro de una recopilación. El álbum completo está en YouTube.",
+    "alternativas": [
+      {
+        "texto": "Escuchar en YouTube",
+        "url": "https://www.youtube.com/playlist?list=OLAK5uy_k4FsN-2klowsoDnarb3gCJ-G1o341hV_s"
+      }
+    ],
+    "via": "youtube-music",
+    "tituloEnYoutube": "Something Else!!!!",
+    "consulta": "Something Else Ornette Coleman"
+  },
+  "id": "something-else-ornette",
+  "titulo": "Something Else!!!!",
+  "credito": "Ornette Coleman",
+  "lideres": [
+    "ornette"
+  ],
+  "grabacion": {
+    "desde": 1958,
+    "hasta": 1958,
+    "detalle": "10 y 22 de febrero y 24 de marzo de 1958"
+  },
+  "edicion": {
+    "anio": 1958,
+    "detalle": "Septiembre de 1958"
+  },
+  "sello": "Contemporary",
+  "musicos": [
+    {
+      "musico": "ornette",
+      "nombre": "Ornette Coleman",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "cherry",
+      "nombre": "Don Cherry",
+      "instrumento": "corneta"
+    },
+    {
+      "musico": null,
+      "nombre": "Walter Norris",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Don Payne",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Billy Higgins",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "El debut de Ornette casi no fue suyo: el productor quería comprarle los temas para otros, pero nadie lograba tocarlos y terminó llamándolo a él. Todavía hay un piano, el último por mucho tiempo, que intenta ponerle orden a lo que hacen el saxo y la corneta. \"The Blessing\" y \"When Will the Blues Leave?\" ya son inconfundibles."
+  ],
+  "ids": {
+    "musicbrainz": "d47a1752-401e-3816-9bad-eddee69dfdb5",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Something_Else!!!!"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Something Else!!!!\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 6f14cf4c-48ab-47fc-a745-d083b1fe23c6 (1958)."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "verificacion": "sin-verificar",
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Atlantic Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7BxOi2aKqOyAcOXo6EpIFl",
+    "tituloEnSpotify": "Ornette!",
+    "via": "api-spotify"
+  },
+  "id": "ornette",
+  "titulo": "Ornette!",
+  "credito": "Ornette Coleman",
+  "lideres": [
+    "ornette"
+  ],
+  "grabacion": {
+    "desde": 1961,
+    "hasta": 1961,
+    "detalle": "31 de enero de 1961"
+  },
+  "edicion": {
+    "anio": 1962,
+    "detalle": "Febrero de 1962"
+  },
+  "sello": "Atlantic",
+  "musicos": [
+    {
+      "musico": "ornette",
+      "nombre": "Ornette Coleman",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": "cherry",
+      "nombre": "Don Cherry",
+      "instrumento": "trompeta de bolsillo"
+    },
+    {
+      "musico": null,
+      "nombre": "Scott LaFaro",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ed Blackwell",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "La novedad está abajo: en lugar de Charlie Haden toca Scott LaFaro, el contrabajista del trío de Bill Evans, y su manera ágil le cambia el andar a todo el grupo. Los títulos en siglas esconden libros de Freud. \"W.R.U.\" pasa los dieciséis minutos y nunca pierde el impulso."
+  ],
+  "ids": {
+    "musicbrainz": null,
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Ornette!"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Ornette!\"."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "W.R.U.",
+      "duracion": 985
+    },
+    {
+      "titulo": "T & T",
+      "duracion": 276
+    },
+    {
+      "titulo": "C. & D.",
+      "duracion": 791
+    },
+    {
+      "titulo": "R.P.D.D.",
+      "duracion": 579
+    }
+  ],
+  "temasFuente": "Spotify"
+}

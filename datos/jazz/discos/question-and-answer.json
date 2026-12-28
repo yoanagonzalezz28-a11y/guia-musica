@@ -1,0 +1,118 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Power Station, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1p4NGsGHAGYkWF7Sf7Lb1n",
+    "tituloEnSpotify": "Question and Answer",
+    "via": "api-spotify"
+  },
+  "id": "question-and-answer",
+  "titulo": "Question and Answer",
+  "credito": "Pat Metheny",
+  "lideres": [
+    "metheny"
+  ],
+  "grabacion": {
+    "desde": 1989,
+    "hasta": 1989,
+    "detalle": "21 de diciembre de 1989"
+  },
+  "edicion": {
+    "anio": 1990,
+    "detalle": null
+  },
+  "sello": "Geffen",
+  "musicos": [
+    {
+      "musico": "metheny",
+      "nombre": "Pat Metheny",
+      "instrumento": "guitarra, Synclavier",
+      "nota": "Synclavier en \"Three Flights Up\""
+    },
+    {
+      "musico": "holland",
+      "nombre": "Dave Holland",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": "haynes",
+      "nombre": "Roy Haynes",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "neotrad"
+  ],
+  "comentario": [
+    "Un día de estudio, tres músicos y nada más. Metheny deja los paisajes y se mide con Dave Holland y con Roy Haynes, un baterista que había tocado con Charlie Parker. Hay estándares, temas propios y uno de Ornette Coleman, \"Law Years\". Suena a gente que se divierte escuchándose. Ideal si sus discos con sintetizadores no te convencen."
+  ],
+  "ids": {
+    "musicbrainz": "083d80d1-511b-3d8a-aa58-064a7858a414",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Question_and_Answer_(album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Question and Answer (album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 3d1259c9-76ce-4624-aa9e-94e3a1817cb8 (1990)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Solar",
+      "duracion": 505
+    },
+    {
+      "titulo": "Question and Answer",
+      "duracion": 426
+    },
+    {
+      "titulo": "H & H",
+      "duracion": 409
+    },
+    {
+      "titulo": "Never Too Far Away",
+      "duracion": 352
+    },
+    {
+      "titulo": "Law Years",
+      "duracion": 412
+    },
+    {
+      "titulo": "Change of Heart",
+      "duracion": 374
+    },
+    {
+      "titulo": "All the Things You Are",
+      "duracion": 506
+    },
+    {
+      "titulo": "Old Folks",
+      "duracion": 396
+    },
+    {
+      "titulo": "Three Flights Up",
+      "duracion": 369
+    }
+  ],
+  "temasFuente": "Spotify"
+}

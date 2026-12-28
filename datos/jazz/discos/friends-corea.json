@@ -1,0 +1,118 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "Kendun Recorders, Burbank, California",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0f9RFJqcfmvBjSbSRbQ6GK",
+    "tituloEnSpotify": "Friends",
+    "via": "api-spotify"
+  },
+  "id": "friends-corea",
+  "titulo": "Friends",
+  "credito": "Chick Corea",
+  "lideres": [
+    "corea"
+  ],
+  "grabacion": {
+    "desde": 1978,
+    "hasta": 1978,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 1978,
+    "detalle": null
+  },
+  "sello": "Polydor",
+  "musicos": [
+    {
+      "musico": "corea",
+      "nombre": "Chick Corea",
+      "instrumento": "piano, piano eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Joe Farrell",
+      "instrumento": "saxo soprano, saxo tenor, flauta"
+    },
+    {
+      "musico": null,
+      "nombre": "Eddie Gomez",
+      "instrumento": "contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Steve Gadd",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "fusion"
+  ],
+  "comentario": [
+    "La tapa tiene pitufos y la música sonríe igual. Después de años de sintetizadores, Corea vuelve al cuarteto con su viejo compañero Joe Farrell y se lo nota liviano. \"Samba Song\" se pasa volando en diez minutos y dos canciones infantiles muy breves funcionan como recreo. Se llevó un Grammy sin levantar la voz."
+  ],
+  "ids": {
+    "musicbrainz": "24cce166-af2f-3916-b02a-02dca453455f",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Friends_(Chick_Corea_album)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Friends (Chick Corea album)\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 923d942a-a60e-4d4f-a8a7-bda8d380d914 (1978)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "The One Step",
+      "duracion": 366
+    },
+    {
+      "titulo": "Waltse For Dave",
+      "duracion": 458
+    },
+    {
+      "titulo": "Children's Song: No. 5",
+      "duracion": 76
+    },
+    {
+      "titulo": "Samba Song",
+      "duracion": 610
+    },
+    {
+      "titulo": "Friends",
+      "duracion": 568
+    },
+    {
+      "titulo": "Sicily",
+      "duracion": 380
+    },
+    {
+      "titulo": "Children's Song: No. 15",
+      "duracion": 74
+    },
+    {
+      "titulo": "Cappucino",
+      "duracion": 523
+    }
+  ],
+  "temasFuente": "Spotify"
+}

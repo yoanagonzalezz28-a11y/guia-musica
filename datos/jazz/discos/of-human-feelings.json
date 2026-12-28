@@ -1,0 +1,128 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "estudio",
+  "catalogo": null,
+  "lugar": "CBS Studios, Nueva York",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1VIFVF6TOsptlOxvAIA6Jj",
+    "tituloEnSpotify": "Of Human Feelings",
+    "via": "api-spotify"
+  },
+  "id": "of-human-feelings",
+  "titulo": "Of Human Feelings",
+  "credito": "Ornette Coleman",
+  "lideres": [
+    "ornette"
+  ],
+  "grabacion": {
+    "desde": 1979,
+    "hasta": 1979,
+    "detalle": "25 de abril de 1979"
+  },
+  "edicion": {
+    "anio": 1982,
+    "detalle": null
+  },
+  "sello": "Antilles",
+  "musicos": [
+    {
+      "musico": "ornette",
+      "nombre": "Ornette Coleman",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Charlie Ellerbee",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Bern Nix",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Jamaaladeen Tacuma",
+      "instrumento": "bajo eléctrico"
+    },
+    {
+      "musico": null,
+      "nombre": "Denardo Coleman",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Calvin Weston",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Dos guitarras, dos baterías, un bajo eléctrico que no se queda quieto y, por encima, el alto de Ornette cantando melodías de plaza. Es funk, pero cada uno parece estar tocando su propia canción y de algún modo encajan. Los temas son cortos y se grabaron todos en la primera toma. El más fácil de su etapa eléctrica."
+  ],
+  "ids": {
+    "musicbrainz": "b58382ab-0c90-3a0a-b034-1db3759ae403",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Of_Human_Feelings"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Of Human Feelings\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 91faa5b9-5430-4614-b7ba-5f376c7be4a4 (1982)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Sleep Talk",
+      "duracion": 214
+    },
+    {
+      "titulo": "Jump Street",
+      "duracion": 264
+    },
+    {
+      "titulo": "Him And Her",
+      "duracion": 260
+    },
+    {
+      "titulo": "Air Ship",
+      "duracion": 371
+    },
+    {
+      "titulo": "What Is The Name Of That Song?",
+      "duracion": 239
+    },
+    {
+      "titulo": "Job Mob",
+      "duracion": 298
+    },
+    {
+      "titulo": "Love Words",
+      "duracion": 175
+    },
+    {
+      "titulo": "Times Square",
+      "duracion": 363
+    }
+  ],
+  "temasFuente": "Spotify"
+}

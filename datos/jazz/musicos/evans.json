@@ -25,6 +25,17 @@
   "resumen": "Pianista de armonías impresionistas y líneas \"cantadas\", que cambió la forma de pensar el piano en el jazz.[^wp-evans]",
   "epocas": [
     {
+      "titulo": "El debut",
+      "desde": 1956,
+      "hasta": 1956,
+      "texto": "",
+      "discoClave": {
+        "disco": "new-jazz-conceptions",
+        "explicacion": "Su primer disco como líder, con Paul Motian ya en la batería."
+      },
+      "discos": []
+    },
+    {
       "titulo": "El trío con LaFaro",
       "desde": 1958,
       "hasta": 1963,
@@ -41,7 +52,8 @@
         "portrait-in-jazz",
         "explorations",
         "moon-beams",
-        "interplay"
+        "interplay",
+        "how-my-heart-sings"
       ]
     },
     {
@@ -54,7 +66,8 @@
         "explicacion": "Evans toca tres pianos a la vez, grabados uno sobre otro. Ganó un Grammy."
       },
       "discos": [
-        "alone-evans"
+        "alone-evans",
+        "bill-evans-at-the-montreux-jazz-festival"
       ]
     },
     {
@@ -67,7 +80,8 @@
         "explicacion": "Grabado en 1977 y editado después de su muerte: su disco más triste y hermoso."
       },
       "discos": [
-        "the-tony-bennett-bill-evans-album"
+        "the-tony-bennett-bill-evans-album",
+        "the-paris-concert-edition-one"
       ]
     }
   ],

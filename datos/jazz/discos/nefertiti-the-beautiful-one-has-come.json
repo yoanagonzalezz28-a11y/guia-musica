@@ -1,0 +1,122 @@
+{
+  "revision": {
+    "estado": "borrador",
+    "gioia": "pendiente"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da 1966; acá se usa 1965."
+    },
+    {
+      "campo": "edición",
+      "texto": "Wikipedia da 1963 en los datos generales y 1965 en la lista de temas; la discografía de jazzdisco.org también da 1965 y es la que se usa. El original traía solo una parte del concierto."
+    }
+  ],
+  "regiones": [
+    "estados-unidos"
+  ],
+  "compilacion": false,
+  "tipo": "vivo",
+  "catalogo": "DEB 148",
+  "lugar": "Café Montmartre, Copenhague",
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4XO8eODNnRheF8X9sLlO7L",
+    "tituloEnSpotify": "Nefertiti, the Beautiful One Has Come",
+    "via": "api-spotify"
+  },
+  "id": "nefertiti-the-beautiful-one-has-come",
+  "titulo": "Nefertiti, the Beautiful One Has Come",
+  "credito": "Cecil Taylor",
+  "lideres": [
+    "taylor"
+  ],
+  "grabacion": {
+    "desde": 1962,
+    "hasta": 1962,
+    "detalle": "23 de noviembre de 1962"
+  },
+  "edicion": {
+    "anio": 1965,
+    "detalle": null
+  },
+  "sello": "Debut",
+  "musicos": [
+    {
+      "musico": "taylor",
+      "nombre": "Cecil Taylor",
+      "instrumento": "piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Jimmy Lyons",
+      "instrumento": "saxo alto"
+    },
+    {
+      "musico": null,
+      "nombre": "Sunny Murray",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
+  "corrientes": [
+    "free"
+  ],
+  "comentario": [
+    "Sin contrabajo, porque Henry Grimes se enfermó antes de la gira, el trío descubrió que tampoco necesitaba un pulso fijo. Sunny Murray hace olas en lugar de marcar, Taylor usa el piano como si fuera ochenta y ocho tambores y Jimmy Lyons mantiene vivo el recuerdo de Parker. Es una noche de 1962 en la que se oye cambiar el idioma."
+  ],
+  "ids": {
+    "musicbrainz": "56f6da98-8403-4750-9309-253c1ace2f9c",
+    "discogsMaster": null,
+    "wikidata": null,
+    "wikipedia": "Nefertiti,_the_Beautiful_One_Has_Come"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la página \"Nefertiti, the Beautiful One Has Come\"."
+    },
+    {
+      "fuente": "mb-personal",
+      "acceso": "completa",
+      "aporta": "Personal de la edición 823d4983-5f25-4619-9d98-b9a00ac2f279 (1966)."
+    }
+  ],
+  "temas": [
+    {
+      "titulo": "Trance",
+      "duracion": 548
+    },
+    {
+      "titulo": "Call",
+      "duracion": 544
+    },
+    {
+      "titulo": "Lena",
+      "duracion": 421
+    },
+    {
+      "titulo": "D Trad That's What",
+      "duracion": 1291
+    },
+    {
+      "titulo": "What's New?",
+      "duracion": 734
+    },
+    {
+      "titulo": "Nefertiti, the Beautiful One Has Come",
+      "duracion": 553
+    },
+    {
+      "titulo": "Lena (Second Version)",
+      "duracion": 866
+    },
+    {
+      "titulo": "Nefertiti, the Beautiful One Has Come (Second Version)",
+      "duracion": 494
+    }
+  ],
+  "temasFuente": "Spotify"
+}
