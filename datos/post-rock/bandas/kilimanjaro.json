@@ -1,0 +1,168 @@
+{
+  "id": "kilimanjaro",
+  "nombre": "The Kilimanjaro Darkjazz Ensemble",
+  "enfoque": "instrumental",
+  "alias": [
+    "TKDE"
+  ],
+  "ciudad": "Utrecht",
+  "pais": "Países Bajos",
+  "actividad": [
+    {
+      "desde": 1999,
+      "hasta": 2013
+    },
+    {
+      "desde": 2025,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "neoclasico-dark-jazz"
+  ],
+  "resumen": "Empezaron musicalizando películas mudas con computadoras. Después llegaron el trombón y el chelo, y quedó una banda para un cabaret embrujado.",
+  "etiqueta": "Son dark jazz, un vecino del post-rock que comparte con él la lentitud y el clima.[^wp-kilimanjaro]",
+  "integrantes": [
+    {
+      "nombre": "Jason Köhnen",
+      "instrumento": "bajo, contrabajo, programación",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2013
+        },
+        {
+          "desde": 2025,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Gideon Kiers",
+      "instrumento": "programación, electrónica",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2013
+        },
+        {
+          "desde": 2025,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Hilary Jeffery",
+      "instrumento": "trombón",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2013
+        },
+        {
+          "desde": 2025,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Nina Hitz",
+      "instrumento": "chelo",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2013
+        }
+      ]
+    },
+    {
+      "nombre": "Charlotte Cegarra",
+      "instrumento": "voz, piano, xilofón",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2013
+        },
+        {
+          "desde": 2025,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Eelco Bosman",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2013
+        },
+        {
+          "desde": 2025,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Sarah Anderson",
+      "instrumento": "violín",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2013
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "from-the-stairwell",
+    "explicacion": "Pagado por sus oyentes y tocado casi todo con instrumentos reales. Es la formación completa, antes de la separación.[^wp-kilimanjaro][^dg-from-the-stairwell]"
+  },
+  "etapas": [
+    {
+      "titulo": "Cine mudo y computadoras",
+      "desde": 1999,
+      "hasta": 2006,
+      "texto": "Köhnen y Kiers, compañeros en la escuela de artes de Utrecht, arman el proyecto para acompañar *Nosferatu* y *Metrópolis*. Jeffery y Hitz lo convierten en cuarteto.[^wp-kilimanjaro]",
+      "discos": [
+        "kilimanjaro-2006"
+      ]
+    },
+    {
+      "titulo": "El grupo grande",
+      "desde": 2007,
+      "hasta": 2013,
+      "texto": "Suman voz, guitarra y violín. Cuando improvisan se llaman The Mount Fuji Doomjazz Corporation. Se separan a fines de 2013.[^wp-kilimanjaro]",
+      "discos": [
+        "from-the-stairwell"
+      ]
+    },
+    {
+      "titulo": "Regreso",
+      "desde": 2025,
+      "hasta": null,
+      "texto": "Vuelven en 2025 con un concierto en Berlín, que después sale en disco.[^wp-kilimanjaro][^mb-kilimanjaro]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1it6OQb9fceS1M3gfd6erX",
+  "ids": {
+    "musicbrainz": "34e0025a-39a9-4dd4-ba09-06ef8427cffe",
+    "wikipedia": "The_Kilimanjaro_Darkjazz_Ensemble"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-kilimanjaro",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-kilimanjaro",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

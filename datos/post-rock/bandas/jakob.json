@@ -1,0 +1,102 @@
+{
+  "id": "jakob",
+  "nombre": "Jakob",
+  "enfoque": "instrumental",
+  "ciudad": "Napier",
+  "pais": "Nueva Zelanda",
+  "actividad": [
+    {
+      "desde": 1998,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Un trío que suena a mar abierto. Una sola guitarra con mucho eco, un bajo gordo y ninguna urgencia por llegar.",
+  "integrantes": [
+    {
+      "nombre": "Jeff Boyle",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Maurice Beckett",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jason Johnston",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "solace",
+    "explicacion": "Tres personas y una pared de sonido, grabadas en su ciudad con David Holmes. \"Malachite\" muestra cómo lo hacen.[^wp-solace]"
+  },
+  "etapas": [
+    {
+      "titulo": "Desde Napier",
+      "desde": 1998,
+      "hasta": 2005,
+      "texto": "Empiezan de teloneros en el pub local. Para *Cale:Drew* tiran una semana entera de grabación y vuelven a hacer todo en dos días.[^wp-jakob]",
+      "discos": [
+        "cale-drew"
+      ]
+    },
+    {
+      "titulo": "Giras con Isis",
+      "desde": 2006,
+      "hasta": 2010,
+      "texto": "*Solace* sale también en Estados Unidos. Acompañan a Isis por Europa y Norteamérica.[^wp-solace][^wp-jakob]",
+      "discos": [
+        "solace"
+      ]
+    },
+    {
+      "titulo": "Ocho años de espera",
+      "desde": 2011,
+      "hasta": null,
+      "texto": "Telonean a Tool en Australia en 2011. *Sines* tarda ocho años y es el primero con cuerdas, arregladas por Rhian Sheehan.[^wp-jakob][^dg-sines]",
+      "discos": [
+        "sines"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1rRk0aScbAjuf5lAnnTe6n",
+  "ids": {
+    "musicbrainz": "936d6c0c-ad6f-4ec6-a8f0-e2dd7faf79ec",
+    "wikipedia": "Jakob_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-jakob",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-jakob",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

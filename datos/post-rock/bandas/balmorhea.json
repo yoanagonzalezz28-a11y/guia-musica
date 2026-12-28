@@ -1,0 +1,143 @@
+{
+  "id": "balmorhea",
+  "nombre": "Balmorhea",
+  "enfoque": "instrumental",
+  "ciudad": "Austin",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2006,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "neoclasico-dark-jazz"
+  ],
+  "resumen": "Piano, guitarra acústica y cuerdas que huelen a campo abierto. El nombre es el de un pueblo del oeste de Texas.",
+  "integrantes": [
+    {
+      "nombre": "Rob Lowe",
+      "instrumento": "piano, guitarra",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Michael Muller",
+      "instrumento": "guitarra, bajo, piano",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Aisha Burns",
+      "instrumento": "violín, voz",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2016
+        }
+      ]
+    },
+    {
+      "nombre": "Travis Chapman",
+      "instrumento": "contrabajo",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2013
+        }
+      ]
+    },
+    {
+      "nombre": "Nicole Kern",
+      "instrumento": "chelo",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2011
+        }
+      ]
+    },
+    {
+      "nombre": "Dylan Rieck",
+      "instrumento": "chelo",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": 2013
+        }
+      ]
+    },
+    {
+      "nombre": "Kendall Clark",
+      "instrumento": "batería, vibráfono",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": 2013
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Lowe y Muller son los fundadores y siguen como dúo. Los años de los demás son aproximados.",
+  "discoClave": {
+    "disco": "all-is-wild-all-is-silent",
+    "explicacion": "El momento en que el dúo se vuelve sexteto, con batería y palmas. Dos de los títulos son fechas de 1831 y 1832.[^wp-all-is-wild-all-is-silent]"
+  },
+  "etapas": [
+    {
+      "titulo": "Dúo con invitados",
+      "desde": 2006,
+      "hasta": 2008,
+      "texto": "Lowe y Muller editan el primero por su cuenta. En *Rivers Arms* entran el violín de Aisha Burns y un chelo.[^wp-balmorhea][^wp-rivers-arms]",
+      "discos": [
+        "rivers-arms"
+      ]
+    },
+    {
+      "titulo": "Banda completa",
+      "desde": 2009,
+      "hasta": 2013,
+      "texto": "Llegan a ser seis. \"Bowsprit\", de *Constellations*, abre cada capítulo de la serie *Rectify*. *Stranger* es el más eléctrico.[^wp-balmorhea][^dg-stranger-balmorhea]",
+      "discos": [
+        "all-is-wild-all-is-silent",
+        "constellations-balmorhea",
+        "stranger-balmorhea"
+      ]
+    },
+    {
+      "titulo": "Otra vez dos",
+      "desde": 2017,
+      "hasta": null,
+      "texto": "Vuelven al dúo con *Clear Language* y después pasan a Deutsche Grammophon, con una música más quieta.[^wp-balmorhea]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1U0FaHAc4fcwQcYEJFgkm9",
+  "ids": {
+    "musicbrainz": "1507b368-e660-4c15-af94-3f5603561045",
+    "wikipedia": "Balmorhea_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-balmorhea",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-balmorhea",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

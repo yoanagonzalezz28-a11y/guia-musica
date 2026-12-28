@@ -1,0 +1,149 @@
+{
+  "id": "labirinto",
+  "nombre": "Labirinto",
+  "enfoque": "instrumental",
+  "ciudad": "San Pablo",
+  "pais": "Brasil",
+  "actividad": [
+    {
+      "desde": 2005,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "Muriel Curi en la batería y Erick Cruxen en la guitarra, con distintos compañeros alrededor. Pasaron de los crescendos con cuerdas a un metal denso y ritual.",
+  "integrantes": [
+    {
+      "nombre": "Erick Cruxen",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Muriel Curi",
+      "instrumento": "batería, sintetizador",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Joaquim Prado",
+      "instrumento": "bajo, guitarra, sintetizador",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Daniel Fanta",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Luis Naressi",
+      "instrumento": "sintetizador, guitarra",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Ricardo Pereira",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": 2017
+        }
+      ]
+    },
+    {
+      "nombre": "Hristos Eleutério",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Kiko Bueno",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": 2022
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los créditos de cada disco.",
+  "discoClave": {
+    "disco": "gehenna",
+    "explicacion": "Lo grabó Billy Anderson, un nombre fuerte del metal lento. Los títulos juntan infiernos y ciudades sagradas.[^dg-gehenna]"
+  },
+  "etapas": [
+    {
+      "titulo": "Con cuerdas y sitar",
+      "desde": 2005,
+      "hasta": 2012,
+      "texto": "Arman su propio estudio y sello, Dissenso. *Anatema* tiene violín, chelo, banjo y sitar, y lo mezcla Greg Norman en Electrical Audio.[^dg-anatema]",
+      "discos": [
+        "anatema"
+      ]
+    },
+    {
+      "titulo": "Más oscuro",
+      "desde": 2013,
+      "hasta": null,
+      "texto": "Desde *Gehenna* mandan la distorsión y los graves. El alemán Pelagic los edita fuera de Brasil.[^dg-gehenna][^dg-divino-afflante-spiritu]",
+      "discos": [
+        "gehenna",
+        "divino-afflante-spiritu"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/333nwvoKDN9FmXnfwEnLaT",
+  "ids": {
+    "musicbrainz": "2c6dea5e-dc4f-4918-9489-8ba401459605"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-labirinto",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-anatema",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-gehenna",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

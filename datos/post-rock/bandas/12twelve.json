@@ -1,0 +1,125 @@
+{
+  "id": "12twelve",
+  "nombre": "12Twelve",
+  "enfoque": "instrumental",
+  "alias": [
+    "Twelve"
+  ],
+  "ciudad": "Barcelona",
+  "pais": "España",
+  "actividad": [
+    {
+      "desde": 1998,
+      "hasta": 2008
+    },
+    {
+      "desde": 2019,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Contrabajo, saxo y guitarra con hambre de free jazz y de krautrock. Tocaban en vivo hasta en el estudio.",
+  "integrantes": [
+    {
+      "nombre": "Jaume L. Pantaleón",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2008
+        },
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Javier García",
+      "instrumento": "contrabajo, bajo",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2008
+        },
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "José Roselló",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2008
+        },
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jens Neumaier",
+      "instrumento": "saxo, teclados",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2008
+        },
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "l-univers",
+    "explicacion": "Dieciséis temas grabados en directo en dos días, con Steve Albini. Ese año fueron tapa de la revista Rockdelux.[^dg-l-univers][^wp-12twelve]"
+  },
+  "etapas": [
+    {
+      "titulo": "Chicago, ida y vuelta",
+      "desde": 1998,
+      "hasta": 2008,
+      "texto": "Ganan el concurso Villa de Bilbao y viajan a grabar con Steve Albini. Lo repiten para el disco siguiente, con el que tocan en Benicàssim, Sónar y Primavera Sound. Se despiden en diciembre de 2008.[^wp-12twelve]",
+      "discos": [
+        "speritismo",
+        "l-univers"
+      ]
+    },
+    {
+      "titulo": "Reencuentro",
+      "desde": 2019,
+      "hasta": null,
+      "texto": "Vuelven en 2019 para el AMFest de Barcelona, y siguen dando conciertos.[^wp-12twelve]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/16i9sUGplV1urYeGKxgn1H",
+  "ids": {
+    "musicbrainz": "d595095f-efe8-4a37-bdef-faf82094b9b3",
+    "wikipedia": "12Twelve"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-12twelve",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-12twelve",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

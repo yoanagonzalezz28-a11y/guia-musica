@@ -1,0 +1,111 @@
+{
+  "id": "hacia-dos-veranos",
+  "nombre": "Hacia Dos Veranos",
+  "enfoque": "instrumental",
+  "ciudad": "Buenos Aires",
+  "pais": "Argentina",
+  "actividad": [
+    {
+      "desde": 2005,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "hoy"
+  ],
+  "resumen": "Psicodelia tranquila con flauta y órgano Farfisa. Sus discos miran al sur: Aluminé, el Limay, los valles y los volcanes.",
+  "integrantes": [
+    {
+      "nombre": "Ignacio Aguiló",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Andrés Edelstein",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2010
+        }
+      ]
+    },
+    {
+      "nombre": "Julia Bayse",
+      "instrumento": "flauta",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2010
+        }
+      ]
+    },
+    {
+      "nombre": "Ignacio Gabriel",
+      "instrumento": "órgano Farfisa",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Diego Acosta",
+      "instrumento": "guitarra, producción",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2013
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los créditos de cada disco. También pasó por el grupo Diego Martínez.",
+  "discoClave": {
+    "disco": "de-los-valles-y-volcanes",
+    "explicacion": "Una flauta que canta donde otras bandas pondrían una pared de guitarras. El tema del título se toma casi diez minutos.[^wp-de-los-valles-y-volcanes]"
+  },
+  "etapas": [
+    {
+      "titulo": "Discos con mapa",
+      "desde": 2005,
+      "hasta": null,
+      "texto": "Se arman en Buenos Aires en 2005. El segundo disco lo graban entre 2008 y 2009 como cuarteto; *Limay* sale en una tirada de 300 copias.[^mb-hacia-dos-veranos][^dg-hacia-dos-veranos-2010][^dg-limay]",
+      "discos": [
+        "de-los-valles-y-volcanes",
+        "hacia-dos-veranos-2010",
+        "limay"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/53FSjDFDBTG22HVqg82v0t",
+  "ids": {
+    "musicbrainz": "8ed963a8-4f72-4b6b-9bca-a132b0e64a52"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-hacia-dos-veranos",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-de-los-valles-y-volcanes",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-hacia-dos-veranos-2010",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

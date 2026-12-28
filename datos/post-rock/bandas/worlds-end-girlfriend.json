@@ -1,0 +1,79 @@
+{
+  "id": "worlds-end-girlfriend",
+  "nombre": "World's End Girlfriend",
+  "enfoque": "instrumental",
+  "alias": [
+    "Katsuhiko Maeda",
+    "WEG"
+  ],
+  "ciudad": "Tokio",
+  "pais": "Japón",
+  "actividad": [
+    {
+      "desde": 2000,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "El proyecto de Katsuhiko Maeda, que nació en las islas Gotō. Mete en la misma pieza una orquesta, un beat roto, una caja de música y un saxo desatado.",
+  "integrantes": [
+    {
+      "nombre": "Katsuhiko Maeda",
+      "instrumento": "composición, programación, guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Trabaja solo y convoca músicos para cada disco.",
+  "discoClave": {
+    "disco": "hurtbreak-wonderland",
+    "explicacion": "Más de veinte músicos, muchos con seudónimos inventados, y una sola cabeza que ordena todo. Es su disco más generoso.[^dg-hurtbreak-wonderland]"
+  },
+  "etapas": [
+    {
+      "titulo": "Orquestas imposibles",
+      "desde": 2000,
+      "hasta": 2006,
+      "texto": "Debuta en 2000. En *The Lie Lay Land* la electrónica y los instrumentos de cámara ya son lo mismo, y con Mono compone un disco entero a medias.[^wp-worlds-end-girlfriend][^wp-palmless-prayer]",
+      "discos": [
+        "the-lie-lay-land",
+        "palmless-prayer"
+      ]
+    },
+    {
+      "titulo": "Virgin Babylon",
+      "desde": 2007,
+      "hasta": null,
+      "texto": "Después de *Hurtbreak Wonderland* funda su propio sello, Virgin Babylon. También escribe música para cine, como la de *Air Doll*.[^wp-worlds-end-girlfriend]",
+      "discos": [
+        "hurtbreak-wonderland"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3lqgWxgqJb19h62n19FKQp",
+  "ids": {
+    "musicbrainz": "f8f653b9-11d6-4f6b-adc1-4bfd146e7b7d",
+    "wikipedia": "World's_End_Girlfriend"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-worlds-end-girlfriend",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-worlds-end-girlfriend",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

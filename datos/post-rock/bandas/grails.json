@@ -1,0 +1,144 @@
+{
+  "id": "grails",
+  "nombre": "Grails",
+  "enfoque": "instrumental",
+  "ciudad": "Portland",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1999,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Instrumentales que parecen bandas de sonido de películas que no existen: terror italiano, western, psicodelia turca. Cambian de instrumento y de década de un tema a otro.",
+  "integrantes": [
+    {
+      "nombre": "Alex John Hall",
+      "instrumento": "guitarra, samplers, melotrón",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Emil Amos",
+      "instrumento": "batería, guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "William Slater",
+      "instrumento": "bajo, piano, sintetizador",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2013
+        }
+      ]
+    },
+    {
+      "nombre": "Timothy Horner",
+      "instrumento": "violín",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Zak Riles",
+      "instrumento": "guitarra, oud, banjo",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2017
+        }
+      ]
+    },
+    {
+      "nombre": "Jesse Bates",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Ilyas Ahmed",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2023,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Varios años son aproximados. Emil Amos también toca en Om y en Holy Sons.",
+  "discoClave": {
+    "disco": "burning-off-impurities",
+    "explicacion": "Oud, banjo, pedal steel y una batería que empuja. Es donde encuentran su manera de viajar sin moverse de Portland.[^dg-burning-off-impurities]"
+  },
+  "etapas": [
+    {
+      "titulo": "De Neurot a Temporary Residence",
+      "desde": 1999,
+      "hasta": 2007,
+      "texto": "Empiezan como Laurel Canyon y pasan a llamarse Grails justo antes de su primer disco. Cuando se va el violinista, prueban con el folk y la psicodelia de los sesenta y setenta.[^wp-grails]",
+      "discos": [
+        "burning-off-impurities"
+      ]
+    },
+    {
+      "titulo": "Cine inventado",
+      "desde": 2008,
+      "hasta": 2016,
+      "texto": "*Doomsdayer's Holiday* suma sintetizadores y sombras; *Deep Politics*, piano y cuerdas. El título de \"All the Colors of the Dark\" es el de una película italiana de terror.[^wp-doomsdayers-holiday][^dg-deep-politics]",
+      "discos": [
+        "doomsdayers-holiday",
+        "deep-politics"
+      ]
+    },
+    {
+      "titulo": "Tiempo de otros proyectos",
+      "desde": 2017,
+      "hasta": null,
+      "texto": "*Chalice Hymnal* llega seis años después del anterior. En 2023 sale *Anches En Maat*, con un sonido más de los ochenta.[^wp-chalice-hymnal][^wp-grails]",
+      "discos": [
+        "chalice-hymnal"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3VdjlG06JkVAnZ19TR7ZHZ",
+  "ids": {
+    "musicbrainz": "2f911bc5-8619-40c9-ae9a-9c6250ba5b25",
+    "wikipedia": "Grails_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-grails",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-grails",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

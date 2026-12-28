@@ -1,0 +1,141 @@
+{
+  "id": "earth",
+  "nombre": "Earth",
+  "enfoque": "instrumental",
+  "ciudad": "Seattle",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1989,
+      "hasta": 1997
+    },
+    {
+      "desde": 2003,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "Dylan Carlson inventó el metal de una sola nota y diez años después le bajó la distorsión. Lo que quedó es un western en cámara lenta.",
+  "etiqueta": "Vienen del drone y del doom. Acá está solo la etapa de guitarras limpias, desde 2005.[^wp-earth]",
+  "integrantes": [
+    {
+      "nombre": "Dylan Carlson",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1989,
+          "hasta": 1997
+        },
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Adrienne Davies",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Steve Moore",
+      "instrumento": "piano, órgano, trombón",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Don McGreevy",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Lori Goldston",
+      "instrumento": "chelo",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2013
+        }
+      ]
+    },
+    {
+      "nombre": "Karl Blau",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2013
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "El núcleo son Carlson y Davies. Los años de los demás son aproximados, y faltan los músicos de la primera época.",
+  "discoClave": {
+    "disco": "the-bees-made-honey",
+    "explicacion": "El más luminoso de esta etapa, con piano, órgano Hammond y Bill Frisell como invitado en la guitarra.[^wp-the-bees-made-honey]"
+  },
+  "etapas": [
+    {
+      "titulo": "Drone",
+      "desde": 1989,
+      "hasta": 1997,
+      "texto": "*Earth 2*, de 1993, es la piedra fundamental del drone metal. La adicción de Carlson frena todo.[^wp-earth]",
+      "discos": []
+    },
+    {
+      "titulo": "El desierto",
+      "desde": 2003,
+      "hasta": 2008,
+      "texto": "Vuelve con Adrienne Davies en la batería. *Hex* cruza a Duane Eddy con Ennio Morricone, y *The Bees Made Honey* mira al jazz rock de los setenta.[^wp-earth][^wp-hex-earth]",
+      "discos": [
+        "hex-earth",
+        "the-bees-made-honey"
+      ]
+    },
+    {
+      "titulo": "Folk y chelo",
+      "desde": 2009,
+      "hasta": null,
+      "texto": "Carlson escucha a Pentangle y Fairport Convention. Entra el chelo de Lori Goldston.[^wp-earth][^wp-angels-of-darkness]",
+      "discos": [
+        "angels-of-darkness"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4mTFQE6aiehScgvreB9llC",
+  "ids": {
+    "musicbrainz": "60dd41cf-8f9d-46d8-bc19-dc7e5acb24c8",
+    "wikipedia": "Earth_(American_band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-earth",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-earth",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "year-of-no-light",
+  "nombre": "Year of No Light",
+  "enfoque": "instrumental",
+  "ciudad": "Burdeos",
+  "pais": "Francia",
+  "actividad": [
+    {
+      "desde": 2001,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "Tres guitarras y dos baterías. Perdieron al cantante en 2008 y, en lugar de buscar otro, sumaron más gente y más volumen.",
+  "integrantes": [
+    {
+      "nombre": "Jérôme Alban",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Johan Sébenne",
+      "instrumento": "bajo, electrónica",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Bertrand Sébenne",
+      "instrumento": "batería, teclados",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Christophe Mora",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Pierre Anouilh",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Julien Perez",
+      "instrumento": "voz, teclados",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Mathieu Mégemont",
+      "instrumento": "batería, sintetizador",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Shiran Kaïdine",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2026
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Shiran Kaïdine murió en 2026.",
+  "discoClave": {
+    "disco": "ausserwelt",
+    "explicacion": "El primero sin voz y con dos bateristas. Cuatro piezas, dos de ellas sobre Perséfone, que cae al mundo de los muertos y vuelve.[^wp-year-of-no-light][^wp-ausserwelt]"
+  },
+  "etapas": [
+    {
+      "titulo": "Con cantante",
+      "desde": 2001,
+      "hasta": 2007,
+      "texto": "Nace como proyecto paralelo de músicos de Burdeos. El primer disco, *Nord*, es sludge con voz y un aire de The Cure.[^wp-year-of-no-light]",
+      "discos": []
+    },
+    {
+      "titulo": "Sexteto",
+      "desde": 2008,
+      "hasta": null,
+      "texto": "Se va Julien Perez y entran un tercer guitarrista y un segundo baterista. Con esa formación graban tres discos en Burdeos y alrededores, siempre con Cyrille Gachet.[^wp-year-of-no-light][^dg-tocsin][^dg-consolamentum]",
+      "discos": [
+        "ausserwelt",
+        "tocsin",
+        "consolamentum"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1jBkXf5NwyxgbUw9fWxAOE",
+  "ids": {
+    "musicbrainz": "2a1a36b0-d465-4941-9658-2c67cdfb9bba",
+    "wikipedia": "Year_of_No_Light"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-year-of-no-light",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-year-of-no-light",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

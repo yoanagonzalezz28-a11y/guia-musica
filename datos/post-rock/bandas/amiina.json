@@ -1,0 +1,137 @@
+{
+  "id": "amiina",
+  "nombre": "amiina",
+  "enfoque": "instrumental",
+  "alias": [
+    "Amína",
+    "Amiina"
+  ],
+  "ciudad": "Reikiavik",
+  "pais": "Islandia",
+  "actividad": [
+    {
+      "desde": 1998,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "islandia"
+  ],
+  "resumen": "Empezaron como cuarteto de cuerdas y terminaron tocando lo que tuvieran a mano: serrucho, copas, campanitas. Son también las cuerdas de Sigur Rós.",
+  "integrantes": [
+    {
+      "nombre": "María Huld Markan Sigfúsdóttir",
+      "instrumento": "violín, serrucho, teclados",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Sólrún Sumarliðadóttir",
+      "instrumento": "chelo, teclados",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Hildur Ársælsdóttir",
+      "instrumento": "violín, serrucho",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Edda Rún Ólafsdóttir",
+      "instrumento": "viola",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2015
+        }
+      ]
+    },
+    {
+      "nombre": "Magnús Trygvason Eliassen",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Guðmundur Vignir Karlsson",
+      "instrumento": "electrónica",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Guðmundur Vignir Karlsson también firma como Kippi Kaninus.",
+  "discoClave": {
+    "disco": "kurr",
+    "explicacion": "Significa \"arrullo\". Lo grabaron en parte en Sundlaugin, el estudio de Sigur Rós, y lo editaron en su propio sello.[^wp-kurr]"
+  },
+  "etapas": [
+    {
+      "titulo": "Las cuerdas de Sigur Rós",
+      "desde": 1998,
+      "hasta": 2008,
+      "texto": "Estudian juntas en el Reikiavik de fines de los noventa y desde 1999 tocan con Sigur Rós, en vivo y en los discos. *Kurr* es el primero largo con su nombre.[^wp-amiina]",
+      "discos": [
+        "kurr"
+      ]
+    },
+    {
+      "titulo": "Seis y un faro",
+      "desde": 2009,
+      "hasta": 2014,
+      "texto": "Entran un baterista y un músico electrónico. En el verano de 2009 salen a tocar por lugares chicos y raros de la isla, como el faro de Dalatangi.[^dg-kurr][^wp-the-lighthouse-project]",
+      "discos": [
+        "the-lighthouse-project"
+      ]
+    },
+    {
+      "titulo": "Cine mudo",
+      "desde": 2015,
+      "hasta": null,
+      "texto": "Edda y Hildur dejan el grupo en 2015. Los cuatro que siguen graban *Fantômas*, pensado para acompañar una película muda de Louis Feuillade.[^dg-fantomas][^wp-fantomas]",
+      "discos": [
+        "fantomas"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/79MO0KcrOdScKyzuDTtI3k",
+  "ids": {
+    "musicbrainz": "93560313-3950-43b9-ac4f-7ea3b4e79e60",
+    "wikipedia": "Amiina"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-amiina",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-amiina",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

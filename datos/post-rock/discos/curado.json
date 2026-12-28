@@ -1,0 +1,124 @@
+{
+  "id": "curado",
+  "titulo": "Curado",
+  "credito": "Hurtmold",
+  "lideres": [
+    "hurtmold"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2016,
+    "hasta": 2016,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2016,
+    "detalle": "16 de septiembre de 2016"
+  },
+  "sello": "Selo SESC SP",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "ingenieria": "Éric Yoshino",
+  "estudios": [
+    "El Rocha, San Pablo"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Mauricio Takara",
+      "instrumento": "batería, percusión, vibráfono, guitarra, sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "Marcos Gerez",
+      "instrumento": "bajo, sintetizador"
+    },
+    {
+      "musico": null,
+      "nombre": "Fernando Cappi",
+      "instrumento": "guitarra, vibráfono, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Guilherme Granado",
+      "instrumento": "teclados, percusión, vibráfono"
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "comentario": [
+    "Se cambian los instrumentos entre ellos y el vibráfono pasa por tres pares de manos. Vuelven a tocar \"Bulawayo\", que venía de *Cozido*, y se puede comparar cuánto cambiaron."
+  ],
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0KNZiwuWJFd8F4yp0K2LGO"
+  },
+  "ids": {
+    "musicbrainz": "b32823c9-1366-43fe-a5d6-a8c8a7b2be72",
+    "discogsMaster": "3456065"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "dg-curado",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-hurtmold",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Esnaipes",
+      "duracion": 163
+    },
+    {
+      "titulo": "Pastel de pixo",
+      "duracion": 330
+    },
+    {
+      "titulo": "Oidniod",
+      "duracion": 251
+    },
+    {
+      "titulo": "Contas",
+      "duracion": 255
+    },
+    {
+      "titulo": "Yice",
+      "duracion": 283
+    },
+    {
+      "titulo": "7:30 olha o queijo",
+      "duracion": 366
+    },
+    {
+      "titulo": "Bulawayo",
+      "duracion": 293
+    },
+    {
+      "titulo": "Rosas",
+      "duracion": 247
+    },
+    {
+      "titulo": "Yice 2",
+      "duracion": 199
+    },
+    {
+      "titulo": "Dimas",
+      "duracion": 376
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "81ae37c1-da6a-4736-8de5-2e23fce07336"
+}

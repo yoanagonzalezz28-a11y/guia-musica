@@ -1,0 +1,112 @@
+{
+  "id": "tides-from-nebula",
+  "nombre": "Tides From Nebula",
+  "enfoque": "instrumental",
+  "ciudad": "Varsovia",
+  "pais": "Polonia",
+  "actividad": [
+    {
+      "desde": 2008,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "post-metal"
+  ],
+  "resumen": "La banda polaca más conocida del género. Melodías grandes, batería seca y, disco a disco, más sintetizadores.",
+  "integrantes": [
+    {
+      "nombre": "Maciej Karbowski",
+      "instrumento": "guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Adam Waleszyński",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2018
+        }
+      ]
+    },
+    {
+      "nombre": "Przemysław Węgłowski",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tomasz Stołowski",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Waleszyński está en los créditos hasta *Safehaven* y no figura desde *From Voodoo to Zen*; el año de salida es aproximado.",
+  "discoClave": {
+    "disco": "earthshine",
+    "explicacion": "Lo produjo Zbigniew Preisner, el compositor de las películas de Kieślowski, en su propio estudio.[^dg-earthshine]"
+  },
+  "etapas": [
+    {
+      "titulo": "Cuarteto",
+      "desde": 2008,
+      "hasta": 2017,
+      "texto": "El debut se graba en dos meses. Para cada disco cambian de socio: Preisner en el segundo, el noruego Christer-André Cederberg en el tercero. En *Safehaven* se producen solos.[^dg-aura][^dg-earthshine][^dg-eternal-movement][^dg-safehaven]",
+      "discos": [
+        "aura",
+        "earthshine",
+        "eternal-movement",
+        "safehaven"
+      ]
+    },
+    {
+      "titulo": "Trío",
+      "desde": 2018,
+      "hasta": null,
+      "texto": "Quedan tres y trabajan en su propio estudio, Nebula. *Instant Rewards* les lleva casi dos años.[^dg-from-voodoo-to-zen][^dg-instant-rewards]",
+      "discos": [
+        "from-voodoo-to-zen",
+        "instant-rewards"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1CzKORB9IN0EjPEyeKBIkf",
+  "ids": {
+    "musicbrainz": "bdc19666-3ea5-4619-8dc5-f4a00fc25eda"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-tides-from-nebula",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-aura",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-earthshine",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "esmerine",
+  "nombre": "Esmerine",
+  "enfoque": "instrumental",
+  "ciudad": "Montreal",
+  "pais": "Canadá",
+  "actividad": [
+    {
+      "desde": 2000,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "montreal"
+  ],
+  "resumen": "Chelo y marimba al frente, sin apoyarse en las guitarras. Nació cuando Bruce Cawdron, de Godspeed, y Beckie Foon se conocieron grabando el primer disco de Set Fire to Flames.",
+  "integrantes": [
+    {
+      "nombre": "Bruce Cawdron",
+      "instrumento": "marimba, percusión, batería",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Beckie Foon",
+      "instrumento": "chelo",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Sarah Pagé",
+      "instrumento": "arpa",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": 2011
+        }
+      ]
+    },
+    {
+      "nombre": "Andrew Barr",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 2010,
+          "hasta": 2011
+        }
+      ]
+    },
+    {
+      "nombre": "Jamie Thompson",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": 2020
+        }
+      ]
+    },
+    {
+      "nombre": "Brian Sanderson",
+      "instrumento": "corneta, cuerdas, piano",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "dalmak",
+    "explicacion": "Salió de una estadía en Estambul. Tocan con músicos turcos y las percusiones del grupo se mezclan con darbuka, bendir y saz.[^dg-dalmak]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un dúo",
+      "desde": 2000,
+      "hasta": 2009,
+      "texto": "Cawdron y Foon tocan solos chelo y percusión, con el minimalismo como referencia. Graban *Aurora* en Hotel2Tango.[^wp-esmerine][^wp-aurora]",
+      "discos": [
+        "aurora"
+      ]
+    },
+    {
+      "titulo": "Un grupo abierto",
+      "desde": 2010,
+      "hasta": null,
+      "texto": "Suman arpa, vientos y contrabajo, y pasan a Constellation. Cada disco tiene un color distinto: *La Lechuza* cuenta con Patrick Watson, Colin Stetson y Sarah Neufeld; *Dalmak*, con músicos de Estambul.[^dg-la-lechuza][^dg-dalmak]",
+      "discos": [
+        "la-lechuza",
+        "dalmak",
+        "mechanics-of-dominion"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1uXKQUZkkDAQ89OPXLMtw2",
+  "ids": {
+    "musicbrainz": "5e3c8159-f9a5-465c-aff0-98af8e9d7bd6",
+    "wikipedia": "Esmerine"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-esmerine",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-esmerine",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "hurtmold",
+  "nombre": "Hurtmold",
+  "enfoque": "instrumental",
+  "ciudad": "San Pablo",
+  "pais": "Brasil",
+  "actividad": [
+    {
+      "desde": 1998,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "resumen": "Un grupo de San Pablo con raíz en el hardcore que terminó tocando con vibráfono, dos guitarras y mucha percusión. Suenan cerca de Tortoise, pero el ritmo es de su ciudad.",
+  "etiqueta": "Están en Chicago y Louisville por afinidad de sonido, no por geografía.",
+  "integrantes": [
+    {
+      "nombre": "Mauricio Takara",
+      "instrumento": "batería, percusión, vibráfono",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Guilherme Granado",
+      "instrumento": "teclados, sintetizador, percusión",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Fernando Cappi",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mario Cappi",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Marcos Gerez",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Rogério Martins",
+      "instrumento": "percusión",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: Discogs da los nombres, pero no las fechas.",
+  "discoClave": {
+    "disco": "mestro",
+    "explicacion": "Siete temas grabados en dos meses donde el grupo ya no necesita la voz. Las percusiones llevan la melodía tanto como las guitarras.[^dg-mestro]"
+  },
+  "etapas": [
+    {
+      "titulo": "El Rocha",
+      "desde": 1998,
+      "hasta": 2007,
+      "texto": "Graban en el estudio El Rocha y editan con Submarine, un sello chico de San Pablo. *Cozido* todavía trae letras en el librillo; *Mestro* es casi todo instrumental.[^dg-cozido][^dg-mestro]",
+      "discos": [
+        "cozido",
+        "mestro"
+      ]
+    },
+    {
+      "titulo": "Más espacio",
+      "desde": 2008,
+      "hasta": null,
+      "texto": "Vuelven al mismo estudio, con discos más separados entre sí. *Curado*, de 2016, sale por el sello del SESC de San Pablo con un librillo de 32 páginas.[^dg-hurtmold-2008][^dg-curado]",
+      "discos": [
+        "hurtmold-2008",
+        "curado"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/65RycP7iE8vX8tbzKy3top",
+  "ids": {
+    "musicbrainz": "1f9a69d9-c44a-4f1a-9cdb-583ac5534a64"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-hurtmold",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-cozido",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-mestro",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

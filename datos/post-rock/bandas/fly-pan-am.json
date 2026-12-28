@@ -1,0 +1,144 @@
+{
+  "id": "fly-pan-am",
+  "nombre": "Fly Pan Am",
+  "enfoque": "instrumental",
+  "alias": [
+    "Le Fly Pan Am"
+  ],
+  "ciudad": "Montreal",
+  "pais": "Canadá",
+  "actividad": [
+    {
+      "desde": 1996,
+      "hasta": 2006
+    },
+    {
+      "desde": 2018,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "montreal"
+  ],
+  "resumen": "Los saboteadores de Constellation. Arman un pulso hipnótico, a lo Neu!, y después lo ensucian con cortes, ruidos y falsos saltos de disco.",
+  "integrantes": [
+    {
+      "nombre": "Jonathan Parant",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2006
+        },
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Roger Tellier-Craig",
+      "instrumento": "guitarra, electrónica",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2006
+        },
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jean-Sébastien Truchy",
+      "instrumento": "bajo, voz, electrónica",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2006
+        },
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Félix Morel",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2006
+        },
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Éric Gingras",
+      "instrumento": "guitarra, percusión",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": 2006
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "ceux-qui-inventent",
+    "explicacion": "El sello lo presentó con la idea de autosabotaje: en un tema simulan un CD que salta, y la electrónica interrumpe cuando la música empieza a acomodarse.[^wp-ceux-qui-inventent]"
+  },
+  "etapas": [
+    {
+      "titulo": "En francés y contra la corriente",
+      "desde": 1996,
+      "hasta": 2003,
+      "texto": "Tellier-Craig toca al mismo tiempo en Godspeed You! Black Emperor hasta 2003. Los títulos van en francés, aunque sabían que muchos oyentes no los iban a entender.[^wp-fly-pan-am]",
+      "discos": [
+        "fly-pan-am-1999",
+        "ceux-qui-inventent"
+      ]
+    },
+    {
+      "titulo": "Más voz y una pausa larga",
+      "desde": 2004,
+      "hasta": 2017,
+      "texto": "*N'écoutez pas* suma gritos y cintas. En 2006 anuncian una pausa y cada uno sigue con otras bandas.[^wp-n-ecoutez-pas][^wp-fly-pan-am]",
+      "discos": [
+        "n-ecoutez-pas"
+      ]
+    },
+    {
+      "titulo": "Regreso",
+      "desde": 2018,
+      "hasta": null,
+      "texto": "En 2018 los cuatro fundadores se reúnen para tocar en Montreal.[^wp-fly-pan-am]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1G9YfcWhpM0d0p6kCIaiGE",
+  "ids": {
+    "musicbrainz": "c191214c-31e6-4d26-bfa7-35be4d90d178",
+    "wikipedia": "Fly_Pan_Am"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-fly-pan-am",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-fly-pan-am",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

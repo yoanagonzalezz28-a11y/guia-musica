@@ -1,0 +1,110 @@
+{
+  "id": "indra",
+  "titulo": "Indra",
+  "credito": "Austin TV",
+  "lideres": [
+    "austin-tv"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2025,
+    "hasta": 2025,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2025,
+    "detalle": "22 de mayo de 2025"
+  },
+  "sello": "Edición propia",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "formato": "EP",
+  "produccion": [],
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Totore",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Acky",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Rata",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Chiosan",
+      "instrumento": "teclados, samplers"
+    },
+    {
+      "musico": null,
+      "nombre": "Xnayer",
+      "instrumento": "batería"
+    }
+  ],
+  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
+  "corrientes": [
+    "crescendo"
+  ],
+  "comentario": [
+    "Cuatro temas en dieciséis minutos, inspirados en la leyenda de la red del dios Indra, donde todo está conectado con todo. Continúa la idea de *Rizoma* y cierra con \"Aún así nos conocimos\"."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4Co5qshrnjg3OYcGPzPZzP"
+  },
+  "ids": {
+    "musicbrainz": "14235f89-cced-4361-b69c-99555110c567"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "los40-indra",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-austin-tv",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    },
+    {
+      "fuente": "wp-austin-tv",
+      "acceso": "completa",
+      "aporta": "El lugar del disco en la historia de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Todo lo que es",
+      "duracion": 97
+    },
+    {
+      "titulo": "Indra",
+      "duracion": 312
+    },
+    {
+      "titulo": "Patrones en el vacío",
+      "duracion": 254
+    },
+    {
+      "titulo": "Aún así nos conocimos",
+      "duracion": 318
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "a965e623-5081-4903-a3f9-4a806a58240c",
+  "portada": "https://dn710106.ca.archive.org/0/items/mbid-a965e623-5081-4903-a3f9-4a806a58240c/mbid-a965e623-5081-4903-a3f9-4a806a58240c-42300258889_thumb250.jpg"
+}

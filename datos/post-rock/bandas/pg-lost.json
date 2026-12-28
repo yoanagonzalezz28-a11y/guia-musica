@@ -1,0 +1,109 @@
+{
+  "id": "pg-lost",
+  "nombre": "pg.lost",
+  "enfoque": "instrumental",
+  "ciudad": "Norrköping",
+  "pais": "Suecia",
+  "actividad": [
+    {
+      "desde": 2004,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Un cuarteto sueco que empezó con crescendos de guitarra y terminó cerca del metal y los sintetizadores.",
+  "integrantes": [
+    {
+      "nombre": "Mattias Bhatt",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Gustav Almberg",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Kristian Karlsson",
+      "instrumento": "bajo, teclados, voz",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Martin Hjertstedt",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "in-never-out",
+    "explicacion": "Seis temas donde encuentran el punto justo entre la melodía y el golpe. \"Crystalline\" es de lo mejor que hicieron.[^mb-pg-lost]"
+  },
+  "etapas": [
+    {
+      "titulo": "Black Star Foundation",
+      "desde": 2004,
+      "hasta": 2011,
+      "texto": "Se arman en Norrköping en 2004 y graban con Tomas Ericsson. Los dos primeros discos salen por un sello sueco, con temas que rara vez bajan de siete minutos.[^dg-its-not-me-its-you][^mb-pg-lost]",
+      "discos": [
+        "its-not-me-its-you",
+        "in-never-out"
+      ]
+    },
+    {
+      "titulo": "En su propio estudio",
+      "desde": 2012,
+      "hasta": null,
+      "texto": "Desde *Key* se graban solos, en Studio Hufvudstaden. En *Versus* produce Karlsson, los sintetizadores ganan lugar y la mezcla se hace en Redmount.[^dg-key][^dg-versus]",
+      "discos": [
+        "key",
+        "versus"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6YK58h9BCYpFNv10fsMwoS",
+  "ids": {
+    "musicbrainz": "a998eed0-5e5f-485c-8c96-92d02c3f28dd"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-pg-lost",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-its-not-me-its-you",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-key",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

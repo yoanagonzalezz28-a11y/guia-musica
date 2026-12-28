@@ -1,0 +1,88 @@
+{
+  "id": "papa-m",
+  "nombre": "Papa M",
+  "enfoque": "instrumental",
+  "alias": [
+    "Aerial M",
+    "M",
+    "David Pajo"
+  ],
+  "ciudad": "Louisville",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1999,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "chicago-louisville"
+  ],
+  "resumen": "El nombre con el que David Pajo, guitarrista de Slint, graba por su cuenta. Guitarras limpias, pocos adornos y la sensación de estar oyendo a alguien que toca solo en su casa.",
+  "integrantes": [
+    {
+      "nombre": "David Pajo",
+      "instrumento": "guitarra, banjo, bajo, batería, voz",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Antes firmó como M y como Aerial M. El comienzo que se muestra es el del primer disco como Papa M.",
+  "discoClave": {
+    "disco": "live-from-a-shark-cage",
+    "explicacion": "A pesar del título, no es un disco en vivo. Lo grabó en ciudades distintas, con Steve Albini en Chicago y Tim Gane, de Stereolab, en Londres.[^wp-live-from-a-shark-cage]"
+  },
+  "etapas": [
+    {
+      "titulo": "Después de Slint",
+      "desde": 1999,
+      "hasta": 2000,
+      "texto": "Pajo venía de tocar en Slint y Tortoise. Con el nombre Papa M estrena una música casi sin voz, armada alrededor de una guitarra.[^wp-papa-m][^wp-live-from-a-shark-cage]",
+      "discos": [
+        "live-from-a-shark-cage"
+      ]
+    },
+    {
+      "titulo": "El cantor",
+      "desde": 2001,
+      "hasta": 2003,
+      "texto": "En *Whatever, Mortal* canta, toca el banjo y se acerca al folk. Lo acompañan Will Oldham y Tara Jane O'Neil.[^dg-whatever-mortal]",
+      "discos": [
+        "whatever-mortal"
+      ]
+    },
+    {
+      "titulo": "De vuelta a las guitarras",
+      "desde": 2018,
+      "hasta": null,
+      "texto": "Vuelve a lo instrumental con *A Broke Moon Rises*, que termina con una versión de \"Spiegel im Spiegel\", de Arvo Pärt.[^wp-a-broke-moon-rises][^mb-papa-m]",
+      "discos": [
+        "a-broke-moon-rises"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6ZWMXMg25PGVCaoYZXQSyn",
+  "ids": {
+    "musicbrainz": "6edbe0fb-734e-4b1d-9c64-73ebb04853e1",
+    "wikipedia": "David_Pajo"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-papa-m",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-papa-m",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

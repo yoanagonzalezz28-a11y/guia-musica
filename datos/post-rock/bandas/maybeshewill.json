@@ -1,0 +1,173 @@
+{
+  "id": "maybeshewill",
+  "nombre": "Maybeshewill",
+  "enfoque": "instrumental",
+  "ciudad": "Leicester",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 2005,
+      "hasta": 2016
+    },
+    {
+      "desde": 2018,
+      "hasta": 2018
+    },
+    {
+      "desde": 2020,
+      "hasta": null
+    }
+  ],
+  "corrientes": [
+    "crescendo"
+  ],
+  "resumen": "Post-rock que no da vueltas: temas de cuatro minutos, piano pegadizo, programaciones y un estribillo que hacen las guitarras.",
+  "etiqueta": "Su segundo disco fue, en parte, un intento de sacarse de encima el rótulo de post-rock.[^wp-maybeshewill]",
+  "integrantes": [
+    {
+      "nombre": "Robin Southby",
+      "instrumento": "guitarra, programación",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2016
+        },
+        {
+          "desde": 2020,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "John Helps",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2016
+        },
+        {
+          "desde": 2020,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "James Collins",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2016
+        },
+        {
+          "desde": 2020,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Andrew Jackson",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Victoria Sztuka",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2009
+        }
+      ]
+    },
+    {
+      "nombre": "Jamie Ward",
+      "instrumento": "bajo, producción",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2016
+        },
+        {
+          "desde": 2020,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Matthew Daly",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": 2016
+        },
+        {
+          "desde": 2020,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "i-was-here-for-a-moment",
+    "explicacion": "El primero hecho en estudios de verdad, con cuerdas y metales tocados por gente de Her Name Is Calla. Ahí el piano pasa al frente.[^wp-maybeshewill][^wp-i-was-here-for-a-moment]"
+  },
+  "etapas": [
+    {
+      "titulo": "Robot Needs Home",
+      "desde": 2005,
+      "hasta": 2010,
+      "texto": "Southby y Helps se conocen estudiando tecnología musical y editan el primer EP en su propio sello. Los dos primeros discos mezclan máquinas, guitarras de hardcore y fragmentos de películas.[^wp-maybeshewill][^wp-not-for-want-of-trying]",
+      "discos": [
+        "not-for-want-of-trying",
+        "sing-the-word-hope"
+      ]
+    },
+    {
+      "titulo": "Cinco integrantes",
+      "desde": 2011,
+      "hasta": 2016,
+      "texto": "Con Jamie Ward en el bajo y la producción, y Matthew Daly en los teclados, el sonido se abre. En 2015 anuncian que se separan después de una última gira.[^wp-maybeshewill]",
+      "discos": [
+        "i-was-here-for-a-moment",
+        "fair-youth"
+      ]
+    },
+    {
+      "titulo": "La vuelta",
+      "desde": 2018,
+      "hasta": null,
+      "texto": "Se juntan para un show en 2018 y vuelven del todo en 2020. *No Feeling Is Final* trata de la crisis climática y de no bajar los brazos.[^wp-maybeshewill][^dg-no-feeling-is-final]",
+      "discos": [
+        "no-feeling-is-final"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/33qUIIydEBgWpe58IA0o61",
+  "ids": {
+    "musicbrainz": "62495254-237e-4e9e-8ffb-31fede562cfd",
+    "wikipedia": "Maybeshewill"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-maybeshewill",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-maybeshewill",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}
