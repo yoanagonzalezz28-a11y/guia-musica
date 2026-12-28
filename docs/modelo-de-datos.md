@@ -120,7 +120,7 @@ Los géneros de bandas (hoy, el post-rock) no tienen corrientes. Tienen tres car
 - **`etapas/`**: `nombre`, `lema`, `periodo` (`hasta: null` es "hoy"), `texto`, `hitos` y `legado`. La etapa de un disco **no se anota: se calcula** con su año de edición. En una recopilación (`compilacion: true`) se usa `grabacion.hasta`, y la ficha muestra los dos años.
 - **`escenas/`**: `nombre`, `lema`, `texto`, `hitos` y `lugar` (`ciudades` o `paises`). Las bandas entran solas por su ciudad o su país. `excepciones` (`banda` y `motivo`) suma a una de otro lugar, y el motivo se muestra en la página.
 
-`npm run validar` frena si un sonido no existe, si las etapas se pisan o dejan años afuera, o si una escena queda sin bandas. En el código compartido con el jazz, `corrientes` es la categoría principal de cada género: las épocas en el jazz y los sonidos acá (ver `categoriasDeBandas` en `scripts/datos.mjs`).
+`npm run construir` frena si un sonido no existe, si las etapas se pisan o dejan años afuera, o si una escena queda sin bandas. En el código compartido con el jazz, `corrientes` es la categoría principal de cada género: las épocas en el jazz y los sonidos acá (ver `categoriasDeBandas` en `scripts/datos.mjs`).
 
 ### Región
 
