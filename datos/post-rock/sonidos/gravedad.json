@@ -1,0 +1,86 @@
+{
+  "id": "gravedad",
+  "nombre": "Gravedad",
+  "frase": "riffs lentos, cerca del metal",
+  "tinta": "#2C2D31",
+  "tintaTexto": "#F3F5F6",
+  "reconocer": [
+    "Riffs graves, tocados sin apuro.",
+    "Una guitarra limpia prepara el golpe.",
+    "Batería con mucho espacio y mucho peso.",
+    "Temas largos con pocas partes, casi siempre sin gritos."
+  ],
+  "origen": [
+    "Músicos que venían del metal y del hardcore tomaron del post-rock la paciencia y se quedaron con el volumen. Earth, de Seattle, ya había probado cuánto se podía estirar una nota.[^wp-earth]",
+    "Pelican y Russian Circles, las dos de Chicago, mostraron que un riff puede sostener una melodía sin cantante. Red Sparowes, con gente de Isis y de Neurosis, le sumó una guitarra pedal steel y títulos que cuentan una historia.[^wp-pelican][^wp-russian-circles][^wp-red-sparowes]",
+    "Prendió lejos de ahí: Toundra en Madrid, Year of No Light en Burdeos, Labirinto en San Pablo. En Seúl, Jambinai llega al mismo peso con instrumentos tradicionales coreanos.[^wp-toundra][^wp-year-of-no-light][^mb-labirinto][^wp-jambinai]"
+  ],
+  "definieron": [
+    {
+      "banda": "earth",
+      "porque": "Una sola nota, sostenida hasta que pesa."
+    },
+    {
+      "banda": "pelican",
+      "porque": "Metal lento, sin voz y lleno de melodía."
+    },
+    {
+      "banda": "russian-circles",
+      "porque": "Tres personas que suenan como seis."
+    },
+    {
+      "banda": "red-sparowes",
+      "porque": "Una historia contada con títulos y pedal steel."
+    },
+    {
+      "banda": "toundra",
+      "porque": "Riffs con un aire de guitarra española."
+    },
+    {
+      "banda": "jambinai",
+      "porque": "El mismo peso, con haegeum y geomungo."
+    }
+  ],
+  "discosEsenciales": [
+    {
+      "disco": "station",
+      "porque": "El mejor lugar para empezar: un trío enorme."
+    },
+    {
+      "disco": "the-fire-in-our-throats",
+      "porque": "Pesado y luminoso al mismo tiempo."
+    },
+    {
+      "disco": "toundra-iv",
+      "porque": "Dos zorros escapan de un bosque en llamas."
+    },
+    {
+      "disco": "a-hermitage",
+      "porque": "Instrumentos coreanos a todo volumen."
+    },
+    {
+      "disco": "hex-earth",
+      "porque": "Una llanura y ningún apuro."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-pelican",
+      "acceso": "completa",
+      "aporta": "Estilo, sellos y recorrido."
+    },
+    {
+      "fuente": "wp-russian-circles",
+      "acceso": "completa",
+      "aporta": "Formación, productores y discos."
+    },
+    {
+      "fuente": "wp-earth",
+      "acceso": "completa",
+      "aporta": "Los comienzos y el cambio de sonido."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

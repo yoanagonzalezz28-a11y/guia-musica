@@ -49,6 +49,6 @@ console.log(`  Links verificados: ${eps.filter(e => e.verificacion.estado === 'v
 console.log(`  Conectados a alguna ficha: ${eps.filter(e => Object.values(e.refs).some(r => r.length)).length}.`);
 const corrientesSin = g.corrientes.filter(c => !eps.some(e => e.refs.corriente.includes(c.id))).map(c => c.nombre);
 const regionesSin = g.regiones.filter(r => !eps.some(e => e.refs.region.includes(r.id))).map(r => r.nombre);
-console.log(`  Corrientes sin episodios: ${corrientesSin.join(', ') || 'ninguna'}.`);
+console.log(`  ${g.deBandas ? 'Sonidos' : 'Corrientes'} sin episodios: ${corrientesSin.join(', ') || 'ninguna'}.`);
 console.log(`  Regiones sin episodios: ${regionesSin.join(', ') || 'ninguna'}.`);
 if (!g.deBandas) console.log('\nGioia: cotejo pendiente en todas las fichas.');

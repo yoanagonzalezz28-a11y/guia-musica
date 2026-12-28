@@ -1,8 +1,8 @@
-# Post-rock: propuesta de sonidos
+# Post-rock: sonidos, etapas y escenas
 
-Propuesta del 28/12/2026, sin aplicar: espera la aprobación de Yoana. Son 165 bandas (130 cargadas y 35 por cargar) y 466 discos. Cada disco cuenta una vez, también los compartidos.
+Aprobado por Yoana el 28/12/2026 y aplicado en el sitio. Son 167 bandas (130 cargadas y 37 por cargar) y 468 discos. Cada disco cuenta una vez, también los compartidos.
 
-El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas oficiales, no de su país ni de su época. **(?)** marca las 48 dudosas, explicadas más abajo; *por cargar* marca las que todavía no tienen ficha.
+El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas oficiales, no de su país ni de su época. **(?)** marca las 43 dudosas, para revisar al escucharlas; *por cargar* marca las que todavía no tienen ficha.
 
 ## Todas las bandas
 
@@ -42,12 +42,13 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | caroline · *por cargar* | Restos de canción | Madera y arco | Inglaterra |
 | Caspian | Marea | Gravedad | Estados Unidos |
 | Cerberus Shoal **(?)** · *por cargar* | Calma armada | Marea | Estados Unidos |
-| City of the Sun **(?)** | Madera y arco | Aristas | Estados Unidos |
+| City of the Sun | Pulso bajo | Madera y arco | Estados Unidos |
 | Codes in the Clouds | Marea | Deshielo | Inglaterra |
 | Collapse Under the Empire | Marea | — | Alemania |
 | Crippled Black Phoenix **(?)** · *por cargar* | Restos de canción | Gravedad | Inglaterra |
 | Crows in the Rain **(?)** | Marea | — | Irán |
 | Cult of Luna · *por cargar* | Gravedad | Marea | Suecia |
+| Dale Cooper Quartet & the Dictaphones · *por cargar* | Madrugada | — | Francia |
 | Daturah | Marea | — | Alemania |
 | Dirty Three | Madera y arco | — | Australia |
 | Disco Inferno | Restos de canción | — | Inglaterra |
@@ -89,7 +90,7 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | Isis · *por cargar* | Gravedad | Marea | Estados Unidos |
 | Isotope 217 | Pulso bajo | — | Estados Unidos |
 | Jakob | Marea | Gravedad | Nueva Zelanda |
-| Jambinai **(?)** | Gravedad | Madera y arco | Corea del Sur |
+| Jambinai | Gravedad | Madera y arco | Corea del Sur |
 | Joy Wants Eternity | Marea | — | Estados Unidos |
 | Kashiwa Daisuke **(?)** | Madera y arco | Deshielo | Japón |
 | Kauan · *por cargar* | Gravedad | Deshielo | Rusia |
@@ -98,7 +99,7 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | Kwoon **(?)** · *por cargar* | Deshielo | Restos de canción | Francia |
 | La Ciencia Simple **(?)** | Aristas | Marea | Chile |
 | Labirinto | Gravedad | Marea | Brasil |
-| Labradford **(?)** | Restos de canción | Madrugada | Estados Unidos |
+| Labradford | Madrugada | Restos de canción | Estados Unidos |
 | Laika | Pulso bajo | Restos de canción | Inglaterra |
 | Leech | Marea | — | Suiza |
 | Long Distance Calling | Gravedad | Marea | Alemania |
@@ -120,7 +121,7 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | Neurosis · *por cargar* | Gravedad | — | Estados Unidos |
 | No Clear Mind · *por cargar* | Restos de canción | Deshielo | Grecia |
 | Oh Hiroshima · *por cargar* | Marea | Restos de canción | Suecia |
-| Oiseaux-Tempête **(?)** | Madrugada | Línea recta | Francia |
+| Oiseaux-Tempête | Madrugada | Línea recta | Francia |
 | Ontario **(?)** | Calma armada | — | Uruguay |
 | Our Last Hope Lost Hope **(?)** | Marea | — | Suecia |
 | Overhead, the Albatross | Marea | — | Irlanda |
@@ -131,8 +132,9 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | pg.lost | Marea | Gravedad | Suecia |
 | Pram | Restos de canción | Línea recta | Inglaterra |
 | Puerto Austral | Aristas | Calma armada | Argentina |
-| Pullman **(?)** | Madera y arco | Pulso bajo | Estados Unidos |
+| Pullman | Madera y arco | Pulso bajo | Estados Unidos |
 | Rachel's | Madera y arco | — | Estados Unidos |
+| Radare · *por cargar* | Madrugada | — | Alemania |
 | Red Sparowes | Gravedad | Marea | Estados Unidos |
 | Remember Remember | Línea recta | Deshielo | Escocia |
 | Rodan · *por cargar* | Calma armada | Aristas | Estados Unidos |
@@ -179,29 +181,41 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | Sonido | Bandas | Peso | Discos | Como secundario |
 |---|---:|---:|---:|---:|
 | **Línea recta**: repetir hasta entrar en trance | 10 | 6 % | 25 | 9 |
-| **Restos de canción**: voz, silencio y textura, sin estribillo | 19 | 12 % | 47 | 6 |
+| **Restos de canción**: voz, silencio y textura, sin estribillo | 18 | 11 % | 44 | 7 |
 | **Calma armada**: del susurro al golpe | 11 | 7 % | 33 | 3 |
-| **Marea**: crece de a poco hasta cubrir todo | 44 | 27 % | 120 | 32 |
-| **Madera y arco**: cuerdas, cámara, casi una orquesta | 18 | 11 % | 64 | 16 |
-| **Pulso bajo**: bajo y batería al frente, con jazz y dub | 12 | 7 % | 34 | 5 |
-| **Aristas**: ritmos quebrados, guitarras que encajan | 12 | 7 % | 24 | 14 |
-| **Gravedad**: riffs lentos, cerca del metal | 19 | 12 % | 63 | 17 |
+| **Marea**: crece de a poco hasta cubrir todo | 44 | 26 % | 120 | 32 |
+| **Madera y arco**: cuerdas, cámara, casi una orquesta | 17 | 10 % | 60 | 17 |
+| **Pulso bajo**: bajo y batería al frente, con jazz y dub | 13 | 8 % | 38 | 5 |
+| **Aristas**: ritmos quebrados, guitarras que encajan | 12 | 7 % | 24 | 13 |
+| **Gravedad**: riffs lentos, cerca del metal | 19 | 11 % | 63 | 17 |
 | **Deshielo**: luminoso, suspendido | 15 | 9 % | 39 | 18 |
-| **Madrugada**: lento, oscuro, a media luz | 5 | 3 % | 17 | 5 |
-| **Total** | 165 | | 466 | |
+| **Madrugada**: lento, oscuro, a media luz | 8 | 5 % | 22 | 4 |
+| **Total** | 167 | | 468 | |
 
 ## Totales por etapa
 
-Una banda aparece en cada etapa en la que editó, así que esa columna no se suma.
+Una banda aparece en cada etapa en la que editó, así que esa columna no se suma. La etapa sale del año de edición; en las recopilaciones, de cuándo se grabó la música: *Fore* (grabado hasta 1996, editado en 1997), *The 5 EPs* (grabado hasta 1994, editado en 2011).
 
 | Etapa | Años | Bandas con discos | Discos |
 |---|---|---:|---:|
-| Antes del nombre | 1968–1986 | 5 | 11 |
-| El nacimiento | 1987–1995 | 16 | 23 |
+| Los precursores | 1968–1986 | 5 | 11 |
+| El nacimiento | 1987–1995 | 16 | 24 |
 | La expansión | 1996–2002 | 37 | 76 |
 | La ola | 2003–2012 | 89 | 176 |
-| Post-rock hoy | 2013–hoy | 98 | 180 |
-| **Total** | | | 466 |
+| Post-rock hoy | 2013–hoy | 99 | 181 |
+| **Total** | | | 468 |
+
+## Escenas
+
+Van solo por lugar, y son una segunda forma de recorrer las mismas bandas: no suman en los totales. Do Make Say Think, de Toronto, es la única excepción: está en Montreal porque su sello, Constellation, es de ahí. Se cuenta lo ya cargado.
+
+| Escena | Bandas | Discos |
+|---|---:|---:|
+| Chicago y Louisville | 8 | 36 |
+| Glasgow | 6 | 34 |
+| Montreal | 5 | 25 |
+| Países nórdicos | 7 | 16 |
+| Latinoamérica | 14 | 31 |
 
 ## Discos con un sonido distinto al de su banda
 
@@ -221,7 +235,7 @@ Una banda aparece en cada etapa en la que editó, así que esa columna no se sum
 | *We Were Exploding Anyway* (2010) | 65daysofstatic | Línea recta | pista de baile y trance |
 | *Instant Rewards* (2024) | Tides From Nebula | Gravedad | el más oscuro y pesado |
 
-## Bandas dudosas
+## Bandas dudosas, para revisar al escucharlas
 
 - **The American Dollar** (Deshielo, con Marea): Discogs suma electrónica y ambient; también podría ser Marea.
 - **Aspasia** (Calma armada): Punk y post-rock con textos leídos. Hay poca descripción del sonido.
@@ -229,7 +243,6 @@ Una banda aparece en cada etapa en la que editó, así que esa columna no se sum
 - **Baikonur** (Marea): Las fuentes solo dicen "post-rock".
 - **Black Hill** (Deshielo, con Marea): Piezas cortas con mucho ambient; Discogs también dice shoegaze.
 - **Glenn Branca** (Madera y arco, con Línea recta): Son guitarras en masa, tratadas como una orquesta; no hay cuerdas de arco.
-- **City of the Sun** (Madera y arco, con Aristas): Guitarras acústicas, flamenco y blues: ningún sonido le calza del todo.
 - **Crows in the Rain** (Marea): Ninguna fuente describe su sonido.
 - **El Ten Eleven** (Pulso bajo, con Aristas): El bajo y los bucles mandan, pero no hay dub ni jazz.
 - **Ephilexia** (Deshielo, con Aristas): Empezó en el ambient y terminó cerca del math rock.
@@ -237,19 +250,15 @@ Una banda aparece en cada etapa en la que editó, así que esa columna no se sum
 - **Glasgow Coma Scale** (Marea, con Gravedad): Hoy está en post-metal, pero Discogs dice post-rock y rock progresivo.
 - **Grails** (Madrugada, con Línea recta): Psicodelia y cine de terror: a media luz, pero no siempre lento.
 - **Hacia Dos Veranos** (Deshielo, con Línea recta): Psicodelia tranquila y space rock.
-- **Jambinai** (Gravedad, con Madera y arco): Se distingue por los instrumentos coreanos y por el peso; elegí el peso.
 - **Kashiwa Daisuke** (Madera y arco, con Deshielo): Piano y cuerdas, pero cortados por computadora.
 - **La Ciencia Simple** (Aristas, con Marea): Los ritmos cruzados salen de su disco de 2022; Discogs dice shoegaze.
-- **Labradford** (Restos de canción, con Madrugada): Sus tres discos cargados casi no tienen voz; también podría ser Madrugada.
 - **Mooncake** (Marea, con Madera y arco): Tiene violonchelo fijo; también podría ser Madera y arco.
 - **Moonshake** (Restos de canción, con Pulso bajo): Dos cantantes sobre bajo de dub: entre Restos de canción y Pulso bajo.
 - **mouse on the keys** (Pulso bajo, con Aristas): Jazz y batería al frente, pero con teclados en lugar de bajo.
-- **Oiseaux-Tempête** (Madrugada, con Línea recta): Improvisación, viajes y voces: no entra limpio en ningún sonido.
 - **Ontario** (Calma armada): Dos temas y ninguna descripción externa del sonido.
 - **Our Last Hope Lost Hope** (Marea): Las fuentes solo dicen "post-rock".
 - **Papa M** (Calma armada, con Madera y arco): Viene de Slint, pero toca casi siempre sin estallido.
 - **Passage** (Deshielo, con Marea): Sus discos van del progresivo al ambient.
-- **Pullman** (Madera y arco, con Pulso bajo): Es todo guitarra acústica: madera sí, arco no.
 - **Ronin** (Madrugada, con Madera y arco): Música lenta para películas imaginarias, más de western que de noche.
 - **ruído/mm** (Marea): Discogs dice space rock y art rock; varios temas son cortos.
 - **Seefeel** (Deshielo, con Línea recta): Entre la textura suspendida y el pulso del techno y el dub.

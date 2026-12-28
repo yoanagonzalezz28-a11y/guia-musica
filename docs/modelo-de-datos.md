@@ -92,8 +92,8 @@ En los géneros con `"fichaPrincipal": "banda"` (hoy, el post-rock) las fichas v
 |---|---|
 | `nombre`, `alias`, `ciudad`, `pais` | `alias` son otras formas de escribir el nombre, para el buscador |
 | `actividad` | Lista de períodos `desde`–`hasta`. `hasta: null` es "hoy" |
-| `corrientes`, `resumen` | Igual que en un músico |
-| `enfoque` | Uno de los de `enfoques` en `genero.json`: `instrumental`, `voz` o `ambient`. Es obligatorio y no reemplaza a la corriente |
+| `sonidos`, `resumen` | El sonido principal y, si hay, uno secundario. El principal es el que cuenta en los totales y en el filtro |
+| `enfoque` | Uno de los de `enfoques` en `genero.json`: `instrumental`, `voz` o `ambient`. Es obligatorio y no reemplaza al sonido |
 | `etiqueta` | Qué relación tiene la banda con la palabra post-rock, si es dudosa o la rechaza |
 | `integrantes` | `nombre`, `instrumento` y `periodos`. Con eso se dibujan las barras |
 | `integrantesNota` | Aclaraciones: años aproximados, músicos de gira |
@@ -102,15 +102,25 @@ En los géneros con `"fichaPrincipal": "banda"` (hoy, el post-rock) las fichas v
 
 Un disco con `"discoteca": true` está en la biblioteca de Yoana: la ficha lo dice en una línea, y el link de Spotify es el de su archivo. La banda puede llevar `bandcamp` (la dirección principal) cuando no está en Spotify; en ese caso su botón va ahí.
 
-La ficha de disco suma `enfoque` (puede ser distinto del de su banda), `produccion` y `estudios` (listas; vacías si no se confirmaron), `ingenieria` y `formato` (`"EP"`).
+La ficha de disco lleva `sonido` (uno solo, así no se cuenta dos veces) en lugar de `corrientes`, y suma `enfoque` (puede ser distinto del de su banda), `produccion` y `estudios` (listas; vacías si no se confirmaron), `ingenieria` y `formato` (`"EP"`).
 
 ### Género
 
-`genero.json` guarda `nombre`, `lema`, `intro`, `papel` (color de fondo claro y oscuro, para calcular el contraste), `prefijo` (el de las marcas), `orden` (la numeración de las corrientes) `enfoques` (`id` y `nombre`, en el orden del filtro) y `corrientesPlanificadas`. Con `"publicado": false` el género se construye, pero la portada no lo enlaza, sus fuentes no se cuentan en "Sobre este banco" y sus ids todavía pueden cambiar.
+`genero.json` guarda `nombre`, `lema`, `intro`, `papel` (color de fondo claro y oscuro, para calcular el contraste), `prefijo` (el de las marcas), `orden` (la numeración de las corrientes o de los sonidos), `ordenEtapas` y `ordenEscenas` (solo en los géneros de bandas), `enfoques` (`id` y `nombre`, en el orden del filtro) y `corrientesPlanificadas` (solo en el jazz). Con `"publicado": false` el género se construye, pero la portada no lo enlaza, sus fuentes no se cuentan en "Sobre este banco" y sus ids todavía pueden cambiar.
 
 ### Corriente
 
 `nombre`, `lema`, `tinta` y `tintaTexto` (sus colores), `periodo` (`desde`, `hasta`, `aproximado`), `deriva`, `derivaPendiente`, `regiones`, `lugares`, `texto`, `suena`, `hitos`, `legado`, `musicos`, `musicosPendientes`, `discosEsenciales`, `respaldo` y `revision`.
+
+### Sonido, etapa y escena
+
+Los géneros de bandas (hoy, el post-rock) no tienen corrientes. Tienen tres carpetas:
+
+- **`sonidos/`**, la entrada principal: `nombre`, `frase` (se muestran siempre juntos), `tinta` y `tintaTexto`, `reconocer`, `origen`, `definieron` (`banda` y `porque`) y `discosEsenciales`.
+- **`etapas/`**: `nombre`, `lema`, `periodo` (`hasta: null` es "hoy"), `texto`, `hitos` y `legado`. La etapa de un disco **no se anota: se calcula** con su año de edición. En una recopilación (`compilacion: true`) se usa `grabacion.hasta`, y la ficha muestra los dos años.
+- **`escenas/`**: `nombre`, `lema`, `texto`, `hitos` y `lugar` (`ciudades` o `paises`). Las bandas entran solas por su ciudad o su país. `excepciones` (`banda` y `motivo`) suma a una de otro lugar, y el motivo se muestra en la página.
+
+`npm run validar` frena si un sonido no existe, si las etapas se pisan o dejan años afuera, o si una escena queda sin bandas. En el código compartido con el jazz, `corrientes` es la categoría principal de cada género: las épocas en el jazz y los sonidos acá (ver `categoriasDeBandas` en `scripts/datos.mjs`).
 
 ### Región
 
@@ -195,7 +205,7 @@ Se guardan en el `localStorage` de cada navegador, con la clave `banco-musica:ma
 
 El prefijo indica el tipo: `disco:` para lo escuchado, `musico:` para lo visto y `corriente:` para una época estudiada.
 
-**Prefijos por género.** El jazz usa los prefijos sin nada adelante y no cambia nunca, porque ya hay marcas guardadas así. Cada género nuevo suma dos letras propias al principio: post-rock usa `prdisco:`, `prmusico:` y `prcorriente:`. Así, dos fichas con el mismo id en géneros distintos no mezclan sus marcas. El prefijo va en minúsculas, sin guiones ni números (lo exige el validador de `sitio/marcas.js`), y las dos letras de un género no se reutilizan en otro.
+**Prefijos por género.** El jazz usa los prefijos sin nada adelante y no cambia nunca, porque ya hay marcas guardadas así. Cada género nuevo suma dos letras propias al principio: post-rock usa `prdisco:`, `prmusico:` y `prsonido:`. Así, dos fichas con el mismo id en géneros distintos no mezclan sus marcas. El prefijo va en minúsculas, sin guiones ni números (lo exige el validador de `sitio/marcas.js`), y las dos letras de un género no se reutilizan en otro.
 
 ### Regla de conflictos
 

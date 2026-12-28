@@ -1,0 +1,82 @@
+{
+  "id": "marea",
+  "nombre": "Marea",
+  "frase": "crece de a poco hasta cubrir todo",
+  "tinta": "#1F4E73",
+  "tintaTexto": "#F3F5F6",
+  "reconocer": [
+    "Una guitarra limpia empieza sola y las demás se van sumando.",
+    "Mucho eco, en capas.",
+    "La subida se ve venir, y esa es la gracia.",
+    "Un comienzo mínimo y un final enorme, casi siempre sin voz."
+  ],
+  "origen": [
+    "Es lo que mucha gente imagina cuando escucha la palabra post-rock. La idea venía de Glasgow y de Montreal; a principios de los 2000, en Texas y en Tokio, se volvió más melódica y más emotiva.[^wp-post-rock]",
+    "Explosions in the Sky la llevó al cine en 2004 con la música de *Friday Night Lights*. Mono le sumó cuerdas y hasta una orquesta completa.[^wp-explosions-in-the-sky][^wp-mono][^wp-hymn-to-the-immortal-wind]",
+    "Desde ahí se volvió un idioma común, y también una fórmula. Por eso es el sonido con más bandas del banco. Las que duran encontraron un desvío: This Will Destroy You la ensució de ruido, pg.lost le puso sintetizadores y God Is an Astronaut la hizo entrar en cinco minutos.[^wp-this-will-destroy-you][^mb-pg-lost][^wp-god-is-an-astronaut]"
+  ],
+  "definieron": [
+    {
+      "banda": "explosions-in-the-sky",
+      "porque": "Tres guitarras que se responden: el molde de cientos de bandas."
+    },
+    {
+      "banda": "mono",
+      "porque": "La subida como ceremonia, con cuerdas y a todo volumen."
+    },
+    {
+      "banda": "this-will-destroy-you",
+      "porque": "Empezaron con el molde y lo fueron hundiendo en ruido."
+    },
+    {
+      "banda": "caspian",
+      "porque": "La versión más física, con hasta cuatro guitarras."
+    },
+    {
+      "banda": "god-is-an-astronaut",
+      "porque": "Directos y melódicos: la entrada más amable."
+    }
+  ],
+  "discosEsenciales": [
+    {
+      "disco": "the-earth-is-not-a-cold-dead-place",
+      "porque": "Si hay que elegir uno solo, este."
+    },
+    {
+      "disco": "hymn-to-the-immortal-wind",
+      "porque": "La subida con una orquesta entera."
+    },
+    {
+      "disco": "young-mountain",
+      "porque": "Seis piezas llenas de luz, sin nada de más."
+    },
+    {
+      "disco": "waking-season",
+      "porque": "Caspian en su punto más alto."
+    },
+    {
+      "disco": "departure-songs",
+      "porque": "Historias reales contadas sin letra."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-explosions-in-the-sky",
+      "acceso": "completa",
+      "aporta": "Recorrido de la banda y su música para cine."
+    },
+    {
+      "fuente": "wp-mono",
+      "acceso": "completa",
+      "aporta": "Los discos con cuerdas y orquesta."
+    },
+    {
+      "fuente": "wp-post-rock",
+      "acceso": "completa",
+      "aporta": "Desarrollo del género en los años 2000."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

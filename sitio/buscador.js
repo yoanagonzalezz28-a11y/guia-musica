@@ -1,6 +1,6 @@
-// Orden del buscador. Primero las fichas que se llaman como lo que se busca (músicos, épocas y regiones); después, lo demás.
+// Orden del buscador. Primero las fichas que se llaman como lo que se busca (músicos, épocas, regiones, bandas y sonidos); después, lo demás.
 (function () {
-  const PRIMERO = ['Músico', 'Época', 'Región', 'Banda', 'Corriente'];
+  const PRIMERO = ['Músico', 'Época', 'Región', 'Banda', 'Sonido', 'Etapa', 'Escena'];
   const CUANTOS = 8;
   const FICHAS = 5; // Con un nombre muy común ("davis") quedan lugares para los discos.
   const normalizar = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();

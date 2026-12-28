@@ -1,0 +1,74 @@
+{
+  "id": "calma-armada",
+  "nombre": "Calma armada",
+  "frase": "del susurro al golpe",
+  "tinta": "#4F5D3A",
+  "tintaTexto": "#F3F5F6",
+  "reconocer": [
+    "Guitarras limpias y tensas, tocadas muy bajo.",
+    "El golpe llega de repente, sin una subida que lo anuncie.",
+    "La amenaza está en la parte tranquila, no en la ruidosa.",
+    "Si hay voz, habla más de lo que canta."
+  ],
+  "origen": [
+    "Sale de un sótano de Louisville. Slint venía del punk, y en *Spiderland* bajó el volumen: arpegios limpios, relatos en voz baja y estallidos. Se separaron antes de que saliera, en 1991, y casi nadie lo compró entonces.[^wp-slint][^wp-spiderland]",
+    "En Glasgow, Mogwai tomó esa tensión y la llevó al límite: pasajes casi inaudibles y, sin aviso, un muro de guitarras. Aereogramme hizo algo parecido con canciones, del canto en voz baja al grito.[^wp-mogwai][^wp-mogwai-young-team][^wp-aereogramme]",
+    "La diferencia con Marea está en el camino. Marea sube de a poco; acá, del susurro al golpe no hay escalera."
+  ],
+  "definieron": [
+    {
+      "banda": "slint",
+      "porque": "El modelo: silencio, relato y estallido."
+    },
+    {
+      "banda": "mogwai",
+      "porque": "El mismo contraste, con el volumen al máximo."
+    },
+    {
+      "banda": "aereogramme",
+      "porque": "La versión cantada, a un paso del metal."
+    },
+    {
+      "banda": "papa-m",
+      "porque": "Un guitarrista de Slint, a solas: se quedó con la calma."
+    }
+  ],
+  "discosEsenciales": [
+    {
+      "disco": "spiderland",
+      "porque": "De acá sale todo lo demás."
+    },
+    {
+      "disco": "young-team",
+      "porque": "El contraste de volumen llevado al extremo."
+    },
+    {
+      "disco": "come-on-die-young",
+      "porque": "Mogwai contenido: la tensión sin tanta explosión."
+    },
+    {
+      "disco": "a-story-in-white",
+      "porque": "De la balada al metal dentro de un mismo tema."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-slint",
+      "acceso": "completa",
+      "aporta": "Origen de la banda y efecto de *Spiderland*."
+    },
+    {
+      "fuente": "wp-mogwai",
+      "acceso": "completa",
+      "aporta": "Recorrido de la banda."
+    },
+    {
+      "fuente": "wp-spiderland",
+      "acceso": "completa",
+      "aporta": "Grabación y recepción del disco."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

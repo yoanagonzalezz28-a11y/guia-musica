@@ -1,0 +1,82 @@
+{
+  "id": "madrugada",
+  "nombre": "Madrugada",
+  "frase": "lento, oscuro, a media luz",
+  "tinta": "#4B3A6B",
+  "tintaTexto": "#F3F5F6",
+  "reconocer": [
+    "Tempos muy lentos, a veces casi detenidos.",
+    "Saxo, piano, órgano o una guitarra con eco, uno por vez.",
+    "El silencio entre dos notas pesa tanto como las notas.",
+    "Parece música de una película que nadie filmó."
+  ],
+  "origen": [
+    "Bohren & der Club of Gore venía del hardcore alemán. Bajaron la velocidad, cambiaron la guitarra por el saxo y en 2000 sacaron *Sunset Mission*. A esa música después se la llamó dark jazz.[^wp-bohren][^wp-sunset-mission]",
+    "The Kilimanjaro Darkjazz Ensemble, de Utrecht, llegó por el cine: sus primeras piezas eran para películas mudas.[^wp-kilimanjaro]",
+    "Por el lado de las guitarras, Labradford, de Richmond, tocaba casi sin batería y casi sin voz desde los noventa. Grails cruza el western con el terror italiano, y Oiseaux-Tempête graba de viaje, con músicos de cada lugar.[^wp-labradford][^wp-grails][^bc-oiseaux-tempete]"
+  ],
+  "definieron": [
+    {
+      "banda": "bohren",
+      "porque": "La música más lenta de este banco."
+    },
+    {
+      "banda": "kilimanjaro",
+      "porque": "Trombón, chelo y máquinas para un cabaret embrujado."
+    },
+    {
+      "banda": "labradford",
+      "porque": "Órganos viejos, eco y un bajo que apenas se mueve."
+    },
+    {
+      "banda": "grails",
+      "porque": "Bandas de sonido para películas que no existen."
+    },
+    {
+      "banda": "oiseaux-tempete",
+      "porque": "Un diario de viaje grabado de noche."
+    }
+  ],
+  "discosEsenciales": [
+    {
+      "disco": "sunset-mission",
+      "porque": "La entrada más amable al dark jazz."
+    },
+    {
+      "disco": "black-earth",
+      "porque": "Todavía más lento y más negro."
+    },
+    {
+      "disco": "mi-media-naranja",
+      "porque": "Violines y una guitarra de desierto."
+    },
+    {
+      "disco": "deep-politics",
+      "porque": "Piano y cuerdas de cine italiano."
+    },
+    {
+      "disco": "from-the-stairwell",
+      "porque": "Una escalera que baja."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-bohren",
+      "acceso": "completa",
+      "aporta": "Origen y descripción de su música."
+    },
+    {
+      "fuente": "wp-kilimanjaro",
+      "acceso": "completa",
+      "aporta": "Los comienzos con el cine mudo."
+    },
+    {
+      "fuente": "wp-labradford",
+      "acceso": "completa",
+      "aporta": "Instrumentos y recorrido."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

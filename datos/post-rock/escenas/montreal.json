@@ -1,0 +1,54 @@
+{
+  "id": "montreal",
+  "nombre": "Montreal",
+  "lema": "Cuerdas, cintas y barricadas",
+  "lugar": {
+    "ciudades": [
+      "Montreal"
+    ]
+  },
+  "excepciones": [
+    {
+      "banda": "do-make-say-think",
+      "motivo": "Do Make Say Think es de Toronto: está acá porque su sello, Constellation, es de Montreal."
+    }
+  ],
+  "texto": [
+    "En un barrio de depósitos de Montreal, un grupo grande y cambiante armó su propia casa, sala y estudio: Hotel2Tango. De ahí salió el primer disco de Godspeed You! Black Emperor, editado por un sello que recién empezaba, Constellation.[^wp-godspeed][^wp-f-a-infinity]",
+    "Su música junta violín, chelo, varias guitarras, dos baterías, proyecciones y grabaciones de gente hablando. No hay cantante, pero la posición política está clara en los títulos, en las tapas y en la forma de trabajar.[^wp-godspeed]",
+    "De esa casa salieron muchas otras bandas con los mismos músicos. Fly Pan Am se fue hacia la repetición y el ruido, Set Fire to Flames grabó encerrada en casas viejas y Esmerine puso adelante el chelo y la marimba.[^wp-fly-pan-am][^wp-set-fire-to-flames][^wp-esmerine]"
+  ],
+  "hitos": [
+    {
+      "fecha": "1997",
+      "texto": "Constellation edita *F♯ A♯ ∞*.[^wp-f-a-infinity]"
+    },
+    {
+      "fecha": "2000",
+      "texto": "Sale *Lift Your Skinny Fists Like Antennas to Heaven*, un disco doble con cuatro piezas.[^wp-lift-your-skinny-fists]"
+    },
+    {
+      "fecha": "2003",
+      "texto": "Godspeed entra en una pausa que dura siete años.[^wp-godspeed]"
+    },
+    {
+      "fecha": "2012",
+      "texto": "Vuelven al disco con *'Allelujah! Don't Bend! Ascend!*[^wp-allelujah]"
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-godspeed",
+      "acceso": "completa",
+      "aporta": "Historia, forma de trabajo y bandas hermanas."
+    },
+    {
+      "fuente": "wp-do-make-say-think",
+      "acceso": "completa",
+      "aporta": "La banda de Toronto y su sello."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

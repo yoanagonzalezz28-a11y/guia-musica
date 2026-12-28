@@ -29,6 +29,7 @@ export function cargarGenero(id) {
   g.prefijo ||= '';
   // Géneros en los que la ficha principal es la banda, con sus integrantes, y no la persona.
   g.deBandas = g.fichaPrincipal === 'banda';
+  if (g.deBandas) categoriasDeBandas(g, dir);
   g.por = {
     corriente: new Map(g.corrientes.map(x => [x.id, x])),
     region: new Map(g.regiones.map(x => [x.id, x])),
@@ -39,6 +40,36 @@ export function cargarGenero(id) {
   resolverTemas(g);
   return g;
 }
+
+// Los géneros de bandas se ordenan por sonido (lo principal), etapa (por año) y escena (por lugar).
+// En el código compartido con el jazz, "corrientes" es la categoría principal de cada género: las épocas en el jazz y
+// los sonidos acá. Así las tapas, el camino y los colores salen de las mismas piezas.
+function categoriasDeBandas(g, dir) {
+  const enOrden = (lista, orden) => [...lista].sort((a, b) => orden.indexOf(a.id) - orden.indexOf(b.id));
+  g.sonidos = enOrden(coleccion(path.join(dir, 'sonidos')), g.orden);
+  g.etapas = enOrden(coleccion(path.join(dir, 'etapas')), g.ordenEtapas);
+  g.escenas = enOrden(coleccion(path.join(dir, 'escenas')), g.ordenEscenas);
+  for (const d of g.discos) {
+    d.corrientes = [d.sonido]; // uno solo: así ningún disco se cuenta dos veces
+    d.etapa = g.etapas.find(e => anioDeEtapa(d) >= e.periodo.desde && anioDeEtapa(d) <= (e.periodo.hasta ?? Infinity))?.id;
+  }
+  for (const m of g.musicos) {
+    m.corrientes = m.sonidos.slice(0, 1);
+    m.paises = paisesDe(m.pais);
+    const suyos = g.discos.filter(d => d.lideres.includes(m.id)).sort((a, b) => anioDeEtapa(a) - anioDeEtapa(b));
+    // Todas las etapas en las que editó, en orden. La primera es aquella en la que apareció.
+    m.etapasConDiscos = g.etapas.filter(e => suyos.some(d => d.etapa === e.id)).map(e => e.id);
+  }
+  g.corrientes = g.sonidos;
+  for (const s of g.sonidos) Object.assign(s, { lema: s.frase, deriva: [], musicos: g.musicos.filter(m => m.sonidos[0] === s.id).map(m => m.id) });
+  for (const e of g.escenas) {
+    const deAca = m => (e.lugar.ciudades || []).includes(m.ciudad) || (e.lugar.paises || []).some(p => m.paises.includes(p));
+    e.bandas = g.musicos.filter(m => deAca(m) || (e.excepciones || []).some(x => x.banda === m.id)).map(m => m.id);
+  }
+}
+// El año que decide la etapa de un disco: el de edición o, si es una recopilación, el de grabación de la música.
+export const anioDeEtapa = d => (d.compilacion ? d.grabacion.hasta : d.edicion.anio);
+export const paisesDe = pais => String(pais || '').split(' y ').filter(Boolean);
 
 const claveTema = s => String(s).toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
@@ -181,8 +212,8 @@ export function validar(g, fuentes) {
     revisarTexto(donde, resto);
   };
 
-  for (const c of g.corrientesPlanificadas || []) if (g.por.corriente.has(c.id)) err(`corriente ${c.id}`, 'ya está cargada: hay que sacarla de corrientesPlanificadas');
-  for (const c of g.corrientes) {
+  if (g.deBandas) revisarCategorias();
+  else for (const c of g.corrientes) {
     const d = `corriente ${c.id}`;
     base(d, c);
     if (c.periodo.desde > c.periodo.hasta) err(d, 'el período termina antes de empezar');
@@ -216,9 +247,10 @@ export function validar(g, fuentes) {
     if (!['estudio', 'vivo'].includes(x.tipo)) aviso(d, 'tipo debe ser "estudio" o "vivo"');
     if (x.grabacion.desde > x.grabacion.hasta) err(d, 'la grabación termina antes de empezar');
     if (x.edicion.anio < x.grabacion.desde) err(d, `se edita (${x.edicion.anio}) antes de grabarse (${x.grabacion.desde})`);
-    if (!x.corrientes.length && !(x.corrientePendiente && x.regiones?.length)) aviso(d, 'necesita una corriente, o una corrientePendiente y una región');
+    if (!g.deBandas && !x.corrientes.length && !(x.corrientePendiente && x.regiones?.length)) aviso(d, 'necesita una corriente, o una corrientePendiente y una región');
     revisarRespaldo(d, x);
-    x.corrientes.forEach(c => existe(d, g.por.corriente, c, 'corriente'));
+    x.corrientes.forEach(c => existe(d, g.por.corriente, c, g.deBandas ? 'sonido' : 'corriente'));
+    if (g.deBandas && !x.etapa) err(d, 'no cae en ninguna etapa');
     (x.regiones || []).forEach(r => existe(d, g.por.region, r, 'región'));
     x.lideres.forEach(l => {
       existe(d, g.por.musico, l, 'músico');
@@ -276,11 +308,35 @@ export function validar(g, fuentes) {
     if (g.enfoques && !g.enfoques.some(e => e.id === x.enfoque)) err(d, `enfoque inexistente: ${x.enfoque}`);
   }
 
+  function revisarCategorias() {
+    for (const [tipo, lista, orden] of [['sonido', g.sonidos, g.orden], ['etapa', g.etapas, g.ordenEtapas], ['escena', g.escenas, g.ordenEscenas]]) {
+      if (lista.length !== orden.length || lista.some(x => !orden.includes(x.id))) err(`${tipo}s`, 'genero.json tiene que nombrar a todos en su orden');
+      lista.forEach(x => { base(`${tipo} ${x.id}`, x); revisarRespaldo(`${tipo} ${x.id}`, x); });
+    }
+    for (const s of g.sonidos) {
+      const d = `sonido ${s.id}`;
+      if (!s.frase || !s.reconocer?.length || !s.origen?.length || !s.definieron?.length || !s.discosEsenciales?.length) err(d, 'necesita frase, cómo se reconoce, de dónde viene, quiénes lo definieron y por dónde empezar');
+      s.definieron.forEach(x => existe(d, g.por.musico, x.banda, 'banda'));
+      s.discosEsenciales.forEach(x => existe(d, g.por.disco, x.disco, 'disco'));
+      s.definieron.forEach(x => { if (g.por.musico.has(x.banda) && !g.por.musico.get(x.banda).sonidos.includes(s.id)) err(d, `"${x.banda}" lo define, pero no tiene este sonido`); });
+      s.discosEsenciales.forEach(x => { if (g.por.disco.has(x.disco) && g.por.disco.get(x.disco).sonido !== s.id) err(d, `"${x.disco}" es para empezar, pero está en otro sonido`); });
+    }
+    g.etapas.forEach((e, i) => {
+      if (e.periodo.hasta !== null && e.periodo.desde > e.periodo.hasta) err(`etapa ${e.id}`, 'termina antes de empezar');
+      if (i && g.etapas[i - 1].periodo.hasta + 1 !== e.periodo.desde) err(`etapa ${e.id}`, 'no empieza donde termina la anterior');
+    });
+    for (const e of g.escenas) {
+      if (!e.bandas.length) err(`escena ${e.id}`, 'no tiene bandas');
+      (e.excepciones || []).forEach(x => { existe(`escena ${e.id}`, g.por.musico, x.banda, 'banda'); if (!x.motivo) err(`escena ${e.id}`, 'cada excepción necesita su motivo'); });
+    }
+  }
+
   function revisarBanda(m) {
     const d = `banda ${m.id}`;
     base(d, m);
     revisarRespaldo(d, m);
-    m.corrientes.forEach(c => existe(d, g.por.corriente, c, 'corriente'));
+    if (m.sonidos.length < 1 || m.sonidos.length > 2 || m.sonidos[0] === m.sonidos[1]) err(d, 'lleva un sonido principal y, como mucho, uno secundario distinto');
+    m.sonidos.forEach(c => existe(d, g.por.corriente, c, 'sonido'));
     if (!m.ciudad || !m.pais) aviso(d, 'necesita ciudad y país');
     if (!m.actividad?.length) err(d, 'necesita sus años de actividad');
     revisarEnfoque(d, m);

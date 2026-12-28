@@ -1,0 +1,82 @@
+{
+  "id": "aristas",
+  "nombre": "Aristas",
+  "frase": "ritmos quebrados, guitarras que encajan",
+  "tinta": "#1D6F66",
+  "tintaTexto": "#F3F5F6",
+  "reconocer": [
+    "Compases que cuesta contar.",
+    "Frases cortas de guitarra que se cruzan como piezas de un mecanismo.",
+    "La batería no acompaña: conversa.",
+    "Cambios bruscos, pocas nubes y casi nada de eco."
+  ],
+  "origen": [
+    "En Pittsburgh, Don Caballero puso la batería de Damon Che en el lugar del solista y encastró las guitarras alrededor. De esa rama sale el math rock.[^wp-don-caballero][^wp-what-burns-never-returns]",
+    "Cuando la banda se separó, su guitarrista Ian Williams formó Battles en Nueva York y volvió bailable esa geometría. En Tokio, toe la tocó casi en voz baja.[^wp-mirrored][^wp-toe]",
+    "En Sheffield, 65daysofstatic cambió parte de la batería por una computadora. En Taiwán, Elephant Gym le dio el papel principal al bajo.[^wp-65daysofstatic][^dga-elephant-gym]"
+  ],
+  "definieron": [
+    {
+      "banda": "don-caballero",
+      "porque": "La batería como instrumento solista."
+    },
+    {
+      "banda": "toe",
+      "porque": "Lo difícil, tocado con suavidad."
+    },
+    {
+      "banda": "battles",
+      "porque": "Bucles y voces deformadas: math rock para bailar."
+    },
+    {
+      "banda": "65daysofstatic",
+      "porque": "Guitarras contra baterías programadas."
+    },
+    {
+      "banda": "and-so-i-watch-you-from-afar",
+      "porque": "La versión fiesta: riffs cortos y ganas de saltar."
+    }
+  ],
+  "discosEsenciales": [
+    {
+      "disco": "idle-plot",
+      "porque": "El lado callado y preciso."
+    },
+    {
+      "disco": "american-don",
+      "porque": "Guitarras en bucle y una batería imposible."
+    },
+    {
+      "disco": "mirrored",
+      "porque": "\"Atlas\" y su ejército de juguetes a pila."
+    },
+    {
+      "disco": "the-fall-of-math",
+      "porque": "La misma tensión, con máquinas."
+    },
+    {
+      "disco": "work",
+      "porque": "Un bajo que cuenta un día de trabajo."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-don-caballero",
+      "acceso": "completa",
+      "aporta": "El origen del math rock."
+    },
+    {
+      "fuente": "wp-toe",
+      "acceso": "completa",
+      "aporta": "Estilo y recorrido de la banda."
+    },
+    {
+      "fuente": "wp-65daysofstatic",
+      "acceso": "completa",
+      "aporta": "La mezcla con la electrónica."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

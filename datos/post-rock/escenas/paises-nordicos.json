@@ -1,0 +1,59 @@
+{
+  "id": "paises-nordicos",
+  "nombre": "Países nórdicos",
+  "lema": "Aire, cuerdas y noches largas",
+  "lugar": {
+    "paises": [
+      "Islandia",
+      "Suecia",
+      "Dinamarca",
+      "Noruega",
+      "Finlandia"
+    ]
+  },
+  "texto": [
+    "Son varias escenas con un aire de familia. La de Islandia es chica y todos tocan con todos: arcos, teclados y silencios largos. La puerta de entrada instrumental es amiina, cuatro estudiantes de cuerdas de Reikiavik que en 1999 empezaron a tocar con Sigur Rós, en vivo y en los discos.[^wp-amiina]",
+    "Sundlaugin, el estudio de Sigur Rós, atrae a gente de lejos: ahí grabaron amiina y también Wang Wen, que es de China.[^wp-kurr][^dg-invisible-city]",
+    "En Suecia pesan más las guitarras. pg.lost, de Norrköping, pasó de las subidas largas a los sintetizadores; Moonlit Sailor, de Borås, guarda algo de la luz del indie; Sagor som leder mot slutet, de Malmö, se acerca al metal, y Our Last Hope Lost Hope grabó su primer disco con diez personas durante un invierno.[^mb-pg-lost][^dga-moonlit-sailor][^dga-sagor-som-leder-mot-slutet][^bc-persist]",
+    "En Dinamarca, The Seven Mile Journey presenta sus discos como estudios de un caso. En Finlandia, Baulta va directo: dos guitarras, bajo y batería.[^dga-seven-mile-journey][^dga-baulta]",
+    "Falta lo más conocido, Sigur Rós y múm: llega cuando se carguen las bandas con voz."
+  ],
+  "hitos": [
+    {
+      "fecha": "1999",
+      "texto": "Las integrantes de amiina empiezan a tocar con Sigur Rós.[^wp-amiina]"
+    },
+    {
+      "fecha": "2004",
+      "texto": "Se arma pg.lost, en Norrköping.[^mb-pg-lost]"
+    },
+    {
+      "fecha": "2007",
+      "texto": "Sale *Kurr*, el primer disco largo de amiina.[^wp-kurr]"
+    },
+    {
+      "fecha": "2009",
+      "texto": "amiina recorre lugares chicos de la isla, faros incluidos. De ahí sale *The Lighthouse Project*.[^wp-the-lighthouse-project]"
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-amiina",
+      "acceso": "completa",
+      "aporta": "Origen del grupo y trabajo con Sigur Rós."
+    },
+    {
+      "fuente": "mb-pg-lost",
+      "acceso": "completa",
+      "aporta": "Discos e integrantes."
+    },
+    {
+      "fuente": "wp-kurr",
+      "acceso": "completa",
+      "aporta": "Estudio y edición del disco."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -19,7 +19,7 @@ function integrantes(m, { esc }) {
     ${m.integrantesNota ? `<p class="ayuda">${esc(m.integrantesNota)}</p>` : ''}</section>`;
 }
 
-export function paginaBanda({ g, m, ctx, discos, enfoque, URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceCorriente, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos, mapas, fuentes }) {
+export function paginaBanda({ g, m, ctx, discos, enfoque, URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceSonido, enlaceEtapa, enlacePais, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos, mapas, fuentes }) {
   const clave = g.por.disco.get(m.discoClave.disco);
   const spotify = m.spotify || `https://open.spotify.com/search/${encodeURIComponent(m.nombre)}/artists`;
   const vecinas = bandasVecinas(g, m.id);
@@ -28,7 +28,13 @@ export function paginaBanda({ g, m, ctx, discos, enfoque, URL, esc, unir, largoT
       <header class="heroe-musico heroe-banda">
         <p class="heroe-anios dato">${esc([m.ciudad, m.pais].filter(Boolean).join(', '))} · ${aniosDe(m.actividad)}</p>
         <h1 style="--largo:${largoTitular(m.nombre)}">${esc(m.nombre)}</h1>
-        <p class="heroe-datos">${m.corrientes.length === 1 ? 'Corriente' : 'Corrientes'}: ${unir(m.corrientes.map(c => enlaceCorriente(ctx, c)))}.${enfoque ? ` Enfoque: ${esc(enfoque.toLowerCase())}.` : ''}</p>
+        <dl class="ficha ficha-banda">
+          <div><dt>Sonido</dt><dd>${enlaceSonido(ctx, m.sonidos[0])}</dd></div>
+          ${m.sonidos[1] ? `<div><dt>También</dt><dd>${enlaceSonido(ctx, m.sonidos[1])}</dd></div>` : ''}
+          <div><dt>${m.etapasConDiscos.length > 1 ? 'Etapas' : 'Etapa'}</dt><dd>${unir(m.etapasConDiscos.map(e => enlaceEtapa(ctx, e)))}</dd></div>
+          <div><dt>${m.paises.length > 1 ? 'Países' : 'País'}</dt><dd>${unir(m.paises.map(p => enlacePais(ctx, p)))}</dd></div>
+          ${enfoque ? `<div><dt>Enfoque</dt><dd>${esc(enfoque)}</dd></div>` : ''}
+        </dl>
         <div class="afiche-banda" aria-hidden="true"></div>
         <div class="musico-acciones" data-discos-de="${esc(discos.map(d => d.id).join(' '))}">${marcarMusico(m)}<a class="boton boton-chico" href="${esc(m.bandcamp || spotify)}" rel="noopener">${m.bandcamp ? 'Abrir en Bandcamp' : m.spotify ? 'Abrir en Spotify' : 'Buscar en Spotify'}</a></div>
       </header>

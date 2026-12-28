@@ -2,7 +2,7 @@
   "id": "post-rock",
   "nombre": "Post-rock",
   "lema": "Rock sin la forma del rock",
-  "intro": "Guitarras, bajo y batería usados para otra cosa: texturas, silencios y piezas largas que crecen. Un recorrido por corrientes, bandas y discos, desde los precursores hasta hoy.",
+  "intro": "Guitarras, bajo y batería usados para otra cosa: texturas, silencios y piezas largas que crecen. Un recorrido por diez sonidos, con sus bandas y sus discos, desde los precursores hasta hoy.",
   "publicado": false,
   "prefijo": "pr",
   "fichaPrincipal": "banda",
@@ -25,16 +25,29 @@
     }
   ],
   "orden": [
-    "precursores",
-    "nacimiento",
-    "chicago-louisville",
+    "linea-recta",
+    "restos-de-cancion",
+    "calma-armada",
+    "marea",
+    "madera-y-arco",
+    "pulso-bajo",
+    "aristas",
+    "gravedad",
+    "deshielo",
+    "madrugada"
+  ],
+  "ordenEtapas": [
+    "los-precursores",
+    "el-nacimiento",
+    "la-expansion",
+    "la-ola",
+    "post-rock-hoy"
+  ],
+  "ordenEscenas": [
+    "chicago-y-louisville",
     "glasgow",
     "montreal",
-    "islandia",
-    "crescendo",
-    "post-metal",
-    "neoclasico-dark-jazz",
-    "hoy"
-  ],
-  "corrientesPlanificadas": []
+    "paises-nordicos",
+    "latinoamerica"
+  ]
 }

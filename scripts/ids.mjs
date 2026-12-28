@@ -14,7 +14,7 @@ const RENOMBRES = path.join(RAIZ, 'datos', 'renombres.json');
 const leer = (f, vacio) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : vacio);
 
 export const idsConMarcas = g => [
-  ...g.corrientes.map(c => `${g.prefijo}corriente:${c.id}`),
+  ...g.corrientes.map(c => `${g.prefijo}${g.deBandas ? 'sonido' : 'corriente'}:${c.id}`),
   ...g.musicos.map(m => `${g.prefijo}musico:${m.id}`),
   ...g.discos.map(d => `${g.prefijo}disco:${d.id}`),
 ];

@@ -7,8 +7,8 @@
   ],
   "enfoque": "instrumental",
   "grabacion": {
-    "desde": 1997,
-    "hasta": 1997,
+    "desde": 1996,
+    "hasta": 1996,
     "detalle": null
   },
   "edicion": {
@@ -19,7 +19,10 @@
   "catalogo": "wiglp30",
   "lugar": null,
   "tipo": "estudio",
-  "compilacion": false,
+  "compilacion": true,
+  "recopilacion": {
+    "anios": "editadas en 1996 en tres EP"
+  },
   "produccion": [
     "DP Johnson"
   ],
@@ -53,9 +56,7 @@
       "instrumento": "teclados"
     }
   ],
-  "corrientes": [
-    "glasgow"
-  ],
+  "sonido": "linea-recta",
   "comentario": [
     "Reúne grabaciones de sus primeros EP. Temas instrumentales armados sobre dos bajos y un pulso que no afloja, como si Neu! hubiera nacido en Escocia."
   ],

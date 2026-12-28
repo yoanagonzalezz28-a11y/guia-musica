@@ -35,12 +35,42 @@ main { padding-bottom: 120px; }
 @media (min-width: 1120px) { .genero-cabeza h1 { font-size: 18.2rem; } }
 .presentacion { margin: 0 0 clamp(40px, 7vw, 88px); }
 
-/* Tapas de corriente: color liso y niebla, sin el cartón gastado del jazz. */
-.tapa > a, .tapa-pendiente > div { box-shadow: none; }
+/* Tapas de sonido: color liso y niebla, sin el cartón gastado del jazz. */
+.tapa > a { box-shadow: none; }
 .tapa > a::after { opacity: 1; mix-blend-mode: normal; background: linear-gradient(transparent 38%, color-mix(in srgb, var(--tinta-c-texto) 20%, transparent)); }
 .tapa > a:hover { transform: none; box-shadow: 0 0 0 3px var(--rojo); }
-.tapa-pendiente > div { container-type: inline-size; display: grid; grid-template-rows: auto 1fr auto; aspect-ratio: 1; padding: clamp(10px, 2vw, 16px); border: 1px solid var(--linea); border-top: 6px solid var(--tinta-c); color: var(--gris); }
+/* Los diez sonidos: el nombre y su frase van siempre juntos, también en el celular. */
+.grilla-tapas .tapas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 640px) { .grilla-tapas .tapas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .grilla-tapas .tapas { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.tapa .tapa-lema { display: block; font-size: .8125rem; line-height: 1.25; opacity: 1; padding-right: 26px; min-height: 2.5em; }
+.tapa-nombre { font-size: min(3.25rem, calc(100cqi / (var(--largo, 6) * .5))); }
 
+/* Etapas y escenas no tienen color propio: usan el acento. El color queda para los sonidos. */
+.neutra { --tinta-c: var(--rojo); --tinta-c-texto: var(--rojo-texto); --tinta-c-claro: var(--rojo); --tinta-c-oscuro: var(--rojo); }
+.otros-caminos { display: grid; gap: 10px; margin-top: 28px; }
+.otros-caminos p { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; }
+.otros-caminos strong { min-width: 6.5em; font: 800 .875rem/1.6 var(--sans); font-stretch: 75%; text-transform: uppercase; letter-spacing: .06em; }
+.lista-etapas { border-top: 1px solid var(--linea); }
+.lista-etapas a { display: grid; grid-template-columns: 8em minmax(0, 1fr); gap: 4px 20px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--linea); text-decoration: none; }
+.lista-etapas strong { font: 400 clamp(2rem, 6vw, 3.25rem)/.95 var(--display); text-transform: uppercase; }
+.lista-etapas span:last-child { grid-column: 2; color: var(--gris); }
+.vecinas-etapa { display: flex; flex-wrap: wrap; gap: 0 32px; }
+.definieron { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 0 24px; border-top: 1px solid var(--linea); }
+.definieron li { padding: 14px 0; border-bottom: 1px solid var(--linea); }
+.definieron a { font: 400 1.75rem/1 var(--display); text-transform: uppercase; text-decoration: none; }
+.definieron p { margin: 4px 0 0; }
+.tambien { margin: 36px 0 4px; font: 800 1rem/1.3 var(--sans); font-stretch: 80%; }
+.ficha-banda { max-width: 40rem; margin-top: 18px; }
+.parada-datos { flex: 1 1 auto; }
+.metro-elegir select { max-width: 100%; min-width: 0; }
+@media (max-width: 600px) {
+  .otros-caminos { gap: 18px; }
+  .otros-caminos strong { width: 100%; }
+  .lista-etapas a { grid-template-columns: minmax(0, 1fr); }
+  .lista-etapas span:last-child { grid-column: 1; }
+  .filtros label, .filtros select { width: 100%; }
+}
 /* El rojo fijo de las piezas compartidas pasa al acento de acá. */
 .mapa-etiqueta, .panel-botones .principal, .panel-botones .principal:hover { background: var(--rojo); border-color: var(--rojo); color: var(--rojo-texto); }
 

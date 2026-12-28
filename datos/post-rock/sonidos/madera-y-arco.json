@@ -1,0 +1,82 @@
+{
+  "id": "madera-y-arco",
+  "nombre": "Madera y arco",
+  "frase": "cuerdas, cámara, casi una orquesta",
+  "tinta": "#75482A",
+  "tintaTexto": "#F3F5F6",
+  "reconocer": [
+    "Violín, chelo, viola, piano o guitarra acústica llevan la melodía.",
+    "La guitarra eléctrica acompaña, o se toca como si fuera una sección de cuerdas.",
+    "Las piezas tienen partes, como los movimientos de una obra.",
+    "Suena a gente reunida en una habitación."
+  ],
+  "origen": [
+    "Tiene varios comienzos. En Nueva York, hacia 1980, Glenn Branca puso a varias guitarras eléctricas a sonar como una orquesta. En Melbourne, Dirty Three dejó que cantara el violín.[^wp-branca][^wp-the-ascension][^wp-dirty-three]",
+    "En Louisville, Jason Noble tocaba en una banda de rock ruidoso, Rodan, mientras armaba Rachel's: piano, viola y chelo, con el minimalismo en el oído.[^wp-rachels]",
+    "En Montreal, Godspeed You! Black Emperor juntó cuerdas, guitarras y grabaciones encontradas en piezas de veinte minutos. Alrededor aparecieron Set Fire to Flames y Esmerine, que puso adelante el chelo y la marimba.[^wp-godspeed][^wp-set-fire-to-flames][^wp-esmerine]"
+  ],
+  "definieron": [
+    {
+      "banda": "godspeed",
+      "porque": "La escala de una orquesta, armada entre unas nueve personas."
+    },
+    {
+      "banda": "rachels",
+      "porque": "Música de cámara hecha por gente del rock."
+    },
+    {
+      "banda": "dirty-three",
+      "porque": "Violín, guitarra y batería: el violín es quien canta."
+    },
+    {
+      "banda": "esmerine",
+      "porque": "Chelo y marimba al frente."
+    },
+    {
+      "banda": "branca",
+      "porque": "La guitarra eléctrica tratada como orquesta, veinte años antes."
+    }
+  ],
+  "discosEsenciales": [
+    {
+      "disco": "lift-your-skinny-fists",
+      "porque": "El que casi todos nombran primero."
+    },
+    {
+      "disco": "music-for-egon-schiele",
+      "porque": "Piano, viola y chelo, y nada más."
+    },
+    {
+      "disco": "ocean-songs",
+      "porque": "El mar, contado por un violín."
+    },
+    {
+      "disco": "rivers-arms",
+      "porque": "Miniaturas de piano y guitarra, para empezar sin ruido."
+    },
+    {
+      "disco": "the-ascension",
+      "porque": "Cuatro guitarras que suenan a multitud."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-godspeed",
+      "acceso": "completa",
+      "aporta": "Historia, instrumentos y bandas hermanas."
+    },
+    {
+      "fuente": "wp-rachels",
+      "acceso": "completa",
+      "aporta": "Formación e influencias."
+    },
+    {
+      "fuente": "wp-dirty-three",
+      "acceso": "completa",
+      "aporta": "Instrumentos y recorrido."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

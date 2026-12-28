@@ -1,0 +1,82 @@
+{
+  "id": "restos-de-cancion",
+  "nombre": "Restos de canción",
+  "frase": "voz, silencio y textura, sin estribillo",
+  "tinta": "#C08FA0",
+  "tintaTexto": "#0E1012",
+  "reconocer": [
+    "Hay alguien que canta, habla o susurra, pero no espera un estribillo.",
+    "Los silencios son parte del tema.",
+    "Los instrumentos entran de a uno, dejan una mancha de color y se van.",
+    "A veces la guitarra ni suena a guitarra: dispara samples."
+  ],
+  "origen": [
+    "Empieza cuando una banda exitosa deja de escribir éxitos. Talk Talk venía del synth-pop; para *Spirit of Eden*, en 1988, grabó horas de improvisación casi a oscuras y armó el disco eligiendo pedazos.[^wp-talk-talk][^wp-spirit-of-eden]",
+    "En Londres, Bark Psychosis siguió por el lado del silencio y Disco Inferno por el del sampler: agua, vidrios y choques en el lugar de las cuerdas. En marzo de 1994, la reseña de *Hex* hizo circular la palabra *post-rock*.[^wp-bark-psychosis][^wp-disco-inferno][^wp-post-rock]",
+    "En Escocia, Arab Strap dejó la melodía en la guitarra y puso arriba una voz que cuenta más de lo que canta.[^wp-arab-strap]"
+  ],
+  "definieron": [
+    {
+      "banda": "talk-talk",
+      "porque": "Desarmaron su propia música pop hasta que quedaron los restos."
+    },
+    {
+      "banda": "bark-psychosis",
+      "porque": "Canciones nocturnas hechas con eco y espacio."
+    },
+    {
+      "banda": "disco-inferno",
+      "porque": "Canciones hechas con ruidos de la calle."
+    },
+    {
+      "banda": "arab-strap",
+      "porque": "La confesión hablada, sobre guitarra y caja de ritmos."
+    },
+    {
+      "banda": "moonshake",
+      "porque": "Dos voces que se turnan: una grita y la otra susurra."
+    }
+  ],
+  "discosEsenciales": [
+    {
+      "disco": "spirit-of-eden",
+      "porque": "El momento en que la canción se abre."
+    },
+    {
+      "disco": "hex",
+      "porque": "El disco cuya reseña hizo conocida la palabra."
+    },
+    {
+      "disco": "the-5-eps",
+      "porque": "Cómo se inventa un método, paso a paso."
+    },
+    {
+      "disco": "philophobia",
+      "porque": "La voz al oído, sin consuelo."
+    },
+    {
+      "disco": "laughing-stock",
+      "porque": "Todavía más seco y más extremo: mejor en segundo lugar."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-talk-talk",
+      "acceso": "completa",
+      "aporta": "El paso del synth-pop a la improvisación."
+    },
+    {
+      "fuente": "wp-bark-psychosis",
+      "acceso": "completa",
+      "aporta": "Historia de la banda y de *Hex*."
+    },
+    {
+      "fuente": "wp-disco-inferno",
+      "acceso": "completa",
+      "aporta": "El uso del sampler."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

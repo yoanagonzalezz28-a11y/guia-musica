@@ -1,0 +1,78 @@
+{
+  "id": "linea-recta",
+  "nombre": "Línea recta",
+  "frase": "repetir hasta entrar en trance",
+  "tinta": "#A8442A",
+  "tintaTexto": "#F3F5F6",
+  "reconocer": [
+    "Un pulso fijo, casi sin adornos, que no se detiene.",
+    "Pocos acordes durante mucho tiempo.",
+    "Lo que cambia es lo de arriba: una guitarra que aparece y se va, un ruido, una capa nueva.",
+    "No hay clímax. Da la impresión de que el tema podría seguir para siempre."
+  ],
+  "origen": [
+    "Viene de Düsseldorf. En 1972, Neu! grabó \"Hallogallo\": una batería que avanza sin parar y guitarras que flotan encima. A ese pulso se lo llamó *motorik*.[^wp-neu][^wp-neu--disco]",
+    "Veinte años después lo retomaron bandas de lugares muy distintos. Ganger lo tocó en Glasgow con dos bajos, Fly Pan Am lo llenó de cortes y ruidos en Montreal, y Trans Am lo cruzó con rock pesado en Estados Unidos.[^wp-ganger][^wp-fly-pan-am][^wp-trans-am]",
+    "También puede ir a la pista de baile, como en Errors o en el 65daysofstatic de *We Were Exploding Anyway*.[^wp-errors][^wp-we-were-exploding-anyway]"
+  ],
+  "definieron": [
+    {
+      "banda": "neu",
+      "porque": "Inventaron el pulso que da nombre a este sonido."
+    },
+    {
+      "banda": "ganger",
+      "porque": "Dos bajos y la mirada puesta en Alemania."
+    },
+    {
+      "banda": "fly-pan-am",
+      "porque": "Arman el trance y después lo sabotean."
+    },
+    {
+      "banda": "maserati",
+      "porque": "El pulso de Neu! llevado a la ruta, con guitarras llenas de eco."
+    },
+    {
+      "banda": "remember-remember",
+      "porque": "La repetición hecha con capas de instrumentos y objetos de la casa."
+    }
+  ],
+  "discosEsenciales": [
+    {
+      "disco": "neu",
+      "porque": "\"Hallogallo\" explica el sonido entero en diez minutos."
+    },
+    {
+      "disco": "fore",
+      "porque": "El mismo pulso, desde Escocia y con dos bajos."
+    },
+    {
+      "disco": "inventions-for-the-new-season",
+      "porque": "El más fácil para entrar: guitarras con eco y una batería que no frena."
+    },
+    {
+      "disco": "the-quickening",
+      "porque": "Melodías que giran, con una banda de siete."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-neu",
+      "acceso": "completa",
+      "aporta": "El pulso motorik y su influencia."
+    },
+    {
+      "fuente": "wp-ganger",
+      "acceso": "completa",
+      "aporta": "Las influencias alemanas de la banda."
+    },
+    {
+      "fuente": "wp-fly-pan-am",
+      "acceso": "completa",
+      "aporta": "La repetición y sus interrupciones."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}
