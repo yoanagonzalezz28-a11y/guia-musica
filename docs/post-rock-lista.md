@@ -278,10 +278,14 @@ De las 25 propuestas, Yoana aprobó 14 (28/12/2026), con un disco cada una. Esta
 - **España**: Jardín de la Croix y El Altar del Holocausto.
 - **Polonia**: Besides y Kristen. Quedó Tides From Nebula.
 - **Brasil**: E a Terra Nunca Me Pareceu Tão Distante, Macaco Bong, Constantina y Taco de Golfe.
-- **Argentina y Chile**: Sur Oculto, Para Establecer un Río, Archipiélagos, Sistemas Inestables, tortuganónima y La Bestia de Gevaudan. Tienen menos respaldo en otras fuentes.
+- **Argentina y Chile**: Sur Oculto, Archipiélagos, Sistemas Inestables, tortuganónima y La Bestia de Gevaudan. Tienen menos respaldo en otras fuentes.
 - **México**: The Polar Dream. Quedó Austin TV.
 - **Perú**: al principio no había encontrado ninguna. Entró Parahelio, de tu biblioteca. También vi a Kinder y la escena Crisálida Sónica de los noventa, más cercana al shoegaze, pero nada que considere necesario.
 - **Uruguay**: *7* de Uoh! (2020), porque son dos temas y diez minutos, y la banda 2000, de la que no encontré datos.
 - **Discos sueltos de bandas incluidas**: EP menores, discos en vivo, remixes, splits y bandas de sonido, además de los trabajos que no agregan algo distinto. El casete de 1994 de Godspeed tampoco entra: no es un disco de estudio de circulación normal.
 - **Grupo 0, tu biblioteca**: no entran las bandas sonoras menores (tres de Explosions in the Sky y *Black Bird* de Mogwai) ni *Fin del Mundo* (2020), porque sus temas están en *Todo va hacia el mar*.
 - **Grupo 4**: ninguna de las 31. Son ambient, piano o canción, y el ambient ya está cerca de su tope.
+
+## Para investigar más adelante
+
+- **Para Establecer un Río** (La Plata, Argentina): trío que apareció en una nota de Indie Hoy mientras se cargaba la última tanda (29/12/2026). Está sin investigar y sin cargar, y no suma en los totales.

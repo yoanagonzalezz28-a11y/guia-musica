@@ -2,12 +2,11 @@
 
 Actualizado el 29 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **RETOMAR ACÁ (29/12/2026).** La lista del post-rock está cargada entera: **167 bandas y 470 discos**. La última tanda, con lo que tiene voz y el ambient (33 bandas y 72 discos), está en la rama local `post-rock-voz-y-ambient`, **sin publicar: espera el "sí" de Yoana**. En el sitio publicado siguen las 134 bandas y 398 discos de antes.
+> **RETOMAR ACÁ (29/12/2026).** El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
 >
-> 1. **Vista previa:** `npm run servir:pages` y abrir <http://localhost:4321/guia-musica/post-rock/>.
-> 2. **Para publicar, con su "sí":** guardar una visita al sitio actual con `previo/pruebas/visita.mjs antes <carpeta>`, pasar la rama a `main` y subir. Después: `publicado.mjs`, `publicado-dos.mjs` (ya tiene las cantidades nuevas: 167, 470 y 2028) y `visita.mjs despues <carpeta>`.
-> 3. **Playlists:** la lista para armarlas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se creó nada en Spotify ni se usó su API.
-> 4. **Sigue:** la parte 3, con los mapas (Godspeed, Tortoise, Mogwai) y los puentes con el jazz. Empezar solo con el pedido de Yoana.
+> 1. **Playlists:** la lista para armarlas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se creó nada en Spotify ni se usó su API.
+> 2. **Para que Yoana revise:** 43 bandas de sonido dudoso, al escucharlas ([post-rock-sin-confirmar.md](post-rock-sin-confirmar.md)). Para Establecer un Río quedó anotada para investigar, sin cargar ([post-rock-lista.md](post-rock-lista.md)).
+> 3. **Sigue:** la parte 3, con los mapas (Godspeed, Tortoise, Mogwai) y los puentes con el jazz. Empezar solo con el pedido de Yoana.
 
 ## Para arrancar el post-rock
 
@@ -15,7 +14,7 @@ El jazz está publicado completo, con el diseño nuevo; los pendientes están en
 
 - **Orden acordado:** post-rock → mapas siguientes del jazz (ver "Mapas siguientes del jazz") → mapa general. Los climas están cancelados, en jazz y en post-rock.
 - **Forma de trabajo:** en una rama, frenar al final de cada etapa con la vista previa y no subir a `main` sin su aprobación.
-- **Dónde está (29/12/2026):** la parte 1 y casi toda la 2 están publicadas. La última tanda está cargada en la rama y completa la lista: 167 bandas y 470 discos ([post-rock-lista.md](post-rock-lista.md)). Lo dudoso está en [post-rock-sin-confirmar.md](post-rock-sin-confirmar.md).
+- **Dónde está (29/12/2026):** las partes 1 y 2 están publicadas, con la lista completa: 167 bandas y 470 discos ([post-rock-lista.md](post-rock-lista.md)). Lo dudoso está en [post-rock-sin-confirmar.md](post-rock-sin-confirmar.md).
 - **Sonidos, etapas y escenas (28/12/2026):** reemplazan a las corrientes en todo el género, con la aprobación de Yoana. Hay diez sonidos (la entrada principal, y lo que sigue "Tu camino"), cinco etapas y cinco escenas. La tabla completa y las bandas dudosas, para revisar al escucharlas, están en [post-rock-sonidos.md](post-rock-sonidos.md). La asignación se corrige en `.avance/post-rock/sonidos/sonidos.mjs`; después van `cargar.mjs`, `tabla.mjs` y `lista/generar.mjs`.
 - **Los precursores** sigue siendo la etapa más corta (11 discos). Swans aparece en su texto, pero sus tres discos del banco son de 1996, 2012 y 2023.
 - **En reserva:** 11 bandas del grupo 3. **No se cargan sin que Yoana lo pida.** Tope: 167 bandas y 470 discos.
@@ -36,6 +35,7 @@ El jazz está publicado completo, con el diseño nuevo; los pendientes están en
 - **Lo que hay:** `previo/postrock.json` (fuera de GitHub) es el borrador de la versión anterior, con 10 períodos y 27 figuras. No está verificado.
 - **Marcas:** el post-rock usa los prefijos `prdisco:`, `prmusico:` y `prsonido:` (ver "Prefijos por género" en [modelo-de-datos.md](modelo-de-datos.md)). Los del jazz no cambian nunca.
 - **Fuentes de los datos:** ids, temas y portadas salen de MusicBrainz y del Cover Art Archive. De Spotify se guarda solo el link. No se usa su API para las playlists.
+- **Páginas citadas:** `verificar` no revisa Wikipedia, notas ni entrevistas. Para eso están `.avance/wiki-vivas.mjs` y después `.avance/fuentes-vivas.mjs`, que se repite hasta que no falte ninguna. El 29/12/2026 respondieron las 407.
 - **Antes de publicar:** `npm run construir`, `probar:sitio`, `probar:mapas`, `probar:sincronizar` y las de navegador de `previo/pruebas/` (con `npm run servir:pages` andando). Después, `previo/pruebas/publicado.mjs` comprueba el sitio publicado.
 
 ## Playlists de Spotify: en pausa
@@ -245,7 +245,7 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
    - Popo Romano no tiene discos cargados (MusicBrainz solo registra *Susurro montevideano*, de 2009, sin datos para reseñarlo). *Éthiopiques, Vol. 21* no figura como recopilación porque no se sabe qué años abarca.
 6. **Pendientes de contenido opcionales:** más reseñas extensas, más comparaciones si ayudan y nuevas regiones o épocas, por ejemplo spiritual jazz o third stream, que se propusieron pero no se agregaron.
    - **Jazz flamenco:** cargar a Pedro Iturralde, Paco de Lucía (con discos propios), Tete Montoliu, Carles Benavent, Jorge Pardo y Dorantes. Hoy ninguno tiene ficha.
-7. **Otros géneros:** falta publicar la última tanda del post-rock y hacer su parte 3, con los mapas (ver el principio). Después, la música clásica, que está prevista en la portada pero sin contenido.
+7. **Otros géneros:** falta la parte 3 del post-rock, con los mapas (ver el principio). Después, la música clásica, que está prevista en la portada pero sin contenido.
 8. **Cuentas con sincronización:** la etapa 1 (entrar con Google y sincronizar) está hecha y probada con una cuenta real. Falta:
    - Después de la prueba del 21/11: borrar el usuario de prueba en Supabase, desactivar el proveedor Email (estaba activo y permitía crear cuentas con contraseña por la API) y sacar `SUPABASE_PRUEBA_EMAIL` y `SUPABASE_PRUEBA_CLAVE` de `.env`.
    - Etapa 2: opción para borrar la cuenta desde el sitio. Por ahora se pide por mail, como dice la página de privacidad. Borrar los datos también de las copias viejas del repositorio de respaldos es un trabajo manual.
