@@ -827,7 +827,7 @@ const construir = {
     pagina(ruta, ctx, {
       comun: true, titulo: 'Mis marcas', descripcion: 'Lo que escuchaste, tus puntajes y tus notas de cada género, guardados en este navegador.', seccion: 'marcas',
       scripts: ['qrcode.js', 'perfil.js'],
-      cuerpo: `<header class="encabezado" style="--largo:5"><h1>Mis marcas</h1><p>Lo que escuchaste, tus puntajes, tus notas y lo que ya estudiaste, género por género. Se guarda en este navegador y, si entrás con Google, también en tu cuenta. Nadie más lo ve.</p></header>
+      cuerpo: `<header class="encabezado" style="--largo:5"><h1>Mis marcas</h1><p>Lo que escuchaste, tus puntajes, tus notas y lo que ya estudiaste, género por género. Se guarda en este navegador y, si entrás con Google, también en tu cuenta. Los demás visitantes no lo ven (<a href="${ctx.a(URL.privacidad())}">Privacidad</a>).</p></header>
       <div class="elegir-genero" role="group" aria-label="Elegí un género">${PUBLICADOS.map((x, i) => `<button type="button" data-ver-genero="${x.id}" aria-pressed="${!i}">${esc(x.nombre)} <span class="dato" data-cuenta-genero="${x.id}"></span></button>`).join('')}</div>
       ${PUBLICADOS.map((x, i) => `<section class="bloque perfil" id="perfil-${x.id}" data-de-genero="${x.id}" data-perfil="${recurso(propio('perfil.json', x))}" aria-labelledby="perfil-titulo-${x.id}"${i ? ' hidden' : ''}>
         <h2 id="perfil-titulo-${x.id}">Tu perfil de escucha · ${esc(x.nombre)}</h2>
@@ -849,7 +849,7 @@ ${CUENTA ? `<section class="cuenta" data-cuenta-panel hidden aria-labelledby="cu
           <div data-cuenta-fuera>
             <p>Opcional. Si entrás con Google, tus marcas se guardan también en tu cuenta y se sincronizan solas entre tus dispositivos. Sin cuenta, todo sigue funcionando como hasta ahora.</p>
             <button type="button" class="boton" data-cuenta-entrar>Entrar con Google</button>
-            <p class="ayuda">Se guardan tu mail, tu nombre de Google y tus marcas, con tus notas. Nadie más las ve.</p>
+            <p class="ayuda">Se guardan tu mail, tu nombre de Google y tus marcas, con tus notas. Los demás visitantes no las ven (<a href="${ctx.a(URL.privacidad())}">Privacidad</a>).</p>
           </div>
           <div data-cuenta-dentro hidden>
             <p>Entraste como <strong data-cuenta-quien></strong>. Tus marcas se sincronizan solas.</p>
