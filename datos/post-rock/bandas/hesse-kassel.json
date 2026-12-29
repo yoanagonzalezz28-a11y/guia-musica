@@ -1,0 +1,122 @@
+{
+  "id": "hesse-kassel",
+  "nombre": "Hesse Kassel",
+  "enfoque": "voz",
+  "ciudad": "Santiago",
+  "pais": "Chile",
+  "actividad": [
+    {
+      "desde": 2022,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "calma-armada",
+    "aristas"
+  ],
+  "resumen": "Seis músicos de Santiago que aprendieron de Slint, Swans y Black Country, New Road, y después hicieron lo suyo: temas largos, un saxo suelto y letras que pasan del murmullo al grito.",
+  "integrantes": [
+    {
+      "nombre": "Renatto Olivares",
+      "instrumento": "voz, saxofón, guitarra",
+      "periodos": [
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Luca Cosignani",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mauricio Rosas",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Matthew Hopper",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Eduardo Padilla",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Joaquín González",
+      "instrumento": "teclados, coros",
+      "periodos": [
+        {
+          "desde": 2022,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "la-brea",
+    "explicacion": "Un debut de ochenta minutos que llegó a las listas de lo mejor de 2025 en Estados Unidos e Inglaterra.[^lt-hesse-kassel][^wp-hesse-kassel]"
+  },
+  "etapas": [
+    {
+      "titulo": "Los locales",
+      "desde": 2022,
+      "hasta": 2024,
+      "texto": "Se forman en 2022, tocan en el circuito independiente de Santiago y desde 2023 van sacando singles.[^wp-hesse-kassel]",
+      "discos": []
+    },
+    {
+      "titulo": "La brea",
+      "desde": 2025,
+      "hasta": null,
+      "texto": "El primer disco sale en marzo de 2025 y lo elogian Consequence y The Quietus. Abren para Primal Scream, tocan en Lollapalooza Chile y ganan el premio Pulsar a artista revelación. En julio de 2026 llegó el segundo, *Morir saltando*.[^wp-hesse-kassel][^lt-hesse-kassel]",
+      "discos": [
+        "la-brea"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5H88ECGf9hb6CqElLAKgld",
+  "ids": {
+    "musicbrainz": "9418978a-734e-4cb9-b287-c696545e40ae",
+    "wikipedia": "Hesse_Kassel"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-hesse-kassel",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-hesse-kassel",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

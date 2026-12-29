@@ -1,0 +1,115 @@
+{
+  "id": "gastr-del-sol",
+  "nombre": "Gastr del Sol",
+  "enfoque": "voz",
+  "ciudad": "Chicago",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1991,
+      "hasta": 1998
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "aristas"
+  ],
+  "resumen": "David Grubbs y Jim O'Rourke, dos guitarristas que trataban la canción como un rompecabezas: una guitarra acústica, una frase rara, un silencio largo y, de golpe, un ruido que no estaba invitado.",
+  "integrantes": [
+    {
+      "nombre": "David Grubbs",
+      "instrumento": "voz, guitarra, piano",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1998
+        }
+      ]
+    },
+    {
+      "nombre": "Jim O'Rourke",
+      "instrumento": "guitarra, electrónica",
+      "periodos": [
+        {
+          "desde": 1993,
+          "hasta": 1998
+        }
+      ]
+    },
+    {
+      "nombre": "Bundy K. Brown",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1994
+        }
+      ]
+    },
+    {
+      "nombre": "John McEntire",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1994
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "John McEntire dejó de ser miembro en 1994, pero siguió tocando en casi todos los discos.",
+  "discoClave": {
+    "disco": "camoufleur",
+    "explicacion": "El más amable: melodías claras, cuerdas, bronces y la electrónica de Markus Popp, de Oval. Es una buena puerta para después animarse con los otros.[^wp-gastr-del-sol]"
+  },
+  "etapas": [
+    {
+      "titulo": "Después de Bastro",
+      "desde": 1991,
+      "hasta": 1993,
+      "texto": "Bastro era una banda ruidosa. Con la entrada de Bundy K. Brown, sus temas nuevos se vuelven versiones acústicas y calladas, y el grupo cambia de nombre: sale de mezclar el suyo con el de un caballo de carrera, Gato del Sol.[^wp-gastr-del-sol][^wp-the-serpentine-similar]",
+      "discos": [
+        "the-serpentine-similar"
+      ]
+    },
+    {
+      "titulo": "Un dúo",
+      "desde": 1994,
+      "hasta": 1996,
+      "texto": "Brown y McEntire se van a Tortoise y llega Jim O'Rourke. McEntire sigue apareciendo como invitado. De un título mal leído, \"The C in Cake\", sale el nombre de otra banda de Chicago: The Sea and Cake.[^wp-gastr-del-sol]",
+      "discos": [
+        "crookt-crackt-or-fly",
+        "upgrade-afterlife"
+      ]
+    },
+    {
+      "titulo": "El final amable",
+      "desde": 1997,
+      "hasta": 1998,
+      "texto": "*Camoufleur* es su disco más accesible y el último. Se separan por diferencias personales y cada uno sigue con su nombre. En 2024 Drag City reunió rarezas y grabaciones en vivo en *We Have Dozens of Titles*.[^wp-gastr-del-sol]",
+      "discos": [
+        "camoufleur"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6Xuaooorz7j46y1UrWxXMd",
+  "ids": {
+    "musicbrainz": "8f54d90b-f322-4e5d-a0fd-bdc960f2d20f",
+    "wikipedia": "Gastr_del_Sol"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-gastr-del-sol",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-gastr-del-sol",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

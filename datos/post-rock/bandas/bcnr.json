@@ -1,0 +1,144 @@
+{
+  "id": "bcnr",
+  "nombre": "Black Country, New Road",
+  "enfoque": "voz",
+  "ciudad": "Cambridge",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 2018,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "madera-y-arco"
+  ],
+  "resumen": "Siete amigos con saxo, violín y muchas ganas de complicarse. Hicieron dos discos con una voz que parecía a punto de romperse, la perdieron y empezaron de nuevo con tres.",
+  "etiqueta": "La prensa los puso en la nueva ola de post-punk inglés. El primer disco también se describe como post-rock, con klezmer y free jazz; el tercero ya es otra cosa, más cerca del folk y el pop.[^wp-for-the-first-time][^wp-forever-howlong]",
+  "integrantes": [
+    {
+      "nombre": "Tyler Hyde",
+      "instrumento": "bajo, voz, guitarra",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Lewis Evans",
+      "instrumento": "saxofón, flauta, voz",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Georgia Ellery",
+      "instrumento": "violín, mandolina, voz",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "May Kershaw",
+      "instrumento": "teclados, piano, acordeón, voz",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Charlie Wayne",
+      "instrumento": "batería, banjo, voz",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Luke Mark",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Isaac Wood",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": 2022
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "ants-from-up-there",
+    "explicacion": "El más emotivo, y la despedida de Isaac Wood, que dejó la banda cuatro días antes de que saliera.[^wp-ants-from-up-there]"
+  },
+  "etapas": [
+    {
+      "titulo": "El Windmill",
+      "desde": 2018,
+      "hasta": 2021,
+      "texto": "Se arman con lo que quedó de otra banda, Nervous Conditions, y toman el nombre de un artículo al azar de Wikipedia. Tocan en el Windmill, un bar de Brixton, y con dos singles ya tienen un culto. El debut es finalista del premio Mercury.[^wp-bcnr][^wp-for-the-first-time]",
+      "discos": [
+        "for-the-first-time"
+      ]
+    },
+    {
+      "titulo": "Hormigas desde arriba",
+      "desde": 2021,
+      "hasta": 2022,
+      "texto": "Graban el segundo en la isla de Wight. Wood se va por su salud mental y la banda decide no volver a tocar esos temas en vivo.[^wp-ants-from-up-there][^wp-bcnr][^wp-forever-howlong]",
+      "discos": [
+        "ants-from-up-there"
+      ]
+    },
+    {
+      "titulo": "Tres voces",
+      "desde": 2022,
+      "hasta": null,
+      "texto": "Escriben un repertorio nuevo a las apuradas para cumplir con la gira, que queda en *Live at Bush Hall*. Después, Hyde, Ellery y Kershaw se reparten el canto en *Forever Howlong*.[^wp-forever-howlong]",
+      "discos": [
+        "forever-howlong"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3PP6ghmOlDl2jaKaH0avUN",
+  "ids": {
+    "musicbrainz": "e9403d9c-329b-4108-a26f-564159d441d9",
+    "wikipedia": "Black_Country,_New_Road"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-bcnr",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-bcnr",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

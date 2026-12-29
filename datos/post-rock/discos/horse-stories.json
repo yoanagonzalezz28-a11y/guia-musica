@@ -49,8 +49,14 @@
     "El más arisco: folk, vals de borrachos y ruido en la misma pieza. \"I Remember a Time When Once You Used to Love Me\" es una canción griega de Yannis Spanos, sin la letra."
   ],
   "spotify": {
-    "estado": "verificado",
-    "url": "https://open.spotify.com/album/1U0Sd5G4tDMvasRER9zxrG"
+    "estado": "fuera",
+    "motivo": "Está en Spotify, pero no se puede escuchar desde Argentina. El link abre el Bandcamp de la banda.",
+    "alternativas": [
+      {
+        "url": "https://dirtythree.bandcamp.com/album/horse-stories",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "8825bff1-369b-3907-a164-35cd2eaaac70",

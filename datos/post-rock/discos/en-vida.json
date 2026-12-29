@@ -54,7 +54,9 @@
     "estado": "verificado",
     "url": "https://open.spotify.com/album/1btkyJPE0sDZbCtzNKgxMs"
   },
-  "ids": {},
+  "ids": {
+    "musicbrainz": "202e312a-15bc-4e66-bf87-091fb8633b8a"
+  },
   "discrepancias": [],
   "respaldo": [
     {
@@ -66,6 +68,11 @@
       "fuente": "bc-wohl",
       "acceso": "completa",
       "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-wohl",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
     }
   ],
   "revision": {
@@ -78,15 +85,15 @@
     },
     {
       "titulo": "Komorebi",
-      "duracion": 177
+      "duracion": 178
     },
     {
       "titulo": "Luciérnagas",
-      "duracion": 335
+      "duracion": 336
     },
     {
       "titulo": "Dreams",
-      "duracion": 352
+      "duracion": 353
     },
     {
       "titulo": "Es mejor no estar aquí",
@@ -98,9 +105,10 @@
     },
     {
       "titulo": "En vida",
-      "duracion": 260
+      "duracion": 261
     }
   ],
-  "temasFuente": "Bandcamp",
-  "temasUrl": "https://wohl.bandcamp.com/album/en-vida"
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "f1c8d96b-5fd2-45fd-8216-398582f5812d",
+  "portada": "https://dn721501.ca.archive.org/0/items/mbid-f1c8d96b-5fd2-45fd-8216-398582f5812d/mbid-f1c8d96b-5fd2-45fd-8216-398582f5812d-42882828307_thumb250.jpg"
 }

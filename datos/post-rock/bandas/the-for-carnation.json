@@ -1,0 +1,134 @@
+{
+  "id": "the-for-carnation",
+  "nombre": "The For Carnation",
+  "enfoque": "voz",
+  "ciudad": "Louisville",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1994,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "calma-armada",
+    "madrugada"
+  ],
+  "resumen": "Lo que Brian McMahan hizo después de Slint: bajar todavía más el volumen. Canciones casi inmóviles, dichas en voz muy baja, donde lo que asusta es lo que no pasa.",
+  "integrantes": [
+    {
+      "nombre": "Brian McMahan",
+      "instrumento": "voz, guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Michael McMahan",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2000
+        }
+      ]
+    },
+    {
+      "nombre": "Todd Cook",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2000
+        }
+      ]
+    },
+    {
+      "nombre": "Bobb Bruno",
+      "instrumento": "guitarra, teclados, sampler",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2000
+        }
+      ]
+    },
+    {
+      "nombre": "Steve Goodfriend",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2000
+        }
+      ]
+    },
+    {
+      "nombre": "David Pajo",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 1995
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "El único fijo es Brian McMahan. Los años son aproximados: salen de los discos en que figura cada uno. No encontramos qué toca David Pajo.",
+  "discoClave": {
+    "disco": "for-carnation-disco",
+    "explicacion": "El único álbum pensado como tal. Un año de grabación en varios estudios para que parezca que casi nadie está tocando.[^wp-for-carnation-disco]"
+  },
+  "etapas": [
+    {
+      "titulo": "Después de Slint",
+      "desde": 1994,
+      "hasta": 1997,
+      "texto": "McMahan se vuelve a juntar con Pajo y Britt Walford para revivir Slint. No funciona, pero de ahí sale otra banda. Pasan músicos de Tortoise y salen dos discos cortos, *Fight Songs* y *Marshmallows*, reunidos en *Promised Works*.[^dga-the-for-carnation][^wp-the-for-carnation]",
+      "discos": []
+    },
+    {
+      "titulo": "El disco",
+      "desde": 1998,
+      "hasta": 2000,
+      "texto": "Entre julio de 1998 y julio de 1999 graban con otra formación el álbum que lleva el nombre de la banda.[^wp-for-carnation-disco]",
+      "discos": [
+        "for-carnation-disco"
+      ]
+    },
+    {
+      "titulo": "Silencio",
+      "desde": 2001,
+      "hasta": null,
+      "texto": "En diciembre de 2009 volvieron a tocar en el festival All Tomorrow's Parties, en Inglaterra. No hubo más discos.[^wp-the-for-carnation]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/7LMO4vkA2xYpGYbzsggPbk",
+  "ids": {
+    "musicbrainz": "f3b9bb88-e82a-44e0-9f81-ae3acd4f8436",
+    "wikipedia": "The_For_Carnation"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-the-for-carnation",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-the-for-carnation",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-the-for-carnation",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

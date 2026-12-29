@@ -1,0 +1,169 @@
+{
+  "id": "the-quiet-lamb",
+  "titulo": "The Quiet Lamb",
+  "credito": "Her Name Is Calla",
+  "lideres": [
+    "her-name-is-calla"
+  ],
+  "enfoque": "voz",
+  "grabacion": {
+    "desde": 2010,
+    "hasta": 2010,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2010,
+    "detalle": "2010"
+  },
+  "sello": "Denovali",
+  "catalogo": "den65",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "Tom Morris",
+    "Adam Weikert"
+  ],
+  "ingenieria": "Tom Morris y Adam Weikert",
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Tom Morris",
+      "instrumento": "voz, guitarra, banjo, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Adam Weikert",
+      "instrumento": "batería, piano, contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Love",
+      "instrumento": "bajo, contrabajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Thom Corah",
+      "instrumento": "trombón, armónica, piano"
+    },
+    {
+      "musico": null,
+      "nombre": "Sophie Green",
+      "instrumento": "violín, percusión"
+    },
+    {
+      "musico": null,
+      "nombre": "Nicole Robson",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "David Dhonau",
+      "instrumento": "violonchelo"
+    },
+    {
+      "musico": null,
+      "nombre": "Ola Szmidt",
+      "instrumento": "flauta"
+    }
+  ],
+  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
+  "sonido": "restos-de-cancion",
+  "comentario": [
+    "\"Pour More Oil\" fue la más conocida: arranca en susurro y termina en incendio. \"Condor and River\" ocupa diecisiete minutos y tarda casi todos en mostrarse. Cierra una suite en tres partes, \"The Union\", que se va alejando a pie."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/0lNjsqvJUN3Vxo9szDs57H"
+  },
+  "ids": {
+    "musicbrainz": "e5b78f14-7ab7-42c6-8453-129ee7c8b326",
+    "discogsMaster": "285504"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da septiembre, Bandcamp el 22 de octubre y Wikipedia el 8 de noviembre. Dejamos solo el año."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "dg-the-quiet-lamb",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "bc-the-quiet-lamb",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-her-name-is-calla",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    },
+    {
+      "fuente": "wp-her-name-is-calla",
+      "acceso": "completa",
+      "aporta": "El lugar del disco en la historia de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Moss Giant",
+      "duracion": 313
+    },
+    {
+      "titulo": "A Blood Promise",
+      "duracion": 367
+    },
+    {
+      "titulo": "Pour More Oil",
+      "duracion": 445
+    },
+    {
+      "titulo": "Interval One",
+      "duracion": 153
+    },
+    {
+      "titulo": "Condor and River",
+      "duracion": 1026
+    },
+    {
+      "titulo": "Long Grass",
+      "duracion": 370
+    },
+    {
+      "titulo": "Homecoming",
+      "duracion": 143
+    },
+    {
+      "titulo": "Thief",
+      "duracion": 360
+    },
+    {
+      "titulo": "Interval Two",
+      "duracion": 188
+    },
+    {
+      "titulo": "The Union, Part 1: I Worship a Golden Sun",
+      "duracion": 409
+    },
+    {
+      "titulo": "The Union, Part 2: Recidivist",
+      "duracion": 490
+    },
+    {
+      "titulo": "The Union, Part 3: Into the West",
+      "duracion": 278
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "d2994e32-630d-48e8-b8f5-3a78195a232c",
+  "portada": "https://dn710008.ca.archive.org/0/items/mbid-d2994e32-630d-48e8-b8f5-3a78195a232c/mbid-d2994e32-630d-48e8-b8f5-3a78195a232c-37280594783_thumb250.jpg"
+}

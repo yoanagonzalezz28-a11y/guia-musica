@@ -1,0 +1,81 @@
+{
+  "id": "kwoon",
+  "nombre": "Kwoon",
+  "enfoque": "voz",
+  "ciudad": "París",
+  "pais": "Francia",
+  "actividad": [
+    {
+      "desde": 2005,
+      "hasta": 2015
+    },
+    {
+      "desde": 2020,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "deshielo",
+    "restos-de-cancion"
+  ],
+  "resumen": "El proyecto de Sandy Lavallart, mitad cuento infantil y mitad cohete. Tocó en volcanes, en un faro en medio del mar y hasta mandó una guitarra a la estratósfera.",
+  "integrantes": [
+    {
+      "nombre": "Sandy Lavallart",
+      "instrumento": "voz, guitarra, composición",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "En la primera etapa tocaron también Nicolas Foucaud, Katia Jacob y Grégoire Galichet. No encontramos sus años ni sus instrumentos confirmados.",
+  "discoClave": {
+    "disco": "unplugged-from-the-moon",
+    "explicacion": "Sus temas de siempre, sin electricidad: donde había guitarras ahora hay cuerdas, piano y coros.[^bc-unplugged-from-the-moon]"
+  },
+  "etapas": [
+    {
+      "titulo": "I Lived on the Moon",
+      "desde": 2005,
+      "hasta": 2015,
+      "texto": "El videoclip animado de ese tema, dirigido por Yannick Puig, pasa el millón de vistas y arma una banda alrededor de Lavallart. Sacan tres discos y paran en 2015.[^wpfr-kwoon]",
+      "discos": []
+    },
+    {
+      "titulo": "Lugares imposibles",
+      "desde": 2020,
+      "hasta": null,
+      "texto": "Vuelve solo, filmando conciertos en los volcanes de Lanzarote y en el faro de Tévennec. En 2025 publica *Odyssey* y, a fin de año, el disco acústico.[^wpfr-kwoon][^bc-unplugged-from-the-moon]",
+      "discos": [
+        "unplugged-from-the-moon"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1ctreRQSlu47UoP3po9zd2",
+  "ids": {
+    "musicbrainz": "da2c5d58-5e5b-41d8-9c14-2bee47394644"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-kwoon",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-unplugged-from-the-moon",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-unplugged-from-the-moon",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

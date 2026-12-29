@@ -56,8 +56,14 @@
   ],
   "discoteca": true,
   "spotify": {
-    "estado": "verificado",
-    "url": "https://open.spotify.com/album/4ontnX151DTtKOhjZaZEDI"
+    "estado": "fuera",
+    "motivo": "Está en Spotify, pero no se puede escuchar desde Argentina. El link abre el Bandcamp de la banda.",
+    "alternativas": [
+      {
+        "url": "https://mybshwll.bandcamp.com/album/i-was-here-for-a-moment-then-i-was-gone",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "b69742dc-0892-43e1-babd-98450aa91b98",

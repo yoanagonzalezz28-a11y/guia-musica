@@ -1,0 +1,164 @@
+{
+  "id": "isis",
+  "nombre": "Isis",
+  "enfoque": "voz",
+  "alias": [
+    "ISIS"
+  ],
+  "ciudad": "Boston",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1997,
+      "hasta": 2010
+    }
+  ],
+  "sonidos": [
+    "gravedad",
+    "marea"
+  ],
+  "resumen": "Tomaron el peso de Neurosis y lo fueron llenando de agua, luz y melodía. La voz de Aaron Turner es un gruñido que con los años aprende a cantar.",
+  "integrantes": [
+    {
+      "nombre": "Aaron Turner",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2010
+        }
+      ]
+    },
+    {
+      "nombre": "Jeff Caxide",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2010
+        }
+      ]
+    },
+    {
+      "nombre": "Aaron Harris",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2010
+        }
+      ]
+    },
+    {
+      "nombre": "Michael Gallagher",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2010
+        }
+      ]
+    },
+    {
+      "nombre": "Bryant Clifford Meyer",
+      "instrumento": "teclados, guitarra, voz",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2010
+        }
+      ]
+    },
+    {
+      "nombre": "Chris Mereschuk",
+      "instrumento": "electrónica, voz",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 1998
+        }
+      ]
+    },
+    {
+      "nombre": "Randy Larsen",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 1998
+        }
+      ]
+    },
+    {
+      "nombre": "Jay Randall",
+      "instrumento": "electrónica, voz",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 1999
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "En 2018 los cinco volvieron a tocar una sola noche, con el nombre Celestial, en homenaje al bajista Caleb Scofield.",
+  "discoClave": {
+    "disco": "oceanic",
+    "explicacion": "El que juntó a los metaleros con los oyentes de post-rock. Pitchfork lo eligió entre los mejores de 2002.[^wp-isis]"
+  },
+  "etapas": [
+    {
+      "titulo": "Señales",
+      "desde": 1997,
+      "hasta": 2001,
+      "texto": "Nacen en Boston, y Turner los edita en su propio sello, Hydra Head. Tras varios EP y cambios de gente queda la formación definitiva, que graba *Celestial*.[^wp-isis][^wp-celestial]",
+      "discos": [
+        "celestial"
+      ]
+    },
+    {
+      "titulo": "El mar y la torre",
+      "desde": 2002,
+      "hasta": 2005,
+      "texto": "*Oceanic* abre el sonido. En 2003 se mudan a Los Ángeles y ahí escriben *Panopticon*, sobre la vigilancia, a partir de Bentham y Foucault.[^wp-oceanic][^wp-panopticon]",
+      "discos": [
+        "oceanic",
+        "panopticon"
+      ]
+    },
+    {
+      "titulo": "El final a tiempo",
+      "desde": 2006,
+      "hasta": 2010,
+      "texto": "Un disco que a ellos mismos no los convence, y otro muy trabajado con el que entran por primera vez en el Billboard 200. En 2010 se separan: ya habían hecho y dicho todo lo que querían.[^wp-in-the-absence-of-truth][^wp-wavering-radiant][^dga-isis]",
+      "discos": [
+        "in-the-absence-of-truth",
+        "wavering-radiant"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2vsXeWGC8rILp3rpSN2Fyk",
+  "ids": {
+    "musicbrainz": "5e521e8c-0ab2-44c4-8fd8-14d8d3321265",
+    "wikipedia": "Isis_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-isis",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-isis",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-isis",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

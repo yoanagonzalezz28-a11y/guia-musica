@@ -1,0 +1,151 @@
+{
+  "id": "oceanic",
+  "titulo": "Oceanic",
+  "credito": "Isis",
+  "lideres": [
+    "isis"
+  ],
+  "enfoque": "voz",
+  "grabacion": {
+    "desde": 2002,
+    "hasta": 2002,
+    "detalle": "Abril y mayo de 2002"
+  },
+  "edicion": {
+    "anio": 2002,
+    "detalle": "17 de septiembre de 2002"
+  },
+  "sello": "Ipecac",
+  "catalogo": "IPC-32",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "Isis",
+    "Matt Bayles"
+  ],
+  "ingenieria": "Matt Bayles",
+  "estudios": [
+    "Fort Apache, Cambridge",
+    "New Alliance, Boston"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Aaron Turner",
+      "instrumento": "voz, guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Gallagher",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Jeff Caxide",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Aaron Harris",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Bryant Clifford Meyer",
+      "instrumento": "teclados, guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Maria Christopher",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Ayal Naor"
+    }
+  ],
+  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados. No encontramos qué toca Ayal Naor.",
+  "sonido": "gravedad",
+  "comentario": [
+    "Cuenta la historia de un hombre que termina hundiéndose en el mar, casi sin que se entiendan las palabras. \"The Beginning and the End\" y \"Weight\" crecen en olas, y ahí aparece la voz de Maria Christopher, de 27, como una luz al fondo."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7nPuRXsCOksb1n6l2y8gHt"
+  },
+  "ids": {
+    "musicbrainz": "2426e089-b3e2-3513-b43e-f1b73fb54e60",
+    "discogsMaster": "25792",
+    "wikidata": "Q1130832",
+    "wikipedia": "Oceanic_(Isis_album)"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "MusicBrainz da el 13 de septiembre de 2002. Seguimos a Wikipedia."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-oceanic",
+      "acceso": "completa",
+      "aporta": "Grabación, edición y recepción del disco."
+    },
+    {
+      "fuente": "dg-oceanic",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-isis",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "The Beginning and the End",
+      "duracion": 482
+    },
+    {
+      "titulo": "The Other",
+      "duracion": 435
+    },
+    {
+      "titulo": "False Light",
+      "duracion": 462
+    },
+    {
+      "titulo": "Carry",
+      "duracion": 406
+    },
+    {
+      "titulo": "-",
+      "duracion": 126
+    },
+    {
+      "titulo": "Maritime",
+      "duracion": 183
+    },
+    {
+      "titulo": "Weight",
+      "duracion": 646
+    },
+    {
+      "titulo": "From Sinking",
+      "duracion": 504
+    },
+    {
+      "titulo": "Hym",
+      "duracion": 554
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "f3dd4cc6-ca5c-4391-843d-ec986dc7caf5",
+  "portada": "https://dn720704.ca.archive.org/0/items/mbid-33a06c87-5298-4804-9ea6-73ef4133fd30/mbid-33a06c87-5298-4804-9ea6-73ef4133fd30-31868030685_thumb250.jpg"
+}

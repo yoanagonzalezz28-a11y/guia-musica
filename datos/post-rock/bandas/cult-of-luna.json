@@ -1,0 +1,204 @@
+{
+  "id": "cult-of-luna",
+  "nombre": "Cult of Luna",
+  "enfoque": "voz",
+  "alias": [
+    "Cult Of Luna"
+  ],
+  "ciudad": "Umeå",
+  "pais": "Suecia",
+  "actividad": [
+    {
+      "desde": 1998,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "gravedad",
+    "marea"
+  ],
+  "resumen": "Siete u ocho personas del norte de Suecia, a veces con dos baterías, moviendo bloques enormes de sonido. Cada disco tiene un paisaje: el campo, la ciudad, el espacio.",
+  "integrantes": [
+    {
+      "nombre": "Johannes Persson",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Magnus Lindberg",
+      "instrumento": "guitarra, percusión",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Klas Rydberg",
+      "instrumento": "voz",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Erik Olofsson",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2014
+        }
+      ]
+    },
+    {
+      "nombre": "Andreas Johansson",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Thomas Hedlund",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Fredrik Kihlberg",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Anders Teglund",
+      "instrumento": "teclados, electrónica",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2013
+        }
+      ]
+    },
+    {
+      "nombre": "Kristian Karlsson",
+      "instrumento": "teclados, electrónica, voz",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Marco Hildén",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Axel Stattin",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2002
+        }
+      ]
+    },
+    {
+      "nombre": "Fredrik Renström",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 1999
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "somewhere-along-the-highway",
+    "explicacion": "Un disco sobre la soledad de los hombres, grabado casi en vivo en un granero. Tiene la furia de siempre y también silencio y aire frío.[^wp-somewhere-along-the-highway]"
+  },
+  "etapas": [
+    {
+      "titulo": "La salida del hardcore",
+      "desde": 1998,
+      "hasta": 2005,
+      "texto": "Se arman con los restos de Eclipse, una banda de hardcore de Umeå. *Salvation* es el que los hace conocidos.[^wp-cult-of-luna]",
+      "discos": [
+        "salvation"
+      ]
+    },
+    {
+      "titulo": "El granero",
+      "desde": 2006,
+      "hasta": 2011,
+      "texto": "Graban una semana en un granero de madera de ocho lados. Dos años después sale *Eternal Kingdom*, que también tuvo libro y audiolibro.[^wp-somewhere-along-the-highway][^wp-cult-of-luna]",
+      "discos": [
+        "somewhere-along-the-highway"
+      ]
+    },
+    {
+      "titulo": "La ciudad y el espacio",
+      "desde": 2012,
+      "hasta": 2018,
+      "texto": "Vuelven tras cinco años con *Vertikal*, inspirado en *Metrópolis*, de Fritz Lang. Después viajan al espacio con la cantante estadounidense Julie Christmas.[^wp-vertikal][^wp-mariner]",
+      "discos": [
+        "vertikal",
+        "mariner"
+      ]
+    },
+    {
+      "titulo": "Sello propio",
+      "desde": 2019,
+      "hasta": null,
+      "texto": "Siguen con *A Dawn to Fear* y *The Long Road North*, y arman su sello, Red Creek.[^wp-cult-of-luna]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/7E7fJJpdVgr1F3pfAfRtHe",
+  "ids": {
+    "musicbrainz": "d347406f-839d-4423-9a28-188939282afa",
+    "wikipedia": "Cult_of_Luna"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-cult-of-luna",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-cult-of-luna",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

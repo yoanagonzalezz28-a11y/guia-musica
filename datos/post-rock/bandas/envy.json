@@ -1,0 +1,170 @@
+{
+  "id": "envy",
+  "nombre": "Envy",
+  "enfoque": "voz",
+  "ciudad": "Tokio",
+  "pais": "Japón",
+  "actividad": [
+    {
+      "desde": 1992,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "calma-armada",
+    "gravedad"
+  ],
+  "resumen": "Una banda de hardcore que un día dejó crecer los silencios. Tetsuya Fukagawa pasa del recitado al grito en japonés, y detrás las guitarras suben como en un disco de Mono.",
+  "etiqueta": "Vienen del screamo y nunca dejaron de gritar. Lo que comparten con el post-rock es la forma: calma larga, subida y descarga.[^wp-envy]",
+  "integrantes": [
+    {
+      "nombre": "Tetsuya Fukagawa",
+      "instrumento": "voz, programación",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 2016
+        },
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Nobukata Kawai",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Manabu Nakagawa",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Masahiro Tobita",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 2018
+        }
+      ]
+    },
+    {
+      "nombre": "Dairoku Seki",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 2018
+        }
+      ]
+    },
+    {
+      "nombre": "Daichi Takasugi",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2003
+        }
+      ]
+    },
+    {
+      "nombre": "Tsuyoshi Yoshitake",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Yoshimitsu Taki",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Hiroki Watanabe",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "insomniac-doze",
+    "explicacion": "El punto justo entre las dos bandas que son: la que grita y la que espera. \"The Unknown Glow\" dura un cuarto de hora y ninguna de las dos gana.[^wp-insomniac-doze]"
+  },
+  "etapas": [
+    {
+      "titulo": "Hardcore",
+      "desde": 1992,
+      "hasta": 2002,
+      "texto": "Empiezan como Blind Justice y toman el nombre Envy en 1995. En esos años son una referencia del screamo.[^dga-envy][^wp-envy]",
+      "discos": []
+    },
+    {
+      "titulo": "Más espacio",
+      "desde": 2003,
+      "hasta": 2015,
+      "texto": "*A Dead Sinking Story* ya respira distinto y es el único que grabaron con tres guitarras. *Insomniac Doze* se acerca de lleno al post-rock. Los editan Temporary Residence, el sello de Explosions in the Sky, y Rock Action, el de Mogwai.[^wp-a-dead-sinking-story][^wp-insomniac-doze][^wp-envy]",
+      "discos": [
+        "a-dead-sinking-story",
+        "insomniac-doze"
+      ]
+    },
+    {
+      "titulo": "Otra formación",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "Fukagawa se va en 2016 y reaparece por sorpresa en el escenario en abril de 2018, ya con guitarristas y baterista nuevos. El último disco es *Eunoia*, de 2024.[^wp-envy]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0CfjW2VuMdrhWodHtG7DWi",
+  "ids": {
+    "musicbrainz": "8c4519da-59e7-44b5-868d-350dffb30b51",
+    "wikipedia": "Envy_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-envy",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-envy",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-envy",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

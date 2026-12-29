@@ -1,0 +1,133 @@
+{
+  "id": "shels",
+  "nombre": "*shels",
+  "enfoque": "voz",
+  "alias": [
+    "shels"
+  ],
+  "ciudad": "Londres",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 2003,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "gravedad",
+    "marea"
+  ],
+  "resumen": "Metal pesado con trompeta y cielo abierto. La mitad británica y la mitad californiana se notan: hay barro y también mucho sol.",
+  "integrantes": [
+    {
+      "nombre": "Mehdi Safa",
+      "instrumento": "voz, guitarra, teclados",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Tom Harriman",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Arif Driessen",
+      "instrumento": "trompeta",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2011
+        }
+      ]
+    },
+    {
+      "nombre": "Simon Maine",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Phil Maine",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Dave Robinson",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": 2008
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Safa escribe toda la música y toca con quien esté disponible: dice que no son una banda en el sentido tradicional. Los nombres son los de la gira de 2007 y los créditos de 2011.",
+  "discoClave": {
+    "disco": "plains-of-the-purple-buffalo",
+    "explicacion": "El más ancho: trece temas que pasan del rugido a la siesta, con la trompeta de Arif Driessen señalando el horizonte.[^dg-plains-of-the-purple-buffalo]"
+  },
+  "etapas": [
+    {
+      "titulo": "Después de Mahumodo",
+      "desde": 2003,
+      "hasta": 2007,
+      "texto": "Safa y Harriman venían de tocar en Mahumodo, y el nombre sale de un EP de esa banda. *Sea of the Dying Dhow* quedó entre los discos del año de la revista Rock Sound.[^wp-shels]",
+      "discos": [
+        "sea-of-the-dying-dhow"
+      ]
+    },
+    {
+      "titulo": "Las llanuras",
+      "desde": 2008,
+      "hasta": null,
+      "texto": "El segundo tarda cuatro años y Safa lo produce en su estudio de California. No encontramos discos posteriores.[^bc-plains-of-the-purple-buffalo][^wp-shels]",
+      "discos": [
+        "plains-of-the-purple-buffalo"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0Ivm3PYwfVFeq2trxYqLi2",
+  "ids": {
+    "musicbrainz": "b6553107-4d02-4248-982b-354cca3b1cfe",
+    "wikipedia": "*shels"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-shels",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-shels",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-plains-of-the-purple-buffalo",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

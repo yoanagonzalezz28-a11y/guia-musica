@@ -1,0 +1,130 @@
+{
+  "id": "rodan",
+  "nombre": "Rodan",
+  "enfoque": "voz",
+  "ciudad": "Louisville",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1992,
+      "hasta": 1995
+    }
+  ],
+  "sonidos": [
+    "calma-armada",
+    "aristas"
+  ],
+  "resumen": "Un solo disco y una sombra larguísima. Tomaron la calma tensa de sus vecinos Slint y le pusieron más nervio, más voces y más choque.",
+  "etiqueta": "También se los ubica en el post-hardcore y el math rock. El libro *Fearless*, de Jeanette Leech, los cuenta como parte de la escena de Louisville que dio forma al post-rock.[^wp-rodan]",
+  "integrantes": [
+    {
+      "nombre": "Jeff Mueller",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Jason Noble",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Tara Jane O'Neil",
+      "instrumento": "bajo, voz",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Kevin Coultas",
+      "instrumento": "batería, voz",
+      "periodos": [
+        {
+          "desde": 1993,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Jon Cook",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1992
+        }
+      ]
+    },
+    {
+      "nombre": "John Weiss",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 1992
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "rusty",
+    "explicacion": "Es el único. Va del susurro con cuerdas al grito en el mismo lado, y quedó como uno de los clásicos tempranos del género.[^wp-rodan]"
+  },
+  "etapas": [
+    {
+      "titulo": "Aviary",
+      "desde": 1992,
+      "hasta": 1993,
+      "texto": "Mueller y Noble se conocen en la secundaria. Después de dos bateristas que duran poco llega Kevin Coultas, y graban una maqueta, *Aviary*.[^wp-rodan]",
+      "discos": []
+    },
+    {
+      "titulo": "Rusty",
+      "desde": 1994,
+      "hasta": 1995,
+      "texto": "Regraban seis temas de esa maqueta con Bob Weston. Actúan en una película de carretera, *Half-Cocked*, graban para John Peel y se separan.[^wp-rodan][^wp-rusty]",
+      "discos": [
+        "rusty"
+      ]
+    },
+    {
+      "titulo": "Las ramas",
+      "desde": 1995,
+      "hasta": null,
+      "texto": "De ahí salen June of 44, Shipping News, The Sonora Pine y parte de Rachel's. Noble murió en 2012 y Cook, en 2013. Noble había ayudado a preparar *Fifteen Quiet Years*, la recopilación de lo que faltaba.[^wp-rodan]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/7mbHdIVGBTlLC80ngEFJAI",
+  "ids": {
+    "musicbrainz": "1e9250c4-46d2-48f1-b7c7-5f1c0a6b1abd",
+    "wikipedia": "Rodan_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-rodan",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-rodan",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

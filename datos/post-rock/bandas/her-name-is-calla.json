@@ -1,0 +1,149 @@
+{
+  "id": "her-name-is-calla",
+  "nombre": "Her Name Is Calla",
+  "enfoque": "voz",
+  "ciudad": "Leicester",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 2004,
+      "hasta": 2019
+    },
+    {
+      "desde": 2022,
+      "hasta": 2022
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "madera-y-arco"
+  ],
+  "resumen": "Una voz frágil, un violín, un trombón y la sensación de que alguien está por contar algo terrible. Cuando la música estalla, no alivia: arrasa.",
+  "integrantes": [
+    {
+      "nombre": "Tom Morris",
+      "instrumento": "voz, guitarra, teclados, banjo",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2019
+        }
+      ]
+    },
+    {
+      "nombre": "Adam Weikert",
+      "instrumento": "batería, piano, contrabajo, voz",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2019
+        }
+      ]
+    },
+    {
+      "nombre": "Thom Corah",
+      "instrumento": "trombón, teclados",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2019
+        }
+      ]
+    },
+    {
+      "nombre": "Sophie Green",
+      "instrumento": "violín",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2014
+        }
+      ]
+    },
+    {
+      "nombre": "Michael Love",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Tiernan Welch",
+      "instrumento": "bajo, voz",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": 2019
+        }
+      ]
+    },
+    {
+      "nombre": "Anja Madhvani",
+      "instrumento": "violín, voz",
+      "periodos": [
+        {
+          "desde": 2014,
+          "hasta": 2019
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "the-quiet-lamb",
+    "explicacion": "Setenta y cinco minutos sin apuro, con un tema de diecisiete en el centro. NME lo llamó música \"masiva y pastoralmente apocalíptica\".[^wp-her-name-is-calla]"
+  },
+  "etapas": [
+    {
+      "titulo": "La herencia",
+      "desde": 2004,
+      "hasta": 2009,
+      "texto": "Tocan junto a Maybeshewill y Cult of Luna, y sacan *The Heritage*: seis temas, más de cincuenta minutos. Los contrata el sello alemán Denovali.[^wp-her-name-is-calla]",
+      "discos": []
+    },
+    {
+      "titulo": "El cordero",
+      "desde": 2010,
+      "hasta": 2013,
+      "texto": "*The Quiet Lamb* les lleva un año entre grabación y mezcla. Es el que más lejos llega.[^bc-the-quiet-lamb][^wp-her-name-is-calla]",
+      "discos": [
+        "the-quiet-lamb"
+      ]
+    },
+    {
+      "titulo": "Despedida",
+      "desde": 2014,
+      "hasta": 2022,
+      "texto": "Después de una pausa difícil publican *Navigator*. Anuncian el final en 2019, y tocan por última vez en Londres el mismo día en que sale *Animal Choir*. Hubo una reunión de una noche en el festival ArcTanGent de 2022.[^wp-her-name-is-calla]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5T4PUHbhqRuBnNXE0GJeUy",
+  "ids": {
+    "musicbrainz": "65f58749-a46b-412c-8a2c-b22ad3bb9242",
+    "wikipedia": "Her_Name_Is_Calla"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-her-name-is-calla",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-her-name-is-calla",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-the-quiet-lamb",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

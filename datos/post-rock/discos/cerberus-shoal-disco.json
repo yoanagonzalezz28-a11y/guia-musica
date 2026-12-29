@@ -1,0 +1,123 @@
+{
+  "id": "cerberus-shoal-disco",
+  "titulo": "Cerberus Shoal",
+  "credito": "Cerberus Shoal",
+  "lideres": [
+    "cerberus-shoal"
+  ],
+  "enfoque": "voz",
+  "grabacion": {
+    "desde": 1995,
+    "hasta": 1995,
+    "detalle": "Comienzos de 1995"
+  },
+  "edicion": {
+    "anio": 1995,
+    "detalle": "1995"
+  },
+  "sello": "Stella White",
+  "catalogo": "SW-1",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "ingenieria": "Cerberus Shoal y Daniel Lewis",
+  "estudios": [
+    "Demo Dan's 4th St., Bangor"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Chriss Sutherland",
+      "instrumento": "bajo, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Caleb Mulkerin",
+      "instrumento": "guitarra, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Josh Ogden",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Tom Rogers",
+      "instrumento": "batería"
+    }
+  ],
+  "sonido": "calma-armada",
+  "comentario": [
+    "Guitarras de vidrio, frases dichas a media voz y explosiones embarradas. \"Rain\" abre sin aviso, \"Daddy as Seen From Bar Harbor\" se toma once minutos. Se nota lo que escuchaban, y también que tenían un baterista fuera de serie."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/6sCAWatXfVGr91RtSs2Guq"
+  },
+  "ids": {
+    "musicbrainz": "f2bc9958-980e-32dd-a083-0615849aede1",
+    "discogsMaster": "188049"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "La última pista de la edición de 2004 incluye un silencio y un tema escondido."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "dg-cerberus-shoal-disco",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "sc-cerberus-shoal",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-cerberus-shoal",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    },
+    {
+      "fuente": "wp-cerberus-shoal",
+      "acceso": "completa",
+      "aporta": "El lugar del disco en la historia de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Rain",
+      "duracion": 164
+    },
+    {
+      "titulo": "Daddy as Seen From Bar Harbor",
+      "duracion": 685
+    },
+    {
+      "titulo": "Elena",
+      "duracion": 296
+    },
+    {
+      "titulo": "Change",
+      "duracion": 451
+    },
+    {
+      "titulo": "Breakaway Cable Terminal",
+      "duracion": 384
+    },
+    {
+      "titulo": "Rain",
+      "duracion": 2353
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "0274688f-9238-47a3-8977-7f75a73b9c16",
+  "portada": "https://dn721804.ca.archive.org/0/items/mbid-0274688f-9238-47a3-8977-7f75a73b9c16/mbid-0274688f-9238-47a3-8977-7f75a73b9c16-37232557317_thumb250.jpg"
+}

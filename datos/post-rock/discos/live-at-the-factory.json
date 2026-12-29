@@ -50,16 +50,48 @@
     "estado": "verificado",
     "url": "https://open.spotify.com/album/2mU9iowNHpImDSIQIGfjJh"
   },
-  "ids": {},
+  "ids": {
+    "musicbrainz": "5aebd31e-5dd0-42d7-a101-8440a0543e84"
+  },
   "discrepancias": [],
   "respaldo": [
     {
       "fuente": "dg-live-at-the-factory",
       "acceso": "completa",
       "aporta": "Edición del disco."
+    },
+    {
+      "fuente": "mb-city-of-the-sun",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
     }
   ],
   "revision": {
     "estado": "borrador"
-  }
+  },
+  "temas": [
+    {
+      "titulo": "Explosions",
+      "duracion": 403
+    },
+    {
+      "titulo": "Everything",
+      "duracion": 281
+    },
+    {
+      "titulo": "Another Time",
+      "duracion": 360
+    },
+    {
+      "titulo": "Razon",
+      "duracion": 261
+    },
+    {
+      "titulo": "Second Sun",
+      "duracion": 453
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "d8d87f2a-7dc8-4ae9-8333-f66e6ee283de",
+  "portada": "https://dn710105.ca.archive.org/0/items/mbid-d8d87f2a-7dc8-4ae9-8333-f66e6ee283de/mbid-d8d87f2a-7dc8-4ae9-8333-f66e6ee283de-23306579327_thumb250.jpg"
 }

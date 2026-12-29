@@ -1,0 +1,115 @@
+{
+  "id": "unplugged-from-the-moon",
+  "titulo": "Unplugged from the Moon",
+  "credito": "Kwoon",
+  "lideres": [
+    "kwoon"
+  ],
+  "enfoque": "voz",
+  "grabacion": {
+    "desde": 2025,
+    "hasta": 2025,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2025,
+    "detalle": "2025"
+  },
+  "sello": "Edición propia",
+  "catalogo": null,
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "Sandy Lavallart"
+  ],
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Sandy Lavallart",
+      "instrumento": "composición, letras, producción"
+    }
+  ],
+  "personalNota": "No encontramos quién toca cada instrumento en este disco.",
+  "sonido": "deshielo",
+  "comentario": [
+    "Diez temas acústicos, casi todos de discos anteriores. \"Jayne\", \"Swan\" y \"Frozen Bird\" quedan más cerca de una nana que del rock. \"Chesslove\" es la única nueva."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7pialvP5WTGb8XKCKiC3Es"
+  },
+  "ids": {},
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "El Bandcamp de la banda da el 6 de octubre de 2025, y una reseña, el 5 de diciembre. Dejamos solo el año."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "dg-unplugged-from-the-moon",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "bc-unplugged-from-the-moon",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "bp-kwoon",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Last Paradise",
+      "duracion": 190
+    },
+    {
+      "titulo": "Jayne",
+      "duracion": 245
+    },
+    {
+      "titulo": "White Angels",
+      "duracion": 201
+    },
+    {
+      "titulo": "Swan",
+      "duracion": 213
+    },
+    {
+      "titulo": "Chesslove",
+      "duracion": 284
+    },
+    {
+      "titulo": "Great Escape",
+      "duracion": 297
+    },
+    {
+      "titulo": "Wark",
+      "duracion": 268
+    },
+    {
+      "titulo": "Life",
+      "duracion": 219
+    },
+    {
+      "titulo": "King of Sea",
+      "duracion": 239
+    },
+    {
+      "titulo": "Frozen Bird",
+      "duracion": 273
+    }
+  ],
+  "temasFuente": "Bandcamp",
+  "temasUrl": "https://kwoon.bandcamp.com/album/unplugged-from-the-moon"
+}

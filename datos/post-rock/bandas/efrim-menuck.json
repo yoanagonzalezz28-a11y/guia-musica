@@ -1,0 +1,87 @@
+{
+  "id": "efrim-menuck",
+  "nombre": "Efrim Manuel Menuck",
+  "enfoque": "voz",
+  "alias": [
+    "Efrim Menuck"
+  ],
+  "ciudad": "Montreal",
+  "pais": "Canadá",
+  "actividad": [
+    {
+      "desde": 1993,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "madera-y-arco"
+  ],
+  "resumen": "La mitad de lo que suena en Montreal pasó por sus manos: es fundador de Godspeed You! Black Emperor y de Silver Mt. Zion. Solo, cambia las guitarras por máquinas viejas y canta entre la estática.",
+  "integrantes": [
+    {
+      "nombre": "Efrim Menuck",
+      "instrumento": "voz, guitarra, piano, sintetizadores",
+      "periodos": [
+        {
+          "desde": 1993,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "pissing-stars",
+    "explicacion": "Nace de un recuerdo raro de su adolescencia: el romance de una presentadora de televisión con el hijo de un traficante de armas.[^bc-pissing-stars]"
+  },
+  "etapas": [
+    {
+      "titulo": "Godspeed",
+      "desde": 1994,
+      "hasta": 1999,
+      "texto": "Vuelve a Montreal después de criarse en Toronto y pasar años muy duros. En 1994 funda Godspeed con Mauro Pezzente y Mike Moya.[^wp-efrim-menuck]",
+      "discos": []
+    },
+    {
+      "titulo": "Aprender a cantar",
+      "desde": 1999,
+      "hasta": 2014,
+      "texto": "Con Silver Mt. Zion se anima a poner la voz, algo que al principio lo incomodaba. En 2011 saca su primer disco con nombre propio, *Plays \"High Gospel\"*.[^wp-efrim-menuck][^bc-pissing-stars]",
+      "discos": []
+    },
+    {
+      "titulo": "Solo con las máquinas",
+      "desde": 2015,
+      "hasta": null,
+      "texto": "*Pissing Stars* se graba entre 2016 y 2017, en lo que él describe como dos años muy malos. Después hizo discos a dúo con Kevin Doria y otros proyectos.[^bc-pissing-stars][^mb-efrim-menuck]",
+      "discos": [
+        "pissing-stars"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2qtpZJrS0nEgTtd6eiSIYy",
+  "ids": {
+    "musicbrainz": "ffc4b4d8-bb25-45a4-acc8-1493419d4ec2",
+    "wikipedia": "Efrim_Menuck"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-efrim-menuck",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-efrim-menuck",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-pissing-stars",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

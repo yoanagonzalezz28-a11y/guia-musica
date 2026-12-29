@@ -1,0 +1,181 @@
+{
+  "id": "silver-mt-zion",
+  "nombre": "Thee Silver Mt. Zion Memorial Orchestra",
+  "enfoque": "voz",
+  "alias": [
+    "Silver Mt. Zion",
+    "A Silver Mt. Zion",
+    "Thee Silver Mt. Zion Memorial Orchestra & Tra-La-La Band"
+  ],
+  "ciudad": "Montreal",
+  "pais": "Canadá",
+  "actividad": [
+    {
+      "desde": 1999,
+      "hasta": 2014
+    }
+  ],
+  "sonidos": [
+    "madera-y-arco",
+    "restos-de-cancion"
+  ],
+  "resumen": "Tres integrantes de Godspeed You! Black Emperor que querían aprender a escribir partituras y terminaron cantando a coro. Es la misma tormenta de Montreal, pero con palabras, y con una voz que se quiebra a propósito.",
+  "etiqueta": "El nombre cambia casi en cada disco. Acá usamos el último. Menuck dice que su lugar es el punk rock, no el post-rock.[^wp-silver-mt-zion]",
+  "integrantes": [
+    {
+      "nombre": "Efrim Menuck",
+      "instrumento": "voz, guitarra, piano",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2014
+        }
+      ]
+    },
+    {
+      "nombre": "Sophie Trudeau",
+      "instrumento": "violín, voz",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2014
+        }
+      ]
+    },
+    {
+      "nombre": "Thierry Amar",
+      "instrumento": "contrabajo, bajo, voz",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2014
+        }
+      ]
+    },
+    {
+      "nombre": "Jessica Moss",
+      "instrumento": "violín, voz",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2014
+        }
+      ]
+    },
+    {
+      "nombre": "Beckie Foon",
+      "instrumento": "violonchelo, voz",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Ian Ilavsky",
+      "instrumento": "guitarra, órgano, voz",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Scott Levine Gilmore",
+      "instrumento": "batería, guitarra, mandolina, voz",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2006
+        }
+      ]
+    },
+    {
+      "nombre": "Eric Craven",
+      "instrumento": "batería, voz",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "David Payant",
+      "instrumento": "batería, órgano, piano, voz",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2014
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "horses-in-the-sky",
+    "explicacion": "El primero con letra en todos los temas. \"God Bless Our Dead Marines\" va de la marcha al coro, y \"Hang On to Each Other\" se grabó junto a una fogata.[^wp-horses-in-the-sky]"
+  },
+  "etapas": [
+    {
+      "titulo": "Para Wanda",
+      "desde": 1999,
+      "hasta": 2000,
+      "texto": "Menuck quiere grabar algo para su perra Wanda, que murió mientras él estaba de gira con Godspeed. Llama a Trudeau y Amar y lo hacen en los descansos entre viajes. Es casi todo instrumental.[^wp-he-has-left-us-alone][^wp-silver-mt-zion]",
+      "discos": [
+        "he-has-left-us-alone"
+      ]
+    },
+    {
+      "titulo": "La orquesta",
+      "desde": 2001,
+      "hasta": 2004,
+      "texto": "Pasan de tres a seis y el nombre crece con ellos. Cada disco canta un poco más; en el tercero suman un coro de amigos para despedir los terrenos vacíos de Montreal.[^wp-born-into-trouble][^wp-this-is-our-punk-rock]",
+      "discos": [
+        "born-into-trouble",
+        "this-is-our-punk-rock"
+      ]
+    },
+    {
+      "titulo": "Todos cantan",
+      "desde": 2005,
+      "hasta": 2008,
+      "texto": "*Horses in the Sky* ya es un disco de canciones. Después llega el más eléctrico, *13 Blues for Thirteen Moons*, con temas probados antes en las giras.[^wp-horses-in-the-sky][^wp-13-blues]",
+      "discos": [
+        "horses-in-the-sky",
+        "13-blues"
+      ]
+    },
+    {
+      "titulo": "Quinteto",
+      "desde": 2009,
+      "hasta": 2014,
+      "texto": "Se van tres, entra David Payant en la batería y quedan cinco. Con esa formación graban los dos últimos.[^wp-kollaps-tradixionales][^wp-fuck-off-get-free]",
+      "discos": [
+        "kollaps-tradixionales",
+        "fuck-off-get-free"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0bRpSBtMd3stO4J6TWclMb",
+  "ids": {
+    "musicbrainz": "54a55229-e611-439f-928e-d89919ff9d29",
+    "wikipedia": "Thee_Silver_Mt._Zion_Memorial_Orchestra"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-silver-mt-zion",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-silver-mt-zion",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

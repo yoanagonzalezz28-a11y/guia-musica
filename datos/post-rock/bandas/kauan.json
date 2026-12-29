@@ -1,0 +1,178 @@
+{
+  "id": "kauan",
+  "nombre": "Kauan",
+  "enfoque": "voz",
+  "alias": [
+    "KAUAN"
+  ],
+  "ciudad": "Cheliábinsk",
+  "pais": "Rusia",
+  "actividad": [
+    {
+      "desde": 2005,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "gravedad",
+    "deshielo"
+  ],
+  "resumen": "Una banda nacida en los Urales que canta en finés, porque a Anton Belov le gustaba cómo sonaba y casi nadie lo iba a entender. Kauan significa \"por mucho tiempo\", y así tocan.",
+  "integrantes": [
+    {
+      "nombre": "Anton Belov",
+      "instrumento": "voz, guitarra, teclados, programación",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Alina Belova",
+      "instrumento": "teclados, voz",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Niko Salminen",
+      "instrumento": "bajo, voz",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Kristian Merilahti",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Helena Dumell",
+      "instrumento": "viola",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Alexander Borovikh",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Lubov Mushnikova",
+      "instrumento": "violín",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2011
+        }
+      ]
+    },
+    {
+      "nombre": "Alex Vynogradoff",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": 2021
+        }
+      ]
+    },
+    {
+      "nombre": "Anton Skrynnik",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": 2021
+        }
+      ]
+    },
+    {
+      "nombre": "Anatoly Gavrylov",
+      "instrumento": "viola",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": 2021
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "wayhome",
+    "explicacion": "Una sola pieza de cincuenta minutos partida en ocho, con viola y un coro de cámara. Habla de volver a casa, en cualquier sentido.[^bc-wayhome]"
+  },
+  "etapas": [
+    {
+      "titulo": "Metal del frío",
+      "desde": 2005,
+      "hasta": 2010,
+      "texto": "Empiezan mezclando folk, black y doom metal. Disco a disco se van aquietando, hasta que en *Aava tuulen maa* ya hay más neofolk y post-rock que metal.[^wp-kauan]",
+      "discos": []
+    },
+    {
+      "titulo": "Banda completa",
+      "desde": 2011,
+      "hasta": 2020,
+      "texto": "Belov arma una formación nueva con músicos de Ucrania. *Sorni Nai* cuenta, en un solo tema largo, el misterio del paso Diátlov, donde murieron unos excursionistas en 1959.[^wp-kauan]",
+      "discos": []
+    },
+    {
+      "titulo": "Finlandia",
+      "desde": 2021,
+      "hasta": null,
+      "texto": "Se mudan al país del idioma en el que cantaban y se instalan en Helsinki. Desde 2024 tocan con músicos de allá. *Wayhome* es el primer disco nuevo de esa etapa.[^wp-kauan][^bc-wayhome]",
+      "discos": [
+        "wayhome"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2QgzO1Z5XYu9zj3nOYsXUa",
+  "ids": {
+    "musicbrainz": "182430af-bc1c-4028-b2c8-37d77e0df225",
+    "wikipedia": "Kauan"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-kauan",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-kauan",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-wayhome",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

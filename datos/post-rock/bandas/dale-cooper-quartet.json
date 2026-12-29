@@ -1,0 +1,130 @@
+{
+  "id": "dale-cooper-quartet",
+  "nombre": "Dale Cooper Quartet & the Dictaphones",
+  "enfoque": "ambient",
+  "alias": [
+    "The Dale Cooper Quartet",
+    "Dale Cooper Quartet",
+    "Dale Cooper Quartet and the Dictaphones"
+  ],
+  "ciudad": "Brest",
+  "pais": "Francia",
+  "actividad": [
+    {
+      "desde": 2002,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "madrugada"
+  ],
+  "resumen": "Llevan el nombre del agente de *Twin Peaks*. Suena como si la banda del bar siguiera tocando después de que cerraron, con las sillas arriba de las mesas y algo raro en la cocina.",
+  "integrantes": [
+    {
+      "nombre": "Christophe Mevel",
+      "instrumento": "guitarra, electrónica",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Gael Loison",
+      "instrumento": "electrónica, teclados",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Yannick Martin",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Arnaud Le Gall",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": 2006
+        }
+      ]
+    },
+    {
+      "nombre": "Zalie Bellacicco",
+      "instrumento": "voz",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Krystian Sarrau",
+      "instrumento": "saxofón",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los instrumentos salen de una entrevista que los cuenta en conjunto, así que el reparto es aproximado. Los años son aproximados: salen de los discos en que figura cada uno. No encontramos qué toca Arnaud Le Gall.",
+  "discoClave": {
+    "disco": "parole-de-navarre",
+    "explicacion": "El primero. Cada tema es un cuarto de una casa, del altillo al pasillo, y ninguno tiene la luz prendida.[^bc-parole-de-navarre]"
+  },
+  "etapas": [
+    {
+      "titulo": "Una noche de improvisación",
+      "desde": 2002,
+      "hasta": 2006,
+      "texto": "Se juntan en Brest para una sola fecha, con una idea en la cabeza: la música de Angelo Badalamenti y la lentitud de Bohren. Graban durante tres años.[^twp-dale-cooper][^dg-parole-de-navarre]",
+      "discos": [
+        "parole-de-navarre"
+      ]
+    },
+    {
+      "titulo": "Denovali",
+      "desde": 2010,
+      "hasta": null,
+      "texto": "El sello alemán reedita el debut y publica los siguientes. Al núcleo se suman saxofón y voces invitadas.[^dn-dale-cooper][^twp-dale-cooper]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1WjkCFJWoH4Egyxo6kAdLD",
+  "ids": {
+    "musicbrainz": "6e76a626-3731-41d9-a759-1db24b797111"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-dale-cooper-quartet",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-parole-de-navarre",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-parole-de-navarre",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

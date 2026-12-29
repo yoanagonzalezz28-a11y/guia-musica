@@ -1,0 +1,117 @@
+{
+  "id": "fin-del-mundo",
+  "nombre": "Fin del Mundo",
+  "enfoque": "voz",
+  "ciudad": "Buenos Aires",
+  "pais": "Argentina",
+  "actividad": [
+    {
+      "desde": 2019,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "deshielo"
+  ],
+  "resumen": "Un cuarteto con raíces en la Patagonia que toca guitarras limpias, anchas, con viento. Canta poco y pone la voz bien atrás, como alguien que habla desde la otra punta de una playa.",
+  "integrantes": [
+    {
+      "nombre": "Lucía Masnatta",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Julieta Heredia",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Yanina Silva",
+      "instrumento": "bajo, coros",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Julieta \"Tita\" Limia",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2019,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "hicimos-crecer-un-bosque",
+    "explicacion": "El primero que pensaron como un disco entero. Suena más firme que los EP y se anima a más canciones.[^ih-fin-del-mundo-entrevista]"
+  },
+  "etapas": [
+    {
+      "titulo": "La pandemia y los EP",
+      "desde": 2019,
+      "hasta": 2022,
+      "texto": "Se juntan en 2019. Lucía y Julieta Heredia crecieron en el sur; Tita Limia y Julieta venían de tocar juntas en Boedo. Graban dos EP, uno en 2020 y otro en 2022, y una sesión para la radio KEXP, de Seattle, los hace conocidos afuera.[^rs-fin-del-mundo][^ih-fin-del-mundo]",
+      "discos": []
+    },
+    {
+      "titulo": "Hacia el mar",
+      "desde": 2023,
+      "hasta": null,
+      "texto": "El sello español Spinda junta los dos EP en *Todo va hacia el mar*. Hacen su primera gira europea y en 2024 tocan en Lollapalooza Argentina y sacan *Hicimos crecer un bosque*.[^bc-todo-va-hacia-el-mar][^ih-fin-del-mundo-entrevista][^bc-hicimos-crecer-un-bosque]",
+      "discos": [
+        "todo-va-hacia-el-mar",
+        "hicimos-crecer-un-bosque"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4PpMBcLg4QALOMjz0umVkn",
+  "ids": {
+    "musicbrainz": "c7a9b776-473e-4d28-965d-b45d933dac59"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-fin-del-mundo",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-todo-va-hacia-el-mar",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-hicimos-crecer-un-bosque",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-todo-va-hacia-el-mar",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-hicimos-crecer-un-bosque",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "id": "cerberus-shoal",
+  "nombre": "Cerberus Shoal",
+  "enfoque": "voz",
+  "ciudad": "Portland (Maine)",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1994,
+      "hasta": 2005
+    }
+  ],
+  "sonidos": [
+    "calma-armada",
+    "marea"
+  ],
+  "resumen": "Una comuna musical del noreste de Estados Unidos que cambiaba de piel en cada disco. Arrancó sonando a Slint y terminó en un folk de circo con acordeones y laúdes.",
+  "integrantes": [
+    {
+      "nombre": "Caleb Mulkerin",
+      "instrumento": "guitarra, voz, teclados",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Chriss Sutherland",
+      "instrumento": "bajo, voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Tom Rogers",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Josh Ogden",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1994,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Kristen Hedges",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 1997
+        }
+      ]
+    },
+    {
+      "nombre": "David Mulder",
+      "instrumento": "teclados, percusión",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 1998
+        }
+      ]
+    },
+    {
+      "nombre": "Thomas Kovacevic",
+      "instrumento": "guitarra, laúd, voz",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2001
+        }
+      ]
+    },
+    {
+      "nombre": "Tim Harbeson",
+      "instrumento": "teclados, trompeta, acordeón",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2001
+        }
+      ]
+    },
+    {
+      "nombre": "Eric LaPerna",
+      "instrumento": "percusión",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2001
+        }
+      ]
+    },
+    {
+      "nombre": "Colleen Kinsella",
+      "instrumento": "acordeón, voz",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Erin Davidson",
+      "instrumento": "bajo, guitarra, voz",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Karl Greenwald",
+      "instrumento": "voz, samples",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2005
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Es una selección de los que más tiempo estuvieron.",
+  "discoClave": {
+    "disco": "cerberus-shoal-disco",
+    "explicacion": "El primero y el más cercano a Louisville. Se sostiene en un bajo hondo y una batería que nunca cae donde uno espera.[^sc-cerberus-shoal]"
+  },
+  "etapas": [
+    {
+      "titulo": "Boston",
+      "desde": 1994,
+      "hasta": 1995,
+      "texto": "Son cuatro y toman el nombre de un viejo libro de poemas de estudiantes. Escriben el debut en un invierno en Boston y lo graban en Bangor, Maine.[^wp-cerberus-shoal][^dg-cerberus-shoal-disco]",
+      "discos": [
+        "cerberus-shoal-disco"
+      ]
+    },
+    {
+      "titulo": "Maine",
+      "desde": 1996,
+      "hasta": 2001,
+      "texto": "Dejan los gritos y se vuelven ambientales, con trompeta y órgano. *Homb*, de 1999, tuvo comparaciones con Pink Floyd, Popol Vuh y Godspeed.[^wp-cerberus-shoal]",
+      "discos": []
+    },
+    {
+      "titulo": "El circo",
+      "desde": 2002,
+      "hasta": 2005,
+      "texto": "Se mezclan con músicas de todas partes y terminan más cerca del folk que del rock. De la separación salen Big Blood y Fire on Fire.[^wp-cerberus-shoal]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/27EdOK5I704Ag4MR0SaEeM",
+  "ids": {
+    "musicbrainz": "fe598e48-59a0-4fac-8670-166e6553a947",
+    "wikipedia": "Cerberus_Shoal"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-cerberus-shoal",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-cerberus-shoal",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

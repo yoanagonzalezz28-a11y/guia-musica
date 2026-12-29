@@ -1,0 +1,100 @@
+{
+  "id": "a-swarm-of-the-sun",
+  "nombre": "A Swarm of the Sun",
+  "enfoque": "voz",
+  "ciudad": "Estocolmo",
+  "pais": "Suecia",
+  "actividad": [
+    {
+      "desde": 2007,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "gravedad",
+    "madrugada"
+  ],
+  "resumen": "Dos amigos de la infancia que hacen discos como quien construye una iglesia: despacio, con órganos, y pensando en la muerte.",
+  "integrantes": [
+    {
+      "nombre": "Erik Nilsson",
+      "instrumento": "guitarra, piano, órgano",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jakob Berglund",
+      "instrumento": "voz, sintetizadores",
+      "periodos": [
+        {
+          "desde": 2007,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "La banda son ellos dos. En los discos y en vivo tocan, entre otros, Anders Carlström en bajo y Karl Daniel Lidén en batería.",
+  "discoClave": {
+    "disco": "an-empire",
+    "explicacion": "Seis temas y más de una hora. Una voz casi hablada, un órgano de iglesia y, cuando ya no parecía posible, la banda entera.[^bc-an-empire]"
+  },
+  "etapas": [
+    {
+      "titulo": "Sello propio",
+      "desde": 2007,
+      "hasta": 2014,
+      "texto": "Debutan con un EP, *The King of Everything*, y editan casi todo en su propio sello, Version Studio. *Zenith* es el primer disco largo.[^ead-swarm]",
+      "discos": [
+        "zenith"
+      ]
+    },
+    {
+      "titulo": "Cada vez más lento",
+      "desde": 2015,
+      "hasta": null,
+      "texto": "*The Rifts* y *The Woods* estiran los temas. Los dos se conocen desde chicos.[^hbh-swarm] En plena pandemia graban tres en vivo, sin público. *An Empire* salió en Pelagic después de tirar a la basura una primera versión.[^bc-swarm-201103][^bc-an-empire]",
+      "discos": [
+        "swarm-201103",
+        "an-empire"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0WYYIH0BaJCvkYFIO5AVTN",
+  "ids": {
+    "musicbrainz": "8fd4a359-d3f2-4819-8959-d5511064f171"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-a-swarm-of-the-sun",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-swarm-201103",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-an-empire",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-zenith",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    },
+    {
+      "fuente": "dg-an-empire",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

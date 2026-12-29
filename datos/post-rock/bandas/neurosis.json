@@ -1,0 +1,169 @@
+{
+  "id": "neurosis",
+  "nombre": "Neurosis",
+  "enfoque": "voz",
+  "ciudad": "Oakland",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1985,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "gravedad"
+  ],
+  "resumen": "Empezaron como una banda punk y fueron frenando hasta inventar otra cosa: un metal lentísimo, con teclados, gaitas y tambores, que suena a ceremonia. Casi todo el post-metal viene de acá.",
+  "etiqueta": "Son post-metal antes que post-rock. Están porque abrieron ese camino: sin ellos no se entienden Isis, Cult of Luna ni Pelican.[^wp-neurosis]",
+  "integrantes": [
+    {
+      "nombre": "Steve Von Till",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1989,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Scott Kelly",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1985,
+          "hasta": 2019
+        }
+      ]
+    },
+    {
+      "nombre": "Dave Edwardson",
+      "instrumento": "bajo, voz",
+      "periodos": [
+        {
+          "desde": 1985,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jason Roeder",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1985,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Noah Landis",
+      "instrumento": "teclados, samples",
+      "periodos": [
+        {
+          "desde": 1995,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Aaron Turner",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Simon McIlroy",
+      "instrumento": "teclados, samples",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 1995
+        }
+      ]
+    },
+    {
+      "nombre": "Chad Salter",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 1987,
+          "hasta": 1988
+        }
+      ]
+    },
+    {
+      "nombre": "Pete Rypins",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1988,
+          "hasta": 1989
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "through-silver-in-blood",
+    "explicacion": "El punto de quiebre: doce minutos de tambores para empezar y ninguna salida a la vista. Se lo cita como una de las fuentes del post-metal.[^wp-through-silver-in-blood]"
+  },
+  "etapas": [
+    {
+      "titulo": "Del punk a la lentitud",
+      "desde": 1985,
+      "hasta": 1995,
+      "texto": "Tres exintegrantes de Violent Coercion arman una banda de hardcore. En 1992, *Souls at Zero* baja la velocidad y suma trompeta, violín y flauta.[^wp-neurosis]",
+      "discos": []
+    },
+    {
+      "titulo": "La ceremonia",
+      "desde": 1995,
+      "hasta": 2000,
+      "texto": "Con Noah Landis en los teclados graban en plena crisis personal el más oscuro. Después empieza la larga relación con Steve Albini. Fundan un sello, Neurot, y un doble ambiental de la banda, Tribes of Neurot.[^wp-through-silver-in-blood][^wp-times-of-grace][^wp-neurosis]",
+      "discos": [
+        "through-silver-in-blood",
+        "times-of-grace"
+      ]
+    },
+    {
+      "titulo": "Bajar la voz",
+      "desde": 2001,
+      "hasta": 2016,
+      "texto": "*A Sun That Never Sets* deja entrar la calma y el canto limpio. Siguen con Albini y sacan cuatro discos más hasta 2016.[^wp-a-sun-that-never-sets][^wp-neurosis]",
+      "discos": [
+        "a-sun-that-never-sets"
+      ]
+    },
+    {
+      "titulo": "Corte y regreso",
+      "desde": 2019,
+      "hasta": null,
+      "texto": "En 2019 expulsan a Scott Kelly al enterarse de que maltrataba a su familia; lo hicieron público en 2022, por pedido de su esposa. Vuelven por sorpresa en marzo de 2026 con *An Undying Love for a Burning World* y Aaron Turner, de Isis, en su lugar.[^wp-neurosis]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/1KHydwFySZY3YcWyo2q2dF",
+  "ids": {
+    "musicbrainz": "a9416fb3-4d28-4575-abae-f0d160be83ed",
+    "wikipedia": "Neurosis_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-neurosis",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-neurosis",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

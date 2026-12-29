@@ -1,0 +1,116 @@
+{
+  "id": "oh-hiroshima",
+  "nombre": "Oh Hiroshima",
+  "enfoque": "voz",
+  "ciudad": "Kristinehamn",
+  "pais": "Suecia",
+  "actividad": [
+    {
+      "desde": 2009,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "marea",
+    "restos-de-cancion"
+  ],
+  "resumen": "Post-rock de pueblo chico con ambiciones de catedral. Las guitarras suben despacio, la voz aparece como otra capa y al final siempre hay un momento para mirar por la ventana.",
+  "integrantes": [
+    {
+      "nombre": "Jakob Hemström",
+      "instrumento": "guitarra, voz, teclados",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Oskar Nilsson",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Leif Eliasson",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2018
+        }
+      ]
+    },
+    {
+      "nombre": "Simon Axelsson",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": 2022
+        }
+      ]
+    }
+  ],
+  "discoClave": {
+    "disco": "in-silence-we-yearn",
+    "explicacion": "El que los sacó de Suecia: lo publicaron solos, creció en YouTube y después lo reeditaron dos sellos.[^bc-all-things-shining][^wp-in-silence-we-yearn]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un proyecto casero",
+      "desde": 2009,
+      "hasta": 2014,
+      "texto": "Leif Eliasson y Jakob Hemström empiezan a grabar en Kristinehamn, una ciudad junto al lago Vänern. Se suma Oskar, el hermano de Jakob, y sacan el primer disco por su cuenta.[^wp-oh-hiroshima]",
+      "discos": []
+    },
+    {
+      "titulo": "El disco que viajó",
+      "desde": 2015,
+      "hasta": 2018,
+      "texto": "*In Silence We Yearn* sale en digital y al año siguiente llega al CD y al vinilo. Eliasson deja la banda en 2018.[^wp-oh-hiroshima][^wp-in-silence-we-yearn]",
+      "discos": [
+        "in-silence-we-yearn"
+      ]
+    },
+    {
+      "titulo": "Dos hermanos",
+      "desde": 2019,
+      "hasta": null,
+      "texto": "Quedan Jakob y Oskar. Kristian Karlsson, de Cult of Luna, los graba y les suma teclados en *All Things Shining*. En 2026 sacaron el sexto, *And the Dead Tree Gives No Shelter*.[^wp-oh-hiroshima][^bc-all-things-shining]",
+      "discos": [
+        "all-things-shining"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/19iNYCVHcMwJMS3NZqhZ59",
+  "ids": {
+    "musicbrainz": "5f500588-8682-4553-ab07-9c4d9f49d660",
+    "wikipedia": "Oh_Hiroshima"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-oh-hiroshima",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-oh-hiroshima",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-all-things-shining",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

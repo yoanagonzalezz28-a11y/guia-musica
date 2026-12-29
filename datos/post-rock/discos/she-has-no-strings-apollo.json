@@ -48,8 +48,14 @@
     "Vuelven a tocar como trío, sin tantas capas y con más nervio. \"She Has No Strings\" crece hasta quedar al borde del desorden, y el piano de Ellis baja la temperatura en el medio."
   ],
   "spotify": {
-    "estado": "verificado",
-    "url": "https://open.spotify.com/album/4R0J4gTeDoYY6lX5NBd0mC"
+    "estado": "fuera",
+    "motivo": "Está en Spotify, pero no se puede escuchar desde Argentina. El link abre el Bandcamp de la banda.",
+    "alternativas": [
+      {
+        "url": "https://dirtythree.bandcamp.com/album/she-has-no-strings-apollo",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "655d85df-57fd-30c1-b066-d27badf9b6c0",

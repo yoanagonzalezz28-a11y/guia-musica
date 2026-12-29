@@ -58,8 +58,14 @@
     "\"Llegamos al edificio en llamas\", dice el primer título, y el resto busca qué hacer con eso. \"Zarah\" lleva una voz hablada. Hay coro, cuerdas y metales, y \"Even Tide\" sube durante casi ocho minutos."
   ],
   "spotify": {
-    "estado": "verificado",
-    "url": "https://open.spotify.com/album/2nwE4VEUyy3fx0ImHVQzgv"
+    "estado": "fuera",
+    "motivo": "Está en Spotify, pero no se puede escuchar desde Argentina. El link abre el Bandcamp de la banda.",
+    "alternativas": [
+      {
+        "url": "https://mybshwll.bandcamp.com/album/no-feeling-is-final",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "cf408581-fe34-4b3b-b4cb-ffd1e0c5f964",

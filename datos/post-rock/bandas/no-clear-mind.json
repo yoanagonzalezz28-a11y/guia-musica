@@ -1,0 +1,114 @@
+{
+  "id": "no-clear-mind",
+  "nombre": "No Clear Mind",
+  "enfoque": "voz",
+  "ciudad": "Atenas",
+  "pais": "Grecia",
+  "actividad": [
+    {
+      "desde": 2006,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "deshielo"
+  ],
+  "resumen": "Canciones que flotan a media altura, entre la psicodelia y la madrugada. Se armaron en La Canea, en la isla de Creta, y terminaron en un departamento del barrio ateniense de Mets.",
+  "integrantes": [
+    {
+      "nombre": "Vasilis Dokakis",
+      "instrumento": "voz, guitarra, teclados, bajo",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Lefteris Volanis",
+      "instrumento": "guitarra, voz, teclados",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Kostas Rovlias",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Dimitris Pagidas",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "El apellido de Vasilis Dokakis aparece también como Ntokakis. Los años son aproximados: salen de los discos en que figura cada uno. No encontramos qué toca Kostas Rovlias.",
+  "discoClave": {
+    "disco": "dream-is-destiny",
+    "explicacion": "El de las canciones. Lo grabaron en el verano de 2008 y corrió gratis por internet mucho antes de tener una edición formal.[^dg-dream-is-destiny][^bc-dream-is-destiny]"
+  },
+  "etapas": [
+    {
+      "titulo": "Gratis y de boca en boca",
+      "desde": 2006,
+      "hasta": 2012,
+      "texto": "Son un trío de multiinstrumentistas. Tocan por Grecia e Italia y regalan el primer disco, que suma miles de descargas.[^wp-no-clear-mind][^bc-mets]",
+      "discos": [
+        "dream-is-destiny"
+      ]
+    },
+    {
+      "titulo": "El departamento de Mets",
+      "desde": 2012,
+      "hasta": null,
+      "texto": "El segundo toma el nombre del barrio donde lo hicieron. Después llegó *Makena*, en 2016. No encontramos discos posteriores.[^bc-mets][^wp-no-clear-mind]",
+      "discos": [
+        "mets"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/2GkzAz3xr5IasfL5ukwDb9",
+  "ids": {
+    "musicbrainz": "150a1c3b-f382-42ed-b879-9b8061dc01b9",
+    "wikipedia": "No_Clear_Mind"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-no-clear-mind",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-no-clear-mind",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-mets",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "bc-dream-is-destiny",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

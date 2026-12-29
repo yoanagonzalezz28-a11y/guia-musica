@@ -50,8 +50,14 @@
     "El más pesado de los cinco. \"Co-Conspirators\" va a los golpes entre máquinas y riffs, y el final reúne voces que cantan de verdad, algo rarísimo en ellos."
   ],
   "spotify": {
-    "estado": "verificado",
-    "url": "https://open.spotify.com/album/72fTLMisjc8p4zrjzLs2kJ"
+    "estado": "fuera",
+    "motivo": "Está en Spotify, pero no se puede escuchar desde Argentina. El link abre el Bandcamp de la banda.",
+    "alternativas": [
+      {
+        "url": "https://mybshwll.bandcamp.com/album/sing-the-word-hope-in-four-part-harmony",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "8bbc8407-5909-3fb2-9486-1c6979bfb7f7",

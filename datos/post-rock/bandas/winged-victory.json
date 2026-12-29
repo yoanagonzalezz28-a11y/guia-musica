@@ -1,0 +1,88 @@
+{
+  "id": "winged-victory",
+  "nombre": "A Winged Victory for the Sullen",
+  "enfoque": "ambient",
+  "ciudad": "Bruselas",
+  "pais": "Bélgica",
+  "actividad": [
+    {
+      "desde": 2011,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "madera-y-arco",
+    "deshielo"
+  ],
+  "resumen": "La otra banda de Adam Wiltzie, junto con el pianista Dustin O'Halloran. Piano, cuerdas y la reverberación de una iglesia: música de cámara tocada por alguien que viene del zumbido.",
+  "integrantes": [
+    {
+      "nombre": "Dustin O'Halloran",
+      "instrumento": "piano",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Adam Wiltzie",
+      "instrumento": "guitarra, tratamientos",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "En los discos suman cuerdas y vientos.",
+  "discoClave": {
+    "disco": "winged-victory-disco",
+    "explicacion": "El primero, y el que mejor muestra la idea: un piano solo en una iglesia de Berlín, y todo lo demás creciendo alrededor.[^wp-winged-victory-disco]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un encuentro en Bolonia",
+      "desde": 2009,
+      "hasta": 2012,
+      "texto": "Se conocen en Italia mientras Wiltzie está de gira con Sparklehorse, y empiezan a grabar en Berlín, Bruselas y Udine. El nombre es un homenaje a la Victoria de Samotracia, la estatua alada del Louvre.[^wp-winged-victory][^wp-winged-victory-disco][^dga-winged-victory]",
+      "discos": [
+        "winged-victory-disco"
+      ]
+    },
+    {
+      "titulo": "Para bailar",
+      "desde": 2013,
+      "hasta": null,
+      "texto": "Escriben *Atomos* para la compañía de danza de Wayne McGregor y en 2015 tocan en los Proms de Londres. Después sacaron *The Undivided Five* e *Invisible Cities*.[^wp-winged-victory]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/13CMfEeq8AC6ryGOPODqE1",
+  "ids": {
+    "musicbrainz": "67c179d3-f358-43bf-8ecc-d9c560878b65",
+    "wikipedia": "A_Winged_Victory_for_the_Sullen"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-winged-victory",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-winged-victory",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dga-winged-victory",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

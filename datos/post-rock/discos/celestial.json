@@ -1,0 +1,148 @@
+{
+  "id": "celestial",
+  "titulo": "Celestial",
+  "credito": "Isis",
+  "lideres": [
+    "isis"
+  ],
+  "enfoque": "voz",
+  "grabacion": {
+    "desde": 2000,
+    "hasta": 2000,
+    "detalle": "Enero y febrero de 2000"
+  },
+  "edicion": {
+    "anio": 2000,
+    "detalle": "2000"
+  },
+  "sello": "Escape Artist",
+  "catalogo": "EA 7.0",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "Isis",
+    "Matt Bayles"
+  ],
+  "ingenieria": "Matt Bayles, Aaron Turner y Jeff Caxide",
+  "estudios": [
+    "The Outpost, Stoughton"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Aaron Turner",
+      "instrumento": "voz, guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Michael Gallagher",
+      "instrumento": "guitarra"
+    },
+    {
+      "musico": null,
+      "nombre": "Jeff Caxide",
+      "instrumento": "bajo"
+    },
+    {
+      "musico": null,
+      "nombre": "Aaron Harris",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Bryant Clifford Meyer",
+      "instrumento": "teclados, guitarra"
+    }
+  ],
+  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
+  "sonido": "gravedad",
+  "comentario": [
+    "Puro cemento: riffs que se repiten hasta doler y unas interferencias cortas entre tema y tema. \"Celestial (The Tower)\" ya muestra la idea que van a seguir: empezar abajo y no dejar de subir."
+  ],
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/2zOhwTIH8BeXZrmcxSadgS"
+  },
+  "ids": {
+    "musicbrainz": "e371d1e5-8737-3c79-a16e-0d4c487eedfd",
+    "discogsMaster": "25710",
+    "wikidata": "Q4027451",
+    "wikipedia": "Celestial_(Isis_album)"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Wikipedia da el 3 de abril y MusicBrainz, el 19 de julio. Dejamos solo el año."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-celestial",
+      "acceso": "completa",
+      "aporta": "Grabación, edición y recepción del disco."
+    },
+    {
+      "fuente": "dg-celestial",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "mb-isis",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "SGNL>01",
+      "duracion": 55
+    },
+    {
+      "titulo": "Celestial (The Tower)",
+      "duracion": 582
+    },
+    {
+      "titulo": "Glisten",
+      "duracion": 395
+    },
+    {
+      "titulo": "Swarm Reigns (Down)",
+      "duracion": 362
+    },
+    {
+      "titulo": "SGNL>02",
+      "duracion": 51
+    },
+    {
+      "titulo": "Deconstructing Towers",
+      "duracion": 451
+    },
+    {
+      "titulo": "SGNL>03",
+      "duracion": 34
+    },
+    {
+      "titulo": "Collapse and Crush",
+      "duracion": 355
+    },
+    {
+      "titulo": "C.F.T. (New Circuitry and Continued Evolution)",
+      "duracion": 343
+    },
+    {
+      "titulo": "Gentle Time",
+      "duracion": 422
+    },
+    {
+      "titulo": "SGNL>04 (End Transmission)",
+      "duracion": 67
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "9d166e91-fd49-4887-9062-0e0357e405a9",
+  "portada": "https://dn711000.ca.archive.org/0/items/mbid-cecd8c4e-2685-4b21-9044-015a147f66b4/mbid-cecd8c4e-2685-4b21-9044-015a147f66b4-21215716217_thumb250.jpg"
+}

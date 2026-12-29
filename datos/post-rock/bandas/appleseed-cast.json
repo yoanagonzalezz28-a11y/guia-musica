@@ -1,0 +1,186 @@
+{
+  "id": "appleseed-cast",
+  "nombre": "The Appleseed Cast",
+  "enfoque": "voz",
+  "alias": [
+    "Appleseed Cast"
+  ],
+  "ciudad": "Lawrence",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1997,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "aristas"
+  ],
+  "resumen": "Una banda de emo de Kansas que se cansó de que la compararan con otras y se encerró a jugar con el estudio. De ahí salieron dos discos hermanos que parecen un solo paisaje.",
+  "etiqueta": "Son emo. Entran por *Low Level Owl*, donde el estudio, los loops y los tramos instrumentales pesan tanto como la canción.[^wp-appleseed-cast]",
+  "integrantes": [
+    {
+      "nombre": "Christopher Crisci",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Aaron Pillar",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2011
+        }
+      ]
+    },
+    {
+      "nombre": "Louie Ruiz",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 1999
+        }
+      ]
+    },
+    {
+      "nombre": "Jason Wickersheim",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 2000
+        }
+      ]
+    },
+    {
+      "nombre": "Josh Baruth",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 1999,
+          "hasta": 2003
+        }
+      ]
+    },
+    {
+      "nombre": "Marc Young",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2004
+        }
+      ]
+    },
+    {
+      "nombre": "Jordan Geiger",
+      "instrumento": "teclados",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2004
+        }
+      ]
+    },
+    {
+      "nombre": "Nathan \"Jr.\" Richardson",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2005,
+          "hasta": 2006
+        }
+      ]
+    },
+    {
+      "nombre": "Ben Kimball",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Nick Fredrickson",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Sean Bergman",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2015,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Es una selección. Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "low-level-owl-1",
+    "explicacion": "La mitad emo y la mitad post-rock, al fin mezcladas: canciones que se deshacen en loops, baterías al revés y tramos sin voz. Pitchfork le puso un 9 a la serie.[^wp-appleseed-cast]"
+  },
+  "etapas": [
+    {
+      "titulo": "Emo",
+      "desde": 1997,
+      "hasta": 1999,
+      "texto": "Se forman en California y firman con Deep Elm. El debut recibe tantas comparaciones con Sunny Day Real Estate y Mineral que Crisci sale a buscar otra cosa.[^wp-appleseed-cast]",
+      "discos": [
+        "end-of-the-ring-wars"
+      ]
+    },
+    {
+      "titulo": "Kansas",
+      "desde": 1999,
+      "hasta": 2002,
+      "texto": "Se mudan a Lawrence, y con el productor Ed Rose graban *Mare Vitalis* y los dos volúmenes de *Low Level Owl*, que salen con pocos meses de diferencia.[^wp-appleseed-cast][^wp-low-level-owl-1]",
+      "discos": [
+        "low-level-owl-1"
+      ]
+    },
+    {
+      "titulo": "Lo que siguió",
+      "desde": 2003,
+      "hasta": null,
+      "texto": "Pasa mucha gente y el único fijo es Crisci. Siguieron alternando discos de canciones con otros más ambientales.[^wp-appleseed-cast]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0MkAzpDHUZpuDnWGUII4RN",
+  "ids": {
+    "musicbrainz": "61386f55-12b6-45be-baf2-7c9406965808",
+    "wikipedia": "The_Appleseed_Cast"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-appleseed-cast",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-appleseed-cast",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

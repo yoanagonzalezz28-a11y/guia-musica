@@ -1,0 +1,127 @@
+{
+  "id": "radare",
+  "nombre": "Radare",
+  "enfoque": "instrumental",
+  "ciudad": "Wiesbaden",
+  "pais": "Alemania",
+  "actividad": [
+    {
+      "desde": 2008,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "madrugada"
+  ],
+  "resumen": "Cuatro que venían del hardcore y descubrieron que tocar lento daba más miedo. Batería con escobillas, piano eléctrico, clarinete y una guitarra que parece salir de una ruta de noche.",
+  "etiqueta": "Los llaman dark jazz o doom jazz, como a sus vecinos de Bohren.[^wpde-radare][^pt-radare]",
+  "integrantes": [
+    {
+      "nombre": "Fabian Bremer",
+      "instrumento": "guitarra, piano eléctrico, sintetizadores",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Henrik Eichmann",
+      "instrumento": "batería, clarinete, sintetizadores",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Jobst M. Feit",
+      "instrumento": "guitarra, sintetizadores",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Matthias Jurisch",
+      "instrumento": "bajo, trombón",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2018
+        }
+      ]
+    },
+    {
+      "nombre": "Hans-Ulrich Klöppel",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2008,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Dominik Fink",
+      "instrumento": "bajo, saxofón",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "im-argen",
+    "explicacion": "Cinco temas sin voz. Les va a gustar a quienes escuchen Bohren & der Club of Gore, pero acá la batería se mueve más y hay clarinete y trombón.[^pt-radare]"
+  },
+  "etapas": [
+    {
+      "titulo": "Del ruido al susurro",
+      "desde": 2008,
+      "hasta": 2014,
+      "texto": "Los arman músicos de Actress, una banda de hardcore ya separada. Las primeras maquetas todavía miran a Neurosis e Isis.[^wpde-radare]",
+      "discos": []
+    },
+    {
+      "titulo": "Doom jazz",
+      "desde": 2015,
+      "hasta": null,
+      "texto": "*Im Argen* es el tercer disco. En 2019 sale *Der Endless Dream*.[^bc-im-argen][^wpde-radare][^pt-radare]",
+      "discos": [
+        "im-argen"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/17gVmfTPCoYMswe8t9nRuu",
+  "ids": {
+    "musicbrainz": "28c51925-46c0-4535-8ddd-3ddeb08639fb"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-radare",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-im-argen",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    },
+    {
+      "fuente": "dg-im-argen",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

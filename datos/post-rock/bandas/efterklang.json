@@ -1,0 +1,124 @@
+{
+  "id": "efterklang",
+  "nombre": "Efterklang",
+  "enfoque": "voz",
+  "ciudad": "Copenhague",
+  "pais": "Dinamarca",
+  "actividad": [
+    {
+      "desde": 2000,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "deshielo",
+    "madera-y-arco"
+  ],
+  "resumen": "El nombre quiere decir \"reverberación\" y también \"recuerdo\". Empezaron con ritmos electrónicos diminutos rodeados de coros y bronces, y cada disco los fue acercando más a la canción.",
+  "integrantes": [
+    {
+      "nombre": "Casper Clausen",
+      "instrumento": "voz",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mads Brauer",
+      "instrumento": "electrónica",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Rasmus Stolberg",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Rune Mølgaard",
+      "instrumento": "piano",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2007
+        }
+      ]
+    },
+    {
+      "nombre": "Thomas Husmer",
+      "instrumento": "batería, trompeta",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2011
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Rune Mølgaard siguió colaborando después de 2007. En vivo suman a otros músicos, entre ellos Peter Broderick y Heather Woods Broderick.",
+  "discoClave": {
+    "disco": "parades",
+    "explicacion": "Su disco más grande: decenas de invitados, coros, clarinetes, arpa y hasta un bailarín de tap, en temas que avanzan como un desfile.[^dg-parades]"
+  },
+  "etapas": [
+    {
+      "titulo": "Orquesta de dormitorio",
+      "desde": 2000,
+      "hasta": 2006,
+      "texto": "Se conocen en Copenhague y arman su sello, Rumraket. *Tripper* sale además en Leaf, de Inglaterra, y encuentra público en toda Europa.[^wp-efterklang]",
+      "discos": [
+        "tripper"
+      ]
+    },
+    {
+      "titulo": "Desfiles",
+      "desde": 2007,
+      "hasta": 2011,
+      "texto": "Tardan dieciocho meses en grabar *Parades*, y en 2008 lo tocan entero con la Orquesta Nacional de Cámara de Dinamarca. Firman con 4AD. Thomas Husmer se va en 2011 y quedan tres.[^wp-parades][^wp-efterklang]",
+      "discos": [
+        "parades"
+      ]
+    },
+    {
+      "titulo": "El pueblo fantasma",
+      "desde": 2012,
+      "hasta": null,
+      "texto": "*Piramida* se inspira en un pueblo minero ruso abandonado en Svalbard, cerca del Polo Norte. Lo presentan con orquesta en la Ópera de Sídney. Siguen activos: su último disco es de 2024.[^wp-piramida][^wp-efterklang]",
+      "discos": [
+        "piramida"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/3DL71JYSG6VREkmLSzfWhU",
+  "ids": {
+    "musicbrainz": "8a7bed97-f080-4984-8db5-2ea5c82d8b33",
+    "wikipedia": "Efterklang"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-efterklang",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-efterklang",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

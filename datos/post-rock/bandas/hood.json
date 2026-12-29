@@ -1,0 +1,148 @@
+{
+  "id": "hood",
+  "nombre": "Hood",
+  "enfoque": "voz",
+  "ciudad": "Leeds",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 1991,
+      "hasta": 2005
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "deshielo"
+  ],
+  "resumen": "Los hermanos Adams y sus amigos, con el campo de Yorkshire en los títulos y en el ánimo. Empezaron con canciones de menos de un minuto y terminaron mezclando guitarras tristes con ritmos cortados en la computadora.",
+  "integrantes": [
+    {
+      "nombre": "Chris Adams",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Richard Adams",
+      "periodos": [
+        {
+          "desde": 1991,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Craig Tattersall",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 1999
+        }
+      ]
+    },
+    {
+      "nombre": "Andrew Johnson",
+      "periodos": [
+        {
+          "desde": 1997,
+          "hasta": 1999
+        }
+      ]
+    },
+    {
+      "nombre": "John Clyde-Evans",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 1999
+        }
+      ]
+    },
+    {
+      "nombre": "Nicola Hodgkinson",
+      "instrumento": "voz",
+      "periodos": [
+        {
+          "desde": 1998,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Stephen Royle",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Gareth S. Brown",
+      "instrumento": "piano, teclados",
+      "periodos": [
+        {
+          "desde": 2001,
+          "hasta": 2005
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos qué toca cada uno en la mayoría de los casos: los discos los acreditan solo como intérpretes. Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "cold-house",
+    "explicacion": "Es donde se juntan sus dos mitades: la canción rural y la electrónica. Tres temas llevan las voces de Doseone y Why?, del colectivo de hip hop Anticon.[^wp-cold-house][^wp-hood]"
+  },
+  "etapas": [
+    {
+      "titulo": "Discos de bolsillo",
+      "desde": 1991,
+      "hasta": 1996,
+      "texto": "Sacan singles en sellos diminutos y discos con montones de temas brevísimos, entre el indie, el ruido y las primeras pruebas electrónicas.[^wp-hood]",
+      "discos": []
+    },
+    {
+      "titulo": "Valles perdidos",
+      "desde": 1997,
+      "hasta": 1999,
+      "texto": "Firman con Domino. Matt Elliott, de Third Eye Foundation, los produce y sale de gira con ellos. Los temas se alargan y el aire se parece al de Talk Talk y Bark Psychosis.[^wp-hood]",
+      "discos": [
+        "rustic-houses",
+        "cycle-of-days"
+      ]
+    },
+    {
+      "titulo": "La casa fría",
+      "desde": 2000,
+      "hasta": 2005,
+      "texto": "Con *Cold House* entran el glitch y el hip hop. *Outside Closer* suma vientos y violín, y es el último: desde entonces la banda está en pausa. Chris siguió como Bracken y Richard, como The Declining Winter.[^wp-hood][^wp-outside-closer]",
+      "discos": [
+        "cold-house",
+        "outside-closer"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6fLY0fk62ACnHx1QAWXvEZ",
+  "ids": {
+    "musicbrainz": "e5f2a453-68b5-48b0-85c4-9ec317dee0b0",
+    "wikipedia": "Hood_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-hood",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-hood",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

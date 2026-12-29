@@ -49,8 +49,14 @@
     "Crudo y apurado: guitarras de hardcore, beats y diálogos de cine. El tema del título usa el monólogo de *Network*, el del hombre que está furioso y no aguanta más. La banda acompaña ese enojo."
   ],
   "spotify": {
-    "estado": "verificado",
-    "url": "https://open.spotify.com/album/2uMENmq4FIr83cfEyUUqiU"
+    "estado": "fuera",
+    "motivo": "Está en Spotify, pero no se puede escuchar desde Argentina. El link abre el Bandcamp de la banda.",
+    "alternativas": [
+      {
+        "url": "https://mybshwll.bandcamp.com/album/not-for-want-of-trying",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "cd2cf429-0ae8-33bb-b0c3-b069aab5108b",

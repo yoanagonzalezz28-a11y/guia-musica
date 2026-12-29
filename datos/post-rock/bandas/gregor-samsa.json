@@ -1,0 +1,145 @@
+{
+  "id": "gregor-samsa",
+  "nombre": "Gregor Samsa",
+  "enfoque": "voz",
+  "ciudad": "Richmond",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 2000,
+      "hasta": 2008
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "deshielo"
+  ],
+  "resumen": "Llevan el nombre del personaje de Kafka que despierta convertido en insecto. La música hace lo contrario: tarda muchísimo en despertarse, con dos voces, piano eléctrico y cuerdas.",
+  "etiqueta": "Las dos voces los acercan al slowcore y al shoegaze.[^wp-gregor-samsa]",
+  "integrantes": [
+    {
+      "nombre": "Champ Bennett",
+      "instrumento": "voz, guitarra, piano",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Nikki King",
+      "instrumento": "voz, piano eléctrico, teclados",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Billy Bennett",
+      "instrumento": "batería, samples",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Jeremiah Klinger",
+      "instrumento": "guitarra, clarinete",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Cory Bise",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Mia Matsumiya",
+      "instrumento": "violín",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Toby Driver",
+      "instrumento": "vibráfono, clarinete, guitarra",
+      "periodos": [
+        {
+          "desde": 2006,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Jason LaFerrera",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": 2006
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Contamos la actividad hasta su último disco nuevo: no encontramos un anuncio de separación. Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "rest",
+    "explicacion": "Más desnudo que el anterior: piano, vibráfono, violín y dos voces que apenas se apoyan. Casi no queda rock.[^wp-rest]"
+  },
+  "etapas": [
+    {
+      "titulo": "Un lavado de ruido",
+      "desde": 2000,
+      "hasta": 2005,
+      "texto": "La banda dice que su historia temprana se perdió \"en un lavado de ruido, pitidos raros y mentiras descaradas\". De esos años quedan dos EP, reeditados juntos en 2024 como *40:13.5*.[^wp-gregor-samsa]",
+      "discos": []
+    },
+    {
+      "titulo": "Dos discos",
+      "desde": 2006,
+      "hasta": 2008,
+      "texto": "*55:12* se llama como dura, y lo mezcla Brian Paulson, que había grabado *Spiderland*, de Slint. Dos años después llega *Rest*, con músicos de Kayo Dot.[^wp-55-12][^wp-gregor-samsa]",
+      "discos": [
+        "55-12",
+        "rest"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/5UIAcDArFtQmJ9sYMmw0VB",
+  "ids": {
+    "musicbrainz": "3c651564-eb88-48e0-a862-d6db17e8464a",
+    "wikipedia": "Gregor_Samsa_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-gregor-samsa",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-gregor-samsa",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

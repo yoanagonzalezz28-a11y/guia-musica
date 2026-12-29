@@ -1,0 +1,145 @@
+{
+  "id": "migala",
+  "nombre": "Migala",
+  "enfoque": "voz",
+  "ciudad": "Madrid",
+  "pais": "España",
+  "actividad": [
+    {
+      "desde": 1996,
+      "hasta": 2005
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "madera-y-arco"
+  ],
+  "resumen": "Un colectivo de Madrid que se definía como de no músicos. Hacían películas sin película: guitarras de western, acordeón, voces sacadas de otra parte y una tristeza de ruta vacía.",
+  "etiqueta": "Se movían entre el folk, el slowcore y la música de cine. Una reseña de este disco los compara con los mejores Mogwai.[^lf-migala]",
+  "integrantes": [
+    {
+      "nombre": "Abel Hernández",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Diego Yturriaga",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Coque Yturriaga",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Rodrigo Hernández",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Rubén Moreno",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Jordi Sancho",
+      "periodos": [
+        {
+          "desde": 1996,
+          "hasta": 2005
+        }
+      ]
+    },
+    {
+      "nombre": "Nacho Vegas",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 2000,
+          "hasta": 2004
+        }
+      ]
+    },
+    {
+      "nombre": "Kieran Stephen",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2002,
+          "hasta": 2005
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos qué toca cada uno de los seis fundadores. Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "restos-de-un-incendio",
+    "explicacion": "Sus propias canciones, desarmadas y vueltas a tocar con más guitarras y casi sin letra. Es el disco que más los acerca al post-rock.[^lf-migala][^fr-migala]"
+  },
+  "etapas": [
+    {
+      "titulo": "Grabaciones caseras",
+      "desde": 1996,
+      "hasta": 1999,
+      "texto": "Empiezan como un proyecto abierto alrededor de Abel Hernández. Los edita Acuarela, y acompañan en una gira a Will Oldham.[^wpes-migala][^fr-migala]",
+      "discos": []
+    },
+    {
+      "titulo": "El incendio",
+      "desde": 2000,
+      "hasta": 2003,
+      "texto": "*Arde* sale también en Estados Unidos, en Sub Pop. Dos años después lo prenden fuego: *Restos de un incendio* reinterpreta temas de los discos anteriores.[^wpes-migala][^lf-migala]",
+      "discos": [
+        "restos-de-un-incendio"
+      ]
+    },
+    {
+      "titulo": "La aventura",
+      "desde": 2004,
+      "hasta": 2005,
+      "texto": "*La increíble aventura* suma imágenes a cada tema. Se despiden en el festival de Benicàssim en 2005. Hernández siguió como El Hijo.[^wpes-migala]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/75NqPJJAIJwlUPizDVfBVI",
+  "ids": {
+    "musicbrainz": "4fad0292-4d01-4e02-a06f-566e68500f05"
+  },
+  "respaldo": [
+    {
+      "fuente": "mb-migala",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "dg-restos-de-un-incendio",
+      "acceso": "completa",
+      "aporta": "Integrantes y créditos."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

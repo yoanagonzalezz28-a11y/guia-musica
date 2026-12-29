@@ -1,0 +1,122 @@
+{
+  "id": "mets",
+  "titulo": "Mets",
+  "credito": "No Clear Mind",
+  "lideres": [
+    "no-clear-mind"
+  ],
+  "enfoque": "instrumental",
+  "grabacion": {
+    "desde": 2013,
+    "hasta": 2013,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2013,
+    "detalle": "Abril de 2013"
+  },
+  "sello": "Inner Ear",
+  "catalogo": "INN079L",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Vasilis Dokakis",
+      "instrumento": "composición"
+    },
+    {
+      "musico": null,
+      "nombre": "No Clear Mind",
+      "instrumento": "interpretación"
+    }
+  ],
+  "personalNota": "No encontramos quién toca cada instrumento en este disco.",
+  "sonido": "restos-de-cancion",
+  "comentario": [
+    "Diez temas, presentados por el sello como un relato instrumental hecho de recuerdos. \"When You Sat by Your Window Pane\" abre con seis minutos de piano y guitarra a media luz; \"Troubled Stroll\" es el paseo más largo."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/7uFRTTYH2wr7M77ofz8Web"
+  },
+  "ids": {
+    "musicbrainz": "bcaa91ad-1e36-46f9-b927-aa86da9c416d",
+    "discogsMaster": "927713"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "dg-mets",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "bc-mets",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-no-clear-mind",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    },
+    {
+      "fuente": "wp-no-clear-mind",
+      "acceso": "completa",
+      "aporta": "El lugar del disco en la historia de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "When You Sat by Your Window Pane",
+      "duracion": 398
+    },
+    {
+      "titulo": "Celeste",
+      "duracion": 189
+    },
+    {
+      "titulo": "Fall Down / Rise Up",
+      "duracion": 315
+    },
+    {
+      "titulo": "When You’re Not Here",
+      "duracion": 350
+    },
+    {
+      "titulo": "Babel",
+      "duracion": 251
+    },
+    {
+      "titulo": "Morning Rain in June",
+      "duracion": 219
+    },
+    {
+      "titulo": "Escher’s Waterfall Carried Us Away",
+      "duracion": 341
+    },
+    {
+      "titulo": "People Changing in the Streets",
+      "duracion": 247
+    },
+    {
+      "titulo": "Troubled Stroll",
+      "duracion": 450
+    },
+    {
+      "titulo": "Coda",
+      "duracion": 177
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "38588db3-35cc-4f73-a084-f4d7e735ce54",
+  "portada": "https://dn720700.ca.archive.org/0/items/mbid-38588db3-35cc-4f73-a084-f4d7e735ce54/mbid-38588db3-35cc-4f73-a084-f4d7e735ce54-7770692947_thumb250.jpg"
+}

@@ -63,8 +63,14 @@
     "Cuatro piezas donde la voz gana lugar. \"Together Those Leaves\" tarda en despegar y cuando lo hace es puro pastoral inglés. Más reposado que el primero."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "Under Summer Yndi Halda"
+    "estado": "fuera",
+    "motivo": "Está en Spotify, pero no se puede escuchar desde Argentina. El link abre el Bandcamp de la banda.",
+    "alternativas": [
+      {
+        "url": "https://yndihalda.bandcamp.com/album/under-summer",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "911f9075-f32a-44dd-9cc7-52f226b001fc",

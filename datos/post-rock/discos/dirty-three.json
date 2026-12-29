@@ -54,8 +54,14 @@
     "\"Indian Love Song\" arranca suave y termina con el violín al rojo vivo. Salió en Australia en 1994 y un año después en el resto del mundo."
   ],
   "spotify": {
-    "estado": "verificado",
-    "url": "https://open.spotify.com/album/0ce6VI782qfsWJZHCasbmy"
+    "estado": "fuera",
+    "motivo": "Está en Spotify, pero no se puede escuchar desde Argentina. El link abre el Bandcamp de la banda.",
+    "alternativas": [
+      {
+        "url": "https://dirtythree.bandcamp.com/album/dirty-three",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "18ae3ddc-93bb-3f82-892f-92786573b904",

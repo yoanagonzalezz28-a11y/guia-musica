@@ -1,0 +1,136 @@
+{
+  "id": "parole-de-navarre",
+  "titulo": "Parole de Navarre",
+  "credito": "Dale Cooper Quartet & the Dictaphones",
+  "lideres": [
+    "dale-cooper-quartet"
+  ],
+  "enfoque": "ambient",
+  "grabacion": {
+    "desde": 2002,
+    "hasta": 2005,
+    "detalle": "Entre 2002 y 2005"
+  },
+  "edicion": {
+    "anio": 2006,
+    "detalle": "2006"
+  },
+  "sello": "Diesel Combustible",
+  "catalogo": "#19",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "estudios": [
+    "Brest"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Christophe Mevel"
+    },
+    {
+      "musico": null,
+      "nombre": "Gael Loison"
+    },
+    {
+      "musico": null,
+      "nombre": "Arnaud Le Gall"
+    },
+    {
+      "musico": null,
+      "nombre": "Zalie Bellacicco",
+      "instrumento": "voz"
+    }
+  ],
+  "personalNota": "No encontramos quién toca cada instrumento en este disco.",
+  "sonido": "madrugada",
+  "comentario": [
+    "Los títulos nombran los cuartos con el género cambiado: \"Ta grenier\", \"Une cellier\", \"Ma couloir\". \"Mon bibliothèque\" zumba once minutos con un saxo perdido adentro. Hay ruido de calles, una flauta, una voz que no termina de aparecer."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/1PKVANW0th9paFOkiHr8To"
+  },
+  "ids": {
+    "musicbrainz": "ddb7100d-5ef4-4c9f-8c44-a56f2afd401f",
+    "discogsMaster": "289174"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "En Spotify figura como 2010, el año de la reedición de Denovali."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "dg-parole-de-navarre",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "bc-parole-de-navarre",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "twp-dale-cooper",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-dale-cooper-quartet",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Ta grenier",
+      "duracion": 254
+    },
+    {
+      "titulo": "Une cellier",
+      "duracion": 668
+    },
+    {
+      "titulo": "La boudoir",
+      "duracion": 258
+    },
+    {
+      "titulo": "Aucun cave",
+      "duracion": 409
+    },
+    {
+      "titulo": "Ma dressing",
+      "duracion": 455
+    },
+    {
+      "titulo": "Ma couloir",
+      "duracion": 286
+    },
+    {
+      "titulo": "Sa vestibule",
+      "duracion": 235
+    },
+    {
+      "titulo": "Mon bibliothèque",
+      "duracion": 686
+    },
+    {
+      "titulo": "Elle corridor",
+      "duracion": 274
+    },
+    {
+      "titulo": "Lui hall",
+      "duracion": 750
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "835544a4-edcc-4046-8cb0-800368e0ab3b",
+  "portada": "https://dn710306.ca.archive.org/0/items/mbid-885d5f8c-7449-408f-be67-86f7daa97bf1/mbid-885d5f8c-7449-408f-be67-86f7daa97bf1-45960365469_thumb250.jpg"
+}

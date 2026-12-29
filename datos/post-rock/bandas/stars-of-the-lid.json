@@ -1,0 +1,101 @@
+{
+  "id": "stars-of-the-lid",
+  "nombre": "Stars of the Lid",
+  "enfoque": "ambient",
+  "ciudad": "Austin",
+  "pais": "Estados Unidos",
+  "actividad": [
+    {
+      "desde": 1992,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "deshielo",
+    "madera-y-arco"
+  ],
+  "resumen": "Dos amigos, guitarras que ya no parecen guitarras y ningún apuro. El nombre es eso que se ve con los ojos cerrados. La música ocurre en el mismo lugar.",
+  "etiqueta": "Es ambient, sin batería ni voz. Comparten con el post-rock las guitarras usadas para otra cosa y el sello Kranky, el de Godspeed You! Black Emperor.[^wp-stars-of-the-lid]",
+  "integrantes": [
+    {
+      "nombre": "Adam Wiltzie",
+      "instrumento": "guitarra, piano, tratamientos",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Brian McBride",
+      "instrumento": "guitarra, piano, tratamientos",
+      "periodos": [
+        {
+          "desde": 1992,
+          "hasta": 2023
+        }
+      ]
+    },
+    {
+      "nombre": "Kirk Laktas",
+      "periodos": [
+        {
+          "desde": 1993,
+          "hasta": 1994
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "No encontramos qué toca Kirk Laktas.",
+  "discoClave": {
+    "disco": "the-tired-sounds",
+    "explicacion": "Dos horas de cuerdas, bronces y guitarras derretidas. Pitchfork lo puso sexto entre los mejores discos de ambient de la historia.[^wp-the-tired-sounds]"
+  },
+  "etapas": [
+    {
+      "titulo": "Austin",
+      "desde": 1992,
+      "hasta": 2000,
+      "texto": "Empiezan el día de Navidad de 1992. Nombran como influencias a Arvo Pärt, Górecki y Brian Eno, pero también a Talk Talk y Labradford. Sacan casi un disco por año, hechos de zumbidos de guitarra.[^wp-stars-of-the-lid]",
+      "discos": []
+    },
+    {
+      "titulo": "Por correo",
+      "desde": 2001,
+      "hasta": 2008,
+      "texto": "Wiltzie se va a Bruselas y McBride vive en Chicago, así que se mandan cintas. Así nace *The Tired Sounds*. El siguiente tarda seis años y es la edición número cien del sello Kranky.[^wp-the-tired-sounds][^wp-refinement-of-the-decline]",
+      "discos": [
+        "the-tired-sounds",
+        "refinement-of-the-decline"
+      ]
+    },
+    {
+      "titulo": "Lo que quedó",
+      "desde": 2009,
+      "hasta": null,
+      "texto": "Tocan alguna vez, casi siempre en fechas únicas. McBride murió en agosto de 2023. Wiltzie dijo que algún día quiere terminar lo que habían grabado.[^wp-stars-of-the-lid]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/36pCa1JHc6hlGbfEmLzJQc",
+  "ids": {
+    "musicbrainz": "a1154343-1ea1-4007-97d3-2382482a90cd",
+    "wikipedia": "Stars_of_the_Lid"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-stars-of-the-lid",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-stars-of-the-lid",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

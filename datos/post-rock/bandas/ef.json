@@ -1,0 +1,148 @@
+{
+  "id": "ef",
+  "nombre": "ef",
+  "enfoque": "voz",
+  "alias": [
+    "EF"
+  ],
+  "ciudad": "Gotemburgo",
+  "pais": "Suecia",
+  "actividad": [
+    {
+      "desde": 2003,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "marea",
+    "restos-de-cancion"
+  ],
+  "resumen": "Se escribe así, en minúscula. Tocan con cuerdas, trompeta y cinco personas que cantan juntas cuando hace falta. Son de los que llenan el cuarto de a poco y después abren todas las ventanas.",
+  "integrantes": [
+    {
+      "nombre": "Tomas Torsson",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Niklas Åström",
+      "instrumento": "batería",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Daniel Juline",
+      "instrumento": "guitarra, teclados, voz",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2016
+        }
+      ]
+    },
+    {
+      "nombre": "Erik Jardestig",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Emanuel Olsson",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2011,
+          "hasta": 2016
+        }
+      ]
+    },
+    {
+      "nombre": "Mikael Hillergård",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2003,
+          "hasta": 2008
+        }
+      ]
+    },
+    {
+      "nombre": "Kim Ruiz",
+      "instrumento": "bajo",
+      "periodos": [
+        {
+          "desde": 2020,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los años son aproximados: salen de los discos en que figura cada uno. Daniel Juline figura en los primeros discos como Daniel Öhman, y Erik Jardestig, como Erik Gustafsson.",
+  "discoClave": {
+    "disco": "ceremonies",
+    "explicacion": "El que hicieron para festejar diez años, con más voz, más cuerdas y sintetizadores. Los llevó de gira por China, Taiwán y Hong Kong.[^bc-ceremonies][^wp-ef]"
+  },
+  "etapas": [
+    {
+      "titulo": "La belleza o la muerte",
+      "desde": 2003,
+      "hasta": 2010,
+      "texto": "Debutan con *Give Me Beauty… Or Give Me Death!* en su propio sello. En los primeros años dan cientos de conciertos por Europa, y con el tercer disco llegan a Rusia y China.[^wp-ef]",
+      "discos": []
+    },
+    {
+      "titulo": "Ceremonias",
+      "desde": 2011,
+      "hasta": 2016,
+      "texto": "Suman dos músicos que ya tocaban con ellos en vivo y se vuelven quinteto. *Ceremonies* lo mezcla Magnus Lindberg, de Cult of Luna.[^wp-ef][^bc-ceremonies]",
+      "discos": [
+        "ceremonies"
+      ]
+    },
+    {
+      "titulo": "Pausa larga",
+      "desde": 2016,
+      "hasta": null,
+      "texto": "Daniel Juline se aleja y la banda se apaga de a poco, pero no se separa. En Bandcamp hay un disco posterior, *We Salute You, You and You!*, y una reedición por los veinte años del primero.[^wp-ef][^bc-ceremonies]",
+      "discos": []
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/4K7elTMrmeEYTE9w1zGP5e",
+  "ids": {
+    "musicbrainz": "41bc6aa8-c097-4a7c-9758-564fc64d0d6b",
+    "wikipedia": "Ef_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-ef",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-ef",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-ceremonies",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

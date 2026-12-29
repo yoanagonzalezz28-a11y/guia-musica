@@ -1,0 +1,138 @@
+{
+  "id": "piramida",
+  "titulo": "Piramida",
+  "credito": "Efterklang",
+  "lideres": [
+    "efterklang"
+  ],
+  "enfoque": "voz",
+  "grabacion": {
+    "desde": 2012,
+    "hasta": 2012,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2012,
+    "detalle": "24 de septiembre de 2012"
+  },
+  "sello": "4AD",
+  "catalogo": "CAD3229",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [
+    "Efterklang"
+  ],
+  "estudios": [
+    "Vox-Ton, Berlín (mezcla)"
+  ],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Casper Clausen",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Mads Brauer",
+      "instrumento": "electrónica"
+    },
+    {
+      "musico": null,
+      "nombre": "Rasmus Stolberg",
+      "instrumento": "bajo"
+    }
+  ],
+  "personalNota": "Es la formación de la banda en esa época. Los créditos completos del disco no están confirmados.",
+  "sonido": "deshielo",
+  "comentario": [
+    "Canciones frías y elegantes con un pueblo vacío adentro. \"Hollow Mountain\" abre con un golpeteo metálico, \"Black Summer\" estalla en bronces. Más cerca del pop que del post-rock, y es el que más se escucha."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/4pGO1xW9SxLhZmdOVxsXaj"
+  },
+  "ids": {
+    "musicbrainz": "b3d91774-76e7-44bc-8433-7a50fb86dd58",
+    "discogsMaster": "474401",
+    "wikidata": "Q7197703",
+    "wikipedia": "Piramida_(album)"
+  },
+  "discrepancias": [
+    {
+      "campo": "edición",
+      "texto": "Wikipedia da el 22 de septiembre y el Bandcamp de la banda, el 24. MusicBrainz tiene una edición del 24 de agosto. Seguimos a la banda."
+    }
+  ],
+  "respaldo": [
+    {
+      "fuente": "wp-piramida",
+      "acceso": "completa",
+      "aporta": "Grabación, edición y recepción del disco."
+    },
+    {
+      "fuente": "dg-piramida",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "bc-piramida",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-efterklang",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Hollow Mountain",
+      "duracion": 326
+    },
+    {
+      "titulo": "Apples",
+      "duracion": 256
+    },
+    {
+      "titulo": "Sedna",
+      "duracion": 250
+    },
+    {
+      "titulo": "Told to Be Fine",
+      "duracion": 223
+    },
+    {
+      "titulo": "The Living Layer",
+      "duracion": 207
+    },
+    {
+      "titulo": "The Ghost",
+      "duracion": 269
+    },
+    {
+      "titulo": "Black Summer",
+      "duracion": 391
+    },
+    {
+      "titulo": "Dreams Today",
+      "duracion": 181
+    },
+    {
+      "titulo": "Between the Walls",
+      "duracion": 278
+    },
+    {
+      "titulo": "Monument",
+      "duracion": 318
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "0823c3c0-1ca6-458e-b97c-c29ce7d43299",
+  "portada": "https://dn710300.ca.archive.org/0/items/mbid-f2e8166a-cefb-4e9b-8aa2-8324fbf3c079/mbid-f2e8166a-cefb-4e9b-8aa2-8324fbf3c079-25185358694_thumb250.jpg"
+}

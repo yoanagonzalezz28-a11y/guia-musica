@@ -1,0 +1,138 @@
+{
+  "id": "wayhome",
+  "titulo": "Wayhome",
+  "credito": "Kauan",
+  "lideres": [
+    "kauan"
+  ],
+  "enfoque": "voz",
+  "grabacion": {
+    "desde": 2025,
+    "hasta": 2025,
+    "detalle": null
+  },
+  "edicion": {
+    "anio": 2025,
+    "detalle": "7 de noviembre de 2025"
+  },
+  "sello": "Artoffact",
+  "catalogo": "AOF461CD",
+  "lugar": null,
+  "tipo": "estudio",
+  "compilacion": false,
+  "produccion": [],
+  "estudios": [],
+  "musicos": [
+    {
+      "musico": null,
+      "nombre": "Anton Belov",
+      "instrumento": "voz, guitarra, sintetizadores"
+    },
+    {
+      "musico": null,
+      "nombre": "Alina Belova",
+      "instrumento": "voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Niko Salminen",
+      "instrumento": "bajo, voz"
+    },
+    {
+      "musico": null,
+      "nombre": "Anton Skrynnik",
+      "instrumento": "batería"
+    },
+    {
+      "musico": null,
+      "nombre": "Helena Dumell",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Anatoly Gavrylov",
+      "instrumento": "viola"
+    },
+    {
+      "musico": null,
+      "nombre": "Laurus, coro de cámara del conservatorio de Vantaa"
+    }
+  ],
+  "personalNota": "No encontramos qué toca Laurus, coro de cámara del conservatorio de Vantaa.",
+  "sonido": "gravedad",
+  "comentario": [
+    "Cada tema lleva dos verbos: apuntar y decidir, trazar y pavimentar, irse y soltar. Empieza y termina sin voz. En el medio hay viola, coro y unos golpes de metal que duran lo justo, como un tramo difícil del camino."
+  ],
+  "discoteca": true,
+  "spotify": {
+    "estado": "verificado",
+    "url": "https://open.spotify.com/album/583UlFYgP9K1UqIqHquSDl"
+  },
+  "ids": {
+    "musicbrainz": "60909f43-7e3c-454d-8718-7a7dcb2e5fa7",
+    "discogsMaster": "4033549"
+  },
+  "discrepancias": [],
+  "respaldo": [
+    {
+      "fuente": "dg-wayhome",
+      "acceso": "completa",
+      "aporta": "Créditos de músicos, producción y estudio."
+    },
+    {
+      "fuente": "bc-wayhome",
+      "acceso": "completa",
+      "aporta": "Fecha de edición, temas o créditos del disco."
+    },
+    {
+      "fuente": "mb-kauan",
+      "acceso": "completa",
+      "aporta": "Edición, sello, número de catálogo y lista de temas."
+    },
+    {
+      "fuente": "wp-kauan",
+      "acceso": "completa",
+      "aporta": "El lugar del disco en la historia de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  },
+  "temas": [
+    {
+      "titulo": "Aim / Decide",
+      "duracion": 239
+    },
+    {
+      "titulo": "Outline / Pave",
+      "duracion": 344
+    },
+    {
+      "titulo": "Depart / Dive",
+      "duracion": 448
+    },
+    {
+      "titulo": "Leave / Let Go",
+      "duracion": 404
+    },
+    {
+      "titulo": "Soothe / Sear",
+      "duracion": 430
+    },
+    {
+      "titulo": "Haste / Ascend",
+      "duracion": 346
+    },
+    {
+      "titulo": "Embrace / Repel",
+      "duracion": 378
+    },
+    {
+      "titulo": "Arrive / Resolve",
+      "duracion": 381
+    }
+  ],
+  "temasFuente": "MusicBrainz",
+  "temasEdicion": "7d7e1100-6c70-4d28-9547-1ac920422fb0",
+  "portada": "https://ia800704.us.archive.org/7/items/mbid-e287d746-b5ca-4b2a-87a4-61b259c854ba/mbid-e287d746-b5ca-4b2a-87a4-61b259c854ba-41867201583_thumb250.jpg"
+}

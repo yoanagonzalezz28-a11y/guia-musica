@@ -1,0 +1,150 @@
+{
+  "id": "caroline",
+  "nombre": "caroline",
+  "enfoque": "voz",
+  "ciudad": "Londres",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 2017,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "madera-y-arco"
+  ],
+  "resumen": "Ocho personas que tocan como si se estuvieran pasando un objeto frágil. Hay violines, un clarinete, una guitarra que repite dos notas y voces de grupo de amigos, no de coro.",
+  "integrantes": [
+    {
+      "nombre": "Jasper Llewellyn",
+      "instrumento": "violonchelo, batería, guitarra, voz",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Mike O'Malley",
+      "instrumento": "guitarra, bajo, teclados, voz",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Casper Hughes",
+      "instrumento": "guitarra, voz",
+      "periodos": [
+        {
+          "desde": 2017,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Oliver Hamilton",
+      "instrumento": "violín, voz",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Magdalena McLean",
+      "instrumento": "violín, voz",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Freddy Wordsworth",
+      "instrumento": "trompeta, trombón, bajo, voz",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Alex McKenzie",
+      "instrumento": "clarinete, saxofón, flauta, voz",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Hugh Aynsley",
+      "instrumento": "batería, percusión",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Los tres primeros fundaron el grupo. Los años de entrada de los otros cinco son aproximados.",
+  "discoClave": {
+    "disco": "caroline-2",
+    "explicacion": "Más corto y más arriesgado que el primero: mezcla tomas crudas con cortes digitales y tiene una invitada famosa, Caroline Polachek.[^wp-caroline][^bc-caroline-2]"
+  },
+  "etapas": [
+    {
+      "titulo": "Una vez por semana",
+      "desde": 2017,
+      "hasta": 2022,
+      "texto": "Empiezan tres, improvisando una vez por semana, y se va sumando gente. Pasan cinco años hasta el primer disco. \"Good morning (red)\" nació del entusiasmo político de 2017 en el Reino Unido.[^wp-caroline][^pitchfork-caroline]",
+      "discos": [
+        "caroline-disco"
+      ]
+    },
+    {
+      "titulo": "Dos cosas a la vez",
+      "desde": 2023,
+      "hasta": null,
+      "texto": "El segundo se arma con horas de improvisación y mucho trabajo de computadora. Pitchfork lo elogió por las dos cosas.[^wp-caroline]",
+      "discos": [
+        "caroline-2"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/0nwTtqff9SoWoTnTFeZ7YA",
+  "ids": {
+    "musicbrainz": "d8cde8be-d918-4626-ab9b-4771255a63b2",
+    "wikipedia": "Caroline_(band)"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-caroline",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-caroline",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-caroline-2",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}

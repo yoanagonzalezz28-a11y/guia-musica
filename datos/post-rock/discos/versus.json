@@ -54,8 +54,14 @@
     "Los sintetizadores toman el centro. \"Ikaros\" y \"Off the Beaten Path\" laten como música electrónica antes de que caigan las guitarras. Frío, denso y con más ritmo que los anteriores."
   ],
   "spotify": {
-    "estado": "busqueda",
-    "consulta": "Versus pg.lost"
+    "estado": "fuera",
+    "motivo": "Está en Spotify, pero no se puede escuchar desde Argentina. El link abre el Bandcamp de la banda.",
+    "alternativas": [
+      {
+        "url": "https://pglost.bandcamp.com/album/versus",
+        "texto": "Escuchar en Bandcamp"
+      }
+    ]
   },
   "ids": {
     "musicbrainz": "0506bc21-0eef-4c63-a185-e8cfa6a390ab",

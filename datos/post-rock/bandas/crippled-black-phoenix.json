@@ -1,0 +1,178 @@
+{
+  "id": "crippled-black-phoenix",
+  "nombre": "Crippled Black Phoenix",
+  "enfoque": "voz",
+  "ciudad": "Bristol",
+  "pais": "Inglaterra",
+  "actividad": [
+    {
+      "desde": 2004,
+      "hasta": null
+    }
+  ],
+  "sonidos": [
+    "restos-de-cancion",
+    "gravedad"
+  ],
+  "resumen": "Justin Greaves tocaba la batería en bandas de sludge y tenía guardadas unas canciones tristes. Las llamó \"baladas del fin de los tiempos\", y alrededor de ellas armó una banda que nunca tuvo dos veces la misma gente.",
+  "etiqueta": "Los llamaron rock progresivo, dark folk y post-metal. Ellos no eligen.[^wp-crippled-black-phoenix]",
+  "integrantes": [
+    {
+      "nombre": "Justin Greaves",
+      "instrumento": "guitarra, batería, bajo, teclados",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Belinda Kordic",
+      "instrumento": "voz, percusión",
+      "periodos": [
+        {
+          "desde": 2012,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Joe Volk",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 2004,
+          "hasta": 2012
+        }
+      ]
+    },
+    {
+      "nombre": "Karl Demata",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2014
+        }
+      ]
+    },
+    {
+      "nombre": "Daniel Änghede",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 2013,
+          "hasta": 2019
+        }
+      ]
+    },
+    {
+      "nombre": "Daisy Chapman",
+      "instrumento": "voz, piano",
+      "periodos": [
+        {
+          "desde": 2009,
+          "hasta": 2016
+        }
+      ]
+    },
+    {
+      "nombre": "Helen Stanley",
+      "instrumento": "piano, trompeta, sintetizador",
+      "periodos": [
+        {
+          "desde": 2016,
+          "hasta": 2024
+        }
+      ]
+    },
+    {
+      "nombre": "Andy Taylor",
+      "instrumento": "guitarra",
+      "periodos": [
+        {
+          "desde": 2018,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Justin Storms",
+      "instrumento": "voz, guitarra",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    },
+    {
+      "nombre": "Lucy Marshall",
+      "instrumento": "piano, sintetizador",
+      "periodos": [
+        {
+          "desde": 2024,
+          "hasta": null
+        }
+      ]
+    }
+  ],
+  "integrantesNota": "Es una selección: pasaron más de veinte músicos. Los años son aproximados: salen de los discos en que figura cada uno.",
+  "discoClave": {
+    "disco": "the-resurrectionists",
+    "explicacion": "El comienzo del mito: marchas, folk y un tema de casi catorce minutos, \"Song for the Loved\". El mismo año salió su hermano, *Night Raider*.[^mb-crippled-black-phoenix]"
+  },
+  "etapas": [
+    {
+      "titulo": "Baladas del fin de los tiempos",
+      "desde": 2004,
+      "hasta": 2009,
+      "texto": "Greaves, ex Iron Monkey y Electric Wizard, empieza a grabar solo. Lo anima Dominic Aitchison, el bajista de Mogwai, y los edita Geoff Barrow, de Portishead, en su sello Invada.[^wp-crippled-black-phoenix]",
+      "discos": [
+        "the-resurrectionists"
+      ]
+    },
+    {
+      "titulo": "Pelea por el nombre",
+      "desde": 2010,
+      "hasta": 2018,
+      "texto": "Entre cambios de formación y un juicio por el nombre, que Greaves recupera en 2015, siguen saliendo discos casi todos los años.[^wp-crippled-black-phoenix]",
+      "discos": []
+    },
+    {
+      "titulo": "Adentro",
+      "desde": 2019,
+      "hasta": null,
+      "texto": "Desde 2020, Belinda Kordic tiene más lugar al micrófono. *Sceaduhelm*, de 2026, deja las historias grandes y habla del cansancio.[^wp-crippled-black-phoenix][^bc-sceaduhelm]",
+      "discos": [
+        "sceaduhelm"
+      ]
+    }
+  ],
+  "spotify": "https://open.spotify.com/artist/6WEyPcf9ezhNLm1xOBjbwH",
+  "ids": {
+    "musicbrainz": "055b6082-b9cc-4688-85c4-8153c0ef2d70",
+    "wikipedia": "Crippled_Black_Phoenix"
+  },
+  "respaldo": [
+    {
+      "fuente": "wp-crippled-black-phoenix",
+      "acceso": "completa",
+      "aporta": "Historia, integrantes y discografía."
+    },
+    {
+      "fuente": "mb-crippled-black-phoenix",
+      "acceso": "completa",
+      "aporta": "Integrantes, discos, sellos y links."
+    },
+    {
+      "fuente": "bc-sceaduhelm",
+      "acceso": "completa",
+      "aporta": "Historia o integrantes de la banda."
+    }
+  ],
+  "revision": {
+    "estado": "borrador"
+  }
+}
