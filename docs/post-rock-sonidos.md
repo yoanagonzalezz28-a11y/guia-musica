@@ -1,6 +1,6 @@
 # Post-rock: sonidos, etapas y escenas
 
-Aprobado por Yoana el 28/12/2026 y aplicado en el sitio. Son 167 bandas (130 cargadas y 37 por cargar) y 468 discos. Cada disco cuenta una vez, también los compartidos.
+Aprobado por Yoana el 28/12/2026 y aplicado en el sitio. Son 167 bandas (134 cargadas y 33 por cargar) y 470 discos. Cada disco cuenta una vez, también los compartidos.
 
 El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas oficiales, no de su país ni de su época. **(?)** marca las 43 dudosas, para revisar al escucharlas; *por cargar* marca las que todavía no tienen ficha.
 
@@ -38,7 +38,7 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | Brontide | Aristas | Gravedad | Reino Unido |
 | BRUIT ≤ | Madera y arco | Marea | Francia |
 | The Calm Blue Sea | Marea | — | Estados Unidos |
-| Can · *por cargar* | Línea recta | Pulso bajo | Alemania |
+| Can | Línea recta | Pulso bajo | Alemania |
 | caroline · *por cargar* | Restos de canción | Madera y arco | Inglaterra |
 | Caspian | Marea | Gravedad | Estados Unidos |
 | Cerberus Shoal **(?)** · *por cargar* | Calma armada | Marea | Estados Unidos |
@@ -116,7 +116,7 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | Moonlit Sailor | Marea | Deshielo | Suecia |
 | Moonshake **(?)** | Restos de canción | Pulso bajo | Inglaterra |
 | mouse on the keys **(?)** | Pulso bajo | Aristas | Japón |
-| múm · *por cargar* | Deshielo | — | Islandia |
+| múm | Deshielo | — | Islandia |
 | Neu! | Línea recta | — | Alemania |
 | Neurosis · *por cargar* | Gravedad | — | Estados Unidos |
 | No Clear Mind · *por cargar* | Restos de canción | Deshielo | Grecia |
@@ -146,7 +146,7 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | Seefeel **(?)** | Deshielo | Línea recta | Inglaterra |
 | Set Fire to Flames | Madera y arco | Madrugada | Canadá |
 | The Seven Mile Journey | Marea | Calma armada | Dinamarca |
-| Sigur Rós · *por cargar* | Deshielo | Madera y arco | Islandia |
+| Sigur Rós | Deshielo | Madera y arco | Islandia |
 | Silent Whale Becomes a° Dream | Marea | — | Francia |
 | sleepmakeswaves | Marea | Gravedad | Australia |
 | Slint | Calma armada | Aristas | Estados Unidos |
@@ -156,7 +156,7 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | Tangled Thoughts of Leaving | Gravedad | Aristas | Australia |
 | Tarentel **(?)** | Marea | Deshielo | Estados Unidos |
 | There's a Light | Marea | — | Alemania |
-| This Heat **(?)** · *por cargar* | Línea recta | Aristas | Inglaterra |
+| This Heat **(?)** | Línea recta | Aristas | Inglaterra |
 | This Will Destroy You | Marea | Gravedad | Estados Unidos |
 | Tides From Nebula | Marea | Gravedad | Polonia |
 | toe | Aristas | — | Japón |
@@ -185,12 +185,12 @@ El sonido sale de cómo describen a cada banda Wikipedia, Discogs y las páginas
 | **Calma armada**: del susurro al golpe | 11 | 7 % | 33 | 3 |
 | **Marea**: crece de a poco hasta cubrir todo | 44 | 26 % | 120 | 32 |
 | **Madera y arco**: cuerdas, cámara, casi una orquesta | 17 | 10 % | 60 | 17 |
-| **Pulso bajo**: bajo y batería al frente, con jazz y dub | 13 | 8 % | 38 | 5 |
+| **Pulso bajo**: bajo y batería al frente, con jazz y dub | 13 | 8 % | 40 | 5 |
 | **Aristas**: ritmos quebrados, guitarras que encajan | 12 | 7 % | 24 | 13 |
 | **Gravedad**: riffs lentos, cerca del metal | 19 | 11 % | 63 | 17 |
 | **Deshielo**: luminoso, suspendido | 15 | 9 % | 39 | 18 |
 | **Madrugada**: lento, oscuro, a media luz | 8 | 5 % | 22 | 4 |
-| **Total** | 167 | | 468 | |
+| **Total** | 167 | | 470 | |
 
 ## Totales por etapa
 
@@ -201,9 +201,9 @@ Una banda aparece en cada etapa en la que editó, así que esa columna no se sum
 | Los precursores | 1968–1986 | 5 | 11 |
 | El nacimiento | 1987–1995 | 16 | 24 |
 | La expansión | 1996–2002 | 37 | 76 |
-| La ola | 2003–2012 | 89 | 176 |
-| Post-rock hoy | 2013–hoy | 99 | 181 |
-| **Total** | | | 468 |
+| La ola | 2003–2012 | 90 | 177 |
+| Post-rock hoy | 2013–hoy | 99 | 182 |
+| **Total** | | | 470 |
 
 ## Escenas
 
@@ -214,8 +214,8 @@ Van solo por lugar, y son una segunda forma de recorrer las mismas bandas: no su
 | Chicago y Louisville | 8 | 36 |
 | Glasgow | 6 | 34 |
 | Montreal | 5 | 25 |
-| Países nórdicos | 7 | 16 |
-| Latinoamérica | 14 | 31 |
+| Países nórdicos | 9 | 27 |
+| Latinoamérica | 14 | 33 |
 
 ## Discos con un sonido distinto al de su banda
 
@@ -263,10 +263,10 @@ Van solo por lugar, y son una segunda forma de recorrer las mismas bandas: no su
 - **ruído/mm** (Marea): Discogs dice space rock y art rock; varios temas son cortos.
 - **Seefeel** (Deshielo, con Línea recta): Entre la textura suspendida y el pulso del techno y el dub.
 - **Tarentel** (Marea, con Deshielo): Más lento y quieto que el resto de Marea.
+- **This Heat** (Línea recta, con Aristas): Discogs y Wikipedia suman post-punk y ruido al krautrock.
 - **Törzs** (Deshielo, con Marea): Toca limpio y con mucho espacio; Discogs agrega shoegaze.
 - **Unwed Sailor** (Pulso bajo, con Marea): El bajo compone y guía, pero sin jazz ni dub.
 - **Uoh!** (Pulso bajo, con Marea): Improvisación, percusión y saxo; hay poca descripción externa.
-- **This Heat** (Línea recta, con Aristas): Discogs y Wikipedia suman post-punk y ruido al krautrock.
 - **Gastr del Sol** (Restos de canción, con Aristas): Vienen del math rock y terminan en la canción experimental.
 - **Envy** (Calma armada, con Gravedad): Vienen del hardcore: gritos y calma; también podría ser Gravedad.
 - **Swans** (Línea recta, con Gravedad): Cambian mucho; en estos discos mandan la repetición y el volumen.

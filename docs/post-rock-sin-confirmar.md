@@ -1,6 +1,6 @@
 # Post-rock: lo que falta confirmar
 
-Lo cargado hasta ahora (El nacimiento, Glasgow y todo lo instrumental): 130 bandas y 380 discos. Actualizado el 28/12/2026.
+Lo cargado hasta ahora (todo lo instrumental, más Can, This Heat, Sigur Rós y múm): 134 bandas y 398 discos. Actualizado el 29/12/2026.
 
 Nada de esto aparece en el sitio como dato firme: se omite, o la ficha avisa que es aproximado.
 
@@ -19,13 +19,13 @@ Nada de esto aparece en el sitio como dato firme: se omite, o la ficha avisa que
 - Talk Talk: Paul Webb se fue en 1988 según el artículo de la banda y MusicBrainz, o en 1990 según el de *Laughing Stock*. La ficha usa 1988.
 - Bark Psychosis: el año en que se fue Sue Page.
 - Disco Inferno: el año en que se fue Daniel Gish.
-- Tanda instrumental: 65daysofstatic, A Burial at Sea, A Shelter in the Desert, And So I Watch You From Afar, Austin TV, Balmorhea, Baulta, BRUIT ≤, City of the Sun, Codes in the Clouds, Daturah, Do Make Say Think, Earth, The End of the Ocean, Glasgow Coma Scale, Grails, Hacia Dos Veranos, Hurtmold, I Hear Sirens, If These Trees Could Talk, Isotope 217, Jambinai, Joy Wants Eternity, Krobak, La Ciencia Simple, Labirinto, Lost in a Detail, Lost in Kiev, Meniscus, mouse on the keys, Oiseaux-Tempête, Our Last Hope Lost Hope, Overhead, the Albatross, Puerto Austral, Pullman, Rachel's, Ronin, ruído/mm, Sagor som leder mot slutet, Saxon Shore, The Seven Mile Journey, Silent Whale Becomes a° Dream, Tangled Thoughts of Leaving, Tarentel, There's a Light, Tides From Nebula, Tortoise, Törzs, Toundra, Unwed Sailor, Wang Wen, We Stood Like Kings, Whale Fall, Yenisei, Yndi Halda. La ficha de cada banda lo aclara.
+- Tanda instrumental: 65daysofstatic, A Burial at Sea, A Shelter in the Desert, And So I Watch You From Afar, Austin TV, Balmorhea, Baulta, BRUIT ≤, City of the Sun, Codes in the Clouds, Daturah, Do Make Say Think, Earth, The End of the Ocean, Glasgow Coma Scale, Grails, Hacia Dos Veranos, Hurtmold, I Hear Sirens, If These Trees Could Talk, Isotope 217, Jambinai, Joy Wants Eternity, Krobak, La Ciencia Simple, Labirinto, Lost in a Detail, Lost in Kiev, Meniscus, mouse on the keys, Oiseaux-Tempête, Our Last Hope Lost Hope, Overhead, the Albatross, Puerto Austral, Pullman, Rachel's, Ronin, ruído/mm, Sagor som leder mot slutet, Saxon Shore, The Seven Mile Journey, Silent Whale Becomes a° Dream, Tangled Thoughts of Leaving, Tarentel, There's a Light, This Heat, Tides From Nebula, Tortoise, Törzs, Toundra, Unwed Sailor, Uoh!, Wang Wen, We Stood Like Kings, Whale Fall, Yenisei, Yndi Halda. La ficha de cada banda lo aclara.
 
-## Fechas donde las fuentes no coinciden (53)
+## Fechas donde las fuentes no coinciden (57)
 
-Cada ficha explica la diferencia: *7000 metros sobre el nivel del mar*, *All of a Sudden I Miss Everyone*, *Angels of Darkness, Demons of Light I*, *Another Language*, *As Days Get Dark*, *As the Spirit Wanes*, *Asunder, Sweet and Other Distress*, *At the Soundless Dawn*, *Blood Year*, *City of Echoes*, *///Codename: Dustsucker*, *Dirty Three*, *Do Make Say Think*, *Embers*, *Enjoy Eternal Bliss*, *Enter Oblivion*, *Find a Place to Be Safe*, *Fixed::Context*, *Fore*, *Gnosis*, *Happy Songs for Happy People*, *Hear You*, *Hex; Or Printing in the Infernal Method*, *Hymn to the Immortal Wind*, *I Was Here for a Moment, Then I Was Gone*, *La extensión de tu silencio*, *Millions Now Living Will Never Die*, *My Heart Has a Wish That You Would Not Go*, *On Circles*, *Persist*, *Rock Action*, *Speritismo*, *Spiderland*, *Spirit of Eden*, *Standards*, *Stranger*, *Surge Evelia, Surge*, *The Bees Made Honey in the Lion's Skull*, *The Colour of Spring*, *The Destruction of Small Ideas*, *The Earth Is Not a Cold Dead Place*, *The Endless Shimmering*, *The Fire in Our Throats Will Beckon the Thaw*, *The Rescue*, *The Sea and the Bells*, *This Will Destroy You*, *Those Who Tell the Truth Shall Die, Those Who Tell the Truth Shall Live Forever*, *TNT*, *Turnstyles & Junkpiles*, *Under the Pipal Tree*, *What We All Come to Need*, *Wild Light*, *Young Mountain*.
+Cada ficha explica la diferencia: *7000 metros sobre el nivel del mar*, *All of a Sudden I Miss Everyone*, *Angels of Darkness, Demons of Light I*, *Another Language*, *As Days Get Dark*, *As the Spirit Wanes*, *Asunder, Sweet and Other Distress*, *At the Soundless Dawn*, *Blood Year*, *City of Echoes*, *///Codename: Dustsucker*, *Dirty Three*, *Do Make Say Think*, *Embers*, *Enjoy Eternal Bliss*, *Enter Oblivion*, *Find a Place to Be Safe*, *Fixed::Context*, *Fore*, *Future Days*, *Gnosis*, *Happy Songs for Happy People*, *Hear You*, *Hex; Or Printing in the Infernal Method*, *Hymn to the Immortal Wind*, *I Was Here for a Moment, Then I Was Gone*, *La extensión de tu silencio*, *Millions Now Living Will Never Die*, *My Heart Has a Wish That You Would Not Go*, *On Circles*, *( )*, *Persist*, *Rock Action*, *Speritismo*, *Spiderland*, *Spirit of Eden*, *Standards*, *Stranger*, *Surge Evelia, Surge*, *Takk…*, *The Bees Made Honey in the Lion's Skull*, *The Colour of Spring*, *The Destruction of Small Ideas*, *The Earth Is Not a Cold Dead Place*, *The Endless Shimmering*, *The Fire in Our Throats Will Beckon the Thaw*, *The Rescue*, *The Sea and the Bells*, *This Heat*, *This Will Destroy You*, *Those Who Tell the Truth Shall Die, Those Who Tell the Truth Shall Live Forever*, *TNT*, *Turnstyles & Junkpiles*, *Under the Pipal Tree*, *What We All Come to Need*, *Wild Light*, *Young Mountain*.
 
-## Discos sin productor ni ingeniero confirmado (61)
+## Discos sin productor ni ingeniero confirmado (63)
 
 - A Shelter in the Desert: *Pequeñas Hiroshimas*
 - All Shall Be Well: *Blauwgeel*
@@ -62,16 +62,17 @@ Cada ficha explica la diferencia: *7000 metros sobre el nivel del mar*, *All of 
 - ruído/mm: *Introdução à Cortina do Sótão*, *Praia*
 - Sagor som leder mot slutet: *II*
 - Saxon Shore: *Be a Bright Blue*
+- Sigur Rós: *Odin's Raven Magic*
 - The American Dollar: *The American Dollar*
 - The Kilimanjaro Darkjazz Ensemble: *From the Stairwell*, *The Kilimanjaro Darkjazz Ensemble*
 - The Seven Mile Journey: *The Journey Studies*, *The Metamorphosis Project*
 - toe: *Hear You*
 - Tortoise: *Beacons of Ancestorship*
 - Toundra: *Hex*, *Siete*
-- Uoh!: *Uoh!...¡PA!*
+- Uoh!: *Manuales Ilustrados del pequeño Tesla Vol. 2: Hagalo Usted Mismo*, *Uoh!...¡PA!*
 - Wang Wen: *Invisible City*, *Sweet Home, Go!*
 
-## Discos sin estudio confirmado (126)
+## Discos sin estudio confirmado (131)
 
 - A Burial at Sea: *Close to Home*
 - A Shelter in the Desert: *Pequeñas Hiroshimas*
@@ -117,6 +118,7 @@ Cada ficha explica la diferencia: *7000 metros sobre el nivel del mar*, *All of 
 - Mono: *Nowhere Now Here*, *Oath*, *Snowdrop*
 - Mooncake: *Lagrange Points*
 - mouse on the keys: *an anxious object*, *midnight*
+- múm: *Finally We Are No One*, *Yesterday Was Dramatic – Today Is OK*
 - Our Last Hope Lost Hope: *Our Last Hope Lost Hope*, *Persist*
 - Papa M: *Live From a Shark Cage*
 - Passage: *Miroirs EP*, *Voyage*
@@ -127,6 +129,7 @@ Cada ficha explica la diferencia: *7000 metros sobre el nivel del mar*, *All of 
 - Ronin: *Fenice*, *L'ultimo re*, *Lemming*
 - ruído/mm: *Introdução à Cortina do Sótão*, *Praia*
 - Sagor som leder mot slutet: *II*, *IV*
+- Sigur Rós: *Odin's Raven Magic*, *Von*
 - Silent Whale Becomes a° Dream: *Canopy*
 - The American Dollar: *The American Dollar*
 - The Calm Blue Sea: *Arrivals & Departures*
@@ -137,7 +140,7 @@ Cada ficha explica la diferencia: *7000 metros sobre el nivel del mar*, *All of 
 - Tortoise: *Beacons of Ancestorship*, *Tortoise*
 - Toundra: *Siete*, *III*, *IV*
 - Unwed Sailor: *The Faithful Anchor*
-- Uoh!: *Uoh!...¡PA!*
+- Uoh!: *Manuales Ilustrados del pequeño Tesla Vol. 2: Hagalo Usted Mismo*, *Uoh!...¡PA!*
 - Wang Wen: *Sweet Home, Go!*
 - We Stood Like Kings: *Pinocchio*
 - Whale Fall: *Sondersongs*, *The Madrean*
@@ -146,7 +149,7 @@ Cada ficha explica la diferencia: *7000 metros sobre el nivel del mar*, *All of 
 - Yenisei: *Reflections*
 - Yndi Halda: *Enjoy Eternal Bliss*
 
-## Discos con la formación de la época en lugar de los créditos (128)
+## Discos con la formación de la época en lugar de los créditos (141)
 
 La ficha lo aclara debajo de la lista de músicos.
 
@@ -193,6 +196,7 @@ La ficha lo aclara debajo de la lista de músicos.
 - Mono: *Requiem for Hell*, *Snowdrop*
 - Mooncake: *Lagrange Points*
 - mouse on the keys: *midnight*
+- múm: *Finally We Are No One*, *Yesterday Was Dramatic – Today Is OK*
 - Ontario: *Típico*
 - Our Last Hope Lost Hope: *Persist*
 - Overhead, the Albatross: *I Leave You This*
@@ -206,9 +210,10 @@ La ficha lo aclara debajo de la lista de músicos.
 - Rachel's: *The Sea and the Bells*
 - Remember Remember: *Forgetting the Present*
 - Ronin: *Lemming*
-- ruído/mm: *Introdução à Cortina do Sótão*
+- ruído/mm: *Introdução à Cortina do Sótão*, *Praia*
 - Russian Circles: *Blood Year*, *Guidance*, *Nine*
 - Sagor som leder mot slutet: *IV*
+- Sigur Rós: *Ágætis byrjun*, *ÁTTA*, *Kveikur*, *Með suð í eyrum við spilum endalaust*, *Odin's Raven Magic*, *Takk…*, *Valtari*, *Von*
 - Silent Whale Becomes a° Dream: *Canopy*
 - sleepmakeswaves: *…and so we destroyed everything*, *It's Here, but I Have No Names for It*, *love of cartography*, *Made of Breath Only*
 - The Calm Blue Sea: *Arrivals & Departures*
@@ -224,7 +229,7 @@ La ficha lo aclara debajo de la lista de músicos.
 - Toundra: *Siete*
 - Trans Am: *Volume X*
 - Unwed Sailor: *The Faithful Anchor*
-- Uoh!: *Uoh!...¡PA!*
+- Uoh!: *Manuales Ilustrados del pequeño Tesla Vol. 2: Hagalo Usted Mismo*, *7*, *Uoh!...¡PA!*
 - Wang Wen: *Sweet Home, Go!*
 - Wohl: *En vida*
 - World's End Girlfriend: *The Lie Lay Land*
@@ -246,11 +251,9 @@ El botón abre la búsqueda en Spotify. Tampoco aparecieron en un Bandcamp ofici
 - Arab Strap: *The Week Never Starts Round Here*
 - BRUIT ≤: *The Age of Ephemerality*, *The Machine Is Burning and Now Everyone Knows It Could Happen Again*
 - Godspeed You! Black Emperor: *'Allelujah! Don't Bend! Ascend!*, *Asunder, Sweet and Other Distress*, *F♯ A♯ ∞*, *G_d's Pee at State's End!*, *Lift Your Skinny Fists Like Antennas to Heaven*, *Luciferian Towers*, *No Title as of 13 February 2024 28,340 Dead*, *Slow Riot for New Zero Kanada*, *Yanqui U.X.O.*
-- Ontario: *Típico*
 - Pram: *Helium*
-- Remember Remember: *Forgetting the Present*
 - Set Fire to Flames: *Sings Reign Rebuilder*, *Telegraphs in Negative / Mouths Trapped in Static*
-- Uoh!: *Umo*, *Uoh!...¡PA!*
+- Uoh!: *Manuales Ilustrados del pequeño Tesla Vol. 2: Hagalo Usted Mismo*, *Umo*, *7*, *Uoh!...¡PA!*
 
 ## Integrantes sin confirmar
 
@@ -261,13 +264,13 @@ El botón abre la búsqueda en Spotify. Tampoco aparecieron en un Bandcamp ofici
 - In Inertia: Se presentan solo como un dúo; no encontramos sus nombres.
 - Leech: Discogs y MusicBrainz dan los nombres, pero no qué toca cada uno ni desde cuándo.
 - Mooncake: Discogs da los nombres y los instrumentos del grupo, pero no quién toca cada uno.
-- Ontario: Su página da los nombres, pero no qué toca cada uno.
+- mouse on the keys: Los años son aproximados: salen de los discos en que figura cada uno. No encontramos qué tocan Takumi Shiroeda ni Kenji Honzawa.
 - Parahelio: No encontramos los nombres de los integrantes.
 - Passage: MusicBrainz nombra a Luc Gaulin. Su página no dice quiénes tocan.
-- The Seven Mile Journey: En los discos firman solo con el nombre de pila. Los años son aproximados.
-- Silent Whale Becomes a° Dream: Firman solo con el nombre de pila. Los años son aproximados y no encontramos de qué ciudad son.
+- The Seven Mile Journey: En los discos firman solo con el nombre de pila. Los años son aproximados. No encontramos qué toca cada uno.
+- Silent Whale Becomes a° Dream: Firman solo con el nombre de pila. Los años son aproximados y no encontramos de qué ciudad son. No encontramos qué toca cada uno.
 - Törzs: No encontramos la fecha de inicio: se cuenta desde su primer disco. Los años de cada integrante son aproximados. El disco no aclara qué tocan Nyitray y Lehoczky.
-- Uoh!: Es la formación de *Umo*. No encontramos quién tocó en el primer disco.
+- Unwed Sailor: Los años son aproximados: salen de los discos en que figura cada uno. No encontramos qué tocan Patrick McGill ni Nic Tse.
 - Wohl: Su página da los nombres, pero no qué toca cada uno. No encontramos la fecha de inicio: se cuenta desde este disco.
 
 ## Sin lista de temas (2)
@@ -275,9 +278,9 @@ El botón abre la búsqueda en Spotify. Tampoco aparecieron en un Bandcamp ofici
 - City of the Sun: *Live at the Factory*
 - Parahelio, Droste y Escape From The Machinery: *7000 metros sobre el nivel del mar*
 
-**Bandas sin link de Spotify (4):** Aereogramme, .O.rang, Remember Remember, Uoh!.
+**Bandas sin link de Spotify (0):** .
 
-## Sin portada real (15)
+## Sin portada real (17)
 
 Usan la tapa tipográfica.
 
@@ -291,7 +294,7 @@ Usan la tapa tipográfica.
 - Passage: *Miroirs EP*
 - Ronin: *Fenice*, *Lemming*
 - ruído/mm: *A É Côncavo, B É Convexo*
-- Uoh!: *Umo*, *Uoh!...¡PA!*
+- Uoh!: *Manuales Ilustrados del pequeño Tesla Vol. 2: Hagalo Usted Mismo*, *Umo*, *7*, *Uoh!...¡PA!*
 - Wohl: *En vida*
 
 ## Discogs

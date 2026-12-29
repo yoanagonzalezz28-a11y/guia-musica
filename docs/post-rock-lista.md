@@ -1,6 +1,6 @@
 # Post-rock: lista de bandas y discos
 
-Versión del 28/12/2026, con la biblioteca de Yoana sumada (♥: bandas de las que tiene discos guardados). 167 bandas y 468 discos, contando lo que ya está cargado (130 bandas y 380 discos).
+Versión del 29/12/2026, con la biblioteca de Yoana sumada (♥: bandas de las que tiene discos guardados). 167 bandas y 470 discos, contando lo que ya está cargado (134 bandas y 398 discos).
 
 Cada banda nueva está respaldada por al menos una fuente además de Post-Rock Nation. Están ordenadas por su sonido principal; el secundario, las etapas y las escenas están en [post-rock-sonidos.md](post-rock-sonidos.md). Títulos y años comprobados en MusicBrainz, Discogs, el Bandcamp oficial o, en el caso de Ontario, una entrevista en Sólo Rock Uruguay.
 
@@ -8,7 +8,7 @@ Cada banda nueva está respaldada por al menos una fuente además de Post-Rock N
 
 | Enfoque | Bandas | Discos | Peso en discos |
 |---|---:|---:|---:|
-| Instrumental | 118 | 351 | 75 % |
+| Instrumental | 118 | 353 | 75 % |
 | Con voz | 42 | 107 | 23 % |
 | Ambient y electrónica | 7 | 10 | 2 % |
 
@@ -20,15 +20,15 @@ El enfoque de un disco se aclara solo cuando difiere del de su banda. La columna
 
 | Banda | País | Enfoque | Discos | ★ | Fuentes |
 |---|---|---|---|---|---|
+| **Can ♥** | Alemania | Con voz | 3: Tago Mago (1971) · Ege Bamyası (1972) · Future Days (1973) | Sí | ya cargada, con sus fuentes en la ficha |
 | **Errors** | Escocia | Ambient y electrónica | 2: It's Not Something but It Is Like Whatever (2008, instrumental) · Come Down With Me (2010) | No | ya cargada, con sus fuentes en la ficha |
 | **Fly Pan Am** | Canadá | Instrumental | 3: Fly Pan Am (1999) · Ceux qui inventent n'ont jamais vécu (?) (2002) · N'écoutez pas (2004) | No | ya cargada, con sus fuentes en la ficha |
 | **Ganger** | Escocia | Instrumental | 3: Fore (1997) · Hammock Style (1998) · With Tongue Twisting Words (1998) | No | ya cargada, con sus fuentes en la ficha |
 | **Maserati ♥** | Estados Unidos | Instrumental | 1: Inventions for the New Season (2007) | No | ya cargada, con sus fuentes en la ficha |
 | **Neu!** | Alemania | Instrumental | 3: Neu! (1972) · Neu! 2 (1973) · Neu! '75 (1975) | Sí | ya cargada, con sus fuentes en la ficha |
 | **Remember Remember** | Escocia | Instrumental | 3: Remember Remember (2008) · The Quickening (2011) · Forgetting the Present (2014) | No | ya cargada, con sus fuentes en la ficha |
+| **This Heat** | Inglaterra | Con voz | 2: This Heat (1979) · Deceit (1981) | Sí | ya cargada, con sus fuentes en la ficha |
 | **Trans Am ♥** | Estados Unidos | Instrumental | 1: Volume X (2014) | No | ya cargada, con sus fuentes en la ficha |
-| **Can ♥** | Alemania | Con voz | 3: Tago Mago (1971) · Ege Bamyası (1972) · Future Days (1973) | Sí | [Wikipedia](https://en.wikipedia.org/wiki/Can_%28band%29) · [MusicBrainz](https://musicbrainz.org/artist/13501c7d-d181-45ba-af52-5f101d8516a0) |
-| **This Heat** | Inglaterra | Con voz | 2: This Heat (1979) · Deceit (1981) | Sí | [Wikipedia](https://en.wikipedia.org/wiki/This_Heat) · [MusicBrainz](https://musicbrainz.org/artist/8e538a69-fc3b-43e1-9a6b-801ea56d6d48) |
 | **Swans ♥** | Estados Unidos | Con voz | 3: Soundtracks for the Blind (1996) · The Seer (2012) · The Beggar (2023) | Sí | [Wikipedia](https://en.wikipedia.org/wiki/Swans_%28band%29) · [MusicBrainz](https://musicbrainz.org/artist/3285dc48-9505-469d-ad8a-bdf2d3dba632) |
 
 ### Restos de canción: voz, silencio y textura, sin estribillo (18 bandas, 43 discos)
@@ -141,7 +141,7 @@ El enfoque de un disco se aclara solo cuando difiere del de su banda. La columna
 | **A Silver Mt. Zion** | Canadá | Con voz | 7: He Has Left Us Alone, but Shafts of Light Sometimes Grace the Corner of Our Rooms… (2000, instrumental) · Born Into Trouble as the Sparks Fly Upward (2001) · “This Is Our Punk‐Rock,” Thee Rusted Satellites Gather + Sing, (2003) · Horses in the Sky (2005) · 13 Blues for Thirteen Moons (2008) · Kollaps Tradixionales (2010) · Fuck Off Get Free We Pour Light on Everything (2014) | Sí | [Wikipedia](https://en.wikipedia.org/wiki/Thee_Silver_Mt._Zion_Memorial_Orchestra) · [MusicBrainz](https://musicbrainz.org/artist/54a55229-e611-439f-928e-d89919ff9d29) |
 | **A Winged Victory for the Sullen** | Estados Unidos y Bélgica | Ambient y electrónica | 1: A Winged Victory for the Sullen (2011) | No | [Wikipedia](https://en.wikipedia.org/wiki/A_Winged_Victory_for_the_Sullen) · [MusicBrainz](https://musicbrainz.org/artist/67c179d3-f358-43bf-8ecc-d9c560878b65) |
 
-### Pulso bajo: bajo y batería al frente, con jazz y dub (13 bandas, 38 discos)
+### Pulso bajo: bajo y batería al frente, con jazz y dub (13 bandas, 40 discos)
 
 | Banda | País | Enfoque | Discos | ★ | Fuentes |
 |---|---|---|---|---|---|
@@ -157,7 +157,7 @@ El enfoque de un disco se aclara solo cuando difiere del de su banda. La columna
 | **.O.rang** | Inglaterra | Con voz | 1: Herd of Instinct (1994) | No | ya cargada, con sus fuentes en la ficha |
 | **Tortoise** | Estados Unidos | Instrumental | 8: Tortoise (1994) · Millions Now Living Will Never Die (1996) · TNT (1998) · Standards (2001) · It's All Around You (2004) · Beacons of Ancestorship (2009) · The Catastrophist (2016) · Touch (2025) | Sí | ya cargada, con sus fuentes en la ficha |
 | **Unwed Sailor ♥** | Estados Unidos | Instrumental | 3: The Faithful Anchor (2002) · Underwater Over There (2024) · Cruel Entertainment (2025) | No | ya cargada, con sus fuentes en la ficha |
-| **Uoh!** | Uruguay | Instrumental | 2: Uoh!...¡PA! (2013) · Umo (2018) | No | ya cargada, con sus fuentes en la ficha |
+| **Uoh!** | Uruguay | Instrumental | 4: Manuales Ilustrados del pequeño Tesla Vol. 2: Hagalo Usted Mismo (2011) · Uoh!...¡PA! (2013) · Umo (2018) · 7 (2020) | No | ya cargada, con sus fuentes en la ficha |
 
 ### Aristas: ritmos quebrados, guitarras que encajan (12 bandas, 25 discos)
 
@@ -211,11 +211,11 @@ El enfoque de un disco se aclara solo cuando difiere del de su banda. La columna
 | **Ephilexia ♥** | Hungría | Instrumental | 4: Hope Is Our God (2018) · Pray for Our Parents (2019) · Car Crash Lullabies (2024) · Soul Eater (2025) | No | ya cargada, con sus fuentes en la ficha |
 | **Hacia Dos Veranos** | Argentina | Instrumental | 3: De los valles y volcanes (2007) · Hacia Dos Veranos (2010) · Limay (2013) | No | ya cargada, con sus fuentes en la ficha |
 | **In Inertia ♥** | Indonesia | Instrumental | 2: Efflorescence (2020) · To Whom It May Concern (2025) | No | ya cargada, con sus fuentes en la ficha |
+| **múm ♥** | Islandia | Ambient y electrónica | 2: Yesterday Was Dramatic – Today Is OK (1999) · Finally We Are No One (2002) | Sí | ya cargada, con sus fuentes en la ficha |
 | **Passage ♥** | Canadá | Instrumental | 2: Voyage (2022) · Miroirs EP (2024) | No | ya cargada, con sus fuentes en la ficha |
 | **Seefeel** | Inglaterra | Ambient y electrónica | 1: Quique (1993) | Sí | ya cargada, con sus fuentes en la ficha |
+| **Sigur Rós ♥** | Islandia | Con voz | 9: Von (1997) · Ágætis byrjun (1999) · ( ) (2002) · Takk… (2005) · Með suð í eyrum við spilum endalaust (2008) · Valtari (2012) · Kveikur (2013) · Odin's Raven Magic (2020) · ÁTTA (2023) | Sí | ya cargada, con sus fuentes en la ficha |
 | **Törzs ♥** | Hungría | Instrumental | 1: Tükör (2019) | No | ya cargada, con sus fuentes en la ficha |
-| **Sigur Rós ♥** | Islandia | Con voz | 9: Von (1997) · Ágætis byrjun (1999) · ( ) (2002) · Takk… (2005) · Með suð í eyrum við spilum endalaust (2008) · Valtari (2012) · Kveikur (2013) · Odin’s Raven Magic (2020) · ÁTTA (2023) | Sí | [Wikipedia](https://en.wikipedia.org/wiki/Sigur_R%C3%B3s) · [MusicBrainz](https://musicbrainz.org/artist/f6f2326f-6b25-4170-b89d-e235b25508e8) · [Post-Rock Nation](https://sigurros.postrocknation.com) |
-| **múm ♥** | Islandia | Ambient y electrónica | 2: Yesterday Was Dramatic – Today Is OK (1999) · Finally We Are No One (2002) | Sí | [Wikipedia](https://en.wikipedia.org/wiki/M%C3%BAm) · [MusicBrainz](https://musicbrainz.org/artist/2b64e811-cbcd-45f7-b29d-296444cad4f1) · [Post-Rock Nation](https://mum.postrocknation.com) |
 | **Stars of the Lid ♥** | Estados Unidos | Ambient y electrónica | 2: The Tired Sounds of Stars of the Lid (2001) · And Their Refinement of the Decline (2007) | Sí | [Wikipedia](https://en.wikipedia.org/wiki/Stars_of_the_Lid) · [MusicBrainz](https://musicbrainz.org/artist/a1154343-1ea1-4007-97d3-2382482a90cd) |
 | **Efterklang ♥** | Dinamarca | Con voz | 3: Tripper (2004) · Parades (2007) · Piramida (2012) | No | [Wikipedia](https://en.wikipedia.org/wiki/Efterklang) · [MusicBrainz](https://musicbrainz.org/artist/8a7bed97-f080-4984-8db5-2ea5c82d8b33) · [Post-Rock Nation](https://postrocknation.com/bands/540/efterklang) |
 | **Kwoon ♥** | Francia | Con voz | 1: Unplugged from the Moon (2025) | No | [Discogs](https://www.discogs.com/release/35975143) |
@@ -235,7 +235,7 @@ El enfoque de un disco se aclara solo cuando difiere del de su banda. La columna
 
 ## Grupo 3: 11 en reserva
 
-De las 25 propuestas, Yoana aprobó 14 (28/12/2026), con un disco cada una. Estas 11 quedan en reserva: no se cargan ni suman en los totales. Tope vigente: 167 bandas y 468 discos.
+De las 25 propuestas, Yoana aprobó 14 (28/12/2026), con un disco cada una. Estas 11 quedan en reserva: no se cargan ni suman en los totales. Tope vigente: 167 bandas y 470 discos.
 
 | Banda | País | Enfoque | Disco | Motivo |
 |---|---|---|---|---|

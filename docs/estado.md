@@ -1,26 +1,23 @@
 # Estado del proyecto
 
-Actualizado el 28 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
+Actualizado el 29 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **RETOMAR ACÁ (28/12/2026, pausa por apagar la compu).** Todo está en la rama local `post-rock`, sin subir. **Falta el "sí" de Yoana para publicar.** Ya entraron Can, This Heat, Sigur Rós y múm (134 bandas, 398 discos), las correcciones que pidió y el sitio con dos géneros (portada, Mis marcas, Sobre este banco, perfil, privacidad). Lo que dice más abajo sobre esos puntos quedó viejo.
+> **RETOMAR ACÁ (29/12/2026).** El post-rock está listo para publicar en la rama local `post-rock`, sin subir: 134 bandas y 398 discos, con el sitio preparado para dos géneros. **Falta el "sí" de Yoana.**
 >
-> Falta, en este orden:
-> 1. Repetir `general.mjs`, `portadas.mjs`, `creditos.mjs` y `postrock.mjs` (tres grupos): se cortaron con error o por tiempo de espera y no se sabe todavía si es el sitio, la prueba o muchas corriendo a la vez. `general.mjs` se corre desde `previo/pruebas/`. Dieron bien `probar:sitio`, `probar:mapas`, `probar:sincronizar`, `dos-generos.mjs` y `perfil.mjs`.
-> 2. Comprobar que el jazz siga igual (`.avance/post-rock/comparar-jazz.mjs <dist vieja>`, sin resultado todavía) y que no se suba ninguna clave ni archivo privado.
-> 3. `npm run auditar` y `npm run verificar -- --genero post-rock`; última mirada a frases de discografía (`frases.mjs`).
-> 4. Poner al día la lista, este documento y `modelo-de-datos.md`; commit local.
-> 5. `npm run servir:pages`, frenar con la vista previa y preguntar si se publica.
+> - **Controles hechos el 29/12:** pasan todas las pruebas (`probar:sitio`, `probar:mapas`, `probar:sincronizar` y las de navegador). El jazz quedó igual, salvo el link al perfil en su portada y una cursiva en la ficha de Jarrett. No se sube ninguna clave secreta ni archivo privado.
+> - **Corregido el 29/12:** Sigur Rós, múm, Laika y Hacia Dos Veranos llevaban a un perfil equivocado de Spotify (MusicBrainz tiene varios por banda).
+> - **Con el "sí":** pasar la rama a `main`, subir y correr `previo/pruebas/publicado.mjs`. Después sigue lo que falta de la parte 2.
 
 ## Para arrancar el post-rock
 
 Es lo que sigue. El jazz está publicado completo, con el diseño nuevo; los pendientes están en "Qué falta". **Empezar solo con el pedido de Yoana**, que lo pasa aparte; lo que diga ese pedido manda sobre esta lista.
 
 - **Orden acordado:** post-rock → mapas siguientes del jazz (ver "Mapas siguientes del jazz") → mapa general. Los climas están cancelados, en jazz y en post-rock.
-- **Forma de trabajo:** en una rama, frenar al final de cada etapa con la vista previa y no subir a `main` sin su aprobación. El post-rock no se enlaza desde la portada hasta que lo apruebe; hoy figura como "planificado" en `datos/generos.json`.
-- **Dónde está (28/12/2026):** rama local `post-rock`, sin subir. Parte 1 aprobada. Parte 2 en curso: está cargado **todo lo instrumental** y se frenó ahí para la revisión de Yoana. Hay 130 bandas y 380 discos, sobre una lista de 167 bandas y 468 discos ([post-rock-lista.md](post-rock-lista.md)). Lo dudoso está en [post-rock-sin-confirmar.md](post-rock-sin-confirmar.md).
-- **Sonidos, etapas y escenas (28/12/2026):** reemplazan a las corrientes en todo el género, con la aprobación de Yoana. Hay diez sonidos (la entrada principal, y lo que sigue "Tu camino"), cinco etapas y cinco escenas. Está hecho en la rama local y frenado con la vista previa: faltan las correcciones de Yoana y sus pasos para publicar. La tabla completa y las bandas dudosas, para revisar al escucharlas, están en [post-rock-sonidos.md](post-rock-sonidos.md). La asignación se corrige en `.avance/post-rock/sonidos/sonidos.mjs`; después van `cargar.mjs`, `tabla.mjs` y `lista/generar.mjs`.
-- **Flojos hasta que entre lo que falta:** Los precursores (6 discos; faltan Can, This Heat y Swans) y Países nórdicos (sin Sigur Rós ni múm).
-- **Lo que sigue de la parte 2, en este orden, con el visto bueno de Yoana:** lo que tiene voz, con Islandia completa (Sigur Rós, múm y lo que esté en la lista) y con Migala, Efrim Manuel Menuck y Cerberus Shoal, aprobadas del grupo 3; al final, el ambient. Del grupo 3 ya entraron las 9 instrumentales aprobadas; Radare y Dale Cooper Quartet, sumadas para Madrugada, entran con lo que falta; otras 11 quedan en reserva y **no se cargan sin que lo pida**. Tope: 167 bandas y 468 discos.
+- **Forma de trabajo:** en una rama, frenar al final de cada etapa con la vista previa y no subir a `main` sin su aprobación. En la rama, la portada ya enlaza el post-rock; en el sitio publicado todavía no.
+- **Dónde está (29/12/2026):** parte 1 aprobada. De la parte 2 está cargado todo lo instrumental, más Can, This Heat, Sigur Rós y múm: 134 bandas y 398 discos, sobre una lista de 167 y 468 ([post-rock-lista.md](post-rock-lista.md)). Lo dudoso está en [post-rock-sin-confirmar.md](post-rock-sin-confirmar.md).
+- **Sonidos, etapas y escenas (28/12/2026):** reemplazan a las corrientes en todo el género, con la aprobación de Yoana. Hay diez sonidos (la entrada principal, y lo que sigue "Tu camino"), cinco etapas y cinco escenas. La tabla completa y las bandas dudosas, para revisar al escucharlas, están en [post-rock-sonidos.md](post-rock-sonidos.md). La asignación se corrige en `.avance/post-rock/sonidos/sonidos.mjs`; después van `cargar.mjs`, `tabla.mjs` y `lista/generar.mjs`.
+- **Flojo hasta que entre lo que falta:** Los precursores (falta Swans).
+- **Lo que sigue de la parte 2, en este orden, con el visto bueno de Yoana:** lo que tiene voz, con lo que quede de Islandia en la lista y con Migala, Efrim Manuel Menuck y Cerberus Shoal, aprobadas del grupo 3; al final, el ambient. Del grupo 3 ya entraron las 9 instrumentales aprobadas; Radare y Dale Cooper Quartet, sumadas para Madrugada, entran con lo que falta; otras 11 quedan en reserva y **no se cargan sin que lo pida**. Tope: 167 bandas y 468 discos.
 - **Biblioteca de Yoana:** `fuentes/mi-postrock-guardado.csv` (no se sube). Sus discos llevan `"discoteca": true` y el link de ese archivo. El año del archivo puede ser el de una reedición.
 - **Cómo se carga una tanda** (todo en `.avance/post-rock/`, fuera de GitHub):
   1. `cola.mjs` baja las ediciones de MusicBrainz a `mb2/` (faltan las de voz y las de ambient). `tanda.mjs` arma los hechos con créditos de Discogs, y `leer.mjs` los imprime.
@@ -28,12 +25,10 @@ Es lo que sigue. El jazz está publicado completo, con el diseño nuevo; los pen
   3. `node .avance/post-rock/cargar.mjs --ver` escribe las fichas y frena si una cita no tiene fuente. Los candidatos a link se anotan en `candidatos.json` y `links.mjs` los comprueba de a uno: Spotify frena después de unos 110 pedidos seguidos, así que se corre por tramos (guarda lo visto). Los links ya comprobados se suman con `sumar-links.mjs`.
   - **Bandcamp:** a los scripts les responde un control antirrobots, así que se lee página por página, sin disfrazar el pedido. Las fuentes van en `textos/fuentes-extra.mjs` (`bc-…`) y las listas de temas de discos que no están en MusicBrainz, en `temas-bandcamp.json`.
   4. `portadas.mjs`, otra vez `cargar.mjs`, `lista/generar.mjs`, `sonidos/tabla.mjs`, `sin-confirmar.mjs`, `npm run construir` y los controles. `controles.mjs` busca repetidos, links, portadas, temas y créditos en segundos; `comparar.mjs <carpeta dist vieja>` comprueba que el jazz no cambió.
-- **Controles del post-rock:** `npm run verificar -- --genero post-rock` (MusicBrainz, Discogs con `DISCOGS_TOKEN`, Spotify y Bandcamp; tarda unos cuatro minutos) y `previo/pruebas/postrock.mjs anchos …`, partido en tres grupos que corren a la vez: `1366`, `390,360` y `768,320`.
+- **Controles del post-rock:** `npm run auditar -- --genero post-rock` (sin el género, revisa el jazz), `npm run verificar -- --genero post-rock` (MusicBrainz, Discogs con `DISCOGS_TOKEN`, Spotify y Bandcamp; tarda unos cuatro minutos), `.avance/post-rock/artistas.mjs` (que el link de cada banda sea el artista de sus discos; con `resto`, las que no son dudosas) y `previo/pruebas/postrock.mjs`, que reparte las páginas en tramos dentro de un solo navegador. Las de navegador se corren de a una: con poca memoria libre, varias a la vez se cortan.
 - **Puentes comprobables que aparecieron, para la parte 3:** Sophie Trudeau (Godspeed) escribió y grabó las cuerdas de *A Single Flower*, de We Lost the Sea; David Pajo pasó por Slint y Tortoise y toca en un disco de Mogwai; Susan Voelz y Alison Chesley tocan con Mono y con Russian Circles; Steve Albini grabó a Mono y a Godspeed; Jeff Parker une a Tortoise con el jazz.
-- **Anotado para la parte 3:** "Mis marcas" y "Sobre este banco" con un diseño que sirva para los dos géneros, y el post-rock sumado al perfil de escucha.
 - **Lo que hay:** `previo/postrock.json` (fuera de GitHub) es el borrador de la versión anterior, con 10 períodos y 27 figuras. No está verificado.
 - **Marcas:** el post-rock usa los prefijos `prdisco:`, `prmusico:` y `prsonido:` (ver "Prefijos por género" en [modelo-de-datos.md](modelo-de-datos.md)). Los del jazz no cambian nunca.
-- **Lo que hoy está atado al jazz** y hay que abrir a más géneros: `cargarGenero('jazz')` y las direcciones en `scripts/construir.mjs`, y las rutas fijas en `scripts/musicbrainz.mjs`, `scripts/probar-mapas.mjs`, `scripts/auditar.mjs`, `sitio/sitio.js` y `sitio/perfil.js`.
 - **Fuentes de los datos:** ids, temas y portadas salen de MusicBrainz y del Cover Art Archive. De Spotify se guarda solo el link. No se usa su API para las playlists.
 - **Antes de publicar:** `npm run construir`, `probar:sitio`, `probar:mapas`, `probar:sincronizar` y las de navegador de `previo/pruebas/` (con `npm run servir:pages` andando). Después, `previo/pruebas/publicado.mjs` comprueba el sitio publicado.
 
