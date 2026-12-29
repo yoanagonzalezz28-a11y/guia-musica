@@ -2,22 +2,25 @@
 
 Actualizado el 29 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **RETOMAR ACÁ (29/12/2026).** El post-rock está listo para publicar en la rama local `post-rock`, sin subir: 134 bandas y 398 discos, con el sitio preparado para dos géneros. **Falta el "sí" de Yoana.**
+> **RETOMAR ACÁ (29/12/2026).** El post-rock está publicado y enlazado desde la portada: 134 bandas y 398 discos. Sigue el resto de la parte 2: **primero lo que tiene voz, después el ambient**. Son 33 bandas y 72 discos.
 >
-> - **Controles hechos el 29/12:** pasan todas las pruebas (`probar:sitio`, `probar:mapas`, `probar:sincronizar` y las de navegador). El jazz quedó igual, salvo el link al perfil en su portada y una cursiva en la ficha de Jarrett. No se sube ninguna clave secreta ni archivo privado.
-> - **Corregido el 29/12:** Sigur Rós, múm, Laika y Hacia Dos Veranos llevaban a un perfil equivocado de Spotify (MusicBrainz tiene varios por banda).
-> - **Con el "sí":** pasar la rama a `main`, subir y correr `previo/pruebas/publicado.mjs`. Después sigue lo que falta de la parte 2.
+> 1. **Qué cargar:** lo que figura "por cargar" en [post-rock-sonidos.md](post-rock-sonidos.md); los discos de cada banda están en [post-rock-lista.md](post-rock-lista.md). Las 11 en reserva no se cargan sin que Yoana lo pida.
+> 2. **Cómo:** en una rama nueva desde `main`, con los pasos de "Cómo se carga una tanda". Después de cada tanda, correr `.avance/post-rock/artistas.mjs`: MusicBrainz puede tener varios perfiles de Spotify por banda, y el equivocado a veces se llama igual. El correcto se anota con `sumar-links.mjs artist banda=id`.
+> 3. **Frenar con la vista previa** al terminar lo que tiene voz, y otra vez al terminar el ambient. No subir a `main` sin el "sí" de Yoana.
+> 4. **Antes de publicar:** guardar una visita al sitio actual con `previo/pruebas/visita.mjs antes <carpeta>`. Después: `publicado.mjs`, `publicado-dos.mjs` y `visita.mjs despues <carpeta>`. Los dos últimos tienen escritas las cantidades y la interlínea de hoy: hay que actualizarlas.
+>
+> **Detalle pendiente:** en compu, el título grande de la portada del post-rock desborda a lo ancho mientras no llega la letra de Google Fonts. Con la letra cargada se ve bien.
 
 ## Para arrancar el post-rock
 
 Es lo que sigue. El jazz está publicado completo, con el diseño nuevo; los pendientes están en "Qué falta". **Empezar solo con el pedido de Yoana**, que lo pasa aparte; lo que diga ese pedido manda sobre esta lista.
 
 - **Orden acordado:** post-rock → mapas siguientes del jazz (ver "Mapas siguientes del jazz") → mapa general. Los climas están cancelados, en jazz y en post-rock.
-- **Forma de trabajo:** en una rama, frenar al final de cada etapa con la vista previa y no subir a `main` sin su aprobación. En la rama, la portada ya enlaza el post-rock; en el sitio publicado todavía no.
-- **Dónde está (29/12/2026):** parte 1 aprobada. De la parte 2 está cargado todo lo instrumental, más Can, This Heat, Sigur Rós y múm: 134 bandas y 398 discos, sobre una lista de 167 y 468 ([post-rock-lista.md](post-rock-lista.md)). Lo dudoso está en [post-rock-sin-confirmar.md](post-rock-sin-confirmar.md).
+- **Forma de trabajo:** en una rama, frenar al final de cada etapa con la vista previa y no subir a `main` sin su aprobación.
+- **Dónde está (29/12/2026):** partes 1 y 2 publicadas hasta acá. De la parte 2 está cargado todo lo instrumental, más Can, This Heat, Sigur Rós y múm: 134 bandas y 398 discos, sobre una lista de 167 y 470 ([post-rock-lista.md](post-rock-lista.md)). Lo dudoso está en [post-rock-sin-confirmar.md](post-rock-sin-confirmar.md).
 - **Sonidos, etapas y escenas (28/12/2026):** reemplazan a las corrientes en todo el género, con la aprobación de Yoana. Hay diez sonidos (la entrada principal, y lo que sigue "Tu camino"), cinco etapas y cinco escenas. La tabla completa y las bandas dudosas, para revisar al escucharlas, están en [post-rock-sonidos.md](post-rock-sonidos.md). La asignación se corrige en `.avance/post-rock/sonidos/sonidos.mjs`; después van `cargar.mjs`, `tabla.mjs` y `lista/generar.mjs`.
 - **Flojo hasta que entre lo que falta:** Los precursores (falta Swans).
-- **Lo que sigue de la parte 2, en este orden, con el visto bueno de Yoana:** lo que tiene voz, con lo que quede de Islandia en la lista y con Migala, Efrim Manuel Menuck y Cerberus Shoal, aprobadas del grupo 3; al final, el ambient. Del grupo 3 ya entraron las 9 instrumentales aprobadas; Radare y Dale Cooper Quartet, sumadas para Madrugada, entran con lo que falta; otras 11 quedan en reserva y **no se cargan sin que lo pida**. Tope: 167 bandas y 468 discos.
+- **Lo que sigue de la parte 2, en este orden, con el visto bueno de Yoana:** lo que tiene voz, con lo que quede de Islandia en la lista y con Migala, Efrim Manuel Menuck y Cerberus Shoal, aprobadas del grupo 3; al final, el ambient. Del grupo 3 ya entraron las 9 instrumentales aprobadas; Radare y Dale Cooper Quartet, sumadas para Madrugada, entran con lo que falta; otras 11 quedan en reserva y **no se cargan sin que lo pida**. Tope: 167 bandas y 470 discos.
 - **Biblioteca de Yoana:** `fuentes/mi-postrock-guardado.csv` (no se sube). Sus discos llevan `"discoteca": true` y el link de ese archivo. El año del archivo puede ser el de una reedición.
 - **Cómo se carga una tanda** (todo en `.avance/post-rock/`, fuera de GitHub):
   1. `cola.mjs` baja las ediciones de MusicBrainz a `mb2/` (faltan las de voz y las de ambient). `tanda.mjs` arma los hechos con créditos de Discogs, y `leer.mjs` los imprime.
@@ -230,7 +233,7 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
    - Popo Romano no tiene discos cargados (MusicBrainz solo registra *Susurro montevideano*, de 2009, sin datos para reseñarlo). *Éthiopiques, Vol. 21* no figura como recopilación porque no se sabe qué años abarca.
 6. **Pendientes de contenido opcionales:** más reseñas extensas, más comparaciones si ayudan y nuevas regiones o épocas, por ejemplo spiritual jazz o third stream, que se propusieron pero no se agregaron.
    - **Jazz flamenco:** cargar a Pedro Iturralde, Paco de Lucía (con discos propios), Tete Montoliu, Carles Benavent, Jorge Pardo y Dorantes. Hoy ninguno tiene ficha.
-7. **Otros géneros:** sigue el post-rock (ver el principio). Después, la música clásica, que está prevista en la portada pero sin contenido.
+7. **Otros géneros:** falta terminar el post-rock (ver el principio). Después, la música clásica, que está prevista en la portada pero sin contenido.
 8. **Cuentas con sincronización:** la etapa 1 (entrar con Google y sincronizar) está hecha y probada con una cuenta real. Falta:
    - Después de la prueba del 21/11: borrar el usuario de prueba en Supabase, desactivar el proveedor Email (estaba activo y permitía crear cuentas con contraseña por la API) y sacar `SUPABASE_PRUEBA_EMAIL` y `SUPABASE_PRUEBA_CLAVE` de `.env`.
    - Etapa 2: opción para borrar la cuenta desde el sitio. Por ahora se pide por mail, como dice la página de privacidad. Borrar los datos también de las copias viejas del repositorio de respaldos es un trabajo manual.
