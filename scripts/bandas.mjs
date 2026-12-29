@@ -19,7 +19,7 @@ function integrantes(m, { esc, ctx }) {
     ${m.integrantesNota ? `<p class="ayuda">${ctx.texto(m.integrantesNota)}</p>` : ''}</section>`;
 }
 
-export function paginaBanda({ g, m, ctx, discos, enfoque, URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceSonido, enlaceEtapa, enlacePais, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos, mapas, fuentes }) {
+export function paginaBanda({ g, m, dibujoChico, ctx, discos, enfoque, URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceSonido, enlaceEtapa, enlacePais, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos, mapas, fuentes }) {
   const clave = g.por.disco.get(m.discoClave.disco);
   const spotify = m.spotify || `https://open.spotify.com/search/${encodeURIComponent(m.nombre)}/artists`;
   const vecinas = bandasVecinas(g, m.id);
@@ -29,8 +29,8 @@ export function paginaBanda({ g, m, ctx, discos, enfoque, URL, esc, unir, largoT
         <p class="heroe-anios dato">${esc([m.ciudad, m.pais].filter(Boolean).join(', '))} · ${aniosDe(m.actividad)}</p>
         <h1 style="--largo:${largoTitular(m.nombre)}">${esc(m.nombre)}</h1>
         <dl class="ficha ficha-banda">
-          <div><dt>Sonido</dt><dd>${enlaceSonido(ctx, m.sonidos[0])}</dd></div>
-          ${m.sonidos[1] ? `<div><dt>También</dt><dd>${enlaceSonido(ctx, m.sonidos[1])}</dd></div>` : ''}
+          <div><dt>Sonido</dt><dd class="con-dibujo">${dibujoChico(m.sonidos[0])}<span>${enlaceSonido(ctx, m.sonidos[0])}</span></dd></div>
+          ${m.sonidos[1] ? `<div><dt>También</dt><dd class="con-dibujo">${dibujoChico(m.sonidos[1])}<span>${enlaceSonido(ctx, m.sonidos[1])}</span></dd></div>` : ''}
           <div><dt>${m.etapasConDiscos.length > 1 ? 'Etapas' : 'Etapa'}</dt><dd>${unir(m.etapasConDiscos.map(e => enlaceEtapa(ctx, e)))}</dd></div>
           <div><dt>${m.paises.length > 1 ? 'Países' : 'País'}</dt><dd>${unir(m.paises.map(p => enlacePais(ctx, p)))}</dd></div>
           ${enfoque ? `<div><dt>Enfoque</dt><dd>${esc(enfoque)}</dd></div>` : ''}

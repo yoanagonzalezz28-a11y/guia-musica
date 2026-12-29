@@ -2,12 +2,16 @@
   "id": "post-rock",
   "nombre": "Post-rock",
   "lema": "Rock sin la forma del rock",
-  "intro": "Guitarras, bajo y batería usados para otra cosa: texturas, silencios y piezas largas que crecen. Un recorrido por diez sonidos, con sus bandas y sus discos, desde los precursores hasta hoy.",
+  "intro": "Guitarras, bajo y batería usados para otra cosa: texturas, silencios y piezas largas que crecen. Entrá por cómo suena, por cuándo pasó o por dónde creció.",
   "prefijo": "pr",
   "fichaPrincipal": "banda",
   "papel": {
-    "claro": "#e8eaeb",
-    "oscuro": "#08090a"
+    "claro": "#eaeaec",
+    "oscuro": "#070708"
+  },
+  "tintas": {
+    "desde": "#7a45f0",
+    "hasta": "#c2a5fc"
   },
   "enfoques": [
     {

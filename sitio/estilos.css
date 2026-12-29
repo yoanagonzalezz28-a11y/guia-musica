@@ -108,7 +108,9 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 .generos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; }
 .generos a, .generos .inactivo { display: grid; align-content: end; gap: 8px; height: 100%; min-height: 300px; padding: 20px; border: 1px solid var(--tinta); text-decoration: none; }
 .generos a { background: var(--rojo); color: var(--rojo-texto); }
-.generos .genero-post-rock { background: #2f4c62; color: #f3f5f6; }
+/* El post-rock va en negro, con el violeta solo en el dibujo. */
+.generos .genero-post-rock { background: #0d0d10; color: #fff; }
+.generos .dibujo { width: calc(100% + 40px); margin: 0 -20px auto; color: #9263f6; }
 @media (max-width: 700px) { .generos a { min-height: 220px; } .generos .inactivo { min-height: 130px; } }
 .generos .genero-nota { font-size: .9375rem; }
 .generos strong { font: 400 3.5rem/.9 var(--display); text-transform: uppercase; }

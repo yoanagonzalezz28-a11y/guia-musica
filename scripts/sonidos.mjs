@@ -6,18 +6,19 @@ const plural = (n, uno, muchos) => `${n} ${n === 1 ? uno : muchos}`;
 export const cuantos = (bandas, discos) => `${plural(bandas, 'banda', 'bandas')} · ${plural(discos, 'disco', 'discos')}`;
 export const aniosDeEtapa = e => `${e.periodo.desde}–${e.periodo.hasta ?? 'hoy'}`;
 
-export function paginasDeSonidos({ genero, pagina, nuevoContexto, URL, marca, esc, sinCitas, largoTitular, tintaVars, numerado, tapaDe, corrienteDe, marcarDisco, enlaceEscuchar, listaDiscos, tarjetaMusico, lineaDeTiempo, grillaDeTapas, fuentesPlegadas, bloqueRespaldo, dos }) {
+export function paginasDeSonidos({ genero, dibujoDe, pagina, nuevoContexto, URL, marca, esc, sinCitas, largoTitular, tintaVars, numerado, tapaDe, corrienteDe, marcarDisco, enlaceEscuchar, listaDiscos, tarjetaMusico, lineaDeTiempo, grillaDeTapas, fuentesPlegadas, bloqueRespaldo, dos }) {
   const discosDelSonido = s => genero().discos.filter(d => d.sonido === s.id).sort((a, b) => a.edicion.anio - b.edicion.anio || a.titulo.localeCompare(b.titulo));
   const bandas = (ctx, ids) => `<ul class="lista-musicos">${ids.map(id => tarjetaMusico(ctx, id)).join('')}</ul>`;
   const porNombre = ids => [...ids].sort((a, b) => genero().por.musico.get(a).nombre.localeCompare(genero().por.musico.get(b).nombre, 'es', { sensitivity: 'base' }));
   const hitos = (ctx, x) => (x.hitos?.length ? `<ol class="hitos-linea" aria-label="Años clave">${x.hitos.map(h => `<li><span class="hito-fecha dato">${esc(h.fecha)}</span><p>${ctx.texto(h.texto)}</p></li>`).join('')}</ol>` : '');
   const parrafos = (ctx, lista) => lista.map(p => `<p>${ctx.texto(p)}</p>`).join('');
   const bloques = lista => lista.filter(Boolean).map(([titulo, cuerpo], i) => numerado(i + 1, cuerpo, titulo)).join('');
-  const afiche = (x, { datos, lema, extra = '' }) => `<header class="afiche">
+  const afiche = (tipo, x, { datos, lema, extra = '' }) => `<header class="afiche afiche-dibujo"><div class="afiche-texto">
         <p class="afiche-datos dato">${datos.map(d => `<span>${esc(d)}</span>`).join('')}</p>
         <h1 style="--largo:${largoTitular(x.nombre)}">${esc(x.nombre)}</h1>
         <p class="afiche-lema">${esc(lema)}</p>
-        <div class="afiche-banda" aria-hidden="true"></div>${extra}
+        ${extra}</div>
+        <div class="afiche-panel" aria-hidden="true">${dibujoDe(tipo, x)}</div>
       </header>`;
 
   return {
@@ -37,7 +38,7 @@ export function paginasDeSonidos({ genero, pagina, nuevoContexto, URL, marca, es
       pagina(ruta, ctx, {
         titulo: s.nombre, descripcion: `${s.nombre}: ${s.frase}. ${sinCitas(s.reconocer[0])}`, seccion: 'corrientes',
         cuerpo: `<div style="${tintaVars(s)}">
-      ${afiche(s, { datos: [`Sonido ${dos(g.orden.indexOf(s.id) + 1)} de ${g.sonidos.length}`, cuantos(s.musicos.length, discos.length)], lema: s.frase, extra: `
+      ${afiche('sonido', s, { datos: [`Sonido ${dos(g.orden.indexOf(s.id) + 1)} de ${g.sonidos.length}`, cuantos(s.musicos.length, discos.length)], lema: s.frase, extra: `
         <div class="completar-arriba">${boton}<span class="completar-fecha dato" data-completar-fecha></span></div>` })}
       ${bloques([
         ['Cómo se reconoce', `<ul class="suena">${s.reconocer.map(x => `<li>${ctx.texto(x)}</li>`).join('')}</ul>`],
@@ -76,8 +77,8 @@ export function paginasDeSonidos({ genero, pagina, nuevoContexto, URL, marca, es
       const i = g.etapas.indexOf(e), vecina = (x, texto) => (x ? `<a class="comparar-enlace" href="${ctx.a(URL.etapa(x.id))}"><span class="dato">${texto}</span> ${esc(x.nombre)}</a>` : '');
       pagina(ruta, ctx, {
         titulo: e.nombre, descripcion: `${e.lema}. ${sinCitas(e.texto[0])}`, seccion: 'etapas',
-        cuerpo: `<div class="neutra">
-      ${afiche(e, { datos: [`Etapa ${i + 1} de ${g.etapas.length}`, aniosDeEtapa(e), cuantos(editaron.length, discos.length)], lema: e.lema })}
+        cuerpo: `<div style="${tintaVars(e)}">
+      ${afiche('etapa', e, { datos: [`Etapa ${i + 1} de ${g.etapas.length}`, aniosDeEtapa(e), cuantos(editaron.length, discos.length)], lema: e.lema })}
       ${bloques([
         ['Qué pasó', `<div class="lectura">${parrafos(ctx, e.texto)}</div>`],
         ['Años clave', hitos(ctx, e)],
@@ -105,8 +106,8 @@ export function paginasDeSonidos({ genero, pagina, nuevoContexto, URL, marca, es
       const discos = g.discos.filter(d => d.lideres.some(l => e.bandas.includes(l)));
       pagina(ruta, ctx, {
         titulo: e.nombre, descripcion: `${e.lema}. ${sinCitas(e.texto[0])}`, seccion: 'escenas',
-        cuerpo: `<div class="neutra">
-      ${afiche(e, { datos: ['Escena', cuantos(e.bandas.length, discos.length)], lema: e.lema })}
+        cuerpo: `<div style="${tintaVars(e)}">
+      ${afiche('escena', e, { datos: ['Escena', cuantos(e.bandas.length, discos.length)], lema: e.lema })}
       ${bloques([
         ['El lugar', `<div class="lectura">${parrafos(ctx, e.texto)}</div>`],
         ['Años clave', hitos(ctx, e)],

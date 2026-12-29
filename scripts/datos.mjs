@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { revisarMapa } from './mapas.mjs';
 import { PORTADA } from './tapas.mjs';
+import { tono, revisarDibujos } from './dibujos.mjs';
 
 export const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const leer = f => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -49,6 +50,11 @@ function categoriasDeBandas(g, dir) {
   g.sonidos = enOrden(coleccion(path.join(dir, 'sonidos')), g.orden);
   g.etapas = enOrden(coleccion(path.join(dir, 'etapas')), g.ordenEtapas);
   g.escenas = enOrden(coleccion(path.join(dir, 'escenas')), g.ordenEscenas);
+  // El color no se anota en cada ficha: es un tono de la escala del género, según el lugar dentro de su grupo.
+  for (const grupo of [g.sonidos, g.etapas, g.escenas]) grupo.forEach((x, i) => { x.tinta = tono(g.tintas, i, grupo.length); });
+  g.dibujos = leer(path.join(dir, 'dibujos.json'));
+  g.mapasDeEscenas = leer(path.join(dir, 'mapas-escenas.json')).mapas;
+  g.ciudades = leer(path.join(dir, 'ciudades.json')).ciudades;
   for (const d of g.discos) {
     d.corrientes = [d.sonido]; // uno solo: así ningún disco se cuenta dos veces
     d.etapa = g.etapas.find(e => anioDeEtapa(d) >= e.periodo.desde && anioDeEtapa(d) <= (e.periodo.hasta ?? Infinity))?.id;
@@ -331,6 +337,8 @@ export function validar(g, fuentes) {
       (e.excepciones || []).forEach(x => { existe(`escena ${e.id}`, g.por.musico, x.banda, 'banda'); if (!x.motivo) err(`escena ${e.id}`, 'cada excepción necesita su motivo'); });
     }
   }
+
+  if (g.deBandas) revisarDibujos(g).forEach(([d, m]) => err(d, m));
 
   // Si no se sabe qué toca alguien, va el nombre solo y la ficha lo aclara: "integrante" no es un instrumento.
   function revisarInstrumento(d, p, nota) {

@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { RAIZ, cargarGenero } from './datos.mjs';
+import { ciudadDe, discosPorAnio } from './dibujos.mjs';
 
 const DIST = path.join(RAIZ, 'dist'), REC = path.join(DIST, 'recursos');
 let mal = 0;
@@ -137,6 +138,15 @@ function revisarCategorias(id) {
   unaVez(g.etapas.map(e => enLista(`${id}/etapas/${e.id}/`, 'tarjeta-musico')), g.musicos.length, `${id}: cada banda aparece en una sola etapa`);
   const tapas = [...html[`${id}/`].matchAll(/(\d+) bandas? · (\d+) discos?/g)], suma = i => tapas.reduce((n, m) => n + +m[i], 0);
   ok(tapas.length === g.sonidos.length && suma(1) === g.musicos.length && suma(2) === g.discos.length, `${id}: las tapas suman ${g.musicos.length} bandas y ${g.discos.length} discos`, `${suma(1)} y ${suma(2)}`);
+  // La portada: tres grupos con el mismo formato, y los dibujos con las cantidades de hoy.
+  const grupos = html[`${id}/`].split('<section class="grupo-tapas').slice(1), negras = h => [...h.matchAll(/<a class="tapa-negra[\s\S]*?<\/a>/g)].map(m => m[0]);
+  ok([g.sonidos, g.etapas, g.escenas].every((l, i) => negras(grupos[i] || '').length === l.length) && grupos.flatMap(negras).every(t => ['tapa-datos', '<svg', '<strong', 'tapa-frase'].every(x => t.includes(x))), `${id}: sonidos, etapas y escenas van en tapas del mismo formato`);
+  const svgs = Object.keys(html).filter(u => u.startsWith(`${id}/`)).flatMap(u => [...html[u].matchAll(/<svg class="dibujo[^>]*>/g)].map(m => m[0]));
+  ok(svgs.length && svgs.every(x => x.includes('aria-hidden="true"')), `${id}: los ${svgs.length} dibujos son decorativos para los lectores de pantalla`);
+  const porAnio = discosPorAnio(g).reduce((n, a) => n + a.n, 0);
+  ok(porAnio === g.discos.length, `${id}: las barras por año suman los ${g.discos.length} discos`, porAnio);
+  const conCiudad = e => new Set(e.bandas.map(x => ciudadDe(g, g.musicos.find(m => m.id === x))).filter(Boolean)).size;
+  ok(g.escenas.every(e => (html[`${id}/escenas/${e.id}/`].match(/<svg class="dibujo[\s\S]*?<\/svg>/)?.[0].match(/class="punto"/g) || []).length === conCiudad(e)), `${id}: cada mapa tiene un punto por ciudad con bandas`);
   ok(g.sonidos.every(s => html[`${id}/`].includes(s.frase) && html[`${id}/sonidos/${s.id}/`].includes(s.frase)), `${id}: cada sonido se muestra con su frase`);
   const recopilaciones = g.discos.filter(d => d.compilacion);
   ok(recopilaciones.every(d => { const e = g.etapas.find(x => x.id === d.etapa); return d.grabacion.hasta >= e.periodo.desde && (e.periodo.hasta === null || d.grabacion.hasta <= e.periodo.hasta) && html[`${id}/discos/${d.id}/`].includes('Editado') && html[`${id}/discos/${d.id}/`].includes('Grabado'); }), `${id}: las ${recopilaciones.length} recopilaciones van en la etapa en que se grabaron y muestran los dos años`);

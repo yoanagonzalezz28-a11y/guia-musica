@@ -1,23 +1,26 @@
-/* Post-rock: mismas letras y estructura que el resto del banco, con otra luz. Papel gris claro, negro y azul niebla.
-   Se carga después de estilos.css, solo en las páginas del género. --rojo es el nombre del acento en todo el sitio: acá vale azul. */
+/* Post-rock: mismas letras y estructura que el resto del banco, en negro y violeta. Papel gris claro y tapas negras.
+   El violeta va solo en los dibujos y los acentos: cada sonido, etapa y escena tiene un tono, de profundo a lavanda (--tinta-c).
+   Se carga después de estilos.css, solo en las páginas del género. --rojo es el nombre del acento en todo el sitio: acá es violeta. */
 :root {
-  --papel: #e8eaeb;
-  --papel-2: #dce0e2;
-  --tinta: #0e1012;
-  --gris: #51585e;
-  --linea: rgba(14, 16, 18, .16);
-  --rojo: #3f6078;
-  --rojo-texto: #f3f5f6;
+  --papel: #eaeaec;
+  --papel-2: #dedee3;
+  --tinta: #0d0d10;
+  --gris: #55555d;
+  --linea: rgba(14, 16, 18, .18);
+  --rojo: #6a3fcf;
+  --rojo-texto: #fff;
+  --noche: #0d0d10;
   --grano: 0;
 }
 :root[data-theme="dark"] {
-  --papel: #08090a;
-  --papel-2: #121517;
-  --tinta: #e3e7e9;
-  --gris: #98a2a9;
-  --linea: rgba(227, 231, 233, .16);
-  --rojo: #9ab6c8;
-  --rojo-texto: #08090a;
+  --papel: #070708;
+  --papel-2: #151518;
+  --tinta: #ececef;
+  --gris: #a2a2ab;
+  --linea: rgba(227, 231, 233, .18);
+  --rojo: #b79ff2;
+  --rojo-texto: #0d0d10;
+  --noche: #151518;
   --grano: 0;
 }
 
@@ -30,27 +33,78 @@ main { padding-bottom: 120px; }
 .afiche-banda { height: 6px; margin-top: 34px; }
 .contratapa { box-shadow: none; }
 
-/* Portada del género: el nombre entero en una línea, con la niebla que lo va borrando desde abajo. */
-.genero-cabeza h1 { font-size: min(30rem, calc((100vw - 32px) / 3.75)); white-space: nowrap; background: linear-gradient(var(--tinta) 42%, color-mix(in srgb, var(--rojo) 55%, var(--papel)) 96%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-@media (min-width: 1120px) { .genero-cabeza h1 { font-size: 18.2rem; } }
-.presentacion { margin: 0 0 clamp(40px, 7vw, 88px); }
+/* ---------- Portada del género ---------- */
+.inicio-genero main { max-width: calc(var(--ancho) + 2 * var(--gutter)); }
+.tope { display: grid; gap: 16px 48px; align-items: end; padding: 28px 0 8px; }
+/* Mientras no llega League Gothic, el título usa una letra del sistema achicada a su mismo ancho: así no se sale ni salta al cambiar.
+   Si tampoco está, corta en el guion. */
+@font-face { font-family: "Titular de reserva"; src: local("Arial"), local("Roboto"), local("Helvetica Neue"), local("Liberation Sans"); size-adjust: 48%; }
+:root { --display: "League Gothic", "Titular de reserva", "Bebas Neue", "Arial Narrow", Impact, sans-serif; }
+.tope { --cuerpo: min(30rem, calc((100vw - 2 * var(--gutter)) / 3.15)); }
+.tope h1 { font-size: var(--cuerpo); line-height: .8; padding-bottom: .04em; background: linear-gradient(var(--tinta) 42%, color-mix(in srgb, var(--rojo) 55%, var(--papel)) 96%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.tope-lema { margin: 0; font: 800 clamp(1.2rem, 2vw, 1.6rem)/1.05 var(--sans); font-stretch: 75%; text-transform: uppercase; letter-spacing: .03em; }
+.tope-intro { margin: 10px 0 0; max-width: 44ch; color: var(--gris); }
+@media (min-width: 641px) { .tope { --cuerpo: clamp(6.5rem, 17vw, 13rem); } }
+@media (min-width: 1001px) { .tope { grid-template-columns: calc(var(--cuerpo) * 3.1) minmax(0, 1fr); padding-top: 44px; } }
+.grupo-tapas { margin-top: 44px; }
+.grupo-tapas > header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; margin-bottom: 16px; padding-top: 12px; border-top: 2px solid var(--tinta); }
+.grupo-tapas h2 { font: 400 2.5rem/1 var(--display); text-transform: uppercase; }
+.grupo-tapas > header p { margin: 0; color: var(--gris); }
 
-/* Tapas de sonido: color liso y niebla, sin el cartón gastado del jazz. */
-.tapa > a { box-shadow: none; }
-.tapa > a::after { opacity: 1; mix-blend-mode: normal; background: linear-gradient(transparent 38%, color-mix(in srgb, var(--tinta-c-texto) 20%, transparent)); }
-.tapa > a:hover { transform: none; box-shadow: 0 0 0 3px var(--rojo); }
-/* Los diez sonidos: el nombre y su frase van siempre juntos, también en el celular. */
-.grilla-tapas .tapas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-@media (min-width: 640px) { .grilla-tapas .tapas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 1000px) { .grilla-tapas .tapas { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
-.tapa .tapa-lema { display: block; font-size: .8125rem; line-height: 1.25; opacity: 1; padding-right: 26px; min-height: 2.5em; }
-.tapa-nombre { font-size: min(3.25rem, calc(100cqi / (var(--largo, 6) * .5))); }
+/* ---------- Tapas: negras, con las palabras en blanco y el dibujo en su tono ---------- */
+.tapas-negras { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+/* La proporción la da un relleno invisible: si el texto necesita más alto, la tapa crece y no corta nada. */
+.tapas-negras > li { display: grid; grid-template-columns: minmax(0, 1fr); }
+.tapas-negras > li::before { content: ""; grid-area: 1 / 1; padding-top: 125%; }
+.tapa-negra { --aire: 14px; container-type: inline-size; position: relative; display: grid; grid-template: auto auto 1fr minmax(2.75em, auto) / minmax(0, 1fr); grid-area: 1 / 1; padding: var(--aire); background: var(--noche); color: #fff; text-decoration: none; }
+.tapa-negra:hover { color: #fff; }
+.tapa-negra::after { content: ""; position: absolute; inset: 0; border: 0 solid var(--tinta-c); pointer-events: none; }
+.tapa-negra:hover::after, .tapa-negra:focus-visible::after { border-width: 3px; }
+.tapa-datos { font: 700 .75rem/1.2 var(--sans); font-stretch: 66%; text-transform: uppercase; letter-spacing: .08em; }
+.tapa-negra .dibujo { width: calc(100% + 2 * var(--aire)); margin: 10px calc(-1 * var(--aire)) 0; aspect-ratio: 160 / var(--alto, 72); }
+.tapa-negra strong { align-self: end; padding-top: 8px; font: 400 min(2.6rem, calc(100cqi / (var(--largo, 6) * .46)))/.88 var(--display); text-transform: uppercase; }
+.tapa-frase { margin-top: 7px; font: 500 .8125rem/1.25 var(--sans); font-stretch: 82%; }
+.tapa-negra .sticker { inset: auto 10px 10px auto; width: 26px; height: 26px; background: conic-gradient(var(--tinta-c) calc(var(--p, 0) * 1%), transparent 0); border-color: var(--tinta-c); color: var(--noche); }
+.tapa-negra:has(.sticker[data-p]) .tapa-frase { padding-right: 30px; }
+@media (max-width: 1000px) { .tapas-negras { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .grupo-tapas { margin-top: 36px; }
+  .tapas-negras { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .tapas-negras > li::before { padding-top: 133.33%; }
+  .tapa-negra { --aire: 12px; }
+  .tapa-negra .dibujo { margin-top: 8px; }
+  .tapa-negra strong { font-size: min(2.25rem, calc(100cqi / (var(--largo, 6) * .46))); }
+  /* Si el grupo es impar, la última ocupa el renglón entero y no queda un hueco. */
+  .tapas-negras > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .tapas-negras > li:last-child:nth-child(odd)::before { padding-top: 204px; }
+  .tapas-negras > li:last-child:nth-child(odd) .dibujo { aspect-ratio: auto; height: 92px; }
+}
 
-/* Etapas y escenas no tienen color propio: usan el acento. El color queda para los sonidos. */
-.neutra { --tinta-c: var(--rojo); --tinta-c-texto: var(--rojo-texto); --tinta-c-claro: var(--rojo); --tinta-c-oscuro: var(--rojo); }
-.otros-caminos { display: grid; gap: 10px; margin-top: 28px; }
-.otros-caminos p { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; }
-.otros-caminos strong { min-width: 6.5em; font: 800 .875rem/1.6 var(--sans); font-stretch: 75%; text-transform: uppercase; letter-spacing: .06em; }
+/* ---------- Los dibujos ---------- */
+.dibujo { display: block; overflow: visible; color: var(--tinta-c); }
+.dibujo .apagada { stroke: #35215f; }
+.dibujo .zona { fill: #0d0d10; opacity: .45; }
+.dibujo .punto { fill: #fff; stroke: var(--noche); stroke-width: 1.1; }
+/* En la cabecera de cada página, el dibujo va grande sobre negro. */
+.afiche-dibujo { display: grid; gap: 28px 48px; }
+.afiche-panel { display: grid; align-items: center; background: var(--noche); overflow: hidden; }
+.afiche-panel .dibujo { width: 100%; aspect-ratio: 160 / var(--alto, 72); margin: 28px 0; }
+.afiche-panel .mapa-escena { width: 80%; margin: 24px auto; }
+@media (min-width: 900px) { .afiche-dibujo { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); align-items: end; } .afiche-dibujo h1 { font-size: min(8rem, calc((100vw - 580px) / (var(--largo, 6) * .5))); } }
+/* En la ficha de una banda va chico, junto al nombre del sonido. */
+/* Cómo se reconoce: sobre negro, con el tono del sonido en el borde. */
+.suena li { background: var(--noche); color: #fff; border-left: 5px solid var(--tinta-c); }
+.con-dibujo { display: flex; align-items: center; gap: 4px 10px; }
+.dibujo-chico { flex: none; width: 58px; padding: 3px 0; background: var(--noche); overflow: hidden; }
+.dibujo-chico .dibujo:not(.lleno) * { stroke-width: 3.2; }
+
+/* Tapas tipográficas: también negras, con la figura en el tono del sonido. */
+.tapa-disco:not(.real) { background: var(--noche); color: #fff; }
+.tapa-disco > svg { color: var(--tinta-c-claro); }
+symbol[id^="fig-"] [opacity] { opacity: 1; }
+symbol[id^="fig-"] [fill="#16130f"] { fill: currentColor; }
+:root[data-theme="dark"] .contratapa .tapa-disco:not(.real) { background: var(--papel); }
+
 .lista-etapas { border-top: 1px solid var(--linea); }
 .lista-etapas a { display: grid; grid-template-columns: 8em minmax(0, 1fr); gap: 4px 20px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--linea); text-decoration: none; }
 .lista-etapas strong { font: 400 clamp(2rem, 6vw, 3.25rem)/.95 var(--display); text-transform: uppercase; }
@@ -65,8 +119,6 @@ main { padding-bottom: 120px; }
 .parada-datos { flex: 1 1 auto; }
 .metro-elegir select { max-width: 100%; min-width: 0; }
 @media (max-width: 600px) {
-  .otros-caminos { gap: 18px; }
-  .otros-caminos strong { width: 100%; }
   .lista-etapas a { grid-template-columns: minmax(0, 1fr); }
   .lista-etapas span:last-child { grid-column: 1; }
   .filtros label, .filtros select { width: 100%; }

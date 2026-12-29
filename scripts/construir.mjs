@@ -11,6 +11,7 @@ import { personasDelMapa, clavePersona } from './mapas.mjs';
 import { PAGINAS_LEGALES } from './legales.mjs';
 import { paginaBanda, datosBanda } from './bandas.mjs';
 import { paginasDeSonidos, cuantos, aniosDeEtapa } from './sonidos.mjs';
+import { dibujoDeSonido, dibujoDeEtapa, dibujoDeEscena, conLuz, luzDe } from './dibujos.mjs';
 
 const DIST = path.join(RAIZ, 'dist');
 // Cuenta con Google (Supabase): opcional. Sin estas dos variables el sitio se arma igual, sin cuentas.
@@ -117,12 +118,17 @@ const luminancia = h => { const [r, gg, b] = rgb(h).map(v => v / 255).map(c => (
 const contraste = (a, b) => { const [x, y] = [luminancia(a), luminancia(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
 // Los géneros con papel propio piden más: la ficha de disco va sobre un panel más claro que el fondo.
 function sobreFondo(color, fondo, minimo = g.papel ? 5.2 : 4) {
+  // Con escala propia se cambia solo la luz, para que el color no se agrise.
+  if (g.tintas) { const paso = luminancia(fondo) > 0.5 ? -0.01 : 0.01; let l = luzDe(color), c = color; while (contraste(c, fondo) < minimo && l > 0.02 && l < 0.98) c = conLuz(color, l += paso); return c; }
   const hacia = luminancia(fondo) > 0.5 ? [0, 0, 0] : [255, 255, 255];
   let c = rgb(color);
   for (let i = 0; i < 20 && contraste(hex(c), fondo) < minimo; i++) c = c.map((v, k) => v + (hacia[k] - v) * 0.12);
   return hex(c);
 }
-const tintaVars = c => `--tinta-c:${c.tinta};--tinta-c-texto:${c.tintaTexto};--tinta-c-claro:${sobreFondo(c.tinta, papelClaro())};--tinta-c-oscuro:${sobreFondo(c.tinta, papelOscuro())}`;
+// Sobre la escala de un género, el texto es blanco o negro: el que más contrasta.
+// En los tonos del medio, ni el blanco ni el negro del sitio llegan a 4,5: ahí va negro puro.
+const textoSobre = c => c.tintaTexto || ['#ffffff', '#0d0d10'].find(t => contraste(c.tinta, t) >= 4.5) || '#000000';
+const tintaVars = c => `--tinta-c:${c.tinta};--tinta-c-texto:${textoSobre(c)};--tinta-c-claro:${sobreFondo(c.tinta, papelClaro())};--tinta-c-oscuro:${sobreFondo(c.tinta, papelOscuro())}`;
 const NEUTRA = { tinta: '#3a342c', tintaTexto: '#f2e8d5' };
 const corrienteDe = d => (d.corrientes.length ? g.por.corriente.get(d.corrientes[0]) : NEUTRA);
 // El nombre de la época va escrito junto a su color: el color solo no alcanza para saber de qué época es.
@@ -336,9 +342,22 @@ function tarjetaMusico(ctx, id) {
 
 // ---------- Tapas de disco: las épocas ----------
 const discosDeEpoca = c => g.discos.filter(d => d.corrientes.includes(c.id));
+// En los géneros de bandas, los sonidos, las etapas y las escenas llevan la misma tapa: negra, con su dibujo en color.
+const minuscula = s => s.charAt(0).toLowerCase() + s.slice(1);
+const plural = (n, uno, muchos) => `${n} ${n === 1 ? uno : muchos}`;
+const TAPAS = {
+  sonido: s => ({ url: URL.corriente(s.id), datos: cuantos(s.musicos.length, discosDeEpoca(s).length), lema: s.frase, dibujo: dibujoDeSonido(g, s), extra: `<span class="sticker" data-progreso="${s.id}" aria-hidden="true"></span>` }),
+  etapa: e => ({ url: URL.etapa(e.id), datos: `${aniosDeEtapa(e)} · ${plural(g.discos.filter(d => d.etapa === e.id).length, 'disco', 'discos')}`, lema: e.lema, dibujo: dibujoDeEtapa(g, e) }),
+  escena: e => ({ url: URL.escena(e.id), datos: plural(e.bandas.length, 'banda', 'bandas'), lema: e.lema, dibujo: dibujoDeEscena(g, e) }),
+};
+function tapaNegra(ctx, tipo, x) {
+  const t = TAPAS[tipo](x);
+  return `<li><a class="tapa-negra" href="${ctx.a(t.url)}" style="${tintaVars(x)};--largo:${largoTitular(x.nombre)}"><span class="tapa-datos">${t.datos}</span>${t.dibujo}<strong>${esc(x.nombre)}</strong><span class="tapa-frase">${esc(minuscula(t.lema))}</span>${t.extra || ''}</a></li>`;
+}
+const tapasNegras = (ctx, tipo, lista) => `<ul class="tapas-negras">${lista.map(x => tapaNegra(ctx, tipo, x)).join('')}</ul>`;
 function tapa(ctx, c) {
   return `<li class="tapa" style="${tintaVars(c)};--largo:${largoTitular(c.nombre)}"><a href="${ctx.a(URL.corriente(c.id))}">
-    <span class="tapa-arriba">${g.deBandas ? `<span>${cuantos(c.musicos.length, discosDeEpoca(c).length)}</span>` : `<span>N.º ${dos(numeroDe(c.id))}</span><span>${c.periodo.desde}–${finEpoca(c)}</span>`}</span>
+    <span class="tapa-arriba"><span>N.º ${dos(numeroDe(c.id))}</span><span>${c.periodo.desde}–${finEpoca(c)}</span></span>
     <strong class="tapa-nombre">${esc(c.nombre)}</strong>
     <span class="tapa-lema">${esc(c.lema)}</span>
     <span class="sticker" data-progreso="${c.id}" aria-hidden="true"></span></a></li>`;
@@ -353,7 +372,7 @@ function porDecada(corrientes) {
   }
   return [...grupos];
 }
-const grillaDeTapas = ctx => `<div class="grilla-tapas">${g.deBandas ? `<ul class="tapas">${ORDEN.map(c => tapa(ctx, c)).join('')}</ul>` : porDecada(g.corrientes).map(([dec, lista]) => `<section class="fila-tapas" aria-label="Épocas que empiezan en los ${dec}"><h2 class="decada-rotulo">${dec}</h2><ul class="tapas">${lista.map(c => tapa(ctx, c)).join('')}</ul></section>`).join('')}</div>`;
+const grillaDeTapas = ctx => g.deBandas ? tapasNegras(ctx, 'sonido', g.sonidos) : `<div class="grilla-tapas">${porDecada(g.corrientes).map(([dec, lista]) => `<section class="fila-tapas" aria-label="Épocas que empiezan en los ${dec}"><h2 class="decada-rotulo">${dec}</h2><ul class="tapas">${lista.map(c => tapa(ctx, c)).join('')}</ul></section>`).join('')}</div>`;
 
 // ---------- Tu camino: la línea completa, de Orígenes a hoy ----------
 // Sale gris desde el servidor; sitio.js la colorea con las marcas guardadas en el navegador.
@@ -481,6 +500,13 @@ function cantidades(id) {
 }
 
 // ---------- Páginas ----------
+// En la portada del sitio, un género de bandas lleva el dibujo de su sonido con más discos.
+function dibujoDeGenero(id) {
+  const x = GENEROS.find(y => y.id === id); if (!x?.deBandas) return '';
+  const cuenta = s => x.discos.filter(d => d.sonido === s.id).length;
+  return dibujoDeSonido(x, [...x.sonidos].sort((a, b) => cuenta(b) - cuenta(a))[0]);
+}
+
 const construir = {
   inicio() {
     const ruta = '';
@@ -489,7 +515,7 @@ const construir = {
       comun: true, titulo: SITIO, descripcion: `Un banco para aprender géneros musicales, con fichas conectadas de músicos, bandas y discos. Hoy, ${unir(PUBLICADOS.map(x => x.nombre.toLowerCase()))}.`,
       cuerpo: `<section class="portada"><h1>${SITIO}</h1><p>Fichas conectadas para aprender un género disco por disco.</p>
       <ul class="generos">${generos.map(x => PUBLICADOS.some(p => p.id === x.id)
-        ? `<li><a class="genero-${x.id}" href="${ctx.a(`${x.id}/`)}"><strong>${esc(x.nombre)}</strong><span>${esc(x.lema)}</span><span class="dato">${cantidades(x.id)}</span>${x.nota ? `<span class="genero-nota">${esc(x.nota)}</span>` : ''}</a></li>`
+        ? `<li><a class="genero-${x.id}" href="${ctx.a(`${x.id}/`)}">${dibujoDeGenero(x.id)}<strong>${esc(x.nombre)}</strong><span>${esc(x.lema)}</span><span class="dato">${cantidades(x.id)}</span>${x.nota ? `<span class="genero-nota">${esc(x.nota)}</span>` : ''}</a></li>`
         : `<li class="inactivo"><strong>${esc(x.nombre)}</strong><span class="dato">${esc(x.lema)}</span></li>`).join('')}</ul></section>`,
     });
   },
@@ -941,6 +967,7 @@ ${CUENTA ? `<section class="cuenta" data-cuenta-panel hidden aria-labelledby="cu
         <p>Los años, sellos y músicos se cotejan con MusicBrainz, Discogs y Wikipedia; en las bandas chicas, también con su Bandcamp. Cuando no coinciden, la ficha del disco lo dice. Cada disco guarda por separado cuándo se grabó y cuándo se editó.</p>
         <p>Tienen un link exacto de Spotify ${unir(PUBLICADOS.map(x => `${miles(cuenta(x, d => d.spotify.estado === 'verificado'))} de los ${miles(x.discos.length)} discos de ${esc(x.nombre.toLowerCase())}`))}. Los demás abren una búsqueda o llevan a otro sitio, como YouTube o el Bandcamp de la banda.</p>
         <p>Las portadas salen del <a href="https://coverartarchive.org" rel="noopener">Cover Art Archive</a>, un proyecto de MusicBrainz e Internet Archive: el banco no las copia, las muestra desde ahí. Sus derechos son de sus dueños. Hoy tienen portada ${unir(PUBLICADOS.map(x => `${miles(cuenta(x, d => d.portada))} discos de ${esc(x.nombre.toLowerCase())}`))}; los demás llevan una tapa propia, con el color de su época o de su sonido. Las listas de temas salen de MusicBrainz y, si ahí no están, del Bandcamp de la banda.</p>
+        <p>Las siluetas de los mapas de escenas salen de <a href="https://github.com/topojson/world-atlas" rel="noopener">world-atlas</a>, con datos de <a href="https://www.naturalearthdata.com" rel="noopener">Natural Earth</a>, y de <a href="https://github.com/topojson/us-atlas" rel="noopener">us-atlas</a>, con datos de la <a href="https://www.census.gov" rel="noopener">Oficina del Censo de Estados Unidos</a>. Las coordenadas de las ciudades son de <a href="https://www.wikidata.org" rel="noopener">Wikidata</a>.</p>
         <p>Los textos son propios y no copian a ninguna fuente. Las notas no se ven en el texto: cada ficha las reúne al pie, en "Fuentes".</p></div>`, 'Los datos y los textos')}
       ${numerado(3, `<p class="ayuda">${visibles.length} fuentes, agrupadas por tipo.</p>${porNivel.filter(([, l]) => l.length).map(([n, l]) => `<h3>${NIVEL_TEXTO[n]} · ${l.length}</h3><ul class="lista-fuentes">${l.map(([, f]) => `<li>${f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.titulo)}</a>` : esc(f.titulo)}</li>`).join('')}</ul>`).join('')}`, 'Todas las fuentes')}
       ${numerado(4, `<div class="lectura"><p>Lo que marcás se guarda en tu navegador. Si querés, podés entrar con tu cuenta de Google desde Mis marcas: tus marcas se guardan también ahí y se sincronizan entre tus dispositivos. Sin cuenta, el sitio no recibe nada. Desde <a href="${ctx.a(URL.marcas())}">Mis marcas</a> podés exportarlo, importarlo o llevarlo a otro dispositivo con un link o un código QR.</p></div>`, 'Tus marcas')}`,
@@ -954,10 +981,8 @@ function portadaDeBandas() {
   const ruta = URL.genero(), ctx = nuevoContexto(ruta);
   pagina(ruta, ctx, {
     titulo: g.nombre, descripcion: g.intro, claseCuerpo: 'inicio-genero',
-    cuerpo: `<header class="genero-cabeza"><h1>${esc(g.nombre)}</h1><p>${esc(g.lema)}</p></header>
-      <p class="presentacion">${esc(g.intro)}</p>
-      ${grillaDeTapas(ctx)}
-      <nav class="otros-caminos" aria-label="Otras maneras de recorrerlo"><p><strong>Por etapa</strong> ${g.etapas.map(e => enlaceEtapa(ctx, e.id)).join(' ')}</p><p><strong>Por escena</strong> ${g.escenas.map(e => `<a href="${ctx.a(URL.escena(e.id))}">${esc(e.nombre)}</a>`).join(' ')}</p></nav>
+    cuerpo: `<header class="tope"><h1>${esc(g.nombre)}</h1><div><p class="tope-lema">${esc(g.lema)}</p><p class="tope-intro">${esc(g.intro)}</p></div></header>
+      ${[['sonido', 'Por sonido', 'Cómo suena', g.sonidos], ['etapa', 'Por etapa', 'Cuándo pasó', g.etapas], ['escena', 'Por escena', 'Dónde creció', g.escenas]].map(([tipo, titulo, bajada, lista]) => `<section class="grupo-tapas" aria-labelledby="por-${tipo}"><header><h2 id="por-${tipo}">${titulo}</h2><p>${bajada}</p></header>${tapasNegras(ctx, tipo, lista)}</section>`).join('')}
       <section class="camino" aria-labelledby="titulo-camino"><h2 id="titulo-camino">Tu camino</h2>
         <p class="ayuda">Una parada por sonido. Toma su color cuando marcás algo de ese sonido y se llena cuando lo marcás como estudiado. Con tus puntajes se arma <a href="${ctx.a(URL.marcas())}#${g.id}">tu perfil de escucha</a>.</p>
         <div class="metro" data-metro>${metroInicial(ctx)}</div>
@@ -981,13 +1006,13 @@ function fichaDeBanda(m) {
   const discos = discosDe(g, m.id).sort((a, b) => anioDisco(a) - anioDisco(b) || a.titulo.localeCompare(b.titulo));
   pagina(ruta, ctx, {
     titulo: m.nombre, descripcion: m.resumen, seccion: 'musicos',
-    cuerpo: paginaBanda({ g, m, ctx, discos, enfoque: nombreEnfoque(m), URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceSonido, enlaceEtapa, enlacePais, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos,
+    cuerpo: paginaBanda({ g, m, dibujoChico: id => { const s = g.por.corriente.get(id); return `<span class="dibujo-chico" style="--tinta-c:${s.tinta}">${dibujoDeSonido(g, s)}</span>`; }, ctx, discos, enfoque: nombreEnfoque(m), URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceSonido, enlaceEtapa, enlacePais, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos,
       mapas: g.mapas.filter(x => x.musico === m.id).map(x => mapaDeConexiones(ctx, x)).join(''),
       fuentes: () => fuentesPlegadas(ctx, { respaldo: bloqueRespaldo(m), cotejado: false }) }),
   });
 }
 
-const categorias = paginasDeSonidos({ genero: () => g, pagina, nuevoContexto, URL, marca, esc, sinCitas, largoTitular, tintaVars, numerado, tapaDe, corrienteDe, marcarDisco, enlaceEscuchar, listaDiscos, tarjetaMusico, lineaDeTiempo, grillaDeTapas, fuentesPlegadas, bloqueRespaldo, dos });
+const categorias = paginasDeSonidos({ genero: () => g, dibujoDe: (tipo, x) => TAPAS[tipo](x).dibujo, pagina, nuevoContexto, URL, marca, esc, sinCitas, largoTitular, tintaVars, numerado, tapaDe, corrienteDe, marcarDisco, enlaceEscuchar, listaDiscos, tarjetaMusico, lineaDeTiempo, grillaDeTapas, fuentesPlegadas, bloqueRespaldo, dos });
 
 construir.mapa = m => {
   const ruta = URL.mapa(m);
@@ -1031,7 +1056,7 @@ function indiceDeBusqueda() {
 function datosDelCamino() {
   const corrientes = ORDEN.map(c => ({
     id: c.id, nombre: c.nombre, url: URL.corriente(c.id), ...(g.deBandas ? { frase: c.frase } : { desde: c.periodo.desde, hasta: finEpoca(c) }),
-    tinta: c.tinta, texto: c.tintaTexto, claro: sobreFondo(c.tinta, papelClaro()), oscuro: sobreFondo(c.tinta, papelOscuro()),
+    tinta: c.tinta, texto: textoSobre(c), claro: sobreFondo(c.tinta, papelClaro()), oscuro: sobreFondo(c.tinta, papelOscuro()),
     deriva: c.deriva, discos: g.discos.filter(d => d.corrientes.includes(c.id)).map(d => d.id), musicos: c.musicos.filter(id => g.por.musico.has(id)),
   }));
   const musicos = Object.fromEntries(g.musicos.map(m => [m.id, discosDe(g, m.id).map(d => d.id)]));
