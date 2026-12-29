@@ -143,6 +143,10 @@ function revisarCategorias(id) {
   ok([g.sonidos, g.etapas, g.escenas].every((l, i) => negras(grupos[i] || '').length === l.length) && grupos.flatMap(negras).every(t => ['tapa-datos', '<svg', '<strong', 'tapa-frase'].every(x => t.includes(x))), `${id}: sonidos, etapas y escenas van en tapas del mismo formato`);
   const svgs = Object.keys(html).filter(u => u.startsWith(`${id}/`)).flatMap(u => [...html[u].matchAll(/<svg class="dibujo[^>]*>/g)].map(m => m[0]));
   ok(svgs.length && svgs.every(x => x.includes('aria-hidden="true"')), `${id}: los ${svgs.length} dibujos son decorativos para los lectores de pantalla`);
+  const cabeceras = [['sonidos', g.sonidos], ['etapas', g.etapas], ['escenas', g.escenas]].flatMap(([t, l]) => l.map(x => html[`${id}/${t}/${x.id}/`]));
+  ok(cabeceras.every(h => /<header class="portada-dibujo[\s\S]*?<div class="fondo[^>]*aria-hidden="true"><svg[\s\S]*?<h1/.test(h)), `${id}: las ${cabeceras.length} cabeceras llevan su dibujo de fondo`);
+  const sueltos = new Set(Object.values(html).flatMap(h => [...h.matchAll(/--tinta-c(?:-claro|-oscuro)?:(#[0-9a-f]+)/g)].map(m => m[1])).filter(c => !Object.values(g.acento).includes(c)));
+  ok(!sueltos.size, `${id}: lo que se lee usa solo los violetas del acento`, [...sueltos].join(', '));
   const porAnio = discosPorAnio(g).reduce((n, a) => n + a.n, 0);
   ok(porAnio === g.discos.length, `${id}: las barras por año suman los ${g.discos.length} discos`, porAnio);
   const conCiudad = e => new Set(e.bandas.map(x => ciudadDe(g, g.musicos.find(m => m.id === x))).filter(Boolean)).size;

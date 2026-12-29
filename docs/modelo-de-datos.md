@@ -106,7 +106,7 @@ La ficha de disco lleva `sonido` (uno solo, así no se cuenta dos veces) en luga
 
 ### Género
 
-`genero.json` guarda `nombre`, `lema`, `intro`, `papel` (color de fondo claro y oscuro, para calcular el contraste), `tintas` (solo en los géneros de bandas: los dos extremos de su escala de color), `prefijo` (el de las marcas), `orden` (la numeración de las corrientes o de los sonidos), `ordenEtapas` y `ordenEscenas` (solo en los géneros de bandas), `enfoques` (`id` y `nombre`, en el orden del filtro) y `corrientesPlanificadas` (solo en el jazz). Con `"publicado": false` el género se construye, pero la portada no lo enlaza, sus fuentes no se cuentan en "Sobre este banco" y sus ids todavía pueden cambiar.
+`genero.json` guarda `nombre`, `lema`, `intro`, `papel` (color de fondo claro y oscuro, para calcular el contraste), `tintas` y `tintasCabecera` (solo en los géneros de bandas: los dos extremos de la escala de color de los dibujos, en las tapas y en las cabeceras de sonido), `acento` (`claro` y `oscuro`: el color de lo que se lee en cada versión), `prefijo` (el de las marcas), `orden` (la numeración de las corrientes o de los sonidos), `ordenEtapas` y `ordenEscenas` (solo en los géneros de bandas), `enfoques` (`id` y `nombre`, en el orden del filtro) y `corrientesPlanificadas` (solo en el jazz). Con `"publicado": false` el género se construye, pero la portada no lo enlaza, sus fuentes no se cuentan en "Sobre este banco" y sus ids todavía pueden cambiar.
 
 ### Corriente
 
@@ -125,7 +125,7 @@ Los géneros de bandas (hoy, el post-rock) no tienen corrientes. Tienen tres car
 El color y los dibujos no se anotan en las fichas. El tono de cada sonido, etapa y escena sale de su lugar en el orden y de `tintas` (`desde` y `hasta`) de `genero.json`. Los dibujos usan tres archivos de la carpeta del género:
 
 - **`dibujos.json`**: el dibujo fijo de cada sonido, por id (trazos SVG en un cuadro de 160 × 72).
-- **`mapas-escenas.json`**: `fuente` y, por escena, `proyeccion`, `alto`, `silueta` y `zonas` (la parte que se resalta).
+- **`mapas-escenas.json`**: `fuente` y, por escena, `proyeccion`, `alto`, `silueta` y `zonas` (la parte que se resalta), más `detalle` y `detalleZonas`, lo mismo con más puntos, para la cabecera.
 - **`ciudades.json`**: `fuente` y la lista de ciudades con `ciudad`, `pais`, `lat`, `lon` y `wikidata`. Se une a las bandas por ciudad y país. Una banda sin ciudad confirmada, o que solo tiene una región (Essex, Condado de Wicklow), no se dibuja.
 
 `npm run construir` también frena si a un sonido le falta el dibujo, a una escena el mapa, a una banda de una escena las coordenadas de su ciudad, o si un punto cae fuera del mapa. En el código compartido con el jazz, `corrientes` es la categoría principal de cada género: las épocas en el jazz y los sonidos acá (ver `categoriasDeBandas` en `scripts/datos.mjs`).

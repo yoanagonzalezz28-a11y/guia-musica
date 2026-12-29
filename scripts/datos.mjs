@@ -52,6 +52,8 @@ function categoriasDeBandas(g, dir) {
   g.escenas = enOrden(coleccion(path.join(dir, 'escenas')), g.ordenEscenas);
   // El color no se anota en cada ficha: es un tono de la escala del género, según el lugar dentro de su grupo.
   for (const grupo of [g.sonidos, g.etapas, g.escenas]) grupo.forEach((x, i) => { x.tinta = tono(g.tintas, i, grupo.length); });
+  // Las cabeceras de sonido van un poco más profundas que sus tapas, porque el texto blanco se apoya en el dibujo.
+  g.sonidos.forEach((s, i) => { s.tintaCabecera = tono(g.tintasCabecera, i, g.sonidos.length); });
   g.dibujos = leer(path.join(dir, 'dibujos.json'));
   g.mapasDeEscenas = leer(path.join(dir, 'mapas-escenas.json')).mapas;
   g.ciudades = leer(path.join(dir, 'ciudades.json')).ciudades;

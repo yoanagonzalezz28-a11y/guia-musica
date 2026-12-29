@@ -11,7 +11,7 @@ import { personasDelMapa, clavePersona } from './mapas.mjs';
 import { PAGINAS_LEGALES } from './legales.mjs';
 import { paginaBanda, datosBanda } from './bandas.mjs';
 import { paginasDeSonidos, cuantos, aniosDeEtapa } from './sonidos.mjs';
-import { dibujoDeSonido, dibujoDeEtapa, dibujoDeEscena, conLuz, luzDe } from './dibujos.mjs';
+import { dibujoDeSonido, dibujoDeEtapa, dibujoDeEscena, fondoDe } from './dibujos.mjs';
 
 const DIST = path.join(RAIZ, 'dist');
 // Cuenta con Google (Supabase): opcional. Sin estas dos variables el sitio se arma igual, sin cuentas.
@@ -118,17 +118,16 @@ const luminancia = h => { const [r, gg, b] = rgb(h).map(v => v / 255).map(c => (
 const contraste = (a, b) => { const [x, y] = [luminancia(a), luminancia(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
 // Los géneros con papel propio piden más: la ficha de disco va sobre un panel más claro que el fondo.
 function sobreFondo(color, fondo, minimo = g.papel ? 5.2 : 4) {
-  // Con escala propia se cambia solo la luz, para que el color no se agrise.
-  if (g.tintas) { const paso = luminancia(fondo) > 0.5 ? -0.01 : 0.01; let l = luzDe(color), c = color; while (contraste(c, fondo) < minimo && l > 0.02 && l < 0.98) c = conLuz(color, l += paso); return c; }
   const hacia = luminancia(fondo) > 0.5 ? [0, 0, 0] : [255, 255, 255];
   let c = rgb(color);
   for (let i = 0; i < 20 && contraste(hex(c), fondo) < minimo; i++) c = c.map((v, k) => v + (hacia[k] - v) * 0.12);
   return hex(c);
 }
 // Sobre la escala de un género, el texto es blanco o negro: el que más contrasta.
-// En los tonos del medio, ni el blanco ni el negro del sitio llegan a 4,5: ahí va negro puro.
-const textoSobre = c => c.tintaTexto || ['#ffffff', '#0d0d10'].find(t => contraste(c.tinta, t) >= 4.5) || '#000000';
-const tintaVars = c => `--tinta-c:${c.tinta};--tinta-c-texto:${textoSobre(c)};--tinta-c-claro:${sobreFondo(c.tinta, papelClaro())};--tinta-c-oscuro:${sobreFondo(c.tinta, papelOscuro())}`;
+const textoSobre = c => c.tintaTexto || (contraste(c.tinta, '#ffffff') > contraste(c.tinta, '#0d0d10') ? '#ffffff' : '#0d0d10');
+// En los géneros con acento, todo lo que se lee va en ese violeta, con blanco encima; el tono propio (--tinta-d) queda solo para los dibujos.
+const coloresDe = c => (g.acento ? { tinta: g.acento.claro, texto: '#ffffff', ...g.acento } : { tinta: c.tinta, texto: textoSobre(c), claro: sobreFondo(c.tinta, papelClaro()), oscuro: sobreFondo(c.tinta, papelOscuro()) });
+const tintaVars = c => { const x = coloresDe(c); return `--tinta-c:${x.tinta};--tinta-c-texto:${x.texto};--tinta-c-claro:${x.claro};--tinta-c-oscuro:${x.oscuro}${g.acento ? `;--tinta-d:${c.tinta}` : ''}`; };
 const NEUTRA = { tinta: '#3a342c', tintaTexto: '#f2e8d5' };
 const corrienteDe = d => (d.corrientes.length ? g.por.corriente.get(d.corrientes[0]) : NEUTRA);
 // El nombre de la época va escrito junto a su color: el color solo no alcanza para saber de qué época es.
@@ -1006,13 +1005,13 @@ function fichaDeBanda(m) {
   const discos = discosDe(g, m.id).sort((a, b) => anioDisco(a) - anioDisco(b) || a.titulo.localeCompare(b.titulo));
   pagina(ruta, ctx, {
     titulo: m.nombre, descripcion: m.resumen, seccion: 'musicos',
-    cuerpo: paginaBanda({ g, m, dibujoChico: id => { const s = g.por.corriente.get(id); return `<span class="dibujo-chico" style="--tinta-c:${s.tinta}">${dibujoDeSonido(g, s)}</span>`; }, ctx, discos, enfoque: nombreEnfoque(m), URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceSonido, enlaceEtapa, enlacePais, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos,
+    cuerpo: paginaBanda({ g, m, dibujoChico: id => { const s = g.por.corriente.get(id); return `<span class="dibujo-chico" style="--tinta-d:${s.tinta}">${dibujoDeSonido(g, s)}</span>`; }, ctx, discos, enfoque: nombreEnfoque(m), URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceSonido, enlaceEtapa, enlacePais, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos,
       mapas: g.mapas.filter(x => x.musico === m.id).map(x => mapaDeConexiones(ctx, x)).join(''),
       fuentes: () => fuentesPlegadas(ctx, { respaldo: bloqueRespaldo(m), cotejado: false }) }),
   });
 }
 
-const categorias = paginasDeSonidos({ genero: () => g, dibujoDe: (tipo, x) => TAPAS[tipo](x).dibujo, pagina, nuevoContexto, URL, marca, esc, sinCitas, largoTitular, tintaVars, numerado, tapaDe, corrienteDe, marcarDisco, enlaceEscuchar, listaDiscos, tarjetaMusico, lineaDeTiempo, grillaDeTapas, fuentesPlegadas, bloqueRespaldo, dos });
+const categorias = paginasDeSonidos({ genero: () => g, fondoDe: (tipo, x) => fondoDe[tipo](g, x), pagina, nuevoContexto, URL, marca, esc, sinCitas, largoTitular, tintaVars, numerado, tapaDe, corrienteDe, marcarDisco, enlaceEscuchar, listaDiscos, tarjetaMusico, lineaDeTiempo, grillaDeTapas, fuentesPlegadas, bloqueRespaldo, dos });
 
 construir.mapa = m => {
   const ruta = URL.mapa(m);
@@ -1056,7 +1055,7 @@ function indiceDeBusqueda() {
 function datosDelCamino() {
   const corrientes = ORDEN.map(c => ({
     id: c.id, nombre: c.nombre, url: URL.corriente(c.id), ...(g.deBandas ? { frase: c.frase } : { desde: c.periodo.desde, hasta: finEpoca(c) }),
-    tinta: c.tinta, texto: textoSobre(c), claro: sobreFondo(c.tinta, papelClaro()), oscuro: sobreFondo(c.tinta, papelOscuro()),
+    ...coloresDe(c),
     deriva: c.deriva, discos: g.discos.filter(d => d.corrientes.includes(c.id)).map(d => d.id), musicos: c.musicos.filter(id => g.por.musico.has(id)),
   }));
   const musicos = Object.fromEntries(g.musicos.map(m => [m.id, discosDe(g, m.id).map(d => d.id)]));

@@ -6,20 +6,22 @@ const plural = (n, uno, muchos) => `${n} ${n === 1 ? uno : muchos}`;
 export const cuantos = (bandas, discos) => `${plural(bandas, 'banda', 'bandas')} · ${plural(discos, 'disco', 'discos')}`;
 export const aniosDeEtapa = e => `${e.periodo.desde}–${e.periodo.hasta ?? 'hoy'}`;
 
-export function paginasDeSonidos({ genero, dibujoDe, pagina, nuevoContexto, URL, marca, esc, sinCitas, largoTitular, tintaVars, numerado, tapaDe, corrienteDe, marcarDisco, enlaceEscuchar, listaDiscos, tarjetaMusico, lineaDeTiempo, grillaDeTapas, fuentesPlegadas, bloqueRespaldo, dos }) {
+export function paginasDeSonidos({ genero, fondoDe, pagina, nuevoContexto, URL, marca, esc, sinCitas, largoTitular, tintaVars, numerado, tapaDe, corrienteDe, marcarDisco, enlaceEscuchar, listaDiscos, tarjetaMusico, lineaDeTiempo, grillaDeTapas, fuentesPlegadas, bloqueRespaldo, dos }) {
   const discosDelSonido = s => genero().discos.filter(d => d.sonido === s.id).sort((a, b) => a.edicion.anio - b.edicion.anio || a.titulo.localeCompare(b.titulo));
   const bandas = (ctx, ids) => `<ul class="lista-musicos">${ids.map(id => tarjetaMusico(ctx, id)).join('')}</ul>`;
   const porNombre = ids => [...ids].sort((a, b) => genero().por.musico.get(a).nombre.localeCompare(genero().por.musico.get(b).nombre, 'es', { sensitivity: 'base' }));
   const hitos = (ctx, x) => (x.hitos?.length ? `<ol class="hitos-linea" aria-label="Años clave">${x.hitos.map(h => `<li><span class="hito-fecha dato">${esc(h.fecha)}</span><p>${ctx.texto(h.texto)}</p></li>`).join('')}</ol>` : '');
   const parrafos = (ctx, lista) => lista.map(p => `<p>${ctx.texto(p)}</p>`).join('');
   const bloques = lista => lista.filter(Boolean).map(([titulo, cuerpo], i) => numerado(i + 1, cuerpo, titulo)).join('');
-  const afiche = (tipo, x, { datos, lema, extra = '' }) => `<header class="afiche afiche-dibujo"><div class="afiche-texto">
+  // La cabecera es negra, de lado a lado, con el dibujo de fondo.
+  const cabecera = (tipo, x, { datos, lema, extra = '' }) => { const fondo = fondoDe(tipo, x); return `<header class="portada-dibujo de-${tipo}" style="--tinta-d:${x.tintaCabecera || x.tinta}">
+        <div class="fondo fondo-${fondo.clase}" aria-hidden="true">${fondo.svg}</div>
+        <div class="portada-texto">
         <p class="afiche-datos dato">${datos.map(d => `<span>${esc(d)}</span>`).join('')}</p>
         <h1 style="--largo:${largoTitular(x.nombre)}">${esc(x.nombre)}</h1>
         <p class="afiche-lema">${esc(lema)}</p>
         ${extra}</div>
-        <div class="afiche-panel" aria-hidden="true">${dibujoDe(tipo, x)}</div>
-      </header>`;
+      </header>`; };
 
   return {
     sonidos() {
@@ -36,9 +38,9 @@ export function paginasDeSonidos({ genero, dibujoDe, pagina, nuevoContexto, URL,
       const discos = discosDelSonido(s), secundarias = g.musicos.filter(m => m.sonidos[1] === s.id).map(m => m.id);
       const boton = `<button type="button" class="boton-completar" data-completar="${marca('sonido', s.id)}" data-completar-titulo="${esc(s.nombre)}" aria-pressed="false">Sonido estudiado</button>`;
       pagina(ruta, ctx, {
-        titulo: s.nombre, descripcion: `${s.nombre}: ${s.frase}. ${sinCitas(s.reconocer[0])}`, seccion: 'corrientes',
-        cuerpo: `<div style="${tintaVars(s)}">
-      ${afiche('sonido', s, { datos: [`Sonido ${dos(g.orden.indexOf(s.id) + 1)} de ${g.sonidos.length}`, cuantos(s.musicos.length, discos.length)], lema: s.frase, extra: `
+        titulo: s.nombre, descripcion: `${s.nombre}: ${s.frase}. ${sinCitas(s.reconocer[0])}`, seccion: 'corrientes', claseCuerpo: 'con-cabecera',
+        cuerpo: `<div class="hojas" style="${tintaVars(s)}">
+      ${cabecera('sonido', s, { datos: [`Sonido ${dos(g.orden.indexOf(s.id) + 1)} de ${g.sonidos.length}`, cuantos(s.musicos.length, discos.length)], lema: s.frase, extra: `
         <div class="completar-arriba">${boton}<span class="completar-fecha dato" data-completar-fecha></span></div>` })}
       ${bloques([
         ['Cómo se reconoce', `<ul class="suena">${s.reconocer.map(x => `<li>${ctx.texto(x)}</li>`).join('')}</ul>`],
@@ -76,9 +78,9 @@ export function paginasDeSonidos({ genero, dibujoDe, pagina, nuevoContexto, URL,
       const editaron = g.musicos.filter(m => m.etapasConDiscos.includes(e.id)), nuevas = editaron.filter(m => m.etapasConDiscos[0] === e.id);
       const i = g.etapas.indexOf(e), vecina = (x, texto) => (x ? `<a class="comparar-enlace" href="${ctx.a(URL.etapa(x.id))}"><span class="dato">${texto}</span> ${esc(x.nombre)}</a>` : '');
       pagina(ruta, ctx, {
-        titulo: e.nombre, descripcion: `${e.lema}. ${sinCitas(e.texto[0])}`, seccion: 'etapas',
-        cuerpo: `<div style="${tintaVars(e)}">
-      ${afiche('etapa', e, { datos: [`Etapa ${i + 1} de ${g.etapas.length}`, aniosDeEtapa(e), cuantos(editaron.length, discos.length)], lema: e.lema })}
+        titulo: e.nombre, descripcion: `${e.lema}. ${sinCitas(e.texto[0])}`, seccion: 'etapas', claseCuerpo: 'con-cabecera',
+        cuerpo: `<div class="hojas" style="${tintaVars(e)}">
+      ${cabecera('etapa', e, { datos: [`Etapa ${i + 1} de ${g.etapas.length}`, aniosDeEtapa(e), cuantos(editaron.length, discos.length)], lema: e.lema })}
       ${bloques([
         ['Qué pasó', `<div class="lectura">${parrafos(ctx, e.texto)}</div>`],
         ['Años clave', hitos(ctx, e)],
@@ -105,9 +107,9 @@ export function paginasDeSonidos({ genero, dibujoDe, pagina, nuevoContexto, URL,
       const g = genero(), ruta = URL.escena(e.id), ctx = nuevoContexto(ruta);
       const discos = g.discos.filter(d => d.lideres.some(l => e.bandas.includes(l)));
       pagina(ruta, ctx, {
-        titulo: e.nombre, descripcion: `${e.lema}. ${sinCitas(e.texto[0])}`, seccion: 'escenas',
-        cuerpo: `<div style="${tintaVars(e)}">
-      ${afiche('escena', e, { datos: ['Escena', cuantos(e.bandas.length, discos.length)], lema: e.lema })}
+        titulo: e.nombre, descripcion: `${e.lema}. ${sinCitas(e.texto[0])}`, seccion: 'escenas', claseCuerpo: 'con-cabecera',
+        cuerpo: `<div class="hojas" style="${tintaVars(e)}">
+      ${cabecera('escena', e, { datos: ['Escena', cuantos(e.bandas.length, discos.length)], lema: e.lema })}
       ${bloques([
         ['El lugar', `<div class="lectura">${parrafos(ctx, e.texto)}</div>`],
         ['Años clave', hitos(ctx, e)],

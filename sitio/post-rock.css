@@ -1,5 +1,6 @@
 /* Post-rock: mismas letras y estructura que el resto del banco, en negro y violeta. Papel gris claro y tapas negras.
-   El violeta va solo en los dibujos y los acentos: cada sonido, etapa y escena tiene un tono, de profundo a lavanda (--tinta-c).
+   Hay dos violetas. El tono propio de cada sonido, etapa y escena (--tinta-d), de profundo a lavanda, es solo para los dibujos.
+   Todo lo que se lee va en el acento: #3f2190 sobre claro, #a58be8 sobre oscuro. Lo que lleva fondo violeta es siempre #3f2190 con blanco.
    Se carga después de estilos.css, solo en las páginas del género. --rojo es el nombre del acento en todo el sitio: acá es violeta. */
 :root {
   --papel: #eaeaec;
@@ -7,8 +8,9 @@
   --tinta: #0d0d10;
   --gris: #55555d;
   --linea: rgba(14, 16, 18, .18);
-  --rojo: #6a3fcf;
+  --rojo: #3f2190;
   --rojo-texto: #fff;
+  --relleno: #3f2190;
   --noche: #0d0d10;
   --grano: 0;
 }
@@ -18,8 +20,7 @@
   --tinta: #ececef;
   --gris: #a2a2ab;
   --linea: rgba(227, 231, 233, .18);
-  --rojo: #b79ff2;
-  --rojo-texto: #0d0d10;
+  --rojo: #a58be8;
   --noche: #151518;
   --grano: 0;
 }
@@ -29,7 +30,7 @@ main { padding-bottom: 120px; }
 .bloque { margin-top: clamp(64px, 10vw, 128px); }
 .numerado { margin-top: clamp(64px, 10vw, 120px); padding-top: 22px; }
 .encabezado { padding-top: clamp(48px, 9vw, 104px); }
-.afiche, .heroe-musico { padding-top: clamp(44px, 9vw, 104px); }
+.heroe-musico { padding-top: clamp(44px, 9vw, 104px); }
 .afiche-banda { height: 6px; margin-top: 34px; }
 .contratapa { box-shadow: none; }
 
@@ -41,7 +42,7 @@ main { padding-bottom: 120px; }
 @font-face { font-family: "Titular de reserva"; src: local("Arial"), local("Roboto"), local("Helvetica Neue"), local("Liberation Sans"); size-adjust: 48%; }
 :root { --display: "League Gothic", "Titular de reserva", "Bebas Neue", "Arial Narrow", Impact, sans-serif; }
 .tope { --cuerpo: min(30rem, calc((100vw - 2 * var(--gutter)) / 3.15)); }
-.tope h1 { font-size: var(--cuerpo); line-height: .8; padding-bottom: .04em; background: linear-gradient(var(--tinta) 42%, color-mix(in srgb, var(--rojo) 55%, var(--papel)) 96%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.tope h1 { font-size: var(--cuerpo); line-height: .8; padding-bottom: .04em; background: linear-gradient(var(--tinta) 42%, color-mix(in srgb, var(--tinta) 26%, var(--papel)) 98%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .tope-lema { margin: 0; font: 800 clamp(1.2rem, 2vw, 1.6rem)/1.05 var(--sans); font-stretch: 75%; text-transform: uppercase; letter-spacing: .03em; }
 .tope-intro { margin: 10px 0 0; max-width: 44ch; color: var(--gris); }
 @media (min-width: 641px) { .tope { --cuerpo: clamp(6.5rem, 17vw, 13rem); } }
@@ -58,13 +59,14 @@ main { padding-bottom: 120px; }
 .tapas-negras > li::before { content: ""; grid-area: 1 / 1; padding-top: 125%; }
 .tapa-negra { --aire: 14px; container-type: inline-size; position: relative; display: grid; grid-template: auto auto 1fr minmax(2.75em, auto) / minmax(0, 1fr); grid-area: 1 / 1; padding: var(--aire); background: var(--noche); color: #fff; text-decoration: none; }
 .tapa-negra:hover { color: #fff; }
-.tapa-negra::after { content: ""; position: absolute; inset: 0; border: 0 solid var(--tinta-c); pointer-events: none; }
+.tapa-negra::after { content: ""; position: absolute; inset: 0; border: 0 solid var(--tinta-d); pointer-events: none; }
 .tapa-negra:hover::after, .tapa-negra:focus-visible::after { border-width: 3px; }
 .tapa-datos { font: 700 .75rem/1.2 var(--sans); font-stretch: 66%; text-transform: uppercase; letter-spacing: .08em; }
 .tapa-negra .dibujo { width: calc(100% + 2 * var(--aire)); margin: 10px calc(-1 * var(--aire)) 0; aspect-ratio: 160 / var(--alto, 72); }
 .tapa-negra strong { align-self: end; padding-top: 8px; font: 400 min(2.6rem, calc(100cqi / (var(--largo, 6) * .46)))/.88 var(--display); text-transform: uppercase; }
 .tapa-frase { margin-top: 7px; font: 500 .8125rem/1.25 var(--sans); font-stretch: 82%; }
-.tapa-negra .sticker { inset: auto 10px 10px auto; width: 26px; height: 26px; background: conic-gradient(var(--tinta-c) calc(var(--p, 0) * 1%), transparent 0); border-color: var(--tinta-c); color: var(--noche); }
+.tapa-negra .sticker { inset: auto 10px 10px auto; width: 26px; height: 26px; background: conic-gradient(var(--tinta-d) calc(var(--p, 0) * 1%), transparent 0); border-color: var(--tinta-d); color: #fff; }
+.tapa-negra .sticker.completa { background: var(--relleno); }
 .tapa-negra:has(.sticker[data-p]) .tapa-frase { padding-right: 30px; }
 @media (max-width: 1000px) { .tapas-negras { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 640px) {
@@ -81,26 +83,51 @@ main { padding-bottom: 120px; }
 }
 
 /* ---------- Los dibujos ---------- */
-.dibujo { display: block; overflow: visible; color: var(--tinta-c); }
+.dibujo { display: block; overflow: visible; color: var(--tinta-d); }
 .dibujo .apagada { stroke: #35215f; }
 .dibujo .zona { fill: #0d0d10; opacity: .45; }
 .dibujo .punto { fill: #fff; stroke: var(--noche); stroke-width: 1.1; }
-/* En la cabecera de cada página, el dibujo va grande sobre negro. */
-.afiche-dibujo { display: grid; gap: 28px 48px; }
-.afiche-panel { display: grid; align-items: center; background: var(--noche); overflow: hidden; }
-.afiche-panel .dibujo { width: 100%; aspect-ratio: 160 / var(--alto, 72); margin: 28px 0; }
-.afiche-panel .mapa-escena { width: 80%; margin: 24px auto; }
-@media (min-width: 900px) { .afiche-dibujo { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); align-items: end; } .afiche-dibujo h1 { font-size: min(8rem, calc((100vw - 580px) / (var(--largo, 6) * .5))); } }
+/* ---------- Cabecera de cada sonido, etapa y escena: negra, de lado a lado, con el dibujo de fondo ---------- */
+.con-cabecera main { max-width: none; padding-inline: 0; }
+.hojas > :not(.portada-dibujo) { width: min(100% - 2 * var(--gutter), var(--ancho) - 2 * var(--gutter)); margin-inline: max(var(--gutter), calc((100% - var(--ancho)) / 2 + var(--gutter))) auto; }
+.portada-dibujo { position: relative; isolation: isolate; overflow: hidden; background: #0d0d10; color: #fff; }
+.portada-texto { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; box-sizing: border-box; width: min(100% - 2 * var(--gutter), var(--ancho) - 2 * var(--gutter)); min-height: 430px; margin: 0 auto; padding: 228px 0 28px; }
+.portada-dibujo .afiche-datos, .portada-dibujo .completar-fecha { color: #fff; }
+.portada-dibujo h1 { max-width: 7.2em; margin: .15em 0 0; font-size: min(clamp(4.2rem, 10vw, 8.4rem), calc((100vw - 2 * var(--gutter)) / (var(--largo, 6) * .4))); line-height: .86; }
+.portada-dibujo .afiche-lema { margin-top: 14px; font-size: clamp(1.05rem, 2vw, 1.55rem); line-height: 1.1; }
+.portada-dibujo .completar-arriba { margin-bottom: 0; }
+.portada-dibujo .boton-completar { min-height: 44px; border-color: #fff; background: rgba(13, 13, 16, .55); color: #fff; }
+.portada-dibujo .boton-completar[aria-pressed="true"] { background: #fff; color: #0d0d10; }
+.portada-dibujo .boton-completar[aria-pressed="true"]::before { border-color: var(--relleno); background: var(--relleno); color: #fff; }
+.portada-dibujo :focus-visible { outline-color: #fff; }
+/* En pantallas angostas el dibujo va arriba, en su propio lugar, y el texto abajo: nunca se pisan. */
+.fondo { position: absolute; inset: 0 0 auto; z-index: -1; height: 212px; }
+.fondo .dibujo { position: absolute; inset: 0; width: 100%; height: 100%; }
+.fondo-linea .dibujo *, .fondo-luna .dibujo * { vector-effect: non-scaling-stroke; stroke-width: 2.5px; }
+.fondo-mapa .dibujo { inset: 16px var(--gutter) 0; width: calc(100% - 2 * var(--gutter)); height: calc(100% - 16px); }
+.fondo-mapa .punto { stroke: #0d0d10; stroke-width: .8; }
+@media (min-width: 801px) {
+  .portada-texto { min-height: 420px; padding: 120px 0 40px; }
+  .fondo { inset: 0; height: auto; -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, .16) 0, rgba(0, 0, 0, .3) 34%, #000 66%); mask-image: linear-gradient(90deg, rgba(0, 0, 0, .16) 0, rgba(0, 0, 0, .3) 34%, #000 66%); }
+  /* En los mapas se desvanece antes, para que los puntos queden blancos. */
+  .fondo-mapa { -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, .3) 25%, #000 50%); mask-image: linear-gradient(90deg, rgba(0, 0, 0, .3) 25%, #000 50%); }
+  .fondo-luna .dibujo { inset: 0 4% 0 auto; width: 56%; }
+  .fondo-mapa .dibujo { inset: 28px 6% 28px auto; width: 54%; height: calc(100% - 56px); }
+  /* Los títulos largos de escena bajan de renglón antes de tocar el mapa. */
+  .de-escena h1 { max-width: 4.6em; }
+  .de-escena .afiche-lema { max-width: min(24em, 40vw); }
+}
+/* Cómo se reconoce: una lista con líneas finas. */
+.suena { gap: 0; }
+.suena li { padding: 11px 0; background: none; color: inherit; border-top: 1px solid var(--linea); font: inherit; }
 /* En la ficha de una banda va chico, junto al nombre del sonido. */
-/* Cómo se reconoce: sobre negro, con el tono del sonido en el borde. */
-.suena li { background: var(--noche); color: #fff; border-left: 5px solid var(--tinta-c); }
 .con-dibujo { display: flex; align-items: center; gap: 4px 10px; }
 .dibujo-chico { flex: none; width: 58px; padding: 3px 0; background: var(--noche); overflow: hidden; }
 .dibujo-chico .dibujo:not(.lleno) * { stroke-width: 3.2; }
 
-/* Tapas tipográficas: también negras, con la figura en el tono del sonido. */
+/* Tapas tipográficas: también negras, con la figura en su tono. */
 .tapa-disco:not(.real) { background: var(--noche); color: #fff; }
-.tapa-disco > svg { color: var(--tinta-c-claro); }
+.tapa-disco > svg { color: var(--tinta-d); }
 symbol[id^="fig-"] [opacity] { opacity: 1; }
 symbol[id^="fig-"] [fill="#16130f"] { fill: currentColor; }
 :root[data-theme="dark"] .contratapa .tapa-disco:not(.real) { background: var(--papel); }
@@ -123,8 +150,16 @@ symbol[id^="fig-"] [fill="#16130f"] { fill: currentColor; }
   .lista-etapas span:last-child { grid-column: 1; }
   .filtros label, .filtros select { width: 100%; }
 }
-/* El rojo fijo de las piezas compartidas pasa al acento de acá. */
-.mapa-etiqueta, .panel-botones .principal, .panel-botones .principal:hover { background: var(--rojo); border-color: var(--rojo); color: var(--rojo-texto); }
+/* Lo que lleva fondo violeta: siempre el oscuro, con blanco. En la versión oscura, el borde claro lo separa del papel. */
+.mapa-etiqueta, .panel-botones .principal, .panel-botones .principal:hover, .boton:hover, .boton-completar[aria-pressed="true"] { background: var(--relleno); border-color: var(--rojo); color: #fff; }
+.etiqueta { background: var(--relleno); }
+.boton-completar[aria-pressed="true"]::before { border-color: #fff; }
+.marca-escuchado input { accent-color: var(--relleno); }
+.parada.completa .parada-punto { border-color: var(--tinta-c-fg); }
+/* Franjas y barras finas: el acento que se lee en cada versión. */
+.afiche-banda { background: var(--tinta-c-fg); }
+.legado, .lista-resenas li { border-left-color: var(--tinta-c-fg); }
+.esencial { border-top-color: var(--tinta-c-fg); }
 
 /* ---------- Ficha de banda ---------- */
 .clave-grilla { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: end; }
