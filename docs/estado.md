@@ -2,9 +2,7 @@
 
 Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **EN REVISIÓN (30/12/2026), sin publicar.** En la rama local `mapas-post-rock`: los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai), cada uno en la ficha de su banda. Falta que Yoana mire la vista previa (`npm run servir:pages`) y apruebe subirlos a `main`. Lo que sigue está en "Mapas siguientes".
->
-> **RETOMAR ACÁ.** Publicados, con la aprobación de Yoana: el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
+> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
 >
 > El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
 >
@@ -158,7 +156,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 - **Los tres primeros:** `datos/post-rock/mapas/` (`godspeed`, `tortoise`, `mogwai`), con 17 discos cada uno. Los discos, las uniones y las frases son de Yoana; todo coincidió con las fichas.
 - **Qué suma la pieza, para todos los mapas:** discos de otro género, uniones por producción o grabación, títulos cortos y links a la ficha que un músico tenga en el otro género. Los campos están en [modelo-de-datos.md](modelo-de-datos.md).
-- **"Está en el mapa de…"** en la ficha de cada disco: no existe en el jazz, así que no se hizo.
+- **Sin "Está en el mapa de…"** en los discos ni otros links a los mapas: el mapa queda en la ficha del artista (decisión de Yoana, 30/12/2026).
 - **Prueba:** `previo/pruebas/mapas-post-rock.mjs` mide los tres mapas en quince tamaños, también con todo marcado como escuchado, y abre los 51 paneles.
 
 ### Mapas siguientes
