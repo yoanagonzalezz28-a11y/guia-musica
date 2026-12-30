@@ -2,9 +2,7 @@
 
 Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **EN REVISIÓN (30/12/2026), sin publicar.** En la rama local `seccion-mapas`: la sección "Mapas" en la portada del jazz y del post-rock, con el diseño nuevo de Yoana: solo los nombres, sin tapas. Falta que Yoana mire la vista previa (`npm run servir:pages`) y apruebe subirla a `main`.
->
-> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
+> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: la sección "Mapas" en la portada del jazz y del post-rock, los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
 >
 > El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
 >
