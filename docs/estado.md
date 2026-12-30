@@ -2,6 +2,12 @@
 
 Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
+> **EN CURSO (30/12/2026), sin publicar.** En la rama local `portadas-rioplatenses`: portadas que faltaban. De 70 discos, **6 encontradas y aplicadas** (*Rada*, *Inception*, *The Amazing Bud Powell, Vol. 1*, *The Trio*, *One Step Beyond* y *Caliente!*) y **64 sin aparecer** ([portadas-que-faltan.md](portadas-que-faltan.md)).
+>
+> - **Falta:** 1) terminar la última vuelta, por título sin artista: `node previo/portadas-rioplatenses/v4.mjs` (unos dos minutos; de *El imperio de las luces* en adelante no se llegó a mirar). 2) Si aparece algo, sumarlo en `previo/portadas-rioplatenses/aplicar.mjs` y correrlo. 3) Pruebas de navegador. 4) Mandarle la vista previa a Yoana y frenar: no se sube a `main` sin su aprobación.
+> - **Para que Yoana decida:** el link de Spotify de *Trío Fattoruso* (2001) abre otro disco, *En vivo en Medio y Medio*, con otros temas. *Rada* figura en MusicBrainz, y en su tapa, como *Las manzanas* (Sondor, 1969); la ficha dice sello De la Planta. *Jazz argentino* es de 1967 según MusicBrainz y la ficha dice 2005.
+> - **Cuidado:** `musicbrainz -- portadas --de-nuevo` cambiaría la tapa de *Bud Powell* por la del disco de diez pulgadas de 1952. La puesta es la de la edición de doce pulgadas.
+>
 > **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: los mapas de Hugo Fattoruso y Bebo Valdés (ver "Mapas nuevos del jazz"), la sección "Mapas" en la portada del jazz y del post-rock, los siete mapas del post-rock (Godspeed, Tortoise, Mogwai, Slint, Talk Talk, Mono y Explosions in the Sky; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
 >
 > El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
@@ -82,7 +88,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 | Músicos y grupos | 523 (378 con link de artista en Spotify) |
 | Discos | 2028 (54 recopilaciones) |
 | Discos con link exacto de Spotify | 1816 |
-| Discos con portada real | 1801 |
+| Discos con portada real | 1807 |
 | Discos con lista de temas (MusicBrainz) | 863 |
 | Reseñas extensas | 19 |
 | Redescubrimientos | 18 |
@@ -129,7 +135,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 ### Etapa de diseño (publicada el 28/12/2026)
 
-- **Portadas reales:** salen del Cover Art Archive (coverartarchive.org, con las imágenes en Internet Archive). 1801 discos tienen portada real y 227 llevan tapa tipográfica (144 sin id de MusicBrainz y 83 con id pero sin imagen).
+- **Portadas reales:** salen del Cover Art Archive (coverartarchive.org, con las imágenes en Internet Archive). 1807 discos tienen portada real y 221 llevan tapa tipográfica (140 sin id de MusicBrainz y 81 con id pero sin imagen).
   - **Qué se guarda:** solo la dirección final de la imagen de 250 px (campo `portada`); la de 500 px se arma cambiando el número. Las imágenes no se bajan ni se copian.
   - **Por qué la dirección final:** la de coverartarchive.org pasa por dos redirecciones que sumaban unos 3 segundos. Si Internet Archive mueve el archivo, el navegador prueba con la dirección permanente (`sitio/portadas.js`). Para actualizar todas: `npm run musicbrainz -- portadas aplicar --de-nuevo`.
   - **Mientras carga, o si no hay,** se ve la tapa tipográfica. Las que no son cuadradas se muestran enteras, sin nada encima.
