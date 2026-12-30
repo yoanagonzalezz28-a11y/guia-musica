@@ -2,11 +2,9 @@
 
 Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **EN REVISIÓN (30/12/2026), sin publicar.** Dos ramas locales que salen de `main`. Falta que Yoana mire cada vista previa (`npm run servir:pages`) y apruebe subirla:
-> - `mapas-jazz-1`: los mapas de Hugo Fattoruso y Bebo Valdés, y los nombres de músicos unificados (ver "Mapas nuevos del jazz").
-> - `mapas-post-rock-2`: los mapas de Slint, Talk Talk, Mono y Explosions in the Sky, con dos frases a decidir. Las dos ramas tocan este archivo: al juntarlas, conservar lo de ambas.
+> **EN REVISIÓN (30/12/2026), sin publicar.** En la rama local `mapas-post-rock-2`: los mapas de Slint, Talk Talk, Mono y Explosions in the Sky. Falta que Yoana mire la vista previa (`npm run servir:pages`) y apruebe subirla a `main`.
 >
-> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: la sección "Mapas" en la portada del jazz y del post-rock, los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
+> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: los mapas de Hugo Fattoruso y Bebo Valdés (ver "Mapas nuevos del jazz"), la sección "Mapas" en la portada del jazz y del post-rock, los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
 >
 > El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
 >
@@ -165,7 +163,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Prueba de la sección:** `previo/pruebas/seccion-mapas.mjs`, en seis anchos, claro y oscuro, con los mapas de hoy, con uno solo y con veintitrés.
 - **Prueba:** `previo/pruebas/mapas-post-rock.mjs` mide los tres mapas en quince tamaños, también con todo marcado como escuchado, y abre los 51 paneles.
 
-### Mapas nuevos del jazz (30/12/2026, en revisión)
+### Mapas nuevos del jazz (30/12/2026)
 
 - **Los dos primeros:** `datos/jazz/mapas/` (`hugo-fattoruso`, 16 discos; `bebo-valdes`, 14). Los discos, las uniones y las frases son de Yoana; las uniones coinciden con las fichas. El de Bebo va en su ficha, aunque *Lágrimas negras* figure a nombre de Diego el Cigala.
 - **Nombres unificados:** 209 créditos en 184 discos. Se enderezaron comillas, apóstrofos y guiones; se juntaron las variantes de la misma persona ("Cat" Anderson, Bernard "Pretty" Purdie, Toshiko Akiyoshi, que figuraba también en japonés) y se sumó el link de quienes tienen ficha (Paquito D'Rivera, Jeff "Tain" Watts, Chico O'Farrill, Cachao). Donde alguien estaba dos veces en un disco quedó una, con todos sus instrumentos. La construcción frena si un nombre de músico vuelve a llevar otro tipo de comillas, apóstrofo o guion.
