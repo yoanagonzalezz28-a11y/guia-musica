@@ -157,8 +157,8 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Los tres primeros:** `datos/post-rock/mapas/` (`godspeed`, `tortoise`, `mogwai`), con 17 discos cada uno. Los discos, las uniones y las frases son de Yoana; todo coincidió con las fichas.
 - **Segunda tanda, publicada el 30/12/2026:** `slint` (17 discos), `talk-talk` (10, tres del jazz), `mono` (16) y `explosions-in-the-sky` (15). Todas las uniones coinciden con las fichas.
   - **Dos frases ajustadas, aprobadas por Yoana:** decían del disco lo que la ficha dice de un solo tema, y ahora lo nombran: "The Seasons Reverse" en *Camoufleur* y "The Mighty Rio Grande" en *This Will Destroy You*.
-  - **Ficha para revisar:** *Vespertine* dice que no hay batería, pero acredita a Robi Gonzalez en batería.
-  - **Una línea de un solo disco** ocupa todo el renglón: la flecha llega a la última columna y la unión y la frase se leen también en el celular.
+  - ***Vespertine*, corregida (30/12/2026):** tocan solo Jeremy Galindo y Christopher Royal King, sin batería. Sale de la página oficial de la banda, citada en la ficha.
+  - **Una línea con menos discos** empieza desde la izquierda, en la primera columna y con la flecha del mismo largo que las otras; las columnas que sobran quedan vacías (pedido de Yoana, 30/12/2026).
   - **Una banda como crédito:** en *Palmless Prayer* une "Mono", que figura así en la ficha y también en la producción del disco del centro. En "Seguí a un músico" cuenta en los discos que firma y lleva a su ficha.
   - **Homónimos entre los dos géneros:** Danny Thompson, Gareth Williams, Chris Griffin y Peter Gordon son dos personas cada uno. Están en `HOMONIMOS`, en `scripts/mapas.mjs`: si coinciden en un mapa, la construcción frena.
 - **Qué suma la pieza, para todos los mapas:** discos de otro género, uniones por producción o grabación, títulos cortos y links a la ficha que un músico tenga en el otro género. Los campos están en [modelo-de-datos.md](modelo-de-datos.md).

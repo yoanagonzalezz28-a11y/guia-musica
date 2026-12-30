@@ -665,10 +665,6 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
   .rotulos-largos .mapa-linea h3 { height: 28px; }
 }
 
-/* Una línea de un solo disco ocupa todo el renglón: la flecha llega hasta la última columna y lo que los une se lee en cualquier tamaño. */
-.de-uno ol { grid-template-columns: minmax(0, 1fr); }
-.de-uno .mapa-conexion strong, .de-uno .mapa-conexion p { display: block; }
-
 /* El panel de un disco. */
 .mapa-panel { width: min(760px, 100%); max-width: none; max-height: 92vh; max-height: 92dvh; margin: auto; padding: 0; border: 2px solid var(--tinta); background: var(--papel); color: var(--tinta); overflow-x: hidden; overscroll-behavior: contain; }
 .mapa-panel::backdrop { background: rgba(10, 8, 6, .72); }
