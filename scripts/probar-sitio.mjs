@@ -114,6 +114,23 @@ for (const f of archivos.filter(f => /^indice-.+\.js$/.test(f))) {
   ok(/Bandcamp/.test(privacidad) && /Spotify/.test(privacidad), 'la página de privacidad nombra Spotify y Bandcamp');
 }
 
+// ---------- Playlists y paneles de los mapas ----------
+{
+  const playlists = JSON.parse(fs.readFileSync(path.join(RAIZ, 'datos', 'playlists.json'), 'utf8'));
+  ok([['jazz', 'recorrido'], ['post-rock', 'post-rock']].every(([id, clave]) => leer(`${id}/`).includes(`<a class="boton-playlist" href="${playlists[clave]}"`)), 'las portadas del jazz y del post-rock llevan a su playlist');
+  let paneles = 0; const flojos = [];
+  for (const g of publicados) for (const m of g.mapas) {
+    const u = m.musico ? `${g.id}/musicos/${m.musico}/` : `${g.id}/mapas/${m.id}/`;
+    for (const [, id, h] of leer(u).matchAll(/<template data-panel-de="([^"]+)">([\s\S]*?)<\/template>/g)) {
+      paneles++;
+      const d = g.discos.find(x => x.id === id), links = [...h.matchAll(/<a\b[^>]*?\bhref="([^"]+)"/g)].map(x => x[1]);
+      const musicos = h.split('class="panel-musicos"')[1] || '';
+      if (links.filter(x => x.endsWith(`/discos/${id}/`)).length !== 3 || d.musicos.some(x => x.musico && !musicos.includes(`/musicos/${x.musico}/"`))) flojos.push(id);
+    }
+  }
+  ok(paneles > 0 && !flojos.length, `los ${paneles} paneles de los mapas llevan a la ficha del disco y a la de cada músico`, flojos.join(', '));
+}
+
 // Sonidos, etapas y escenas: nada se cuenta dos veces, ningún link se corta y no queda rastro de las corrientes viejas.
 function revisarCategorias(id) {
   const base = path.join(DIST, id), g = cargarGenero(id);

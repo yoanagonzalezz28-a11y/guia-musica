@@ -643,6 +643,8 @@
   iniciarRefs();
   repintar();
   window.addEventListener('storage', e => { if (e.key === 'banco-musica:marcas') repintar(); });
+  // Al volver con "atrás", el navegador puede mostrar la página como estaba, sin lo que se marcó después.
+  window.addEventListener('pageshow', e => { if (e.persisted) repintar(); });
   // Lo que llega de la cuenta (cuenta.js) se pinta igual que un cambio de otra pestaña.
   document.addEventListener('marcas-sincronizadas', () => repintar());
   // Y lo que se marca en otra parte de la misma página, como el mapa.

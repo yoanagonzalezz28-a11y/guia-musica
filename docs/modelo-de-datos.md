@@ -152,6 +152,8 @@ Un archivo por mapa en `datos/<género>/mapas/`. Sirve para un músico, un sello
 
 Cada disco de una línea lleva `disco` (id), `musicos` (nombres completos de quienes lo unen con el anterior), `frase` (propia, hasta 12 palabras) y, si hace falta, `rotulo` (los mismos músicos con el nombre corto: "Kelly y Chambers").
 
+El panel de cada disco se arma solo con la ficha: los links salen de `lideres` y del `musico` de cada crédito. No hay nada que anotar en el mapa.
+
 La construcción frena si dos discos seguidos no comparten ningún músico, si alguno de los nombrados no toca en los dos, si la frase pasa de 12 palabras, si un disco no existe o se repite, o si hay más de 20 discos.
 
 ## Fuentes

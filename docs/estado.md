@@ -1,10 +1,12 @@
 # Estado del proyecto
 
-Actualizado el 29 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
+Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **RETOMAR ACÁ (29/12/2026).** El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
+> **EN REVISIÓN (30/12/2026), sin publicar.** En la rama local `panel-del-mapa`: el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa"). Falta que Yoana mire la vista previa (`npm run servir:pages`) y apruebe subirlo a `main`. **Los mapas nuevos no se empezaron:** Yoana los pasa aparte.
 >
-> 1. **Playlists:** la lista para armarlas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se creó nada en Spotify ni se usó su API.
+> **RETOMAR ACÁ.** El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
+>
+> 1. **Playlists:** la general ya existe (el link lo pasó Yoana) y tiene su botón en la portada. **Las playlists por sonido no se hacen por ahora.** La lista con los temas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se usó la API de Spotify.
 > 2. **Para que Yoana revise:** 43 bandas de sonido dudoso, al escucharlas ([post-rock-sin-confirmar.md](post-rock-sin-confirmar.md)). Para Establecer un Río quedó anotada para investigar, sin cargar ([post-rock-lista.md](post-rock-lista.md)).
 > 3. **Sigue:** la parte 3, con los mapas (Godspeed, Tortoise, Mogwai) y los puentes con el jazz. Empezar solo con el pedido de Yoana.
 
@@ -43,7 +45,8 @@ El jazz está publicado completo, con el diseño nuevo; los pendientes están en
 En la cuenta de Yoana hay 19 playlists públicas: "Banco de música · Recorrido completo" (1414 temas) y una por época. Se armaron en noviembre de 2026 con `npm run playlists`, con un tema de cada disco.
 
 - **No correr el script ni borrar las playlists.** Unos 408 discos con link, casi todos de la etapa previa, no están incluidos. Yoana los suma a mano, con las listas por época de `previo/playlists/` (fuera de GitHub).
-- **Botones del sitio:** "Escuchar esta época en Spotify" en las 18 épocas y "Escuchar el recorrido completo en Spotify" en la portada del jazz. Salen de `datos/playlists.json`, que tiene solo los links.
+- **Botones del sitio:** "Escuchar esta época en Spotify" en las 18 épocas y "Escuchar el recorrido completo en Spotify" en la portada del jazz. La portada del post-rock lleva el mismo botón, con su playlist general (clave `post-rock`). Salen de `datos/playlists.json`, que tiene solo los links.
+- **Post-rock, por sonido:** no se hacen por ahora (decisión de Yoana, 30/12/2026).
 - **Datos de la API:** `datos/spotify-playlists.json` (el tema elegido de cada disco) y `datos/spotify-busqueda.json` quedaron solo en la computadora de Yoana, en `.gitignore`. Siguen en el historial de Git, que no se reescribió.
 - **Visibilidad:** Spotify crea las playlists públicas aunque se pidan privadas; se cambia a mano en la app.
 
@@ -134,6 +137,12 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Ids de MusicBrainz:** 1884 de 2028 discos. De los 617 que faltaban se encontraron 474; se corrigieron además 7 ids equivocados, casi todos de simples o recopilaciones en lugar del disco (*After You've Gone* quedó sin id). 29 quedaron dudosos y 115 no aparecen. Los dudosos y los que no aparecen están en [sin-musicbrainz.md](sin-musicbrainz.md).
 - **Spotify queda solo como link:** "Escuchar en Spotify", los links a los álbumes y los botones de las playlists. El sitio no carga ni muestra nada más de Spotify.
 - **Mapa de conexiones:** pieza reutilizable; cada mapa es un archivo en `datos/<género>/mapas/` (formato en [modelo-de-datos.md](modelo-de-datos.md)). El primero es el de Miles Davis, dentro de su ficha (`jazz/musicos/miles/#mapa`). Solo un mapa sin ficha donde ir tiene página propia.
+- **Panel del mapa** (30/12/2026, sirve para todos los mapas):
+  - **Links:** el título, la tapa y "Ver la ficha completa", junto a los otros dos botones, van a la ficha del disco. El artista y los músicos van a la suya, si la tienen; si no, quedan como texto (Weather Report, Jimmy Cobb).
+  - **"Atrás":** cada panel abierto es una entrada del historial (`sitio/mapa.js`). "Atrás" lo cierra, en el celular y en la compu, y al volver de una ficha aparece abierto en el mismo disco y a la misma altura. La cruz, Escape y tocar afuera también vuelven un paso, para que el historial no se llene.
+  - **El músico del mapa** (Miles en su propia ficha): el link cierra el panel y sube al principio, sin recargar.
+  - **Marcas:** al volver con "atrás" se repintan, así se ve lo que se marcó en la ficha.
+  - **Prueba:** `previo/pruebas/panel-mapa.mjs`, en compu, tableta y dos celulares, claro y oscuro, y con teclado. El "atrás" de un Android real no está probado.
 - **Discos clave:** cada etapa de la carrera de un músico muestra la portada al lado del texto.
 - **Privacidad:** página `privacidad/`, escrita en `scripts/legales.mjs` y enlazada al pie, con el contacto bancodemusica31@gmail.com. No hay página de términos: la pedía Spotify por mostrar su contenido, y ya no se muestra.
 - **Créditos en español:** se tradujeron los restos en inglés del personal de 389 discos y se arreglaron los que tenían nombre e instrumento mezclados.

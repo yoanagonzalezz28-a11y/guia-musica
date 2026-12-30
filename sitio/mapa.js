@@ -10,6 +10,10 @@
     const selector = marco.querySelector('[data-mapa-seguir]');
     const aviso = marco.querySelector('[data-mapa-aviso]');
     const inicio = mapa.querySelector('.mapa-inicio .tapa-disco');
+    // Cada panel abierto es una entrada del historial: "atrás" lo cierra y, al volver de una ficha, aparece como estaba.
+    const nombre = panel.getAttribute('aria-labelledby');
+    const enHistorial = () => (history.state?.panel === nombre ? history.state : null);
+    let cerrando = false;
     const filas = $$('.mapa-linea ol', mapa).map(o => $$('.tapa-disco', o));
 
     // Las vías se trazan midiendo dónde quedó cada tapa.
@@ -41,12 +45,31 @@
     }
 
     function abrir(id) {
-      const molde = marco.querySelector(`template[data-panel-de="${id}"]`);
+      const molde = $$('template[data-panel-de]', marco).find(t => t.dataset.panelDe === id);
+      if (!molde) return false;
       panel.querySelector('[data-mapa-contenido]').replaceChildren(molde.content.cloneNode(true));
       pintarEscuchados();
       if (!panel.open) panel.showModal();
       panel.scrollTop = 0;
       window.Portadas?.observar(panel);
+      return true;
+    }
+
+    // Deja el panel como dice el historial: abierto en ese disco o cerrado.
+    function sincronizar() {
+      cerrando = false;
+      const estado = enHistorial();
+      if (!estado) { if (panel.open) panel.close(); return; }
+      if (!panel.open) $$('[data-disco]', mapa).find(a => a.dataset.disco === estado.disco)?.focus({ preventScroll: true });
+      if (abrir(estado.disco)) panel.scrollTop = estado.alto || 0;
+    }
+
+    // Cerrar es volver un paso. Un segundo toque mientras tanto no tiene que sacar a nadie de la página.
+    function cerrar() {
+      if (cerrando) return;
+      if (!enHistorial()) { panel.close(); return; }
+      cerrando = true;
+      history.back();
     }
 
     function seguir() {
@@ -67,21 +90,43 @@
       const a = e.target.closest('[data-disco]');
       if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
       e.preventDefault();
-      abrir(a.dataset.disco);
+      if (abrir(a.dataset.disco)) history.pushState({ panel: nombre, disco: a.dataset.disco }, '');
     });
     panel.addEventListener('click', e => {
-      if (e.target === panel || e.target.closest('[data-mapa-cerrar]')) return panel.close();
+      if (e.target === panel || e.target.closest('[data-mapa-cerrar]')) return cerrar();
+      const enlace = e.target.closest('a[href]');
+      if (enlace && enlace.target !== '_blank' && !e.ctrlKey && !e.metaKey && !e.shiftKey) {
+        if (enHistorial()) history.replaceState({ ...enHistorial(), alto: panel.scrollTop }, '');
+        // El link a la ficha donde ya está el mapa no recarga: cierra el panel y sube al principio.
+        if (enlace.origin === location.origin && enlace.pathname === location.pathname) {
+          e.preventDefault();
+          history.pushState(null, '', enlace.href);
+          sincronizar();
+          const titulo = document.querySelector('main h1');
+          titulo?.setAttribute('tabindex', '-1');
+          titulo?.focus({ preventScroll: true });
+          window.scrollTo({ top: 0, behavior: 'instant' });
+        }
+        return;
+      }
       const b = e.target.closest('[data-mapa-escuchar]');
       if (!b) return;
       Marcas.guardar(b.dataset.mapaEscuchar, { escuchado: b.getAttribute('aria-pressed') !== 'true' }, b.dataset.titulo);
       pintarEscuchados();
     });
+    // Escape, y el "atrás" de Android, que el navegador también entrega como un pedido de cierre.
+    panel.addEventListener('cancel', e => { if (e.target === panel) { e.preventDefault(); cerrar(); } });
+    // Si el navegador lo cerró por su cuenta, el historial tiene que enterarse.
+    panel.addEventListener('close', () => { if (!panel.open && enHistorial()) cerrar(); });
+    window.addEventListener('popstate', sincronizar);
+    window.addEventListener('pageshow', e => { if (e.persisted) { sincronizar(); pintarEscuchados(); } });
     selector.addEventListener('change', seguir);
     for (const evento of ['marcas-cambiaron', 'marcas-sincronizadas']) document.addEventListener(evento, pintarEscuchados);
     window.addEventListener('storage', e => { if (e.key === 'banco-musica:marcas') pintarEscuchados(); });
 
     pintarEscuchados();
     seguir();
+    if (enHistorial()) sincronizar();
     new ResizeObserver(vias).observe(mapa);
     document.fonts?.ready.then(vias);
   }

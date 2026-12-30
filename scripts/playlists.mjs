@@ -241,7 +241,9 @@ let limitado = null;
 if (process.argv.includes('--publicar')) {
   for (const p of Object.values(estado.playlists)) p.publica = true;
   guardar();
-  fs.writeFileSync(path.join(RAIZ, 'datos', 'playlists.json'), JSON.stringify(Object.fromEntries(Object.entries(estado.playlists).map(([k, p]) => [k, p.url])), null, 2) + '\n');
+  // Las que no arma este script, como la del post-rock, se conservan.
+  const LINKS = path.join(RAIZ, 'datos', 'playlists.json');
+  fs.writeFileSync(LINKS, JSON.stringify({ ...JSON.parse(fs.readFileSync(LINKS, 'utf8')), ...Object.fromEntries(Object.entries(estado.playlists).map(([k, p]) => [k, p.url])) }, null, 2) + '\n');
   console.log(`Marcadas como publicadas: ${Object.keys(estado.playlists).length}. Ahora: npm run construir y subir los cambios.`);
   process.exit(0);
 }
