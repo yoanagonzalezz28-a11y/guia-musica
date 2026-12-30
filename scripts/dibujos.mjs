@@ -70,16 +70,6 @@ export function dibujoDeEscena(g, e, clase = '', trazos) {
   return svg(`<path d="${mapa.silueta}" fill="currentColor" stroke="none"/>${mapa.zonas ? `<path class="zona" d="${mapa.zonas}" stroke="none"/>` : ''}${puntosDeEscena(g, e).map(p => `<circle class="punto" cx="${p.x}" cy="${p.y}" r="${p.r}"/>`).join('')}`, `mapa-escena${clase ? ` ${clase}` : ''}`, mapa.alto);
 }
 
-// El mapa de conexiones en chico: el disco de inicio y sus líneas. Cada punto es un disco, más grande cuanta más gente lo une con el anterior.
-export function dibujoDeMapa(m) {
-  const pasos = Math.max(...m.lineas.map(l => l.discos.length)), n = m.lineas.length;
-  const x = i => uno(48 + (i * 102) / Math.max(1, pasos - 1)), y = i => (n > 1 ? uno(9 + (i * 54) / (n - 1)) : 36);
-  const gente = p => ['musicos', 'produccion', 'grabacion'].reduce((s, k) => s + (p[k]?.length || 0), 0);
-  const vias = `M12 36H27M27 ${y(0)}V${y(n - 1)}${m.lineas.map((l, i) => `M27 ${y(i)}H${x(l.discos.length - 1)}`).join('')}`;
-  const puntos = m.lineas.flatMap((l, i) => l.discos.map((p, k) => `<circle class="punto" cx="${x(k)}" cy="${y(i)}" r="${uno(2.2 + 0.6 * Math.min(5, gente(p)))}"/>`));
-  return svg(`<path stroke-width="1.6" d="${vias}"/><circle class="punto" cx="12" cy="36" r="7"/>${puntos.join('')}`, 'mini-mapa', 72, 'xMidYMid meet');
-}
-
 // ---------- El fondo de las cabeceras ----------
 // Ondas y barras se estiran a lo ancho; los mapas, los puntos y el círculo conservan su forma. La clase dice cómo se ubica cada uno.
 const FONDOS = { 'pulso-bajo': ['bloque', 'none'], gravedad: ['bloque', 'none'], deshielo: ['puntos', 'xMaxYMid slice'], madrugada: ['luna', 'xMidYMid meet'] };

@@ -51,6 +51,7 @@ main { padding-bottom: 120px; }
 .grupo-tapas > header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; margin-bottom: 16px; padding-top: 12px; border-top: 2px solid var(--tinta); }
 .grupo-tapas h2 { font: 400 2.5rem/1 var(--display); text-transform: uppercase; }
 .grupo-tapas > header p { margin: 0; color: var(--gris); }
+.portada-mapas { margin-top: 44px; padding-top: 12px; border-top: 2px solid var(--tinta); }
 
 /* ---------- Tapas: negras, con las palabras en blanco y el dibujo en su tono ---------- */
 .tapas-negras { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
@@ -70,7 +71,7 @@ main { padding-bottom: 120px; }
 .tapa-negra:has(.sticker[data-p]) .tapa-frase { padding-right: 30px; }
 @media (max-width: 1000px) { .tapas-negras { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 640px) {
-  .grupo-tapas { margin-top: 36px; }
+  .grupo-tapas, .portada-mapas { margin-top: 36px; }
   .tapas-negras { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .tapas-negras > li::before { padding-top: 133.33%; }
   .tapa-negra { --aire: 12px; }
