@@ -2,9 +2,9 @@
 
 Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **EN REVISIÓN (30/12/2026), sin publicar.** En la rama local `panel-del-mapa`: el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa"). Falta que Yoana mire la vista previa (`npm run servir:pages`) y apruebe subirlo a `main`. **Los mapas nuevos no se empezaron:** Yoana los pasa aparte.
+> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa"). **Los mapas nuevos no se empezaron:** Yoana los pasa aparte.
 >
-> **RETOMAR ACÁ.** El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
+> El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
 >
 > 1. **Playlists:** la general ya existe (el link lo pasó Yoana) y tiene su botón en la portada. **Las playlists por sonido no se hacen por ahora.** La lista con los temas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se usó la API de Spotify.
 > 2. **Para que Yoana revise:** 43 bandas de sonido dudoso, al escucharlas ([post-rock-sin-confirmar.md](post-rock-sin-confirmar.md)). Para Establecer un Río quedó anotada para investigar, sin cargar ([post-rock-lista.md](post-rock-lista.md)).
