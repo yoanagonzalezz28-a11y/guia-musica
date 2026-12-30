@@ -2,9 +2,9 @@
 
 Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **EN REVISIÓN (30/12/2026), sin publicar.** En la rama local `mapas-post-rock-2`: la segunda tanda de mapas del post-rock (Slint, Talk Talk, Mono y Explosions in the Sky). Falta que Yoana mire la vista previa (`npm run servir:pages`), decida dos frases (ver "Mapas del post-rock") y apruebe subirla a `main`.
+> **EN REVISIÓN (30/12/2026), sin publicar.** En la rama local `mapas-post-rock-2`: la segunda tanda de mapas del post-rock (Slint, Talk Talk, Mono y Explosions in the Sky). Falta que Yoana mire la vista previa (`npm run servir:pages`), con dos frases ajustadas (ver "Mapas del post-rock"), y apruebe subirla a `main`.
 >
-> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: la sección "Mapas" en la portada del jazz y del post-rock, los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
+> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: los mapas de Hugo Fattoruso y Bebo Valdés (ver "Mapas nuevos del jazz"), la sección "Mapas" en la portada del jazz y del post-rock, los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
 >
 > El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
 >
@@ -158,7 +158,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 - **Los tres primeros:** `datos/post-rock/mapas/` (`godspeed`, `tortoise`, `mogwai`), con 17 discos cada uno. Los discos, las uniones y las frases son de Yoana; todo coincidió con las fichas.
 - **Segunda tanda, en revisión:** `slint` (17 discos), `talk-talk` (10, tres del jazz), `mono` (16) y `explosions-in-the-sky` (15). Todas las uniones coinciden con las fichas.
-  - **Dos frases recortadas, a decidir por Yoana:** decían del disco lo que la ficha dice de un solo tema. *Camoufleur* perdió "Es casi una canción" (es "The Seasons Reverse") y *This Will Destroy You*, "once minutos sobre tres notas" (es "The Mighty Rio Grande").
+  - **Dos frases ajustadas, a aprobar por Yoana:** decían del disco lo que la ficha dice de un solo tema, y ahora lo nombran: "The Seasons Reverse" en *Camoufleur* y "The Mighty Rio Grande" en *This Will Destroy You*.
   - **Ficha para revisar:** *Vespertine* dice que no hay batería, pero acredita a Robi Gonzalez en batería.
   - **Una línea de un solo disco** ocupa todo el renglón: la flecha llega a la última columna y la unión y la frase se leen también en el celular.
   - **Una banda como crédito:** en *Palmless Prayer* une "Mono", que figura así en la ficha y también en la producción del disco del centro. En "Seguí a un músico" cuenta en los discos que firma y lleva a su ficha.
@@ -169,11 +169,20 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Prueba de la sección:** `previo/pruebas/seccion-mapas.mjs`, en seis anchos, claro y oscuro, con los mapas de hoy, con uno solo y con veintitrés.
 - **Prueba:** `previo/pruebas/mapas-post-rock.mjs` mide los siete mapas en quince tamaños, también con todo marcado como escuchado, y abre los 109 paneles. `MAPA=slint` prueba uno solo.
 
+### Mapas nuevos del jazz (30/12/2026)
+
+- **Los dos primeros:** `datos/jazz/mapas/` (`hugo-fattoruso`, 16 discos; `bebo-valdes`, 14). Los discos, las uniones y las frases son de Yoana; las uniones coinciden con las fichas. El de Bebo va en su ficha, aunque *Lágrimas negras* figure a nombre de Diego el Cigala.
+- **Nombres unificados:** 209 créditos en 184 discos. Se enderezaron comillas, apóstrofos y guiones; se juntaron las variantes de la misma persona ("Cat" Anderson, Bernard "Pretty" Purdie, Toshiko Akiyoshi, que figuraba también en japonés) y se sumó el link de quienes tienen ficha (Paquito D'Rivera, Jeff "Tain" Watts, Chico O'Farrill, Cachao). Donde alguien estaba dos veces en un disco quedó una, con todos sus instrumentos. La construcción frena si un nombre de músico vuelve a llevar otro tipo de comillas, apóstrofo o guion.
+- **Osvaldo Fattoruso:** "George" (*Goldenwings*) y "Jorge Osvaldo" (*Fingers*) son él. Su nombre completo es Jorge Osvaldo Fattoruso Dorci (Wikipedia en español e inglés; esta cita autores.uy), y la página de Opa lo nombra "George (Osvaldo) Fattoruso". Las dos fichas lo aclaran.
+- **Parecidos que no se tocaron:** son dos personas Manuel Duran (pianista) y Manuel "Manny" Duran, Donald Bailey (contrabajista) y Donald "Duck" Bailey, y los padres e hijos con "Jr." (Roney, Hodges, Glenn, Reichenbach). Sin confirmar: Johnny Rodriguez en *Oye como va*, Paulo Guimaraes en *Feminina* y Ray Romero en *Justicia*. Ocho músicos siguen solo en su alfabeto (japonés, hebreo, urdu, amárico), sin otra forma en el banco.
+- **Sin link exacto en Spotify:** *Magic Time* y *Montevideo*. Se buscaron el 30/12/2026 en el catálogo, en las páginas de Opa y Rada y por sus temas. El botón dice "Buscar en Spotify".
+- **Prueba:** `previo/pruebas/mapas-jazz.mjs`, en quince tamaños, con los 30 paneles, el teclado y las marcas.
+
 ### Mapas siguientes
 
 Orden pedido por Yoana el 30/12/2026. **Ella pasa los discos y las líneas de cada uno; no empezar sin su pedido.**
 
-1. **Jazz:** Hugo Fattoruso y Bebo Valdés; después, Coltrane, Monk, Bill Evans y Mingus.
+1. **Jazz:** Coltrane, Monk, Bill Evans y Mingus.
 2. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
 
 ### Mapas siguientes del jazz

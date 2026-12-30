@@ -267,6 +267,8 @@ export function validar(g, fuentes, generos = [g]) {
     x.musicos.forEach(m => {
       if (m.musico) existe(d, g.por.musico, m.musico, 'músico');
       if (!m.nombre || (!m.instrumento && !g.deBandas)) aviso(d, 'cada músico necesita nombre e instrumento');
+      // Con comillas, apóstrofos o guiones de otro tipo, el mismo nombre pasa por dos personas.
+      if (/[“”‘’‐]/.test(m.nombre)) err(d, `"${m.nombre}" va con comillas, apóstrofos y guiones rectos`);
       if (g.deBandas) revisarInstrumento(d, m, x.personalNota);
     });
     if (x.portada && (!PORTADA.test(x.portada) || !x.ids.musicbrainz)) err(d, 'la portada necesita el id de MusicBrainz y una dirección de archive.org');
