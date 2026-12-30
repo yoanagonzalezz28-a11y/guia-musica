@@ -1,0 +1,182 @@
+{
+  "id": "mogwai",
+  "titulo": "Mogwai",
+  "musico": "mogwai",
+  "inicio": {
+    "disco": "young-team",
+    "etiqueta": "Empezá por acá",
+    "texto": "De acá salen cuatro caminos, casi todos por Glasgow. Tocá un disco para escucharlo."
+  },
+  "lineas": [
+    {
+      "nombre": "Arab Strap",
+      "discos": [
+        {
+          "disco": "the-week-never-starts",
+          "corto": "The Week Never…",
+          "musicos": [
+            "Aidan Moffat"
+          ],
+          "frase": "Moffat cuenta su fin de semana sobre una caja de ritmos."
+        },
+        {
+          "disco": "philophobia",
+          "musicos": [
+            "Aidan Moffat",
+            "Malcolm Middleton"
+          ],
+          "frase": "Relatos al oído. Tocan tres músicos de Belle and Sebastian."
+        },
+        {
+          "disco": "monday-at-the-hug-and-pint",
+          "corto": "Monday at the Hug…",
+          "musicos": [
+            "Aidan Moffat",
+            "Malcolm Middleton"
+          ],
+          "frase": "Más bailable, con Barry Burns, de Mogwai, como invitado."
+        },
+        {
+          "disco": "as-days-get-dark",
+          "musicos": [
+            "Aidan Moffat",
+            "Malcolm Middleton"
+          ],
+          "frase": "Vuelven después de dieciséis años, ahora en el sello de Mogwai."
+        }
+      ]
+    },
+    {
+      "nombre": "Rock Action, el sello de Mogwai",
+      "discos": [
+        {
+          "disco": "its-not-something",
+          "corto": "It's Not Something…",
+          "grabacion": [
+            "John Cummings"
+          ],
+          "frase": "Guitarras cortadas y teclados de videojuego. Cummings participa en la grabación."
+        },
+        {
+          "disco": "remember-remember-disco",
+          "musicos": [
+            "James Hamilton"
+          ],
+          "frase": "Capas de teclados y guitarras, con tijeras y cubiertos de percusión."
+        },
+        {
+          "disco": "the-quickening",
+          "musicos": [
+            "Graeme Ronald",
+            "James Swinburne"
+          ],
+          "frase": "Las melodías que giran ganan cuerpo con una banda de siete."
+        },
+        {
+          "disco": "forgetting-the-present",
+          "musicos": [
+            "Graeme Ronald",
+            "James Swinburne"
+          ],
+          "frase": "Grabado en el estudio de Mogwai, con teclados analógicos."
+        }
+      ]
+    },
+    {
+      "nombre": "Hacia lo pesado",
+      "discos": [
+        {
+          "disco": "a-story-in-white",
+          "produccion": [
+            "Paul Savage"
+          ],
+          "frase": "Produce Paul Savage, como en Young Team. Pasa de balada a metal."
+        },
+        {
+          "disco": "sleep-and-release",
+          "musicos": [
+            "Craig B",
+            "Iain Cook",
+            "Campbell McNeil",
+            "Martin Scott"
+          ],
+          "rotulo": "Craig B, Cook, McNeil y Scott",
+          "frase": "Intenso y lleno de capas, sin pausas entre los temas."
+        },
+        {
+          "disco": "in-the-fishtank-14",
+          "musicos": [
+            "Craig B",
+            "Iain Cook",
+            "Campbell McNeil",
+            "Martin Scott"
+          ],
+          "rotulo": "Craig B, Cook, McNeil y Scott",
+          "frase": "Unos días de estudio con Isis. Cuesta saber quién es quién."
+        },
+        {
+          "disco": "in-the-absence-of-truth",
+          "corto": "In the Absence…",
+          "musicos": [
+            "Aaron Turner",
+            "Jeff Caxide",
+            "Aaron Harris"
+          ],
+          "rotulo": "Turner, Caxide y Harris",
+          "frase": "Isis por su lado: más canto limpio y mucha batería."
+        }
+      ]
+    },
+    {
+      "nombre": "Mogwai",
+      "discos": [
+        {
+          "disco": "happy-songs-for-happy-people",
+          "corto": "Happy Songs…",
+          "musicos": [
+            "Stuart Braithwaite",
+            "Dominic Aitchison",
+            "Martin Bulloch",
+            "John Cummings"
+          ],
+          "rotulo": "Braithwaite, Aitchison, Bulloch y Cummings",
+          "frase": "Sintetizadores al frente, cuerdas y voces que no dicen nada."
+        },
+        {
+          "disco": "mr-beast",
+          "musicos": [
+            "Stuart Braithwaite",
+            "Dominic Aitchison",
+            "Martin Bulloch",
+            "Barry Burns"
+          ],
+          "rotulo": "Braithwaite, Aitchison, Bulloch y Burns",
+          "frase": "El primero en su propio estudio: pesado y con piano tranquilo."
+        },
+        {
+          "disco": "les-revenants",
+          "musicos": [
+            "Stuart Braithwaite",
+            "Dominic Aitchison",
+            "Martin Bulloch",
+            "Barry Burns"
+          ],
+          "rotulo": "Braithwaite, Aitchison, Bulloch y Burns",
+          "frase": "Piano, órgano y amenaza en voz baja, para una serie francesa."
+        },
+        {
+          "disco": "as-the-love-continues",
+          "corto": "As the Love…",
+          "musicos": [
+            "Stuart Braithwaite",
+            "Dominic Aitchison",
+            "Martin Bulloch",
+            "Barry Burns"
+          ],
+          "rotulo": "Braithwaite, Aitchison, Bulloch y Burns",
+          "frase": "Número uno británico. Colin Stetson toca el saxo en un tema."
+        }
+      ]
+    }
+  ]
+}

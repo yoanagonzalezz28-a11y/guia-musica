@@ -182,7 +182,7 @@ export function discosRepetidos(discos) {
 const CAMPOS_SPOTIFY = new Set(['estado', 'url', 'consulta', 'motivo', 'alternativas', 'dentroDe', 'via', 'tituloEnYoutube']);
 const REV = new Set(['borrador', 'revisado']);
 
-export function validar(g, fuentes) {
+export function validar(g, fuentes, generos = [g]) {
   const errores = [];
   const avisos = [];
   const err = (donde, msg) => errores.push(`${donde}: ${msg}`);
@@ -422,7 +422,7 @@ export function validar(g, fuentes) {
   }
 
   // Mapas de conexiones: frena si dos discos seguidos no comparten ningún músico.
-  g.mapas.forEach(m => errores.push(...revisarMapa(m, g)));
+  g.mapas.forEach(m => errores.push(...revisarMapa(m, g, generos)));
 
   return { errores, avisos };
 }

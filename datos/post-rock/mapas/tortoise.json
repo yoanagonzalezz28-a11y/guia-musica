@@ -1,0 +1,179 @@
+{
+  "id": "tortoise",
+  "titulo": "Tortoise",
+  "musico": "tortoise",
+  "inicio": {
+    "disco": "millions-now-living",
+    "etiqueta": "Empezá por acá",
+    "texto": "De esta formación salen los cuatro caminos. Tocá un disco para escucharlo."
+  },
+  "lineas": [
+    {
+      "nombre": "David Pajo",
+      "discos": [
+        {
+          "disco": "spiderland",
+          "musicos": [
+            "David Pajo"
+          ],
+          "frase": "La banda anterior de Pajo: calma, relatos en voz baja y estallidos."
+        },
+        {
+          "disco": "turnstyles-and-junkpiles",
+          "musicos": [
+            "David Pajo"
+          ],
+          "frase": "Guitarras de madera. Toca también Doug McCombs, de Tortoise."
+        },
+        {
+          "disco": "live-from-a-shark-cage",
+          "musicos": [
+            "David Pajo"
+          ],
+          "frase": "Pajo solo: melodías que se repiten con cambios mínimos."
+        },
+        {
+          "disco": "whatever-mortal",
+          "musicos": [
+            "David Pajo"
+          ],
+          "frase": "Ahora canta. Folk grabado en Louisville, con canciones tradicionales."
+        }
+      ]
+    },
+    {
+      "nombre": "John McEntire",
+      "discos": [
+        {
+          "disco": "crookt-crackt-or-fly",
+          "musicos": [
+            "John McEntire"
+          ],
+          "frase": "McEntire con Grubbs y O'Rourke: dos guitarras que se esquivan."
+        },
+        {
+          "disco": "upgrade-afterlife",
+          "musicos": [
+            "John McEntire",
+            "David Grubbs",
+            "Jim O'Rourke"
+          ],
+          "rotulo": "McEntire, Grubbs y O'Rourke",
+          "frase": "Un órgano que tapa todo y el violín de Tony Conrad."
+        },
+        {
+          "disco": "camoufleur",
+          "musicos": [
+            "John McEntire",
+            "David Grubbs",
+            "Jim O'Rourke"
+          ],
+          "rotulo": "McEntire, Grubbs y O'Rourke",
+          "frase": "El más cercano a la canción, con la corneta de Mazurek."
+        },
+        {
+          "disco": "for-carnation-disco",
+          "grabacion": [
+            "John McEntire"
+          ],
+          "frase": "McEntire participa en la grabación. Al frente, Brian McMahan, de Slint."
+        }
+      ]
+    },
+    {
+      "nombre": "El salto al jazz",
+      "discos": [
+        {
+          "disco": "the-unstable-molecule",
+          "corto": "The Unstable…",
+          "musicos": [
+            "John Herndon",
+            "Dan Bitney"
+          ],
+          "frase": "Dos de Tortoise hacen jazz con oídos de dub."
+        },
+        {
+          "disco": "utonian-automatic",
+          "musicos": [
+            "John Herndon",
+            "Dan Bitney",
+            "Jeff Parker",
+            "Rob Mazurek"
+          ],
+          "rotulo": "Herndon, Bitney, Parker y Mazurek",
+          "frase": "Más largo y eléctrico, con la corneta de Mazurek."
+        },
+        {
+          "disco": "the-new-breed",
+          "genero": "jazz",
+          "musicos": [
+            "Jeff Parker"
+          ],
+          "frase": "Parker lleva su guitarra al jazz, con ritmos de sampler."
+        },
+        {
+          "disco": "universal-beings",
+          "genero": "jazz",
+          "musicos": [
+            "Jeff Parker",
+            "Josh Johnson"
+          ],
+          "frase": "Parker y Josh Johnson improvisan con la batería de Makaya McCraven."
+        }
+      ]
+    },
+    {
+      "nombre": "Tortoise",
+      "discos": [
+        {
+          "disco": "tnt",
+          "musicos": [
+            "John McEntire",
+            "John Herndon",
+            "Dan Bitney",
+            "Doug McCombs",
+            "David Pajo"
+          ],
+          "rotulo": "McEntire, Herndon, Bitney, McCombs y Pajo",
+          "frase": "Entra Jeff Parker y con él, el jazz. Un año de montaje."
+        },
+        {
+          "disco": "standards",
+          "musicos": [
+            "John McEntire",
+            "John Herndon",
+            "Dan Bitney",
+            "Doug McCombs",
+            "Jeff Parker"
+          ],
+          "rotulo": "McEntire, Herndon, Bitney, McCombs y Parker",
+          "frase": "Estalla de entrada: distorsión, sintetizadores y todos tocando juntos."
+        },
+        {
+          "disco": "the-catastrophist",
+          "musicos": [
+            "John McEntire",
+            "John Herndon",
+            "Dan Bitney",
+            "Doug McCombs",
+            "Jeff Parker"
+          ],
+          "rotulo": "McEntire, Herndon, Bitney, McCombs y Parker",
+          "frase": "Corto y rítmico, con dos temas cantados por invitados."
+        },
+        {
+          "disco": "touch",
+          "musicos": [
+            "John McEntire",
+            "John Herndon",
+            "Dan Bitney",
+            "Doug McCombs",
+            "Jeff Parker"
+          ],
+          "rotulo": "McEntire, Herndon, Bitney, McCombs y Parker",
+          "frase": "El primero en nueve años, grabado en tres ciudades."
+        }
+      ]
+    }
+  ]
+}

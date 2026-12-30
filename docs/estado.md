@@ -2,13 +2,15 @@
 
 Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa"). **Los mapas nuevos no se empezaron:** Yoana los pasa aparte.
+> **EN REVISIÓN (30/12/2026), sin publicar.** En la rama local `mapas-post-rock`: los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai), cada uno en la ficha de su banda. Falta que Yoana mire la vista previa (`npm run servir:pages`) y apruebe subirlos a `main`. Lo que sigue está en "Mapas siguientes".
+>
+> **RETOMAR ACÁ.** Publicados, con la aprobación de Yoana: el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
 >
 > El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
 >
 > 1. **Playlists:** la general ya existe (el link lo pasó Yoana) y tiene su botón en la portada. **Las playlists por sonido no se hacen por ahora.** La lista con los temas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se usó la API de Spotify.
 > 2. **Para que Yoana revise:** 43 bandas de sonido dudoso, al escucharlas ([post-rock-sin-confirmar.md](post-rock-sin-confirmar.md)). Para Establecer un Río quedó anotada para investigar, sin cargar ([post-rock-lista.md](post-rock-lista.md)).
-> 3. **Sigue:** la parte 3, con los mapas (Godspeed, Tortoise, Mogwai) y los puentes con el jazz. Empezar solo con el pedido de Yoana.
+> 3. **Sigue:** terminar la parte 3 con la segunda tanda de mapas (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
 
 ## Para arrancar el post-rock
 
@@ -152,9 +154,24 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Archivos con versión:** los CSS, JS y datos propios se piden con una versión calculada de su contenido (`estilos.css?v=…`, función `recurso` en `scripts/construir.mjs`). GitHub Pages los deja guardados 10 minutos y, sin eso, una página nueva podía cargar con el estilo viejo. Un archivo que se pida desde JavaScript tiene que recibir su dirección desde la página, como `perfil.json`.
 - **Buscador:** primero las fichas de músicos, épocas y regiones que se llaman como lo buscado (hasta cinco, por cantidad de discos en el banco) y después el resto (`sitio/buscador.js`). La lista se alinea con el lado donde está el buscador y su alto se ajusta a lo que queda a la vista, también con el teclado del celular abierto. `previo/pruebas/anchos.mjs` lo controla de 320 a 1366 px, junto con el menú, los filtros, el mapa y "Mis marcas".
 
+### Mapas del post-rock (30/12/2026)
+
+- **Los tres primeros:** `datos/post-rock/mapas/` (`godspeed`, `tortoise`, `mogwai`), con 17 discos cada uno. Los discos, las uniones y las frases son de Yoana; todo coincidió con las fichas.
+- **Qué suma la pieza, para todos los mapas:** discos de otro género, uniones por producción o grabación, títulos cortos y links a la ficha que un músico tenga en el otro género. Los campos están en [modelo-de-datos.md](modelo-de-datos.md).
+- **"Está en el mapa de…"** en la ficha de cada disco: no existe en el jazz, así que no se hizo.
+- **Prueba:** `previo/pruebas/mapas-post-rock.mjs` mide los tres mapas en quince tamaños, también con todo marcado como escuchado, y abre los 51 paneles.
+
+### Mapas siguientes
+
+Orden pedido por Yoana el 30/12/2026. **Ella pasa los discos y las líneas de cada uno; no empezar sin su pedido.**
+
+1. **Post-rock, segunda tanda:** Slint, Talk Talk, Mono y Explosions in the Sky (Texas).
+2. **Jazz:** Hugo Fattoruso y Bebo Valdés; después, Coltrane, Monk, Bill Evans y Mingus.
+3. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
+
 ### Mapas siguientes del jazz
 
-Se hacen después del post-rock, por tandas. **Yoana pasa los discos y las líneas de cada uno.** El de Miles Davis ya está publicado.
+La lista completa, por tandas. El orden de "Mapas siguientes" manda sobre este. El de Miles Davis ya está publicado.
 
 1. **De dónde viene:** Duke Ellington; Charlie Parker y Dizzy Gillespie (un solo mapa); las voces (Louis Armstrong, Billie Holiday y Ella Fitzgerald).
 2. **Los modernos:** Thelonious Monk, Sonny Rollins, John Coltrane, Charles Mingus, Bill Evans y Ornette Coleman.
@@ -254,7 +271,7 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
    - Popo Romano no tiene discos cargados (MusicBrainz solo registra *Susurro montevideano*, de 2009, sin datos para reseñarlo). *Éthiopiques, Vol. 21* no figura como recopilación porque no se sabe qué años abarca.
 6. **Pendientes de contenido opcionales:** más reseñas extensas, más comparaciones si ayudan y nuevas regiones o épocas, por ejemplo spiritual jazz o third stream, que se propusieron pero no se agregaron.
    - **Jazz flamenco:** cargar a Pedro Iturralde, Paco de Lucía (con discos propios), Tete Montoliu, Carles Benavent, Jorge Pardo y Dorantes. Hoy ninguno tiene ficha.
-7. **Otros géneros:** falta la parte 3 del post-rock, con los mapas (ver el principio). Después, la música clásica, que está prevista en la portada pero sin contenido.
+7. **Otros géneros:** falta la segunda tanda de mapas del post-rock (ver "Mapas siguientes"). Después, la música clásica, que está prevista en la portada pero sin contenido.
 8. **Cuentas con sincronización:** la etapa 1 (entrar con Google y sincronizar) está hecha y probada con una cuenta real. Falta:
    - Después de la prueba del 21/11: borrar el usuario de prueba en Supabase, desactivar el proveedor Email (estaba activo y permitía crear cuentas con contraseña por la API) y sacar `SUPABASE_PRUEBA_EMAIL` y `SUPABASE_PRUEBA_CLAVE` de `.env`.
    - Etapa 2: opción para borrar la cuenta desde el sitio. Por ahora se pide por mail, como dice la página de privacidad. Borrar los datos también de las copias viejas del repositorio de respaldos es un trabajo manual.

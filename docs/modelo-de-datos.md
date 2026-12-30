@@ -146,15 +146,24 @@ Un archivo por mapa en `datos/<género>/mapas/`. Sirve para un músico, un sello
 |---|---|
 | `id` | Igual al nombre del archivo. |
 | `titulo` | El nombre del mapa (se usa en el buscador). |
-| `musico` | Si está, el mapa vive en la ficha de ese músico, en `#mapa`. Si falta, tiene página propia: `jazz/mapas/<id>/`. |
+| `musico` | Si está, el mapa vive en la ficha de ese músico, en `#mapa`. En un género de bandas es el id de la banda. Si falta, tiene página propia: `jazz/mapas/<id>/`. |
 | `inicio` | `disco`, `etiqueta` y `texto` del disco por el que se empieza. |
 | `lineas` | Lista de líneas, cada una con `nombre` y sus `discos` en orden. |
 
-Cada disco de una línea lleva `disco` (id), `musicos` (nombres completos de quienes lo unen con el anterior), `frase` (propia, hasta 12 palabras) y, si hace falta, `rotulo` (los mismos músicos con el nombre corto: "Kelly y Chambers").
+Cada disco de una línea lleva `disco` (id), `musicos` (nombres completos de quienes tocan en él y lo unen con el anterior) y `frase` (propia, hasta 12 palabras). Si hace falta, también:
 
-El panel de cada disco se arma solo con la ficha: los links salen de `lideres` y del `musico` de cada crédito. No hay nada que anotar en el mapa.
+| Campo | Qué es |
+|---|---|
+| `rotulo` | Los mismos `musicos`, en el mismo orden, con el nombre corto: "Kelly y Chambers". |
+| `produccion`, `grabacion` | Nombres de quienes lo unen por producir o grabar, no por tocar. Tienen que figurar en `produccion` o en `ingenieria` de la ficha y, con cualquier crédito, en el disco anterior. En el mapa se lee "Paul Savage, producción". Con esto, `musicos` puede faltar. |
+| `genero` | El género del disco, si es otro que el del mapa (`"jazz"`). Hace falta porque hay ids repetidos (`aurora`, `standards`). Lleva el cartel "Jazz", y sus links y su marca son los del jazz. |
+| `corto` | El principio del título, para que entre debajo de la tapa ("No Title as of…"). Dos renglones en el celular son unas 20 letras. El panel muestra el título entero. |
 
-La construcción frena si dos discos seguidos no comparten ningún músico, si alguno de los nombrados no toca en los dos, si la frase pasa de 12 palabras, si un disco no existe o se repite, o si hay más de 20 discos.
+`inicio` también acepta `genero` y `corto`.
+
+El panel de cada disco se arma solo con la ficha: los links salen de `lideres` y del `musico` de cada crédito, y el botón dice Spotify o Bandcamp según el disco. Si una persona tiene ficha en uno de los géneros del mapa (Jeff Parker, en el jazz), el link sale en todos sus discos. No hay nada que anotar en el mapa.
+
+La construcción frena si dos discos seguidos no comparten ningún músico, si alguno de los nombrados no figura en los dos, si el género no existe, si la frase pasa de 12 palabras, si un disco no existe o se repite, o si hay más de 20 discos.
 
 ## Fuentes
 

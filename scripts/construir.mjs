@@ -7,7 +7,7 @@ import { RAIZ, cargarGenero, cargarGeneros, cargarFuentes, validar, discosDe, to
 import { revisarIds } from './ids.mjs';
 import { nombreCorto } from './nombres-cortos.mjs';
 import { tapaDisco, SPRITE } from './tapas.mjs';
-import { personasDelMapa, clavePersona } from './mapas.mjs';
+import { personasDelMapa, puntosDelMapa, puntoDe, rotuloDe, tituloDe } from './mapas.mjs';
 import { PAGINAS_LEGALES } from './legales.mjs';
 import { paginaBanda, datosBanda } from './bandas.mjs';
 import { paginasDeSonidos, cuantos, aniosDeEtapa } from './sonidos.mjs';
@@ -35,7 +35,7 @@ const playlists = JSON.parse(fs.readFileSync(path.join(RAIZ, 'datos', 'playlists
 const botonPlaylist = (clave, texto) => (/^https:\/\/open\.spotify\.com\/playlist\/[A-Za-z0-9]+$/.test(playlists[clave] || '') ? `<a class="boton-playlist" href="${esc(playlists[clave])}" rel="noopener">${texto}</a>` : '');
 
 const errores = [], avisos = [];
-for (const x of GENEROS) { const r = validar(x, fuentes); errores.push(...r.errores); avisos.push(...r.avisos); }
+for (const x of GENEROS) { const r = validar(x, fuentes, GENEROS); errores.push(...r.errores); avisos.push(...r.avisos); }
 const ids = revisarIds(GENEROS);
 errores.push(...ids.errores);
 if (avisos.length) console.log(`${avisos.length} aviso(s) que no bloquean. Detalle: npm run auditar.`);
@@ -204,7 +204,8 @@ const enlaceSpotify = d => d.spotify.estado === 'fuera'
 function creditoConLinks(ctx, d) {
   const fichas = new Map();
   const sumar = (nombre, id) => { if (id && !fichas.has(esc(nombre))) fichas.set(esc(nombre), id); };
-  sumar(d.credito, porNombre.get(d.credito)?.id);
+  // Entero, por si es un grupo, y por partes: "Aereogramme e Isis" son dos bandas.
+  [d.credito, ...d.credito.split(/ [ye] /)].forEach(n => sumar(n, porNombre.get(n)?.id));
   d.lideres.forEach(id => sumar(g.por.musico.get(id).nombre, id));
   d.musicos.forEach(x => sumar(x.nombre, x.musico));
   // Primero los nombres más largos, para que ninguno se corte en uno más corto.
@@ -235,31 +236,41 @@ function lineaDeTiempo(ctx, c, discos) {
 // ---------- Mapa de conexiones ----------
 // Una sección de la ficha del músico (o de su página, si el mapa no tiene ficha). Datos en datos/<género>/mapas/.
 function mapaDeConexiones(ctx, m) {
-  const disco = id => g.por.disco.get(id);
-  const personas = personasDelMapa(m, g);
-  const musico = m.musico && g.por.musico.get(m.musico);
-  const quienes = d => esc([...new Set(d.musicos.map(clavePersona))].join('|'));
-  const oido = d => `<b class="oido" data-escuchado-de="${marca('disco', d.id)}" hidden>✓<span class="oculto"> Escuchado: </span> </b>`;
-  const enlaceTapa = d => `<a class="mapa-disco" href="${ctx.a(URL.disco(d.id))}" data-disco="${d.id}" data-quienes="${quienes(d)}" aria-label="${esc(`${d.titulo}, ${d.credito}, ${anioDisco(d)}`)}" style="${tintaVars(corrienteDe(d))}">${tapaDe(d)}</a>`;
-  const panel = (d, previo, paso) => `<template data-panel-de="${d.id}"><div class="panel-grilla" style="${tintaVars(corrienteDe(d))}">
-      <div class="panel-tapa"><a class="tapa-enlace" href="${ctx.a(URL.disco(d.id))}" tabindex="-1" aria-hidden="true">${tapaDe(d, { clase: 'grande' })}</a></div>
-      <div><h2 id="panel-${m.id}"><a href="${ctx.a(URL.disco(d.id))}">${esc(d.titulo)}</a></h2><p class="panel-credito">${creditoConLinks(ctx, d)}</p><p class="panel-datos">${esc([d.sello, anioDisco(d)].filter(Boolean).join(', '))}</p>
-      <div class="panel-botones"><a class="principal" href="${esc(enlaceSpotify(d).url)}" target="_blank" rel="noopener">${enlaceSpotify(d).texto}</a><button type="button" data-mapa-escuchar="${marca('disco', d.id)}" data-titulo="${esc(d.titulo)}" aria-pressed="false">Ya lo escuché</button><a href="${ctx.a(URL.disco(d.id))}">Ver la ficha completa</a></div>
-      ${paso ? `<p class="panel-llegada"><b>Desde ${esc(previo.titulo)}: ${esc(paso.rotulo || unir(paso.musicos))}</b> ${esc(paso.frase)}</p>` : ''}
-      ${d.comentario.map(p => `<p>${esc(sinCitas(p))}</p>`).join('')}
-      <h3>Quiénes tocan</h3><ul class="panel-musicos">${d.musicos.map(x => { const otros = personas.get(clavePersona(x)).discos.filter(id => id !== d.id); return `<li><b>${x.musico ? `<a href="${ctx.a(URL.musico(x.musico))}">${esc(x.nombre)}</a>` : esc(x.nombre)}</b><span>${esc(x.instrumento)}</span>${otros.length ? `<em>También en ${esc(otros.map(id => disco(id).titulo).join(', '))}</em>` : ''}</li>`; }).join('')}</ul></div></div></template>`;
+  const personas = personasDelMapa(m, g, GENEROS), propio = g;
+  const ini = puntoDe(m.inicio, g, GENEROS), punto = p => puntoDe(p, propio, GENEROS);
+  // Un disco de otro género sale con sus links, sus marcas y su tapa, pero con los colores de este mapa.
+  const colores = tintaVars(corrienteDe(ini.d));
+  const color = p => (p.ajeno ? colores : tintaVars(corrienteDe(p.d)));
+  const marcaDe = p => enGenero(p.g, () => marca('disco', p.d.id));
+  const ficha = p => ctx.a(enGenero(p.g, () => URL.disco(p.d.id)));
+  const tapa = (p, opciones) => enGenero(p.g, () => tapaDe(p.d, opciones));
+  const nombreGenero = p => (p.ajeno ? esc(p.g.nombre) : '');
+  const quienes = p => esc([...personas].filter(([, q]) => q.discos.includes(p.clave)).map(([k]) => k).join('|'));
+  const oido = p => `<b class="oido" data-escuchado-de="${marcaDe(p)}" hidden>✓<span class="oculto"> Escuchado: </span> </b>`;
+  const enlaceTapa = p => `<a class="mapa-disco" href="${ficha(p)}" data-disco="${p.clave}" data-quienes="${quienes(p)}" aria-label="${esc(`${p.d.titulo}, ${p.d.credito}, ${anioDisco(p.d)}`)}${p.ajeno ? `, ${nombreGenero(p)}` : ''}" style="${color(p)}">${p.ajeno ? `<span class="mapa-genero">${nombreGenero(p)}</span>` : ''}${tapa(p)}</a>`;
+  const titulos = new Map(puntosDelMapa(m, g, GENEROS).map(p => [p.clave, p.d.titulo]));
+  const nombreConLink = x => {
+    const f = x.musico ? null : personas.get(personas.clave(x)).ficha;
+    return f ? `<a href="${ctx.a(enGenero(f.g, () => URL.musico(f.id)))}">${esc(x.nombre)}</a>` : x.musico ? `<a href="${ctx.a(URL.musico(x.musico))}">${esc(x.nombre)}</a>` : esc(x.nombre);
+  };
+  const panel = (p, previo) => `<template data-panel-de="${p.clave}"><div class="panel-grilla" style="${color(p)}">
+      <div class="panel-tapa"><a class="tapa-enlace" href="${ficha(p)}" tabindex="-1" aria-hidden="true">${tapa(p, { clase: 'grande' })}</a></div>
+      <div><h2 id="panel-${m.id}"><a href="${ficha(p)}">${esc(p.d.titulo)}</a></h2><p class="panel-credito">${enGenero(p.g, () => creditoConLinks(ctx, p.d))}</p><p class="panel-datos">${esc([p.d.sello, anioDisco(p.d)].filter(Boolean).join(', '))}${p.ajeno ? ` <span class="panel-genero">${nombreGenero(p)}</span>` : ''}</p>
+      <div class="panel-botones"><a class="principal" href="${esc(enlaceSpotify(p.d).url)}" target="_blank" rel="noopener">${enlaceSpotify(p.d).texto}</a><button type="button" data-mapa-escuchar="${marcaDe(p)}" data-titulo="${esc(p.d.titulo)}" aria-pressed="false">Ya lo escuché</button><a href="${ficha(p)}">Ver la ficha completa</a></div>
+      ${previo ? `<p class="panel-llegada"><b>Desde ${esc(previo.d.titulo)}: ${esc(rotuloDe(p))}</b> ${esc(p.frase)}</p>` : ''}
+      ${p.d.comentario.map(x => `<p>${esc(sinCitas(x))}</p>`).join('')}
+      <h3>Quiénes tocan</h3><ul class="panel-musicos">${enGenero(p.g, () => p.d.musicos.map(x => { const otros = personas.get(personas.clave(x)).discos.filter(k => k !== p.clave); return `<li><b>${nombreConLink(x)}</b><span>${esc(x.instrumento)}</span>${otros.length ? `<em>También en ${esc(otros.map(k => titulos.get(k)).join(', '))}</em>` : ''}</li>`; }).join(''))}</ul></div></div></template>`;
   const repetidos = [...personas].filter(([, p]) => p.discos.length > 1).sort((a, b) => b[1].discos.length - a[1].discos.length || a[1].nombre.localeCompare(b[1].nombre));
-  const ini = disco(m.inicio.disco);
   const largoMayor = Math.max(...m.lineas.map(l => l.discos.length));
-  return `<section class="bloque mapa-seccion" id="mapa" data-mapa style="--lineas:${m.lineas.length};--pasos:${largoMayor}">
-    <div class="mapa-cabeza"><h2>Mapa de conexiones</h2><select data-mapa-seguir aria-label="Seguí a un músico"><option value="">Seguí a un músico</option>${repetidos.map(([k, p]) => `<option value="${esc(k)}" data-nombre="${esc(p.nombre)}">${esc(p.nombre)} (${p.discos.length})</option>`).join('')}</select></div>
+  return `<section class="bloque mapa-seccion${m.lineas.some(l => l.discos.some(p => rotuloDe(p).length > 42)) ? ' rotulos-largos' : ''}" id="mapa" data-mapa style="--lineas:${m.lineas.length};--pasos:${largoMayor}">
+    <div class="mapa-cabeza"><h2>Mapa de conexiones</h2><select data-mapa-seguir aria-label="Seguí a un músico"><option value="">Seguí a un músico</option>${repetidos.map(([k, p]) => `<option value="${esc(k)}" data-nombre="${esc(p.nombre)}"${p.toca ? '' : ' data-verbo="figura"'}>${esc(p.nombre)} (${p.discos.length})</option>`).join('')}</select></div>
     <div class="mapa">
-      <div class="mapa-inicio">${enlaceTapa(ini)}<div class="mapa-intro"><span class="mapa-etiqueta">${esc(m.inicio.etiqueta || 'Empezá por acá')}</span><p><b>${oido(ini)}${esc(ini.titulo)}, ${anioDisco(ini)}.</b> ${esc(m.inicio.texto || '')}</p></div></div>
-      <div class="mapa-lineas">${m.lineas.map(l => `<section class="mapa-linea"><h3>${esc(l.nombre)}</h3><ol>${l.discos.map(p => `<li class="mapa-paso"><div class="mapa-conexion"><strong>${esc(p.rotulo || unir(p.musicos))}</strong><p>${esc(p.frase)}</p></div><div class="mapa-parada">${enlaceTapa(disco(p.disco))}<span class="mapa-titulo" aria-hidden="true">${oido(disco(p.disco))}${esc(disco(p.disco).titulo)}</span></div></li>`).join('')}</ol></section>`).join('')}</div>
+      <div class="mapa-inicio">${enlaceTapa(ini)}<div class="mapa-intro"><span class="mapa-etiqueta">${esc(m.inicio.etiqueta || 'Empezá por acá')}</span><p><b>${oido(ini)}${esc(tituloDe(ini))}, ${anioDisco(ini.d)}.</b> ${esc(m.inicio.texto || '')}</p></div></div>
+      <div class="mapa-lineas">${m.lineas.map(l => `<section class="mapa-linea"><h3>${esc(l.nombre)}</h3><ol>${l.discos.map(punto).map(p => `<li class="mapa-paso"><div class="mapa-conexion"><strong>${esc(rotuloDe(p))}</strong><p>${esc(p.frase)}</p></div><div class="mapa-parada">${enlaceTapa(p)}<span class="mapa-titulo" aria-hidden="true">${oido(p)}${esc(tituloDe(p))}</span></div></li>`).join('')}</ol></section>`).join('')}</div>
       <svg class="mapa-vias" aria-hidden="true"></svg></div>
     <p class="oculto" aria-live="polite" data-mapa-aviso></p>
     <dialog class="mapa-panel" data-mapa-panel aria-labelledby="panel-${m.id}"><button type="button" class="panel-cerrar" data-mapa-cerrar aria-label="Cerrar">×</button><div data-mapa-contenido></div></dialog>
-    ${panel(ini)}${m.lineas.map(l => l.discos.map((p, i) => panel(disco(p.disco), i ? disco(l.discos[i - 1].disco) : ini, p)).join('')).join('')}</section>`;
+    ${panel(ini)}${m.lineas.map(l => l.discos.map((p, i) => panel(punto(p), i ? punto(l.discos[i - 1]) : ini)).join('')).join('')}</section>`;
 }
 
 // ---------- Para ver y escuchar ----------
@@ -1158,6 +1169,14 @@ function activar(genero) {
   ORDEN = g.deBandas ? g.sonidos : [...g.corrientes].sort((x, y) => x.periodo.desde - y.periodo.desde || x.periodo.hasta - y.periodo.hasta);
   paralelas = new Set(g.caminoParalelas || []);
   porNombre = new Map(g.musicos.map(m => [m.nombre, m]));
+}
+
+// Arma algo con las piezas de otro género (links, marcas, tapas) y vuelve al que estaba.
+function enGenero(genero, armar) {
+  if (genero === g) return armar();
+  const antes = g;
+  activar(genero);
+  try { return armar(); } finally { activar(antes); }
 }
 
 let total = 0;

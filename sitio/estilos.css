@@ -603,10 +603,13 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
 .mapa-vias { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; color: var(--tinta); }
 .mapa p { margin: 0; }
 .mapa-etiqueta { display: inline-block; padding: 4px 9px; background: #c2301f; color: #f8efdf; font: 700 .75rem/1.25 var(--sans); font-stretch: 68%; text-transform: uppercase; letter-spacing: .06em; }
-.mapa-disco { display: block; border-radius: var(--radio-tapa); text-decoration: none; }
+.mapa-disco { position: relative; display: block; border-radius: var(--radio-tapa); text-decoration: none; }
 .mapa-disco:hover { box-shadow: 0 0 0 3px var(--tinta); }
 .mapa-disco.toca, .mapa-disco.toca:hover { box-shadow: 0 0 0 4px var(--rojo); }
 .mapa-disco:focus-visible { outline-offset: 5px; }
+/* Un disco de otro género lleva su nombre arriba de la tapa, sin taparla. */
+.mapa-genero { position: absolute; right: 0; bottom: 100%; padding: 2px 6px; background: var(--tinta); color: var(--papel); font: 700 .6875rem/12px var(--sans); font-stretch: 75%; text-transform: uppercase; letter-spacing: .06em; }
+.panel-genero { display: inline-block; margin-left: 6px; padding: 3px 8px; background: var(--tinta); color: var(--papel); font: 700 .75rem/1.1 var(--sans); font-stretch: 75%; text-transform: uppercase; letter-spacing: .06em; vertical-align: 1px; }
 .mapa-lineas { display: grid; align-content: space-between; }
 .mapa-linea h3 { height: 18px; font: 800 .9375rem/1 var(--sans); font-stretch: 75%; text-transform: uppercase; letter-spacing: .01em; white-space: nowrap; }
 .mapa-linea ol { display: grid; grid-template-columns: repeat(var(--pasos), minmax(0, 1fr)); }
@@ -647,6 +650,8 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
   .mapa-conexion strong { inset-inline: 5px 9px; font-size: .6875rem; font-stretch: 62%; letter-spacing: .01em; }
   .mapa-conexion p { inset-inline: 5px 9px; font-size: .78125rem; font-stretch: 78%; }
   .mapa-titulo { font-stretch: 64%; }
+  /* Un rótulo de cinco nombres ocupa más renglones: baja un poco la línea para que no toque su título. */
+  .rotulos-largos .mapa-linea h3 { height: 28px; }
 }
 
 /* El panel de un disco. */

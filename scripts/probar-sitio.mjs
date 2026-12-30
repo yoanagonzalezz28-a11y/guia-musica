@@ -120,15 +120,15 @@ for (const f of archivos.filter(f => /^indice-.+\.js$/.test(f))) {
   ok([['jazz', 'recorrido'], ['post-rock', 'post-rock']].every(([id, clave]) => leer(`${id}/`).includes(`<a class="boton-playlist" href="${playlists[clave]}"`)), 'las portadas del jazz y del post-rock llevan a su playlist');
   let paneles = 0; const flojos = [];
   for (const g of publicados) for (const m of g.mapas) {
-    const u = m.musico ? `${g.id}/musicos/${m.musico}/` : `${g.id}/mapas/${m.id}/`;
-    for (const [, id, h] of leer(u).matchAll(/<template data-panel-de="([^"]+)">([\s\S]*?)<\/template>/g)) {
+    const u = m.musico ? `${g.id}/${g.deBandas ? 'bandas' : 'musicos'}/${m.musico}/` : `${g.id}/mapas/${m.id}/`;
+    for (const [, clave, h] of leer(u).matchAll(/<template data-panel-de="([^"]+)">([\s\S]*?)<\/template>/g)) {
       paneles++;
-      const d = g.discos.find(x => x.id === id), links = [...h.matchAll(/<a\b[^>]*?\bhref="([^"]+)"/g)].map(x => x[1]);
+      const [id, suyo = g.id] = clave.split(':').reverse(), d = publicados.find(x => x.id === suyo).por.disco.get(id), links = [...h.matchAll(/<a\b[^>]*?\bhref="([^"]+)"/g)].map(x => x[1]);
       const musicos = h.split('class="panel-musicos"')[1] || '';
-      if (links.filter(x => x.endsWith(`/discos/${id}/`)).length !== 3 || d.musicos.some(x => x.musico && !musicos.includes(`/musicos/${x.musico}/"`))) flojos.push(id);
+      if (links.filter(x => x.endsWith(`/${suyo}/discos/${id}/`)).length !== 3 || !h.includes(`data-mapa-escuchar="${publicados.find(x => x.id === suyo).prefijo}disco:${id}"`) || d.musicos.some(x => x.musico && !musicos.includes(`/musicos/${x.musico}/"`))) flojos.push(clave);
     }
   }
-  ok(paneles > 0 && !flojos.length, `los ${paneles} paneles de los mapas llevan a la ficha del disco y a la de cada músico`, flojos.join(', '));
+  ok(paneles > 0 && !flojos.length, `los ${paneles} paneles de los mapas llevan a la ficha del disco y a la de cada músico, con la marca de su género`, flojos.join(', '));
 }
 
 // Sonidos, etapas y escenas: nada se cuenta dos veces, ningún link se corta y no queda rastro de las corrientes viejas.

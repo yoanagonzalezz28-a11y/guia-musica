@@ -91,7 +91,7 @@
         a.closest('li')?.querySelector('.mapa-titulo').classList.toggle('no-toca', !!quien && !toca);
       });
       $$('.mapa-conexion', mapa).forEach(c => c.classList.toggle('no-toca', !!quien));
-      aviso.textContent = quien ? `${selector.selectedOptions[0].dataset.nombre} toca en ${n} discos del mapa, marcados con borde rojo.` : '';
+      aviso.textContent = quien ? `${selector.selectedOptions[0].dataset.nombre} ${selector.selectedOptions[0].dataset.verbo || 'toca'} en ${n} discos del mapa, marcados con un borde.` : '';
     }
 
     $$('[data-disco]', mapa).forEach(a => a.setAttribute('aria-haspopup', 'dialog'));

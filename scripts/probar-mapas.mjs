@@ -2,12 +2,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { cargarGenero, cargarGeneros, RAIZ } from './datos.mjs';
-import { revisarMapa, personasDelMapa, idsDelMapa } from './mapas.mjs';
+import { revisarMapa, personasDelMapa, puntosDelMapa, rotuloDe } from './mapas.mjs';
 import { tapaDisco, componerTitulo, PORTADA } from './tapas.mjs';
 
 let fallas = 0;
 const ok = (c, t) => { if (!c) fallas++; console.log(`${c ? 'OK   ' : 'FALLA'} ${t}`); };
 const g = cargarGenero('jazz');
+const idsDelMapa = m => puntosDelMapa(m, g).map(p => p.clave);
 const miles = g.mapas.find(m => m.id === 'miles-davis');
 const con = cambio => { const m = structuredClone(miles); cambio(m); return revisarMapa(m, g); };
 const frena = (cambio, texto, t) => ok(con(cambio).some(e => e.includes(texto)), `frena si ${t}`);
@@ -25,13 +26,30 @@ frena(m => { m.lineas = []; }, 'al menos una línea', 'no hay líneas');
 ok(personasDelMapa(miles, g).get('Jimmy Cobb').discos.length === 5, 'Jimmy Cobb, sin ficha, se reconoce en sus 5 discos del mapa');
 
 const esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+// Los mapas del post-rock: uniones por producción o grabación, discos de otro género y formas cortas.
+{
+  const pr = cargarGenero('post-rock'), todos = [g, pr], de = id => pr.mapas.find(m => m.id === id);
+  const conPr = (id, cambio) => { const m = structuredClone(de(id)); cambio(m); return revisarMapa(m, pr, todos); };
+  const frenaPr = (id, cambio, texto, t) => ok(conPr(id, cambio).some(e => e.includes(texto)), `post-rock: frena si ${t}`);
+  for (const id of ['godspeed', 'tortoise', 'mogwai']) ok(de(id) && !revisarMapa(de(id), pr, todos).length && idsDelMapa(de(id)).length === 17, `post-rock: el mapa ${id} es válido, con 17 discos`);
+  frenaPr('mogwai', m => { m.lineas[2].discos[0].produccion = ['Steve Albini']; }, 'no figura en la producción', 'quien une por producción no produjo el disco');
+  frenaPr('mogwai', m => { m.lineas[1].discos[0].grabacion = ['Errors']; }, 'no figura en "young-team"', 'quien une por grabación no está en el anterior');
+  frenaPr('mogwai', m => { m.lineas[2].discos[0].musicos = ['Paul Savage']; }, 'no toca en los dos discos', 'alguien que solo produce figura como músico');
+  frenaPr('tortoise', m => { delete m.lineas[2].discos[2].genero; }, 'disco inexistente', 'a un disco de jazz le falta el género');
+  frenaPr('tortoise', m => { m.lineas[2].discos[2].genero = 'clasica'; }, 'género inexistente', 'el género no existe');
+  frenaPr('tortoise', m => { m.lineas[3].discos[1].genero = 'jazz'; }, 'no comparten ningún músico', 'se confunden los dos discos con id "standards"');
+  frenaPr('godspeed', m => { m.lineas[0].discos[0].corto = 'Otra cosa…'; }, 'no es el principio', 'la forma corta no sale del título');
+  ok(rotuloDe(de('mogwai').lineas[2].discos[0]) === 'Paul Savage, producción', 'el rótulo aclara la producción');
+  const parker = personasDelMapa(de('tortoise'), pr, todos).get('jeff-parker');
+  ok(parker.discos.length === 8 && parker.discos.includes('jazz:the-new-breed') && parker.ficha.g === g, 'Jeff Parker es uno solo en los dos géneros, con su ficha del jazz');
+}
 // Las tapas y las listas de temas se controlan en todos los géneros cargados.
 for (const otro of cargarGeneros().map(x => x.id).filter(id => id !== 'jazz' && fs.existsSync(path.join(RAIZ, 'datos', id, 'genero.json')))) {
   const o = cargarGenero(otro);
   ok(o.discos.every(d => !d.portada || (PORTADA.test(d.portada) && d.ids.musicbrainz)), `${otro}: las ${o.discos.filter(d => d.portada).length} portadas son de Internet Archive`);
   ok(o.discos.every(d => { const { f, renglones } = componerTitulo(d.titulo); return f > 0 && Number.isFinite(f) && renglones.join(' ') === d.titulo.split(/\s+/).join(' '); }), `${otro}: ningún título pierde palabras en la tapa tipográfica`);
   ok(o.discos.every(d => !d.temas || (d.temasFuente === 'Bandcamp' ? /^https:\/\/[a-z0-9-]+\.bandcamp\.com\/album\//.test(d.temasUrl) : d.temasEdicion)), `${otro}: cada lista de temas dice de qué edición sale`);
-  ok(o.mapas.every(m => !revisarMapa(m, o).length), `${otro}: mapas válidos (${o.mapas.length})`);
+  ok(o.mapas.every(m => !revisarMapa(m, o, [g, o]).length), `${otro}: mapas válidos (${o.mapas.length})`);
 }
 const conPortada = g.discos.filter(d => d.portada);
 ok(conPortada.length > 0 && conPortada.every(d => PORTADA.test(d.portada) && d.ids.musicbrainz && tapaDisco(d, { esc }).includes(`data-portada="${d.portada}"`)), `las ${conPortada.length} portadas son de Internet Archive y tienen id de MusicBrainz`);
