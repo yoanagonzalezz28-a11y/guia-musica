@@ -8,7 +8,7 @@ Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz
 >
 > 1. **Playlists:** la general ya existe (el link lo pasó Yoana) y tiene su botón en la portada. **Las playlists por sonido no se hacen por ahora.** La lista con los temas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se usó la API de Spotify.
 > 2. **Para que Yoana revise:** 43 bandas de sonido dudoso, al escucharlas ([post-rock-sin-confirmar.md](post-rock-sin-confirmar.md)). Para Establecer un Río quedó anotada para investigar, sin cargar ([post-rock-lista.md](post-rock-lista.md)).
-> 3. **Sigue:** terminar la parte 3 con la segunda tanda de mapas (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
+> 3. **Sigue:** los mapas del jazz de Coltrane, Monk, Bill Evans y Mingus (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
 
 ## Para arrancar el post-rock
 
@@ -155,7 +155,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 ### Mapas del post-rock (30/12/2026)
 
 - **Los tres primeros:** `datos/post-rock/mapas/` (`godspeed`, `tortoise`, `mogwai`), con 17 discos cada uno. Los discos, las uniones y las frases son de Yoana; todo coincidió con las fichas.
-- **Segunda tanda, en revisión:** `slint` (17 discos), `talk-talk` (10, tres del jazz), `mono` (16) y `explosions-in-the-sky` (15). Todas las uniones coinciden con las fichas.
+- **Segunda tanda, publicada el 30/12/2026:** `slint` (17 discos), `talk-talk` (10, tres del jazz), `mono` (16) y `explosions-in-the-sky` (15). Todas las uniones coinciden con las fichas.
   - **Dos frases ajustadas, aprobadas por Yoana:** decían del disco lo que la ficha dice de un solo tema, y ahora lo nombran: "The Seasons Reverse" en *Camoufleur* y "The Mighty Rio Grande" en *This Will Destroy You*.
   - **Ficha para revisar:** *Vespertine* dice que no hay batería, pero acredita a Robi Gonzalez en batería.
   - **Una línea de un solo disco** ocupa todo el renglón: la flecha llega a la última columna y la unión y la frase se leen también en el celular.
@@ -285,7 +285,7 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
    - Popo Romano no tiene discos cargados (MusicBrainz solo registra *Susurro montevideano*, de 2009, sin datos para reseñarlo). *Éthiopiques, Vol. 21* no figura como recopilación porque no se sabe qué años abarca.
 6. **Pendientes de contenido opcionales:** más reseñas extensas, más comparaciones si ayudan y nuevas regiones o épocas, por ejemplo spiritual jazz o third stream, que se propusieron pero no se agregaron.
    - **Jazz flamenco:** cargar a Pedro Iturralde, Paco de Lucía (con discos propios), Tete Montoliu, Carles Benavent, Jorge Pardo y Dorantes. Hoy ninguno tiene ficha.
-7. **Otros géneros:** falta la segunda tanda de mapas del post-rock (ver "Mapas siguientes"). Después, la música clásica, que está prevista en la portada pero sin contenido.
+7. **Otros géneros:** la música clásica está prevista en la portada pero sin contenido.
 8. **Cuentas con sincronización:** la etapa 1 (entrar con Google y sincronizar) está hecha y probada con una cuenta real. Falta:
    - Después de la prueba del 21/11: borrar el usuario de prueba en Supabase, desactivar el proveedor Email (estaba activo y permitía crear cuentas con contraseña por la API) y sacar `SUPABASE_PRUEBA_EMAIL` y `SUPABASE_PRUEBA_CLAVE` de `.env`.
    - Etapa 2: opción para borrar la cuenta desde el sitio. Por ahora se pide por mail, como dice la página de privacidad. Borrar los datos también de las copias viejas del repositorio de respaldos es un trabajo manual.
