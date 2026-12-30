@@ -1,0 +1,163 @@
+{
+  "id": "slint",
+  "titulo": "Slint",
+  "musico": "slint",
+  "inicio": {
+    "disco": "spiderland",
+    "etiqueta": "Empezá por acá",
+    "texto": "Un disco, cuatro músicos y muchos caminos. Tocá uno para escucharlo."
+  },
+  "lineas": [
+    {
+      "nombre": "David Pajo",
+      "discos": [
+        {
+          "disco": "millions-now-living",
+          "corto": "Millions Now Living…",
+          "musicos": [
+            "David Pajo"
+          ],
+          "frase": "Pajo entra a Tortoise. \"Djed\" ocupa la mitad del disco."
+        },
+        {
+          "disco": "live-from-a-shark-cage",
+          "corto": "Live From a Shark…",
+          "musicos": [
+            "David Pajo"
+          ],
+          "frase": "Pajo solo, como Papa M: melodías que cambian apenas."
+        },
+        {
+          "disco": "rock-action",
+          "musicos": [
+            "David Pajo"
+          ],
+          "frase": "Pajo hace coros como invitado de Mogwai."
+        },
+        {
+          "disco": "a-broke-moon-rises",
+          "musicos": [
+            "David Pajo"
+          ],
+          "frase": "Vuelve Papa M, con la guitarra acústica adelante."
+        }
+      ]
+    },
+    {
+      "nombre": "Louisville",
+      "discos": [
+        {
+          "disco": "whatever-mortal",
+          "musicos": [
+            "David Pajo"
+          ],
+          "frase": "Pajo canta folk en Louisville, con Tara Jane O'Neil de invitada."
+        },
+        {
+          "disco": "rusty",
+          "musicos": [
+            "Tara Jane O'Neil"
+          ],
+          "frase": "La banda anterior de O'Neil: calma larga y golpes secos."
+        },
+        {
+          "disco": "handwriting",
+          "musicos": [
+            "Jason Noble",
+            "Christian Frederickson",
+            "Kevin Coultas",
+            "Nat Barrett"
+          ],
+          "rotulo": "Noble, Frederickson, Coultas y Barrett",
+          "frase": "Cuatro músicos de Rusty pasan a las cuerdas y el piano."
+        },
+        {
+          "disco": "systems-layers",
+          "musicos": [
+            "Jason Noble",
+            "Christian Frederickson",
+            "Rachel Grimes"
+          ],
+          "rotulo": "Noble, Frederickson y Grimes",
+          "frase": "La ciudad de fondo: teléfonos, autopistas y vecinos entre las cuerdas."
+        }
+      ]
+    },
+    {
+      "nombre": "Steve Albini",
+      "discos": [
+        {
+          "disco": "tweez",
+          "musicos": [
+            "Brian McMahan",
+            "David Pajo",
+            "Britt Walford"
+          ],
+          "rotulo": "McMahan, Pajo y Walford",
+          "frase": "El primero de Slint: punk retorcido, grabado por Albini."
+        },
+        {
+          "disco": "ocean-songs",
+          "grabacion": [
+            "Steve Albini"
+          ],
+          "frase": "Dirty Three y el mar, con la batería moviéndose como olas."
+        },
+        {
+          "disco": "american-don",
+          "grabacion": [
+            "Steve Albini"
+          ],
+          "frase": "Un trío que suena a cinco, lleno de guitarras que se repiten."
+        },
+        {
+          "disco": "walking-cloud",
+          "corto": "Walking Cloud…",
+          "grabacion": [
+            "Steve Albini"
+          ],
+          "frase": "Mono viaja de Japón a grabar con él, con cuerdas."
+        }
+      ]
+    },
+    {
+      "nombre": "Después de Slint",
+      "discos": [
+        {
+          "disco": "slint-ep",
+          "musicos": [
+            "Brian McMahan",
+            "David Pajo",
+            "Todd Brashear",
+            "Britt Walford"
+          ],
+          "rotulo": "McMahan, Pajo, Brashear y Walford",
+          "frase": "Dos temas que quedaron cinco años guardados."
+        },
+        {
+          "disco": "for-carnation-disco",
+          "musicos": [
+            "Brian McMahan"
+          ],
+          "frase": "McMahan después de Slint: seis canciones en penumbra que nunca explotan."
+        },
+        {
+          "disco": "camoufleur",
+          "grabacion": [
+            "John McEntire"
+          ],
+          "frase": "McEntire también toca en Gastr del Sol."
+        },
+        {
+          "disco": "the-serpentine-similar",
+          "corto": "The Serpentine…",
+          "musicos": [
+            "John McEntire",
+            "David Grubbs"
+          ],
+          "frase": "El primero de Gastr. Lo graba Brian Paulson, el de Spiderland."
+        }
+      ]
+    }
+  ]
+}

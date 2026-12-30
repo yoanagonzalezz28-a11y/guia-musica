@@ -1,0 +1,111 @@
+{
+  "id": "talk-talk",
+  "titulo": "Talk Talk",
+  "musico": "talk-talk",
+  "inicio": {
+    "disco": "spirit-of-eden",
+    "etiqueta": "Empezá por acá",
+    "texto": "Acá empieza todo. Un camino sigue en Londres y otro llega al jazz."
+  },
+  "lineas": [
+    {
+      "nombre": ".O.rang y Bark Psychosis",
+      "discos": [
+        {
+          "disco": "herd-of-instinct",
+          "musicos": [
+            "Lee Harris",
+            "Paul Webb"
+          ],
+          "grabacion": [
+            "Phill Brown"
+          ],
+          "rotulo": "Harris y Webb",
+          "frase": "La base de Talk Talk improvisa horas, con pulso de dub."
+        },
+        {
+          "disco": "hex",
+          "musicos": [
+            "Graham Sutton"
+          ],
+          "frase": "Sutton y su banda: canciones nocturnas con eco de iglesia."
+        },
+        {
+          "disco": "blue",
+          "musicos": [
+            "Graham Sutton",
+            "Mark Simnett"
+          ],
+          "frase": "Quedan dos, con ganas de bailar. Anuncia el drum and bass."
+        },
+        {
+          "disco": "codename-dustsucker",
+          "corto": "///Codename…",
+          "musicos": [
+            "Graham Sutton"
+          ],
+          "frase": "Diez años después. Toca Lee Harris y se cierra el círculo."
+        }
+      ]
+    },
+    {
+      "nombre": "El salto al jazz",
+      "discos": [
+        {
+          "disco": "laughing-stock",
+          "musicos": [
+            "Mark Hollis",
+            "Lee Harris",
+            "Tim Friese-Greene"
+          ],
+          "grabacion": [
+            "Phill Brown"
+          ],
+          "rotulo": "Hollis, Harris y Friese-Greene",
+          "frase": "El último y el más extremo. Dieciocho músicos, varios del jazz."
+        },
+        {
+          "disco": "diamond-express",
+          "genero": "jazz",
+          "musicos": [
+            "Ernest Mothle"
+          ],
+          "frase": "Mothle, contrabajista de Laughing Stock, en el jazz sudafricano de Pukwana."
+        },
+        {
+          "disco": "country-cooking",
+          "genero": "jazz",
+          "musicos": [
+            "Ernest Mothle"
+          ],
+          "frase": "Mothle en la última big band de Chris McGregor."
+        },
+        {
+          "disco": "music-for-large-and-small-ensembles",
+          "genero": "jazz",
+          "corto": "Music for Large…",
+          "musicos": [
+            "Julian Argüelles"
+          ],
+          "frase": "Argüelles con Kenny Wheeler. Toca Henry Lowther, trompetista de Laughing Stock."
+        }
+      ]
+    },
+    {
+      "nombre": "Antes",
+      "discos": [
+        {
+          "disco": "the-colour-of-spring",
+          "musicos": [
+            "Mark Hollis",
+            "Lee Harris",
+            "Paul Webb",
+            "Tim Friese-Greene"
+          ],
+          "rotulo": "Hollis, Harris, Webb y Friese-Greene",
+          "frase": "El puente: piano y órgano en lugar de sintetizadores."
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
+> **EN REVISIÓN (30/12/2026), sin publicar.** En la rama local `mapas-post-rock-2`: la segunda tanda de mapas del post-rock (Slint, Talk Talk, Mono y Explosions in the Sky). Falta que Yoana mire la vista previa (`npm run servir:pages`), decida dos frases (ver "Mapas del post-rock") y apruebe subirla a `main`.
+>
 > **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: la sección "Mapas" en la portada del jazz y del post-rock, los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
 >
 > El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
@@ -155,19 +157,24 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 ### Mapas del post-rock (30/12/2026)
 
 - **Los tres primeros:** `datos/post-rock/mapas/` (`godspeed`, `tortoise`, `mogwai`), con 17 discos cada uno. Los discos, las uniones y las frases son de Yoana; todo coincidió con las fichas.
+- **Segunda tanda, en revisión:** `slint` (17 discos), `talk-talk` (10, tres del jazz), `mono` (16) y `explosions-in-the-sky` (15). Todas las uniones coinciden con las fichas.
+  - **Dos frases recortadas, a decidir por Yoana:** decían del disco lo que la ficha dice de un solo tema. *Camoufleur* perdió "Es casi una canción" (es "The Seasons Reverse") y *This Will Destroy You*, "once minutos sobre tres notas" (es "The Mighty Rio Grande").
+  - **Ficha para revisar:** *Vespertine* dice que no hay batería, pero acredita a Robi Gonzalez en batería.
+  - **Una línea de un solo disco** ocupa todo el renglón: la flecha llega a la última columna y la unión y la frase se leen también en el celular.
+  - **Una banda como crédito:** en *Palmless Prayer* une "Mono", que figura así en la ficha y también en la producción del disco del centro. En "Seguí a un músico" cuenta en los discos que firma y lleva a su ficha.
+  - **Homónimos entre los dos géneros:** Danny Thompson, Gareth Williams, Chris Griffin y Peter Gordon son dos personas cada uno. Están en `HOMONIMOS`, en `scripts/mapas.mjs`: si coinciden en un mapa, la construcción frena.
 - **Qué suma la pieza, para todos los mapas:** discos de otro género, uniones por producción o grabación, títulos cortos y links a la ficha que un músico tenga en el otro género. Los campos están en [modelo-de-datos.md](modelo-de-datos.md).
 - **Sección "Mapas" en la portada de cada género:** antes de "Tu camino", con el título, "Un disco lleva a otro" y los nombres en horizontal, cada uno con un punto del color del género. El nombre entero es el link a su `#mapa`. Sin tapas, dibujos ni datos (decisión de Yoana, 30/12/2026). Se arma sola con los archivos de `mapas/`, por orden alfabético del nombre que se muestra; los mapas sin `musico`, como los de sellos, van al final. Sin mapas, no aparece.
 - **Decisión de Yoana (30/12/2026):** no se agrega "Está en el mapa de…" en los discos ni otros links a los mapas. El mapa queda en la ficha del artista, y se llega desde ahí o desde la portada del género.
 - **Prueba de la sección:** `previo/pruebas/seccion-mapas.mjs`, en seis anchos, claro y oscuro, con los mapas de hoy, con uno solo y con veintitrés.
-- **Prueba:** `previo/pruebas/mapas-post-rock.mjs` mide los tres mapas en quince tamaños, también con todo marcado como escuchado, y abre los 51 paneles.
+- **Prueba:** `previo/pruebas/mapas-post-rock.mjs` mide los siete mapas en quince tamaños, también con todo marcado como escuchado, y abre los 109 paneles. `MAPA=slint` prueba uno solo.
 
 ### Mapas siguientes
 
 Orden pedido por Yoana el 30/12/2026. **Ella pasa los discos y las líneas de cada uno; no empezar sin su pedido.**
 
-1. **Post-rock, segunda tanda:** Slint, Talk Talk, Mono y Explosions in the Sky (Texas).
-2. **Jazz:** Hugo Fattoruso y Bebo Valdés; después, Coltrane, Monk, Bill Evans y Mingus.
-3. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
+1. **Jazz:** Hugo Fattoruso y Bebo Valdés; después, Coltrane, Monk, Bill Evans y Mingus.
+2. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
 
 ### Mapas siguientes del jazz
 

@@ -4,6 +4,11 @@
 // Dos créditos son de la misma persona si tienen la misma ficha; si alguno no tiene ficha, si coincide el nombre.
 const mismaPersona = (a, b) => (a.musico && b.musico ? a.musico === b.musico : a.nombre === b.nombre);
 
+// Mismo nombre, dos personas: una en el jazz y otra en el post-rock. No pueden ir en el mismo mapa, porque se unirían por el nombre.
+// Danny Thompson: saxofonista de Sun Ra y contrabajista inglés. Gareth Williams: pianista y músico de This Heat.
+// Chris Griffin: trompetista de swing e ingeniero de Swans. Peter Gordon: cornista y saxofonista.
+export const HOMONIMOS = ['Danny Thompson', 'Gareth Williams', 'Chris Griffin', 'Peter Gordon'];
+
 export const MAX_PALABRAS = 12;
 // Spotify pide no mostrar más de 20 elementos por conjunto.
 export const MAX_DISCOS = 20;
@@ -53,6 +58,10 @@ export function revisarMapa(m, g, generos = [g]) {
   claves.filter((id, i) => claves.indexOf(id) !== i).forEach(id => err(`"${id}" está dos veces`));
   if (claves.length > MAX_DISCOS) err(`tiene ${claves.length} discos: el máximo es ${MAX_DISCOS}`);
 
+  for (const nombre of HOMONIMOS) {
+    if (new Set(puntos.filter(p => p.d && figura(p.d, { nombre })).map(p => p.g.id)).size > 1) err(`"${nombre}" es una persona en cada género: no van juntas en un mapa`);
+  }
+
   for (const l of m.lineas) {
     if (!l.nombre) err('hay una línea sin nombre');
     if (!l.discos?.length) { err(`la línea "${l.nombre}" no tiene discos`); continue; }
@@ -88,6 +97,9 @@ export function revisarMapa(m, g, generos = [g]) {
 // En un género de bandas, la ficha de una persona sola: Efrim Menuck es "Efrim Manuel Menuck".
 const fichaPropia = (g, nombre) => (g.deBandas ? g.musicos.find(b => b.integrantes?.length === 1 && b.integrantes[0].nombre === nombre && nombre.split(' ').every(p => b.nombre.split(' ').includes(p))) : null);
 
+// Un crédito puede ser una banda entera ("Mono: guitarras, bajo, batería"): está en todos los discos que firma.
+const bandaDe = (g, nombre) => (g.deBandas ? g.musicos.find(b => b.nombre === nombre && b.integrantes?.length !== 1) : null);
+
 // Quién está en qué discos del mapa: clave de la persona → { nombre, ficha, discos, toca }.
 // Entran quienes tocan en alguno y quienes unen dos discos por producción o grabación. `toca` es falso si en alguno solo produce o graba.
 export function personasDelMapa(m, g, generos) {
@@ -109,6 +121,10 @@ export function personasDelMapa(m, g, generos) {
   for (const p of puntos) for (const [campo] of ROLES) for (const nombre of p[campo] || []) sumar({ nombre }, p);
   for (const p of puntos) for (const q of personas.values()) {
     if (!q.discos.includes(p.clave) && (produce(p.d, q.nombre) || graba(p.d, q.nombre))) { q.discos.push(p.clave); q.toca = false; }
+  }
+  for (const q of personas.values()) {
+    const banda = q.ficha ? null : bandaDe(g, q.nombre);
+    if (banda) Object.assign(q, { ficha: { g, id: banda.id }, discos: puntos.filter(p => p.g === g && (q.discos.includes(p.clave) || p.d.lideres.includes(banda.id))).map(p => p.clave), toca: true });
   }
   const lugar = new Map(puntos.map((p, i) => [p.clave, i]));
   for (const q of personas.values()) q.discos.sort((a, b) => lugar.get(a) - lugar.get(b));
