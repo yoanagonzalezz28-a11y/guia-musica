@@ -118,6 +118,10 @@ for (const f of archivos.filter(f => /^indice-.+\.js$/.test(f))) {
 {
   const playlists = JSON.parse(fs.readFileSync(path.join(RAIZ, 'datos', 'playlists.json'), 'utf8'));
   ok([['jazz', 'recorrido'], ['post-rock', 'post-rock']].every(([id, clave]) => leer(`${id}/`).includes(`<a class="boton-playlist" href="${playlists[clave]}"`)), 'las portadas del jazz y del post-rock llevan a su playlist');
+  for (const g of publicados) {
+    const h = leer(`${g.id}/`).split('aria-labelledby="mapas"')[1]?.split('</section>')[0] || '', links = [...h.matchAll(/<a\b[^>]*?\bhref="([^"]+)"/g)].map(x => x[1]);
+    ok(links.length === g.mapas.length && g.mapas.every(m => !m.musico || links.includes(`../${g.id}/${g.deBandas ? 'bandas' : 'musicos'}/${m.musico}/#mapa`) && leer(`${g.id}/${g.deBandas ? 'bandas' : 'musicos'}/${m.musico}/`).includes('id="mapa"')), `${g.id}: la portada lleva a sus ${g.mapas.length} mapas`, links.join(', '));
+  }
   let paneles = 0; const flojos = [];
   for (const g of publicados) for (const m of g.mapas) {
     const u = m.musico ? `${g.id}/${g.deBandas ? 'bandas' : 'musicos'}/${m.musico}/` : `${g.id}/mapas/${m.id}/`;

@@ -11,7 +11,7 @@ import { personasDelMapa, puntosDelMapa, puntoDe, rotuloDe, tituloDe } from './m
 import { PAGINAS_LEGALES } from './legales.mjs';
 import { paginaBanda, datosBanda } from './bandas.mjs';
 import { paginasDeSonidos, cuantos, aniosDeEtapa } from './sonidos.mjs';
-import { dibujoDeSonido, dibujoDeEtapa, dibujoDeEscena, fondoDe } from './dibujos.mjs';
+import { dibujoDeSonido, dibujoDeEtapa, dibujoDeEscena, fondoDe, dibujoDeMapa, tono } from './dibujos.mjs';
 
 const DIST = path.join(RAIZ, 'dist');
 // Cuenta con Google (Supabase): opcional. Sin estas dos variables el sitio se arma igual, sin cuentas.
@@ -397,6 +397,21 @@ function porDecada(corrientes) {
 }
 const grillaDeTapas = ctx => g.deBandas ? tapasNegras(ctx, 'sonido', g.sonidos) : `<div class="grilla-tapas">${porDecada(g.corrientes).map(([dec, lista]) => `<section class="fila-tapas" aria-label="Épocas que empiezan en los ${dec}"><h2 class="decada-rotulo">${dec}</h2><ul class="tapas">${lista.map(c => tapa(ctx, c)).join('')}</ul></section>`).join('')}</div>`;
 
+// ---------- Mapas: una tapa por mapa de conexiones, en la portada del género ----------
+// Se arma con los archivos de datos/<género>/mapas/, por orden alfabético. Sin mapas, no hay sección.
+function seccionMapas(ctx) {
+  if (!g.mapas.length) return '';
+  const nombre = m => (m.musico ? g.por.musico.get(m.musico).nombre : m.titulo);
+  const lista = [...g.mapas].sort((a, b) => nombre(a).localeCompare(nombre(b), 'es')).map((m, i) => {
+    const ini = puntoDe(m.inicio, g, GENEROS);
+    return { nombre: nombre(m), url: URL.mapa(m), discos: puntosDelMapa(m, g, GENEROS).length, caminos: `${m.lineas.length} ${m.lineas.length === 1 ? 'camino' : 'caminos'}`, desde: `empieza en ${tituloDe(ini)}`, dibujo: dibujoDeMapa(m), color: g.deBandas ? { tinta: tono(g.tintas, i, g.mapas.length) } : corrienteDe(ini.d) };
+  });
+  const tapas = g.deBandas
+    ? `<ul class="tapas-negras">${lista.map(x => `<li><a class="tapa-negra" href="${ctx.a(x.url)}" style="${tintaVars(x.color)};--largo:${largoTitular(x.nombre)}"><span class="tapa-datos">${x.caminos} · ${x.discos} discos</span>${x.dibujo}<strong>${esc(x.nombre)}</strong><span class="tapa-frase">${esc(x.desde)}</span></a></li>`).join('')}</ul>`
+    : `<ul class="tapas">${lista.map(x => `<li class="tapa tapa-mapa" style="${tintaVars(x.color)};--largo:${largoTitular(x.nombre)}"><a href="${ctx.a(x.url)}"><span class="tapa-arriba"><span>${x.caminos}</span><span>${x.discos} discos</span></span>${x.dibujo}<strong class="tapa-nombre">${esc(x.nombre)}</strong><span class="tapa-lema">${esc(x.desde)}</span></a></li>`).join('')}</ul>`;
+  return `<section class="${g.deBandas ? 'grupo-tapas' : 'portada-mapas'}" aria-labelledby="mapas"><header><h2 id="mapas">Mapas</h2><p>Un disco lleva a otro: seguí a los músicos</p></header>${tapas}</section>`;
+}
+
 // ---------- Tu camino: la línea completa, de Orígenes a hoy ----------
 // Sale gris desde el servidor; sitio.js la colorea con las marcas guardadas en el navegador.
 const totalDeEpoca = c => discosDeEpoca(c).length + c.musicos.filter(id => g.por.musico.has(id)).length;
@@ -552,6 +567,7 @@ const construir = {
       cuerpo: `<header class="genero-cabeza"><h1>Jazz</h1><p>El camino del jazz</p>${botonPlaylist('recorrido', 'Escuchar el recorrido completo en Spotify')}</header>
       ${grillaDeTapas(ctx)}
       <p class="presentacion">${g.corrientes.length} épocas, de Nueva Orleans a hoy. Cada tapa abre una época con su historia, sus músicos y sus discos.</p>
+      ${seccionMapas(ctx)}
       <section class="camino" aria-labelledby="titulo-camino"><h2 id="titulo-camino">Tu camino</h2>
         <p class="ayuda">Cada parada toma su color cuando marcás algo de esa época y se llena cuando la marcás como estudiada. Con tus puntajes se arma <a href="${ctx.a(URL.marcas())}#${g.id}">tu perfil de escucha</a>.</p>
         <div class="metro" data-metro>${metroInicial(ctx)}</div>
@@ -1006,6 +1022,7 @@ function portadaDeBandas() {
     titulo: g.nombre, descripcion: g.intro, claseCuerpo: 'inicio-genero',
     cuerpo: `<header class="tope"><h1>${esc(g.nombre)}</h1><div><p class="tope-lema">${esc(g.lema)}</p><p class="tope-intro">${esc(g.intro)}</p>${botonPlaylist(g.id, 'Escuchar el recorrido completo en Spotify')}</div></header>
       ${[['sonido', 'Por sonido', 'Cómo suena', g.sonidos], ['etapa', 'Por etapa', 'Cuándo pasó', g.etapas], ['escena', 'Por escena', 'Dónde creció', g.escenas]].map(([tipo, titulo, bajada, lista]) => `<section class="grupo-tapas" aria-labelledby="por-${tipo}"><header><h2 id="por-${tipo}">${titulo}</h2><p>${bajada}</p></header>${tapasNegras(ctx, tipo, lista)}</section>`).join('')}
+      ${seccionMapas(ctx)}
       <section class="camino" aria-labelledby="titulo-camino"><h2 id="titulo-camino">Tu camino</h2>
         <p class="ayuda">Una parada por sonido. Toma su color cuando marcás algo de ese sonido y se llena cuando lo marcás como estudiado. Con tus puntajes se arma <a href="${ctx.a(URL.marcas())}#${g.id}">tu perfil de escucha</a>.</p>
         <div class="metro" data-metro>${metroInicial(ctx)}</div>
