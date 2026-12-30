@@ -14,6 +14,8 @@
     const nombre = panel.getAttribute('aria-labelledby');
     const enHistorial = () => (history.state?.panel === nombre ? history.state : null);
     let cerrando = false;
+    let ultimo = null;
+    const enfocar = () => $$('[data-disco]', mapa).find(a => a.dataset.disco === ultimo)?.focus({ preventScroll: true });
     const filas = $$('.mapa-linea ol', mapa).map(o => $$('.tapa-disco', o));
 
     // Las vías se trazan midiendo dónde quedó cada tapa.
@@ -47,6 +49,7 @@
     function abrir(id) {
       const molde = $$('template[data-panel-de]', marco).find(t => t.dataset.panelDe === id);
       if (!molde) return false;
+      ultimo = id;
       panel.querySelector('[data-mapa-contenido]').replaceChildren(molde.content.cloneNode(true));
       pintarEscuchados();
       if (!panel.open) panel.showModal();
@@ -59,8 +62,14 @@
     function sincronizar() {
       cerrando = false;
       const estado = enHistorial();
-      if (!estado) { if (panel.open) panel.close(); return; }
-      if (!panel.open) $$('[data-disco]', mapa).find(a => a.dataset.disco === estado.disco)?.focus({ preventScroll: true });
+      if (!estado) {
+        if (!panel.open) return;
+        panel.close();
+        // Al volver un paso, el navegador suelta el foco: se lo devuelve al disco, para seguir con el teclado desde ahí.
+        setTimeout(() => { if (!panel.open && document.activeElement === document.body) enfocar(); });
+        return;
+      }
+      if (!panel.open) { ultimo = estado.disco; enfocar(); }
       if (abrir(estado.disco)) panel.scrollTop = estado.alto || 0;
     }
 
