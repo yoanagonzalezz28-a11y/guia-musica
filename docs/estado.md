@@ -2,9 +2,7 @@
 
 Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **EN REVISIÓN (30/12/2026), sin publicar.** En la rama local `mapas-post-rock-2`: la segunda tanda de mapas del post-rock (Slint, Talk Talk, Mono y Explosions in the Sky). Falta que Yoana mire la vista previa (`npm run servir:pages`), con dos frases ajustadas (ver "Mapas del post-rock"), y apruebe subirla a `main`.
->
-> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: los mapas de Hugo Fattoruso y Bebo Valdés (ver "Mapas nuevos del jazz"), la sección "Mapas" en la portada del jazz y del post-rock, los tres primeros mapas del post-rock (Godspeed, Tortoise y Mogwai; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
+> **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: los mapas de Hugo Fattoruso y Bebo Valdés (ver "Mapas nuevos del jazz"), la sección "Mapas" en la portada del jazz y del post-rock, los siete mapas del post-rock (Godspeed, Tortoise, Mogwai, Slint, Talk Talk, Mono y Explosions in the Sky; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
 >
 > El post-rock está publicado completo: **167 bandas y 470 discos**, con la aprobación de Yoana. La última tanda sumó lo que tiene voz y el ambient (33 bandas y 72 discos).
 >
@@ -158,7 +156,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 - **Los tres primeros:** `datos/post-rock/mapas/` (`godspeed`, `tortoise`, `mogwai`), con 17 discos cada uno. Los discos, las uniones y las frases son de Yoana; todo coincidió con las fichas.
 - **Segunda tanda, en revisión:** `slint` (17 discos), `talk-talk` (10, tres del jazz), `mono` (16) y `explosions-in-the-sky` (15). Todas las uniones coinciden con las fichas.
-  - **Dos frases ajustadas, a aprobar por Yoana:** decían del disco lo que la ficha dice de un solo tema, y ahora lo nombran: "The Seasons Reverse" en *Camoufleur* y "The Mighty Rio Grande" en *This Will Destroy You*.
+  - **Dos frases ajustadas, aprobadas por Yoana:** decían del disco lo que la ficha dice de un solo tema, y ahora lo nombran: "The Seasons Reverse" en *Camoufleur* y "The Mighty Rio Grande" en *This Will Destroy You*.
   - **Ficha para revisar:** *Vespertine* dice que no hay batería, pero acredita a Robi Gonzalez en batería.
   - **Una línea de un solo disco** ocupa todo el renglón: la flecha llega a la última columna y la unión y la frase se leen también en el celular.
   - **Una banda como crédito:** en *Palmless Prayer* une "Mono", que figura así en la ficha y también en la producción del disco del centro. En "Seguí a un músico" cuenta en los discos que firma y lleva a su ficha.
