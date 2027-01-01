@@ -216,6 +216,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Corregidas con fuente:** *Money Jungle* (17/9/1962), *Duke Ellington & John Coltrane* (26/9/1962) y *The Amazing Bud Powell, Vol. 1* (8/8/1949 y 1/5/1951).
 - **Pista para completar:** en unas veinte fichas el comentario ya nombra el año real (*Aura*, grabado en 1985; *Bags' Groove*, en 1954; *Extensions*, en 1970; *Search for the New Land*, en 1964; *You Must Believe in Spring*, en 1977). Al cargar `detalle` con su fuente, la fecha aparece sola.
 - **Para revisar:** la ficha de Bud Powell pone su etapa "Bebop" en 1956-1956, que es el año de ese disco.
+- **De paso:** en los mapas de Slint y Talk Talk, *Systems/Layers* y *///Codename…* perdían el final en el celular. Ahora un título puede bajar de renglón después de una barra.
 - **Prueba:** `probar:sitio` comprueba la regla ficha por ficha, en los dos géneros.
 
 ### Mapas siguientes
