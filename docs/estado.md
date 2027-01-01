@@ -2,12 +2,11 @@
 
 Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **PARA APROBAR (rama local `mapas-jazz-5`, sin subir):** los mapas de Keith Jarrett, Charlie Haden, Alice Coltrane y Bill Frisell, la regla de los rótulos y tres links de Spotify. El detalle está en "Quinta tanda de mapas del jazz".
->
 > **LO QUE SIGUE:** los mapas de Geri Allen, Esperanza Spalding, Blue Note y ECM, solo con el pedido de Yoana.
 >
 > **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
+> - **Quinta tanda de mapas del jazz:** Keith Jarrett, Charlie Haden, Alice Coltrane y Bill Frisell; la regla de los rótulos, tres links de Spotify y los músicos que faltaban en *Liberation Music Orchestra* y *Journey in Satchidananda*. El detalle está en "Quinta tanda de mapas del jazz".
 > - **Cuarta tanda de mapas del jazz:** Ornette Coleman, Wayne Shorter, Art Blakey y Herbie Hancock; quince fechas de grabación con fuente, la etapa "Bebop" de Bud Powell y la ficha de *Life Time*. El detalle está en "Cuarta tanda de mapas del jazz".
 > - **Más mapas del jazz:** Ellington, Parker y Dizzy, las voces y Rollins, con el link de *Jim Hall Live!*. El detalle está en "Tercera tanda de mapas del jazz".
 > - **Fechas de grabación:** si el año de grabación es el de edición repetido, sin comprobar, la ficha dice solo "Editado". Ver "Cuándo se muestra la grabación" en [modelo-de-datos.md](modelo-de-datos.md) y "Fechas de grabación" más abajo.
@@ -222,19 +221,19 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Prueba:** `mapas-jazz.mjs` con `MAPA=ornette,shorter` y `MAPA=blakey,hancock`. Como mucho dos pruebas de navegador a la vez: con más, la computadora se queda sin memoria y aparecen fallas falsas.
 - **En línea:** `previo/pruebas/publicado-jazz-4.mjs` comprueba los cuatro mapas, las fechas, *Life Time* y Bud Powell en el sitio publicado.
 
-### Quinta tanda de mapas del jazz (1/1/2027, para aprobar)
+### Quinta tanda de mapas del jazz (1/1/2027, publicada)
 
 - **Los cuatro:** `keith-jarrett` (13 discos), `charlie-haden` y `alice-coltrane` (14 cada uno) y `bill-frisell` (15). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas.
 - **Regla de los rótulos** (de Yoana): hasta cuatro músicos en común, van todos; con más, tres "y otros". Está en [modelo-de-datos.md](modelo-de-datos.md), y la construcción la controla en el jazz. Los del post-rock quedaron como estaban.
 - **Doce rótulos viejos completados:** siete de Ellington y uno en los de Blakey, Shorter, Miles Davis, Hugo Fattoruso y Rollins. En esta tanda cambió uno, el de *Expression*: los dos discos comparten cinco músicos, y dice "John Coltrane, Alice Coltrane, Sanders y otros".
 - **Nombres enteros:** "Alice Coltrane" va entera en todo su mapa, para no confundirla con John. En *Fingers* dice "Hugo, Osvaldo, Thielmann y Amaro", como en el resto del mapa de Fattoruso.
 - **Links de Spotify:** aparecieron tres. *Naked City* (26 temas), *Steal Away* (lo confirma MusicBrainz) y *Masada: Alef*, que ahí se llama *MASADA 1* (1994, los mismos once temas). *Turiya Sings* no está: figura solo *Kirtan: Turiya Sings*, de 2021, que es otra versión. Su botón dice "Buscar en Spotify".
-- **Para que Yoana decida:** tres fichas tienen el personal incompleto frente a Wikipedia, y eso deja cortos algunos rótulos. No se tocaron.
-  - *Liberation Music Orchestra*: faltan Perry Robinson, Michael Mantler, Roswell Rudd y Howard Johnson. Con ellos, el rótulo de *Escalator over the Hill* pasaría a terminar en "y otros", y el de *The Third World* sumaría a Rudd.
-  - *Journey in Satchidananda*: falta Majid Shabazz, que también toca en *Thembi*.
-  - *Universal Consciousness*: "Tulsi" (tanpura) puede ser Tulsi Sen Gupta, de *Journey in Satchidananda*. Falta una fuente que lo diga.
+- **Músicos completados** (Wikipedia): en *Liberation Music Orchestra*, Perry Robinson, Michael Mantler, Roswell Rudd y Howard Johnson; en *Journey in Satchidananda*, Majid Shabazz. Ninguno tiene ficha. Cambiaron tres rótulos: *The Third World*, *Escalator over the Hill* y *Thembi*. En los mapas de Ornette y John Coltrane no cambió ninguno.
+- **"Tulsi"**, en *Universal Consciousness*, queda como está (decisión de Yoana). Puede ser Tulsi Sen Gupta, sin una fuente que lo diga.
+- **"Vol. 1" no se separa** en los títulos de los mapas (`tituloDe`, en `scripts/mapas.mjs`).
 - **Estilo:** entre 1000 y 1199 px de ancho, en un mapa con rótulos largos la tapa descuenta los 10 px de más que ocupa el título de cada línea. El de Jarrett se pasaba 34 px del alto de la pantalla.
 - **Prueba:** `mapas-jazz.mjs` con `MAPA=jarrett`, `haden`, `alice` y `frisell`, de a dos a la vez. `previo/huellas.mjs` compara el sitio con una versión anterior en dos segundos, sin copiar la carpeta.
+- **En línea:** `previo/pruebas/publicado-jazz-5.mjs` comprueba los cuatro mapas, los rótulos, los links y las dos fichas en el sitio publicado.
 
 ### Fechas de grabación (1/1/2027, publicado)
 
@@ -257,7 +256,8 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 Orden pedido por Yoana el 30/12/2026. **Ella pasa los discos y las líneas de cada uno; no empezar sin su pedido.**
 
 1. **Jazz:** Geri Allen, Esperanza Spalding, Blue Note y ECM.
-2. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
+2. **Después de los mapas** (pedido de Yoana, 1/1/2027; no empezar sin su pedido): Revisar las fichas del jazz con músicos de menos: pasó en *Life Time*, *Liberation Music Orchestra* y *Journey in Satchidananda*. Comparar en forma automática con la fuente citada y pasar la lista antes de corregir.
+3. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
 
 ### Mapas siguientes del jazz
 

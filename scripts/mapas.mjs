@@ -41,7 +41,8 @@ export const rotuloDe = p => [p.rotulo || lista(p.musicos || []), ...ROLES.flatM
 const OTROS = ' y otros';
 export const MAX_NOMBRES = 4;
 // En el mapa hay poco lugar: un título muy largo puede llevar una forma corta.
-export const tituloDe = p => p.corto || p.d.titulo;
+// "Vol. 1" no se separa: si no entra, baja entero al segundo renglón.
+export const tituloDe = p => (p.corto || p.d.titulo).replace(/\b(Vols?\.) (?=\S)/g, '$1\u00a0');
 
 // Devuelve la lista de errores: si hay alguno, la construcción frena.
 export function revisarMapa(m, g, generos = [g]) {

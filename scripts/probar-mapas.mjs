@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { cargarGenero, cargarGeneros, RAIZ } from './datos.mjs';
-import { revisarMapa, personasDelMapa, puntosDelMapa, rotuloDe } from './mapas.mjs';
+import { revisarMapa, personasDelMapa, puntosDelMapa, rotuloDe, tituloDe } from './mapas.mjs';
 import { tapaDisco, componerTitulo, PORTADA } from './tapas.mjs';
 
 let fallas = 0;
@@ -33,6 +33,7 @@ frena(m => { m.lineas[0].discos[0].disco = 'nefertiti'; }, 'está dos veces', 'u
 frena(m => { delete m.musico; m.musicos = ['miles', 'no-existe']; }, 'músico inexistente: no-existe', 'una ficha de un mapa compartido no existe');
 frena(m => { delete m.musico; m.musicos = ['miles', 'coltrane']; }, 'ya tiene el mapa john-coltrane', 'una ficha queda con dos mapas');
 frena(m => { m.musicos = ['miles', 'gillespie']; }, 'reemplaza a "musico"', 'un mapa dice musico y musicos');
+ok(tituloDe({ d: { titulo: 'Standards, Vol. 1' } }) === 'Standards, Vol.\u00a01', 'en los títulos, "Vol. 1" no se separa');
 frena(m => { m.lineas = []; }, 'al menos una línea', 'no hay líneas');
 for (const [id, n] of [['hugo-fattoruso', 15], ['bebo-valdes', 14], ['john-coltrane', 16], ['thelonious-monk', 15], ['bill-evans', 13], ['charles-mingus', 14], ['duke-ellington', 15], ['parker-gillespie', 14], ['las-voces', 14], ['sonny-rollins', 14], ['ornette-coleman', 14], ['wayne-shorter', 14], ['art-blakey', 13], ['herbie-hancock', 14], ['keith-jarrett', 13], ['charlie-haden', 14], ['alice-coltrane', 14], ['bill-frisell', 15]]) ok(idsDelMapa(g.mapas.find(m => m.id === id)).length === n, `el mapa ${id} tiene ${n} discos`);
 ok(personasDelMapa(g.mapas.find(m => m.id === 'bebo-valdes'), g).get('cachao').discos.length === 2, 'Cachao e Israel "Cachao" López son una sola persona');
