@@ -35,10 +35,17 @@ frena(m => { delete m.musico; m.musicos = ['miles', 'coltrane']; }, 'ya tiene el
 frena(m => { m.musicos = ['miles', 'gillespie']; }, 'reemplaza a "musico"', 'un mapa dice musico y musicos');
 ok(tituloDe({ d: { titulo: 'Standards, Vol. 1' } }) === 'Standards, Vol.\u00a01', 'en los títulos, "Vol. 1" no se separa');
 frena(m => { m.lineas = []; }, 'al menos una línea', 'no hay líneas');
-for (const [id, n] of [['hugo-fattoruso', 15], ['bebo-valdes', 14], ['john-coltrane', 16], ['thelonious-monk', 15], ['bill-evans', 13], ['charles-mingus', 14], ['duke-ellington', 15], ['parker-gillespie', 14], ['las-voces', 14], ['sonny-rollins', 14], ['ornette-coleman', 14], ['wayne-shorter', 14], ['art-blakey', 13], ['herbie-hancock', 14], ['keith-jarrett', 13], ['charlie-haden', 14], ['alice-coltrane', 14], ['bill-frisell', 15]]) ok(idsDelMapa(g.mapas.find(m => m.id === id)).length === n, `el mapa ${id} tiene ${n} discos`);
+for (const [id, n] of [['hugo-fattoruso', 15], ['bebo-valdes', 14], ['john-coltrane', 16], ['thelonious-monk', 15], ['bill-evans', 13], ['charles-mingus', 14], ['duke-ellington', 15], ['parker-gillespie', 14], ['las-voces', 14], ['sonny-rollins', 14], ['ornette-coleman', 14], ['wayne-shorter', 14], ['art-blakey', 13], ['herbie-hancock', 14], ['keith-jarrett', 13], ['charlie-haden', 14], ['alice-coltrane', 14], ['bill-frisell', 15], ['geri-allen', 12], ['esperanza-spalding', 14], ['blue-note', 15], ['ecm', 15]]) ok(idsDelMapa(g.mapas.find(m => m.id === id)).length === n, `el mapa ${id} tiene ${n} discos`);
 ok(personasDelMapa(g.mapas.find(m => m.id === 'bebo-valdes'), g).get('cachao').discos.length === 2, 'Cachao e Israel "Cachao" López son una sola persona');
 ok(personasDelMapa(g.mapas.find(m => m.id === 'hugo-fattoruso'), g).get('ofattoruso').discos.length === 5, 'Osvaldo Fattoruso es uno solo, también donde figuraba como George o Jorge Osvaldo');
 ok(personasDelMapa(miles, g).get('Jimmy Cobb').discos.length === 5, 'Jimmy Cobb, sin ficha, se reconoce en sus 5 discos del mapa');
+
+// Los sellos: página propia, con presentación y fuentes, y todos sus discos son del sello.
+for (const [id, sello] of [['blue-note', 'Blue Note'], ['ecm', 'ECM']]) {
+  const m = g.mapas.find(x => x.id === id), ajenos = puntosDelMapa(m, g).filter(p => p.d.sello !== sello).map(p => p.clave);
+  ok(!ajenos.length, `todos los discos del mapa ${id} son de ${sello}${ajenos.length ? `: ${ajenos}` : ''}`);
+  for (const campo of ['presentacion', 'respaldo']) { const c = structuredClone(m); delete c[campo]; ok(revisarMapa(c, g).some(e => e.includes('sin ficha, necesita')), `frena si a ${id} le falta "${campo}"`); }
+}
 
 const esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 // Los mapas del post-rock: uniones por producción o grabación, discos de otro género y formas cortas.

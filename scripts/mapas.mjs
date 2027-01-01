@@ -58,6 +58,8 @@ export function revisarMapa(m, g, generos = [g]) {
     const otro = g.mapas.find(x => x.id !== m.id && fichasDe(x).includes(id));
     if (otro) err(`la ficha "${id}" ya tiene el mapa ${otro.id}`);
   }
+  // Sin ficha, el mapa tiene página propia: necesita contar qué es y de dónde sale.
+  if (!fichasDe(m).length && (!m.presentacion?.trim() || !m.respaldo?.length)) err('sin ficha, necesita "presentacion" y "respaldo"');
   if (!m.inicio?.disco || !Array.isArray(m.lineas) || !m.lineas.length) { err('necesita un disco de inicio y al menos una línea'); return errores; }
 
   const puntos = m.lineas.every(l => Array.isArray(l.discos)) ? puntosDelMapa(m, g, generos) : [];

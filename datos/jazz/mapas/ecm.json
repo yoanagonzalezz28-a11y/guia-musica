@@ -1,0 +1,161 @@
+{
+  "id": "ecm",
+  "titulo": "ECM",
+  "presentacion": "Nació en Múnich en 1969. Su productor, Manfred Eicher, le dio un sonido propio: mucho espacio, resonancia y silencio. Ahí el jazz se cruza con la música nórdica, la de cámara y la de otros continentes.",
+  "respaldo": [
+    {
+      "fuente": "wp-ecm",
+      "acceso": "completa",
+      "aporta": "Fundado en Múnich en 1969 por Manfred Eicher, Karl Egger y Manfred Scheffner. Publica jazz, música clásica y música de otros continentes."
+    },
+    {
+      "fuente": "ecm-historia",
+      "acceso": "completa",
+      "aporta": "Eicher, productor del sello desde 1969. Un sonido transparente y rico en armónicos, aunque el sello aclara que no hay un único \"sonido ECM\". Proyectos entre géneros y culturas, como Codona y *Officium*."
+    },
+    {
+      "fuente": "downbeat-ecm-50",
+      "acceso": "completa",
+      "aporta": "Eicher cuenta que con sus ingenieros desarrolló \"un sonido, y un aprecio por el espacio y el silencio\"."
+    },
+    {
+      "fuente": "gioia-ecm",
+      "acceso": "completa",
+      "aporta": "Ted Gioia sobre el nuevo sonido nórdico que llegó con Jan Garbarek, y sobre el clima de música de cámara que se asocia al sello."
+    }
+  ],
+  "inicio": {
+    "disco": "belonging",
+    "etiqueta": "Empezá por acá",
+    "texto": "Un saxo nórdico y una base que flota. De acá salen cuatro caminos."
+  },
+  "lineas": [
+    {
+      "nombre": "Keith Jarrett",
+      "discos": [
+        {
+          "disco": "facing-you",
+          "musicos": [
+            "Keith Jarrett"
+          ],
+          "frase": "Ocho piezas de piano solo, antes de los grandes conciertos."
+        },
+        {
+          "disco": "koln-concert",
+          "musicos": [
+            "Keith Jarrett"
+          ],
+          "frase": "Más de una hora improvisada en un piano en mal estado."
+        },
+        {
+          "disco": "standards-vol-1",
+          "musicos": [
+            "Keith Jarrett"
+          ],
+          "frase": "Jarrett en trío: estándares como si fueran nuevos."
+        }
+      ]
+    },
+    {
+      "nombre": "Jan Garbarek",
+      "discos": [
+        {
+          "disco": "witchi-tai-to",
+          "musicos": [
+            "Jan Garbarek",
+            "Palle Danielsson",
+            "Jon Christensen"
+          ],
+          "rotulo": "Garbarek, Danielsson y Christensen",
+          "frase": "Garbarek con la misma base y el piano de Bobo Stenson."
+        },
+        {
+          "disco": "dis",
+          "musicos": [
+            "Jan Garbarek"
+          ],
+          "frase": "Saxo, guitarra y un arpa que toca el viento."
+        },
+        {
+          "disco": "officium",
+          "musicos": [
+            "Jan Garbarek"
+          ],
+          "frase": "El saxo improvisa sobre canto medieval, en un monasterio."
+        }
+      ]
+    },
+    {
+      "nombre": "Eberhard Weber y Bill Frisell",
+      "discos": [
+        {
+          "disco": "solstice",
+          "musicos": [
+            "Jan Garbarek",
+            "Jon Christensen"
+          ],
+          "rotulo": "Garbarek y Christensen",
+          "frase": "Towner junta a Garbarek, Weber y Christensen."
+        },
+        {
+          "disco": "yellow-fields",
+          "musicos": [
+            "Eberhard Weber",
+            "Jon Christensen"
+          ],
+          "rotulo": "Weber y Christensen",
+          "frase": "Weber y Christensen: melodías largas y luminosas."
+        },
+        {
+          "disco": "later-that-evening",
+          "musicos": [
+            "Eberhard Weber"
+          ],
+          "frase": "Weber con un joven Bill Frisell en la guitarra."
+        },
+        {
+          "disco": "in-line",
+          "musicos": [
+            "Bill Frisell"
+          ],
+          "frase": "El primero de Frisell: una guitarra que respira."
+        }
+      ]
+    },
+    {
+      "nombre": "Brasil y el mundo",
+      "discos": [
+        {
+          "disco": "sol-do-meio-dia",
+          "musicos": [
+            "Jan Garbarek"
+          ],
+          "frase": "Egberto Gismonti y el Amazonas, con Garbarek y Naná."
+        },
+        {
+          "disco": "danca-das-cabecas",
+          "musicos": [
+            "Egberto Gismonti",
+            "Naná Vasconcelos"
+          ],
+          "rotulo": "Gismonti y Vasconcelos",
+          "frase": "Gismonti y Naná solos: dos chicos perdidos en la selva."
+        },
+        {
+          "disco": "codona",
+          "musicos": [
+            "Naná Vasconcelos"
+          ],
+          "frase": "Naná con Don Cherry y Collin Walcott: varios continentes."
+        },
+        {
+          "disco": "travels",
+          "musicos": [
+            "Naná Vasconcelos"
+          ],
+          "frase": "Naná en la ruta con el grupo de Pat Metheny."
+        }
+      ]
+    }
+  ]
+}

@@ -1052,8 +1052,11 @@ construir.mapa = m => {
   const ruta = URL.mapa(m);
   const ctx = nuevoContexto(ruta);
   pagina(ruta, ctx, {
-    titulo: `Mapa de ${m.titulo}`, descripcion: `Los discos de ${m.titulo} y los que salen de ahí, unidos por los músicos que comparten.`,
-    cuerpo: `<header class="encabezado" style="--largo:${largoTitular(m.titulo)}"><h1>${esc(m.titulo)}</h1></header>${mapaDeConexiones(ctx, m)}`,
+    titulo: `Mapa de ${m.titulo}`, descripcion: m.presentacion,
+    cuerpo: `<header class="encabezado" style="--largo:${largoTitular(m.titulo)}"><h1>${esc(m.titulo)}</h1></header>
+      <div class="lectura bloque"><p class="entrada">${ctx.texto(m.presentacion)}</p></div>
+      ${mapaDeConexiones(ctx, m)}
+      ${fuentesPlegadas(ctx, { respaldo: bloqueRespaldo(m), cotejado: false })}`,
   });
 };
 

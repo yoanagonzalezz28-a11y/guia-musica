@@ -3,7 +3,7 @@
 Actualizado el 2026-11-15 con `npm run spotify`.
 
 - **Dudosos, para revisar:** 0 (0 alta, 0 media, 0 baja). No se aplicaron.
-- **Sin aparecer:** 161 (49 alta, 111 media, 1 baja).
+- **Sin aparecer:** 158 (48 alta, 109 media, 1 baja).
 - **En YouTube, en el canal oficial del sello (YouTube Music):** 17. Son discos de importancia alta que no están en Spotify; el botón dice "YouTube".
 
 Cómo se buscó: por artista y título, con variantes (sin subtítulo, con el título original, sin los agregados de las reediciones) y con el nombre del líder cuando el crédito es de un grupo.
@@ -67,7 +67,6 @@ Para aprobar uno, alcanza con decir cuál. El motivo explica por qué no se apli
 | Pilgrimage | Michael Brecker | 2007 | Alta | disco clave de Michael Brecker |
 | Vigilia | Juan Cruz de Urquiza Cuarteto | 2007 | Alta | disco clave de Juan Cruz de Urquiza |
 | Letieres Leite & Orkestra Rumpilezz | Letieres Leite & Orkestra Rumpilezz | 2009 | Alta | disco clave de Letieres Leite |
-| The Mosaic Project | Terri Lyne Carrington | 2011 | Alta | disco clave de Terri Lyne Carrington |
 | Ḿbọ̀kọ́ | David Virelles | 2014 | Alta | disco clave de David Virelles |
 | Aspiration | Satoko Fujii | 2017 | Alta | disco clave de Satoko Fujii |
 | Móvil | Juan Pablo Chapital | 2024 | Alta | disco clave de Juan Pablo Chapital |
@@ -128,7 +127,6 @@ Para aprobar uno, alcanza con decir cuál. El motivo explica por qué no se apli
 | Mellow Dream | Ryo Fukui | 1977 | Media | esencial de Ryo Fukui |
 | Sorrow, Tears and Blood | Fela Kuti | 1977 | Media | esencial de Fela Kuti |
 | The Great Jazz Trio at the Village Vanguard | Hank Jones | 1977 | Media | esencial de Hank Jones |
-| Codona | Codona | 1979 | Media | esencial de Naná Vasconcelos |
 | Daydream | Terumasa Hino | 1980 | Media | esencial de Terumasa Hino |
 | Outubro | Azimuth | 1980 | Media | esencial de Azimuth |
 | Winter Moon | Art Pepper | 1980 | Media | esencial de Art Pepper |
@@ -143,7 +141,6 @@ Para aprobar uno, alcanza con decir cuál. El motivo explica por qué no se apli
 | Acoustic Moments | Biréli Lagrène | 1991 | Media | esencial de Biréli Lagrène |
 | As Serenity Approaches | Marcus Roberts | 1991 | Media | esencial de Marcus Roberts |
 | The Blessing | Gonzalo Rubalcaba | 1991 | Media | esencial de Gonzalo Rubalcaba |
-| The Nurturer | Geri Allen | 1991 | Media | esencial de Geri Allen |
 | A Joyful Noise unto the Creator | Galliano | 1992 | Media | esencial de Galliano |
 | Black Hope | Terence Blanchard | 1993 | Media | esencial de Terence Blanchard |
 | Live at the North Sea Jazz Festival '92 | The Rosenberg Trio | 1993 | Media | esencial de Stochelo Rosenberg |

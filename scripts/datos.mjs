@@ -430,6 +430,8 @@ export function validar(g, fuentes, generos = [g]) {
 
   // Mapas de conexiones: frena si dos discos seguidos no comparten ningún músico.
   g.mapas.forEach(m => errores.push(...revisarMapa(m, g, generos)));
+  // Los que tienen página propia (sellos) citan sus fuentes, como una ficha.
+  g.mapas.filter(m => m.respaldo).forEach(m => revisarRespaldo(`mapa ${m.id}`, m));
 
   return { errores, avisos };
 }

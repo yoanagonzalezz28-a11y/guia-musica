@@ -2,7 +2,9 @@
 
 Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **LO QUE SIGUE:** los mapas de Geri Allen, Esperanza Spalding, Blue Note y ECM, solo con el pedido de Yoana.
+> **PARA APROBAR (1/1/2027):** la sexta y última tanda de mapas del jazz (Geri Allen, Esperanza Spalding, Blue Note y ECM), en la rama local `mapas-jazz-6`, sin publicar. El detalle está en "Sexta tanda de mapas del jazz".
+>
+> **Con esto quedan hechos todos los mapas de la lista.** Lo que sigue, solo con el pedido de Yoana, es revisar las fichas del jazz con músicos de menos (ver "Mapas siguientes").
 >
 > **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
@@ -22,13 +24,13 @@ Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a1
 >
 > 1. **Playlists:** la general ya existe (el link lo pasó Yoana) y tiene su botón en la portada. **Las playlists por sonido no se hacen por ahora.** La lista con los temas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se usó la API de Spotify.
 > 2. **Para que Yoana revise:** 43 bandas de sonido dudoso, al escucharlas ([post-rock-sin-confirmar.md](post-rock-sin-confirmar.md)). Para Establecer un Río quedó anotada para investigar, sin cargar ([post-rock-lista.md](post-rock-lista.md)).
-> 3. **Sigue:** los mapas del jazz de Geri Allen, Esperanza Spalding, Blue Note y ECM (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
+> 3. **Mapas del jazz:** están hechos todos los de la lista (ver "Mapas siguientes").
 
 ## Para arrancar el post-rock
 
 El jazz está publicado completo, con el diseño nuevo; los pendientes están en "Qué falta". **Empezar solo con el pedido de Yoana**, que lo pasa aparte; lo que diga ese pedido manda sobre esta lista.
 
-- **Orden acordado:** post-rock → mapas siguientes del jazz (ver "Mapas siguientes del jazz") → mapa general. Los climas están cancelados, en jazz y en post-rock.
+- **Orden acordado:** post-rock → mapas siguientes del jazz (hechos) → mapa general. Los climas están cancelados, en jazz y en post-rock.
 - **Forma de trabajo:** en una rama, frenar al final de cada etapa con la vista previa y no subir a `main` sin su aprobación.
 - **Dónde está (29/12/2026):** las partes 1 y 2 están publicadas, con la lista completa: 167 bandas y 470 discos ([post-rock-lista.md](post-rock-lista.md)). Lo dudoso está en [post-rock-sin-confirmar.md](post-rock-sin-confirmar.md).
 - **Sonidos, etapas y escenas (28/12/2026):** reemplazan a las corrientes en todo el género, con la aprobación de Yoana. Hay diez sonidos (la entrada principal, y lo que sigue "Tu camino"), cinco etapas y cinco escenas. La tabla completa y las bandas dudosas, para revisar al escucharlas, están en [post-rock-sonidos.md](post-rock-sonidos.md). La asignación se corrige en `.avance/post-rock/sonidos/sonidos.mjs`; después van `cargar.mjs`, `tabla.mjs` y `lista/generar.mjs`.
@@ -95,7 +97,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 | Regiones | 15 |
 | Músicos y grupos | 523 (378 con link de artista en Spotify) |
 | Discos | 2027 (54 recopilaciones) |
-| Discos con link exacto de Spotify | 1823 |
+| Discos con link exacto de Spotify | 1826 |
 | Discos con portada real | 1806 |
 | Discos con lista de temas (MusicBrainz) | 863 |
 | Reseñas extensas | 19 |
@@ -103,7 +105,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 | Comparaciones | 3: bebop y hard bop, cool y hard bop, modal y free |
 | Podcasts | 8 programas, 53 episodios, todos con link exacto de Spotify |
 | Fichas audiovisuales | 45 (películas, documentales, series, conciertos y videos de canales oficiales) |
-| Fuentes registradas | 1034 |
+| Fuentes registradas (con las del post-rock) | 2038 |
 | Discos con personal completo (cuenta del 12/12, antes de la etapa previa) | 1189 (476 dicen en qué temas toca cada músico) |
 | Mujeres con ficha (cuenta del 12/12, antes de la etapa previa) | 49 de 379 músicos individuales (12,9 %) |
 
@@ -235,6 +237,22 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Prueba:** `mapas-jazz.mjs` con `MAPA=jarrett`, `haden`, `alice` y `frisell`, de a dos a la vez. `previo/huellas.mjs` compara el sitio con una versión anterior en dos segundos, sin copiar la carpeta.
 - **En línea:** `previo/pruebas/publicado-jazz-5.mjs` comprueba los cuatro mapas, los rótulos, los links y las dos fichas en el sitio publicado.
 
+### Sexta tanda de mapas del jazz (1/1/2027, para aprobar)
+
+Es la última de la lista. Está en la rama local `mapas-jazz-6`.
+
+- **Los cuatro:** `geri-allen` (12 discos), `esperanza-spalding` (14), `blue-note` y `ecm` (15 cada uno). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas.
+- **Páginas de los sellos:** `jazz/mapas/blue-note/` y `jazz/mapas/ecm/`, con título, presentación, mapa y fuentes. Son los primeros mapas sin ficha de músico: la construcción frena si les falta la presentación o las fuentes. En la portada van al final de la sección "Mapas", después de los músicos.
+- **Sellos comprobados:** los 15 discos de cada mapa son del sello que corresponde. Lo controla `probar:mapas`.
+- **Presentación de Blue Note:** Nueva York, 1939, confirmado en Wikipedia. Hubo otro fundador, Max Margulis, que no se nombra.
+- **Presentación de ECM:** Múnich, 1969, confirmado por el sello y DownBeat. El espacio y el silencio están en DownBeat; lo nórdico y la música de cámara, en Ted Gioia. "Resonancia" tiene apoyo solo aproximado, y el propio sello dice que no hay un único "sonido ECM".
+- **Rótulos:** se completó uno, el de *12 Little Spells*, con Matthew Stevens. Su ficha lo llamaba "Matt Stevens"; es la misma persona.
+- **Links de Spotify:** aparecieron *Codona* (los mismos cinco temas), *The Mosaic Project* (catorce) y *The Nurturer* (nueve). *Twenty One* no está: dice "Buscar en Spotify". En *Dança das Cabeças* el botón dice "YouTube", que es adonde lleva.
+- **Tapa de *Black Hope*:** sigue sin aparecer. MusicBrainz tiene una sola edición, sin imágenes. Queda la de reemplazo.
+- **Títulos acortados:** *Money Jungle*, *Songwrights Apothecary Lab*, *New Standards Vol. 1* y *Back at the Chicken Shack*. Los demás van enteros.
+- **Anotado, sin tocar:** la ficha de *Codona* no nombra a Collin Walcott, que toca sitar y tabla; la de *Twenty One* tiene el crédito "Geri Allen Trio", de músico; y *The Nurturer* lista a Kenny Garrett entre los integrantes, sin decir que es invitado. Entran en la revisión de fichas.
+- **Prueba:** `mapas-jazz.mjs` con `MAPA=geri-allen`, `esperanza`, `blue-note` y `ecm`, de a dos a la vez, y `paginas-sellos.mjs` para las dos páginas enteras.
+
 ### Fechas de grabación (1/1/2027, publicado)
 
 - **El problema:** en 1487 fichas del jazz el año de grabación era el de edición repetido. En el post-rock pasa en 294: el cargador lo copiaba cuando faltaba. Los datos siguen ahí; cambió solo lo que se muestra.
@@ -253,15 +271,14 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 ### Mapas siguientes
 
-Orden pedido por Yoana el 30/12/2026. **Ella pasa los discos y las líneas de cada uno; no empezar sin su pedido.**
+**Con la sexta tanda quedan hechos todos los mapas de la lista** (los cuatro últimos, para aprobar).
 
-1. **Jazz:** Geri Allen, Esperanza Spalding, Blue Note y ECM.
-2. **Después de los mapas** (pedido de Yoana, 1/1/2027; no empezar sin su pedido): Revisar las fichas del jazz con músicos de menos: pasó en *Life Time*, *Liberation Music Orchestra* y *Journey in Satchidananda*. Comparar en forma automática con la fuente citada y pasar la lista antes de corregir.
-3. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
+1. **Después de los mapas** (pedido de Yoana, 1/1/2027; no empezar sin su pedido): Revisar las fichas del jazz con músicos de menos: pasó en *Life Time*, *Liberation Music Orchestra*, *Journey in Satchidananda* y *Codona*. Comparar en forma automática con la fuente citada y pasar la lista antes de corregir.
+2. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
 
 ### Mapas siguientes del jazz
 
-La lista completa, por tandas. El orden de "Mapas siguientes" manda sobre este. El de Miles Davis ya está publicado.
+La lista completa, toda hecha. También está el de Miles Davis, que fue el primero.
 
 1. **De dónde viene:** Duke Ellington; Charlie Parker y Dizzy Gillespie (un solo mapa); las voces (Louis Armstrong, Billie Holiday y Ella Fitzgerald).
 2. **Los modernos:** Thelonious Monk, Sonny Rollins, John Coltrane, Charles Mingus, Bill Evans y Ornette Coleman.
@@ -350,7 +367,7 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
 
 1. **Discos sin id de MusicBrainz:** elegir entre los candidatos de los dudosos en [sin-musicbrainz.md](sin-musicbrainz.md). Cada uno que se aprueba puede sumar portada y temas.
    - 30 discos, casi todos rioplatenses, tienen el año tomado de Spotify porque no aparecen en MusicBrainz, y 24 tienen el personal tomado a mano de los créditos de Spotify. La ficha lo dice; conviene buscarles otra fuente.
-2. **Los que no aparecen en Spotify:** 161 (49 de importancia alta, que tampoco están en YouTube Music). Los de importancia media y baja quedan con la búsqueda de Spotify.
+2. **Los que no aparecen en Spotify:** 158 (48 de importancia alta, que tampoco están en YouTube Music). Los de importancia media y baja quedan con la búsqueda de Spotify.
 3. **Terminar de pulir las reseñas:**
    - Quedan unas 174 con una repetición más leve entre la primera y la segunda frase. Algunas todavía repiten, como *We Three* o *Plenty, Plenty Soul*, y otras están bien.
    - Estas 12 tienen dos frases porque falta un dato particular seguro: *Son dos*, *El jardín de Ordóñez*, *Turista*, *Cajita de música*, *La cocina magnética*, *Gonzalo Levin Octeto*, *Into Forever*, *Characters*, *Everyday, Everynight*, *Ravensburg*, *Downhill from Here* y *Live in Montreux 1987*.

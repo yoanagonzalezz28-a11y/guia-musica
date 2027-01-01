@@ -1,0 +1,148 @@
+{
+  "id": "blue-note",
+  "titulo": "Blue Note",
+  "presentacion": "Nació en Nueva York en 1939, de la mano de Alfred Lion, un alemán fanático del jazz. Francis Wolff sacaba las fotos, Rudy Van Gelder grababa y Reid Miles diseñaba las tapas. En los 50 y los 60 fue la casa del hard bop, y también les abrió la puerta a los más arriesgados.",
+  "respaldo": [
+    {
+      "fuente": "wp-blue-note",
+      "acceso": "completa",
+      "aporta": "Fundado en Nueva York en 1939 por Alfred Lion, que había escuchado jazz de chico en Berlín, y Max Margulis, que puso el dinero. Las fotos de Francis Wolff, las grabaciones de Rudy Van Gelder desde 1953 y las tapas de Reid Miles. El hard bop y, también, la vanguardia y el free."
+    }
+  ],
+  "inicio": {
+    "disco": "blue-train",
+    "etiqueta": "Empezá por acá",
+    "texto": "El único disco de Coltrane como líder para el sello. Tocá uno para seguir."
+  },
+  "lineas": [
+    {
+      "nombre": "Lee Morgan",
+      "discos": [
+        {
+          "disco": "moanin",
+          "musicos": [
+            "Lee Morgan"
+          ],
+          "frase": "Morgan con Art Blakey: pregunta y respuesta de iglesia."
+        },
+        {
+          "disco": "sidewinder",
+          "musicos": [
+            "Lee Morgan"
+          ],
+          "frase": "El éxito que le cambió el rumbo al sello."
+        },
+        {
+          "disco": "search-for-the-new-land",
+          "musicos": [
+            "Lee Morgan",
+            "Billy Higgins"
+          ],
+          "rotulo": "Morgan y Higgins",
+          "frase": "Morgan modal, guardado dos años por ese éxito."
+        }
+      ]
+    },
+    {
+      "nombre": "Del hard bop a la vanguardia",
+      "discos": [
+        {
+          "disco": "cool-struttin",
+          "musicos": [
+            "Paul Chambers",
+            "Philly Joe Jones"
+          ],
+          "rotulo": "Chambers y Jones",
+          "frase": "Chambers y Philly Joe con Sonny Clark, muy relajados."
+        },
+        {
+          "disco": "let-freedom-ring",
+          "musicos": [
+            "Jackie McLean"
+          ],
+          "frase": "El saxo de Jackie McLean empieza a soltarse."
+        },
+        {
+          "disco": "one-step-beyond",
+          "musicos": [
+            "Jackie McLean"
+          ],
+          "frase": "McLean mira al free, con vibráfono en lugar de piano."
+        },
+        {
+          "disco": "out-to-lunch",
+          "musicos": [
+            "Bobby Hutcherson",
+            "Tony Williams"
+          ],
+          "rotulo": "Hutcherson y Williams",
+          "frase": "Hutcherson y Williams con Eric Dolphy: vanguardia muy escrita."
+        }
+      ]
+    },
+    {
+      "nombre": "Órgano y guitarra",
+      "discos": [
+        {
+          "disco": "the-sermon",
+          "musicos": [
+            "Lee Morgan"
+          ],
+          "frase": "Veinte minutos de blues con Jimmy Smith y Lee Morgan."
+        },
+        {
+          "disco": "midnight-blue",
+          "musicos": [
+            "Kenny Burrell"
+          ],
+          "frase": "Kenny Burrell: blues nocturno con saxo y conga."
+        },
+        {
+          "disco": "back-at-the-chicken-shack",
+          "corto": "Back at the Chicken…",
+          "musicos": [
+            "Kenny Burrell",
+            "Stanley Turrentine"
+          ],
+          "rotulo": "Burrell y Turrentine",
+          "frase": "Smith, Burrell y Turrentine: soul jazz en estado puro."
+        }
+      ]
+    },
+    {
+      "nombre": "De los 60 a hoy",
+      "discos": [
+        {
+          "disco": "free-for-all",
+          "musicos": [
+            "Curtis Fuller"
+          ],
+          "frase": "Curtis Fuller con los Messengers y Wayne Shorter."
+        },
+        {
+          "disco": "speak-no-evil",
+          "musicos": [
+            "Wayne Shorter",
+            "Freddie Hubbard"
+          ],
+          "rotulo": "Shorter y Hubbard",
+          "frase": "Shorter al frente, con Freddie Hubbard."
+        },
+        {
+          "disco": "without-a-net",
+          "musicos": [
+            "Wayne Shorter"
+          ],
+          "frase": "Shorter vuelve al sello, cuatro décadas después."
+        },
+        {
+          "disco": "landmarks",
+          "musicos": [
+            "Brian Blade"
+          ],
+          "frase": "Brian Blade, su baterista, con grupo propio."
+        }
+      ]
+    }
+  ]
+}

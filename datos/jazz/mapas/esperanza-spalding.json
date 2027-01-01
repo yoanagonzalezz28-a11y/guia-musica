@@ -1,0 +1,143 @@
+{
+  "id": "esperanza-spalding",
+  "titulo": "Esperanza Spalding",
+  "musico": "esperanza",
+  "inicio": {
+    "disco": "esperanza",
+    "etiqueta": "Empezá por acá",
+    "texto": "Canta en tres idiomas mientras toca el contrabajo. Tocá un disco."
+  },
+  "lineas": [
+    {
+      "nombre": "Brasil",
+      "discos": [
+        {
+          "disco": "chamber-music-society",
+          "musicos": [
+            "Esperanza Spalding",
+            "Gretchen Parlato",
+            "Leo Genovese"
+          ],
+          "rotulo": "Spalding, Parlato y Genovese",
+          "frase": "Jazz y música de cámara, con Milton Nascimento de invitado."
+        },
+        {
+          "disco": "clube-da-esquina",
+          "musicos": [
+            "Milton Nascimento"
+          ],
+          "frase": "Milton y Lô Borges: un clásico de Minas Gerais."
+        },
+        {
+          "disco": "native-dancer",
+          "musicos": [
+            "Milton Nascimento"
+          ],
+          "frase": "Milton con Wayne Shorter, en portugués y en inglés."
+        }
+      ]
+    },
+    {
+      "nombre": "Wayne Shorter",
+      "discos": [
+        {
+          "disco": "songwrights-apothecary-lab",
+          "corto": "Songwrights…",
+          "musicos": [
+            "Esperanza Spalding",
+            "Leo Genovese"
+          ],
+          "rotulo": "Spalding y Genovese",
+          "frase": "Un laboratorio de canciones, con Shorter de invitado."
+        },
+        {
+          "disco": "speak-no-evil",
+          "musicos": [
+            "Wayne Shorter"
+          ],
+          "frase": "Shorter en los 60: melodías oscuras y sencillas."
+        },
+        {
+          "disco": "without-a-net",
+          "musicos": [
+            "Wayne Shorter"
+          ],
+          "frase": "Shorter casi a los ochenta, saltando sin red."
+        }
+      ]
+    },
+    {
+      "nombre": "Terri Lyne Carrington",
+      "discos": [
+        {
+          "disco": "the-mosaic-project",
+          "musicos": [
+            "Esperanza Spalding",
+            "Gretchen Parlato"
+          ],
+          "rotulo": "Spalding y Parlato",
+          "frase": "Un grupo de músicas del jazz. Spalding toca y canta."
+        },
+        {
+          "disco": "waiting-game",
+          "musicos": [
+            "Terri Lyne Carrington",
+            "Esperanza Spalding"
+          ],
+          "rotulo": "Carrington y Spalding",
+          "frase": "Rap y voces sobre la injusticia, con Spalding de invitada."
+        },
+        {
+          "disco": "new-standards-vol-1",
+          "corto": "New Standards…",
+          "musicos": [
+            "Terri Lyne Carrington",
+            "Matthew Stevens",
+            "Nicholas Payton"
+          ],
+          "rotulo": "Carrington, Stevens y Payton",
+          "frase": "Temas de compositoras, para ampliar el repertorio."
+        }
+      ]
+    },
+    {
+      "nombre": "Esperanza",
+      "discos": [
+        {
+          "disco": "junjo",
+          "musicos": [
+            "Esperanza Spalding"
+          ],
+          "frase": "El debut en trío, cantando sin letra."
+        },
+        {
+          "disco": "radio-music-society",
+          "musicos": [
+            "Esperanza Spalding"
+          ],
+          "frase": "El lado soul y funk, con big band."
+        },
+        {
+          "disco": "emily-s-d-evolution",
+          "musicos": [
+            "Esperanza Spalding",
+            "Corey King"
+          ],
+          "rotulo": "Spalding y King",
+          "frase": "Deja el contrabajo y se inventa un personaje."
+        },
+        {
+          "disco": "12-little-spells",
+          "musicos": [
+            "Esperanza Spalding",
+            "Justin Tyson",
+            "Corey King",
+            "Matthew Stevens"
+          ],
+          "rotulo": "Spalding, Tyson, King y Stevens",
+          "frase": "Doce canciones, una para cada parte del cuerpo."
+        }
+      ]
+    }
+  ]
+}
