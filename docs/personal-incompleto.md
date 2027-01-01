@@ -1,6 +1,6 @@
 # Discos con el personal incompleto
 
-Actualizado el 2026-12-27. Son 210 discos (73 de importancia alta, 132 media y 5 baja) en los que falta cargar el grupo; 8 ya tienen a una parte de los músicos. En el sitio no se muestra ningún aviso. Importancia alta quiere decir que es el disco clave de una etapa de un músico o un esencial de una corriente.
+Actualizado el 2027-01-01. Son 209 discos (73 de importancia alta, 131 media y 5 baja) en los que falta cargar el grupo; 7 ya tienen a una parte de los músicos. En el sitio no se muestra ningún aviso. Importancia alta quiere decir que es el disco clave de una etapa de un músico o un esencial de una corriente.
 
 El 27/12 se volvió a buscar en Wikipedia (inglés, castellano y portugués) y se empezó con MusicBrainz: se completaron 32 grupos y se marcaron 34 discos como solistas (`solista: true`), que ya no figuran acá. Se descartaron las páginas de otro disco con el mismo nombre (*Mongo*, *Sing, Sing, Sing* y *Toshiko Akiyoshi Trio*, entre otras).
 
@@ -125,7 +125,6 @@ Algunos de la lista también son discos solistas, pero todavía no hay una fuent
 | El Manisero | Bebo Valdés | 1960 | Media |
 | O Amor, o Sorriso e a Flor | João Gilberto | 1960 | Media |
 | 8 bitar Johansson | Jan Johansson | 1961 | Media |
-| Undercurrent | Bill Evans | 1962 | Media |
 | Le Monde musical de Baden Powell | Baden Powell | 1964 | Media |
 | The Individualism of Gil Evans | Gil Evans | 1964 | Media |
 | Azúcar Pa' Ti | Eddie Palmieri | 1965 | Media |

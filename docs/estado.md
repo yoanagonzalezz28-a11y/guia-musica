@@ -131,7 +131,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Cantidades:** el banco pasó de 1606 a 2028 discos y de 399 a 523 músicos y grupos. Hoy, 1819 discos tienen link exacto de Spotify, 35 van a otro sitio (casi siempre YouTube) y 173 abren una búsqueda.
 - **Músicos centrales:** se cargaron los 94 discos que faltaban de los 40 músicos centrales. Quedan otros 142 anotados para después, en una lista local (`previo/`, fuera de GitHub).
 - **Aviso de repetidos:** la construcción avisa si dos fichas parecen el mismo disco.
-- **Personal:** quedan 210 discos con el grupo incompleto ([personal-incompleto.md](personal-incompleto.md)).
+- **Personal:** quedan 209 discos con el grupo incompleto ([personal-incompleto.md](personal-incompleto.md)).
 - **Sin verificar:** 1556 discos tienen menos de dos fuentes de personal (campo `verificacion`); en el sitio no se muestra.
 - **Homónimos:** se distinguen con una aclaración en el nombre, por ejemplo Steve Davis (contrabajista) y Steve Davis (trombonista).
 - **Lo que sigue:** ver "Para arrancar el post-rock", al principio.
@@ -298,7 +298,7 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
    - Quedan unas 174 con una repetición más leve entre la primera y la segunda frase. Algunas todavía repiten, como *We Three* o *Plenty, Plenty Soul*, y otras están bien.
    - Estas 12 tienen dos frases porque falta un dato particular seguro: *Son dos*, *El jardín de Ordóñez*, *Turista*, *Cajita de música*, *La cocina magnética*, *Gonzalo Levin Octeto*, *Into Forever*, *Characters*, *Everyday, Everynight*, *Ravensburg*, *Downhill from Here* y *Live in Montreux 1987*.
 4. **Ampliar los datos sin cotejar con Gioia:** quedan 3 épocas sin cotejar (de 18), y la mayoría de los discos y músicos tiene una sola fuente.
-5. **Más datos por disco:** quedan 210 discos con el personal incompleto (73 de importancia alta; la lista está en [personal-incompleto.md](personal-incompleto.md)). El número de catálogo sigue faltando en muchos.
+5. **Más datos por disco:** quedan 209 discos con el personal incompleto (73 de importancia alta; la lista está en [personal-incompleto.md](personal-incompleto.md)). El número de catálogo sigue faltando en muchos.
    - Mujeres: siguen sin ninguna Jazz latino, Jazz manouche, Jazz modal y Acid jazz.
    - Buddy Bolden y Popo Romano no tienen disco clave. Europa occidental todavía no tiene escena actual.
    - Popo Romano no tiene discos cargados (MusicBrainz solo registra *Susurro montevideano*, de 2009, sin datos para reseñarlo). *Éthiopiques, Vol. 21* no figura como recopilación porque no se sabe qué años abarca.
