@@ -10,7 +10,7 @@ Para sumar una, hay que subirla a MusicBrainz, y antes crear el disco si no exis
 |---|---|---|---|---|---|
 | Cuerpo y alma | Eduardo Mateo | 1984 | Sondor | [Spotify](https://open.spotify.com/album/5LigBf2htSs8LEH14NyNlc) | [Existe](https://musicbrainz.org/release-group/a6177767-8cf9-41be-92b3-b0fa3be4846a), sin tapa: falta subirla |
 | Montevideo | Rubén Rada | 1996 | sin dato | sin link | Existe, sin tapa. Da 1999; la ficha, 1996. *Montevideo Dos* es otro disco. |
-| Trío Fattoruso | Hugo Fattoruso | 2001 | sin dato | [Spotify](https://open.spotify.com/album/74dTqZO1HV8Nae6scU0OP9) | [Existe](https://musicbrainz.org/release-group/dbebdbf2-4d22-4f6a-8e8e-67b7df5541c5), sin tapa: falta subirla |
+| En vivo en Medio y Medio | Hugo Fattoruso | 2005 | Los Años Luz Discos | [Spotify](https://open.spotify.com/album/74dTqZO1HV8Nae6scU0OP9) | No aparece: hay que crearlo |
 | Khronos | Francisco Fattoruso | 2016 | sin dato | [Spotify](https://open.spotify.com/album/2mIlWxonGr1RMyFpMgGhbx) | No aparece: hay que crearlo |
 | Recorriendo Uruguay | Hugo Fattoruso | 2021 | sin dato | [Spotify](https://open.spotify.com/album/1Wqdt8ROzmMc3eD7ssJVhO) | No aparece: hay que crearlo |
 | Anfibio | Nicolás Ibarburu | 2009 | sin dato | [Spotify](https://open.spotify.com/album/4lkJvyAmTm7hgqdDAoHrhh) | No aparece: hay que crearlo |
@@ -52,7 +52,7 @@ Para sumar una, hay que subirla a MusicBrainz, y antes crear el disco si no exis
 | Gardel | Hernán Jacinto | 2024 | sin dato | [Spotify](https://open.spotify.com/album/70TV1bRlyjxm8EYFvrd6zC) | No aparece: hay que crearlo |
 | Gonzalo Levin Octeto | Gonzalo Levin | 2014 | sin dato | [Spotify](https://open.spotify.com/album/4yUZO7ACPvLSai6t1Ctykn) | No aparece: hay que crearlo |
 | Huella digital | Trío Ibarburu | 2013 | sin dato | [Spotify](https://open.spotify.com/album/1d27Qqf1HAJPXo3Khn4tAc) | [Existe](https://musicbrainz.org/release-group/230d3b0c-5a93-42f3-8cf6-47bdf4738f07), sin tapa: falta subirla |
-| Jazz argentino | Baby López Furst | 2005 | sin dato | [Spotify](https://open.spotify.com/album/6t7ajkFism3z8iKREL1Keg) | [Existe (1967)](https://musicbrainz.org/release-group/abd8048c-cb5c-4607-9fe3-82c85beee352), con los mismos siete temas, pero la tapa cargada es la del recopilatorio *En la Universidad* (2007). La ficha dice 2005. |
+| Jazz argentino | Baby López Furst | 1967 | CBS | [Spotify](https://open.spotify.com/album/6t7ajkFism3z8iKREL1Keg) | [Existe (1967)](https://musicbrainz.org/release-group/abd8048c-cb5c-4607-9fe3-82c85beee352), con los mismos siete temas, pero la tapa cargada es la del recopilatorio *En la Universidad* (2007). No sirve hasta que se corrija en MusicBrainz. |
 | La cocina magnética | Alan Plachta | 2019 | sin dato | [Spotify](https://open.spotify.com/album/2n3eJ173EXg8ED1Xl5Vl4o) | [Existe](https://musicbrainz.org/release-group/e257054b-367d-4dec-a9e4-78f32fed4ca7), sin tapa: falta subirla |
 | La mirada detenida | Ernesto Jodos | 2019 | sin dato | [Spotify](https://open.spotify.com/album/2GTuPK5XGfbFzRzRJWumRD) | No aparece: hay que crearlo |
 | La ruta de la seda | Nicolás Ibarburu | 2025 | sin dato | [Spotify](https://open.spotify.com/album/00NcFtGRPXcZZDkj8Uuiou) | No aparece: hay que crearlo |

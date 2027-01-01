@@ -9,34 +9,34 @@
     "rio-de-la-plata"
   ],
   "compilacion": false,
-  "tipo": "estudio",
-  "catalogo": null,
-  "lugar": null,
+  "tipo": "vivo",
+  "catalogo": "LAL 043",
+  "lugar": "Club Medio y Medio, Punta Ballena (Uruguay)",
   "spotify": {
     "estado": "verificado",
     "url": "https://open.spotify.com/album/74dTqZO1HV8Nae6scU0OP9"
   },
-  "id": "trio-fattoruso",
-  "titulo": "Trío Fattoruso",
+  "id": "en-vivo-en-medio-y-medio",
+  "titulo": "En vivo en Medio y Medio",
   "credito": "Hugo Fattoruso",
   "lideres": [
     "fattoruso"
   ],
   "grabacion": {
-    "desde": 2001,
-    "hasta": 2001,
-    "detalle": null
+    "desde": 2005,
+    "hasta": 2005,
+    "detalle": "1 y 2 de enero de 2005"
   },
   "edicion": {
-    "anio": 2001,
+    "anio": 2005,
     "detalle": null
   },
-  "sello": null,
+  "sello": "Los Años Luz Discos",
   "musicos": [
     {
       "musico": "fattoruso",
       "nombre": "Hugo Fattoruso",
-      "instrumento": "piano, voz"
+      "instrumento": "teclados"
     },
     {
       "musico": null,
@@ -49,24 +49,24 @@
       "instrumento": "batería"
     }
   ],
-  "personalNota": "Personal según la fuente citada en la ficha.",
+  "personalNota": "Personal según los créditos de Discogs.",
   "corrientes": [
     "hoy"
   ],
   "comentario": [
-    "Piano, batería y bajo con el pulso del candombe y la libertad del jazz. Es un trío familiar: Hugo en piano, su hermano Osvaldo en batería y su hijo Francisco en bajo. Es el disco clave de Hugo Fattoruso en la etapa \"El trío y el candombe\"."
+    "Teclados, batería y bajo con el pulso del candombe y la libertad del jazz. Está grabado en vivo el 1 y 2 de enero de 2005 en el club Medio y Medio, de Punta Ballena. Es un trío familiar: Hugo, su hermano Osvaldo y su hijo Francisco."
   ],
   "ids": {
-    "musicbrainz": "dbebdbf2-4d22-4f6a-8e8e-67b7df5541c5",
-    "discogsMaster": null,
+    "musicbrainz": null,
+    "discogsMaster": "1215059",
     "wikidata": null,
     "wikipedia": null
   },
   "respaldo": [
     {
-      "fuente": "aaj-trio-fattoruso",
-      "acceso": "extracto",
-      "aporta": "Personal del disco."
+      "fuente": "dg-en-vivo-en-medio-y-medio",
+      "acceso": "completa",
+      "aporta": "Personal, lugar y fecha de grabación, sello y lista de temas."
     }
   ]
 }

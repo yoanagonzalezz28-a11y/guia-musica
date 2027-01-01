@@ -7,7 +7,7 @@
   "discrepancias": [
     {
       "campo": "edición",
-      "texto": "Año tomado de la edición disponible en Spotify; puede ser una reedición."
+      "texto": "Discogs y MusicBrainz dan 1967 para el LP de CBS. La reedición de Melopea (2005) dice que salió en 1964."
     }
   ],
   "regiones": [
@@ -15,7 +15,7 @@
   ],
   "compilacion": false,
   "tipo": "estudio",
-  "catalogo": null,
+  "catalogo": "8695",
   "lugar": null,
   "spotify": {
     "estado": "verificado",
@@ -28,15 +28,15 @@
     "lopez-furst"
   ],
   "grabacion": {
-    "desde": 2005,
-    "hasta": 2005,
+    "desde": 1967,
+    "hasta": 1967,
     "detalle": null
   },
   "edicion": {
-    "anio": 2005,
+    "anio": 1967,
     "detalle": null
   },
-  "sello": null,
+  "sello": "CBS",
   "musicos": [
     {
       "musico": "lopez-furst",
@@ -53,10 +53,16 @@
   ],
   "ids": {
     "musicbrainz": null,
-    "discogsMaster": null,
+    "discogsMaster": "1379546",
     "wikidata": null,
     "wikipedia": null
   },
-  "respaldo": [],
+  "respaldo": [
+    {
+      "fuente": "dg-jazz-argentino",
+      "acceso": "completa",
+      "aporta": "Año, sello, número de catálogo y lista de temas."
+    }
+  ],
   "corrienteNota": "Jazz porteño de trío, en la línea del hard bop: no cruza el jazz con el tango ni el folclore."
 }
