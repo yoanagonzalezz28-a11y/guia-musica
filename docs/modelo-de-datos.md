@@ -147,6 +147,7 @@ Un archivo por mapa en `datos/<género>/mapas/`. Sirve para un músico, un sello
 | `id` | Igual al nombre del archivo. |
 | `titulo` | El nombre del mapa (se usa en el buscador). |
 | `musico` | Si está, el mapa vive en la ficha de ese músico, en `#mapa`. En un género de bandas es el id de la banda. Si falta, tiene página propia: `jazz/mapas/<id>/`. |
+| `musicos` | En lugar de `musico`, cuando el mapa es compartido: la lista de fichas donde se muestra. Es un solo archivo; en la sección "Mapas" aparece una vez, con su `titulo`, y lleva a la primera ficha. Una ficha no puede tener dos mapas. |
 | `inicio` | `disco`, `etiqueta` y `texto` del disco por el que se empieza. |
 | `lineas` | Lista de líneas, cada una con `nombre` y sus `discos` en orden. |
 

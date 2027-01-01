@@ -1,0 +1,152 @@
+{
+  "id": "las-voces",
+  "titulo": "Las voces: Louis, Billie y Ella",
+  "musicos": [
+    "armstrong",
+    "holiday",
+    "fitzgerald"
+  ],
+  "inicio": {
+    "disco": "ella-and-louis",
+    "etiqueta": "Empezá por acá",
+    "texto": "Dos voces opuestas que se encuentran. De acá se llega también a Billie."
+  },
+  "lineas": [
+    {
+      "nombre": "Louis Armstrong",
+      "discos": [
+        {
+          "disco": "hot-fives",
+          "corto": "The Complete…",
+          "musicos": [
+            "Louis Armstrong"
+          ],
+          "frase": "El solo pasa al centro: acá cambia el jazz."
+        },
+        {
+          "disco": "satchmo-at-symphony-hall",
+          "corto": "Satchmo at…",
+          "musicos": [
+            "Louis Armstrong"
+          ],
+          "frase": "Un concierto suyo de punta a punta, con los All-Stars."
+        },
+        {
+          "disco": "satch-plays-fats",
+          "musicos": [
+            "Louis Armstrong",
+            "Arvell Shaw",
+            "Barney Bigard",
+            "Velma Middleton"
+          ],
+          "rotulo": "Armstrong, Shaw, Bigard y Middleton",
+          "frase": "Nueve temas de Fats Waller, con humor y calidez."
+        }
+      ]
+    },
+    {
+      "nombre": "Billie Holiday",
+      "discos": [
+        {
+          "disco": "lester-oscar",
+          "corto": "Lester Young…",
+          "musicos": [
+            "Oscar Peterson",
+            "Ray Brown"
+          ],
+          "rotulo": "Peterson y Brown",
+          "frase": "El trío de Oscar Peterson, ahora con Lester Young."
+        },
+        {
+          "disco": "lady-day-complete-columbia",
+          "corto": "Lady Day…",
+          "musicos": [
+            "Lester Young"
+          ],
+          "frase": "Lester Young acompaña a la Billie joven."
+        },
+        {
+          "disco": "songs-for-distingue-lovers",
+          "corto": "Songs for…",
+          "musicos": [
+            "Billie Holiday",
+            "Ben Webster"
+          ],
+          "rotulo": "Holiday y Webster",
+          "frase": "Billie elegante y relajada, con Ben Webster."
+        },
+        {
+          "disco": "lady-in-satin",
+          "musicos": [
+            "Billie Holiday"
+          ],
+          "frase": "La voz gastada, con cuerdas, a un año de su muerte."
+        }
+      ]
+    },
+    {
+      "nombre": "Ella Fitzgerald",
+      "discos": [
+        {
+          "disco": "cole-porter-songbook",
+          "corto": "Ella Fitzgerald…",
+          "musicos": [
+            "Ella Fitzgerald"
+          ],
+          "frase": "El primero de sus cancioneros, con una afinación impecable."
+        },
+        {
+          "disco": "ella-fitzgerald-sings-the-duke-ellington-song-book",
+          "corto": "Ella Fitzgerald…",
+          "musicos": [
+            "Ella Fitzgerald",
+            "Paul Smith"
+          ],
+          "rotulo": "Fitzgerald y Smith",
+          "frase": "El único cancionero en el que toca el propio compositor."
+        },
+        {
+          "disco": "ella-in-berlin-mack-the-knife",
+          "corto": "Ella in Berlin…",
+          "musicos": [
+            "Ella Fitzgerald",
+            "Paul Smith"
+          ],
+          "rotulo": "Fitzgerald y Smith",
+          "frase": "Se olvida la letra en vivo e inventa otra."
+        },
+        {
+          "disco": "ella-and-basie",
+          "musicos": [
+            "Ella Fitzgerald"
+          ],
+          "frase": "Con la orquesta de Basie y arreglos de Quincy Jones."
+        }
+      ]
+    },
+    {
+      "nombre": "El trío de Oscar Peterson",
+      "discos": [
+        {
+          "disco": "the-trio",
+          "musicos": [
+            "Oscar Peterson",
+            "Ray Brown"
+          ],
+          "rotulo": "Peterson y Brown",
+          "frase": "Peterson y Ray Brown en trío, en vivo en Chicago."
+        },
+        {
+          "disco": "night-train",
+          "musicos": [
+            "Oscar Peterson",
+            "Ray Brown",
+            "Ed Thigpen"
+          ],
+          "rotulo": "Peterson, Brown y Thigpen",
+          "frase": "Blues, mucho swing y un himno para el final."
+        }
+      ]
+    }
+  ]
+}

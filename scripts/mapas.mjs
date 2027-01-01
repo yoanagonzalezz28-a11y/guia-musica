@@ -9,6 +9,9 @@ const mismaPersona = (a, b) => (a.musico && b.musico ? a.musico === b.musico : a
 // Chris Griffin: trompetista de swing e ingeniero de Swans. Peter Gordon: cornista y saxofonista.
 export const HOMONIMOS = ['Danny Thompson', 'Gareth Williams', 'Chris Griffin', 'Peter Gordon'];
 
+// Las fichas donde se muestra un mapa: una ("musico"), varias ("musicos", el mismo archivo en cada una) o ninguna (tiene página propia).
+export const fichasDe = m => m.musicos || (m.musico ? [m.musico] : []);
+
 export const MAX_PALABRAS = 12;
 // Spotify pide no mostrar más de 20 elementos por conjunto.
 export const MAX_DISCOS = 20;
@@ -45,7 +48,12 @@ export function revisarMapa(m, g, generos = [g]) {
   if (m._archivo && m._archivo !== `${m.id}.json`) err(`el id no coincide con el archivo ${m._archivo}`);
   if (!/^[a-z0-9-]+$/.test(m.id || '')) err('id inválido');
   if (!m.titulo) err('necesita un título');
-  if (m.musico && !g.por.musico.has(m.musico)) err(`${g.deBandas ? 'banda' : 'músico'} inexistente: ${m.musico}`);
+  if (m.musicos && (m.musico || !Array.isArray(m.musicos) || new Set(m.musicos).size < 2 || new Set(m.musicos).size !== m.musicos.length)) { err('"musicos" es una lista de dos fichas o más, sin repetir, y reemplaza a "musico"'); return errores; }
+  for (const id of fichasDe(m)) {
+    if (!g.por.musico.has(id)) err(`${g.deBandas ? 'banda' : 'músico'} inexistente: ${id}`);
+    const otro = g.mapas.find(x => x.id !== m.id && fichasDe(x).includes(id));
+    if (otro) err(`la ficha "${id}" ya tiene el mapa ${otro.id}`);
+  }
   if (!m.inicio?.disco || !Array.isArray(m.lineas) || !m.lineas.length) { err('necesita un disco de inicio y al menos una línea'); return errores; }
 
   const puntos = m.lineas.every(l => Array.isArray(l.discos)) ? puntosDelMapa(m, g, generos) : [];

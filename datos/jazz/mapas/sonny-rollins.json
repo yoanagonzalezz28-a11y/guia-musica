@@ -1,0 +1,138 @@
+{
+  "id": "sonny-rollins",
+  "titulo": "Sonny Rollins",
+  "musico": "rollins",
+  "inicio": {
+    "disco": "saxophone-colossus",
+    "etiqueta": "Empezá por acá",
+    "texto": "El disco que lo consagró. De acá salen cuatro caminos: tocá uno."
+  },
+  "lineas": [
+    {
+      "nombre": "Max Roach y Clifford Brown",
+      "discos": [
+        {
+          "disco": "sonny-rollins-plus-4",
+          "corto": "Sonny Rollins…",
+          "musicos": [
+            "Sonny Rollins",
+            "Max Roach"
+          ],
+          "rotulo": "Rollins y Roach",
+          "frase": "El quinteto de Brown y Roach, un día con Rollins al mando."
+        },
+        {
+          "disco": "clifford-brown-and-max-roach-at-basin-street",
+          "corto": "Clifford Brown…",
+          "musicos": [
+            "Clifford Brown",
+            "Max Roach",
+            "Sonny Rollins",
+            "George Morrow"
+          ],
+          "rotulo": "Brown, Roach, Rollins y Morrow",
+          "frase": "El mismo quinteto, con Clifford Brown y Roach al mando."
+        },
+        {
+          "disco": "freedom-suite",
+          "musicos": [
+            "Sonny Rollins",
+            "Max Roach"
+          ],
+          "rotulo": "Rollins y Roach",
+          "frase": "Rollins y Roach en trío, con una pieza de diecinueve minutos."
+        },
+        {
+          "disco": "we-insist",
+          "corto": "We Insist!…",
+          "musicos": [
+            "Max Roach"
+          ],
+          "frase": "Roach sigue con la libertad, con la voz de Abbey Lincoln."
+        }
+      ]
+    },
+    {
+      "nombre": "Sin piano",
+      "discos": [
+        {
+          "disco": "way-out-west",
+          "musicos": [
+            "Sonny Rollins"
+          ],
+          "frase": "Primera vez solo con contrabajo y batería: temas de cowboys."
+        },
+        {
+          "disco": "village-vanguard",
+          "corto": "A Night at the…",
+          "musicos": [
+            "Sonny Rollins"
+          ],
+          "frase": "El primer disco en vivo hecho en el Village Vanguard."
+        },
+        {
+          "disco": "east-broadway-run-down",
+          "corto": "East Broadway…",
+          "musicos": [
+            "Sonny Rollins",
+            "Elvin Jones"
+          ],
+          "rotulo": "Rollins y Jones",
+          "frase": "Con la base de Coltrane, rozando el free."
+        }
+      ]
+    },
+    {
+      "nombre": "Saxo contra saxo",
+      "discos": [
+        {
+          "disco": "tenor-madness",
+          "musicos": [
+            "Sonny Rollins"
+          ],
+          "frase": "La única grabación conocida de Rollins con Coltrane."
+        },
+        {
+          "disco": "sonny-side-up",
+          "musicos": [
+            "Sonny Rollins"
+          ],
+          "frase": "Rollins y Sonny Stitt, invitados por Dizzy Gillespie."
+        },
+        {
+          "disco": "sonny-meets-hawk",
+          "musicos": [
+            "Sonny Rollins"
+          ],
+          "frase": "Rollins se encuentra con su héroe, Coleman Hawkins."
+        }
+      ]
+    },
+    {
+      "nombre": "Jim Hall",
+      "discos": [
+        {
+          "disco": "the-bridge",
+          "musicos": [
+            "Sonny Rollins"
+          ],
+          "frase": "El regreso, después de practicar en un puente de Nueva York."
+        },
+        {
+          "disco": "live-jim-hall",
+          "musicos": [
+            "Jim Hall"
+          ],
+          "frase": "Hall en trío: piensa cada nota y deja aire."
+        },
+        {
+          "disco": "concierto",
+          "musicos": [
+            "Jim Hall"
+          ],
+          "frase": "Hall lleva el Concierto de Aranjuez al jazz."
+        }
+      ]
+    }
+  ]
+}

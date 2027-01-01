@@ -7,7 +7,7 @@ import { RAIZ, cargarGenero, cargarGeneros, cargarFuentes, validar, discosDe, to
 import { revisarIds } from './ids.mjs';
 import { nombreCorto } from './nombres-cortos.mjs';
 import { tapaDisco, SPRITE } from './tapas.mjs';
-import { personasDelMapa, puntosDelMapa, puntoDe, rotuloDe, tituloDe } from './mapas.mjs';
+import { fichasDe, personasDelMapa, puntosDelMapa, puntoDe, rotuloDe, tituloDe } from './mapas.mjs';
 import { PAGINAS_LEGALES } from './legales.mjs';
 import { paginaBanda, datosBanda } from './bandas.mjs';
 import { paginasDeSonidos, cuantos, aniosDeEtapa } from './sonidos.mjs';
@@ -82,7 +82,7 @@ const URL = {
   audiovisual: () => 'jazz/audiovisual/',
   inicio: () => '',
   // Un mapa vive en la ficha de su músico; solo tiene página propia si no hay una ficha donde ponerlo.
-  mapa: m => (m.musico ? `${URL.musico(m.musico)}#mapa` : `${g.id}/mapas/${m.id}/`),
+  mapa: m => (fichasDe(m).length ? `${URL.musico(fichasDe(m)[0])}#mapa` : `${g.id}/mapas/${m.id}/`),
   marcas: () => 'mis-marcas/',
   acerca: () => 'acerca/',
   privacidad: () => 'privacidad/',
@@ -398,10 +398,10 @@ function porDecada(corrientes) {
 const grillaDeTapas = ctx => g.deBandas ? tapasNegras(ctx, 'sonido', g.sonidos) : `<div class="grilla-tapas">${porDecada(g.corrientes).map(([dec, lista]) => `<section class="fila-tapas" aria-label="Épocas que empiezan en los ${dec}"><h2 class="decada-rotulo">${dec}</h2><ul class="tapas">${lista.map(c => tapa(ctx, c)).join('')}</ul></section>`).join('')}</div>`;
 
 // ---------- Mapas: los nombres con mapa de conexiones, en la portada del género ----------
-// Se arma con los archivos de datos/<género>/mapas/, por orden alfabético; los que no son de un artista (sellos) van al final. Sin mapas, no hay sección.
+// Se arma con los archivos de datos/<género>/mapas/, por orden alfabético; uno compartido va una sola vez, con su título; los que no son de un artista (sellos) van al final. Sin mapas, no hay sección.
 function seccionMapas(ctx) {
   if (!g.mapas.length) return '';
-  const lista = g.mapas.map(m => ({ nombre: m.musico ? g.por.musico.get(m.musico).nombre : m.titulo, url: URL.mapa(m), suelto: !m.musico }))
+  const lista = g.mapas.map(m => ({ nombre: m.musico ? g.por.musico.get(m.musico).nombre : m.titulo, url: URL.mapa(m), suelto: !fichasDe(m).length }))
     .sort((a, b) => a.suelto - b.suelto || a.nombre.localeCompare(b.nombre, 'es'));
   return `<section class="portada-mapas" aria-labelledby="mapas"><header><h2 id="mapas">Mapas</h2><p>Un disco lleva a otro</p></header><ul>${lista.map(x => `<li><a href="${ctx.a(x.url)}">${esc(x.nombre)}</a></li>`).join('')}</ul></section>`;
 }
@@ -671,7 +671,7 @@ const construir = {
       <div class="lectura bloque"><p class="entrada">${ctx.texto(m.resumen)}</p>
       ${m.redescubrimiento ? `<p class="nota-datos"><strong>Por qué es un redescubrimiento.</strong> ${ctx.texto(m.redescubrimiento.motivo)}</p>` : ''}</div>
       ${actividadDe(m.id).map(e => `<p class="nota-datos lectura"><strong>Última actividad documentada: ${e.ultimaActividad}.</strong> ${ctx.texto(`${e.detalle}${e.fuentes.map(f => `[^${f}]`).join('')}`)}</p>`).join('')}
-      ${g.mapas.filter(x => x.musico === m.id).map(x => mapaDeConexiones(ctx, x)).join('')}
+      ${g.mapas.filter(x => fichasDe(x).includes(m.id)).map(x => mapaDeConexiones(ctx, x)).join('')}
       ${m.epocas.length ? `<section class="bloque" aria-label="Carrera por épocas"><h2>Su carrera</h2><div class="epocas">
         ${m.epocas.map(e => {
           const clave = g.por.disco.get(e.discoClave.disco);
@@ -1041,7 +1041,7 @@ function fichaDeBanda(m) {
   pagina(ruta, ctx, {
     titulo: m.nombre, descripcion: m.resumen, seccion: 'musicos',
     cuerpo: paginaBanda({ g, m, dibujoChico: id => { const s = g.por.corriente.get(id); return `<span class="dibujo-chico" style="--tinta-d:${s.tinta}">${dibujoDeSonido(g, s)}</span>`; }, ctx, discos, enfoque: nombreEnfoque(m), URL, esc, unir, largoTitular, tintaVars, corrienteDe, enlaceMusico, enlaceSonido, enlaceEtapa, enlacePais, marcarMusico, marcarDisco, tapaDe, enlaceEscuchar, listaDiscos,
-      mapas: g.mapas.filter(x => x.musico === m.id).map(x => mapaDeConexiones(ctx, x)).join(''),
+      mapas: g.mapas.filter(x => fichasDe(x).includes(m.id)).map(x => mapaDeConexiones(ctx, x)).join(''),
       fuentes: () => fuentesPlegadas(ctx, { respaldo: bloqueRespaldo(m), cotejado: false }) }),
   });
 }
@@ -1199,7 +1199,7 @@ for (const genero of GENEROS.filter(x => !SOLO || x.id === SOLO)) {
   escribir(propio('perfil.json'), JSON.stringify(segun(datosDelPerfil, perfilDeBandas)()));
   for (const p of ['genero', 'corrientes', 'musicos', 'discos', ...(g.deBandas ? [] : ['regiones', 'comparaciones', 'podcasts', 'audiovisual'])]) { construir[p](); total++; }
   if (g.deBandas) for (const [p, fichas] of [['etapa', g.etapas], ['escena', g.escenas]]) { categorias[`${p}s`](); fichas.forEach(categorias[p]); total += fichas.length + 1; }
-  const mapasSueltos = g.mapas.filter(m => !m.musico);
+  const mapasSueltos = g.mapas.filter(m => !fichasDe(m).length);
   for (const [p, fichas] of [['corriente', g.corrientes], ['musico', g.musicos], ['disco', g.discos], ['region', g.regiones], ['comparacion', g.comparaciones], ['mapa', mapasSueltos]]) { fichas.forEach(construir[p]); total += fichas.length; }
   redirecciones();
   const conPortada = g.discos.filter(d => d.portada).length;

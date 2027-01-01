@@ -2,7 +2,9 @@
 
 Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **LO QUE SIGUE:** los mapas de Ellington, Parker y Dizzy, las voces y Rollins, solo con el pedido de Yoana.
+> **PARA APROBAR (1/1/2027), en la rama local `mapas-jazz-3`:** los mapas de Ellington, Parker y Dizzy, las voces y Rollins. El detalle está en "Tercera tanda de mapas del jazz".
+>
+> **LO QUE SIGUE:** los mapas de Ornette, Shorter, Blakey y Hancock, solo con el pedido de Yoana.
 >
 > **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
@@ -18,7 +20,7 @@ Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a1
 >
 > 1. **Playlists:** la general ya existe (el link lo pasó Yoana) y tiene su botón en la portada. **Las playlists por sonido no se hacen por ahora.** La lista con los temas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se usó la API de Spotify.
 > 2. **Para que Yoana revise:** 43 bandas de sonido dudoso, al escucharlas ([post-rock-sin-confirmar.md](post-rock-sin-confirmar.md)). Para Establecer un Río quedó anotada para investigar, sin cargar ([post-rock-lista.md](post-rock-lista.md)).
-> 3. **Sigue:** los mapas del jazz de Ellington, Parker y Dizzy, las voces y Rollins (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
+> 3. **Sigue:** los mapas del jazz de Ornette, Shorter, Blakey y Hancock (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
 
 ## Para arrancar el post-rock
 
@@ -129,7 +131,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 ### Etapa previa: discos y músicos que faltaban (terminada el 27/12/2026)
 
-- **Cantidades:** el banco pasó de 1606 a 2028 discos y de 399 a 523 músicos y grupos. Hoy, 1819 discos tienen link exacto de Spotify, 35 van a otro sitio (casi siempre YouTube) y 173 abren una búsqueda.
+- **Cantidades:** el banco pasó de 1606 a 2028 discos y de 399 a 523 músicos y grupos. Hoy, 1820 discos tienen link exacto de Spotify, 35 van a otro sitio (casi siempre YouTube) y 172 abren una búsqueda.
 - **Músicos centrales:** se cargaron los 94 discos que faltaban de los 40 músicos centrales. Quedan otros 142 anotados para después, en una lista local (`previo/`, fuera de GitHub).
 - **Aviso de repetidos:** la construcción avisa si dos fichas parecen el mismo disco.
 - **Personal:** quedan 209 discos con el grupo incompleto ([personal-incompleto.md](personal-incompleto.md)).
@@ -197,11 +199,21 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Undercurrent:** es un dúo y ya están los dos; salió la nota que pedía más músicos y salió de [personal-incompleto.md](personal-incompleto.md).
 - **En línea:** `previo/pruebas/publicado-jazz-2.mjs` comprueba los cuatro mapas y los datos corregidos en el sitio publicado.
 
+### Tercera tanda de mapas del jazz (1/1/2027, para aprobar)
+
+- **Los cuatro:** `duke-ellington` (15 discos), `parker-gillespie`, `las-voces` y `sonny-rollins` (14 cada uno). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas.
+- **Mapas compartidos:** el de Parker y Dizzy se ve en las dos fichas, y el de las voces, en las de Armstrong, Billie Holiday y Ella Fitzgerald. Es un solo archivo con `musicos` (la lista de fichas) en lugar de `musico`. En la portada va una vez, con su título, y lleva a la primera ficha. La construcción frena si una ficha queda con dos mapas.
+- **Rótulos:** van con apellidos, salvo donde hay dos personas con el mismo: Richie Powell (por Bud), y Lawrence y Ray Brown.
+- **Títulos abreviados iguales:** los dos cancioneros de Ella dicen "Ella Fitzgerald…", porque la forma corta es siempre el principio del título. El panel los muestra enteros.
+- **Jim Hall Live!:** está en Spotify como *Live!* (Verve, 1975), con los mismos cinco temas. Desde Uruguay no suena; el link queda igual.
+- **Para revisar, sin tocar:** el mismo problema que tenía *Blue Train*. *Money Jungle* y *Duke Ellington & John Coltrane* figuran grabados en 1963, pero Wikipedia da el 17 y el 26 de septiembre de 1962; *The Amazing Bud Powell, Vol. 1* figura grabado en 1956, y su propio comentario dice 1949 y 1951. Ninguna frase de los mapas usa esas fechas.
+- **Prueba:** `mapas-jazz.mjs` con `MAPA=ellington,parker,gillespie,armstrong,holiday,fitzgerald,rollins`, de a dos o tres.
+
 ### Mapas siguientes
 
 Orden pedido por Yoana el 30/12/2026. **Ella pasa los discos y las líneas de cada uno; no empezar sin su pedido.**
 
-1. **Jazz:** Ellington, Parker y Dizzy, las voces y Rollins.
+1. **Jazz:** Ornette, Shorter, Blakey y Hancock.
 2. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
 
 ### Mapas siguientes del jazz

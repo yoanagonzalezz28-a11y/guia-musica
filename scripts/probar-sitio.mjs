@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { RAIZ, cargarGenero } from './datos.mjs';
+import { fichasDe } from './mapas.mjs';
 import { ciudadDe, discosPorAnio } from './dibujos.mjs';
 
 const DIST = path.join(RAIZ, 'dist'), REC = path.join(DIST, 'recursos');
@@ -120,11 +121,11 @@ for (const f of archivos.filter(f => /^indice-.+\.js$/.test(f))) {
   ok([['jazz', 'recorrido'], ['post-rock', 'post-rock']].every(([id, clave]) => leer(`${id}/`).includes(`<a class="boton-playlist" href="${playlists[clave]}"`)), 'las portadas del jazz y del post-rock llevan a su playlist');
   for (const g of publicados) {
     const h = leer(`${g.id}/`).split('aria-labelledby="mapas"')[1]?.split('</section>')[0] || '', links = [...h.matchAll(/<a\b[^>]*?\bhref="([^"]+)"/g)].map(x => x[1]);
-    ok(links.length === g.mapas.length && g.mapas.every(m => !m.musico || links.includes(`../${g.id}/${g.deBandas ? 'bandas' : 'musicos'}/${m.musico}/#mapa`) && leer(`${g.id}/${g.deBandas ? 'bandas' : 'musicos'}/${m.musico}/`).includes('id="mapa"')), `${g.id}: la portada lleva a sus ${g.mapas.length} mapas`, links.join(', '));
+    ok(links.length === g.mapas.length && g.mapas.every(m => !fichasDe(m).length || links.includes(`../${g.id}/${g.deBandas ? 'bandas' : 'musicos'}/${fichasDe(m)[0]}/#mapa`) && fichasDe(m).every(f => leer(`${g.id}/${g.deBandas ? 'bandas' : 'musicos'}/${f}/`).split('id="mapa"').length === 2)), `${g.id}: la portada lleva a sus ${g.mapas.length} mapas`, links.join(', '));
   }
   let paneles = 0; const flojos = [];
-  for (const g of publicados) for (const m of g.mapas) {
-    const u = m.musico ? `${g.id}/${g.deBandas ? 'bandas' : 'musicos'}/${m.musico}/` : `${g.id}/mapas/${m.id}/`;
+  for (const g of publicados) for (const m of g.mapas) for (const f of fichasDe(m).length ? fichasDe(m) : [null]) {
+    const u = f ? `${g.id}/${g.deBandas ? 'bandas' : 'musicos'}/${f}/` : `${g.id}/mapas/${m.id}/`;
     for (const [, clave, h] of leer(u).matchAll(/<template data-panel-de="([^"]+)">([\s\S]*?)<\/template>/g)) {
       paneles++;
       const [id, suyo = g.id] = clave.split(':').reverse(), d = publicados.find(x => x.id === suyo).por.disco.get(id), links = [...h.matchAll(/<a\b[^>]*?\bhref="([^"]+)"/g)].map(x => x[1]);

@@ -1,0 +1,145 @@
+{
+  "id": "parker-gillespie",
+  "titulo": "Charlie Parker y Dizzy Gillespie",
+  "musicos": [
+    "parker",
+    "gillespie"
+  ],
+  "inicio": {
+    "disco": "jazz-at-massey-hall",
+    "etiqueta": "Empezá por acá",
+    "texto": "La única vez que estos cinco grabaron juntos. Cada uno abre un camino."
+  },
+  "lineas": [
+    {
+      "nombre": "Bud Powell",
+      "discos": [
+        {
+          "disco": "the-amazing-bud-powell-vol-1",
+          "corto": "The Amazing…",
+          "musicos": [
+            "Bud Powell",
+            "Max Roach"
+          ],
+          "rotulo": "Powell y Roach",
+          "frase": "El piano del bebop en su forma más feroz."
+        },
+        {
+          "disco": "our-man-in-paris",
+          "musicos": [
+            "Bud Powell"
+          ],
+          "frase": "Powell en París, con el saxo de Dexter Gordon."
+        },
+        {
+          "disco": "go",
+          "musicos": [
+            "Dexter Gordon"
+          ],
+          "frase": "El disco más querido de Dexter Gordon, sin ningún apuro."
+        }
+      ]
+    },
+    {
+      "nombre": "Max Roach",
+      "discos": [
+        {
+          "disco": "study-in-brown",
+          "musicos": [
+            "Max Roach"
+          ],
+          "frase": "Roach con el trompetista Clifford Brown, a toda velocidad."
+        },
+        {
+          "disco": "clifford-brown-and-max-roach-at-basin-street",
+          "corto": "Clifford Brown…",
+          "musicos": [
+            "Max Roach",
+            "Clifford Brown",
+            "George Morrow",
+            "Richie Powell"
+          ],
+          "rotulo": "Roach, Brown, Morrow y Richie Powell",
+          "frase": "El último de estudio con su nombre, ya con Sonny Rollins."
+        },
+        {
+          "disco": "we-insist",
+          "corto": "We Insist!…",
+          "musicos": [
+            "Max Roach"
+          ],
+          "frase": "Roach y Abbey Lincoln: el bop toma posición."
+        }
+      ]
+    },
+    {
+      "nombre": "Dizzy Gillespie",
+      "discos": [
+        {
+          "disco": "afro",
+          "musicos": [
+            "Dizzy Gillespie"
+          ],
+          "frase": "Gillespie con músicos cubanos y arreglos de Chico O'Farrill."
+        },
+        {
+          "disco": "dizzy-gillespie-at-newport",
+          "corto": "Dizzy Gillespie…",
+          "musicos": [
+            "Dizzy Gillespie",
+            "Quincy Jones"
+          ],
+          "rotulo": "Gillespie y Jones",
+          "frase": "Una big band encendida, con Lee Morgan a los dieciocho."
+        },
+        {
+          "disco": "sonny-side-up",
+          "musicos": [
+            "Dizzy Gillespie",
+            "Charlie Persip"
+          ],
+          "rotulo": "Gillespie y Persip",
+          "frase": "Dos saxos hijos de Parker: Stitt y Rollins."
+        },
+        {
+          "disco": "gillespiana",
+          "musicos": [
+            "Dizzy Gillespie"
+          ],
+          "frase": "La suite que Lalo Schifrin le escribió."
+        }
+      ]
+    },
+    {
+      "nombre": "Charlie Parker",
+      "discos": [
+        {
+          "disco": "charlie-parker-with-strings",
+          "corto": "Charlie Parker…",
+          "musicos": [
+            "Charlie Parker"
+          ],
+          "frase": "Parker sobre cuerdas: lo consideraba su mejor disco."
+        },
+        {
+          "disco": "bird-and-diz",
+          "musicos": [
+            "Charlie Parker",
+            "Buddy Rich"
+          ],
+          "rotulo": "Parker y Rich",
+          "frase": "Los dos otra vez juntos, con Monk en el piano."
+        },
+        {
+          "disco": "birth-of-the-cool",
+          "musicos": [
+            "Max Roach",
+            "Al Haig"
+          ],
+          "rotulo": "Roach y Haig",
+          "frase": "Roach en el noneto de Miles: del bebop al cool."
+        }
+      ]
+    }
+  ]
+}

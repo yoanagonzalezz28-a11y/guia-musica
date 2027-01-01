@@ -1,0 +1,175 @@
+{
+  "id": "duke-ellington",
+  "titulo": "Duke Ellington",
+  "musico": "ellington",
+  "inicio": {
+    "disco": "ellington-newport",
+    "etiqueta": "Empezá por acá",
+    "texto": "La noche que le devolvió la carrera. Tocá un disco para seguir a su gente."
+  },
+  "lineas": [
+    {
+      "nombre": "Johnny Hodges",
+      "discos": [
+        {
+          "disco": "back-to-back",
+          "musicos": [
+            "Duke Ellington",
+            "Johnny Hodges"
+          ],
+          "rotulo": "Ellington y Hodges",
+          "frase": "Ellington deja la orquesta y acompaña a Hodges en blues lentos."
+        },
+        {
+          "disco": "everybody-knows-johnny-hodges",
+          "corto": "Everybody Knows…",
+          "musicos": [
+            "Johnny Hodges"
+          ],
+          "frase": "Hodges al frente, con sus compañeros de la orquesta."
+        },
+        {
+          "disco": "and-his-mother-called-him-bill",
+          "corto": "...And His Mother…",
+          "musicos": [
+            "Johnny Hodges",
+            "Cat Anderson",
+            "Russell Procope",
+            "Buster Cooper"
+          ],
+          "rotulo": "Hodges, Anderson, Procope y Cooper",
+          "frase": "La despedida a Billy Strayhorn, con Hodges conmovedor."
+        }
+      ]
+    },
+    {
+      "nombre": "Encuentros",
+      "discos": [
+        {
+          "disco": "duke-ellington-meets-coleman-hawkins",
+          "corto": "Duke Ellington…",
+          "musicos": [
+            "Duke Ellington",
+            "Sam Woodyard",
+            "Ray Nance",
+            "Johnny Hodges"
+          ],
+          "rotulo": "Ellington, Woodyard, Nance y Hodges",
+          "frase": "Dos fundadores del jazz por fin en un mismo estudio."
+        },
+        {
+          "disco": "first-time-the-count-meets-the-duke",
+          "corto": "First Time!…",
+          "musicos": [
+            "Duke Ellington",
+            "Sam Woodyard",
+            "Ray Nance",
+            "Lawrence Brown"
+          ],
+          "rotulo": "Ellington, Woodyard, Nance y Lawrence Brown",
+          "frase": "Dos orquestas enteras: Basie de un lado, Ellington del otro."
+        },
+        {
+          "disco": "money-jungle",
+          "musicos": [
+            "Duke Ellington"
+          ],
+          "frase": "Trío con Mingus y Roach: el piano más áspero de Ellington."
+        },
+        {
+          "disco": "duke-ellington-and-john-coltrane",
+          "corto": "Duke Ellington &…",
+          "musicos": [
+            "Duke Ellington"
+          ],
+          "frase": "Dos generaciones, y un \"In a Sentimental Mood\" inolvidable."
+        }
+      ]
+    },
+    {
+      "nombre": "Ben Webster",
+      "discos": [
+        {
+          "disco": "never-no-lament",
+          "corto": "Never No Lament…",
+          "musicos": [
+            "Duke Ellington",
+            "Ray Nance",
+            "Johnny Hodges",
+            "Harry Carney"
+          ],
+          "rotulo": "Ellington, Nance, Hodges y Carney",
+          "frase": "La orquesta de los 40, con Webster en el saxo."
+        },
+        {
+          "disco": "king-of-the-tenors",
+          "musicos": [
+            "Ben Webster"
+          ],
+          "frase": "Webster después de Ellington, con un sonido grande y suave."
+        },
+        {
+          "disco": "ben-webster-meets-oscar-peterson",
+          "corto": "Ben Webster…",
+          "musicos": [
+            "Ben Webster",
+            "Ray Brown",
+            "Oscar Peterson"
+          ],
+          "rotulo": "Webster, Ray Brown y Peterson",
+          "frase": "Baladas en las que el saxo es casi solo aire."
+        }
+      ]
+    },
+    {
+      "nombre": "Ellington",
+      "discos": [
+        {
+          "disco": "masterpieces-by-ellington",
+          "corto": "Master­pieces…",
+          "musicos": [
+            "Duke Ellington",
+            "Cat Anderson",
+            "Ray Nance",
+            "Johnny Hodges"
+          ],
+          "rotulo": "Ellington, Anderson, Nance y Hodges",
+          "frase": "Llega el LP y \"Mood Indigo\" pasa los quince minutos."
+        },
+        {
+          "disco": "such-sweet-thunder",
+          "musicos": [
+            "Duke Ellington",
+            "Cat Anderson",
+            "Russell Procope",
+            "Quentin Jackson"
+          ],
+          "rotulo": "Ellington, Anderson, Procope y Jackson",
+          "frase": "Doce piezas breves inspiradas en Shakespeare."
+        },
+        {
+          "disco": "far-east-suite",
+          "musicos": [
+            "Duke Ellington",
+            "Jimmy Hamilton",
+            "Cat Anderson",
+            "Russell Procope"
+          ],
+          "rotulo": "Ellington, Hamilton, Anderson y Procope",
+          "frase": "Una gira por Asia, escrita con Strayhorn."
+        },
+        {
+          "disco": "new-orleans-suite",
+          "musicos": [
+            "Duke Ellington",
+            "Johnny Hodges",
+            "Cat Anderson",
+            "Chuck Connors"
+          ],
+          "rotulo": "Ellington, Hodges, Anderson y Connors",
+          "frase": "Homenaje a Nueva Orleans y despedida de Hodges."
+        }
+      ]
+    }
+  ]
+}
