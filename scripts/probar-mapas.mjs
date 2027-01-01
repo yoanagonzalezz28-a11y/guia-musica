@@ -20,13 +20,21 @@ frena(m => { m.lineas[1].discos[0].musicos = ['Bill Evans']; }, 'no toca en los 
 frena(m => { m.lineas[0].discos[0].frase = 'una dos tres cuatro cinco seis siete ocho nueve diez once doce trece'; }, 'el máximo es 12', 'la frase pasa de 12 palabras');
 frena(m => { m.lineas[0].discos[0].frase = ' '; }, 'falta la frase', 'falta la frase');
 frena(m => { m.lineas[0].discos[0].rotulo = 'Coltrane y Evans'; }, 'no coincide con sus músicos', 'el rótulo corto nombra a otros');
+{
+  const shorter = g.mapas.find(m => m.id === 'wayne-shorter'), paso = (m, id) => m.lineas.flatMap(l => l.discos).find(p => p.disco === id);
+  const frenaS = (id, cambio, texto, t) => { const m = structuredClone(shorter); cambio(paso(m, id)); ok(revisarMapa(m, g).some(e => e.includes(texto)), `frena si ${t}`); };
+  ok(rotuloDe(paso(shorter, 'nefertiti')) === 'Davis, Shorter, Williams y otros', 'con más de cuatro en común, el rótulo nombra a tres y termina en "y otros"');
+  frenaS('nefertiti', p => { p.rotulo = 'Davis, Shorter y Williams'; }, 'termina en "y otros"', 'comparten más de cuatro y el rótulo no lo dice');
+  frenaS('free-for-all', p => { p.musicos = ['Wayne Shorter']; delete p.rotulo; }, 'falta Freddie Hubbard', 'comparten hasta cuatro y falta uno');
+  frenaS('free-for-all', p => { p.rotulo += ' y otros'; }, 'los nombra a todos', 'dice "y otros" y ya están todos');
+}
 frena(m => { m.lineas[0].discos[0].disco = 'no-existe'; }, 'disco inexistente', 'un disco no existe');
 frena(m => { m.lineas[0].discos[0].disco = 'nefertiti'; }, 'está dos veces', 'un disco se repite');
 frena(m => { delete m.musico; m.musicos = ['miles', 'no-existe']; }, 'músico inexistente: no-existe', 'una ficha de un mapa compartido no existe');
 frena(m => { delete m.musico; m.musicos = ['miles', 'coltrane']; }, 'ya tiene el mapa john-coltrane', 'una ficha queda con dos mapas');
 frena(m => { m.musicos = ['miles', 'gillespie']; }, 'reemplaza a "musico"', 'un mapa dice musico y musicos');
 frena(m => { m.lineas = []; }, 'al menos una línea', 'no hay líneas');
-for (const [id, n] of [['hugo-fattoruso', 15], ['bebo-valdes', 14], ['john-coltrane', 16], ['thelonious-monk', 15], ['bill-evans', 13], ['charles-mingus', 14], ['duke-ellington', 15], ['parker-gillespie', 14], ['las-voces', 14], ['sonny-rollins', 14], ['ornette-coleman', 14], ['wayne-shorter', 14], ['art-blakey', 13], ['herbie-hancock', 14]]) ok(idsDelMapa(g.mapas.find(m => m.id === id)).length === n, `el mapa ${id} tiene ${n} discos`);
+for (const [id, n] of [['hugo-fattoruso', 15], ['bebo-valdes', 14], ['john-coltrane', 16], ['thelonious-monk', 15], ['bill-evans', 13], ['charles-mingus', 14], ['duke-ellington', 15], ['parker-gillespie', 14], ['las-voces', 14], ['sonny-rollins', 14], ['ornette-coleman', 14], ['wayne-shorter', 14], ['art-blakey', 13], ['herbie-hancock', 14], ['keith-jarrett', 13], ['charlie-haden', 14], ['alice-coltrane', 14], ['bill-frisell', 15]]) ok(idsDelMapa(g.mapas.find(m => m.id === id)).length === n, `el mapa ${id} tiene ${n} discos`);
 ok(personasDelMapa(g.mapas.find(m => m.id === 'bebo-valdes'), g).get('cachao').discos.length === 2, 'Cachao e Israel "Cachao" López son una sola persona');
 ok(personasDelMapa(g.mapas.find(m => m.id === 'hugo-fattoruso'), g).get('ofattoruso').discos.length === 5, 'Osvaldo Fattoruso es uno solo, también donde figuraba como George o Jorge Osvaldo');
 ok(personasDelMapa(miles, g).get('Jimmy Cobb').discos.length === 5, 'Jimmy Cobb, sin ficha, se reconoce en sus 5 discos del mapa');

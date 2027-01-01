@@ -1,0 +1,148 @@
+{
+  "id": "alice-coltrane",
+  "titulo": "Alice Coltrane",
+  "musico": "alice",
+  "inicio": {
+    "disco": "satchidananda",
+    "etiqueta": "Empezá por acá",
+    "texto": "Arpa, tanpura y calma. De acá salen cuatro caminos: tocá un disco."
+  },
+  "lineas": [
+    {
+      "nombre": "John Coltrane",
+      "discos": [
+        {
+          "disco": "live-at-the-village-vanguard-again",
+          "corto": "Live at the Village…",
+          "musicos": [
+            "Alice Coltrane",
+            "Rashied Ali",
+            "Pharoah Sanders"
+          ],
+          "rotulo": "Alice Coltrane, Ali y Sanders",
+          "frase": "Alice en el último quinteto de John: el piano como río."
+        },
+        {
+          "disco": "expression",
+          "musicos": [
+            "John Coltrane",
+            "Alice Coltrane",
+            "Pharoah Sanders"
+          ],
+          "rotulo": "John Coltrane, Alice Coltrane, Sanders y otros",
+          "frase": "La despedida de John, publicada dos meses después de su muerte."
+        },
+        {
+          "disco": "a-monastic-trio",
+          "musicos": [
+            "Alice Coltrane",
+            "Rashied Ali",
+            "Jimmy Garrison",
+            "Pharoah Sanders"
+          ],
+          "rotulo": "Alice Coltrane, Ali, Garrison y Sanders",
+          "frase": "Un año más tarde, Alice empieza su propio camino."
+        }
+      ]
+    },
+    {
+      "nombre": "Pharoah Sanders",
+      "discos": [
+        {
+          "disco": "thembi",
+          "musicos": [
+            "Pharoah Sanders",
+            "Cecil McBee"
+          ],
+          "rotulo": "Sanders y McBee",
+          "frase": "Sanders más melódico, con Cecil McBee en contrabajo."
+        },
+        {
+          "disco": "karma",
+          "musicos": [
+            "Pharoah Sanders",
+            "Lonnie Liston Smith"
+          ],
+          "rotulo": "Sanders y Smith",
+          "frase": "Sanders: media hora de la calma al grito."
+        },
+        {
+          "disco": "promises",
+          "musicos": [
+            "Pharoah Sanders"
+          ],
+          "frase": "Un final sereno, con Floating Points y una orquesta."
+        }
+      ]
+    },
+    {
+      "nombre": "Joe Henderson y McCoy Tyner",
+      "discos": [
+        {
+          "disco": "ptah-the-el-daoud",
+          "musicos": [
+            "Pharoah Sanders",
+            "Alice Coltrane"
+          ],
+          "rotulo": "Sanders y Alice Coltrane",
+          "frase": "Dos tenores muy distintos: Sanders y Joe Henderson."
+        },
+        {
+          "disco": "the-elements",
+          "musicos": [
+            "Joe Henderson",
+            "Alice Coltrane"
+          ],
+          "rotulo": "Henderson y Alice Coltrane",
+          "frase": "Henderson invita a Alice y a Haden."
+        },
+        {
+          "disco": "page-one",
+          "musicos": [
+            "Joe Henderson"
+          ],
+          "frase": "Diez años antes, Henderson debuta con Tyner al piano."
+        },
+        {
+          "disco": "extensions",
+          "musicos": [
+            "McCoy Tyner"
+          ],
+          "frase": "Tyner invita a Alice, que toca el arpa."
+        }
+      ]
+    },
+    {
+      "nombre": "Alice",
+      "discos": [
+        {
+          "disco": "universal-consciousness",
+          "corto": "Universal…",
+          "musicos": [
+            "Rashied Ali",
+            "Alice Coltrane"
+          ],
+          "rotulo": "Ali y Alice Coltrane",
+          "frase": "Órgano y cuerdas, con ayuda de Ornette Coleman."
+        },
+        {
+          "disco": "world-galaxy",
+          "musicos": [
+            "Alice Coltrane",
+            "Joan Kalisch",
+            "Leroy Jenkins"
+          ],
+          "rotulo": "Alice Coltrane, Kalisch y Jenkins",
+          "frase": "Clima cósmico y una versión de \"My Favorite Things\"."
+        },
+        {
+          "disco": "turiya-sings",
+          "musicos": [
+            "Alice Coltrane"
+          ],
+          "frase": "Cantos de su ashram: casi un secreto durante décadas."
+        }
+      ]
+    }
+  ]
+}

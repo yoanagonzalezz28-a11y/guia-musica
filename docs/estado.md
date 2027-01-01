@@ -2,7 +2,9 @@
 
 Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **LO QUE SIGUE:** los mapas de Keith Jarrett, Charlie Haden, Alice Coltrane y Bill Frisell, solo con el pedido de Yoana.
+> **PARA APROBAR (rama local `mapas-jazz-5`, sin subir):** los mapas de Keith Jarrett, Charlie Haden, Alice Coltrane y Bill Frisell, la regla de los rótulos y tres links de Spotify. El detalle está en "Quinta tanda de mapas del jazz".
+>
+> **LO QUE SIGUE:** los mapas de Geri Allen, Esperanza Spalding, Blue Note y ECM, solo con el pedido de Yoana.
 >
 > **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
@@ -21,7 +23,7 @@ Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a1
 >
 > 1. **Playlists:** la general ya existe (el link lo pasó Yoana) y tiene su botón en la portada. **Las playlists por sonido no se hacen por ahora.** La lista con los temas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se usó la API de Spotify.
 > 2. **Para que Yoana revise:** 43 bandas de sonido dudoso, al escucharlas ([post-rock-sin-confirmar.md](post-rock-sin-confirmar.md)). Para Establecer un Río quedó anotada para investigar, sin cargar ([post-rock-lista.md](post-rock-lista.md)).
-> 3. **Sigue:** los mapas del jazz de Jarrett, Haden, Alice Coltrane y Bill Frisell (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
+> 3. **Sigue:** los mapas del jazz de Geri Allen, Esperanza Spalding, Blue Note y ECM (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
 
 ## Para arrancar el post-rock
 
@@ -94,7 +96,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 | Regiones | 15 |
 | Músicos y grupos | 523 (378 con link de artista en Spotify) |
 | Discos | 2027 (54 recopilaciones) |
-| Discos con link exacto de Spotify | 1816 |
+| Discos con link exacto de Spotify | 1823 |
 | Discos con portada real | 1806 |
 | Discos con lista de temas (MusicBrainz) | 863 |
 | Reseñas extensas | 19 |
@@ -213,12 +215,26 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 - **Los cuatro:** `ornette-coleman`, `wayne-shorter` y `herbie-hancock` (14 discos cada uno) y `art-blakey` (13). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas.
 - **Life Time:** la ficha decía que Tony Williams debutó a los 19 años. Eran 18: nació el 12/12/1945 y grabó el 21 y 24 de agosto de 1964 (Wikipedia). Se corrigió en la ficha del disco y en la suya, se completó la fecha y se sumaron Sam Rivers, Herbie Hancock, Richard Davis, Gary Peacock y Ron Carter, con sus temas. En el mapa de Hancock, los rótulos antes y después nombran a todos los que comparten los dos discos.
-- **Para que Yoana decida:** en otros dos rótulos de esta tanda falta alguien que toca en los dos discos: Herbie Hancock en *Nefertiti* (mapa de Shorter) y Wayne Shorter en *Free for All* (mapa de Blakey). Quedaron como los pasó ella. En mapas anteriores pasa en otros diez: siete de Ellington, y uno en los de Miles Davis, Hugo Fattoruso y Sonny Rollins.
+- **Rótulos incompletos:** en dos de esta tanda y en diez de mapas anteriores faltaba alguien que toca en los dos discos. Se completaron en la quinta tanda.
 - **Sin tocar:** *Life Time* figura editado en 1964, y Wikipedia dice enero de 1965.
 - **Bud Powell:** la etapa "Bebop" va de 1949 a 1953, los años en que se grabaron sus cuatro discos (Wikipedia). La oración sobre sus mejores grabaciones, de 1949–51, pasó de la etapa "Hard bop" a esa. El orden no cambió.
 - **Estilo:** entre 1000 y 1199 px de ancho, la tapa le deja 2 px más a cada línea. El mapa de Blakey, el primero del jazz con tres discos en todas las líneas, se pasaba 2 px del alto de la pantalla.
 - **Prueba:** `mapas-jazz.mjs` con `MAPA=ornette,shorter` y `MAPA=blakey,hancock`. Como mucho dos pruebas de navegador a la vez: con más, la computadora se queda sin memoria y aparecen fallas falsas.
 - **En línea:** `previo/pruebas/publicado-jazz-4.mjs` comprueba los cuatro mapas, las fechas, *Life Time* y Bud Powell en el sitio publicado.
+
+### Quinta tanda de mapas del jazz (1/1/2027, para aprobar)
+
+- **Los cuatro:** `keith-jarrett` (13 discos), `charlie-haden` y `alice-coltrane` (14 cada uno) y `bill-frisell` (15). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas.
+- **Regla de los rótulos** (de Yoana): hasta cuatro músicos en común, van todos; con más, tres "y otros". Está en [modelo-de-datos.md](modelo-de-datos.md), y la construcción la controla en el jazz. Los del post-rock quedaron como estaban.
+- **Doce rótulos viejos completados:** siete de Ellington y uno en los de Blakey, Shorter, Miles Davis, Hugo Fattoruso y Rollins. En esta tanda cambió uno, el de *Expression*: los dos discos comparten cinco músicos, y dice "John Coltrane, Alice Coltrane, Sanders y otros".
+- **Nombres enteros:** "Alice Coltrane" va entera en todo su mapa, para no confundirla con John. En *Fingers* dice "Hugo, Osvaldo, Thielmann y Amaro", como en el resto del mapa de Fattoruso.
+- **Links de Spotify:** aparecieron tres. *Naked City* (26 temas), *Steal Away* (lo confirma MusicBrainz) y *Masada: Alef*, que ahí se llama *MASADA 1* (1994, los mismos once temas). *Turiya Sings* no está: figura solo *Kirtan: Turiya Sings*, de 2021, que es otra versión. Su botón dice "Buscar en Spotify".
+- **Para que Yoana decida:** tres fichas tienen el personal incompleto frente a Wikipedia, y eso deja cortos algunos rótulos. No se tocaron.
+  - *Liberation Music Orchestra*: faltan Perry Robinson, Michael Mantler, Roswell Rudd y Howard Johnson. Con ellos, el rótulo de *Escalator over the Hill* pasaría a terminar en "y otros", y el de *The Third World* sumaría a Rudd.
+  - *Journey in Satchidananda*: falta Majid Shabazz, que también toca en *Thembi*.
+  - *Universal Consciousness*: "Tulsi" (tanpura) puede ser Tulsi Sen Gupta, de *Journey in Satchidananda*. Falta una fuente que lo diga.
+- **Estilo:** entre 1000 y 1199 px de ancho, en un mapa con rótulos largos la tapa descuenta los 10 px de más que ocupa el título de cada línea. El de Jarrett se pasaba 34 px del alto de la pantalla.
+- **Prueba:** `mapas-jazz.mjs` con `MAPA=jarrett`, `haden`, `alice` y `frisell`, de a dos a la vez. `previo/huellas.mjs` compara el sitio con una versión anterior en dos segundos, sin copiar la carpeta.
 
 ### Fechas de grabación (1/1/2027, publicado)
 
@@ -240,7 +256,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 Orden pedido por Yoana el 30/12/2026. **Ella pasa los discos y las líneas de cada uno; no empezar sin su pedido.**
 
-1. **Jazz:** Jarrett, Haden, Alice Coltrane y Bill Frisell.
+1. **Jazz:** Geri Allen, Esperanza Spalding, Blue Note y ECM.
 2. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
 
 ### Mapas siguientes del jazz
@@ -334,7 +350,7 @@ La carpeta está en `.gitignore`: **nada de esto se sube a GitHub ni se publica.
 
 1. **Discos sin id de MusicBrainz:** elegir entre los candidatos de los dudosos en [sin-musicbrainz.md](sin-musicbrainz.md). Cada uno que se aprueba puede sumar portada y temas.
    - 30 discos, casi todos rioplatenses, tienen el año tomado de Spotify porque no aparecen en MusicBrainz, y 24 tienen el personal tomado a mano de los créditos de Spotify. La ficha lo dice; conviene buscarles otra fuente.
-2. **Los que no aparecen en Spotify:** 162 (49 de importancia alta, que tampoco están en YouTube Music). Los de importancia media y baja quedan con la búsqueda de Spotify.
+2. **Los que no aparecen en Spotify:** 161 (49 de importancia alta, que tampoco están en YouTube Music). Los de importancia media y baja quedan con la búsqueda de Spotify.
 3. **Terminar de pulir las reseñas:**
    - Quedan unas 174 con una repetición más leve entre la primera y la segunda frase. Algunas todavía repiten, como *We Three* o *Plenty, Plenty Soul*, y otras están bien.
    - Estas 12 tienen dos frases porque falta un dato particular seguro: *Son dos*, *El jardín de Ordóñez*, *Turista*, *Cajita de música*, *La cocina magnética*, *Gonzalo Levin Octeto*, *Into Forever*, *Characters*, *Everyday, Everynight*, *Ravensburg*, *Downhill from Here* y *Live in Montreux 1987*.

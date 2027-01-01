@@ -1,0 +1,135 @@
+{
+  "id": "keith-jarrett",
+  "titulo": "Keith Jarrett",
+  "musico": "jarrett",
+  "inicio": {
+    "disco": "koln-concert",
+    "etiqueta": "Empezá por acá",
+    "texto": "Un hombre solo en un piano. Alrededor, sus tres grupos: tocá un disco."
+  },
+  "lineas": [
+    {
+      "nombre": "El cuarteto americano",
+      "discos": [
+        {
+          "disco": "fort-yawuh",
+          "musicos": [
+            "Keith Jarrett"
+          ],
+          "frase": "Góspel, free y danza, con Redman, Haden y Motian."
+        },
+        {
+          "disco": "the-survivors-suite",
+          "corto": "The Survivors'…",
+          "musicos": [
+            "Keith Jarrett",
+            "Paul Motian",
+            "Dewey Redman",
+            "Charlie Haden"
+          ],
+          "rotulo": "Jarrett, Motian, Redman y Haden",
+          "frase": "Los mismos cuatro en una suite larga."
+        },
+        {
+          "disco": "conception-vessel",
+          "musicos": [
+            "Keith Jarrett",
+            "Paul Motian",
+            "Charlie Haden"
+          ],
+          "rotulo": "Jarrett, Motian y Haden",
+          "frase": "Jarrett, Haden y Motian, en el debut de Motian."
+        }
+      ]
+    },
+    {
+      "nombre": "El cuarteto europeo",
+      "discos": [
+        {
+          "disco": "belonging",
+          "musicos": [
+            "Keith Jarrett"
+          ],
+          "frase": "Melodías de aire folclórico, con el saxo de Jan Garbarek."
+        },
+        {
+          "disco": "my-song",
+          "musicos": [
+            "Keith Jarrett",
+            "Jan Garbarek",
+            "Jon Christensen",
+            "Palle Danielsson"
+          ],
+          "rotulo": "Jarrett, Garbarek, Christensen y Danielsson",
+          "frase": "Canciones de pura luz, con los mismos cuatro."
+        },
+        {
+          "disco": "witchi-tai-to",
+          "musicos": [
+            "Jan Garbarek",
+            "Jon Christensen",
+            "Palle Danielsson"
+          ],
+          "rotulo": "Garbarek, Christensen y Danielsson",
+          "frase": "Garbarek con la misma base, sin Jarrett."
+        }
+      ]
+    },
+    {
+      "nombre": "El trío",
+      "discos": [
+        {
+          "disco": "standards-vol-1",
+          "musicos": [
+            "Keith Jarrett"
+          ],
+          "frase": "Estándares como si fueran nuevos, con Peacock y DeJohnette."
+        },
+        {
+          "disco": "still-live",
+          "musicos": [
+            "Keith Jarrett",
+            "Jack DeJohnette",
+            "Gary Peacock"
+          ],
+          "rotulo": "Jarrett, DeJohnette y Peacock",
+          "frase": "El trío en una gran noche de Múnich."
+        },
+        {
+          "disco": "in-movement",
+          "musicos": [
+            "Jack DeJohnette"
+          ],
+          "frase": "DeJohnette con los hijos de Coltrane y de Garrison."
+        }
+      ]
+    },
+    {
+      "nombre": "Solo",
+      "discos": [
+        {
+          "disco": "facing-you",
+          "musicos": [
+            "Keith Jarrett"
+          ],
+          "frase": "El primero de piano solo para ECM: ocho piezas de estudio."
+        },
+        {
+          "disco": "sun-bear-concerts",
+          "musicos": [
+            "Keith Jarrett"
+          ],
+          "frase": "Cinco conciertos en Japón, sin nada preparado."
+        },
+        {
+          "disco": "the-melody-at-night-with-you",
+          "corto": "The Melody at…",
+          "musicos": [
+            "Keith Jarrett"
+          ],
+          "frase": "Viejas canciones, tocadas en su casa casi sin adornos."
+        }
+      ]
+    }
+  ]
+}

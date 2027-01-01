@@ -664,6 +664,7 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
   .mapa-titulo { font-stretch: 64%; }
   /* Un rótulo de cinco nombres ocupa más renglones: baja un poco la línea para que no toque su título. */
   .rotulos-largos .mapa-linea h3 { height: 28px; }
+  .rotulos-largos .mapa { --t: min(var(--col) - 122px, var(--col) * .5, max(70px, (100svh - 76px) / var(--lineas) - 69px)); }
 }
 
 /* El panel de un disco. */

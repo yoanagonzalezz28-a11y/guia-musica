@@ -3,7 +3,7 @@
 Actualizado el 2026-11-15 con `npm run spotify`.
 
 - **Dudosos, para revisar:** 0 (0 alta, 0 media, 0 baja). No se aplicaron.
-- **Sin aparecer:** 162 (49 alta, 112 media, 1 baja).
+- **Sin aparecer:** 161 (49 alta, 111 media, 1 baja).
 - **En YouTube, en el canal oficial del sello (YouTube Music):** 17. Son discos de importancia alta que no están en Spotify; el botón dice "YouTube".
 
 Cómo se buscó: por artista y título, con variantes (sin subtítulo, con el título original, sin los agregados de las reediciones) y con el nombre del líder cuando el crédito es de un grupo.
@@ -154,7 +154,6 @@ Para aprobar uno, alcanza con decir cuál. El motivo explica por qué no se apli
 | Swing Guitars | Fapy Lafertin | 1994 | Media | esencial de Fapy Lafertin |
 | The Plot Thickens | Galliano | 1994 | Media | esencial de Galliano |
 | Star Seeding | Bheki Mseleku | 1995 | Media | esencial de Bheki Mseleku |
-| Steal Away | Hank Jones | 1995 | Media | esencial de Hank Jones |
 | 3rd Perspective | United Future Organization | 1996 | Media | esencial de United Future Organization |
 | Hungaria | Fapy Lafertin | 1996 | Media | esencial de Fapy Lafertin |
 | Montevideo | Rubén Rada | 1996 | Media | esencial de Rubén Rada |

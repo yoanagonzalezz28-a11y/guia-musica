@@ -37,6 +37,9 @@ const ROLES = [['produccion', 'producción', produce], ['grabacion', 'grabación
 const lista = v => (v.length < 2 ? v.join('') : `${v.slice(0, -1).join(', ')} y ${v.at(-1)}`);
 // Lo que dice la flecha: "Kelly y Chambers", "Paul Savage, producción" o las dos cosas.
 export const rotuloDe = p => [p.rotulo || lista(p.musicos || []), ...ROLES.flatMap(([campo, texto]) => (p[campo] || []).map(n => `${n}, ${texto}`))].filter(Boolean).join('; ');
+// Cuando dos discos comparten a más de MAX_NOMBRES músicos, el rótulo nombra a tres y termina así.
+const OTROS = ' y otros';
+export const MAX_NOMBRES = 4;
 // En el mapa hay poco lugar: un título muy largo puede llevar una forma corta.
 export const tituloDe = p => p.corto || p.d.titulo;
 
@@ -94,8 +97,15 @@ export function revisarMapa(m, g, generos = [g]) {
       }
       // El rótulo corto ("Kelly y Chambers") tiene que nombrar a los mismos músicos, en el mismo orden.
       if (p.rotulo) {
-        const cortos = p.rotulo.split(/, | y /);
+        const cortos = p.rotulo.replace(new RegExp(`${OTROS}$`), '').split(/, | y /);
         if (cortos.length !== p.musicos?.length || cortos.some((c, k) => !p.musicos[k].includes(c))) err(`${paso}: el rótulo "${p.rotulo}" no coincide con sus músicos`);
+      }
+      // En los mapas de músicos, el rótulo no deja a nadie afuera sin avisar. Los del post-rock nombran a quienes eligió Yoana.
+      if (!g.deBandas) {
+        const comunes = b.musicos.filter(x => a.musicos.some(y => mismaPersona(x, y))).map(x => x.nombre);
+        const faltan = comunes.filter(n => !(p.musicos || []).includes(n)), otros = Boolean(p.rotulo?.endsWith(OTROS));
+        if (comunes.length <= MAX_NOMBRES && (faltan.length || otros)) err(`${paso}: comparten ${comunes.length} y el rótulo los nombra a todos${faltan.length ? `; falta ${lista(faltan)}` : ''}`);
+        if (comunes.length > MAX_NOMBRES && !(otros && p.musicos.length === 3)) err(`${paso}: comparten ${comunes.length}; el rótulo nombra a tres y termina en "y otros"`);
       }
     });
   }

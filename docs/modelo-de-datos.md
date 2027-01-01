@@ -163,16 +163,25 @@ Cada disco de una línea lleva `disco` (id), `musicos` (nombres completos de qui
 
 | Campo | Qué es |
 |---|---|
-| `rotulo` | Los mismos `musicos`, en el mismo orden, con el nombre corto: "Kelly y Chambers". |
+| `rotulo` | Los mismos `musicos`, en el mismo orden, con el nombre corto: "Kelly y Chambers". Si son más de cuatro, termina en "y otros" (ver "A quiénes nombra el rótulo"). |
 | `produccion`, `grabacion` | Nombres de quienes lo unen por producir o grabar, no por tocar. Tienen que figurar en `produccion` o en `ingenieria` de la ficha y, con cualquier crédito, en el disco anterior. En el mapa se lee "Paul Savage, producción". Con esto, `musicos` puede faltar. |
 | `genero` | El género del disco, si es otro que el del mapa (`"jazz"`). Hace falta porque hay ids repetidos (`aurora`, `standards`). Lleva el cartel "Jazz", y sus links y su marca son los del jazz. |
 | `corto` | El principio del título, para que entre debajo de la tapa ("No Title as of…"). Dos renglones en el celular son unas 20 letras. El panel muestra el título entero. Una palabra muy larga puede llevar un guion optativo (`\u00ad`), que solo se ve si no entra: "Pithecan-thropus…". |
 
 `inicio` también acepta `genero` y `corto`.
 
+**A quiénes nombra el rótulo** (regla de Yoana, 1/1/2027):
+
+- Si los dos discos comparten hasta cuatro músicos, los nombra a todos.
+- Si comparten más de cuatro, nombra a tres y termina en "y otros": "Davis, Shorter, Williams y otros". En `musicos` van solo esos tres.
+- Primero van el músico de la línea y los que tienen ficha.
+- Van los apellidos. Si hay dos personas con el mismo en el mapa, va el nombre entero ("John Coltrane", "Alice Coltrane").
+
+La construcción lo controla en el jazz con los músicos de las fichas: si en una ficha falta alguien, no puede saberlo. Los mapas del post-rock son anteriores a la regla y quedan como están.
+
 El panel de cada disco se arma solo con la ficha: los links salen de `lideres` y del `musico` de cada crédito, y el botón dice Spotify o Bandcamp según el disco. Si una persona tiene ficha en uno de los géneros del mapa (Jeff Parker, en el jazz), el link sale en todos sus discos. No hay nada que anotar en el mapa.
 
-La construcción frena si dos discos seguidos no comparten ningún músico, si alguno de los nombrados no figura en los dos, si el género no existe, si la frase pasa de 12 palabras, si un disco no existe o se repite, o si hay más de 20 discos.
+La construcción frena si dos discos seguidos no comparten ningún músico, si alguno de los nombrados no figura en los dos, si el género no existe, si la frase pasa de 12 palabras, si un disco no existe o se repite, si el rótulo deja a alguien afuera (solo en el jazz) o si hay más de 20 discos.
 
 ## Fuentes
 
