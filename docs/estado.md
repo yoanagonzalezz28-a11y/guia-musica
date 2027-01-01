@@ -2,12 +2,11 @@
 
 Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **PARA APROBAR (1/1/2027):** la sexta y última tanda de mapas del jazz (Geri Allen, Esperanza Spalding, Blue Note y ECM), en la rama local `mapas-jazz-6`, sin publicar. El detalle está en "Sexta tanda de mapas del jazz".
->
-> **Con esto quedan hechos todos los mapas de la lista.** Lo que sigue, solo con el pedido de Yoana, es revisar las fichas del jazz con músicos de menos (ver "Mapas siguientes").
+> **Están hechos y publicados todos los mapas de la lista.** Lo que sigue, solo con el pedido de Yoana, es revisar las fichas del jazz con músicos de menos (ver "Mapas siguientes").
 >
 > **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
+> - **Sexta y última tanda de mapas del jazz:** Geri Allen, Esperanza Spalding, Blue Note y ECM, con página propia para los dos sellos y tres links de Spotify. El detalle está en "Sexta tanda de mapas del jazz".
 > - **Quinta tanda de mapas del jazz:** Keith Jarrett, Charlie Haden, Alice Coltrane y Bill Frisell; la regla de los rótulos, tres links de Spotify y los músicos que faltaban en *Liberation Music Orchestra* y *Journey in Satchidananda*. El detalle está en "Quinta tanda de mapas del jazz".
 > - **Cuarta tanda de mapas del jazz:** Ornette Coleman, Wayne Shorter, Art Blakey y Herbie Hancock; quince fechas de grabación con fuente, la etapa "Bebop" de Bud Powell y la ficha de *Life Time*. El detalle está en "Cuarta tanda de mapas del jazz".
 > - **Más mapas del jazz:** Ellington, Parker y Dizzy, las voces y Rollins, con el link de *Jim Hall Live!*. El detalle está en "Tercera tanda de mapas del jazz".
@@ -237,9 +236,9 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Prueba:** `mapas-jazz.mjs` con `MAPA=jarrett`, `haden`, `alice` y `frisell`, de a dos a la vez. `previo/huellas.mjs` compara el sitio con una versión anterior en dos segundos, sin copiar la carpeta.
 - **En línea:** `previo/pruebas/publicado-jazz-5.mjs` comprueba los cuatro mapas, los rótulos, los links y las dos fichas en el sitio publicado.
 
-### Sexta tanda de mapas del jazz (1/1/2027, para aprobar)
+### Sexta tanda de mapas del jazz (1/1/2027, publicada)
 
-Es la última de la lista. Está en la rama local `mapas-jazz-6`.
+Es la última de la lista.
 
 - **Los cuatro:** `geri-allen` (12 discos), `esperanza-spalding` (14), `blue-note` y `ecm` (15 cada uno). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas.
 - **Páginas de los sellos:** `jazz/mapas/blue-note/` y `jazz/mapas/ecm/`, con título, presentación, mapa y fuentes. Son los primeros mapas sin ficha de músico: la construcción frena si les falta la presentación o las fuentes. En la portada van al final de la sección "Mapas", después de los músicos.
@@ -251,7 +250,7 @@ Es la última de la lista. Está en la rama local `mapas-jazz-6`.
 - **Tapa de *Black Hope*:** sigue sin aparecer. MusicBrainz tiene una sola edición, sin imágenes. Queda la de reemplazo.
 - **Títulos acortados:** *Money Jungle*, *Songwrights Apothecary Lab*, *New Standards Vol. 1* y *Back at the Chicken Shack*. Los demás van enteros.
 - **Anotado, sin tocar:** la ficha de *Codona* no nombra a Collin Walcott, que toca sitar y tabla; la de *Twenty One* tiene el crédito "Geri Allen Trio", de músico; y *The Nurturer* lista a Kenny Garrett entre los integrantes, sin decir que es invitado. Entran en la revisión de fichas.
-- **Prueba:** `mapas-jazz.mjs` con `MAPA=geri-allen`, `esperanza`, `blue-note` y `ecm`, de a dos a la vez, y `paginas-sellos.mjs` para las dos páginas enteras.
+- **Prueba:** `mapas-jazz.mjs` con `MAPA=geri-allen`, `esperanza`, `blue-note` y `ecm`, de a dos a la vez, y `paginas-sellos.mjs` para las dos páginas enteras. `publicado-jazz-6.mjs` comprueba el sitio en línea.
 
 ### Fechas de grabación (1/1/2027, publicado)
 
@@ -271,7 +270,7 @@ Es la última de la lista. Está en la rama local `mapas-jazz-6`.
 
 ### Mapas siguientes
 
-**Con la sexta tanda quedan hechos todos los mapas de la lista** (los cuatro últimos, para aprobar).
+**Con la sexta tanda quedan hechos todos los mapas de la lista**.
 
 1. **Después de los mapas** (pedido de Yoana, 1/1/2027; no empezar sin su pedido): Revisar las fichas del jazz con músicos de menos: pasó en *Life Time*, *Liberation Music Orchestra*, *Journey in Satchidananda* y *Codona*. Comparar en forma automática con la fuente citada y pasar la lista antes de corregir.
 2. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
