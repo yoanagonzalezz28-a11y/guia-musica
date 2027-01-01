@@ -1,0 +1,143 @@
+{
+  "id": "ornette-coleman",
+  "titulo": "Ornette Coleman",
+  "musico": "ornette",
+  "inicio": {
+    "disco": "shape-of-jazz",
+    "etiqueta": "Empezá por acá",
+    "texto": "Cuatro músicos sin piano. Cada uno abre un camino: tocá un disco."
+  },
+  "lineas": [
+    {
+      "nombre": "Don Cherry",
+      "discos": [
+        {
+          "disco": "complete-communion",
+          "musicos": [
+            "Don Cherry"
+          ],
+          "frase": "Cherry encadena suites sin pausa, con Gato Barbieri."
+        },
+        {
+          "disco": "mu-first-part",
+          "musicos": [
+            "Don Cherry",
+            "Ed Blackwell"
+          ],
+          "rotulo": "Cherry y Blackwell",
+          "frase": "Cherry y Blackwell, mirando a África y Asia."
+        },
+        {
+          "disco": "brown-rice",
+          "musicos": [
+            "Don Cherry"
+          ],
+          "frase": "Cherry entre la India, África y Turquía. Vuelve Haden."
+        }
+      ]
+    },
+    {
+      "nombre": "Charlie Haden",
+      "discos": [
+        {
+          "disco": "liberation-music-orchestra",
+          "corto": "Liberation Music…",
+          "musicos": [
+            "Charlie Haden",
+            "Don Cherry"
+          ],
+          "rotulo": "Haden y Cherry",
+          "frase": "Haden arma una orquesta política, con Carla Bley."
+        },
+        {
+          "disco": "80-81",
+          "musicos": [
+            "Charlie Haden",
+            "Dewey Redman"
+          ],
+          "rotulo": "Haden y Redman",
+          "frase": "Haden y Dewey Redman tocan con Pat Metheny."
+        },
+        {
+          "disco": "beyond-the-missouri-sky",
+          "musicos": [
+            "Pat Metheny",
+            "Charlie Haden"
+          ],
+          "rotulo": "Metheny y Haden",
+          "frase": "Haden y Metheny a dúo, en voz baja."
+        }
+      ]
+    },
+    {
+      "nombre": "Billy Higgins",
+      "discos": [
+        {
+          "disco": "go",
+          "musicos": [
+            "Billy Higgins"
+          ],
+          "frase": "El baterista de Ornette, con el swing de Dexter Gordon."
+        },
+        {
+          "disco": "takin-off",
+          "musicos": [
+            "Billy Higgins",
+            "Dexter Gordon",
+            "Butch Warren"
+          ],
+          "rotulo": "Higgins, Gordon y Warren",
+          "frase": "Higgins en el debut de Herbie Hancock."
+        },
+        {
+          "disco": "sidewinder",
+          "musicos": [
+            "Billy Higgins"
+          ],
+          "frase": "Higgins le pone el ritmo al éxito de Lee Morgan."
+        }
+      ]
+    },
+    {
+      "nombre": "Ornette",
+      "discos": [
+        {
+          "disco": "free-jazz-a-collective-improvisation",
+          "corto": "Free Jazz…",
+          "musicos": [
+            "Ornette Coleman",
+            "Charlie Haden",
+            "Billy Higgins",
+            "Don Cherry"
+          ],
+          "rotulo": "Coleman, Haden, Higgins y Cherry",
+          "frase": "Dos cuartetos a la vez: le dio nombre al estilo."
+        },
+        {
+          "disco": "at-the-golden-circle-stockholm-vol-1",
+          "corto": "At the Golden…",
+          "musicos": [
+            "Ornette Coleman"
+          ],
+          "frase": "En trío, en Estocolmo, después de casi dos años callado."
+        },
+        {
+          "disco": "science-fiction",
+          "musicos": [
+            "Ornette Coleman"
+          ],
+          "frase": "Músicos viejos y nuevos, dos baterías y canciones."
+        },
+        {
+          "disco": "song-x",
+          "musicos": [
+            "Ornette Coleman",
+            "Charlie Haden"
+          ],
+          "rotulo": "Coleman y Haden",
+          "frase": "Ornette y Pat Metheny, a toda máquina."
+        }
+      ]
+    }
+  ]
+}

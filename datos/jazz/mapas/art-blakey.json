@@ -1,0 +1,142 @@
+{
+  "id": "art-blakey",
+  "titulo": "Art Blakey",
+  "musico": "blakey",
+  "inicio": {
+    "disco": "moanin",
+    "etiqueta": "Empezá por acá",
+    "texto": "Una escuela con forma de banda. Seguí a los que pasaron por ahí."
+  },
+  "lineas": [
+    {
+      "nombre": "Lee Morgan",
+      "discos": [
+        {
+          "disco": "lee-way",
+          "musicos": [
+            "Art Blakey",
+            "Lee Morgan",
+            "Bobby Timmons"
+          ],
+          "rotulo": "Blakey, Morgan y Timmons",
+          "frase": "El trompetista al frente, con Blakey y Timmons."
+        },
+        {
+          "disco": "sidewinder",
+          "musicos": [
+            "Lee Morgan"
+          ],
+          "frase": "Morgan graba un relleno que se vuelve su mayor éxito."
+        },
+        {
+          "disco": "search-for-the-new-land",
+          "musicos": [
+            "Lee Morgan",
+            "Billy Higgins"
+          ],
+          "rotulo": "Morgan y Higgins",
+          "frase": "Morgan más modal, con Shorter y Hancock."
+        }
+      ]
+    },
+    {
+      "nombre": "Benny Golson",
+      "discos": [
+        {
+          "disco": "benny-golson-and-the-philadelphians",
+          "corto": "Benny Golson…",
+          "musicos": [
+            "Benny Golson",
+            "Lee Morgan",
+            "Bobby Timmons"
+          ],
+          "rotulo": "Golson, Morgan y Timmons",
+          "frase": "Golson y Morgan, con músicos de Filadelfia."
+        },
+        {
+          "disco": "meet-the-jazztet",
+          "musicos": [
+            "Benny Golson"
+          ],
+          "frase": "Golson arma otra banda. Debuta un joven McCoy Tyner."
+        },
+        {
+          "disco": "blues-ette",
+          "musicos": [
+            "Curtis Fuller",
+            "Benny Golson"
+          ],
+          "rotulo": "Fuller y Golson",
+          "frase": "Golson y Curtis Fuller tocan pegados, sin apuro."
+        }
+      ]
+    },
+    {
+      "nombre": "Horace Silver",
+      "discos": [
+        {
+          "disco": "a-night-at-birdland-1",
+          "corto": "A Night at Birdland…",
+          "musicos": [
+            "Art Blakey"
+          ],
+          "frase": "El comienzo: Blakey, Silver y Clifford Brown en vivo."
+        },
+        {
+          "disco": "horace-silver-and-the-jazz-messengers",
+          "corto": "Horace Silver…",
+          "musicos": [
+            "Horace Silver",
+            "Art Blakey"
+          ],
+          "rotulo": "Silver y Blakey",
+          "frase": "Los Messengers, cuando todavía eran de los dos."
+        },
+        {
+          "disco": "song-for-my-father",
+          "musicos": [
+            "Horace Silver"
+          ],
+          "frase": "Silver por su lado, con el tema para su padre."
+        }
+      ]
+    },
+    {
+      "nombre": "Los Messengers después",
+      "discos": [
+        {
+          "disco": "a-night-in-tunisia-blakey",
+          "musicos": [
+            "Art Blakey",
+            "Bobby Timmons",
+            "Jymie Merritt",
+            "Lee Morgan"
+          ],
+          "rotulo": "Blakey, Timmons, Merritt y Morgan",
+          "frase": "Entra Wayne Shorter: once minutos de tormenta."
+        },
+        {
+          "disco": "mosaic",
+          "musicos": [
+            "Art Blakey",
+            "Jymie Merritt",
+            "Wayne Shorter"
+          ],
+          "rotulo": "Blakey, Merritt y Shorter",
+          "frase": "Tres vientos en vez de dos: la banda suena más ancha."
+        },
+        {
+          "disco": "free-for-all",
+          "musicos": [
+            "Art Blakey",
+            "Curtis Fuller",
+            "Cedar Walton",
+            "Freddie Hubbard"
+          ],
+          "rotulo": "Blakey, Fuller, Walton y Hubbard",
+          "frase": "El sexteto en su punto más alto de energía."
+        }
+      ]
+    }
+  ]
+}

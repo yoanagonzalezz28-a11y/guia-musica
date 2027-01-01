@@ -1,0 +1,145 @@
+{
+  "id": "wayne-shorter",
+  "titulo": "Wayne Shorter",
+  "musico": "shorter",
+  "inicio": {
+    "disco": "speak-no-evil",
+    "etiqueta": "Empezá por acá",
+    "texto": "Melodías oscuras y sencillas. De acá salen cuatro caminos: tocá un disco."
+  },
+  "lineas": [
+    {
+      "nombre": "Los Messengers",
+      "discos": [
+        {
+          "disco": "free-for-all",
+          "musicos": [
+            "Wayne Shorter",
+            "Freddie Hubbard"
+          ],
+          "rotulo": "Shorter y Hubbard",
+          "frase": "Shorter y Hubbard con Art Blakey, al borde del desborde."
+        },
+        {
+          "disco": "a-night-in-tunisia-blakey",
+          "musicos": [
+            "Art Blakey",
+            "Wayne Shorter"
+          ],
+          "rotulo": "Blakey y Shorter",
+          "frase": "Shorter y Blakey con Lee Morgan: una tormenta de percusión."
+        },
+        {
+          "disco": "sidewinder",
+          "musicos": [
+            "Lee Morgan"
+          ],
+          "frase": "Lee Morgan al frente, con su mayor éxito."
+        }
+      ]
+    },
+    {
+      "nombre": "Miles y Weather Report",
+      "discos": [
+        {
+          "disco": "miles-smiles",
+          "musicos": [
+            "Wayne Shorter",
+            "Ron Carter",
+            "Herbie Hancock"
+          ],
+          "rotulo": "Shorter, Carter y Hancock",
+          "frase": "El quinteto de Miles en su punto más suelto."
+        },
+        {
+          "disco": "nefertiti",
+          "musicos": [
+            "Miles Davis",
+            "Wayne Shorter",
+            "Tony Williams",
+            "Ron Carter"
+          ],
+          "rotulo": "Davis, Shorter, Williams y Carter",
+          "frase": "La melodía se repite y la batería improvisa."
+        },
+        {
+          "disco": "heavy-weather",
+          "musicos": [
+            "Wayne Shorter"
+          ],
+          "frase": "Shorter en Weather Report, con el bajo de Jaco Pastorius."
+        },
+        {
+          "disco": "jaco-pastorius",
+          "musicos": [
+            "Wayne Shorter",
+            "Jaco Pastorius"
+          ],
+          "rotulo": "Shorter y Pastorius",
+          "frase": "Jaco debuta: el bajo se vuelve solista. Shorter lo acompaña."
+        }
+      ]
+    },
+    {
+      "nombre": "Brasil",
+      "discos": [
+        {
+          "disco": "native-dancer",
+          "musicos": [
+            "Wayne Shorter",
+            "Herbie Hancock"
+          ],
+          "rotulo": "Shorter y Hancock",
+          "frase": "Shorter y Hancock graban con Milton Nascimento."
+        },
+        {
+          "disco": "clube-da-esquina",
+          "musicos": [
+            "Milton Nascimento"
+          ],
+          "frase": "Milton y Lô Borges: canciones, rock y jazz de Minas Gerais."
+        }
+      ]
+    },
+    {
+      "nombre": "El último cuarteto",
+      "discos": [
+        {
+          "disco": "footprints-live",
+          "musicos": [
+            "Wayne Shorter"
+          ],
+          "frase": "El primero con Danilo Pérez, John Patitucci y Brian Blade."
+        },
+        {
+          "disco": "without-a-net",
+          "musicos": [
+            "Wayne Shorter",
+            "John Patitucci",
+            "Danilo Pérez",
+            "Brian Blade"
+          ],
+          "rotulo": "Shorter, Patitucci, Pérez y Blade",
+          "frase": "Casi ochenta años y sigue saltando sin red."
+        },
+        {
+          "disco": "children-of-the-light",
+          "musicos": [
+            "Danilo Pérez",
+            "John Patitucci",
+            "Brian Blade"
+          ],
+          "rotulo": "Pérez, Patitucci y Blade",
+          "frase": "Los tres del cuarteto, esta vez sin Shorter."
+        },
+        {
+          "disco": "landmarks",
+          "musicos": [
+            "Brian Blade"
+          ],
+          "frase": "Brian Blade al frente, lento y amplio."
+        }
+      ]
+    }
+  ]
+}

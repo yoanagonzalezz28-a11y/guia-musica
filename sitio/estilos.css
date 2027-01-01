@@ -656,7 +656,8 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
   .mapa-conexion strong, .mapa-conexion p { display: block; }
 }
 @media (min-width: 1000px) and (max-width: 1199px) {
-  .mapa { --k: min(17cqw, 42svh); --hueco: 26px; }
+  /* Acá hay más aire entre las líneas: la tapa le deja 2 px más a cada una. */
+  .mapa { --k: min(17cqw, 42svh); --hueco: 26px; --t: min(var(--col) - 122px, var(--col) * .5, max(70px, (100svh - 76px) / var(--lineas) - 59px)); }
   .mapa-lineas { row-gap: clamp(10px, 2.4svh, 20px); }
   .mapa-conexion strong { inset-inline: 5px 9px; font-size: .6875rem; font-stretch: 62%; letter-spacing: .01em; }
   .mapa-conexion p { inset-inline: 5px 9px; font-size: .78125rem; font-stretch: 78%; }

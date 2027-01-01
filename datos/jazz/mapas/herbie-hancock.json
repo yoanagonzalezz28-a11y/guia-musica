@@ -1,0 +1,145 @@
+{
+  "id": "herbie-hancock",
+  "titulo": "Herbie Hancock",
+  "musico": "hancock",
+  "inicio": {
+    "disco": "maiden-voyage",
+    "etiqueta": "Empezá por acá",
+    "texto": "Un disco sobre el mar. De acá salen cuatro caminos: tocá uno."
+  },
+  "lineas": [
+    {
+      "nombre": "Freddie Hubbard",
+      "discos": [
+        {
+          "disco": "takin-off",
+          "musicos": [
+            "Herbie Hancock",
+            "Freddie Hubbard"
+          ],
+          "rotulo": "Hancock y Hubbard",
+          "frase": "Hancock debuta a los veintidós, con Hubbard y \"Watermelon Man\"."
+        },
+        {
+          "disco": "hub-tones",
+          "musicos": [
+            "Herbie Hancock",
+            "Freddie Hubbard"
+          ],
+          "rotulo": "Hancock y Hubbard",
+          "frase": "Hubbard al frente, con Hancock en el piano."
+        },
+        {
+          "disco": "red-clay",
+          "musicos": [
+            "Freddie Hubbard",
+            "Herbie Hancock"
+          ],
+          "rotulo": "Hubbard y Hancock",
+          "frase": "Los dos con groove eléctrico, al borde del funk."
+        }
+      ]
+    },
+    {
+      "nombre": "Tony Williams",
+      "discos": [
+        {
+          "disco": "e-s-p-miles-davis",
+          "musicos": [
+            "Herbie Hancock",
+            "Tony Williams",
+            "Ron Carter"
+          ],
+          "rotulo": "Hancock, Williams y Carter",
+          "frase": "La base de Hancock es la del quinteto de Miles."
+        },
+        {
+          "disco": "life-time",
+          "musicos": [
+            "Tony Williams"
+          ],
+          "frase": "El baterista debuta como líder, casi libre."
+        },
+        {
+          "disco": "spring",
+          "musicos": [
+            "Tony Williams"
+          ],
+          "frase": "Williams deja que Shorter y Rivers se busquen."
+        }
+      ]
+    },
+    {
+      "nombre": "Hancock eléctrico",
+      "discos": [
+        {
+          "disco": "speak-like-a-child",
+          "musicos": [
+            "Herbie Hancock",
+            "Ron Carter"
+          ],
+          "rotulo": "Hancock y Carter",
+          "frase": "Todavía acústico, suave y luminoso."
+        },
+        {
+          "disco": "mwandishi",
+          "musicos": [
+            "Herbie Hancock"
+          ],
+          "frase": "Un sexteto eléctrico: piezas largas de espacio y ritmo."
+        },
+        {
+          "disco": "head-hunters",
+          "musicos": [
+            "Herbie Hancock",
+            "Bennie Maupin"
+          ],
+          "rotulo": "Hancock y Maupin",
+          "frase": "Se pone a hacer funk. \"Chameleon\" sigue en todos lados."
+        },
+        {
+          "disco": "future-shock",
+          "musicos": [
+            "Herbie Hancock"
+          ],
+          "frase": "Sintetizadores, scratch y un video en la MTV."
+        }
+      ]
+    },
+    {
+      "nombre": "Hancock y sus amigos",
+      "discos": [
+        {
+          "disco": "v-s-o-p-the-quintet",
+          "musicos": [
+            "Herbie Hancock",
+            "Freddie Hubbard",
+            "Tony Williams",
+            "Ron Carter"
+          ],
+          "rotulo": "Hancock, Hubbard, Williams y Carter",
+          "frase": "El quinteto de Miles, con Hubbard en lugar de Miles."
+        },
+        {
+          "disco": "gershwin-s-world",
+          "musicos": [
+            "Herbie Hancock",
+            "Wayne Shorter"
+          ],
+          "rotulo": "Hancock y Shorter",
+          "frase": "El mundo de Gershwin, con Joni Mitchell y Stevie Wonder."
+        },
+        {
+          "disco": "river-the-joni-letters",
+          "musicos": [
+            "Herbie Hancock",
+            "Joni Mitchell",
+            "Wayne Shorter"
+          ],
+          "rotulo": "Hancock, Mitchell y Shorter",
+          "frase": "Canciones de Joni Mitchell. Ganó el Grammy al disco del año."
+        }
+      ]
+    }
+  ]
+}

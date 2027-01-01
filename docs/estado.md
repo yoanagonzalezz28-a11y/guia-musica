@@ -2,7 +2,9 @@
 
 Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **LO QUE SIGUE:** los mapas de Ornette, Shorter, Blakey y Hancock, solo con el pedido de Yoana.
+> **PARA APROBAR (rama local `mapas-jazz-4`, sin publicar):** los mapas de Ornette Coleman, Wayne Shorter, Art Blakey y Herbie Hancock; quince fechas de grabación completadas y la etapa "Bebop" de Bud Powell. El detalle está en "Cuarta tanda de mapas del jazz".
+>
+> **LO QUE SIGUE:** los mapas de Keith Jarrett, Charlie Haden, Alice Coltrane y Bill Frisell, solo con el pedido de Yoana.
 >
 > **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
@@ -20,7 +22,7 @@ Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a1
 >
 > 1. **Playlists:** la general ya existe (el link lo pasó Yoana) y tiene su botón en la portada. **Las playlists por sonido no se hacen por ahora.** La lista con los temas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se usó la API de Spotify.
 > 2. **Para que Yoana revise:** 43 bandas de sonido dudoso, al escucharlas ([post-rock-sin-confirmar.md](post-rock-sin-confirmar.md)). Para Establecer un Río quedó anotada para investigar, sin cargar ([post-rock-lista.md](post-rock-lista.md)).
-> 3. **Sigue:** los mapas del jazz de Ornette, Shorter, Blakey y Hancock (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
+> 3. **Sigue:** los mapas del jazz de Jarrett, Haden, Alice Coltrane y Bill Frisell (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
 
 ## Para arrancar el post-rock
 
@@ -208,14 +210,27 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Jim Hall Live!:** está en Spotify como *Live!* (Verve, 1975), con los mismos cinco temas. Desde Uruguay no suena; el link queda igual.
 - **Prueba:** `mapas-jazz.mjs` con `MAPA=ellington,parker,gillespie,armstrong,holiday,fitzgerald,rollins`, de a dos o tres.
 
+### Cuarta tanda de mapas del jazz (1/1/2027, para aprobar)
+
+- **Los cuatro:** `ornette-coleman`, `wayne-shorter` y `herbie-hancock` (14 discos cada uno) y `art-blakey` (13). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas, salvo una.
+- **Life Time:** la frase decía que Tony Williams debuta como líder "a los dieciocho" y la ficha dice 19, así que se publica sin la edad. La cuenta da 18: nació el 12/12/1945 y grabó el 21 y 24 de agosto de 1964 (Wikipedia). Falta que Yoana decida si se corrige la ficha y vuelve la frase. Además, la ficha lista solo a Williams y Bobby Hutcherson, aunque el comentario nombra a Sam Rivers, Herbie Hancock y Ron Carter.
+- **Bud Powell:** la etapa "Bebop" va de 1949 a 1953, los años en que se grabaron sus cuatro discos (Wikipedia). La oración sobre sus mejores grabaciones, de 1949–51, pasó de la etapa "Hard bop" a esa. El orden no cambió.
+- **Estilo:** entre 1000 y 1199 px de ancho, la tapa le deja 2 px más a cada línea. El mapa de Blakey, el primero del jazz con tres discos en todas las líneas, se pasaba 2 px del alto de la pantalla.
+- **Prueba:** `mapas-jazz.mjs` con `MAPA=ornette,shorter` y `MAPA=blakey,hancock`. Como mucho dos pruebas de navegador a la vez: con más, la computadora se queda sin memoria y aparecen fallas falsas.
+
 ### Fechas de grabación (1/1/2027, publicado)
 
 - **El problema:** en 1487 fichas del jazz el año de grabación era el de edición repetido. En el post-rock pasa en 294: el cargador lo copiaba cuando faltaba. Los datos siguen ahí; cambió solo lo que se muestra.
-- **Jazz:** 1443 fichas pasaron a decir solo "Editado" y 584 siguen con las dos fechas. De esas, 41 tienen el mismo año en las dos y quedan por estar verificadas con dos fuentes, aunque las fuentes no siempre hablan de la fecha.
+- **Jazz:** 1443 fichas pasaron a decir solo "Editado" y 584 siguieron con las dos fechas (1427 y 600 al sumar las de la cuarta tanda). De esas, 41 tienen el mismo año en las dos y quedan por estar verificadas con dos fuentes, aunque las fuentes no siempre hablan de la fecha.
 - **Post-rock:** ya se ocultaba, pero también cuando los años eran distintos. Ahora *Aurora*, *Key* y *My Heart Has a Wish That You Would Not Go* muestran las dos: 176 fichas con las dos y 294 con una.
 - **Corregidas con fuente:** *Money Jungle* (17/9/1962), *Duke Ellington & John Coltrane* (26/9/1962) y *The Amazing Bud Powell, Vol. 1* (8/8/1949 y 1/5/1951).
-- **Pista para completar:** en unas veinte fichas el comentario ya nombra el año real (*Aura*, grabado en 1985; *Bags' Groove*, en 1954; *Extensions*, en 1970; *Search for the New Land*, en 1964; *You Must Believe in Spring*, en 1977). Al cargar `detalle` con su fuente, la fecha aparece sola.
-- **Para revisar:** la ficha de Bud Powell pone su etapa "Bebop" en 1956-1956, que es el año de ese disco.
+- **Completadas con fuente (cuarta tanda, para aprobar):** *Aura*, *Bags' Groove*, *Extensions*, *Search for the New Land*, *You Must Believe in Spring*, *Montreux Jazz Festival* (Elis Regina), *Power of Three*, *Sunrise* (Kikuchi), *It Might as Well Be Spring*, *Djangology*, *Blue Notes for Mongezi*, *Workin'*, *A Study in Frustration*, *Piano Starts Here* y *Dancing in Your Head*. También *The Amazing Bud Powell, Vol. 2*, por la etapa de Powell.
+- **Sin confirmar, quedan como estaban:** *Benny Goodman Sextet* (1939–41), *Goin' to Minton's* (1946–47), *Hocus Pocus* (1927–36) y *Spinnin' the Webb* (1929–39; MusicBrainz solo fecha temas de 1935 a 1938).
+- **La fuente no coincide con el comentario, quedan como estaban:**
+  - *Milt Jackson and the Thelonious Monk Quintet*: el comentario dice que tocó con Monk en 1948 y 1952. Según Wikipedia, las sesiones con Monk son de 1948 y 1951, y la de 1952 es sin él.
+  - *The Fabulous Fats Navarro, Vol. 2*: el comentario dice 1947 a 1949; Wikipedia, 1948 y 1949.
+  - *The Beginning and the End*: el comentario dice que la última grabación es de la noche anterior a la muerte de Clifford Brown, en 1956. Su biógrafo Nick Catalano cree que puede ser del 31 de mayo de 1955.
+- **De paso, sin tocar:** *Extensions* figura editado en 1972, y Wikipedia dice enero de 1973. *Charles Mingus and the Newport Rebels* se grabó en noviembre de 1960, pero el comentario nombra ese año por el festival.
 - **De paso:** en los mapas de Slint y Talk Talk, *Systems/Layers* y *///Codename…* perdían el final en el celular. Ahora un título puede bajar de renglón después de una barra.
 - **Prueba:** `probar:sitio` comprueba la regla ficha por ficha, en los dos géneros.
 
@@ -223,7 +238,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 Orden pedido por Yoana el 30/12/2026. **Ella pasa los discos y las líneas de cada uno; no empezar sin su pedido.**
 
-1. **Jazz:** Ornette, Shorter, Blakey y Hancock.
+1. **Jazz:** Jarrett, Haden, Alice Coltrane y Bill Frisell.
 2. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
 
 ### Mapas siguientes del jazz
