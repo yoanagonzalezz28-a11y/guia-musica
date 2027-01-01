@@ -3,7 +3,7 @@
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import { RAIZ, cargarGenero, cargarGeneros, cargarFuentes, validar, discosDe, tocoCon, musicosEnAmbas, episodiosDe, anioDeEtapa, paisesDe } from './datos.mjs';
+import { RAIZ, cargarGenero, cargarGeneros, cargarFuentes, validar, discosDe, tocoCon, musicosEnAmbas, episodiosDe, anioDeEtapa, grabacionConfiable, paisesDe } from './datos.mjs';
 import { revisarIds } from './ids.mjs';
 import { nombreCorto } from './nombres-cortos.mjs';
 import { tapaDisco, SPRITE } from './tapas.mjs';
@@ -774,7 +774,7 @@ const construir = {
             ${d.personalNota && !/falta cargar/i.test(d.personalNota) ? `<p class="ayuda">${ctx.texto(d.personalNota)}</p>` : ''}</section>
           ${d.temas?.length ? `<section><span class="rotulo">Temas</span><ol class="temas">${d.temas.map(t => `<li><span>${esc(t.titulo)}</span><span class="duracion">${duracion(t.duracion)}</span></li>`).join('')}</ol></section>` : ''}
           <section><span class="rotulo">Ficha</span><dl class="ficha">
-            ${g.deBandas && !d.grabacion.detalle && !d.compilacion ? '' : dato('Grabado', esc(grabado))}
+            ${grabacionConfiable(d, g) ? dato('Grabado', esc(grabado)) : ''}
             ${dato('Editado', esc(editado))}
             ${g.deBandas ? `${dato('Sello', esc(d.sello))}${dato('Producción', esc(unir(d.produccion || [])))}${dato('Ingeniería de sonido', esc(d.ingenieria))}${dato((d.estudios || []).length > 1 ? 'Estudios' : 'Estudio', (d.estudios || []).map(esc).join('<br>'))}` : ''}${dato('Lugar', esc(d.lugar))}
             ${g.deBandas ? `${dato('Sonido', enlaceSonido(ctx, d.sonido))}${dato('Etapa', enlaceEtapa(ctx, d.etapa))}${dato(paisesDelDisco(d).length > 1 ? 'Países' : 'País', unir(paisesDelDisco(d).map(p => enlacePais(ctx, p))))}` : dato('Época', d.corrientes.length ? unir(d.corrientes.map(x => enlaceCorriente(ctx, x))) : esc(d.corrientePendiente))}${nombreEnfoque(d) ? dato('Enfoque', esc(nombreEnfoque(d))) : ''}
@@ -836,7 +836,7 @@ const construir = {
     const fin = Math.ceil((Math.max(a.periodo.hasta, b.periodo.hasta) + 4) / 5) * 5;
     const celda = (corr, p) => {
       const d = g.por.disco.get(p.disco); const sp = enlaceSpotify(d);
-      return `<div class="escucha-lado" style="${tintaVars(corr)}"><span class="escucha-corriente">${esc(corr.nombre)}</span><strong>"${esc(p.tema)}"</strong><span>de <a href="${ctx.a(URL.disco(d.id))}">${esc(d.titulo)}</a>, grabado en ${rangoAnios(d.grabacion.desde, d.grabacion.hasta)}</span><a class="enlace-externo" href="${esc(sp.url)}" rel="noopener">${sp.texto}</a></div>`;
+      return `<div class="escucha-lado" style="${tintaVars(corr)}"><span class="escucha-corriente">${esc(corr.nombre)}</span><strong>"${esc(p.tema)}"</strong><span>de <a href="${ctx.a(URL.disco(d.id))}">${esc(d.titulo)}</a>, ${grabacionConfiable(d, g) ? `grabado en ${rangoAnios(d.grabacion.desde, d.grabacion.hasta)}` : `editado en ${d.edicion.anio}`}</span><a class="enlace-externo" href="${esc(sp.url)}" rel="noopener">${sp.texto}</a></div>`;
     };
     pagina(ruta, ctx, {
       titulo: x.titulo, descripcion: x.intro, seccion: 'comparar',

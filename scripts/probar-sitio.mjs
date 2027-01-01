@@ -115,6 +115,19 @@ for (const f of archivos.filter(f => /^indice-.+\.js$/.test(f))) {
   ok(/Bandcamp/.test(privacidad) && /Spotify/.test(privacidad), 'la página de privacidad nombra Spotify y Bandcamp');
 }
 
+// ---------- Fechas de grabación ----------
+// La regla se escribe acá otra vez, aparte de la del sitio, para que un cambio en una se note.
+for (const g of publicados) {
+  const mal = [], cuenta = { dos: 0, una: 0 };
+  for (const d of g.discos) {
+    const { desde, hasta, detalle } = d.grabacion, copiado = desde === d.edicion.anio && hasta === d.edicion.anio && !detalle && (g.deBandas || d.verificacion === 'sin-verificar');
+    const ficha = leer(`${g.id}/discos/${d.id}/`).match(/<dl class="ficha">([\s\S]*?)<\/dl>/)[1], dts = [...ficha.matchAll(/<dt>([^<]+)<\/dt><dd>([^<]*)/g)];
+    cuenta[copiado ? 'una' : 'dos']++;
+    if (dts.some(x => x[1] === 'Grabado') === copiado || dts[copiado ? 0 : 1]?.[1] !== 'Editado' || !dts[copiado ? 0 : 1][2]) mal.push(d.id);
+  }
+  ok(!mal.length, `${g.id}: ${cuenta.dos} fichas muestran cuándo se grabó y ${cuenta.una}, solo cuándo se editó`, mal.slice(0, 10).join(', '));
+}
+
 // ---------- Playlists y paneles de los mapas ----------
 {
   const playlists = JSON.parse(fs.readFileSync(path.join(RAIZ, 'datos', 'playlists.json'), 'utf8'));

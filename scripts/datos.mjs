@@ -77,6 +77,11 @@ function categoriasDeBandas(g, dir) {
 }
 // El año que decide la etapa de un disco: el de edición o, si es una recopilación, el de grabación de la música.
 export const anioDeEtapa = d => (d.compilacion ? d.grabacion.hasta : d.edicion.anio);
+// ¿Se muestra cuándo se grabó? Muchas fichas se cargaron con el año de edición repetido en la grabación, sin comprobarlo. Ese dato queda
+// guardado, pero no se muestra: aparece solo al completar `detalle`, si los años son distintos o si la ficha del jazz tiene dos fuentes o más.
+// En un género de bandas las fuentes no cuentan: al cargarlo, el año de edición se copiaba siempre que faltaba el de grabación.
+export const grabacionConfiable = (d, g) => Boolean(d.grabacion.detalle) || d.grabacion.desde !== d.edicion.anio || d.grabacion.hasta !== d.edicion.anio
+  || (!g.deBandas && d.verificacion !== 'sin-verificar');
 export const paisesDe = pais => String(pais || '').split(' y ').filter(Boolean);
 
 const claveTema = s => String(s).toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, ' ').trim();

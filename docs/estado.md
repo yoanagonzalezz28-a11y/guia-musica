@@ -2,12 +2,12 @@
 
 Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **PARA APROBAR (1/1/2027), en la rama local `mapas-jazz-3`:** los mapas de Ellington, Parker y Dizzy, las voces y Rollins. El detalle está en "Tercera tanda de mapas del jazz".
->
 > **LO QUE SIGUE:** los mapas de Ornette, Shorter, Blakey y Hancock, solo con el pedido de Yoana.
 >
 > **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
+> - **Más mapas del jazz:** Ellington, Parker y Dizzy, las voces y Rollins, con el link de *Jim Hall Live!*. El detalle está en "Tercera tanda de mapas del jazz".
+> - **Fechas de grabación:** si el año de grabación es el de edición repetido, sin comprobar, la ficha dice solo "Editado". Ver "Cuándo se muestra la grabación" en [modelo-de-datos.md](modelo-de-datos.md) y "Fechas de grabación" más abajo.
 > - **Mapas del jazz:** Coltrane, Monk, Bill Evans y Mingus, con las fechas de Baby López Furst (1937-2000), cuatro links de Spotify y la grabación de *Blue Train* (1957). El detalle está en "Segunda tanda de mapas del jazz".
 > - **Portadas:** de 69 discos sin portada (los de los mapas y los rioplatenses), 5 encontradas (*Inception*, *The Amazing Bud Powell, Vol. 1*, *The Trio*, *One Step Beyond* y *Caliente!*) y 64 sin aparecer, en [portadas-que-faltan.md](portadas-que-faltan.md). Se revisaron por título, por artista y en todas las ediciones.
 > - **Cambios pedidos por Yoana:** *Trío Fattoruso* (2001) se cambió por *En vivo en Medio y Medio* (2005), el disco que abría su link de Spotify. Salió del banco *Rada* (1969), que en MusicBrainz y en su tapa es *Las manzanas*. *Jazz argentino* pasó de 2005, que es la reedición, a 1967.
@@ -199,15 +199,24 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Undercurrent:** es un dúo y ya están los dos; salió la nota que pedía más músicos y salió de [personal-incompleto.md](personal-incompleto.md).
 - **En línea:** `previo/pruebas/publicado-jazz-2.mjs` comprueba los cuatro mapas y los datos corregidos en el sitio publicado.
 
-### Tercera tanda de mapas del jazz (1/1/2027, para aprobar)
+### Tercera tanda de mapas del jazz (1/1/2027, publicada)
 
 - **Los cuatro:** `duke-ellington` (15 discos), `parker-gillespie`, `las-voces` y `sonny-rollins` (14 cada uno). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas.
 - **Mapas compartidos:** el de Parker y Dizzy se ve en las dos fichas, y el de las voces, en las de Armstrong, Billie Holiday y Ella Fitzgerald. Es un solo archivo con `musicos` (la lista de fichas) en lugar de `musico`. En la portada va una vez, con su título, y lleva a la primera ficha. La construcción frena si una ficha queda con dos mapas.
 - **Rótulos:** van con apellidos, salvo donde hay dos personas con el mismo: Richie Powell (por Bud), y Lawrence y Ray Brown.
 - **Títulos abreviados iguales:** los dos cancioneros de Ella dicen "Ella Fitzgerald…", porque la forma corta es siempre el principio del título. El panel los muestra enteros.
 - **Jim Hall Live!:** está en Spotify como *Live!* (Verve, 1975), con los mismos cinco temas. Desde Uruguay no suena; el link queda igual.
-- **Para revisar, sin tocar:** el mismo problema que tenía *Blue Train*. *Money Jungle* y *Duke Ellington & John Coltrane* figuran grabados en 1963, pero Wikipedia da el 17 y el 26 de septiembre de 1962; *The Amazing Bud Powell, Vol. 1* figura grabado en 1956, y su propio comentario dice 1949 y 1951. Ninguna frase de los mapas usa esas fechas.
 - **Prueba:** `mapas-jazz.mjs` con `MAPA=ellington,parker,gillespie,armstrong,holiday,fitzgerald,rollins`, de a dos o tres.
+
+### Fechas de grabación (1/1/2027, publicado)
+
+- **El problema:** en 1487 fichas del jazz el año de grabación era el de edición repetido. En el post-rock pasa en 294: el cargador lo copiaba cuando faltaba. Los datos siguen ahí; cambió solo lo que se muestra.
+- **Jazz:** 1443 fichas pasaron a decir solo "Editado" y 584 siguen con las dos fechas. De esas, 41 tienen el mismo año en las dos y quedan por estar verificadas con dos fuentes, aunque las fuentes no siempre hablan de la fecha.
+- **Post-rock:** ya se ocultaba, pero también cuando los años eran distintos. Ahora *Aurora*, *Key* y *My Heart Has a Wish That You Would Not Go* muestran las dos: 176 fichas con las dos y 294 con una.
+- **Corregidas con fuente:** *Money Jungle* (17/9/1962), *Duke Ellington & John Coltrane* (26/9/1962) y *The Amazing Bud Powell, Vol. 1* (8/8/1949 y 1/5/1951).
+- **Pista para completar:** en unas veinte fichas el comentario ya nombra el año real (*Aura*, grabado en 1985; *Bags' Groove*, en 1954; *Extensions*, en 1970; *Search for the New Land*, en 1964; *You Must Believe in Spring*, en 1977). Al cargar `detalle` con su fuente, la fecha aparece sola.
+- **Para revisar:** la ficha de Bud Powell pone su etapa "Bebop" en 1956-1956, que es el año de ese disco.
+- **Prueba:** `probar:sitio` comprueba la regla ficha por ficha, en los dos géneros.
 
 ### Mapas siguientes
 

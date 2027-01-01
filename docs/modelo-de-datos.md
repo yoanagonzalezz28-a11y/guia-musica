@@ -44,7 +44,7 @@ Lo que se escribe a mano va en un solo sentido. El resto se calcula al construir
 |---|---|---|
 | `titulo`, `credito`, `tituloOriginal` | Título, cómo figura el artista y título original si cambió | *Massey Hall* se acredita a "The Quintet"; *Moanin'* salió con el nombre de la banda |
 | `lideres` | Músicos con ficha que lideran | Separado del crédito impreso |
-| `grabacion` | `desde`, `hasta`, `detalle` | Las sesiones pueden durar meses o años |
+| `grabacion` | `desde`, `hasta`, `detalle` | Las sesiones pueden durar meses o años. No siempre se muestra: ver "Cuándo se muestra la grabación" |
 | `edicion` | `anio`, `detalle` | Puede haber una década de diferencia con la grabación |
 | `sello`, `catalogo`, `lugar` | Datos de edición | `catalogo` y `lugar` pueden estar vacíos |
 | `tipo`, `compilacion` | `estudio` o `vivo`, y si es recopilación | Un disco puede ser de estudio y además recopilación |
@@ -66,6 +66,14 @@ Lo que se escribe a mano va en un solo sentido. El resto se calcula al construir
 | `redescubrimiento` | `motivo` | Etiqueta para joyas poco conocidas |
 | `corrientePendiente` | Nombre de la corriente por cargar | Permite cargar discos regionales antes de migrarla |
 | `revision` | `estado` (`borrador` o `revisado`) y `gioia` (`pendiente` o `cotejado`) | Controla tu aprobación y el cotejo con Gioia |
+
+**Cuándo se muestra la grabación.** La ficha dice "Grabado" y "Editado" si se cumple una de estas condiciones; si no, solo "Editado":
+
+- `grabacion.detalle` tiene la fecha ("17 de septiembre de 1962");
+- algún año de `grabacion` es distinto del de `edicion`;
+- en el jazz, la ficha está verificada (no lleva `sin-verificar`). En los géneros de bandas esto no cuenta: al cargarlos, el año de edición se copiaba siempre que faltaba el de grabación.
+
+Es porque muchas fichas tienen el año de edición repetido en la grabación, sin comprobar. **El dato no se borra**, y las épocas, el orden y los filtros lo siguen usando igual que antes. Para que una fecha aparezca sola, se completa `detalle` con su fuente en `respaldo`, aunque el año sea el mismo. La regla es `grabacionConfiable`, en `scripts/datos.mjs`; también la usan las comparaciones, que si no dicen "editado en".
 
 ### Músico
 
