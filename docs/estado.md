@@ -2,10 +2,11 @@
 
 Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **PARA APROBAR (1/1/2027), en la rama local `mapas-jazz-2`:** los mapas de Coltrane, Monk, Bill Evans y Mingus, las fechas de Baby López Furst (1937-2000) y cuatro links de Spotify. El detalle está en "Segunda tanda de mapas del jazz". **Lo que sigue:** Ellington, Parker y Dizzy, las voces y Rollins, solo con el pedido de Yoana.
+> **LO QUE SIGUE:** los mapas de Ellington, Parker y Dizzy, las voces y Rollins, solo con el pedido de Yoana.
 >
 > **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
+> - **Mapas del jazz:** Coltrane, Monk, Bill Evans y Mingus, con las fechas de Baby López Furst (1937-2000), cuatro links de Spotify y la grabación de *Blue Train* (1957). El detalle está en "Segunda tanda de mapas del jazz".
 > - **Portadas:** de 69 discos sin portada (los de los mapas y los rioplatenses), 5 encontradas (*Inception*, *The Amazing Bud Powell, Vol. 1*, *The Trio*, *One Step Beyond* y *Caliente!*) y 64 sin aparecer, en [portadas-que-faltan.md](portadas-que-faltan.md). Se revisaron por título, por artista y en todas las ediciones.
 > - **Cambios pedidos por Yoana:** *Trío Fattoruso* (2001) se cambió por *En vivo en Medio y Medio* (2005), el disco que abría su link de Spotify. Salió del banco *Rada* (1969), que en MusicBrainz y en su tapa es *Las manzanas*. *Jazz argentino* pasó de 2005, que es la reedición, a 1967.
 > - **Cuidado:** `musicbrainz -- portadas --de-nuevo` cambiaría la tapa de *Bud Powell* por la del disco de diez pulgadas de 1952; la puesta es la de la edición de doce. *Jazz argentino* queda sin id de MusicBrainz a propósito, porque ahí tiene cargada la tapa de un recopilatorio.
@@ -185,15 +186,16 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Sin link exacto en Spotify:** *Magic Time* y *Montevideo*. Se buscaron el 30/12/2026 en el catálogo, en las páginas de Opa y Rada y por sus temas. El botón dice "Buscar en Spotify".
 - **Prueba:** `previo/pruebas/mapas-jazz.mjs`, en quince tamaños, con los 29 paneles, el teclado y las marcas.
 
-### Segunda tanda de mapas del jazz (1/1/2027, para aprobar)
+### Segunda tanda de mapas del jazz (1/1/2027, publicada)
 
-- **Los cuatro:** `john-coltrane` (16 discos), `thelonious-monk` (15), `bill-evans` (13) y `charles-mingus` (14). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas salvo una.
-- **Frase recortada, a la espera de Yoana:** *Blue Train* decía "Coltrane al frente, el mismo año en que tocaba con Monk", pero la ficha da la grabación en 1958. Quedó "Coltrane al frente.". Otras fuentes dan el 15 de septiembre de 1957, con edición en enero de 1958: si Yoana aprueba corregir la ficha, vuelve la frase entera.
+- **Los cuatro:** `john-coltrane` (16 discos), `thelonious-monk` (15), `bill-evans` (13) y `charles-mingus` (14). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas.
+- **Blue Train:** se grabó el 15 de septiembre de 1957 y se editó en enero de 1958 (Wikipedia). La ficha decía 1958. También se corrigió la reseña, que lo ubicaba después del paso de Coltrane por el cuarteto de Monk: tocó ahí de julio a diciembre de 1957.
 - **Links de Spotify:** los cuatro discos aparecieron, con los mismos temas y duraciones. Desde Uruguay, *Puttin' It Together* y *The Ultimate Elvin Jones* suenan enteros, *Live at the Lighthouse* en parte (3 de 8 temas) y *Sahara* no suena. El link queda igual, como en los del post-rock que no suenan.
 - **Baby López Furst:** nació en 1937 y murió en 2000, según Notorious Jazz; La Nación confirma el año de su muerte. IMDb no se pudo leer.
 - **Títulos largos:** van abreviados debajo de la tapa (`corto`) y enteros en el panel. Una palabra muy larga puede llevar un guion optativo ("Pithecan-thropus…"). En celulares de 380 px o menos, la letra de esos títulos es más angosta en todos los mapas.
 - **Prueba:** `mapas-jazz.mjs` también controla que ningún título se corte de costado.
-- **Para revisar:** la ficha de *Undercurrent* todavía dice que falta cargar al resto del grupo, pero ya figuran Evans y Jim Hall.
+- **Undercurrent:** es un dúo y ya están los dos; salió la nota que pedía más músicos y salió de [personal-incompleto.md](personal-incompleto.md).
+- **En línea:** `previo/pruebas/publicado-jazz-2.mjs` comprueba los cuatro mapas y los datos corregidos en el sitio publicado.
 
 ### Mapas siguientes
 
