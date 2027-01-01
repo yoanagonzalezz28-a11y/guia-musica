@@ -7,11 +7,11 @@
   "id": "lopez-furst",
   "nombre": "Baby López Furst",
   "nacimiento": {
-    "anio": 1938,
+    "anio": 1937,
     "lugar": "Buenos Aires"
   },
   "muerte": {
-    "anio": 1985
+    "anio": 2000
   },
   "instrumentos": [
     "piano"
@@ -37,7 +37,10 @@
       "discos": []
     }
   ],
-  "fuentes": [],
+  "fuentes": [
+    "notorious-lopez-furst",
+    "ln-hector-lopez-furst"
+  ],
   "respaldo": [],
   "discosEsenciales": [
     "jazz-argentino"

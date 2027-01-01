@@ -1,0 +1,160 @@
+{
+  "id": "john-coltrane",
+  "titulo": "John Coltrane",
+  "musico": "coltrane",
+  "inicio": {
+    "disco": "love-supreme",
+    "etiqueta": "Empezá por acá",
+    "texto": "Este cuarteto se abre en cuatro caminos. Tocá un disco para escucharlo."
+  },
+  "lineas": [
+    {
+      "nombre": "McCoy Tyner",
+      "discos": [
+        {
+          "disco": "inception",
+          "musicos": [
+            "McCoy Tyner",
+            "Elvin Jones"
+          ],
+          "rotulo": "Tyner y Jones",
+          "frase": "El pianista debuta como líder, con Elvin Jones en la batería."
+        },
+        {
+          "disco": "the-real-mccoy",
+          "musicos": [
+            "McCoy Tyner",
+            "Elvin Jones"
+          ],
+          "rotulo": "Tyner y Jones",
+          "frase": "Ya fuera del cuarteto, vuelve a juntarse con Elvin."
+        },
+        {
+          "disco": "sahara",
+          "musicos": [
+            "McCoy Tyner"
+          ],
+          "frase": "Tyner suma koto, flautas y percusión."
+        },
+        {
+          "disco": "fly-with-the-wind",
+          "musicos": [
+            "McCoy Tyner"
+          ],
+          "frase": "Tyner con cuerdas, flauta y una batería de jazz rock."
+        }
+      ]
+    },
+    {
+      "nombre": "Elvin Jones",
+      "discos": [
+        {
+          "disco": "puttin-it-together",
+          "musicos": [
+            "Elvin Jones",
+            "Jimmy Garrison"
+          ],
+          "rotulo": "Jones y Garrison",
+          "frase": "Elvin y Garrison, la base de Coltrane, en trío sin piano."
+        },
+        {
+          "disco": "the-ultimate-elvin-jones",
+          "corto": "The Ultimate…",
+          "musicos": [
+            "Elvin Jones",
+            "Jimmy Garrison",
+            "Joe Farrell"
+          ],
+          "rotulo": "Jones, Garrison y Farrell",
+          "frase": "El mismo trío: todo es ritmo y espacio."
+        },
+        {
+          "disco": "live-at-the-lighthouse",
+          "musicos": [
+            "Elvin Jones"
+          ],
+          "frase": "Elvin con dos saxos: solos larguísimos y una batería sin respiro."
+        }
+      ]
+    },
+    {
+      "nombre": "Lo espiritual",
+      "discos": [
+        {
+          "disco": "a-monastic-trio",
+          "musicos": [
+            "Jimmy Garrison"
+          ],
+          "frase": "Alice Coltrane, con Garrison, un año después de la muerte de John."
+        },
+        {
+          "disco": "satchidananda",
+          "corto": "Journey in…",
+          "musicos": [
+            "Alice Coltrane",
+            "Pharoah Sanders",
+            "Rashied Ali"
+          ],
+          "rotulo": "Alice Coltrane, Sanders y Ali",
+          "frase": "Alice encuentra su voz: arpa, tanpura y el saxo de Pharoah."
+        },
+        {
+          "disco": "karma",
+          "musicos": [
+            "Pharoah Sanders"
+          ],
+          "frase": "Pharoah Sanders: media hora de la calma al grito."
+        },
+        {
+          "disco": "promises",
+          "musicos": [
+            "Pharoah Sanders"
+          ],
+          "frase": "Pharoah, medio siglo después, con Floating Points y una orquesta."
+        }
+      ]
+    },
+    {
+      "nombre": "Coltrane",
+      "discos": [
+        {
+          "disco": "my-favorite-things",
+          "musicos": [
+            "John Coltrane",
+            "McCoy Tyner",
+            "Elvin Jones"
+          ],
+          "rotulo": "Coltrane, Tyner y Jones",
+          "frase": "La canción de un musical convertida en trance, con saxo soprano."
+        },
+        {
+          "disco": "crescent",
+          "musicos": [
+            "John Coltrane",
+            "McCoy Tyner",
+            "Elvin Jones"
+          ],
+          "rotulo": "Coltrane, Tyner y Jones",
+          "frase": "El Coltrane más sereno, a meses de A Love Supreme."
+        },
+        {
+          "disco": "ascension",
+          "musicos": [
+            "John Coltrane",
+            "McCoy Tyner",
+            "Elvin Jones"
+          ],
+          "rotulo": "Coltrane, Tyner y Jones",
+          "frase": "Once músicos improvisan juntos durante cuarenta minutos."
+        },
+        {
+          "disco": "interstellar-space",
+          "musicos": [
+            "John Coltrane"
+          ],
+          "frase": "Saxo y batería, nada más: un planeta por tema."
+        }
+      ]
+    }
+  ]
+}

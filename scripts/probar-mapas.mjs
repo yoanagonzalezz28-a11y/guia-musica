@@ -23,7 +23,7 @@ frena(m => { m.lineas[0].discos[0].rotulo = 'Coltrane y Evans'; }, 'no coincide 
 frena(m => { m.lineas[0].discos[0].disco = 'no-existe'; }, 'disco inexistente', 'un disco no existe');
 frena(m => { m.lineas[0].discos[0].disco = 'nefertiti'; }, 'está dos veces', 'un disco se repite');
 frena(m => { m.lineas = []; }, 'al menos una línea', 'no hay líneas');
-for (const [id, n] of [['hugo-fattoruso', 15], ['bebo-valdes', 14]]) ok(idsDelMapa(g.mapas.find(m => m.id === id)).length === n, `el mapa ${id} tiene ${n} discos`);
+for (const [id, n] of [['hugo-fattoruso', 15], ['bebo-valdes', 14], ['john-coltrane', 16], ['thelonious-monk', 15], ['bill-evans', 13], ['charles-mingus', 14]]) ok(idsDelMapa(g.mapas.find(m => m.id === id)).length === n, `el mapa ${id} tiene ${n} discos`);
 ok(personasDelMapa(g.mapas.find(m => m.id === 'bebo-valdes'), g).get('cachao').discos.length === 2, 'Cachao e Israel "Cachao" López son una sola persona');
 ok(personasDelMapa(g.mapas.find(m => m.id === 'hugo-fattoruso'), g).get('ofattoruso').discos.length === 5, 'Osvaldo Fattoruso es uno solo, también donde figuraba como George o Jorge Osvaldo');
 ok(personasDelMapa(miles, g).get('Jimmy Cobb').discos.length === 5, 'Jimmy Cobb, sin ficha, se reconoce en sus 5 discos del mapa');

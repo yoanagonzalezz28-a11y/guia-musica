@@ -2,12 +2,14 @@
 
 Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
+> **PARA APROBAR (1/1/2027), en la rama local `mapas-jazz-2`:** los mapas de Coltrane, Monk, Bill Evans y Mingus, las fechas de Baby López Furst (1937-2000) y cuatro links de Spotify. El detalle está en "Segunda tanda de mapas del jazz". **Lo que sigue:** Ellington, Parker y Dizzy, las voces y Rollins, solo con el pedido de Yoana.
+>
 > **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
 > - **Portadas:** de 69 discos sin portada (los de los mapas y los rioplatenses), 5 encontradas (*Inception*, *The Amazing Bud Powell, Vol. 1*, *The Trio*, *One Step Beyond* y *Caliente!*) y 64 sin aparecer, en [portadas-que-faltan.md](portadas-que-faltan.md). Se revisaron por título, por artista y en todas las ediciones.
 > - **Cambios pedidos por Yoana:** *Trío Fattoruso* (2001) se cambió por *En vivo en Medio y Medio* (2005), el disco que abría su link de Spotify. Salió del banco *Rada* (1969), que en MusicBrainz y en su tapa es *Las manzanas*. *Jazz argentino* pasó de 2005, que es la reedición, a 1967.
 > - **Cuidado:** `musicbrainz -- portadas --de-nuevo` cambiaría la tapa de *Bud Powell* por la del disco de diez pulgadas de 1952; la puesta es la de la edición de doce. *Jazz argentino* queda sin id de MusicBrainz a propósito, porque ahí tiene cargada la tapa de un recopilatorio.
-> - **Para revisar:** la ficha de Baby López Furst dice que murió en 1985, pero Discogs lista discos suyos de 1987, 1991 y 1994. La playlist de Spotify del jazz rioplatense sigue teniendo el tema "Las manzanas", de Rada.
+> - **Para revisar:** la playlist de Spotify del jazz rioplatense sigue teniendo el tema "Las manzanas", de Rada.
 >
 > **RETOMAR ACÁ (30/12/2026).** Publicados, con la aprobación de Yoana: los mapas de Hugo Fattoruso y Bebo Valdés (ver "Mapas nuevos del jazz"), la sección "Mapas" en la portada del jazz y del post-rock, los siete mapas del post-rock (Godspeed, Tortoise, Mogwai, Slint, Talk Talk, Mono y Explosions in the Sky; ver "Mapas del post-rock"), el botón de la playlist general en la portada del post-rock y el panel del mapa con links y "atrás" (ver "Panel del mapa").
 >
@@ -15,7 +17,7 @@ Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a1
 >
 > 1. **Playlists:** la general ya existe (el link lo pasó Yoana) y tiene su botón en la portada. **Las playlists por sonido no se hacen por ahora.** La lista con los temas está en `previo/playlists-post-rock.csv` (fuera de GitHub), con un tema por disco. No se usó la API de Spotify.
 > 2. **Para que Yoana revise:** 43 bandas de sonido dudoso, al escucharlas ([post-rock-sin-confirmar.md](post-rock-sin-confirmar.md)). Para Establecer un Río quedó anotada para investigar, sin cargar ([post-rock-lista.md](post-rock-lista.md)).
-> 3. **Sigue:** los mapas del jazz de Coltrane, Monk, Bill Evans y Mingus (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
+> 3. **Sigue:** los mapas del jazz de Ellington, Parker y Dizzy, las voces y Rollins (ver "Mapas siguientes"). Empezar solo con el pedido de Yoana.
 
 ## Para arrancar el post-rock
 
@@ -126,7 +128,7 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 
 ### Etapa previa: discos y músicos que faltaban (terminada el 27/12/2026)
 
-- **Cantidades:** el banco pasó de 1606 a 2028 discos y de 399 a 523 músicos y grupos. 1816 discos tienen link exacto de Spotify, 35 van a otro sitio (casi siempre YouTube) y 177 abren una búsqueda.
+- **Cantidades:** el banco pasó de 1606 a 2028 discos y de 399 a 523 músicos y grupos. Hoy, 1819 discos tienen link exacto de Spotify, 35 van a otro sitio (casi siempre YouTube) y 173 abren una búsqueda.
 - **Músicos centrales:** se cargaron los 94 discos que faltaban de los 40 músicos centrales. Quedan otros 142 anotados para después, en una lista local (`previo/`, fuera de GitHub).
 - **Aviso de repetidos:** la construcción avisa si dos fichas parecen el mismo disco.
 - **Personal:** quedan 210 discos con el grupo incompleto ([personal-incompleto.md](personal-incompleto.md)).
@@ -183,11 +185,21 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Sin link exacto en Spotify:** *Magic Time* y *Montevideo*. Se buscaron el 30/12/2026 en el catálogo, en las páginas de Opa y Rada y por sus temas. El botón dice "Buscar en Spotify".
 - **Prueba:** `previo/pruebas/mapas-jazz.mjs`, en quince tamaños, con los 29 paneles, el teclado y las marcas.
 
+### Segunda tanda de mapas del jazz (1/1/2027, para aprobar)
+
+- **Los cuatro:** `john-coltrane` (16 discos), `thelonious-monk` (15), `bill-evans` (13) y `charles-mingus` (14). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas salvo una.
+- **Frase recortada, a la espera de Yoana:** *Blue Train* decía "Coltrane al frente, el mismo año en que tocaba con Monk", pero la ficha da la grabación en 1958. Quedó "Coltrane al frente.". Otras fuentes dan el 15 de septiembre de 1957, con edición en enero de 1958: si Yoana aprueba corregir la ficha, vuelve la frase entera.
+- **Links de Spotify:** los cuatro discos aparecieron, con los mismos temas y duraciones. Desde Uruguay, *Puttin' It Together* y *The Ultimate Elvin Jones* suenan enteros, *Live at the Lighthouse* en parte (3 de 8 temas) y *Sahara* no suena. El link queda igual, como en los del post-rock que no suenan.
+- **Baby López Furst:** nació en 1937 y murió en 2000, según Notorious Jazz; La Nación confirma el año de su muerte. IMDb no se pudo leer.
+- **Títulos largos:** van abreviados debajo de la tapa (`corto`) y enteros en el panel. Una palabra muy larga puede llevar un guion optativo ("Pithecan-thropus…"). En celulares de 380 px o menos, la letra de esos títulos es más angosta en todos los mapas.
+- **Prueba:** `mapas-jazz.mjs` también controla que ningún título se corte de costado.
+- **Para revisar:** la ficha de *Undercurrent* todavía dice que falta cargar al resto del grupo, pero ya figuran Evans y Jim Hall.
+
 ### Mapas siguientes
 
 Orden pedido por Yoana el 30/12/2026. **Ella pasa los discos y las líneas de cada uno; no empezar sin su pedido.**
 
-1. **Jazz:** Coltrane, Monk, Bill Evans y Mingus.
+1. **Jazz:** Ellington, Parker y Dizzy, las voces y Rollins.
 2. **Sigur Rós no lleva mapa:** más adelante, un camino corto de cuatro discos en su ficha.
 
 ### Mapas siguientes del jazz

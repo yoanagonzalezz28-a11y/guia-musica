@@ -52,7 +52,7 @@ export function revisarMapa(m, g, generos = [g]) {
   for (const p of puntos) {
     if (!p.g) err(`género inexistente: ${p.genero}`);
     else if (!p.d) err(`disco inexistente: ${p.clave}`);
-    else if (p.corto && !p.d.titulo.startsWith(p.corto.replace(/…$/, ''))) err(`${p.clave}: la forma corta "${p.corto}" no es el principio de "${p.d.titulo}"`);
+    else if (p.corto && !p.d.titulo.startsWith(p.corto.replace(/…$|\u00ad/g, ''))) err(`${p.clave}: la forma corta "${p.corto}" no es el principio de "${p.d.titulo}"`);
   }
   const claves = puntos.map(p => p.clave);
   claves.filter((id, i) => claves.indexOf(id) !== i).forEach(id => err(`"${id}" está dos veces`));

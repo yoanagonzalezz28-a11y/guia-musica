@@ -1,0 +1,143 @@
+{
+  "id": "charles-mingus",
+  "titulo": "Charles Mingus",
+  "musico": "mingus",
+  "inicio": {
+    "disco": "mingus-ah-um",
+    "etiqueta": "Empezá por acá",
+    "texto": "Góspel, blues y homenajes. De acá salen cuatro caminos: tocá un disco."
+  },
+  "lineas": [
+    {
+      "nombre": "Eric Dolphy",
+      "discos": [
+        {
+          "disco": "charles-mingus-presents-charles-mingus",
+          "corto": "Charles Mingus…",
+          "musicos": [
+            "Charles Mingus",
+            "Dannie Richmond"
+          ],
+          "rotulo": "Mingus y Richmond",
+          "frase": "Sin piano y con Dolphy. Acá Faubus sí lleva letra."
+        },
+        {
+          "disco": "out-to-lunch",
+          "musicos": [
+            "Eric Dolphy"
+          ],
+          "frase": "Dolphy al frente: melodías que saltan como si hablaran."
+        },
+        {
+          "disco": "point-of-departure",
+          "musicos": [
+            "Eric Dolphy",
+            "Richard Davis",
+            "Tony Williams"
+          ],
+          "rotulo": "Dolphy, Davis y Williams",
+          "frase": "Dolphy con Andrew Hill, en plena vanguardia de Blue Note."
+        }
+      ]
+    },
+    {
+      "nombre": "Booker Ervin y Roland Kirk",
+      "discos": [
+        {
+          "disco": "oh-yeah",
+          "musicos": [
+            "Charles Mingus",
+            "Booker Ervin",
+            "Dannie Richmond",
+            "Jimmy Knepper"
+          ],
+          "rotulo": "Mingus, Ervin, Richmond y Knepper",
+          "frase": "Mingus al piano, a los gritos, con Ervin y Kirk."
+        },
+        {
+          "disco": "the-freedom-book",
+          "musicos": [
+            "Booker Ervin"
+          ],
+          "frase": "Ervin al frente: blues de Texas y una base que discute."
+        },
+        {
+          "disco": "rip-rig-and-panic",
+          "musicos": [
+            "Jaki Byard",
+            "Richard Davis"
+          ],
+          "rotulo": "Byard y Davis",
+          "frase": "Byard y Davis siguen, con Roland Kirk y varios saxos juntos."
+        },
+        {
+          "disco": "the-inflated-tear",
+          "musicos": [
+            "Rahsaan Roland Kirk"
+          ],
+          "frase": "Kirk suena como una sección entera, para emocionar."
+        }
+      ]
+    },
+    {
+      "nombre": "Con los maestros",
+      "discos": [
+        {
+          "disco": "jazz-at-massey-hall",
+          "musicos": [
+            "Charles Mingus"
+          ],
+          "frase": "Mingus con Parker, Gillespie, Powell y Roach."
+        },
+        {
+          "disco": "money-jungle",
+          "musicos": [
+            "Charles Mingus",
+            "Max Roach"
+          ],
+          "rotulo": "Mingus y Roach",
+          "frase": "Mingus y Roach empujan a Duke Ellington, áspero y percusivo."
+        }
+      ]
+    },
+    {
+      "nombre": "Mingus",
+      "discos": [
+        {
+          "disco": "pithecanthropus-erectus",
+          "corto": "Pithecan­thropus…",
+          "musicos": [
+            "Charles Mingus"
+          ],
+          "frase": "De la calma al caos. Dictaba las partes de memoria."
+        },
+        {
+          "disco": "tijuana-moods",
+          "musicos": [
+            "Charles Mingus"
+          ],
+          "frase": "Postales de la frontera, con castañuelas y mariachi."
+        },
+        {
+          "disco": "the-black-saint-and-the-sinner-lady",
+          "corto": "The Black Saint…",
+          "musicos": [
+            "Charles Mingus",
+            "Dannie Richmond"
+          ],
+          "rotulo": "Mingus y Richmond",
+          "frase": "Una suite para once músicos, escrita como un ballet."
+        },
+        {
+          "disco": "changes-one",
+          "musicos": [
+            "Charles Mingus",
+            "Dannie Richmond"
+          ],
+          "rotulo": "Mingus y Richmond",
+          "frase": "El último gran quinteto, con una despedida a Ellington."
+        }
+      ]
+    }
+  ]
+}

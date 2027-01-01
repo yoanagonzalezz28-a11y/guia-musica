@@ -1,0 +1,129 @@
+{
+  "id": "bill-evans",
+  "titulo": "Bill Evans",
+  "musico": "evans",
+  "inicio": {
+    "disco": "sunday-vanguard",
+    "etiqueta": "Empezá por acá",
+    "texto": "Tres músicos que conversan. Cada uno abre un camino: tocá un disco."
+  },
+  "lineas": [
+    {
+      "nombre": "Scott LaFaro",
+      "discos": [
+        {
+          "disco": "free-jazz-a-collective-improvisation",
+          "corto": "Free Jazz…",
+          "musicos": [
+            "Scott LaFaro"
+          ],
+          "frase": "LaFaro en el disco que le dio nombre al free."
+        },
+        {
+          "disco": "ornette",
+          "musicos": [
+            "Scott LaFaro",
+            "Ornette Coleman",
+            "Ed Blackwell",
+            "Don Cherry"
+          ],
+          "rotulo": "LaFaro, Coleman, Blackwell y Cherry",
+          "frase": "LaFaro reemplaza a Haden y le cambia el andar al grupo."
+        }
+      ]
+    },
+    {
+      "nombre": "Paul Motian",
+      "discos": [
+        {
+          "disco": "conception-vessel",
+          "musicos": [
+            "Paul Motian"
+          ],
+          "frase": "Motian debuta a los cuarenta y uno, con Keith Jarrett."
+        },
+        {
+          "disco": "it-should-ve-happened-a-long-time-ago",
+          "corto": "It Should've Happened…",
+          "musicos": [
+            "Paul Motian"
+          ],
+          "frase": "Motian con Bill Frisell y Joe Lovano, sin bajo."
+        },
+        {
+          "disco": "lost-in-a-dream",
+          "musicos": [
+            "Paul Motian"
+          ],
+          "frase": "Motian vuelve al Village Vanguard, casi cincuenta años después."
+        }
+      ]
+    },
+    {
+      "nombre": "Evans con otros",
+      "discos": [
+        {
+          "disco": "know-what-i-mean",
+          "musicos": [
+            "Bill Evans"
+          ],
+          "frase": "El saxo de Cannonball Adderley en su versión más lírica."
+        },
+        {
+          "disco": "undercurrent",
+          "musicos": [
+            "Bill Evans"
+          ],
+          "frase": "Piano y guitarra a dúo, en voz baja, con Jim Hall."
+        },
+        {
+          "disco": "the-tony-bennett-bill-evans-album",
+          "corto": "The Tony Bennett…",
+          "musicos": [
+            "Bill Evans"
+          ],
+          "frase": "Una voz y un piano, nada más."
+        }
+      ]
+    },
+    {
+      "nombre": "Evans",
+      "discos": [
+        {
+          "disco": "conversations-with-myself",
+          "corto": "Conver­sations…",
+          "musicos": [
+            "Bill Evans"
+          ],
+          "frase": "Tres pianos grabados uno sobre otro, todos suyos."
+        },
+        {
+          "disco": "bill-evans-at-the-montreux-jazz-festival",
+          "corto": "Bill Evans at…",
+          "musicos": [
+            "Bill Evans"
+          ],
+          "frase": "Un trío que duró poco, con DeJohnette empujando."
+        },
+        {
+          "disco": "you-must-believe-in-spring",
+          "corto": "You Must Believe…",
+          "musicos": [
+            "Bill Evans",
+            "Eddie Gomez"
+          ],
+          "rotulo": "Evans y Gomez",
+          "frase": "El más triste y hermoso. Salió después de su muerte."
+        },
+        {
+          "disco": "the-paris-concert-edition-one",
+          "corto": "The Paris Concert…",
+          "musicos": [
+            "Bill Evans"
+          ],
+          "frase": "El último trío, tocando sin lista de temas."
+        }
+      ]
+    }
+  ]
+}

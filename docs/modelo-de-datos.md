@@ -157,7 +157,7 @@ Cada disco de una línea lleva `disco` (id), `musicos` (nombres completos de qui
 | `rotulo` | Los mismos `musicos`, en el mismo orden, con el nombre corto: "Kelly y Chambers". |
 | `produccion`, `grabacion` | Nombres de quienes lo unen por producir o grabar, no por tocar. Tienen que figurar en `produccion` o en `ingenieria` de la ficha y, con cualquier crédito, en el disco anterior. En el mapa se lee "Paul Savage, producción". Con esto, `musicos` puede faltar. |
 | `genero` | El género del disco, si es otro que el del mapa (`"jazz"`). Hace falta porque hay ids repetidos (`aurora`, `standards`). Lleva el cartel "Jazz", y sus links y su marca son los del jazz. |
-| `corto` | El principio del título, para que entre debajo de la tapa ("No Title as of…"). Dos renglones en el celular son unas 20 letras. El panel muestra el título entero. |
+| `corto` | El principio del título, para que entre debajo de la tapa ("No Title as of…"). Dos renglones en el celular son unas 20 letras. El panel muestra el título entero. Una palabra muy larga puede llevar un guion optativo (`\u00ad`), que solo se ve si no entra: "Pithecan-thropus…". |
 
 `inicio` también acepta `genero` y `corto`.
 

@@ -700,5 +700,6 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter) 72px; }
   .mapa-cabeza { flex-wrap: wrap; gap: 4px 10px; }
   .mapa-cabeza h2 { font-size: 1.0625rem; }
   .mapa-cabeza select { flex: 1 0 146px; font-size: .875rem; }
+  .mapa-titulo { font-stretch: 62%; }
 }
 @media (max-width: 340px) { .mapa-titulo { font-size: .6875rem; font-stretch: 62%; } .mapa-linea:has(li:nth-child(2) .mapa-genero) h3 { font-size: .8125rem; } }
