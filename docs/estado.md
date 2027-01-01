@@ -2,12 +2,11 @@
 
 Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **PARA APROBAR (rama local `mapas-jazz-4`, sin publicar):** los mapas de Ornette Coleman, Wayne Shorter, Art Blakey y Herbie Hancock; quince fechas de grabación completadas y la etapa "Bebop" de Bud Powell. El detalle está en "Cuarta tanda de mapas del jazz".
->
 > **LO QUE SIGUE:** los mapas de Keith Jarrett, Charlie Haden, Alice Coltrane y Bill Frisell, solo con el pedido de Yoana.
 >
 > **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
+> - **Cuarta tanda de mapas del jazz:** Ornette Coleman, Wayne Shorter, Art Blakey y Herbie Hancock; quince fechas de grabación con fuente, la etapa "Bebop" de Bud Powell y la ficha de *Life Time*. El detalle está en "Cuarta tanda de mapas del jazz".
 > - **Más mapas del jazz:** Ellington, Parker y Dizzy, las voces y Rollins, con el link de *Jim Hall Live!*. El detalle está en "Tercera tanda de mapas del jazz".
 > - **Fechas de grabación:** si el año de grabación es el de edición repetido, sin comprobar, la ficha dice solo "Editado". Ver "Cuándo se muestra la grabación" en [modelo-de-datos.md](modelo-de-datos.md) y "Fechas de grabación" más abajo.
 > - **Mapas del jazz:** Coltrane, Monk, Bill Evans y Mingus, con las fechas de Baby López Furst (1937-2000), cuatro links de Spotify y la grabación de *Blue Train* (1957). El detalle está en "Segunda tanda de mapas del jazz".
@@ -210,21 +209,24 @@ Las credenciales están en `.env` (`SPOTIFY_CLIENT_ID` y `SPOTIFY_CLIENT_SECRET`
 - **Jim Hall Live!:** está en Spotify como *Live!* (Verve, 1975), con los mismos cinco temas. Desde Uruguay no suena; el link queda igual.
 - **Prueba:** `mapas-jazz.mjs` con `MAPA=ellington,parker,gillespie,armstrong,holiday,fitzgerald,rollins`, de a dos o tres.
 
-### Cuarta tanda de mapas del jazz (1/1/2027, para aprobar)
+### Cuarta tanda de mapas del jazz (1/1/2027, publicada)
 
-- **Los cuatro:** `ornette-coleman`, `wayne-shorter` y `herbie-hancock` (14 discos cada uno) y `art-blakey` (13). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas, salvo una.
-- **Life Time:** la frase decía que Tony Williams debuta como líder "a los dieciocho" y la ficha dice 19, así que se publica sin la edad. La cuenta da 18: nació el 12/12/1945 y grabó el 21 y 24 de agosto de 1964 (Wikipedia). Falta que Yoana decida si se corrige la ficha y vuelve la frase. Además, la ficha lista solo a Williams y Bobby Hutcherson, aunque el comentario nombra a Sam Rivers, Herbie Hancock y Ron Carter.
+- **Los cuatro:** `ornette-coleman`, `wayne-shorter` y `herbie-hancock` (14 discos cada uno) y `art-blakey` (13). Los discos, las uniones y las frases son de Yoana, y coinciden con las fichas.
+- **Life Time:** la ficha decía que Tony Williams debutó a los 19 años. Eran 18: nació el 12/12/1945 y grabó el 21 y 24 de agosto de 1964 (Wikipedia). Se corrigió en la ficha del disco y en la suya, se completó la fecha y se sumaron Sam Rivers, Herbie Hancock, Richard Davis, Gary Peacock y Ron Carter, con sus temas. En el mapa de Hancock, los rótulos antes y después nombran a todos los que comparten los dos discos.
+- **Para que Yoana decida:** en otros dos rótulos de esta tanda falta alguien que toca en los dos discos: Herbie Hancock en *Nefertiti* (mapa de Shorter) y Wayne Shorter en *Free for All* (mapa de Blakey). Quedaron como los pasó ella. En mapas anteriores pasa en otros diez: siete de Ellington, y uno en los de Miles Davis, Hugo Fattoruso y Sonny Rollins.
+- **Sin tocar:** *Life Time* figura editado en 1964, y Wikipedia dice enero de 1965.
 - **Bud Powell:** la etapa "Bebop" va de 1949 a 1953, los años en que se grabaron sus cuatro discos (Wikipedia). La oración sobre sus mejores grabaciones, de 1949–51, pasó de la etapa "Hard bop" a esa. El orden no cambió.
 - **Estilo:** entre 1000 y 1199 px de ancho, la tapa le deja 2 px más a cada línea. El mapa de Blakey, el primero del jazz con tres discos en todas las líneas, se pasaba 2 px del alto de la pantalla.
 - **Prueba:** `mapas-jazz.mjs` con `MAPA=ornette,shorter` y `MAPA=blakey,hancock`. Como mucho dos pruebas de navegador a la vez: con más, la computadora se queda sin memoria y aparecen fallas falsas.
+- **En línea:** `previo/pruebas/publicado-jazz-4.mjs` comprueba los cuatro mapas, las fechas, *Life Time* y Bud Powell en el sitio publicado.
 
 ### Fechas de grabación (1/1/2027, publicado)
 
 - **El problema:** en 1487 fichas del jazz el año de grabación era el de edición repetido. En el post-rock pasa en 294: el cargador lo copiaba cuando faltaba. Los datos siguen ahí; cambió solo lo que se muestra.
-- **Jazz:** 1443 fichas pasaron a decir solo "Editado" y 584 siguieron con las dos fechas (1427 y 600 al sumar las de la cuarta tanda). De esas, 41 tienen el mismo año en las dos y quedan por estar verificadas con dos fuentes, aunque las fuentes no siempre hablan de la fecha.
+- **Jazz:** 1443 fichas pasaron a decir solo "Editado" y 584 siguieron con las dos fechas (1426 y 601 al sumar las de la cuarta tanda). De esas, 41 tienen el mismo año en las dos y quedan por estar verificadas con dos fuentes, aunque las fuentes no siempre hablan de la fecha.
 - **Post-rock:** ya se ocultaba, pero también cuando los años eran distintos. Ahora *Aurora*, *Key* y *My Heart Has a Wish That You Would Not Go* muestran las dos: 176 fichas con las dos y 294 con una.
 - **Corregidas con fuente:** *Money Jungle* (17/9/1962), *Duke Ellington & John Coltrane* (26/9/1962) y *The Amazing Bud Powell, Vol. 1* (8/8/1949 y 1/5/1951).
-- **Completadas con fuente (cuarta tanda, para aprobar):** *Aura*, *Bags' Groove*, *Extensions*, *Search for the New Land*, *You Must Believe in Spring*, *Montreux Jazz Festival* (Elis Regina), *Power of Three*, *Sunrise* (Kikuchi), *It Might as Well Be Spring*, *Djangology*, *Blue Notes for Mongezi*, *Workin'*, *A Study in Frustration*, *Piano Starts Here* y *Dancing in Your Head*. También *The Amazing Bud Powell, Vol. 2*, por la etapa de Powell.
+- **Completadas con fuente (cuarta tanda):** *Aura*, *Bags' Groove*, *Extensions*, *Search for the New Land*, *You Must Believe in Spring*, *Montreux Jazz Festival* (Elis Regina), *Power of Three*, *Sunrise* (Kikuchi), *It Might as Well Be Spring*, *Djangology*, *Blue Notes for Mongezi*, *Workin'*, *A Study in Frustration*, *Piano Starts Here* y *Dancing in Your Head*. También *The Amazing Bud Powell, Vol. 2*, por la etapa de Powell, y *Life Time*.
 - **Sin confirmar, quedan como estaban:** *Benny Goodman Sextet* (1939–41), *Goin' to Minton's* (1946–47), *Hocus Pocus* (1927–36) y *Spinnin' the Webb* (1929–39; MusicBrainz solo fecha temas de 1935 a 1938).
 - **La fuente no coincide con el comentario, quedan como estaban:**
   - *Milt Jackson and the Thelonious Monk Quintet*: el comentario dice que tocó con Monk en 1948 y 1952. Según Wikipedia, las sesiones con Monk son de 1948 y 1951, y la de 1952 es sin él.

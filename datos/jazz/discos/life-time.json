@@ -25,7 +25,7 @@
   "grabacion": {
     "desde": 1964,
     "hasta": 1964,
-    "detalle": null
+    "detalle": "21 y 24 de agosto de 1964"
   },
   "edicion": {
     "anio": 1964,
@@ -39,10 +39,40 @@
       "instrumento": "batería, timbales sinfónicos, bloques de madera, maracas, triángulo"
     },
     {
+      "musico": "rivers",
+      "nombre": "Sam Rivers",
+      "instrumento": "saxo tenor",
+      "nota": "temas 1 a 3"
+    },
+    {
       "musico": "hutcherson",
       "nombre": "Bobby Hutcherson",
       "instrumento": "vibráfono, marimba",
       "nota": "tema 4"
+    },
+    {
+      "musico": "hancock",
+      "nombre": "Herbie Hancock",
+      "instrumento": "piano",
+      "nota": "temas 4 y 5"
+    },
+    {
+      "musico": null,
+      "nombre": "Richard Davis",
+      "instrumento": "contrabajo",
+      "nota": "temas 1 y 2"
+    },
+    {
+      "musico": null,
+      "nombre": "Gary Peacock",
+      "instrumento": "contrabajo",
+      "nota": "temas 1 a 3"
+    },
+    {
+      "musico": "ronc",
+      "nombre": "Ron Carter",
+      "instrumento": "contrabajo",
+      "nota": "tema 5"
     }
   ],
   "personalNota": "Personal según la sección de créditos del disco en Wikipedia.",
@@ -50,7 +80,7 @@
     "free"
   ],
   "comentario": [
-    "Su debut a los 19 años, mientras tocaba con Miles: piezas abiertas, casi libres. Williams toca la batería en temas abiertos, con Sam Rivers, Herbie Hancock y Ron Carter. Es el disco clave de Tony Williams en la etapa \"Free jazz\"."
+    "Su debut a los 18 años, mientras tocaba con Miles: piezas abiertas, casi libres. Williams toca la batería en temas abiertos, con Sam Rivers, Herbie Hancock y Ron Carter. Es el disco clave de Tony Williams en la etapa \"Free jazz\"."
   ],
   "ids": {
     "musicbrainz": "5e97f8f0-a60a-32ca-b8d8-3e76cbaedc03",
@@ -63,6 +93,16 @@
       "fuente": "wp-personal",
       "acceso": "completa",
       "aporta": "Personal de la página \"Life Time (Tony Williams album)\"."
+    },
+    {
+      "fuente": "wp-life-time-tony-williams",
+      "acceso": "completa",
+      "aporta": "Fecha de grabación: 21 y 24 de agosto de 1964. Músicos y temas en que toca cada uno."
+    },
+    {
+      "fuente": "wp-tony-williams",
+      "acceso": "completa",
+      "aporta": "Nació el 12 de diciembre de 1945: tenía 18 años al grabarlo."
     }
   ],
   "portada": "https://dn710301.ca.archive.org/0/items/mbid-7c91ca9d-2e68-49b3-823a-c268ac77214e/mbid-7c91ca9d-2e68-49b3-823a-c268ac77214e-6200303904_thumb250.jpg"
