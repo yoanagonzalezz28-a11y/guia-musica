@@ -1,8 +1,8 @@
 # Estado del proyecto
 
-Actualizado el 30 de diciembre de 2026. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
+Actualizado el 1 de enero de 2027. Sitio publicado: <https://yoanagonzalezz28-a11y.github.io/guia-musica/> (cada push a `main` publica).
 
-> **EN REVISIÓN (1/1/2027), sin publicar.** En la rama local `portadas-rioplatenses`. Falta que Yoana mire la vista previa (`npm run servir:pages`) y apruebe subirla a `main`:
+> **PUBLICADO (1/1/2027), con la aprobación de Yoana:**
 >
 > - **Portadas:** de 69 discos sin portada (los de los mapas y los rioplatenses), 5 encontradas (*Inception*, *The Amazing Bud Powell, Vol. 1*, *The Trio*, *One Step Beyond* y *Caliente!*) y 64 sin aparecer, en [portadas-que-faltan.md](portadas-que-faltan.md). Se revisaron por título, por artista y en todas las ediciones.
 > - **Cambios pedidos por Yoana:** *Trío Fattoruso* (2001) se cambió por *En vivo en Medio y Medio* (2005), el disco que abría su link de Spotify. Salió del banco *Rada* (1969), que en MusicBrainz y en su tapa es *Las manzanas*. *Jazz argentino* pasó de 2005, que es la reedición, a 1967.
